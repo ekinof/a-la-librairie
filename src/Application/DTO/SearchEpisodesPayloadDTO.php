@@ -20,7 +20,8 @@ final readonly class SearchEpisodesPayloadDTO extends PaginatedPayloadDTO
     public function __construct(
         int $page = 1,
         int $limit = PaginatedQuery::MAX_LIMIT,
-        // Two characters at least, so that "IA" is a valid search. assets/components/EpisodeSearch.vue has the same limit.
+        // Two characters at least, so that "IA" is a valid search.
+        // assets/components/EpisodeSearch.vue has the same limit.
         #[Assert\Length(min: 2, max: 255)]
         public ?string $title = null,
         #[Context([DateTimeNormalizer::FORMAT_KEY => '!Y-m-d'])]
