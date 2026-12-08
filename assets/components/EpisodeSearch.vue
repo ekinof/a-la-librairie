@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, useId, watch } from 'vue';
+import { computed, nextTick, ref, useId, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useRoute, useRouter } from 'vue-router';
 import { searchEpisodes } from '@/api/episodes';
@@ -24,6 +24,8 @@ const total = ref(0);
 const searched = ref('');
 const error = ref<string | null>(null);
 const active = ref(0);
+const page = ref(1);
+const loadingMore = ref(false);
 
 const text = computed(() => query.value.trim());
 const ready = computed(() => [...text.value].length >= MIN_LENGTH);
@@ -33,6 +35,8 @@ const showEmpty = computed(
     () => open.value && ready.value && error.value === null && searched.value === text.value && results.value.length === 0,
 );
 const showList = computed(() => open.value && ready.value && results.value.length > 0);
+const hasMore = computed(() => results.value.length < total.value);
+const moreCount = computed(() => Math.min(LIMIT, total.value - results.value.length));
 const items = computed(() => results.value.map((episode) => ({ episode, ...highlight(episode.title) })));
 const countLabel = computed(() =>
     total.value > results.value.length
@@ -58,12 +62,13 @@ watch(text, (value) => {
     timer = setTimeout(async () => {
         const current = ++generation;
         try {
-            const page = await searchEpisodes({ title: value, limit: LIMIT });
+            const result = await searchEpisodes({ title: value, limit: LIMIT });
             if (current !== generation) {
                 return;
             }
-            results.value = page.items;
-            total.value = page.total;
+            results.value = result.items;
+            total.value = result.total;
+            page.value = 1;
             error.value = null;
         } catch (e) {
             if (current !== generation) {
@@ -74,6 +79,35 @@ watch(text, (value) => {
         }
         searched.value = value;
     }, DEBOUNCE_MS);
+});
+
+// Loads the next results of the same search. The answer is ignored when the search changed meanwhile.
+async function loadMore(): Promise<void> {
+    if (loadingMore.value || !hasMore.value) {
+        return;
+    }
+    const current = generation;
+    loadingMore.value = true;
+    try {
+        const result = await searchEpisodes({ title: searched.value, page: page.value + 1, limit: LIMIT });
+        if (current === generation) {
+            results.value.push(...result.items);
+            total.value = result.total;
+            page.value = result.page;
+        }
+    } catch (e) {
+        if (current === generation) {
+            error.value = e instanceof Error ? e.message : String(e);
+        }
+    } finally {
+        loadingMore.value = false;
+    }
+}
+
+// The list scrolls inside the panel: keep the result that the arrows select in view.
+watch(active, async (index) => {
+    await nextTick();
+    document.getElementById(`${listId}-${index}`)?.scrollIntoView?.({ block: 'nearest' });
 });
 
 // Choosing an episode opens its page: the search is then done.
@@ -117,6 +151,16 @@ function onKeydown(event: KeyboardEvent): void {
     }
     if (event.key === 'ArrowDown') {
         event.preventDefault();
+        if (active.value === results.value.length - 1 && hasMore.value) {
+            const count = results.value.length;
+            void loadMore().then(() => {
+                if (results.value.length > count) {
+                    active.value = count;
+                }
+            });
+
+            return;
+        }
         active.value = Math.min(active.value + 1, results.value.length - 1);
     } else if (event.key === 'ArrowUp') {
         event.preventDefault();
@@ -188,6 +232,16 @@ function onFocusout(event: FocusEvent): void {
                     </RouterLink>
                 </li>
             </ul>
+            <button
+                v-if="hasMore"
+                type="button"
+                tabindex="-1"
+                class="search-panel__more"
+                :disabled="loadingMore"
+                @click="loadMore"
+            >
+                {{ loadingMore ? t('search.loadingMore') : t('search.more', moreCount) }}
+            </button>
             <p class="search-panel__footer">
                 {{ countLabel }} · {{ t('search.keys') }}
             </p>

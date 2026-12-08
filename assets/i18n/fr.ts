@@ -23,6 +23,8 @@ export default {
         books: 'aucun livre | {n} livre | {n} livres',
         count: '{n} épisode | {n} épisode | {n} épisodes',
         countPartial: '{shown} épisodes sur {total}',
+        more: '+ {n} épisode | + {n} épisode | + {n} épisodes',
+        loadingMore: 'chargement…',
         keys: '↑↓ naviguer · échap fermer',
     },
     list: {
