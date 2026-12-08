@@ -104,6 +104,52 @@ describe('EpisodeSearch', () => {
     });
 });
 
+describe('EpisodeSearch when a request fails or the search changes', () => {
+    it('removes the error of a failed load when the next load succeeds', async () => {
+        const wrapper = await mountSearch();
+        vi.mocked(searchEpisodes).mockRejectedValueOnce(new Error('POST /api/episodes/search returned 429'));
+
+        await wrapper.get('.search-panel__more').trigger('click');
+        await flushPromises();
+        expect(wrapper.find('[role="alert"]').exists()).toBe(true);
+
+        await wrapper.get('.search-panel__more').trigger('click');
+        await flushPromises();
+        expect(wrapper.findAll('[role="option"]')).toHaveLength(100);
+        expect(wrapper.find('[role="alert"]').exists()).toBe(false);
+    });
+
+    it('selects the first result of a new search when the next page of the old search arrives late', async () => {
+        const wrapper = await mountSearch();
+        const input = wrapper.get('input');
+        let resolveOldPage!: (value: Page<EpisodeDetails>) => void;
+        vi.mocked(searchEpisodes).mockReturnValueOnce(new Promise((resolve) => { resolveOldPage = resolve; }));
+
+        for (let i = 0; i < LIMIT; i++) {
+            await input.trigger('keydown', { key: 'ArrowDown' });
+        }
+        await input.setValue('IA générative');
+        await vi.advanceTimersByTimeAsync(300);
+        await flushPromises();
+        resolveOldPage(apiPage({ page: 2 }));
+        await flushPromises();
+
+        expect(wrapper.get('[aria-selected="true"]').text()).toContain('Épisode 1 ');
+    });
+
+    it('does not open a result of the previous search while the new search waits', async () => {
+        const wrapper = await mountSearch();
+        const router = wrapper.vm.$router;
+        const input = wrapper.get('input');
+
+        await input.setValue('IA générative');
+        await input.trigger('keydown', { key: 'Enter' });
+        await flushPromises();
+
+        expect(router.currentRoute.value.name).toBe('timeline');
+    });
+});
+
 describe('EpisodeSearch with fewer results than a page', () => {
     it('shows all the results without button', async () => {
         vi.mocked(searchEpisodes).mockResolvedValue({ page: 1, limit: LIMIT, total: 19, items: Array.from({ length: 19 }, (_, i) => episode(i + 1)) });
