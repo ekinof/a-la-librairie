@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../schema.json
+rate_limiter:
+    limiters:
+        api:
+            policy: sliding_window
+            limit: 60
+            interval: '1 minute'
+
+when@test:
+    # The state lives as long as the kernel, so that the requests of a test don't count in another test.
+    # The array cache can't do it: the test client resets it between two requests.
+    services:
+        rate_limiter.storage.test:
+            class: Symfony\Component\RateLimiter\Storage\InMemoryStorage
+
+    rate_limiter:
+        limiters:
+            api:
+                storage_service: rate_limiter.storage.test

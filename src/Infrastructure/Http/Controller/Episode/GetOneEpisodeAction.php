@@ -7,11 +7,13 @@ namespace App\Infrastructure\Http\Controller\Episode;
 use App\Application\DTO\EpisodeDetailsDTO;
 use App\Application\Handler\GetOneEpisodeHandler;
 use App\Application\Query\GetOneEpisodeQuery;
+use App\Infrastructure\Http\Attribute\ApiRateLimit;
 use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
 #[Route('/api/episodes/{slug}', name: 'api_episode_get_one', methods: ['GET'])]
+#[ApiRateLimit]
 final readonly class GetOneEpisodeAction
 {
     public function __construct(
