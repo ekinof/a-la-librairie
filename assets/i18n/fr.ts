@@ -6,6 +6,7 @@ export default {
         name: 'À LA {accent}',
         accent: 'LIBRAIRIE',
         tagline: "Les livres et citations d'À La French, épisode par épisode.",
+        credits: "Projet fait par {author}. Ce n'est pas un projet officiel : À La French n'en est pas responsable.",
     },
     nav: {
         label: 'Navigation principale',
