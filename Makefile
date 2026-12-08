@@ -9,11 +9,12 @@ PHPCS       = $(PHP_CONT) vendor/bin/phpcs
 PHPCBF      = $(PHP_CONT) vendor/bin/phpcbf
 PHPMD       = $(PHP_CONT) vendor/bin/phpmd
 RECTOR      = $(PHP_CONT) vendor/bin/rector
+ARKITECT    = $(PHP_CONT) vendor/bin/phparkitect
 
 .DEFAULT_GOAL = help
 .PHONY        : help up down composer sf \
                 style.phpstan style.phpcs style.phpcs-fix style.phpmd \
-                style.rector style.rector-fix style.check style.fix
+                style.rector style.rector-fix style.arkitect style.check style.fix
 
 help: ## Show this help
 	@grep -E '(^[a-zA-Z0-9\./_-]+:.*?##.*$$)|(^##)' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}{printf "\033[32m%-20s\033[0m %s\n", $$1, $$2}' | sed -e 's/\[32m##/[33m/'
@@ -53,6 +54,9 @@ style.rector: ## Preview the Rector changes (dry run)
 style.rector-fix: ## Apply the Rector changes
 	@$(RECTOR) process
 
-style.check: style.phpstan style.phpcs style.phpmd style.rector ## Run all the checks
+style.arkitect: ## Check the architecture rules with PHPArkitect
+	@$(ARKITECT) check
+
+style.check: style.phpstan style.phpcs style.phpmd style.rector style.arkitect ## Run all the checks
 
 style.fix: style.phpcs-fix style.rector-fix ## Fix the code style and apply Rector
