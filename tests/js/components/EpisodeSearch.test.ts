@@ -9,7 +9,8 @@ import type { Page } from '@/types/page';
 
 vi.mock('@/api/episodes', () => ({ searchEpisodes: vi.fn() }));
 
-const TOTAL = 19;
+const LIMIT = 50;
+const TOTAL = 120;
 
 function episode(index: number): EpisodeDetails {
     return {
@@ -26,7 +27,7 @@ function episode(index: number): EpisodeDetails {
     } as EpisodeDetails;
 }
 
-// The API of the test has 19 episodes about "IA", and returns them by pages.
+// The API of the test has 120 episodes about "IA", and returns them by pages.
 function apiPage({ page = 1, limit = 50 }: { page?: number; limit?: number }): Page<EpisodeDetails> {
     const start = (page - 1) * limit;
     const items = Array.from({ length: Math.max(0, Math.min(limit, TOTAL - start)) }, (_, i) => episode(start + i + 1));
@@ -65,12 +66,12 @@ afterEach(() => {
 });
 
 describe('EpisodeSearch', () => {
-    it('shows the first results and a button that loads the next ones', async () => {
+    it('shows the first 50 results and a button that loads the next ones', async () => {
         const wrapper = await mountSearch();
 
-        expect(wrapper.findAll('[role="option"]')).toHaveLength(8);
-        expect(wrapper.text()).toContain('8 épisodes sur 19');
-        expect(wrapper.find('.search-panel__more').exists()).toBe(true);
+        expect(wrapper.findAll('[role="option"]')).toHaveLength(LIMIT);
+        expect(wrapper.text()).toContain('50 épisodes sur 120');
+        expect(wrapper.get('.search-panel__more').text()).toBe('+ 50 épisodes');
     });
 
     it('loads all the results, page after page, then hides the button', async () => {
@@ -78,13 +79,14 @@ describe('EpisodeSearch', () => {
 
         await wrapper.get('.search-panel__more').trigger('click');
         await flushPromises();
-        expect(wrapper.findAll('[role="option"]')).toHaveLength(16);
-        expect(vi.mocked(searchEpisodes)).toHaveBeenLastCalledWith({ title: 'IA', page: 2, limit: 8 });
+        expect(wrapper.findAll('[role="option"]')).toHaveLength(100);
+        expect(vi.mocked(searchEpisodes)).toHaveBeenLastCalledWith({ title: 'IA', page: 2, limit: LIMIT });
+        expect(wrapper.get('.search-panel__more').text()).toBe('+ 20 épisodes');
 
         await wrapper.get('.search-panel__more').trigger('click');
         await flushPromises();
         expect(wrapper.findAll('[role="option"]')).toHaveLength(TOTAL);
-        expect(wrapper.text()).toContain('19 épisodes');
+        expect(wrapper.text()).toContain('120 épisodes');
         expect(wrapper.find('.search-panel__more').exists()).toBe(false);
     });
 
@@ -92,12 +94,23 @@ describe('EpisodeSearch', () => {
         const wrapper = await mountSearch();
         const input = wrapper.get('input');
 
-        for (let i = 0; i < 8; i++) {
+        for (let i = 0; i < LIMIT; i++) {
             await input.trigger('keydown', { key: 'ArrowDown' });
         }
         await flushPromises();
 
-        expect(wrapper.findAll('[role="option"]')).toHaveLength(16);
-        expect(wrapper.get('[aria-selected="true"]').text()).toContain('Épisode 9');
+        expect(wrapper.findAll('[role="option"]')).toHaveLength(100);
+        expect(wrapper.get('[aria-selected="true"]').text()).toContain('Épisode 51');
+    });
+});
+
+describe('EpisodeSearch with fewer results than a page', () => {
+    it('shows all the results without button', async () => {
+        vi.mocked(searchEpisodes).mockResolvedValue({ page: 1, limit: LIMIT, total: 19, items: Array.from({ length: 19 }, (_, i) => episode(i + 1)) });
+        const wrapper = await mountSearch();
+
+        expect(wrapper.findAll('[role="option"]')).toHaveLength(19);
+        expect(wrapper.text()).toContain('19 épisodes');
+        expect(wrapper.find('.search-panel__more').exists()).toBe(false);
     });
 });

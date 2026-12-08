@@ -9,7 +9,8 @@ import { formatDate } from '@/utils/format';
 // Two characters, so that "IA" finds the episodes about AI. The API rejects a shorter title:
 // see App\Application\DTO\SearchEpisodesPayloadDTO.
 const MIN_LENGTH = 2;
-const LIMIT = 8;
+// The maximum of the API: see App\Application\Query\PaginatedQuery::MAX_LIMIT.
+const LIMIT = 50;
 const DEBOUNCE_MS = 250;
 
 const { t } = useI18n();
