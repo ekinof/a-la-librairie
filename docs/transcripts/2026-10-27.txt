@@ -1,0 +1,2338 @@
+Comment l'IA est en train d'anéantir le marché de la RAM
+https://www.youtube.com/watch?v=9XuHRYwD34w
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] fait monter la balance commerciale de la
+[00:00:03] tech française. Aujourd'hui, on va
+[00:00:05] parler d'un sujet extrêmement important
+[00:00:06] en ce moment. C'est le sujet de la RAM,
+[00:00:08] de la mémoire vive. La RAM apocalypse.
+[00:00:10] Il y en a plus. Ça fait monter le prix
+[00:00:12] des consoles, des ordinateurs, des
+[00:00:13] puillis à des accélérateurs et on va
+[00:00:15] voir ben qu'est-ce que c'est, quels sont
+[00:00:17] les enjeux, quelles sont les industries
+[00:00:18] qui sont touchées. Et on va faire ça
+[00:00:19] avec JBS, deux experts de la RAM. Vous
+[00:00:21] les entendez à chaque épisode en parler.
+[00:00:23] Et ben là, on va essayer d'être
+[00:00:24] pédagogique sur le sujet. C'est parti.
+[00:00:28] [musique]
+[00:00:41] [musique]
+[00:00:42] On est dans la French et là on va parler
+[00:00:44] du sujet de la RAM et la RAM Apocalypse
+[00:00:46] avec un invité incroyable, un invité de
+[00:00:48] marque, un invité que tout le monde
+[00:00:49] s'arrache mais il est là avec nous
+[00:00:51] aujourd'hui dans la French et vous
+[00:00:52] connaissez le jeu, on va le faire
+[00:00:53] deviner en 4 points, 3 points, 2 points,
+[00:00:54] un point. Vous êtes prêts ?
+[00:00:56] Non.
+[00:00:57] Ah, celui-là [rires] il va être pas
+[00:00:58] facile hein.
+[00:00:58] Il va être pas facile. Il vaant qu'on a
+[00:01:00] eu beaucoup de mal à l'obtenir.
+[00:01:01] On a eu du mal à l'obtenir. Il est très
+[00:01:02] demandé mais là on l'a eu. On l'a eu eu
+[00:01:05] eux.
+[00:01:06] Oui, tout à fait.
+[00:01:06] Voilà. Allez, c'est parti. Je suis né en
+[00:01:09] 1966 à New York aux États-Unis où j'ai
+[00:01:11] fait une première partie de ma carrière
+[00:01:13] avant de connaître une période faste au
+[00:01:14] Japon. Après m'être installé quelques
+[00:01:16] années en Allemagne sans vrai succès, je
+[00:01:18] me suis installé durablement en Corée du
+[00:01:20] Sud où j'ai travaillé pour les plus
+[00:01:21] grands noms de mon secteur. Aujourd'hui,
+[00:01:23] je suis très sollicité par la Chine qui
+[00:01:25] cherche à son tour à m'attirer et faire
+[00:01:27] de moi l'un de ses nouveaux fleurons.
+[00:01:30] Ah, difficile. Il y a pas trop d'indice.
+[00:01:33] Pas pointu. Là, c'est quand même
+[00:01:36] fait mais là celui-là il est quand même
+[00:01:39] pas simple.
+[00:01:40] Bon, on y va. Allez, c'est parti.
+[00:01:41] Allez, pour trois points.
+[00:01:46] J'ai accompagné plusieurs grandes
+[00:01:47] révolutions technologiques. J'ai d'abord
+[00:01:49] travailler pour l'informatique
+[00:01:50] professionnelle puis pour les
+[00:01:52] ordinateurs personnels. Le jeu vidéo est
+[00:01:55] ensuite devenu l'un de mes principaux
+[00:01:57] secteurs d'activité.
+[00:01:59] À chaque génération de console et de
+[00:02:00] machines, on m'a confié davantage de
+[00:02:02] responsabilités, gérer les
+[00:02:03] environnements plus vastes, davantage
+[00:02:05] d'information et des expériences
+[00:02:07] toujours plus complexes.
+[00:02:10] Aujourd'hui encore, les joueurs
+[00:02:12] surveillent de très près ma
+[00:02:14] disponibilité.
+[00:02:18] Voilà,
+[00:02:19] si je me concentre avec deux trois
+[00:02:21] trucs, je pense que je l'avais. Mais
+[00:02:22] c'est pas facile. Ah,
+[00:02:22] c'est dur là. C'est dur. Elle est
+[00:02:23] difficile à faut la connaître. Depuis
+[00:02:25] quelques années, ma carrière connaît un
+[00:02:26] nouveau tournant avec l'intelligence
+[00:02:28] artificielle. Mes nouveaux employeurs
+[00:02:29] comme Nvidia sont extrêmement exigeants.
+[00:02:31] Ils veulent que je traite de plus en
+[00:02:33] plus d'informations, que je sois plus
+[00:02:34] disponible immédiatement et que je
+[00:02:35] travaille au plus près des cerveaux des
+[00:02:36] plus puissants du monde. J'ai dû même me
+[00:02:38] spécialiser dans certains postes très
+[00:02:40] recherchés. On me fait travailler en
+[00:02:41] équipe superposée sur plusieurs niveaux
+[00:02:43] afin d'être encore plus rapide.
+[00:02:46] Aïe aïe aïe aïe aïe aïe. Là là, tu l'as
+[00:02:48] ? Ouais, c'est bon.
+[00:02:49] Ouais, tu l'as. Ben, elle est elle est
+[00:02:51] connue. Ben, enfin, elle est là depuis
+[00:02:52] longtemps. Elle est assez connue. Mais
+[00:02:53] allez, c'est parti. Au cours de ma
+[00:02:54] carrière, j'ai travaillé avec Intel,
+[00:02:56] Nec, Toshi, Kimonda, Samsung, Inx ou
+[00:02:59] encore Micron. J'ai rapporté beaucoup
+[00:03:01] d'argent à certains de mes employeurs,
+[00:03:02] parfois énormément. Certains ont bâti
+[00:03:04] leur fortune grâce à moi et j'en ai
+[00:03:05] ruiné d'autres aussi. Mes compétences
+[00:03:07] ont fait x 10 en 10 ans. Vous me
+[00:03:09] connaissez par mes petits noms comme
+[00:03:11] DDR5, HBM, LPDDR6, pim. Je suis je suis
+[00:03:15] je suis Ram,
+[00:03:16] je suis la RAM.
+[00:03:24] [rires]
+[00:03:24] Fais gaffe, ça coûte cher gentil.
+[00:03:25] Attention parce que là tu nous stresses
+[00:03:27] là depuis tout à l'heure, c'est la
+[00:03:28] mienne donc
+[00:03:29] Ouais. C'est quoi ça ? C'est combien ça
+[00:03:30] ?
+[00:03:31] Ça c'est 30. Je crois que c'était 32.
+[00:03:32] C'est des modules de 32 Go
+[00:03:34] non ça va. Ça va pas plus de 1000 €
+[00:03:35] quoi.
+[00:03:35] C'est combien ça coûte ça ?
+[00:03:36] Bien sûr.
+[00:03:36] 32000 balles. Non ça ça coûte 1000
+[00:03:38] balles. Ouais Go.
+[00:03:40] 32 Go 1000 balles.
+[00:03:41] Alors c'est de l'ECC pour ça que ça
+[00:03:42] coûte cher. Enfin c'est le CCC 6400.
+[00:03:44] Donc là
+[00:03:45] et et tu sais qu'en fait simplement
+[00:03:46] c'est ça ne se trouve pas. Oui, c'est
+[00:03:49] ça.
+[00:03:49] J'ai dû les acheter d'occas parce que il
+[00:03:51] y en a j'ai un peu encore fait du marché
+[00:03:52] noir quoi. Ah ouais, c'était c
+[00:03:54] Donc là, j'ai une Peugeot 207 coupé
+[00:03:56] cabriolet
+[00:03:58] 2003
+[00:03:59] toute option.
+[00:04:00] Euh bah là, tu trades ça contre une
+[00:04:02] classe A aujourd'hui hein, tu vois.
+[00:04:04] Ouais. c'est faut faire gaffe he
+[00:04:05] parce qu'en plus la tienne, je vais
+[00:04:06] faire gaffe déjà que je te dois 20
+[00:04:08] balles. Euh [rires]
+[00:04:10] non, ben écoutez voilà donc aujourd'hui
+[00:04:12] on fait un épisode sur la RAM. Vous avez
+[00:04:14] entendu le terme de RAM apocalypse donc
+[00:04:16] l'idée c'est que bah il y en a plus. En
+[00:04:17] tout cas, elle est pas disponible. Elle
+[00:04:18] est quoi ?
+[00:04:20] C'est la mer.
+[00:04:21] Ouais. La RAM, toi quand tu c quand tu
+[00:04:23] étais City Skyway, c'était déjà une
+[00:04:24] galère ? Non,
+[00:04:25] non, c'était si. Ouais, non, ça allait
+[00:04:27] mais surtout en fait pendant très
+[00:04:30] longtemps, en fait ta RAM, elle a elle a
+[00:04:31] plateau quoi, tu sais. Tu tu augmentais
+[00:04:33] augmentais augmentais et puis tu es
+[00:04:34] arrêté vers pour les PC 8 16 Go et en
+[00:04:37] fait ça c'est assz
+[00:04:38] pour les gamers. pour les gamers.
+[00:04:40] Ouais, même pour les gens. Enfin, tu
+[00:04:41] vois, tu as eu 16 Go et puis en fait, tu
+[00:04:42] es resté pendant quasiment 8 ans avec 16
+[00:04:44] Go de RAM pour tout le monde et ça
+[00:04:46] allait que tu regardes les laptop. Euh
+[00:04:47] et sur les serveurs, même chose en fait.
+[00:04:50] euh tu es arrivé, bon très vite, tu
+[00:04:51] avais un un serveur avec 250 Go de RAM
+[00:04:53] pour 64 corps et en fait bah tu es
+[00:04:55] stabilisé ça à 4 Go par corps quoi. Et
+[00:04:58] là euh bah en fait euh c'est plus cas
+[00:05:01] parce que évidemment on a déjà parlé sur
+[00:05:03] les plateaux ici c'est que c'est la
+[00:05:04] première fois depuis les années 80 que
+[00:05:07] on n'est pas limité par la puissance, on
+[00:05:09] n'est pas CPU bound, on n'est pas IO
+[00:05:12] bound, c'est réseau où on attend les
+[00:05:14] entrées santé, on est li c'est memory
+[00:05:17] bound et on est limité par la mémoire.
+[00:05:19] Et donc bah tout le monde en veut.
+[00:05:21] Bah justement Steve, cet épisode c'était
+[00:05:22] aussi pour débunker euh tu vois souvent
+[00:05:25] dans les épisodes, tu parles de euh
+[00:05:27] GDDR5, tu parles d'HBM, tu parles de
+[00:05:30] tous ces termes là avec plein d'êtres
+[00:05:31] plein de Absolument. Absolument.
+[00:05:33] Voilà. Au scrable en tant qu'expert,
+[00:05:34] bien sûr.
+[00:05:35] Au scrab, ça ramène des points. Mais euh
+[00:05:36] non, c'est nul. Il y a pas de W, il y a
+[00:05:38] pas de X, hein.
+[00:05:39] Euh
+[00:05:39] si, j'ai LPDDR5X.
+[00:05:41] Voilà, tu vois, tu vois par le
+[00:05:43] professionnel,
+[00:05:44] CXMT euh ça euh non mais donc là l'idée
+[00:05:48] c'était un peu de de faire un peu de
+[00:05:49] pédagogie sur le sujet et de d'expliquer
+[00:05:52] la RAM, qu'est-ce que c'est, pourquoi
+[00:05:53] comment ça marche, pourquoi ça coûte si
+[00:05:55] cher et pourquoi LIA elle en a consomme
+[00:05:57] autant quoi. C'est c c'est un peu ça
+[00:05:58] l'objectif
+[00:05:59] parce que là les dernières cartes euh
+[00:06:01] quoi Verra Robin là euh c'est quoi ?
+[00:06:03] C'est 280. Voilà, il y a des bas.
+[00:06:08] Alors, 288 Go mais il y a des bas comme
+[00:06:10] quoi ça redescendrait à 192.
+[00:06:13] Alors, faut savoir un truc, les chip
+[00:06:15] Nvidia entre le moment où c'est annoncé
+[00:06:17] et le moment où ça sort
+[00:06:18] moment où ça sort, voilà, il se passe un
+[00:06:20] an
+[00:06:20] et il y a des ajustements. Par exemple,
+[00:06:22] c'est pas pour rien que pourquoi il y a
+[00:06:24] eu le B200 et pas le B1. Il y a eu un B,
+[00:06:27] il y a eu toutes ces chosesl et pourquoi
+[00:06:29] les GB2, les B200 LCRAM mais pas les
+[00:06:31] GB300 donc ou les B300. Donc il y a
+[00:06:34] apparemment ce serait entre c'est de la
+[00:06:36] HBM4 mais ce serait entre 288 Go euh ou
+[00:06:42] 192 peut-être on essaie d'aller plus AMD
+[00:06:45] parle de de 400 Go. Euh ah
+[00:06:48] ça fait une grosse différence quoi.
+[00:06:49] C'est un peu comme le livreur qui dit je
+[00:06:50] vous livre entre 9h et 17h quo
+[00:06:53] sais ce que je lu réponds tu sais ce que
+[00:06:53] je lui réponds ? J'habite entre le
+[00:06:55] deuxème et le 12e. Voilà [rires]
+[00:06:57] quand ça démertoi un peu
+[00:06:58] et lui il dit ou mais c'est je m'en fous
+[00:07:00] d'accord et puis il te dit pour jamais
+[00:07:02] si si
+[00:07:03] mais tu lui as tu lui as bien montré il
+[00:07:04] le jette dans le dans le porche d'entré
+[00:07:07] il jette dans le porche d'entrée puis
+[00:07:09] c'est à toi de le trouver
+[00:07:09] non et et du coup le donc il y a débat
+[00:07:12] mais c'est à peu près ces ordres de
+[00:07:13] grandeur en tout cas on tend à se
+[00:07:16] démocratis les GB 300 en tout cas par
+[00:07:17] exemple c'est du 288 Go. Et donc 288 Go
+[00:07:20] de RAM, c'est rien qu'en RAM, elle est
+[00:07:21] déjà 5000.
+[00:07:23] Ça c'est la RAM du euh du chip euh
+[00:07:25] accélérateur.
+[00:07:26] On va expliquer tout ça. On va expliquer
+[00:07:27] tout ça, les différences.
+[00:07:28] Mais c'est-à-dire qu'une puce là, en
+[00:07:29] tout cas, c'est là où on stock les
+[00:07:30] poids.
+[00:07:31] Voilà, c'est on stock les poids. Et euh
+[00:07:33] Oui, le KV. K. Mais
+[00:07:35] alors justement, on pourra pouvoir en
+[00:07:36] parler aussi de ça.
+[00:07:37] Ouais. Là, vous avez sorti plein de
+[00:07:38] termes, on va essayer de les débloquer
+[00:07:39] un par un. Alors, qui veut se lancer ?
+[00:07:41] C'est quoi la RAM ?
+[00:07:42] C'est très simple. C'est évidemment les
+[00:07:44] gens d'IBM, évidemment dans les années
+[00:07:47] 60 et évidemment dans l'état de New
+[00:07:48] York. tu sais, tu as déjà tu as toute la
+[00:07:50] base de l'informatique. C'est quasiment
+[00:07:51] à chaque fois ça ce bingo. Et en fait,
+[00:07:53] c'est juste un transistor dans tel que
+[00:07:55] dans lequel à côté tu as un
+[00:07:56] condensateur. Et donc comme tout
+[00:07:58] condensateur hein, retourner à vos cours
+[00:08:01] de d'électronique, c'est exponentielle
+[00:08:04] décroissante. En fait,
+[00:08:05] comme chacun sait, comme chacun sait,
+[00:08:07] on a l'équation différentielle classique
+[00:08:09] du concert condensateur des collèges
+[00:08:12] quoi [rires]
+[00:08:13] euh le classique et en fait donc ça veut
+[00:08:15] dire que tu as une perte de données et
+[00:08:17] donc en fait au bout d'un certain temps
+[00:08:19] en fonction de la puissance du
+[00:08:20] condensateur, le condensateur c'est
+[00:08:22] c'est le truc qui fait que quand vous
+[00:08:23] avez débranché vos appareils
+[00:08:24] électriques, vous voyez encore la LED
+[00:08:25] s'allumer, vous attendez 10 secondes,
+[00:08:26] bah c'est exactement comme ça que ça
+[00:08:27] marche. Sauf qu'en fait ce qu'il faut
+[00:08:29] faire c'est il faut rafraîchir puisque
+[00:08:32] quasiment donc toutes les secondes
+[00:08:33] toutes les 2 secondes en fait on perd la
+[00:08:35] donnée. Donc c'est pour ça que s'appelle
+[00:08:36] de la drame comme dynamique RAM. C'estàd
+[00:08:39] que quand tu enlèves l'électricité les
+[00:08:40] données se perdent. RAM c'est random
+[00:08:42] random access memory
+[00:08:44] memory accès aléatoire. Alors donc en
+[00:08:47] fait c'est pas vraiment aléatoire, c'est
+[00:08:48] un mauvais terme mais par rapport au
+[00:08:50] disque dur rotatif où tu te mettais à un
+[00:08:51] endroit et tu attendais queil tourne
+[00:08:54] pour pouvoir lire là tu peux accéder à
+[00:08:55] n'importe quel endroit parce qu'en fait
+[00:08:58] c'est comme s'il y avait une matrice et
+[00:08:59] en fait tu veux peux lire n'importe quel
+[00:09:01] bit au moment où tu veux. sur le disque
+[00:09:03] dur, il faut attendre que ça fasse le
+[00:09:05] tour complet pour pouvoir à l'époque des
+[00:09:07] disques dur à l'époque des disques oui
+[00:09:08] mais ça revient les les disques dur
+[00:09:09] parce que les SSD ça coûte cher
+[00:09:10] aujourd'hui. Et donc voilà, donc c'est
+[00:09:13] une mémoire, c'est la mémoire vive en
+[00:09:15] fait en français. D'ailleurs, ça se dit
+[00:09:16] mémoire vive. C'est la mémoire qui fait
+[00:09:18] tourner tout ce qui se passe dans le
+[00:09:20] microprocesseur
+[00:09:21] jusqu'aux prochaines jusqu'à ce que vous
+[00:09:24] l'éteignez. au contraire des disques
+[00:09:26] durs ou des SSD, des mémoires qu'on a
+[00:09:27] dit mortes avec les Français qui
+[00:09:30] appellent ça les mémoires mortes ou les
+[00:09:32] Rome ou les disques durs et cetera comme
+[00:09:35] ridon
+[00:09:35] ridly memory et donc la dynamique RAM
+[00:09:39] c'est donc une mais vraiment la mémoire
+[00:09:41] vive
+[00:09:41] la donc la mémoire morte comme le fameux
+[00:09:43] tuperwir de la mémoire morte
+[00:09:44] c'est le célèbre tuperware de la mer
+[00:09:46] morte écoutez ah il fonctionne vach tu
+[00:09:50] as pas osé c'est pas
+[00:09:51] incassable
+[00:09:52] aïe [rires] aïe aïe incassable
+[00:09:54] Non, parce que ce qu'on peut-être ce que
+[00:09:56] ce qu'on ignore, c'est que
+[00:09:57] l'informatique ce n'est que des
+[00:09:59] hiérarchies de mémoire. Euh la mémoire
+[00:10:02] vive, euh la derram est une hiérarchie
+[00:10:06] très utilisée, on en parle beaucoup mais
+[00:10:07] il y a d'autres hiérarchies après et
+[00:10:09] avant. enfin surtout avant euh la S RAM,
+[00:10:13] euh les registres, les caches euh il y a
+[00:10:15] tout un a tout une hiérarchie de mémoire
+[00:10:17] et suivant ce qu'on fait et ben on
+[00:10:19] accède à
+[00:10:20] Exactement notamment dans le
+[00:10:21] microprocesseur, il faut être très
+[00:10:23] important, ce n'est pas de laame qu'il y
+[00:10:25] a dans le microprocesseur he ce que vous
+[00:10:26] appelez souvent des caches de niveau L1,
+[00:10:29] L2, L3 pour ceux qui sont un peu tech,
+[00:10:32] ça c'est de la S RAM qui coûte statique
+[00:10:35] comme voilà et qui coûte beaucoup plus
+[00:10:37] cher à fabriquer euh que de la DRAM et
+[00:10:40] évidemment vos disques SSD c'est pas de
+[00:10:43] la DRAM puisque c'est pas dynamique
+[00:10:45] c'est de fait ce qu'on appelle de la
+[00:10:46] Nande qui est justement là pour
+[00:10:49] conserver les données même quand il y a
+[00:10:51] plus d'électricité. Alors, Nand, on peut
+[00:10:52] y aller. Nand comme négative end,
+[00:10:55] c'est-à-dire c'est les portes logiques
+[00:10:57] parce qu'avec les N, on peut faire tout
+[00:10:59] un tas de chose. On peut faire tout le
+[00:11:00] je crois, tout le circuit logique en
+[00:11:02] combinant des Nandes. Moi, moi justement
+[00:11:04] la meilleure métaphore que j'avais
+[00:11:05] entendu sur je me rappelle mes cours
+[00:11:07] d'informatique de l'époque, mais
+[00:11:08] métaphore pour l'expliquer, c'était
+[00:11:10] entre le processeur, la mémoire vive et
+[00:11:11] la mémoire morte, si tu veux l'appeler
+[00:11:13] comme ça, mais c'était en gros le
+[00:11:14] processeur, c'est dans un bureau, c'est
+[00:11:16] la personne qui travaille. La mémoire
+[00:11:18] vive, c'est le bordel qui a sur le
+[00:11:19] bureau et la mémoire morte ou
+[00:11:23] presque plus compliqué que ça.
+[00:11:24] C'estàdire que c'est une métaphore.
+[00:11:26] Ouais, mais tu pourrais voir la mémoire
+[00:11:27] vive si tu veux. La mémoire vive, c'est
+[00:11:29] la pièce,
+[00:11:31] les caches, c'est le bureau euh tu vois
+[00:11:34] et peut-être que les registres c'est
+[00:11:37] dans la tête. Et donc je dis ça parce
+[00:11:39] que dans le cadre par exemple des GPU,
+[00:11:41] des accélérateurs pour l'IA, c'est des
+[00:11:43] sujets qui dans le cas des processeurs
+[00:11:44] pour plein tas de raisons, ça avait été
+[00:11:47] abstrait.
+[00:11:48] Euh c'est-à-dire que par exemple dans le
+[00:11:50] cas d'un processeur, si on dit que le
+[00:11:51] cach bureau de la personne et ben quand
+[00:11:54] la personne elle va elle va lire un
+[00:11:56] dossier, elle va prendre un dossier dans
+[00:11:57] l'armoire, dans le cas d'un processeur,
+[00:12:00] le dossier passe forcément par le
+[00:12:01] bureau.
+[00:12:02] Oui.
+[00:12:03] Avant d'être lu,
+[00:12:04] ça c'est très très important. les gens
+[00:12:05] oublient, c'est que un un
+[00:12:06] microprocesseur ne peut pas lire les
+[00:12:08] données sur un disque dur, voire même
+[00:12:10] pas dans la rame. Un microprocesseur, il
+[00:12:12] peut lire quasiment que des registres
+[00:12:14] qui sont
+[00:12:16] une dizaine de de mémoires très proches,
+[00:12:19] mais c'est vraiment une dizaine quoi. Tu
+[00:12:20] peux mettre quelques optés qui sont en
+[00:12:22] lien avec les caches, donc la S RAM, qui
+[00:12:24] peuvent être lu L1 très rapide, L2 un
+[00:12:26] peu moins rapide et de plus en plus
+[00:12:27] gros. Pour donner une idée aujourd'hui
+[00:12:29] un L3 d'un processeur c'est vite 27 30 M
+[00:12:32] quoi. Et ensuite tu vas en RAM. Mais tes
+[00:12:35] registres ils vont ils sont à la vitesse
+[00:12:37] du cycle du processeur. La le cache il
+[00:12:40] est quelques cycles.
+[00:12:42] Quand tu vas en fait plus loin en RAM tu
+[00:12:43] es à des milliers de cycles. Alors pour
+[00:12:45] vous c'est rien parce que tu es à tu es
+[00:12:46] en microseconde. Ouais mais le
+[00:12:48] processeur il est en nanoseconde. Donc
+[00:12:50] c'est quand même beaucoup plus lent. Et
+[00:12:51] quand quand tu vas sur un disque dur
+[00:12:53] c'est très très lent. On parle de
+[00:12:55] millisecondes donc c'est un million de
+[00:12:56] fois plus lent que que micro mais que
+[00:13:00] mais dizaines de micros.
+[00:13:01] Ça dépend si tu as un disque dur ou un
+[00:13:02] SSD. Mais
+[00:13:03] oui, c'est vrai. C'est vrai.
+[00:13:04] Mais mais c'est ça les heures de
+[00:13:05] grandeur. Donc en fait
+[00:13:07] en général on ce qu'on appelle c'est la
+[00:13:09] hiérarchie des mémoires qui à chaque
+[00:13:10] fois descendent dans de grandeur.
+[00:13:12] Évidemment les dernières sont les plus
+[00:13:14] lentes et les moins chères. Sachant que
+[00:13:16] même encore moins cher que le disque dur
+[00:13:18] c'est les bandes.
+[00:13:19] Voilà. Et là bah la latence c'est
+[00:13:21] plusieurs minutes pour aller lire des
+[00:13:23] données. Mais donc plus tu fais de la
+[00:13:25] mémoire proche du microprocesseur parce
+[00:13:27] que tu veux le rapidité, plus ça coûte
+[00:13:29] cher. Et d'ailleurs et ça c'est
+[00:13:31] absolument critique, c'est une des
+[00:13:33] raisons, on on en parlera après, mais
+[00:13:35] qui explique comme ça ces pénuries
+[00:13:38] simplement, c'est le rapport prix,
+[00:13:40] densité, vitesse. C'est-à-dire plus
+[00:13:44] c'est rapide, plus c'est dense, plus ça
+[00:13:46] coûte cher. Et ça c'est absolument
+[00:13:49] fondamental parce que il y a d'ailleurs
+[00:13:50] il y a une une animation comme ça qui
+[00:13:51] est très connue où on voit en gros la
+[00:13:53] vitesse si tu veux c'est une balle qui
+[00:13:55] va en gros de gauche à droite et suivant
+[00:13:58] le type de média en fait on voit la
+[00:14:00] vitesse relative
+[00:14:02] de chacun et ça c'est absolument
+[00:14:03] critique parce que même quand on
+[00:14:06] programme pour ceux d'entre d'entre vous
+[00:14:08] qui qui program c'est-à-dire vous tous
+[00:14:10] c'est-à-dire vous tous il y a plein de
+[00:14:12] choses qui sont cachées par le
+[00:14:13] processeur aujourd'hui les caches en
+[00:14:15] particulier qui dans le domaine de l'IA
+[00:14:17] alors pas les GPU mais dans le domaine
+[00:14:19] tous les nouveaux chips qui arrivent où
+[00:14:21] ces hiérarchies ne sont plus cachées
+[00:14:23] mais carrément exposées de manière
+[00:14:24] explicite euh parce que on va pas par
+[00:14:27] exemple euh gâcher euh euh de la place
+[00:14:30] en cache avec une donnée qu'on sait
+[00:14:32] qu'on va utiliser une seule fois. Donc
+[00:14:33] il y a une forme de couplage qui se crée
+[00:14:35] entre bah finalement l'architecture
+[00:14:40] logicielle en tout cas l'architecture
+[00:14:41] matériel et logiciel
+[00:14:43] et donc une réexplicitation de choses
+[00:14:45] qui dans le dans le cas des CPU par
+[00:14:47] exemple était caché et donc ça ça
+[00:14:49] devient ça redevient mise en cache he
+[00:14:50] enfin c'est le cas les deux d'ailleurs
+[00:14:52] caché comme on te le montre pas et caché
+[00:14:54] comme exactement
+[00:14:56] voilà et donc ça c'est très
+[00:14:57] explicitation de la hiérarchie de la
+[00:14:59] mémoire et du stockage d'ailleurs
+[00:15:01] persistant pas persistant
+[00:15:03] et un truc qui est qui est pas tout
+[00:15:05] nouveau mais qui revient
+[00:15:08] Mac 12 là sur le devant de la scène
+[00:15:10] et il faut bien comprendre la HBM c'est
+[00:15:12] juste une forme de hein. Il y a j'ai
+[00:15:14] plein de gens qui disent "Oui mais c'est
+[00:15:16] pas pareil." En fait la HBM c'est
+[00:15:18] HBM comme
+[00:15:19] High Bandwids memory et en fait c'est de
+[00:15:22] laame qu'on a empilé
+[00:15:24] en fait quasiment en structure 3D pour
+[00:15:27] avoir plus de de plus de débit plus de
+[00:15:30] scrop et en fait il y a c'est percé par
+[00:15:33] des TSV donc ça veut dire quoi on a dit
+[00:15:35] SR silicone via donc des des des routes
+[00:15:39] en fait à travers le silicone et donc en
+[00:15:41] fait c'est la la HBM c'est un packaging
+[00:15:44] euh parce qu'il C'est une vue 3D, c'est
+[00:15:47] important géométrie 3D de la de la deram
+[00:15:49] parce que ce qu'il faut savoir c'est que
+[00:15:50] la DRAM c'est pas le même matériau que
+[00:15:53] le CPU par exemple. Donc bah pas
+[00:15:56] vraiment. Et donc du coup tu as des tu
+[00:15:58] as des contre Kempf là.
+[00:16:00] Ah vas-y. Alors on est possible.
+[00:16:02] C'est toujours du silicium, c'est
+[00:16:03] toujours des wafers. C'est juste qu'en
+[00:16:05] fait la façon dont c'est dopé est pas
+[00:16:07] exactement la même. Donc c'est c'est un
+[00:16:09] peu vrai mais si tu le dis les gens vont
+[00:16:11] croire que c'est pas du silicium. C'est
+[00:16:12] des wafers de silicium. Oui, mais
+[00:16:13] j'avais alors là du coup faudrait
+[00:16:15] que je ressorte mais on va le faire
+[00:16:16] maintenant mais
+[00:16:18] je m'étais tapé un truc où justement il
+[00:16:20] y avait des sujets où tu pouvais pas
+[00:16:21] juste tu pouvais pas graver de la rame
+[00:16:23] sur
+[00:16:23] Exactement parce qu'en fait le parce
+[00:16:24] qu'en fait c'est après que tu as
+[00:16:26] fabriqué ton wfer dont tu doppes ton
+[00:16:28] cristal qui a plein technique
+[00:16:30] compatibilité
+[00:16:31] voilà il y a plein de techniques mais
+[00:16:32] surtout en fait la façon de graver est
+[00:16:34] évidemment différente et là c'est là où
+[00:16:35] tu es tu as de raison c'est que tu
+[00:16:36] graves pas de la rame comme tu graves un
+[00:16:38] CPU
+[00:16:39] donc en fait tu as pas les mêmes usines
+[00:16:40] et donc une usine de rame tu peux pas la
+[00:16:41] transformer en CPU Et une CPU, tu peux
+[00:16:43] pas la transformer en RAM puisque
+[00:16:45] effectivement il faut que tu es une
+[00:16:46] partie de condensateur.
+[00:16:48] tu as une partie en fait condensateur et
+[00:16:50] donc c'est pas enfin tu en fait souvent
+[00:16:52] le silicium on le doppe puisque c'est
+[00:16:54] des semi-conducteurs donc tu le doppes
+[00:16:56] et là tu doppes pas de la même façon
+[00:16:57] mais ça reste pour le grand public ça
+[00:16:59] reste des wafers de
+[00:17:00] silicium j'accepte et dop pour
+[00:17:02] comprendre donc tuas des galettes de
+[00:17:04] silicium sur produit
+[00:17:05] tu mets tu mets des impuretés [rires] tu
+[00:17:07] tu on va dire tu mets des impuretés ou
+[00:17:09] d'autres matériaux
+[00:17:10] tu mets des impuretés pour lui donner
+[00:17:11] d'autres propriétés en tout cas pour
+[00:17:13] pouvoir jouer sur les bandes des
+[00:17:15] semi-conducteurs de
+[00:17:16] par ce que vous savez pas c'est que medi
+[00:17:18] euh est un spécialiste ingénieur génie
+[00:17:21] des matériaux génie génie des matériaux
+[00:17:24] option semiconducteur. Euh j'aurais dû
+[00:17:25] rester dedans d'ailleurs. [rires]
+[00:17:28] J'aurais dû rester à l'intérieur mais
+[00:17:29] bon. Et et et voilà. Donc ce qui est
+[00:17:31] important c'est que cette HBM c'est de
+[00:17:33] la DDR, c'est de la dynamique RAM quoi.
+[00:17:36] Mais elle est posée du coup posée de
+[00:17:38] façon interposée d'ailleurs
+[00:17:39] et ça les gens oublient c'est que entre
+[00:17:42] je grave une puce
+[00:17:46] vraiment tu le dessines quoi l'ultra
+[00:17:48] viiolet et je fais une puce en fait il y
+[00:17:51] a une étape qui s'appelle le packaging
+[00:17:53] et le packaging les gens ils savent pas
+[00:17:54] trop ce que c'est mais en fait c'est
+[00:17:55] c'est vous voyz le bout de plastique et
+[00:17:57] puis tous les pics qui est en dessous de
+[00:17:58] votre processeur et ben en fait souvent
+[00:18:00] ce qui s'est passé dans c'est qu'on a on
+[00:18:02] a mis plusieurs processeurs, plusieurs
+[00:18:05] gravures pas forcément avec le même la
+[00:18:08] même finesse de gravure ni le même
+[00:18:09] matériau qui sont mis ensemble de façon
+[00:18:11] très très proche. Et l'exemple numéro 1,
+[00:18:12] c'est ton téléphone. Ton téléphone en
+[00:18:14] fait, il y a une partie qu'on va appeler
+[00:18:15] un modem donc qui fait euh de la 5G, de
+[00:18:17] la 4G, donc ce qu'on va appeler du RF.
+[00:18:20] C'est souvent
+[00:18:20] même prix.
+[00:18:21] Ouais. [rires] C'est souvent euh une
+[00:18:24] autre techno souvent plus grosse pour
+[00:18:26] faire donc des radiofréquences. tu as
+[00:18:27] souvent justement de la rame qui est
+[00:18:29] donc pas qui a été gravée par une autre
+[00:18:30] usine et tout ça c'est mis et collé les
+[00:18:33] uns à côté des autres le plus proche
+[00:18:35] possible hein pour avoir le moins de
+[00:18:36] latence possible et ensuite tu mets les
+[00:18:38] pattes avec les les petits picots pour
+[00:18:40] aller sur la carte mère et ensuite tu
+[00:18:42] mets le plastique. cette zone en fait
+[00:18:44] qui pendant très longtemps Ouais, le
+[00:18:46] packaging c'était juste mettre en
+[00:18:47] plastique, c'est un un sujet important
+[00:18:49] parce que pour la HBM le packaging c'est
+[00:18:51] clé parce que c'est la façon de layer
+[00:18:54] les
+[00:18:54] donc il y a différent il y a une
+[00:18:56] hiérarchie des mémoires. Plus tu es
+[00:18:57] proche du processeur plus ça coûte cher
+[00:18:59] entre guillemets. Il y a des mémoires un
+[00:19:00] peu plus un peu plus longues. Mais si tu
+[00:19:02] aujourd'hui les barrettes de RAM là
+[00:19:03] qu'on voit ici, il y en a des
+[00:19:04] différentes tailles mais elles sont
+[00:19:05] définies selon trois critères. C'est
+[00:19:07] quoi c'est la capacité, la bande
+[00:19:08] passante et la latence. On pourrait
+[00:19:09] résumer un peu comme ça. Souvent quand
+[00:19:11] on dit c'est 128 Go c'est la capacité.
+[00:19:13] Non, il il y a en fait alors oui et non
+[00:19:15] oui mais en fait il y a tout un tas de
+[00:19:17] critères euh
+[00:19:20] marketing marketingement
+[00:19:21] [raclement de gorge] oui. C'està dire
+[00:19:21] que tu as de la plus de mémoire plus
+[00:19:25] lente, plus de mémoire rapide en débit
+[00:19:28] mais avec moins de latence enfin plus ou
+[00:19:30] moins de latence.
+[00:19:32] En vrai, il y a un nombre pour ceux qui
+[00:19:34] ont fait voilà du Jacky PC de
+[00:19:36] l'overclocking, il y a un nombre de de
+[00:19:39] métrique. D'ailleurs, à tel point que
+[00:19:41] maintenant, il y a des standards pour
+[00:19:42] que c'est parce que chaque chip est
+[00:19:44] différent pour que ces rames en fait
+[00:19:47] soient calibré en usine et puissent
+[00:19:49] s'exprimer en fait à la carte mère ou au
+[00:19:53] processeur enfin en tout cas la carte
+[00:19:54] mère qu'on puisse configurer les
+[00:19:55] performances optimales parce que chaque
+[00:19:58] euh
+[00:19:58] Ah ouais, c'est ça. dans les dans dans
+[00:20:00] ton tu pouvais tu pouvais définir le nom
+[00:20:03] de nanon et cetera sur la R complexe
+[00:20:06] mais si on simplifie quand tu dis c'est
+[00:20:08] une 128 Go 4 ter person la la méque
+[00:20:12] c'est tu as ce qu'on appelle la la C
+[00:20:14] donc c'estàdire la CAS CL c'estàd le
+[00:20:15] cass latency casse c'est compare une
+[00:20:19] swap quoi pour faire simple
+[00:20:22] c'est une métrique un peu marketing et
+[00:20:25] les méga transfert c'est-à-dire le
+[00:20:27] nombre de bah de méga transferts par
+[00:20:29] seconde. Ça c'est sur les rames, on va
+[00:20:31] dire un peu standard. Si on parle, enfin
+[00:20:33] standard au sens ordi, quoi.
+[00:20:36] Si on parle LPDDR, donc c'est des rames
+[00:20:38] cette fois-ci LPDDR qui sont
+[00:20:40] contrairement low power,
+[00:20:41] contrairement au DDR donc standard les
+[00:20:44] PDDR la plupart à vrai, il y a un
+[00:20:47] standard soudés parce que tu as un sujet
+[00:20:50] en fait de d'intégrité du signal quand
+[00:20:52] tu fais des traces. Donc faut que toutes
+[00:20:53] les traces aient la même exactement
+[00:20:54] longueur puisque le signal doit se
+[00:20:55] propager. Alors c'est un merdier puis tu
+[00:20:57] as des problèmes de d'interférence. Bon
+[00:20:59] euh là on va parler plus euh de bande
+[00:21:03] passante. Donc on va dire OK euh tant de
+[00:21:06] gigabyte par seconde, tant de terrabyte
+[00:21:08] par seconde. Alors donc là on
+[00:21:10] c'est la donnée qu'elle peut transférer.
+[00:21:11] Ça
+[00:21:11] voilà c'est le la la la bande passante.
+[00:21:14] Donc là on est moins axé sur la latence.
+[00:21:15] On est vraiment sur la bande passante.
+[00:21:18] L'ordre de grandeur de de système en
+[00:21:21] LPDDR. Tu vas avoir de on va prendre des
+[00:21:23] GPU par exemple, tu vas avoir de l'ordre
+[00:21:25] de 200 Go ou 100 Go à peut-être allez
+[00:21:30] sur la tranche haute 600 800 Go. C'est à
+[00:21:34] peu près ces re de grandeur
+[00:21:35] de transfert
+[00:21:36] de [raclement de gorge]
+[00:21:37] gooct par seconde. Ouais.
+[00:21:38] Ah ouais.
+[00:21:39] Sur et puis après tu as la HBM high
+[00:21:41] bandwid. Donc beaucoup de bandes
+[00:21:42] passantes et là on on alors on est
+[00:21:45] plutôt dans le enfin je dis parce que je
+[00:21:48] en vrai tu as ce qu'on appelle après la
+[00:21:50] une gamme de bande de mémoire qui
+[00:21:52] s'appelle la GDDR comme graphics DDR qui
+[00:21:54] en fait contrairement à la LP ou à la
+[00:21:56] DDR standard en fait elle a été faite
+[00:21:58] déjà pour le pour le trou pour donc pour
+[00:22:01] la bande passante.
+[00:22:03] Voilà donc en fait c'est des bus plus
+[00:22:04] larg voilà en fait l'idée c'est que tu
+[00:22:05] mets des bus plus larges il y a plus de
+[00:22:07] de de picot quoi.
+[00:22:10] Et du coup la la latence était moins
+[00:22:11] bonne mais l'idée c'était que tu
+[00:22:12] envoyais en fait des textures
+[00:22:14] et donc tu envois
+[00:22:14] des assettes voilà donc tu voulais plus
+[00:22:16] demande passante vers vers le GPU
+[00:22:20] euh et donc c'est d'où la GDDR du coup
+[00:22:24] et donc là tu as le on va dire le top
+[00:22:26] aujourd'hui des des cartes que tu peux
+[00:22:28] acheter comme ça GDDR c'est la GDDR7 euh
+[00:22:31] donc là c'est les 5090 de chez Nvidia et
+[00:22:33] là tu es tu es de l'ordre de 1,7
+[00:22:35] terraocté par seconde. Donc capacité de
+[00:22:37] transfert de données 1,7 taoT. Donc
+[00:22:40] aujourd'hui, c'est un peu une anomalie
+[00:22:42] hein sur le marché. C'est pour ça qu'il
+[00:22:43] y en a plus d'ailleurs parce que c'est
+[00:22:44] un très bon rapport qualité prix. Euh et
+[00:22:48] puis après tu as la gamme d'au-dessus.
+[00:22:49] Donc là tu as les HBM. Euh alors ça
+[00:22:52] dépend des générations HBM, HBM2, HBM2E,
+[00:22:55] HBM3 machin,
+[00:22:56] mais voilà, si on est sur les 3E, tu es
+[00:22:58] de l'ordre de 4 à 8 oct par seconde. Euh
+[00:23:02] évidemment, plus tu en mets bah plus tu
+[00:23:03] as de capacité euh enfin plus tu as de
+[00:23:06] bandes passantes quoi. Euh c'est à peu
+[00:23:08] près ces ordres de grandeur.
+[00:23:09] Aujourd'hui, les derniers chips là qui
+[00:23:10] sortent en HBM3e, c'est ça monte la
+[00:23:13] tranche haute, c'est 8 oct par seconde.
+[00:23:16] Donc là, on est quand même sur du
+[00:23:17] kitche. résumé à capacité, c'est-à-dire
+[00:23:20] 256 512
+[00:23:24] band passante terra par seconde et la
+[00:23:26] c'est la capacité d'avoir first
+[00:23:29] maintenant dans le 14 pour récupérer une
+[00:23:31] contrairement à ce qu'on pense la HBM
+[00:23:32] n'a pas une latence marginalement
+[00:23:34] meilleure à la à la à la DDR5 normale.
+[00:23:37] Le par contre ça patate il y en a
+[00:23:38] beaucoup plus en même temps. Euh et
+[00:23:41] dernier point sur
+[00:23:42] d'ailleurs ça s'appelle HBM et ça
+[00:23:44] s'appelle pas le LM quoi. L' latency
+[00:23:47] memory hein. Et d'ailleurs pris LMà
+[00:23:49] dans le cas de la alors maintenant pour
+[00:23:51] l'IA ça devient un sujet, il y a quand
+[00:23:53] même un sujet évidemment d'empreinte
+[00:23:55] énergétique puisque la HBM est très
+[00:23:57] énergivore. Qui dit énergivore dit
+[00:24:00] refroidissement euh énergie vor dit
+[00:24:03] consommation électrique déperdition par
+[00:24:06] de chaleur donc dit refroidissement.
+[00:24:07] Voilà. Et donc il y a tout un sujet et
+[00:24:09] maintenant en plus on rajoute parce que
+[00:24:11] ça tout ça ça rentre maintenant dans le
+[00:24:12] dans le mix la disponibilité du coup la
+[00:24:16] disponibilité, la complexité du
+[00:24:18] packaging, tout ça maintenant c'est des
+[00:24:20] sujets qui qui sont de premier ordre.
+[00:24:22] C'est pour ça que la RTX 50 90 quand
+[00:24:24] elle est sorti c'était de la euh mais
+[00:24:26] d'ailleurs pas que pour la HBM mais
+[00:24:27] [raclement de gorge] de manière générale
+[00:24:28] la mémoire c'était 1,7. Les RTX Park
+[00:24:32] c'est 120 Go RTX DGX Park pardon. Donc
+[00:24:36] euh le machin à 4000 balles là c'était
+[00:24:38] 120 Go donc c'était anémique ils peuvent
+[00:24:40] pas trouver des noms des noms mieux que
+[00:24:41] ça ?
+[00:24:41] Ah non c'est horrible franchement c'est
+[00:24:42] une industrie. C'est horrible
+[00:24:44] franchement c'est
+[00:24:45] tu sais quand tu vas tu sais euh à ton
+[00:24:47] supermarché il a tout il a changé les il
+[00:24:50] a réachalandé tout et tu es perdu
+[00:24:52] et tu vois tu dis mais pourquoi ils font
+[00:24:53] ça et c'est fait exprès. C'est pareil.
+[00:24:55] Ah d'accord c'est pareil
+[00:24:56] RTX SCP CCP GDDR. Franchement c'est
+[00:24:59] vraiment relou. Ils le font exprès. Euh
+[00:25:01] en fait non, c'est des nerds qu'ils ont
+[00:25:03] dans leur truc. Mais même tu vois
+[00:25:04] pourquoi pourquoi on te parle de LPDDR ?
+[00:25:07] Pourquoi un truc low power c'est bien ?
+[00:25:08] Enfin tu vois c'est vraiment c'est
+[00:25:10] vraiment difficile de s'y retrouver. Il
+[00:25:12] y a beaucoup il y a beaucoup de fraudes,
+[00:25:15] ça il faut le savoir hein. Il y a
+[00:25:16] beaucoup de fausses rames. Ils te disent
+[00:25:18] "Ouais, je suis du 6400 MT seconde et en
+[00:25:20] fait tu regardes bah c'est du 4800". Les
+[00:25:21] gens se rendent pas compte. Ça c'est un
+[00:25:23] truc très classique en particulier parce
+[00:25:25] que l'industrie de la rame comme les
+[00:25:28] microprocesseurs ont énormément triché.
+[00:25:30] C'està-dire que pendant très longtemps,
+[00:25:31] je sais pas quand à l'époque des Pentium
+[00:25:33] ou des Pentium 2, tuas tu as en fait il
+[00:25:37] faisait qu'un seul processeur et puis
+[00:25:40] bah en fonction de des résultats de test
+[00:25:43] en machine, il disait bah non, ça c'est
+[00:25:44] un 200, ça c'est un 133 et cetera.
+[00:25:46] C'est ce qu'on appelle du beanning.
+[00:25:48] C'est en fait ce que tu fais, c'est que
+[00:25:49] tu fabriques que une seule forme de
+[00:25:52] microprocesseur mais tu le certifie à
+[00:25:56] une certaine fréquence et comme ça ça te
+[00:25:57] fait une gamme en fait. Ça te fait une
+[00:25:58] gamme un peu tu
+[00:25:59] as une distribution en fait. Tu en as
+[00:26:01] qui seront qui seront mieux finis parce
+[00:26:03] que tu as quand même des impuretés quand
+[00:26:04] tu quand tu fais le quand tu projettes
+[00:26:06] quoi le les truc et donc quand il y a
+[00:26:07] plus d'impureté bah il y a moins de
+[00:26:09] choses que tu peux activer où il peut
+[00:26:11] tourner moins vite et donc du coup ça te
+[00:26:12] donne une distribution des moins bon
+[00:26:14] plus bon. très très souvent en fait ce
+[00:26:15] qui se passait quand tu faisais de
+[00:26:16] l'overclocking, en fait, tu prenais un
+[00:26:18] microprocesseur, tu changeais un
+[00:26:21] condensateur et voilà ton ton
+[00:26:23] microprocesseur, il allait deux fois
+[00:26:24] plus vite parce qu'en fait ton
+[00:26:25] microprocesseur, il a toujours été
+[00:26:26] capable de faire mais Intel ou AMD ont
+[00:26:28] décidé de de te le brider parce que ils
+[00:26:30] sont pas complètement sûr ou juste parce
+[00:26:32] qu'ils avaient plus assez de prod. Et
+[00:26:33] ben la RAM, ils ont fait la même chose.
+[00:26:35] C'estàd qu'en fait très souvent ta RAM,
+[00:26:37] tu tu l'as tu l'as regardé en en en
+[00:26:39] bandwit. Est-ce que c'est 4800 de tu
+[00:26:42] sais, tu tu étais 2400, 3200, 4800,
+[00:26:45] 6400. Évidemment, plus tu es haut, plus
+[00:26:47] ça coûte cher. Mais en fait, très
+[00:26:49] souvent tu pouvais trifouiller le truc
+[00:26:51] parce que euh l'industrie de l'arame, et
+[00:26:53] je pense qu'on va y revenir, elle a eu
+[00:26:55] des hauts et des bas et des très très
+[00:26:57] bas. B justement c'est industrie de la
+[00:26:58] Oui, c'est un cimetière de il y a un
+[00:27:00] cimetière de de de ces boîtes et donc
+[00:27:03] ils ont eu besoin de benah il
+[00:27:06] fabriquaient qu'une type de rame et puis
+[00:27:08] il refaisait des labels. Donc évidemment
+[00:27:10] il y a des gens qui venaient, ils
+[00:27:11] testaient des trucs de RAM, il
+[00:27:11] regardaient qu'elle marchait plus haut,
+[00:27:13] il la relabilisait et la revendait.
+[00:27:15] Parce que justement si on revient un peu
+[00:27:16] d'un point de vue industrie pour
+[00:27:17] comprendre ce qui se passe à l'industrie
+[00:27:18] aujourd'hui, si on revient dans le
+[00:27:19] passé, donc la rame, elle se crée en 66
+[00:27:22] exactement. Elle est breveté en 68 par
+[00:27:25] mec, j'ai oublié son nom del un mec d'BM
+[00:27:28] quoi. Après ça part en Allemagne. Non,
+[00:27:30] j'ai l'impression que c'est les
+[00:27:30] Allemands qui font
+[00:27:31] il y a pendant 15 ans. Pendant 15 ans
+[00:27:33] c'est américain, c'est Intel.
+[00:27:35] Ouais, forcément.
+[00:27:35] Texas instrument
+[00:27:36] évidemment. Ça existe encore.
+[00:27:37] Bah, je crois. Oui, bien sûr.
+[00:27:39] Ouais, oui, mais non, bien sûr. C'est un
+[00:27:41] c'est
+[00:27:43] la
+[00:27:43] troller tranquille toi. Non, non, Texas
+[00:27:45] Instrument, ça existe. Ah et euh
+[00:27:47] ils font plus de calc, ça existe plus
+[00:27:48] hein.
+[00:27:49] Donc Texas Instrument euh et donc c'est
+[00:27:51] vraiment l'air américaine, tu vois. OK.
+[00:27:53] Les années 80, c'est les Japonais qui
+[00:27:54] reprennent. C'est quoi ? C'est un peu.
+[00:27:56] Non non, déjà Intel sort du marché.
+[00:27:58] Oui. Intel sort du marché en 85.
+[00:28:00] Ouais.
+[00:28:01] Et c'est donc les années 80,
+[00:28:02] c'est pas les Japonais qui reprennent,
+[00:28:03] c'est les Japonais le gouvernement qui
+[00:28:05] dit "Non, non,
+[00:28:08] on y va." Donc il force des consortiums
+[00:28:11] et tout.
+[00:28:11] Avec des leaders Nec, Toshiba, il y
+[00:28:13] avait Itachi. Itachi,
+[00:28:14] Fuj. Fuitu, tu as dit Nec ?
+[00:28:16] Ne, ouais. Euh Fujichu Itachi et
+[00:28:18] l'Allemagne qui a essayé dans les années
+[00:28:19] 80
+[00:28:20] et ça a pas été très long. L'Allemagne
+[00:28:21] une boîte kimondo qui était filiale d'un
+[00:28:23] groupe plus grand.
+[00:28:24] Euh ben il il y a eu un hiver de la rame
+[00:28:26] et ils sont morts direct quoi. De toute
+[00:28:27] façon, il y en a plein qui sont morts
+[00:28:28] avec de la enfin le le la rame faut
+[00:28:31] regarder un petit peu. C'est il y a plus
+[00:28:34] de gens qui sont morts d' essayer d'en
+[00:28:35] faire que qu' on réussi. Donc dans les
+[00:28:38] années 90000, on a la Corée qui s'y met
+[00:28:41] notamment avec Samsung et Aix
+[00:28:43] qui était avant Aix, ça s'appelait ça
+[00:28:46] s'appelait
+[00:28:47] Hyundai. Non.
+[00:28:48] Ah ok, je savais pas. Je savais pas.
+[00:28:51] Non, c'est pas Hyundai Electronics,
+[00:28:52] je sais pas.
+[00:28:53] Et on a et on a l'américain Micron, tu
+[00:28:55] vois, qui est qui qui est dans le game
+[00:28:57] dans les années. Mais en fait, ce que tu
+[00:28:58] disais c'est que la RAM, c'est
+[00:29:00] extrêmement capitalistique.
+[00:29:02] Et oui,
+[00:29:02] ça consomme énormément. Et en fait,
+[00:29:04] c'est ce c'est ça qui est embêtant avec
+[00:29:06] la RAM, c'est que tu as pas beaucoup de
+[00:29:07] différenciateurs. Une fois que ça
+[00:29:08] marche, ça marche. Tu vois, c'est pas
+[00:29:11] j'ai fait un une architecture de
+[00:29:12] processeur avec des un truc super
+[00:29:14] intelligent. Une fois que tu arrives à
+[00:29:16] faire ton Scro et que tu es compatible
+[00:29:18] avec les pins, ben en fait tu as pas
+[00:29:20] beaucoup de différenciateur que
+[00:29:21] tuarrive, c'est que tu dois en plus
+[00:29:22] c'est nivel par le bas et par le haut.
+[00:29:24] Donc tu vois ta arme, elle est plus
+[00:29:25] rapide et que personne peut s'en servir,
+[00:29:26] ça sert à rien.
+[00:29:27] Et donc c'est très très embêtant
+[00:29:28] là-dessus, c'est que même là alors qu'on
+[00:29:30] est en RAM apocalypse, si jamais on se
+[00:29:33] dit "my viens, on va construire une
+[00:29:34] usine de RAM, le temps qu'on fabrique
+[00:29:36] l'usine de RAM et que bah on finira quoi
+[00:29:38] en on commence là en 2026, on l'a en
+[00:29:40] 2030 quoi, tu sais pas s'il y aura pas
+[00:29:43] une surproduction de RAM à l'époque
+[00:29:44] parce que ça se trouve on aura fait des
+[00:29:45] LLM beaucoup moins cher et cetera. Puis
+[00:29:46] surtout c'est archi commodifié là. Là,
+[00:29:49] il y a un sujet de tension euh parce
+[00:29:51] qu'il y en a pas assez, mais c'est comme
+[00:29:53] les masques à l'époque. Les masques à
+[00:29:55] l'époque du Covid, ça coûtait cher parce
+[00:29:56] qu'il y en a pas. Mais c'est un c'est un
+[00:29:59] marché qui est extrêmement compliqué
+[00:30:00] parce que comme il dit JB, c'est très
+[00:30:01] dur de comment tu te différencies. Moi,
+[00:30:03] je me rappelle quand tu allais à la rue
+[00:30:04] Mongal là à Paris là d'il y a 25 ans 30
+[00:30:06] ans pour faire ton propre PC et tout ça
+[00:30:08] et mec il te proposait toujours 25 ans
+[00:30:10] 25 jours 30 jours Ouais. Fout de monde
+[00:30:13] quoi ? Vous faites vos propres PC là.
+[00:30:14] Bah évidment. Euh, attends, c'est les
+[00:30:16] petits plaisirs, c'est les petits
+[00:30:17] plaisir de Non, mais
+[00:30:19] tu as failli m'insulter ça. Non, moi par
+[00:30:21] contre non, par contre moi j'ai j'ai
+[00:30:22] bien j'ai beau avoir de la barbe, je
+[00:30:24] reste quand même un peu pragmatique. Euh
+[00:30:25] je Non, non, mais
+[00:30:26] des bien ça ne marche pas sous Mac
+[00:30:28] correctement. Je vais pas être sous Mac.
+[00:30:29] Arrête. Non, mais ce que je veux dire,
+[00:30:30] en tout cas, moi à l'époque, il y a 25
+[00:30:32] ans quand j'allais faire mes propres PC,
+[00:30:33] le mec il me filait de la rame moins
+[00:30:34] cher et je me disais est-ce qu'il est
+[00:30:35] pas en train de m'arnaquer ? Le mec
+[00:30:36] disait non, c'est la même chose mec, ça
+[00:30:37] respecte les mêmes standards. C'est
+[00:30:39] juste que je me rappelle, il faisait
+[00:30:40] moins cher s'il avait été testé ou pas
+[00:30:41] testé. Alors après, il y avait aussi des
+[00:30:43] sujets pour nous autres enthousiastes
+[00:30:45] machin. Ce qui est attention parce que
+[00:30:46] c'est il y a on va le voir après, mais
+[00:30:48] il y a un énorme delta entre par exemple
+[00:30:51] la RAM qu'on achète nous pour les
+[00:30:53] machines de gamer, la RAM pour les
+[00:30:55] serveurs, euh la façon dont c'est
+[00:30:58] branché. Euh par exemple quand tu étais
+[00:31:00] gamer à l'époque, l'idée c'était de
+[00:31:02] descendre les casses latency pour avoir
+[00:31:04] plus de perf parce que m rien quand même
+[00:31:05] ça se traduit en perf immédiate dans les
+[00:31:07] dans les logiciels. Euh et donc tu
+[00:31:10] pouvais acheter des fois la rame plus
+[00:31:11] chère à performance entre guillemets
+[00:31:13] égal. C'est pas un mauvais deal parce
+[00:31:15] que elle supporte plus on va dire de
+[00:31:18] fréquence. tu peux monter euh tu vois,
+[00:31:20] tu peux overclocker, il y a des
+[00:31:21] certaines métriques que tu peux
+[00:31:21] améliorer. Et donc comme tout matériel
+[00:31:24] informatique, il y a un beaning
+[00:31:26] et euh dans ton binning, tu peux être
+[00:31:28] même si tu es dans la dire dans la
+[00:31:30] moyenne gamme par exemple, tu peux être
+[00:31:32] du côté haut de la moyenne gamme ou du
+[00:31:33] côté bas de la moyenne gamme. C'est pour
+[00:31:35] ça que je perdais à Empire 2 et
+[00:31:36] commander
+[00:31:39] c'est juste nul et comm and conquer red
+[00:31:41] alerte quoi. prête pour revenir [rires]
+[00:31:44] prête
+[00:31:45] pour revenir sur le problème actuel de
+[00:31:47] la HBM, il faut comprendre c'est que la
+[00:31:49] HBM consomme plus de wafer pour le même
+[00:31:53] bit stocké et ça c'est important c'est
+[00:31:55] qu'en fait quand tu transformes et c'est
+[00:31:57] ce qu'a fait par exemple Micron ou Inx,
+[00:32:00] ils ont converti des des des chaînes de
+[00:32:02] production qui faisaient de la LPDDR5 ou
+[00:32:05] de la GDDR5 en HBM, ça veut dire que ils
+[00:32:08] vont produire moins de gigas octé de
+[00:32:11] mémoire euh capacitive par rapport à de
+[00:32:15] la HBM euh parce que la HBM consomme
+[00:32:17] plus de euh micromètres carré millionnè
+[00:32:21] de nanomètre carr de wafer de wafer et
+[00:32:24] donc mèt carré de wafer. Donc
+[00:32:26] tu passes à de l'HBM, tu as besoin en
+[00:32:28] fait de plus de place par bit, tu as un
+[00:32:31] peu plus de logique parce que tu as tes
+[00:32:32] TSV qui passent à travers et tu as une
+[00:32:34] certaine synchronisation.
+[00:32:36] tu as un processus industriel qui est un
+[00:32:39] peu moins efficace parce que tu te
+[00:32:40] permets d'avoir moins d'erreurs, moins
+[00:32:42] de moins d'impureté, moins de de petits
+[00:32:45] soucis parce que c'est souvent pour des
+[00:32:47] serveurs. Donc c'est un peu comme de l'C
+[00:32:49] donc tu fais un peu plus attention. Donc
+[00:32:50] en fait, tu produis moins. Alors eux
+[00:32:53] c'est c'est rentable mais donc
+[00:32:55] mathématiquement ce que tu fais c'est
+[00:32:56] que tu augmentes la pression sur le
+[00:32:58] nombre de giga oct vendus quoi. Juste
+[00:33:01] finir sur 2010 2025 26 donc ces
+[00:33:05] secteursl il reste vraiment Samsung ANX
+[00:33:07] et Micron qui représentent 90 % du
+[00:33:09] marché.
+[00:33:09] 85 je crois non ?
+[00:33:11] Ouais 87,4.
+[00:33:13] Ouais. Alors moi j'étais j'étais en
+[00:33:15] j'étais à Taïwan, j'ai rencontré une
+[00:33:16] boîte qui s'appelait Nania euh et et pas
+[00:33:19] Narnia.
+[00:33:21] Je t'ai vu dans les yeux
+[00:33:24] et en fait eux c'est un des 4è petit. En
+[00:33:27] fait il y en a quand même quelques-uns
+[00:33:28] des tout petits. Il y a pas que ces
+[00:33:29] trois là mais c'est vrai que les autres
+[00:33:30] ils prennent ils prennent des miettes
+[00:33:32] quoi.
+[00:33:32] Non et donc donc là il y a un chinois
+[00:33:34] qui est venu là qui prend des parts de
+[00:33:35] marché de plus en plus grande. CXMT lui
+[00:33:38] fait principalement de la desam d'HBM.
+[00:33:41] il fait il fait de la LPDDR5, il cherche
+[00:33:44] à faire de la LPDDR6 si j'ai bien
+[00:33:46] compris.
+[00:33:46] C'est ça. Et le truc c'est qu'en fait il
+[00:33:48] y a tellement la HBM est tellement
+[00:33:50] demandé par LIA, on va voir ce que c'est
+[00:33:51] que l'HBM avec Gber
+[00:33:53] mais donc il y en a tellement et c'est
+[00:33:54] Micron qui a même dit "J'arrête de faire
+[00:33:56] de la RAM pour gamer, j'arrête de faire
+[00:33:58] de la RAM pour PC, je fais de la RAM
+[00:33:59] pour accélérateur". qu'en fait il y a
+[00:34:01] une fenêtre qui s'est ouvert et que les
+[00:34:02] Chinois, bon ça fait 10 ans qu'ils sont
+[00:34:04] là, mais ont dit "Bah, on va refaire la
+[00:34:05] rame de papa quoi." La rame, attention
+[00:34:07] quand quand il y a d'ailleurs, je vous
+[00:34:09] invite à regarder, il y a des il y a un
+[00:34:10] documentaire très bien de assianométrie
+[00:34:12] là-dessus sur bah l'histoire de la rame
+[00:34:14] et voilà, l'émergence de d'acteurs
+[00:34:17] chinois et tout. C'est des projets à 10
+[00:34:19] ans euh industriel avec un nombre de de
+[00:34:23] ratés enfin de de trucs qui ont été au
+[00:34:25] tapis. C'est pas c'est pas pour rien
+[00:34:26] qu'il y a trois constructeurs, on va
+[00:34:27] dire, même s'il y a il y a un satellite
+[00:34:29] autour. Mais c'est comme pour la
+[00:34:31] fabrication de microprocesseur en fait.
+[00:34:32] Les usines coûtent très très cher et et
+[00:34:34] le et et le paramétrage des lignes de
+[00:34:36] production, c'est un truc de psychopathe
+[00:34:38] parce que justement il y a vraiment deux
+[00:34:39] aspects qui sont liés au à l'aspect
+[00:34:41] capitalistique des choses, c'est que un
+[00:34:43] ça met du temps, ça coûte très cher,
+[00:34:44] donc ça dépend du marché. Tu as prévu,
+[00:34:46] tu as anticipé sur 4 ans pu finalement
+[00:34:47] le marché se roule et donc tu tombes. Tu
+[00:34:50] tombes aussi parce que vu qu'il y a peu
+[00:34:52] de différenciation comme tu disais, vu
+[00:34:53] qu'il y a peu de différenciation et ben
+[00:34:55] la seule compétition elle se fait par
+[00:34:56] les prix. Donc quand il y a quand il y a
+[00:34:58] la surproduction parce que tout le monde
+[00:34:59] s'est mis, il y a il y a une vague, les
+[00:35:01] prix baissent. Alors on va voir qu'avec
+[00:35:02] l'IA, c'est pas encore le cas, mais les
+[00:35:04] prix baissent et font écrouler euh les
+[00:35:06] les rendements capitalistes. Donc c'est
+[00:35:07] pour ça que certaines boîtes tombent et
+[00:35:08] se font acheté. Et le 3è point,
+[00:35:09] justement ce ce que le le trisème point
+[00:35:11] que que tu disais, c'est que bah il y a
+[00:35:13] euh c'est qu'en plus c'est très
+[00:35:16] compliqué parce que l'apprentissage, il
+[00:35:18] est très dur et il faut faire des
+[00:35:19] millions pour apprendre à maîtriser les
+[00:35:22] paramètres. Vous avez quelqu'un qui qui
+[00:35:24] m'avait raconté que qui était dans
+[00:35:26] l'industrie du de la lthographie et il
+[00:35:28] disait que si jamais euh tu vois tu te
+[00:35:31] mets dans le cas barvel, tu vois, il y a
+[00:35:32] plus d'ordinateur et qu' faut tout
+[00:35:34] reconstruire et ben en fait on va mettre
+[00:35:37] plusieurs générations avant de pouvoir
+[00:35:40] de microprocesseur avant de refaire des
+[00:35:42] microprocesseurs parce que le tuning des
+[00:35:44] chaînes de production, tu as besoin de
+[00:35:45] microprocesseur assez puissant pour être
+[00:35:47] capable de le faire. Ben quand j'avais
+[00:35:48] fait mon stage à Minatechek à Grenoble,
+[00:35:49] donc c'est là où il y avait des salles
+[00:35:50] blanches et on avait fait des wffers bah
+[00:35:52] tiens, des wffers que j'ai que j'ai
+[00:35:53] laissé ici
+[00:35:54] j'ai laissé ici. Je me rappelle il y
+[00:35:55] avait un dicton de d'un des mecs de
+[00:35:57] Salle Blanche qui disait euh il faut 100
+[00:35:59] ans pour faire un AR centenaire, tu peux
+[00:36:01] pas le processer, tu peux pas le
+[00:36:02] paralliser. Et ben l'apprentissage des
+[00:36:04] des chaînes de fabrication c'est ça,
+[00:36:06] c'est faut en faire des millions pour ne
+[00:36:07] plus faire d'erreurs sur un million
+[00:36:09] quoi. Tu vois, tu peux pas faire
+[00:36:10] autrement quoi.
+[00:36:10] Mais et voilà. Et donc et ça c'est un
+[00:36:12] c'est c'est donc là on est un peu dans
+[00:36:14] un cartel en fait, une sorte de je sais
+[00:36:15] pas s'appelle une oligopole ou je sais
+[00:36:17] pas. Et c'est le capitalisme, monsieur.
+[00:36:19] Ouais, mais en fait c'est même pas ça.
+[00:36:21] C'est que c'est très difficile de se
+[00:36:22] dire on y va quoi. C'est très difficile
+[00:36:24] d'y aller, de savoir qu'est-ce qui va se
+[00:36:26] passer. Là, on sait qu'on va être en
+[00:36:28] pénuriie drame. Alors, je suis désolé
+[00:36:29] pour nos auditeurs au moins 2 ou 3 ans.
+[00:36:30] Ceci n'est pas un avis financier. J'ai
+[00:36:32] [rires] appris qu'il fallait le dire.
+[00:36:34] Mais voilà, ceci n'est pas un avis
+[00:36:35] financier.
+[00:36:35] Ça va être la même merde pendant de ou 3
+[00:36:37] ans. Euh, ça c'est sûr, mais c'est trop
+[00:36:40] tard pour fabriquer des nouvelles
+[00:36:41] usines. Alors, il y a pas mal d'usines
+[00:36:43] en cours d'ailleurs. Bah, les mêmes,
+[00:36:44] hein, Inx, Micron, bah eux, ils montent
+[00:36:47] le potard et et Samsung
+[00:36:49] [raclement de gorge] évidemment parce
+[00:36:50] qu'en fait eux, ils ont déjà des usines.
+[00:36:51] Donc, en fait, ils font nouvelles
+[00:36:52] chaînes de production, ils peuvent et
+[00:36:55] puis ils ont la compétence mais il y a
+[00:36:57] pas beaucoup de nouveaux entrants à part
+[00:36:59] le chinois de SXMT, quoi. Et XMT. Alors
+[00:37:02] euh l'Europe elle a fait un chips act
+[00:37:04] 2.0 où elle dit qu'il faut des
+[00:37:06] capacités, qu'elle prévoit 15 à 30
+[00:37:08] milliards d'investissements. La France,
+[00:37:09] il y a le CEA Letti là qui a des technos
+[00:37:11] de recherche assez avancé. Il y a eu 800
+[00:37:13] millions qui ont été avancer, c'est un
+[00:37:14] euphémisme
+[00:37:15] mais mais c'est pas de c'est pas en prod
+[00:37:16] quoi. C'est c'est compliqué.
+[00:37:18] Mais le truc c'est que il y a il y a il
+[00:37:19] y a c'est comme tout. C'estàd que il y a
+[00:37:23] c'est un sujet tu vois de levier. Par
+[00:37:25] exemple, si demain tu peux faire un FAB,
+[00:37:27] est-ce que tu ferais un FAB de nanom euh
+[00:37:30] ou est-ce que tu ferais un et donc tu
+[00:37:32] sois à la frontière de de la euh du
+[00:37:35] semi-conducteur ou est-ce que tu feras
+[00:37:37] un Fab peut-être avec un process plus
+[00:37:39] gros mais qui du coup te t'amène plus de
+[00:37:41] volume surtout surtout en fait si tu
+[00:37:43] veux l'angle mort qu'on voit pas euh il
+[00:37:45] y a tout un tas de choses dans un
+[00:37:46] iPhone. Il y a la puce
+[00:37:49] d'Apple, mais il y a tout un tas de
+[00:37:50] puces, par exemple, pas mal qui sont
+[00:37:51] faites dans le casadre de l'iPhone par
+[00:37:53] ST. Et donc c'est ces plus là n'ont pas
+[00:37:56] besoin de process. Donc tu as quand même
+[00:37:58] un c'est une question plus compliquée
+[00:38:01] que juste dire il faut être à la
+[00:38:02] frontière euh ou pas du tout. Bah par
+[00:38:06] exemple CXMT ils ont dit ils font pas de
+[00:38:08] l'hbm tu vois ils partent en disant
+[00:38:10] juste on va faire de la LP DDR de la DDR
+[00:38:12] classique. C'était pas Facebook qui
+[00:38:14] avait commencé à faire des des carit
+[00:38:16] des interposeurs
+[00:38:17] ouais des interposeurs pour récupérer de
+[00:38:19] la RAM pour
+[00:38:20] En gros ils ont fait un truc où tu peux
+[00:38:23] euh euh ils convertissent en fait le le
+[00:38:25] les signes DDR5 en DDR4 et ils peuvent
+[00:38:27] réutiliser du coup la RAM alors moins
+[00:38:29] vite évidemment mais bah c'est XMT. Moi
+[00:38:31] j'adore le move hein. Il y a une femme
+[00:38:32] de la fontaine comme ça qui s'appelle je
+[00:38:34] crois les le les les le trois voleurs et
+[00:38:37] l'AN. Tu as un anne qui arrive et tu as
+[00:38:38] un voleur qui essaie de le voler. Tu as
+[00:38:40] un deuxième qui essaie de le voler, ils
+[00:38:41] se battent puis tu as un troisième qui
+[00:38:42] arrive et puis qui le prend et qui s'en
+[00:38:44] va. Ça c'est le fameux meme de China. Do
+[00:38:45] nothing win. [rires]
+[00:38:47] En vrai, ils ont pas fait Tu as pas
+[00:38:49] conna pas même Chad Chad Jing Ping ou tu
+[00:38:52] sais tu vois ce que c'est le Chad
+[00:38:54] et puis donc c'est ching Jing Ping en
+[00:38:55] Chad et il y a écrit do nothing win. Tu
+[00:38:57] vois c'est la
+[00:38:58] Ah do nothing win. OK. ne fait rien mais
+[00:39:01] en vrai ils ont pas ils ont pas du
+[00:39:02] noursing il là ils ont trouvé
+[00:39:04] intéressant ils ont trouvé un bon
+[00:39:05] intéressant parce que
+[00:39:06] la raison pour laquelle ça s'est passé
+[00:39:08] c'est parce que les autres ont arrêté de
+[00:39:09] le faire
+[00:39:10] oui bien sûr
+[00:39:10] mais ils sont à la bour c'est pour ça
+[00:39:13] qu'ils font du consumeur en fait c'est
+[00:39:15] pas une piguurie drame c'est une
+[00:39:16] explosion de la demande. Oui, maisons de
+[00:39:18] la demande qu'on produit chaque année de
+[00:39:20] plus en plus d'un marché qui qui n'est
+[00:39:22] pas du tout le marché qu'on a l'habitude
+[00:39:23] mais surtout c'est une demande qui va
+[00:39:26] continuer que là toutes les études elles
+[00:39:28] vont entre sur les cinq prochaines
+[00:39:29] années une demande qui va faire entre x
+[00:39:31] 2 et x 4 ceci ceci n'est pas un avis
+[00:39:34] final moi j'achète pas ça parce que ces
+[00:39:36] étudesl elles sont toute chose égales
+[00:39:38] par ailleurs
+[00:39:38] faites par des gens qui fabriquent de la
+[00:39:39] ramou [rires] c'est s
+[00:39:41] non mais elles sont toutes chose égales
+[00:39:42] par ailleurs ou si tu veux elles elles
+[00:39:45] elles prennent l'état du monde.
+[00:39:47] et elle projette. Voilà voilà comme on
+[00:39:49] fait enfin toute la fin nous ce qu'on
+[00:39:51] voit euh parce queen fait c'est drivé
+[00:39:53] par quoi ? par les architectures de
+[00:39:55] modèles qui ont besoin de
+[00:39:58] vrai sujet pourquoi est-ce que on a et
+[00:40:01] si on en parle les choses sont bien
+[00:40:04] différentes. Il y a un besoin évidemment
+[00:40:06] hein parce que simplement il y a un
+[00:40:08] déploiement généraliste
+[00:40:09] les ordres pareil pour l'énergie
+[00:40:10] d'ailleurs, les ordres de grandeur
+[00:40:13] sont
+[00:40:15] on va être plus intéressant que juste
+[00:40:16] tirer la tirer la ligne. Et bien
+[00:40:17] justement pourquoi depuis 10 ans ça a
+[00:40:19] explose en particulier depuis 5 ans
+[00:40:21] depuis 3 quoi depuis même 2 ans 2 ans
+[00:40:24] enfin ça explose et ça explose c'est
+[00:40:25] exponentiel explos donc en fait ça
+[00:40:26] explose chaque anné jusqu y a 3 4 ans
+[00:40:28] c'était plus là tu faisais 10% un an il
+[00:40:31] y a un an et demi j'ai acheté j'ai
+[00:40:33] acheté des laptops j'ai acheté les
+[00:40:34] laptops avec 60 Go de RAM je les ai
+[00:40:36] demandé 6 mois après il m'a dit ah c'est
+[00:40:38] vous savez c'est le prix doublé je fais
+[00:40:39] ah ouais quand même c'est pas vu Amazon
+[00:40:41] quand tu Amazon Amazon quand tu
+[00:40:43] retournes une rame matériel défectueux
+[00:40:45] avec de la rame il te rembourse. Bah ou
+[00:40:48] il te il te remplace pas. Il y a des
+[00:40:50] trucs comme ça. D'ailleurs, il y a je
+[00:40:51] crois qu'il y a un type qui a ouvert un
+[00:40:52] procès contre machin
+[00:40:53] parce que il avait acheté de la rame, il
+[00:40:55] y avait un problème. Il l'a renvoyé dans
+[00:40:58] la garantie hein. Et même le fabricant a
+[00:41:00] dit non, on vous rembourse.
+[00:41:01] Il a dit mais non, vous me la remplacez.
+[00:41:03] Non non parce que tu as acheté un truc à
+[00:41:04] 200 € et la don maintenant elle vaut.
+[00:41:07] Ouais. [rires]
+[00:41:08] Ah ouais. Non mais c'est ça. Ah oui donc
+[00:41:09] là c'est
+[00:41:09] Ah non. Ouais ouais. On se rend pas
+[00:41:10] compte. Non non mais et puis surtout
+[00:41:11] donc c'est très récent quand même enfin
+[00:41:13] c'est
+[00:41:15] mais surtout ça fait 2 ans surtout mais
+[00:41:17] ce n'est pas fini quoi. Et la demande
+[00:41:19] elle est pas finie et même avec toutes
+[00:41:20] les capacités de production qui sont
+[00:41:22] annoncé ça va pas fit le modèle. Donc en
+[00:41:25] fait donc gamer en ce moment en tout cas
+[00:41:27] ça c'est sûr. [rires]
+[00:41:28] Ou ou être
+[00:41:29] Ouais ouais ou alors sur une PS5 quoi.
+[00:41:31] Ouais tu fais subsidiz ou sur un Mac et
+[00:41:33] et mais donc ça fait 3 ans que la rame
+[00:41:35] vraiment explose euh notamment et c'est
+[00:41:37] à cause de l'IA qui a qu'à part toutes
+[00:41:38] les capacités. Non, ça c'est à cause je
+[00:41:41] crois là c'est à cause
+[00:41:42] à cause des cap. Alors, pourquoi
+[00:41:43] aujourd'hui est-ce que vous pouvez nous
+[00:41:44] expliquer pourquoi LIA consomme autant
+[00:41:46] de RAM ?
+[00:41:47] Euh tu vois un modèle
+[00:41:50] moi je vois un top modèle.
+[00:41:51] OK. Bah tu vois ton top modèle euh il a
+[00:41:53] plein plein plein de neurones.
+[00:41:55] Ah ça c'est un bon top modèle.
+[00:41:57] C'est un bon top modèle.
+[00:41:58] Et ben toutes les entrées elles doivent
+[00:41:59] passer par tous les neurones à chaque
+[00:42:01] fois que tu as des entrées du modèle.
+[00:42:02] Donc ça veut dire si j'ai un modèle avec
+[00:42:04] je sais pas 200 milliards de paramètres
+[00:42:06] en fait dans ton modèle comme il dit euh
+[00:42:09] comme il dit JB
+[00:42:11] quand à chaque fois que tu génères un
+[00:42:12] bout de mot tout le modèle est lu. Donc
+[00:42:15] à chaque fois que je génère un token,
+[00:42:16] donc un demi mot une syllabe. Ça dépend
+[00:42:17] si
+[00:42:17] ton modèle il fait 100 Go tu dois lire
+[00:42:19] 100 Go pour générer
+[00:42:20] 100 Go pour générer un seul token.
+[00:42:22] Exactement.
+[00:42:22] Voilà c'est ce qu'on appelle le décode.
+[00:42:23] Et tu as un autre mode qui s'appelle le
+[00:42:25] préfil c'està-dire donc c'est l'analyse
+[00:42:27] des tokens. Donc là, tu vas lire le
+[00:42:29] modèle en une seule fois aussi, mais
+[00:42:31] pour tous les bouts de mots en parallèle
+[00:42:33] au début. Donc là, ça c'est bien pour
+[00:42:35] les GPU parce que ça les fait
+[00:42:37] travailler. Puis tu lis une fois le
+[00:42:38] modèle mais une fois que tu as lu les
+[00:42:40] tokens que tu devais analyser, donc
+[00:42:42] coucou comment ça va ?
+[00:42:44] Mais il faut prendre coucou comment ça
+[00:42:45] va ça voà à chaque token, il va devoir
+[00:42:49] relire le modèle. Et donc on passe d'un
+[00:42:51] régime ce qu'on appelle compute band
+[00:42:52] c'està-dire limité par la capacité de
+[00:42:54] calcul un régime memory ben si j'ai un
+[00:42:56] modèle qui fait 100 Go pour coucou
+[00:42:58] comment ça va 10 tokens à peu près
+[00:43:01] imagine imagine ta mémoire elle fait 1
+[00:43:04] taocté par seconde par tu parles du
+[00:43:07] cerveau de là je sais plus je suis perdu
+[00:43:09] medy c'est c'est en dizaine de terab
+[00:43:11] il te ressort des fables de la fontaine
+[00:43:13] comme ça
+[00:43:14] par contre toi tu es d'accord jamais tu
+[00:43:15] l'as entendais cette histoire des fabes
+[00:43:16] de la fontaine avec des anes et cetera
+[00:43:18] d'accord Mais j'ai fait norm,
+[00:43:20] je suis content que tu [rires] s parce
+[00:43:21] que moi j'ai fait là tout à fait. Oui
+[00:43:23] oui alors
+[00:43:24] mais elle sera affichée à l'écran et
+[00:43:25] vous verrez. Non mais tu vois si tu as 1
+[00:43:27] TB par seconde et que ton modèle il fait
+[00:43:29] 100 Go physiquement tu es contraint un
+[00:43:32] 10 tokens par seconde.
+[00:43:33] Ouais
+[00:43:33] du coup et là soudainement quand on dit
+[00:43:35] 1 TB c'est beaucoup tu vois mais en fait
+[00:43:37] 10 token par seconde bah c'est pas ça
+[00:43:39] paraî pas beaucoup
+[00:43:40] ça fait deux tr mots par seconde quoi.
+[00:43:41] C'est même pas une discussion en
+[00:43:43] génération c'est ce qu'on appelle en
+[00:43:44] génération donc en décode.
+[00:43:46] Voilà. D'où le fait que avoir de la
+[00:43:49] mémoire à haute bande passante avec
+[00:43:51] beaucoup de débits et clés. Ah bah oui,
+[00:43:53] parce que quand tu as 1 terra, bah tu es
+[00:43:55] 10 token. Quand tu as 4 quand tu as 10 8
+[00:43:58] terra, tu es 80 token. Et sachant que
+[00:44:00] ces 80 token, pas pour tout le monde,
+[00:44:02] c'est 80 token, euh si tu parallélises
+[00:44:04] ça pour plusieurs personnes en même
+[00:44:05] temps, bah si tu as deux personnes, bah
+[00:44:07] c'est 160 token. Donc tu as une
+[00:44:09] séparation entre la latence, donc le
+[00:44:11] nombre de tokens par personne et le
+[00:44:13] trou, la bande passante, c'est-à-dire le
+[00:44:14] nombre de token total que tu génères.
+[00:44:16] Et il y a un autre sujet. Dis donc
+[00:44:18] Steve, on met quoi dans la rame ? On met
+[00:44:19] les poids du modèle, mais qu'est-ce
+[00:44:20] qu'on met d'autre dans la rame ?
+[00:44:21] Alors, attends déjà, alors tout à fait.
+[00:44:23] Mais alors, il y a un autre problème,
+[00:44:24] c'est que comme tu as besoin comme les
+[00:44:26] modèles sont très gros et que tu as
+[00:44:27] besoin de les lire x euh euh par à
+[00:44:31] chaque token, tu as le temps de le lire
+[00:44:32] à chaque token,
+[00:44:33] euh il y a eu une très forte demande du
+[00:44:35] coup euh sur la HBM. Cette demande, elle
+[00:44:38] a asséché si tu veux tout ce qu'il y
+[00:44:40] avait autour. Déjà, il y a eu deux
+[00:44:41] choses. Il y a eu parce que tu as
+[00:44:43] différentes catégories de RAM, les RAM
+[00:44:44] serveur, les RAM gamer, la HBM, la
+[00:44:49] LPDDR, toutes ces choses-là. les rames
+[00:44:51] dans tes téléphones qui sont donc plutôt
+[00:44:52] LPDDR.
+[00:44:54] Donc par effet de bord en fait ça a
+[00:44:56] asséché d'abord la HBM, elle a assécher
+[00:44:58] les autres trucs. Donc ce qui tombe en
+[00:45:00] premier alors ce qui est marrant parce
+[00:45:01] que dans le cas d' Nvidia, le gamer
+[00:45:03] c'était quand même un un gros un gros
+[00:45:05] marché hein.
+[00:45:06] C'est les plus le cas
+[00:45:07] de quoi
+[00:45:07] ça n'est plus le croire. Il y a que les
+[00:45:09] gamers qui pensent que Nvidia pense
+[00:45:10] encore au gamer. C'est fini hein, désolé
+[00:45:12] pour l'instant ça assèche tout si tu
+[00:45:14] veux. Donc comme ça sèche tout avec en
+[00:45:17] plus une un besoin de une demande parce
+[00:45:19] que soudainement on fait plus de
+[00:45:20] serveurs. Donc soudainement bah la
+[00:45:23] demande absolue de RAM parce qu'on veut
+[00:45:25] plus de serveur bah elle monte. Donc en
+[00:45:27] fait tout ça ça crée des effets euh des
+[00:45:29] des effets de bord. Et donc déjà on a on
+[00:45:31] a une contrainte simplement parce que il
+[00:45:33] y a une une redirection de la rame de
+[00:45:36] l'équilibre en tout cas vers une partie
+[00:45:39] du marché. Alors d'abord c'était l'HBM,
+[00:45:41] après ça a été la LPDDR qui aspire parce
+[00:45:44] que du coup les gens essaient de sortir
+[00:45:45] de l'HBM parce que ça consomme beaucoup
+[00:45:46] de mémoire de d'énergie pardon. Euh
+[00:45:49] est-ce qu'on peut pas faire avec plus de
+[00:45:50] LPDDR ? Enfin bref, donc les GPU qu'on
+[00:45:53] achète par exemple dans la nature, je
+[00:45:54] sais pas par exemple les Intel B70,
+[00:45:56] c'est de la LPDDR. dans la nature c'est
+[00:45:59] opposé à chez Nvidia
+[00:46:00] à chez ton pote Nvidia parce que Nvidia
+[00:46:03] c'est un peu on va dire c'est la tête du
+[00:46:05] client quoi. Donc
+[00:46:06] Nvidia c'est DCléon
+[00:46:10] Kiss the Ring tu vois. Euh donc voilà et
+[00:46:13] comme disait du coup JB malheureusement
+[00:46:16] dans la donc dans ce qu'on appelle la
+[00:46:17] VRAM, donc c'est-à-dire on parle de VRAM
+[00:46:19] au sens VDU comme parce que c'est des
+[00:46:21] GPU graphics mais en fait quand on parle
+[00:46:23] de Vram c'est un peu plus généraliste.
+[00:46:24] On parle de la RAM euh dynamique qui est
+[00:46:26] le plus proche de l'accélérateur.
+[00:46:28] Bah on stock pas que les poids, on stock
+[00:46:31] un deuxième truc bien chiant qui
+[00:46:34] s'appelle le fameux Kavcach. Alors c'est
+[00:46:36] quoi le KV ? Qu'est-ce que c'est ?
+[00:46:37] Qu'est-ce que le KV ? Alors K comme qui
+[00:46:40] V comme value comme value. Wou
+[00:46:41] ! Alors en vrai, on dit Kavkh mais en
+[00:46:43] fait aujourd'hui par exemple dans le
+[00:46:45] modèle dipsic mais enfin on fait pas
+[00:46:47] comme ça
+[00:46:49] en fait c'est un cabage mais bon on
+[00:46:50] appelle ça le c'est un contexte quoi
+[00:46:52] c'est en fait l'état de la conversation
+[00:46:55] voilà donc à chaque token en fait
+[00:46:57] tu fais que ton modèle n'est pas un
+[00:46:58] moineau. Exactement. Et à chaque token,
+[00:47:00] on va créer donc si on prend une
+[00:47:02] architecture de Lama, on va stocker euh
+[00:47:05] en mémoire pour la conversation actuelle
+[00:47:08] une série donc de clés de cas et de
+[00:47:11] valeurs. Et il y a un 3è donc ça c'est
+[00:47:13] des vecteurs. Et donc en fait finalement
+[00:47:16] on peut faire un calcul combien de CL
+[00:47:17] donc ça c'est par layer par token,
+[00:47:20] par tête.
+[00:47:20] Par tête en plus
+[00:47:21] et en plus par tête parce que lama 3 ça
+[00:47:23] va être h têtes.
+[00:47:24] Alors voilà enfin euh ça va être oui
+[00:47:27] mais groupe 4 tu vois. Donc du coup donc
+[00:47:29] du coup tu vas avoir tous ces trucs là
+[00:47:32] en même temps. Donc tu vas avoir une
+[00:47:33] empreinte si tu veux combien de kilobby
+[00:47:35] de get. Donc la masse c'est de l'ordre
+[00:47:37] de 15 ou 16, enfin plutôt 16 kb par
+[00:47:40] token. Donc tu vois quand tu as un token
+[00:47:42] de 1 million, ça commence à par exemple
+[00:47:44] le le calcul classique c'est un Yama
+[00:47:47] donc le gros
+[00:47:48] 405 milliards de paramètres.
+[00:47:49] 405 milliards de paramètres. Euh donc il
+[00:47:52] a 8 têtes, 128 dimensions et cetera. En
+[00:47:54] FP16 donc en en flottant sur de octomme
+[00:47:58] 64 GoCT de RAM. VAM. Une conversation,
+[00:48:04] une conversation. Donc évidemment dis
+[00:48:06] coucou là il va dire c'est pas grave euh
+[00:48:09] je m'en fiche je mets du FP8 ça reste 30
+[00:48:12] Go. Donc tu vois en fait euh après c'est
+[00:48:14] des lamas maintenant il y a des trucs
+[00:48:15] bien mieux mais c'était pour donner une
+[00:48:17] idée
+[00:48:19] parce que le nombre de gens qui te
+[00:48:20] disent "Ah ouais mais en fait la RAM ça
+[00:48:21] sert à stocker les modèles Oui, mais pas
+[00:48:23] que
+[00:48:23] attends attends, tu vas voir parce que
+[00:48:24] du coup quand tu remplis ton GPU, tu as
+[00:48:28] une partie consacrée au reste du G la
+[00:48:31] VAM, une partie consacrée au modèle, une
+[00:48:33] partie consacrée aux conversations
+[00:48:35] et cette partie consacrée aux
+[00:48:37] conversation, elle est grande. Donc ce
+[00:48:39] que tu fais, c'est que comme ton modèle
+[00:48:40] il est limité par le nombre de
+[00:48:42] conversations de token qu'il peut faire
+[00:48:43] à la seconde, tu parallélises. Mais tu
+[00:48:45] es parallélisé, c'est super mais tu as
+[00:48:48] une limite. La limite haute, c'est quoi
+[00:48:49] ? C'est le nombre de conversations que
+[00:48:51] tu peux stocker
+[00:48:52] dans la rame,
+[00:48:52] dans la fameuse rame qui prend qui prend
+[00:48:56] extrêmement de place. Donc en fait, ça
+[00:48:57] veut dire quoi ? Ça veut dire que d'un
+[00:48:59] coup tu as une tu es un peu entre
+[00:49:00] Caribbe et Sila, c'est-à-dire tu as pas
+[00:49:03] assez. Ah, je sais entre Caribbe et
+[00:49:05] c'est bon. Tu as été voir l'Oyssée.
+[00:49:07] C'est [rires]
+[00:49:09] c'est moi ma culture c'est Nolan. Euh
+[00:49:13] Nolan c'est mon pote d'enfance en vrai.
+[00:49:15] Et non et et tu vois le du coup en fait
+[00:49:19] tu arrives pas si tu veux à rentrer dans
+[00:49:20] un régime où tu peux mettre assez de
+[00:49:22] parallélisme pour amortir en fait
+[00:49:24] finalement que ton GPU il fait rien à
+[00:49:26] part qu'attendre de la mémoire. Donc
+[00:49:28] qu'est-ce qu'il fait du coup ? Qu'est-ce
+[00:49:29] que tu fais ?
+[00:49:30] Tu rachètes de une nouvelle machine, tu
+[00:49:32] remets des GPU et voilà et c'est
+[00:49:34] reparti. Et donc en fait ça précipite
+[00:49:36] donc le KVCh en fait la taille des
+[00:49:37] modèles est important mais le KVCh en
+[00:49:39] fait précipite si tu veux cette cette
+[00:49:42] pignuie puisque nous on dit quel temps
+[00:49:43] il va faire demain à Paris ? qu'elle
+[00:49:44] traffire faire demain à Paris, c'est 20
+[00:49:46] 25 MB, tu vois, qui sont quelque part et
+[00:49:49] que si jamais tu les effacces, il faut
+[00:49:51] les recalculer et là celui qui est en
+[00:49:52] chie pour le calculer, c'est le GPU.
+[00:49:54] Le GPU.
+[00:49:54] Et donc c'est pour ça que et ça c'est
+[00:49:56] que ceux qui sont assez forts là-dessus,
+[00:49:57] ça a été justement tous les gens de
+[00:49:59] Deepsic qui ont énormément travaillé sur
+[00:50:01] avoir des cavches plus petits et cetera.
+[00:50:03] Dipsic en public parce que c'est pas ce
+[00:50:07] que font les autres en public. Dipsic
+[00:50:10] l'état de l'art de l'optimisation.
+[00:50:12] Alors, d'une manière générale, de
+[00:50:14] l'efficience de l'inférence, euh tout ce
+[00:50:17] qu'ils font, on le retrouve ailleurs. On
+[00:50:18] retrouve dans GLM, on retrouve dans
+[00:50:20] Kimi,
+[00:50:20] dans Mistral.
+[00:50:21] Dans Mistral, bien sûr, mais parce que
+[00:50:22] c'est des très bonnes là, on parle de
+[00:50:24] l'architecture euh mais par exemple
+[00:50:26] aujourd'hui, regarder un lama, ça a tenu
+[00:50:30] longtemps hein. Utiliser l'archi lama
+[00:50:31] comme on faire 2 3 ça a plus vraiment de
+[00:50:33] sens.
+[00:50:34] Non, mais c'est la préhistoire l'ama 3,
+[00:50:36] tu sais que c'est encore très très
+[00:50:37] utilisant. Je sais mais je vois bien
+[00:50:38] mais c'était c'est c'est il y a
+[00:50:39] longtemps he mais aujourd'hui ça ça a
+[00:50:40] plus de sens. Nous-même on a arrêté.
+[00:50:42] Avant, on mettait lama 3 et comme on va
+[00:50:44] dire étalon
+[00:50:46] hein.
+[00:50:46] C'est quoi ton étalon
+[00:50:47] là ? Ça va être Dipsi 41.
+[00:50:49] 41 Flash ou
+[00:50:50] 41 flash ? Ouais. Mais pourtant c'est un
+[00:50:52] énorme modèle hein. Là avant Dipsy 41
+[00:50:54] Flash c'était Quen 38 mais euh parce
+[00:50:56] qu'il y avait il a le 41 flash, il c'est
+[00:50:58] quoi ? C'est 500 milliards.
+[00:51:00] C'est non c'est parce qu'en fait 4 flash
+[00:51:02] c'est ce qu'on appelle des NRAM. Alors
+[00:51:04] il est tout un
+[00:51:05] Mais euh le 41 flash, c'est de l'ordre
+[00:51:07] de 500 GB.
+[00:51:08] Ouais c'est ce que j'avais 500 milliard.
+[00:51:09] Ouais. un un GLM 52 quand tu l'as mis
+[00:51:11] sur une machine à 1 demi million d'euros
+[00:51:14] quand il est dans la quand il est chargé
+[00:51:16] quoi, la place qui tresse c'est de
+[00:51:17] l'ordre de 10 personnes. 10 euh
+[00:51:20] 10 conversations
+[00:51:21] oups
+[00:51:21] c'est pas beaucoup de conversations pour
+[00:51:22] une machine à un demi million d'euros
+[00:51:24] plus d'argent
+[00:51:25] voilà mais non mais plus de
+[00:51:26] non mais du coup oui il y a un sujet
+[00:51:29] donc le seul moyen de faire ça bon c'est
+[00:51:30] des ce qu'on appelle des mo c'est des
+[00:51:32] modèles un peu spéciaux mais donc en
+[00:51:33] gros donc nos auditeurs ils savent ce
+[00:51:36] que c'est des mixture of expert
+[00:51:37] ils savent ce que c'est cl
+[00:51:38] on a fait une saison avec plein de gens
+[00:51:41] avec son activant parce que les myst of
+[00:51:44] expert par exemple ce qu'on appelle les
+[00:51:46] même les wide my of expert donc il y a
+[00:51:47] beaucoup d'experts
+[00:51:49] Ils ils sont entraînés structurellement
+[00:51:51] pour être utilisés sur non pas une
+[00:51:54] machine mais plusieurs machine ce qui
+[00:51:57] crée en fait un effet boule de neige sur
+[00:51:59] très bien si tu as de une à deux
+[00:52:01] machines par exemple
+[00:52:01] plusieurs machines ou plusieurs GPU
+[00:52:03] plusieurs machines
+[00:52:04] donc c'est pas du juste du SXM ça veut
+[00:52:05] dire infinitement
+[00:52:06] non ça veut dire du non ça veut dire du
+[00:52:07] NVLink mais 72 tu vois ou du enfin
+[00:52:10] peut-être pas 72 mais tu vois 16 ou un
+[00:52:11] truc comme ça
+[00:52:12] parce que ce qui dit de machine dit
+[00:52:14] enfin donc tu as tes GPU ils sont
+[00:52:15] interconnectés avec un réseau enfin un
+[00:52:17] réseau un bus. Donc en l'occurrence d'
+[00:52:19] Nvidia, ça s'appelle le NVLink. Nvidia a
+[00:52:22] un bus NVLink entre les machines qui
+[00:52:25] existe aussi. C'est une fameuse colonne
+[00:52:26] vertébrale là. Voilà. Ouais. [rires]
+[00:52:29] Et sauf que du coup si jamais tu passes
+[00:52:30] une main de machine, la question c'est
+[00:52:32] très bien, elles sont connectées comment
+[00:52:33] ? Et donc elles doivent être dans le
+[00:52:34] même RAC. Et si elles sont dans le même
+[00:52:36] RAC, ça veut dire qu'elles sont elles
+[00:52:38] ont la même arrivé électrique. Donc tu
+[00:52:40] commences à avoir une contamination si
+[00:52:42] tu veux de l'archie du modèle non plus.
+[00:52:44] Donc en fait qui échappe si tu veux bah
+[00:52:46] à l'unité de travail qui était
+[00:52:48] traditionnellement à minima. On
+[00:52:50] préférait à la base le GPU ça a
+[00:52:52] contaminé à la machine ça contamine à
+[00:52:54] plusieurs machines donc au RAC donc au
+[00:52:57] réseau, donc à l'électricité donc au
+[00:52:59] data center simplement parce que le
+[00:53:01] modèle il est fait pour être opéré de
+[00:53:02] cette manière-là parce qu'il a été
+[00:53:03] entraîné de cette manière-là. Donc à
+[00:53:05] l'univers
+[00:53:06] à l'univers lui-même
+[00:53:08] Non mais non mais en fait non mais du
+[00:53:09] coup tu vois ça pose ça pose des
+[00:53:11] problèmes parce que si tu l'opères de
+[00:53:12] manière un petit peu on va dire avec des
+[00:53:14] dents de lait tu as de la place que pour
+[00:53:15] 10 personnes.
+[00:53:16] Mais donc
+[00:53:17] et donc tout ça ça rend tout le problème
+[00:53:19] de la rame.
+[00:53:19] Ça précipite
+[00:53:20] encore plus fort. C'esten fait tu as que
+[00:53:21] tu as que des des des cercles négatifs
+[00:53:24] vertueux négatifs vicieux quoi, qui
+[00:53:27] s'augmentent. Tu as une pression là qui
+[00:53:28] se déplace et en fait c'est pour ça que
+[00:53:30] ça coûte plus cher et que c'est pas
+[00:53:32] fini. Mais donc mais donc juste pour
+[00:53:33] récapituler pour tout comprendre donc
+[00:53:35] aujourd'hui imaginons l'inférence
+[00:53:38] pour faire tourner un modèle je dois
+[00:53:40] avoir tous les poids du modèle.
+[00:53:42] Ouais
+[00:53:42] je dois lire le modèle à chaque token.
+[00:53:44] Alors déjà il y a plusieurs trucs. Tu
+[00:53:45] dois en fait c'est pour ça qu'on on en
+[00:53:47] parlait au début de l'épisode de
+[00:53:48] pédagogie pour
+[00:53:49] parle de de hiérarchie de mémoire.
+[00:53:51] D'accord.
+[00:53:52] Ouais. tu veux avoir ton modèle à un
+[00:53:54] endroit où euh comme tu le lis à chaque
+[00:53:57] fois, tu veux avoir un ton modèle à un
+[00:53:59] endroit où euh avec une on va dire dans
+[00:54:02] une hiérarchie de mémoire où la vitesse
+[00:54:03] est rapide. Il y a des approches
+[00:54:05] extrêmement plus euh plus on va dire euh
+[00:54:09] je vais pas dire puissante mais en tout
+[00:54:10] cas plus un peu plus on va dire on met
+[00:54:12] le potard à 11. Les cérébras par exemple
+[00:54:15] cérébras c'est le plus connus. Cérébras
+[00:54:16] il mettent carrément les les poids du
+[00:54:18] modèle dans de la S RAM. Donc là, on est
+[00:54:20] de l'ordre de 150 TB par seconde, mais
+[00:54:22] évidemment c'est pas gratuit, hein.
+[00:54:24] C'est 20 20 20 plus 20 millions le
+[00:54:25] déploiement. Euh donc c'est une
+[00:54:28] approche, mais l'idée c'est que tu veux
+[00:54:29] avoir ton modèle, si tu mets ton modèle
+[00:54:31] par exemple dans la ce qu'on appelle la
+[00:54:32] system RAM, ça va marcher. Mais par
+[00:54:35] contre, tu vas lire, tu vois, un token,
+[00:54:36] deux tokens par seconde. Donc tu as une
+[00:54:38] sorte de tu essaies de trouver l'endroit
+[00:54:40] où tu peux le stocker
+[00:54:41] suffisamment proche. Plus proche, tu as
+[00:54:44] pas assez de place où ça coûte une
+[00:54:45] blinde. Moins plus loin, c'est plus
+[00:54:48] lent. Donc tu as et donc et là et ça
+[00:54:50] c'est des c'est des choix qui sont fait
+[00:54:51] de manière explicite. Et moi je me
+[00:54:54] rappelle avoir vu des gens déployer des
+[00:54:56] très très gros modèle où c'est plus en
+[00:54:57] token par seconde mais c'est en seconde
+[00:55:00] par token ou minute par token pour dire
+[00:55:02] à quel point parce que il faut le lire
+[00:55:03] encore une fois et donc tout ça ça ça
+[00:55:05] précipite si tu veux le euh la la la
+[00:55:08] boule de la boule de neige. Et donc bah
+[00:55:10] voilà on essaie d'optimiser. Il y a des
+[00:55:13] a il y a des techniques évidemment parce
+[00:55:15] que à un moment donné, tu vois, il faut
+[00:55:16] être intellig enfin il faut tu essayes
+[00:55:18] d'optimiser du tu du ces ça s'appelle.
+[00:55:21] Donc tu as par exemple des modèles qui
+[00:55:22] sont faits pour être gros en mémoire.
+[00:55:25] Enfin ils ont une certaine taille en
+[00:55:26] mémoire mais ils font ce qu'on a ils
+[00:55:28] font ce qu'on appelle une ils activent
+[00:55:31] une fraction. Voilà donc c'est les
+[00:55:32] fameux MOE. Les MOE c'est ça hein, c'est
+[00:55:34] tu as par exemple 200 milliards de
+[00:55:36] paramètres mais tu as que 20 milliards
+[00:55:38] qui sont actifs. Donc là tu vas lire que
+[00:55:41] 20 milliards
+[00:55:41] tout est token. Tu tu fais ça sur chacun
+[00:55:44] des des des experts.
+[00:55:46] Tu boules sur les les tokens. Donc tu
+[00:55:49] évites de relire à chaque fois toute la
+[00:55:51] RAM et tu te gardes de la place pour ton
+[00:55:52] contact.
+[00:55:52] Mais là ça ça marche que pour parce que
+[00:55:54] évidemment ça marche que pour une seule
+[00:55:56] requête. Quand tu as deux requettes, bah
+[00:55:59] tu peux le le pire des cas, tu actives
+[00:56:02] deux fois les activations jusqu'à
+[00:56:03] activer la totalité du mod. Donc juste
+[00:56:05] pour comprendre un open AI, un Tesla
+[00:56:07] avec un Tesla, un tropic, ils ont
+[00:56:10] combien ? Je me posais la question,
+[00:56:11] ils ont quelle taille de RAM aujourd'hui
+[00:56:13] ? Il quoi ? Ils ont des des centaines de
+[00:56:14] milliers de GPU en RAM ? Mais tu parles
+[00:56:16] tu parles.
+[00:56:17] Non, je pense pas qu'ils soit en
+[00:56:17] centaines de milliers. Par contre, je
+[00:56:18] pense qu'ils sont
+[00:56:19] Tu rigoles quoi que si
+[00:56:20] de l'ordre de Non, non, qu'il y en ait.
+[00:56:22] Oui, mais j'avais fait le calcul. Euh
+[00:56:25] bah regarde, tu as qu'à te dire Open,
+[00:56:26] ils ont au moins 1 million de GPU.
+[00:56:28] Ils ont des pétadram
+[00:56:29] 1 million de GPU.
+[00:56:30] Moi je pense qu'ils en sont loin.
+[00:56:32] Imaginons, million, ils avaient sorti le
+[00:56:34] nombre de tokens qui faisaient par
+[00:56:35] seconde et quand tu faisais la règle de
+[00:56:37] 3, tu tombais sur de l'ordre de la haute
+[00:56:39] dizaine de milliers
+[00:56:41] à l'époque. Mais je te ça c un
+[00:56:43] disons qu' moi je pense qu'ils ont un
+[00:56:44] million de GPU puis c'est facile comme
+[00:56:45] calcul.
+[00:56:46] C'est facile. 1 million de GPU.
+[00:56:48] D'accord. Et chaque GPU, il a 100 Go de
+[00:56:49] RAM.
+[00:56:50] OK. Moyenne, moyenne,
+[00:56:52] moyenne, on s'en fiche. Ouais. Donc
+[00:56:53] voilà, donc des gens comme Open ça doit
+[00:56:55] être entre
+[00:56:56] c'est de l'heure du péta
+[00:56:58] 100 péta à 1000 péta.
+[00:56:59] Voilà. Ah je 10 de 10 à 100. Pourquoi
+[00:57:02] qu'en ce moment
+[00:57:04] non peut-être pas en tout cas voilà
+[00:57:05] c'est juste
+[00:57:06] de grandeur. Ouais tu vois ça va être
+[00:57:06] entre 10 et 1000 pta de RAM. Et ben et
+[00:57:10] on m'affichera à l'écran combien coûte à
+[00:57:12] peu près un pétad aujourd'hui ? Ça, on
+[00:57:13] va voir la facture. Ça va être euh
+[00:57:15] Ouais, mais sauf qu'il l'achète pas ton
+[00:57:16] prix, hein. Parce que tu vois par
+[00:57:17] exemple au PNI, ils sont arrivés, ils
+[00:57:18] ont dit euh à Inx, on [grognement]
+[00:57:20] achète toute votre âme en 2026 et toute
+[00:57:22] votre âme en 2027. Non mais on commit
+[00:57:24] mais tu sais et après ils ont dit bon
+[00:57:26] euh Nvidia
+[00:57:28] on va vous acheter des GPU euh et puis
+[00:57:31] en fait avec l'argent que vous nous
+[00:57:33] financez en fait [rires]
+[00:57:35] ça marche.
+[00:57:36] En fait on va vous commander 100
+[00:57:37] milliards de GPU et vous allez nous
+[00:57:38] payer 100 milliards que vous allez
+[00:57:40] investir chez nous pour acheter vos GPU
+[00:57:42] comme ça vous faites augmenter vos
+[00:57:44] résultats et nous on utiliser l'argent
+[00:57:46] pour investir dans une usine de RAM qui
+[00:57:48] va revendre de une banque he làdessus
+[00:57:50] hein. Ah bah sûr,
+[00:57:51] je pense que Nvidia aujourd'hui
+[00:57:52] [raclement de gorge]
+[00:57:53] peut faire plus de quantitative easing
+[00:57:55] que la banque centrale américaine.
+[00:57:58] Tu vois, [rires] il doit avoir 500
+[00:58:00] milliards de de de de déploement pour
+[00:58:02] faire du B. La Fed, je pense qu'elle
+[00:58:04] sousraite à Nvidia l'impression
+[00:58:05] d'argent.
+[00:58:05] Non mais attends, tu vas voir bientôt tu
+[00:58:07] vas voir la Federal Bank of Nvidia et en
+[00:58:09] fait elle va
+[00:58:10] faut quand même imaginer le truc.
+[00:58:12] Nvidia, ils te garantissent quand tu
+[00:58:13] achètes leur GPU pour faire ça, ils te
+[00:58:15] garantissent une un chiffre d'affair en
+[00:58:17] plus quoi. Si tu le vends pas, c'est eux
+[00:58:19] qui te l'achèteront. Ouais, le le
+[00:58:21] l'opex, tu vois.
+[00:58:22] Ah oui, ça c'est c'est ouf.
+[00:58:24] Mais donc juste, qu'est-ce que ça veut
+[00:58:25] dire pour les allez pour les deux
+[00:58:26] derniers minutes, ça veut dire quoi sur
+[00:58:27] bien sûr, ce ne sont pas les avis
+[00:58:28] financiers, mais sur la suite. Est-ce
+[00:58:31] que pour vous la Rame Apocalypse, elle
+[00:58:32] va s'accentuer, elle va s'arrêter, elle
+[00:58:34] va ralentir ? C'est l'heure du kempf
+[00:58:37] contre Kempf.
+[00:58:38] Kemp k contre Kemp contre Kemp.
+[00:58:43] Mais c'est génial. Bah c'est de la
+[00:58:45] merde.
+[00:58:51] Mais évidemment que la RAM, elle va
+[00:58:52] baisser. Dipsic 4 points. Flash arrive
+[00:58:54] et montre qu'on peut utiliser beaucoup
+[00:58:56] moins de RAM pour chaque LLM. Et comme
+[00:58:59] d'habitude, tout le monde va leur voler
+[00:59:00] leur architecture, leur intelligence.
+[00:59:03] Les Chinois, ils sont en train de
+[00:59:04] fabriquer des centaines de de de
+[00:59:07] d'usines qui vont fabriquer de la RAM.
+[00:59:08] Donc évidemment ça va baisser et puis
+[00:59:10] surtout la hype de la de l'IA va
+[00:59:13] commencer un peu à descendre et on va en
+[00:59:14] avoir moins besoin. Donc il est évident
+[00:59:16] que moins de demande, plus de production
+[00:59:18] et des trucs qui sont bien plus
+[00:59:19] efficaces, la RAM ça va baisser. Mais
+[00:59:21] évidemment que la RAM ça va augmenter
+[00:59:23] parce que en fait les demandes de l'IA,
+[00:59:25] ça va continuer. Même mon boulanger, il
+[00:59:27] me demande de l'IA et puis les modèles
+[00:59:28] comme dips c'est cool. Mais comme c'est
+[00:59:30] les trucs développés par les Chinois,
+[00:59:31] personne ne va faire confiance. Open ça
+[00:59:33] va continuer. De toute façon, ils vont
+[00:59:35] aller jusqu'à leur IPO et donc jusqu'à
+[00:59:36] leur IPO l'année prochaine, on va avoir
+[00:59:38] de plus en plus de demandes de RAM. Et
+[00:59:40] puis les Chinois qui arrive, ils vont
+[00:59:41] jamais être capables de faire de la HBM.
+[00:59:43] Ils sont 10 ans en arrière. Les
+[00:59:44] Européens, ils sont pas là. Et surtout à
+[00:59:46] chaque fois tu dis "Ouais aux
+[00:59:47] investisseurs, je vais fabriquer de la
+[00:59:48] RAM". Jamais tu arrivries, tu es en
+[00:59:50] retard. Essayer de faire de la
+[00:59:52] construction, tout est en retard. La
+[00:59:53] RAM, ça va être la Qata encore 3 ans
+[00:59:56] parce que là, la PS5 a augmenté de prix.
+[00:59:58] Les Apple Néo, MacBook Néo, les MacBook
+[01:00:00] Air ont pris 200 €. Là on augmenté
+[01:00:03] les iPhone ont augmenté. Maintenant ils
+[01:00:04] disent que c'est de 5 à 25%.
+[01:00:06] Mais dis-toi, ils ont tenu le truc, ils
+[01:00:07] ont tenu le truc parce que Apple avait
+[01:00:09] acheté avant en plus Apple avait essayé
+[01:00:11] de faire de loquer le prix et du coup je
+[01:00:14] sais plus, je crois c'était SKX qui
+[01:00:15] avait dit non, vous êtes trop agressif,
+[01:00:16] on veut pas. Ce qui a précipité enfin tu
+[01:00:19] vois c'est un peu le bordel mais non moi
+[01:00:22] je pense des vrais effets sur les
+[01:00:23] couler. sûr, mais mais la RAM
+[01:00:26] aujourd'hui va moi enfin vu les archis
+[01:00:30] que je vois sortir quand je vois le DPS
+[01:00:32] 41 euh la pression en KVCh est est bien
+[01:00:37] moindre euh que un lama qu'un modèle d'
+[01:00:41] y a ne serait-ce que 6 mois et donc ça
+[01:00:43] ça va être investi euh de besoins en
+[01:00:46] compute
+[01:00:48] il y a des gros gains d'efficience qui
+[01:00:49] sont en train de se faire. le besoin. En
+[01:00:50] tout cas, ceux qui sont vraiment à la
+[01:00:52] frontière de l'efficience, c'est Dipsic,
+[01:00:53] hein, de mon point de vue. Les autres,
+[01:00:56] c'est sympa, mais dipsic, c'est vraiment
+[01:00:58] next level. Euh donc, il y a moyen que
+[01:01:02] ça machin. Par contre, l'Agantique
+[01:01:03] change énormément euh les économics de
+[01:01:06] l'IA parce que le game dans l'Ajantique,
+[01:01:08] c'est le cash et euh donc c'est-à-dire
+[01:01:12] la persistance du KV cash. Et qui dit
+[01:01:13] persistance, voilà, vous savez où ça va,
+[01:01:16] vous savez où va aller la prochain
+[01:01:17] crunch. Encore
+[01:01:18] non le prochain crunch c'est les
+[01:01:19] disques. Oui le stockage enfin plus que
+[01:01:21] plus que 10 le SSD
+[01:01:22] pour moi elle va s'accélérer. On va voir
+[01:01:24] ça de pire en pire mais doucement.
+[01:01:27] Donc c'est une décélération ça va ça va
+[01:01:30] 10 minutes d'accélération mais
+[01:01:31] accélération quand même augmentation de
+[01:01:32] la vitesse.
+[01:01:33] Augmentation en fait augmentation de la
+[01:01:35] vitesse. Ouais c'est moins moins moins
+[01:01:37] vite.
+[01:01:37] Ouais c'estàd qu'en fait on c'est c'est
+[01:01:39] que la la production supplémentaire ne
+[01:01:43] va juste rattraper la catastrophe qu'on
+[01:01:45] a. Donc on va pas partir en vraie totale
+[01:01:47] mais les prix ils vont pas bouger avant
+[01:01:49] 2 3 ans. Pour moi la la demande elle va
+[01:01:51] continuer à augmenter. Elle va augmenter
+[01:01:52] à 10 15 % par an alors que justement
+[01:01:57] sans des architectures à la dipsique ça
+[01:01:59] serait été 20 25 % donc ça va augmenter
+[01:02:01] doucement. La production supplémentaire
+[01:02:03] va permettre de le de ouais de faire que
+[01:02:08] ça part pas plus en ville. Si CXMT y
+[01:02:12] arrive, ça va rebaisser un peu la rame
+[01:02:15] pour
+[01:02:17] les joueurs, pour les gens qui font pas,
+[01:02:19] mais ça va ça va détendre un tout petit
+[01:02:21] peu le marché mais pas assez. Euh ça
+[01:02:23] c'est ce que je pense et je suis
+[01:02:24] d'accord que euh les SSD euh et les les
+[01:02:28] disques dur ça va euh empirer.
+[01:02:30] Il y a un truc aussi qui qu'il faut euh
+[01:02:32] comprendre, c'est que quand on regarde
+[01:02:33] un peu le euh le bil of matérial d'un
+[01:02:37] d'un déploiement euh IA quoi, euh il y a
+[01:02:39] eu énormément en fait d'infrastructures
+[01:02:42] euh on va dire qui était pendant 20 ans
+[01:02:45] fait de la virtu quoi qui est en fait
+[01:02:47] redirigé sur l'IA mais qui est pas
+[01:02:49] parfaitement pas tout à fait adapté à
+[01:02:51] l'IA. Ça marche évidemment, mais c'est
+[01:02:54] pas ce qui a de plus capital efficient
+[01:02:56] parce que dans un dans un mode enfin
+[01:02:59] quand on dessine un serveur de
+[01:03:00] virtualisation, on se dit qu'on va
+[01:03:02] stocker des bases de données dessus
+[01:03:03] quoi. Donc on veut de la RAM ECC truc un
+[01:03:07] KVC, on s'en on s'en fout, tu vois. Si
+[01:03:10] le KVCh il est corrompu,
+[01:03:11] bah tu régénères le bou qui manque et
+[01:03:13] c'est fini quoi. Donc c'est pas très
+[01:03:15] grave en dit en database c'est la
+[01:03:17] catastrophe. Donc il y a pareil pour les
+[01:03:19] processeurs qui sont avec énormément de
+[01:03:20] cœur. Nous on le voit he les machines
+[01:03:22] qu'on utilise euh une fois que tu as
+[01:03:23] loadé le modèle et que tu fais
+[01:03:24] l'inférence, tu utilise 3 % de la
+[01:03:26] machine quoi. Enfin XML elle avec VLLM
+[01:03:28] c'est autre chose.
+[01:03:31] Voilà.
+[01:03:32] Mais la machine, elle fait la tronche.
+[01:03:33] Mais euh bah quand tu commences à voir
+[01:03:35] Jasonaliz dans les traces, tu te dis que
+[01:03:37] bon [rires] euh mais du coup euh ça il y
+[01:03:40] a quand même aussi une mécanisme de de
+[01:03:43] toute chose égale par ailleurs et un peu
+[01:03:45] de sur étagère quoi. Euh qui du coup là
+[01:03:49] bon tant à Nvidia, ils font leur truc à
+[01:03:52] eux mais c'est pareil, tu vois les les
+[01:03:54] CPU Grace, c'est pas incroyable non plus
+[01:03:57] quoi. On verra pour verra mais en tout
+[01:03:58] cas Grace c'est pas le top of enfin
+[01:04:01] entre Grace et AMD je prends AMD. Moi
+[01:04:03] moi je remercie une vidé sur les noms
+[01:04:04] Grace Opper Verra Rubine Blackwell c'est
+[01:04:06] des vrais noms c'est pas des noms
+[01:04:08] bizarres avec ou 200 points scrab là tu
+[01:04:10] vois une signification quoi.
+[01:04:12] Intel aussi ils avaient des trucs
+[01:04:13] s'appelait Cascade Lake Alder Lake ils
+[01:04:15] ont GPU qui arrive là CR Lake truc là
+[01:04:19] donc toi tuestimes c'est quoi tes tes
+[01:04:21] prévisions ? Je pense que en fait ce qui
+[01:04:23] est intéressant c'est que du moment où
+[01:04:25] il y a un virage euh déjà l'agentique en
+[01:04:28] fait l'agentique favorise on peut
+[01:04:30] directement offloader les cavcaches.
+[01:04:33] Donc l'agentique en fait ce que ça va
+[01:04:34] faire c'est que ça va mettre une
+[01:04:34] pression sur tous les systèmes de
+[01:04:37] stockage les Wek, les DDN tous ces
+[01:04:41] trucs-là. Euh donc demande importante
+[01:04:44] puisque enfin là où dans des vieux
+[01:04:47] modèles à atteindre 100000 tokens de
+[01:04:50] contexte, c'était de dans le modèle ce
+[01:04:51] qu'on appelle rag. Donc c'estàdire
+[01:04:52] retrieval augmented generation. C'estàd
+[01:04:54] tu envoies ton PDF, tu lui dis alors
+[01:04:56] qu'est-ce qu'ils ont dit ? C'était
+[01:04:57] c'était l'usage il y a un an. Là c'est
+[01:04:59] donc pour arriver à 100000 tokens,
+[01:05:01] c'était plutôt rare. Euh cétait de
+[01:05:03] l'ordre du du cas particulier quoi. Là
+[01:05:06] pour l'agentique c'est quotidien. tu es
+[01:05:09] pour tous ceux qui ont vu le contexte
+[01:05:10] compaction machin, c'est quotidien. Donc
+[01:05:13] euh tu veux surtout pas regénérer un
+[01:05:15] contexte comme ça. Euh et comme c'est
+[01:05:17] multiturn euh tu veux en fait euh ne
+[01:05:20] calculer que le delta à chaque fois. Et
+[01:05:22] donc ça ça pose énormément de
+[01:05:23] contraintes. Le jeu là en ce moment
+[01:05:26] c'est euh parce que les cash ce qu'on
+[01:05:27] appelle les cash hit, donc c'est combien
+[01:05:29] de tokens sont cachés ? Tu es de l'ordre
+[01:05:31] de 99,8 %,7 99 % de token. Donc tu veux
+[01:05:35] surtout les persister.
+[01:05:38] Parce que quand le lendemain tu reviens
+[01:05:39] dans ta conversation et tu dis alors
+[01:05:41] reprenons que ce qu'on a fait hier et
+[01:05:43] que ça repréfile tout, c'est l'enfer
+[01:05:44] pour toi.
+[01:05:45] Donc ça crée une pression sur la ça va
+[01:05:47] créer une pression sur le stockage et
+[01:05:48] sur les interconnexions réseau puisque
+[01:05:50] il faut bien transm
+[01:05:53] et ben ouais moi j'ai expliqué le
+[01:05:54] [rires]
+[01:05:55] et donc la réponse c'est quoi ? C'est
+[01:05:56] quoi la trajectoire ?
+[01:05:57] C'est quoi la question ?
+[01:05:58] La question c'est la apocalypse. La ramp
+[01:06:00] apocalypse trajectoire du prix. Quand
+[01:06:01] est-ce que ça ça continue de monter ? Ça
+[01:06:03] stagne, ça redescend. Là par exemple,
+[01:06:04] moi si je vois dipsic, l'archite si elle
+[01:06:07] se généralise, je vais voir une alors je
+[01:06:09] mets en PI en tropique de côté puisqu'on
+[01:06:11] connaît pas. Mais en tout cas sur l'open
+[01:06:13] source, moi je vois une stabilisation
+[01:06:16] du besoin de HBM. Euh
+[01:06:19] j'espère parce que en fait la pression
+[01:06:21] Kavk c'est moins. Après tu as une
+[01:06:23] mécanique aussi de mutualisation de la
+[01:06:25] bande passante quand tu fais bon donc le
+[01:06:28] diable est dans le détail mais en tout
+[01:06:29] cas c'est ces contraintes elles sont
+[01:06:30] poussées par des enfin je veux dire
+[01:06:32] c'est ces effets sont créés par des
+[01:06:34] contraintes d'architecture he pour être
+[01:06:35] clair quand un cache lama 31 8B ça fait
+[01:06:40] 15 Go pour une conversation on va dire
+[01:06:43] normale 15 Go faut se les balader quoi.
+[01:06:45] Pareil toutes les architectures de ce
+[01:06:46] qu'on appelle préfit des codes des
+[01:06:48] agrégations. Ça ça marchait très bien
+[01:06:50] pour le rag parce que le rag c'était
+[01:06:52] principalement j'envois un PDF et après
+[01:06:53] je pose des question. Là dans un dans
+[01:06:55] dans un mode agentique, c'est plus tout
+[01:06:57] à fait intéressant. Et donc le prix dit
+[01:07:00] le temps
+[01:07:00] il veut pas répondre à ta question.
+[01:07:02] Écoute, c'est un conseil. [rires]
+[01:07:04] Euh moi je pense que ça va se
+[01:07:06] stabiliser.
+[01:07:07] OK. OK, ça marche. En tout cas, pour
+[01:07:09] finir hein, par contre les SSD,
+[01:07:11] ça va monter. Ceci n'est pas un avis
+[01:07:14] financier. Euh vous prenez ça sous vos
+[01:07:16] propres responsabilités. Euh non mais
+[01:07:18] donc la rame apocalypse là c'est qu'il y
+[01:07:20] en a pas assez mais si le marché li
+[01:07:21] s'écroule ce sera une rame à gueddon
+[01:07:23] hein. Ça sera là tous les
+[01:07:25] investissements vont s'écrouler. C'est
+[01:07:26] intéressant. Ça va être là ça va être là
+[01:07:28] on va ça va plus ça vien à coûter. Ce
+[01:07:30] qui est chiant par contre avec l'HBM
+[01:07:31] c'est qu'elle vu qu'elle est sur le chip
+[01:07:32] alors que la DDR tu pourras tu vois.
+[01:07:34] Mais cela dit, là on en est euh enfin
+[01:07:36] pour être très clair hein, les gens
+[01:07:37] rachètent de la DDR4 euh de la ben
+[01:07:40] voilà, MTA, ils ont ils ont considéré
+[01:07:42] que c'était plus moins cher de faire
+[01:07:44] spécialement un chip pour mettre de la
+[01:07:46] DDR4 sur des sur des cartes DDR5 euh
+[01:07:49] parce que ça coûtait moins cher. Nous,
+[01:07:50] on a nous les machines qu'on a fait ici
+[01:07:52] en DDR5 ECC, de loin de loin dans
+[01:07:56] certaines machines, le plus cher de la
+[01:07:57] machine c'est la RAM. Ouais,
+[01:07:58] c'est même pas le GPU quoi.
+[01:07:59] C'est ça qui est important, c'est que
+[01:08:00] aujourd'hui il y a plein de cas où la
+[01:08:02] RAM,
+[01:08:02] c'est la moitié du prix de la machine.
+[01:08:04] Et ben écoute, on se marre,
+[01:08:06] on se marre bien, on se marre bien.
+[01:08:07] Écoutez, voilà, c on
+[01:08:08] avait pas dit pour à la French qu'on
+[01:08:10] parlait pas trop d'IA. On est obligé
+[01:08:11] d'en parler. C'est pas vrai hein. Et à
+[01:08:15] la French le 3 décembre, on fait gagner
+[01:08:16] une barrette de Ram.
+[01:08:17] Non, pas celle-là. Celle-là. [rires]
+[01:08:19] Non, mais tiens,
+[01:08:19] alors moi, j'ai quand même une question
+[01:08:20] pour finir, hein. Mais ça se fait encore
+[01:08:23] les trucs avec des diodes là, des LEDS,
+[01:08:26] la Jacky Ram quoi ?
+[01:08:26] Regarde. C'est intéressant. Regarde,
+[01:08:28] ça c'est intéressant.
+[01:08:29] Regarde, tu as l'impression que c'est
+[01:08:30] c'est un truc de Jack. C'est du tuning.
+[01:08:33] Tuning. Attends,
+[01:08:34] d'ailleurs tu vois par exemple
+[01:08:35] la5 GTI de la RAM. C'est
+[01:08:38] Ah non, mais j'adore Dominator Call of
+[01:08:40] Duty [rires] Edition, tu vois.
+[01:08:42] Mais mais cela dit, elle s'appelle Fury.
+[01:08:43] Celle-là c'est une RAM serveur. Euh ça
+[01:08:46] c'est juste aujourd'hui là tu ne peux
+[01:08:48] pas en acheter. Là je suis obligé de les
+[01:08:50] acheter des fois sur le Boncoin et tout
+[01:08:51] parce qu'il y en a pas. marché noir.
+[01:08:53] Bravo.
+[01:08:53] Tu vas tu vas sur Non mais tu vas sur
+[01:08:57] beaucoup d'argent arrêter de faire du
+[01:08:59] trafic de drop et de d'armes. [rires]
+[01:09:02] Commencez à faire du trafic de RAM
+[01:09:04] beaucoup plus rentable. C'est de la
+[01:09:06] 6400. Bon courage pour en trouver.
+[01:09:09] C'était à la French sur la Rapocalypse.
+[01:09:11] Voilà maintenant vous comprenez pourquoi
+[01:09:12] vos PC, vos téléphones, vos ordinateurs
+[01:09:15] ont pris vos frigos
+[01:09:17] ont pris 200 300 400 € et puis voilà.
+[01:09:20] Bah écoutez, on a passé un bon moment.
+[01:09:22] On a expliqué est-ce qu'on a été
+[01:09:23] vraiment si pédagogique pour simplifier
+[01:09:25] ?
+[01:09:25] Grave que oui.
+[01:09:26] Ah ouais. Alors là si vous
+[01:09:29] si vous avez rien compris, franchement
+[01:09:31] euh on peut pas tout faire non plus
+[01:09:33] quoi. À un moment donné, il faut que
+[01:09:34] vous nous aidiez. [rires] Pourtant
+[01:09:36] simple
+[01:09:36] parce que vous savez pas
+[01:09:38] mais il faut les tourner les épisodes
+[01:09:40] hein. Et quand on en est au 8e de la
+[01:09:42] journée à peu près quelque chose comme
+[01:09:44] ça,
+[01:09:44] un truc comme ça,
+[01:09:45] hein. Vous imaginez pas l'énergie ? Là,
+[01:09:47] on fait quand même un un regardez JB,
+[01:09:51] il y en a plus, tu vois. Donc achetez le
+[01:09:53] disque de Sopia Sotomayor [rires]
+[01:09:55] pour ça qu'on pour ceux qu'on la rêve.
+[01:09:57] Et voilà, c'est le moment pour pouvoir
+[01:10:00] faire justement le ripo du guerrier.
+[01:10:05] Wouh
+[01:10:06] ! [musique]
+[01:10:13] Ron du guerrier.
+[01:10:16] Et bien écoutez mes chers amis, euh
+[01:10:18] cette semaine j'ai envie de vous parler
+[01:10:19] d'un petit truc sympa. Alors une fois
+[01:10:21] n'est pas coutume, malheureusement deux
+[01:10:23] fois n'est pas coutume, ça va être
+[01:10:23] encore un ripo Google mais j'avais envie
+[01:10:25] d'en parler parce que c'est un repo
+[01:10:28] qui s'appelle S2. Donc
+[01:10:29] Googleitop.com/google/s2.
+[01:10:32] Qu'est-ce que c'est S2 ? Alors vous
+[01:10:33] allez voir, c'est passionnant. Euh c'est
+[01:10:35] une librairie euh d'indexation
+[01:10:38] géographique. Donc le principe euh
+[01:10:41] imaginez vous avez besoin euh euh
+[01:10:43] d'indexer des points GPS par exemple.
+[01:10:46] Euh bah S2 ça sert à ça. Ça sert de dire
+[01:10:48] est-ce que par exemple les points qui
+[01:10:49] sont ici sont euh dans par exemple ce
+[01:10:53] carré. Euh comment ça marche S2 ? S2 ça
+[01:10:56] marche avec ce qu'on appelle des courbes
+[01:10:57] de Hilberg. Donc le principe c'est qu'on
+[01:10:59] va prendre la planète, on va la projeter
+[01:11:01] sur un cube et dans ce cube en fait on
+[01:11:04] va faire des courbes de Hilber. Donc des
+[01:11:05] courbes de Hilber, imaginez une courbe,
+[01:11:06] en fait c'est une courbe, une courbe
+[01:11:07] d'Hber, c'est une courbe qui passe par
+[01:11:08] tous les points. Donc c'est-à-dire elle
+[01:11:10] va faire comme ça et puis elle revient
+[01:11:12] et en fait dans chaque petite ligne, il
+[01:11:14] y a elle-même la même chose, des petits
+[01:11:16] courbes et cetera et cetera et cetera.
+[01:11:17] Donc on peut descendre en précision.
+[01:11:20] Pourquoi à quoi ça sert ça ? Ça sert à
+[01:11:22] avoir des propri ça a des propriétés
+[01:11:24] mathématiques qui font que la recherche
+[01:11:26] spatiale devient extrêmement rapide.
+[01:11:28] Euh et donc alors il y a aussi une
+[01:11:30] alternative qui s'appelle si vous êtes
+[01:11:31] curieux qui s'appelle H3 de chez Uber
+[01:11:34] qui fonctionne alors contrairement à à
+[01:11:36] S2 qui qui est sous forme de donc de
+[01:11:38] carré, H3 c'est plutôt des hexagones euh
+[01:11:42] mais on est dans le même principe.
+[01:11:44] Euh et voilà, c'était mon petit ripo
+[01:11:46] sympa. C'est une euh, on va dire une
+[01:11:48] technologie S2 qui a été extrêmement
+[01:11:51] importante pour toutes les qui est
+[01:11:52] d'ailleurs extrêmement importante pour
+[01:11:52] toutes les boîtes qui font euh du
+[01:11:54] géospatial et je voulais vous en parler
+[01:11:57] cette semaine. On se retrouve la semaine
+[01:11:59] prochaine pour un autre épisode sur un
+[01:12:01] enjeu de la tech. C'était à la French. À
+[01:12:02] la semaine prochaine. Salut.
+[01:12:03] Ciao.
+[01:12:04] Bienvenue dans à la French, l'épisode
+[01:12:06] qui a de la mémoire. éode.
+[01:12:08] Après, ils ont dit des f mais c'est
+[01:12:11] juste que je m'en suis rendu compte le
+[01:12:12] lendemain hein. Si j'avais été moins
+[01:12:14] alcoolisé, je me serais arrêté hein.
+[01:12:16] [rires]
+[01:12:17] Alors, on va prendre de on va parler de
+[01:12:19] fuite mais plutôt de fuite de courant
+[01:12:21] cette fois-ci que de fuite de quand vous
+[01:12:23] m'avez percuté avec votre voiture à 220
+[01:12:25] [musique] que je me suis dit fallait que
+[01:12:26] je m'arrête. [rires]
+[01:12:28] Il y a pas d'élite de fite, il y a juste
+[01:12:31] attence.
+[01:12:31] C'est quand votre vélo m'a percuté ?
+[01:12:32] C'est quand votre vélo m'a percuté à
+[01:12:33] 220. Ah bah relativement, on peut pas
+[01:12:35] savoir. Bah ouais. deè lo de Newton
+[01:12:37] action 3è action action monsieur hein
+[01:12:39] donc je porte plainte

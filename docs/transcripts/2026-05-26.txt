@@ -1,0 +1,3071 @@
+Comment OpenAI prépare sa révolution
+https://www.youtube.com/watch?v=MeMydRPS63g
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Dans cet
+[00:00:03] épisode, on reçoit un membre de l'une
+[00:00:05] des boîtes les plus iconiques du moment,
+[00:00:07] Open AI, et il va nous expliquer comment
+[00:00:09] il développe des produits tech à
+[00:00:11] l'intérieur de celle-ci et tout ça à la
+[00:00:13] French. On y va.
+[00:00:31] Alors, c'est parti pour cet épisode et
+[00:00:32] on va deviner notre invité avec vous le
+[00:00:34] connaissez ce jeu du 4 à la suite
+[00:00:36] détourné hein, ce 4 à la suite en mode
+[00:00:38] question pour un champion tout ça tout
+[00:00:39] ça hein.
+[00:00:40] Donc voilà pour 4
+[00:00:41] il existe encore Julien Le Per et
+[00:00:42] ou je crois qu'il existe
+[00:00:45] ça passe encore
+[00:00:45] et le 12 juin pour notre soirée on va
+[00:00:47] l'inviter. Tu sais quoi Julien Le qui
+[00:00:49] nous fera le 4 à la suite.
+[00:00:50] Il nous fera le 4 à la suite. Ah ça
+[00:00:51] serait beau. Ça serait beau que ça soit
+[00:00:53] lui le fasse.
+[00:00:53] Maintenant qu'on l'a dit, on doit le
+[00:00:54] faire.
+[00:00:54] Ah oui oui oui oui oui oui oui oui oui
+[00:00:56] oui. Ah oui oui oui oui oui oui oui.
+[00:00:58] Allez pour quatre points. Vous vous
+[00:01:00] rappelez dans les commentaires, vous
+[00:01:01] nous dites si vous l'avez en 4 points,
+[00:01:02] tr points, de points ou un point. Euh il
+[00:01:04] y en a qui l'avaient même au générique,
+[00:01:05] il ils voulaient avoir cin points. Donc
+[00:01:07] voilà, allez c'est parti pour quatre
+[00:01:09] points. Ingénieur français, passionné
+[00:01:10] l'univers des développeurs. Je fais mes
+[00:01:12] premières armes majeures dans
+[00:01:13] l'entrepreneuriat à Paris en 2009 au
+[00:01:15] côté de Tarik Crim où je confonde un
+[00:01:18] projet très ambitieux, un système
+[00:01:20] d'exploitation, un OS ultra léger pour
+[00:01:22] le web et pour le cloud conçu notamment
+[00:01:24] pour la nouvelle génération des netbook.
+[00:01:27] Cette première cette première aventure
+[00:01:28] s'appelait Jolly Cloud. J'étais le city
+[00:01:31] de Jolly Cloud pour 4 points. Je l'ai
+[00:01:34] parce que j'ai j'ai voilà hein, j'ai
+[00:01:36] fait partie du
+[00:01:37] Mais ouais mais ouais mais bon j'ai
+[00:01:39] connu la
+[00:01:39] tout personne que
+[00:01:40] tout le monde ne l'a pas tout le monde
+[00:01:41] ne l'a pas. Allez pense aux autres.
+[00:01:42] Voilà fort de mon expérience je m'envole
+[00:01:44] pour la Californie où je rejoins le
+[00:01:46] réseau social à l'oiseau bleu
+[00:01:48] aujourd'hui devenu X. Mon rôle est
+[00:01:51] hautement stratégique. Je deviens
+[00:01:52] responsable mondiable des relations avec
+[00:01:55] les développeurs Head of Devrel. Euh ma
+[00:01:58] mission est alors de parcourir le monde
+[00:02:00] pour animer la communauté et
+[00:02:03] restructurer l'accès aux API de cette
+[00:02:05] plateforme de micro blogging
+[00:02:08] incontournable.
+[00:02:10] Voilà point. Ah
+[00:02:11] voilà
+[00:02:12] à l'époque à l'époque où il y avait
+[00:02:13] encore des humains sur Twitter.
+[00:02:15] [raclement de gorge][rires]
+[00:02:18] pour deux points. Je poursuis mon
+[00:02:19] ascension dans la S Colon Vallée en
+[00:02:21] rejoignant Stripe, la licorne de la
+[00:02:22] fintech fondée par les frères Colinson,
+[00:02:25] devenu l'infrastructure de paiement
+[00:02:26] incontournable du web. Pendant 5 ans, je
+[00:02:29] dirige la développeur plateforme et les
+[00:02:30] relations des développeurs. C'est là-bas
+[00:02:32] que je perfectionne l'art de créer des
+[00:02:33] outils simples et fluides pour des
+[00:02:35] millions d'entreprises qui intègre du
+[00:02:37] code pour encaisser de l'argent en
+[00:02:38] ligne. Allez, pour un point pour ceux
+[00:02:40] qui l'ont pas encore. Aujourd'hui, je
+[00:02:41] suis l'un des français les plus
+[00:02:42] influents de la tech mondiale.
+[00:02:43] Travaillant au cœur de l'entreprise qui
+[00:02:45] a bouleversé notre quotidien avec Chat
+[00:02:46] GPT. En tant que head of developer
+[00:02:49] experience, c'est moi que l'on voit
+[00:02:50] régulièrement sur scène au côté de
+[00:02:52] Samaltman dans les démos et sur les
+[00:02:54] conférences mondiales, les devds pour
+[00:02:55] con et présenter les toutes dernières
+[00:02:57] innovations en intelligence artificielle
+[00:02:59] d'open AI. Visage incontournable sur la
+[00:03:02] scène internationale. Je suis je suis
+[00:03:05] Romain
+[00:03:11] Salut Romain.
+[00:03:13] Salut.
+[00:03:13] Comment vas-tu
+[00:03:14] ? Très bien. Ravi d'être parmi vous. Ça
+[00:03:16] fait longtemps qu'on s'est pas vu.
+[00:03:17] Et ben écoute, ça fait très longtemps
+[00:03:18] qu'on s'est pas vu. Moi c'est Steve, tu
+[00:03:19] nous avais introduit à l'époque où je
+[00:03:21] faisais Webshell.
+[00:03:22] On essayait de faire une API d'API, un
+[00:03:24] OS du web et tu m'as dit "Attends, il y
+[00:03:25] a des mecs qui le font mieux."
+[00:03:25] C'est grâce à moi que vous connaissez.
+[00:03:26] Ouais, c'est grâce à toi. Tu m'as dit "Y
+[00:03:28] mecs qui font mieux que vous." [rires]
+[00:03:31] Sympa, Steve comme d'hab.
+[00:03:33] Mais mais c'est grâce à toi qu'on a
+[00:03:35] pivoté en haut .io parce que tu avais
+[00:03:36] dit "Les gars, ce que vous avez fait,
+[00:03:37] votre gros JavaScript SDK, il est super
+[00:03:39] cool. Euh par contre, il y a que la
+[00:03:42] partie haut haute qui est vraiment cool
+[00:03:43] et où on a galéré." J'ai Ah ! et
+[00:03:45] c'est ça qui nous a fait pivoter et
+[00:03:46] finalement faire un truc beaucoup mieux
+[00:03:47] que ce qu'on avait fait. Donc merci
+[00:03:48] trop bien.
+[00:03:49] Ça fait plaisir d'être en France
+[00:03:51] carrément et je sais que ça fait
+[00:03:52] plusieurs semaines qu'on parlait de
+[00:03:53] faire cet épisode ensemble
+[00:03:54] et ouais on l'a fait un peu à la volée.
+[00:03:56] On dira pas ce qui dans ce qui se
+[00:03:57] passait backstage mais c'était très à la
+[00:03:59] volée. Mais écoute c'est là on a profité
+[00:04:01] de ta présence.
+[00:04:02] Tu tu voyages beaucoup ?
+[00:04:03] Pas mal. Ouais en fait ça dépend des
+[00:04:04] périodes. Il y a eu des périodes où les
+[00:04:06] derniers mois par exemple j'étais
+[00:04:07] beaucoup à San Francisco. On parlera
+[00:04:08] sans doute Codex donc très très locked
+[00:04:11] in on va dire sur Codex. Et là un peu
+[00:04:13] c'est la période où en gros il y a
+[00:04:14] tellement de momentum qu'il y a beaucoup
+[00:04:15] de d'événements auquels parler. Ouais.
+[00:04:18] C'est cool d'être de passage à Paris.
+[00:04:19] Là on a deux miles maxers. Là [rires]
+[00:04:21] c'est pas des token maxers, c'est des
+[00:04:22] miles maxers en terme de de bah de
+[00:04:25] déplacement. Ouais. Non c'est cool. Et
+[00:04:27] puis open vous avez des locaux à Paris.
+[00:04:28] C'est ça.
+[00:04:29] On a des locaux à Paris. On a un bureau
+[00:04:30] qui grandit très bien. Je crois qu'on a
+[00:04:31] maintenant 35 personnes à Paris.
+[00:04:33] C'est où ?
+[00:04:34] Juste à côté d'ici près d'opéra. Et on a
+[00:04:36] pas mal de gens qui sont notamment des
+[00:04:38] ingénieurs, tu vois, des forward DPO
+[00:04:39] engineers, un peu le rôle à la mode euh
+[00:04:41] qui permet justement d'aider les
+[00:04:42] entreprises à déployer les euh et
+[00:04:44] cetera. Donc on a à peu près toutes les
+[00:04:46] fonctions qui sont présentées ici à
+[00:04:47] Paris.
+[00:04:47] Ben écoute, c'est assez cool parce que
+[00:04:49] euh Open A, c'est une boîte assez
+[00:04:50] incroyable mais toi aussi tu as une
+[00:04:51] carrière assez incroyable parce que tu
+[00:04:53] as fait quoi ? Tu as fait euh Joli
+[00:04:55] Cloud, donc vraiment c'était Chrome OS
+[00:04:58] avant avant Google quoi. Vraiment
+[00:04:59] c'était hyper visionnaire. Euh Twitter,
+[00:05:01] donc c'est là que je te recevais au
+[00:05:03] conférence à Paydou où tu étais connu
+[00:05:04] pour faire tes démos la pay Twitter,
+[00:05:06] drone même Bitcoin, je me rappelais ça.
+[00:05:09] Tu
+[00:05:09] faisais
+[00:05:09] peut-être au tout début ou
+[00:05:10] au tout début. Ouais. Tu faisais des
+[00:05:11] démos où le selon le le cours du
+[00:05:13] Bitcoin, [rires] le drone montait ou
+[00:05:15] descendait. Alors attention les
+[00:05:16] plafonds, fallait faire gaffe tout ça.
+[00:05:18] Et puis moi il y a un truc assez ouf,
+[00:05:20] c'est que quand tu es allé chez Stripe,
+[00:05:22] il a eu sa dépêche Tech Crunch. Tech
+[00:05:24] Crunch a fait un article. Je me souviens
+[00:05:26] pour dire Romain Huette part de chez
+[00:05:29] Twitter pour arriver chez Stripe avec
+[00:05:32] Patrick Colison. Donc donc c'est assez
+[00:05:35] ouf. Et tu as travaillé auprès de lui,
+[00:05:36] tu étais genre le bureau juste derrière,
+[00:05:37] c'est ça ?
+[00:05:38] Ouais. Ouais. Bah dans les débuts de
+[00:05:39] Stripe que j'ai rejoint, je crois qu'on
+[00:05:41] était à peu près 200 personnes mais
+[00:05:42] c'était encore US et Canada je crois
+[00:05:45] pour pour le produit. Donc en fait
+[00:05:47] c'était en betta au UK mais l'Europe
+[00:05:49] notamment Paris n'avait pas encore eu le
+[00:05:51] produit qu'il connaissent maintenant.
+[00:05:53] Donc ouais le bureau était très petit.
+[00:05:54] J'étais avec Patrick et John et ils
+[00:05:55] étaient toujours très très dans les
+[00:05:56] détails à l'époque hein. Il ils le sont
+[00:05:58] encore je pense assez maintenant mais
+[00:06:00] très très dans les détails même sur la
+[00:06:01] doc développeur sur laquelle je
+[00:06:03] travaillais qui est devenu par la suite
+[00:06:04] assez assez connu finalement un peu
+[00:06:05] comme une référence.
+[00:06:07] Patrick et John était toujours derrière
+[00:06:08] un peu les petits détails quoi.
+[00:06:09] Nous dans les Conf Payz dès que ça
+[00:06:11] parlait d'expérience développeur de docs
+[00:06:13] c'était que stripe tout le temps. Stripe
+[00:06:14] stripe stripe stripe.
+[00:06:15] Peut-être petite précision
+[00:06:17] Patrick et John Collison c'est les
+[00:06:19] Colins sont pour toi du coup. [rires]
+[00:06:22] Colinon je voulais recouper parce que je
+[00:06:24] sais que
+[00:06:24] on va le découper en même et Colinon
+[00:06:26] [rires] Colinon Colinon
+[00:06:28] Col Colignon Station
+[00:06:30] donc et et non et puis avec une culture
+[00:06:32] assez ouf, ils avaient une bibliothèque,
+[00:06:33] ils ont créé une société d'édition.
+[00:06:35] Ouais.
+[00:06:35] Et enfin vraiment la culture Stripe,
+[00:06:38] elle est assez forte. Je me rappelle
+[00:06:39] quand j'essayé de t'inviter en devril
+[00:06:40] pour venir parler à des confres, tu
+[00:06:41] disais attends nous on a une vision plus
+[00:06:43] outil, plus plateforme que aller parler
+[00:06:45] au conf à la toulio quoi.
+[00:06:47] Euh et ça tu le retrouves un peu chez
+[00:06:48] Open j'ai vraiment l'impression que le
+[00:06:50] but c'est vraiment de scaler
+[00:06:51] l'expérience développeur quoi.
+[00:06:53] Ouais complètement. Et je pense que les
+[00:06:54] euh quand on revient sur la mission par
+[00:06:56] exemple de d'open AI qui est avant tout
+[00:06:57] de tu vois de créer cette EGI et la
+[00:06:59] distribué euh on sait pertinemment
+[00:07:01] depuis longtemps que les développeurs
+[00:07:03] ont une une valeur ajoutée énorme dans
+[00:07:05] dans le dans cette mission et d'ailleurs
+[00:07:08] peu de gens savent ça je crois mais l'PI
+[00:07:09] d'Opony AI c'est le premier produit qui
+[00:07:11] est sorti par Open AI avant même chat
+[00:07:12] GPT
+[00:07:13] donc c'est une API first compagnie
+[00:07:15] exactement
+[00:07:15] c'est une API API first
+[00:07:17] qui évidemment est devenue très
+[00:07:18] populaire pour tout le monde avec chat
+[00:07:19] GPT quoi. Mais mais dès 2020, le premier
+[00:07:22] produit d'Open AI, c'était avant tout,
+[00:07:23] on a CLLM, ils ont l'air de faire plein
+[00:07:26] de choses et à peu près tout. Qu'est-ce
+[00:07:27] qu'on pourrait en faire ? Autant laisser
+[00:07:29] les développeurs, essayer de trouver un
+[00:07:30] peu les meilleurs use case finalement.
+[00:07:32] Et donc, tu fais quoi ? 4 ans chez
+[00:07:33] Stripe, c'est ça ?
+[00:07:34] Un peu plus, j'ai fait presque 5 ans.
+[00:07:35] Et ensuite, moi il y a une histoire qui
+[00:07:36] assez ouf, c'est comment alors je veux
+[00:07:38] pas dire que tu as été recruté ou
+[00:07:39] comment tu es allé chez Open AI, c'est
+[00:07:41] assez c'est assez intéressant quoi.
+[00:07:43] Enfin, c'était pas prévu à la base.
+[00:07:44] Non, pas du tout. Et euh et d'ailleurs
+[00:07:46] après avoir quitté Stripe, mon ambition
+[00:07:48] c'était de redevenir fondateur. Donc
+[00:07:49] c'était vraiment le plan. Et donc
+[00:07:51] j'avais commencé à avancer sur plusieurs
+[00:07:53] idées, notamment une sur les stable
+[00:07:55] coin, donc en crypto parce que je voyais
+[00:07:57] bien justement un des freins pour Stripe
+[00:07:59] pour aller à l'international, c'est
+[00:08:01] justement d'avoir toutes ces licences
+[00:08:02] bancaires et notamment aussi servir des
+[00:08:04] pays qui étaient pas bien servis par
+[00:08:05] l'infrastructure bancaire. Donc
+[00:08:06] évidemment, la crypto est un un space
+[00:08:09] très large, mais la partie stable coin
+[00:08:11] en fait, c'était quelque chose qui était
+[00:08:12] assez nacent à l'époque. Donc j'ai
+[00:08:14] passer pas mal de temps là-dessus à
+[00:08:16] justement essayer de voir comment est-ce
+[00:08:17] que tu prends le meilleur des deux
+[00:08:18] mondes. Et en parallèle, Chat GPT est
+[00:08:21] sorti, j'ai commencé à m'intéresser de
+[00:08:23] plus en plus évidemment au LLM.
+[00:08:26] Maintenant, ça paraît un peu futile avec
+[00:08:28] leur cul, mais je commence à imaginer un
+[00:08:29] futur dans lequel les AI agents allaient
+[00:08:31] fonctionner et aller utiliser des des
+[00:08:32] stable coins pour transactionner.
+[00:08:35] Maintenant, c'est un futur auquel on
+[00:08:36] arrive mais clairement à l'époque, les
+[00:08:37] modèles n'aient pas encore assez bons
+[00:08:39] pour pour fonctionner. Je passais un peu
+[00:08:41] de temps avec Stan aussi qui était en
+[00:08:42] train de monter Dust à l'époque et euh
+[00:08:45] [grognement] et donc j'étais dans cette
+[00:08:46] démarche entrepreneuriale à
+[00:08:47] l'intersection de AI et et Stable Coins
+[00:08:50] et je passais l'essentiel de mon temps à
+[00:08:52] New York à ce moment-là dans les bureaux
+[00:08:53] de Thrive Capital qui sont aussi des
+[00:08:54] investisseurs dans dans Open AI et dans
+[00:08:56] Stripe. Et c'est un peu comme ça que la
+[00:08:58] connexion s'est faite, passer un peu de
+[00:08:59] temps avec les leaders d'ophil notamment
+[00:09:02] Brad Light Cap qui est notre CEO et puis
+[00:09:05] Sam, Mira, Greg et et les autres. Et
+[00:09:06] c'est un peu comme ça que je me suis
+[00:09:07] rendu compte de la densité de talent
+[00:09:09] qu'il y avait chez Open Ai et c'était
+[00:09:11] pas le plan à la base de rejoindre Open
+[00:09:12] Ai parce que je voulais vraiment être
+[00:09:14] funder à nouveau et puis en fait je me
+[00:09:15] suis dit c'était l'opportunité énorme de
+[00:09:17] de rejoindre ces gens quoi.
+[00:09:18] Donc en gros tu voulais monter une
+[00:09:19] boîte, tu les fréquentais, tu leuras dit
+[00:09:21] qu'est-ce que je peux faire avec Open AI
+[00:09:22] ? Et ils t'ont dit mais qu'est-ce que
+[00:09:24] vous vous pouvez faire pour Open AI ?
+[00:09:26] Ouais ben en fait c'est arrivé un peu
+[00:09:27] naturellement et je pense que c'était
+[00:09:28] pour ça que ça a fonctionné aussi. Comme
+[00:09:30] j'étais tellement focalisé sur mes
+[00:09:32] projets et pas du tout l'idée de
+[00:09:34] rejoindre une autre. Je je je donnais la
+[00:09:37] plupart de mes idées à Open pour enfin
+[00:09:38] c'est vraiment ce que vous devriez faire
+[00:09:39] pour les développeurs. Enfin, c'était
+[00:09:40] l'idée de le de l'intro en fait à la
+[00:09:43] base hein, c'était euh c'était la team
+[00:09:44] de de Josh de Thrive avec la avec Brad,
+[00:09:47] c'était est-ce que tu peux passer un peu
+[00:09:48] de temps avec la team chez Open pour le
+[00:09:49] montrer un peu ce que tu as fait chez
+[00:09:50] Stripe et de quoi il pourraient
+[00:09:52] bénéficier aussi ? Et donc après avoir
+[00:09:53] passé de 3 4 5 6 conversations avec eux,
+[00:09:56] bah on s'est naturellement rapproché. On
+[00:09:58] s'est dit un truc énorme à faire pour
+[00:09:59] open quoi.
+[00:10:00] OK. Ben non ben franchement super cool.
+[00:10:01] Ça fait combien de temps que tu es opené
+[00:10:02] ?
+[00:10:03] Presque 3 ans maintenant. 3 ans. Bah
+[00:10:04] félicitations open d'avoir un quelqu'un
+[00:10:06] comme toi [rires]
+[00:10:07] avec eux et on te voit dans les démos.
+[00:10:09] C'est moi c'est c'est assez ouf. Enfin à
+[00:10:10] chaque fois il dit "Ah mais il parlait
+[00:10:11] pas à tes con ce mec là". Et je regarde
+[00:10:13] Samtman Romain U et toute enfin et toute
+[00:10:16] l'équipe donc c'est cool.
+[00:10:17] Mais déjà à l'époque de Stripe était
+[00:10:19] très
+[00:10:21] Ouais mais Strike c'est pas enfin c'est
+[00:10:22] moins grand public quand même. Enfin tu
+[00:10:23] vois
+[00:10:24] j'entends mais mais tu avais il y avait
+[00:10:26] déjà une culture en tout cas à l'époque
+[00:10:28] où on te voyait vraiment. Ouais, c'est
+[00:10:30] vrai mais ça rentrait c'est quand même
+[00:10:32] une boîte pour des développeurs. Tu
+[00:10:33] vois, tu parlais de Twi qui a été le
+[00:10:34] premier quias tu as Stripe, tu as quand
+[00:10:37] même des boîtes. Déjà des démos très je
+[00:10:39] me souviens très bien les démos enf en
+[00:10:41] tout cas les présentations qu'il faisait
+[00:10:42] c'était très visuel, très ludique, ça
+[00:10:45] buzait parce que c'était pas à temps
+[00:10:48] c'était la démo elle-même qui avait une
+[00:10:50] je trouvais ça je trouvais ça fascinant
+[00:10:51] à l'époque.
+[00:10:52] Merci. Ouais, je pense qu' ce qui a
+[00:10:53] beaucoup changé entre un Stripe et un
+[00:10:54] Open aussi, c'est l'étendue des
+[00:10:56] possibles quoi. C'estàd que même si
+[00:10:57] Stripe avait toutes les briques
+[00:10:59] qui s'ajoutaient pour créer une
+[00:11:01] marketplace, pour créer un SAS, pour
+[00:11:02] créer des souscriptions et cetera, au
+[00:11:04] final, ça restait quand même une
+[00:11:06] plateforme et une infrastructure pour
+[00:11:07] faire bouger de l'argent et faire et
+[00:11:08] bouger de l'argent. Et donc souvent en
+[00:11:10] fait, ça arrivait à un stade différent
+[00:11:12] dans la vie d'entreprise. Par exemple,
+[00:11:13] quelqu'un allait créer son produit,
+[00:11:14] aller avoir son MVP, aller avoir de
+[00:11:16] l'attraction et aller se dire "Ah bah
+[00:11:17] c'est le moment de le monétiser, donc
+[00:11:18] c'est le moment où je ramène Stripe."
+[00:11:20] Ouais.
+[00:11:20] Donc c'était un peu plus tard. Alors
+[00:11:21] qu'en fait ce qui se passe avec une API
+[00:11:24] et des produits comme Open AI, c'est que
+[00:11:25] maintenant bah déjà l'PI à la base
+[00:11:27] c'était je réinvente mon produit pour
+[00:11:29] qu'il soit nativement AI quoi. Et
+[00:11:33] maintenant avec des outils comme Codex,
+[00:11:34] c'est genre le jour 1, je commence à le
+[00:11:35] créer avec de l'AI. Donc finalement, on
+[00:11:37] intervient bien plus tôt dans le
+[00:11:39] dans la durée de vie et puis ouais, le
+[00:11:41] champ des possibles est juste infini
+[00:11:42] maintenant. Tu as combien de personnes
+[00:11:43] qui disent "Oh, je suis trop content,
+[00:11:44] j'ai une super plateforme de paiement,
+[00:11:46] tu vois ?" Ah par rapport à tu vois dans
+[00:11:48] la vie de tous les jours par rapport à à
+[00:11:50] l'impact de l'IA c'est quand même
+[00:11:51] différemment mais d'autant plus moi j'ai
+[00:11:53] trouvé ça à l'époque particulièrement
+[00:11:54] sur des sujets tu vois
+[00:11:56] hyper fort
+[00:11:57] le côté présentation les démos le le bon
+[00:12:01] déjà à l'époque je me souviens stripe je
+[00:12:03] me rappelle la première fois que je
+[00:12:04] voyais curl tu vois sur la front page
+[00:12:06] quoif enfin en tout cas au-dessus du
+[00:12:08] fold
+[00:12:09] tu vois euh donc c'était quand même
+[00:12:10] hyper hyper intéressant slash
+[00:12:12] dev/pai
+[00:12:13] Ouais ouais mais mais du coup tu vois je
+[00:12:15] des démos originel, c'est ça.
+[00:12:16] Je me souviens des démos à l'époque de
+[00:12:17] Romain qui étaient des démos très euh
+[00:12:21] très visuel, très lively. C'était pas
+[00:12:23] juste une démo de display de
+[00:12:24] fonctionnalité, c'était pensé comme un
+[00:12:27] va dire un show mais en tout cas comme
+[00:12:29] quelque chose de plus que euh et c'était
+[00:12:31] la je me souviens c'était enfin en tout
+[00:12:33] cas je sais pas si c'était engineered ou
+[00:12:35] un beau side effect mais je me souviens
+[00:12:37] très bien me dire il ils se sont
+[00:12:39] ils se sont fait chier c'est une belle
+[00:12:41] démo. Ça présente les futurs mais c'est
+[00:12:44] plus que présenter les futurs quoi.
+[00:12:45] Ouais. Un des trucs qui m'a toujours en
+[00:12:46] tout cas suivi moi, c'est que j'ai
+[00:12:47] l'impression que quand tu présentes
+[00:12:49] notamment une techno à un événement, tu
+[00:12:52] as pas envie d'être juste 15 slides
+[00:12:54] parmi 75 slides quoi. Tu as envie
+[00:12:56] d'avoir quelque chose qui soit
+[00:12:57] mémorable. Et c'est toujours ce que j'ai
+[00:12:59] essayé d'amener, c'est d'avoir quelque
+[00:13:00] chose de live. Tu parlais par exemple du
+[00:13:01] drone pour Twitter. Finalement, c'était
+[00:13:03] pas une complexité énorme d'avoir une
+[00:13:05] real time API qui qui interfacé avec un
+[00:13:07] hardware. Mais finalement, les gens 15
+[00:13:09] ans plus tard se rappellent quoi. Et
+[00:13:11] chez Stripe, c'est pareil. Je me
+[00:13:12] rappelle de certaines démos par exemple,
+[00:13:13] je créé une credit card on the fly avec
+[00:13:15] Stripe issuing. J'allais commander un
+[00:13:17] Dordash euh avec des cookies et cetera.
+[00:13:20] Je continuais la démo et après le
+[00:13:21] livreur d'ord arrivé sur scène et 10 ou
+[00:13:24] 15 minutes plus tard et tu dis voilà
+[00:13:25] j'ai vraiment interagi avec le monde
+[00:13:26] physique. Ça ça il faut le il faut le
+[00:13:28] comme tu disais la complexité est pas
+[00:13:29] incroyable mais mais il faut l'imaginer
+[00:13:31] tu vois le scénario scar très chouette.
+[00:13:35] Ouais. Et après les gens me parlent
+[00:13:36] encore plusieurs années plus tard mais
+[00:13:37] oui je me rappelle qu'à cet événement
+[00:13:39] Stripe tu avais fait ça et cera et là
+[00:13:40] maintenant avec les A on essaie de faire
+[00:13:41] la même chose avec Open en fait ce qui
+[00:13:43] estendu de la créativité.
+[00:13:44] Je vais révéler un petit secret mais il
+[00:13:46] existe un Tumblr pour les boomers qui se
+[00:13:48] souviennent de de Tumbl Tumbl [rires]
+[00:13:50] mais c'est pas un truc qui s'est éteint
+[00:13:51] parce qu'il y avait que du porno.
+[00:13:52] Comment tu es au courant de ce truc là
+[00:13:53] toi ? Je je sais même pas qu'il y a du
+[00:13:55] porno sur Tumblr, tu m'apprends
+[00:13:57] mais mais sur Tumblr racheté par Yao en
+[00:13:59] pièces tout ça. Mais donc c'était un
+[00:14:01] Twitter des blogs quoi. C'est un Twitter
+[00:14:03] pour les les blogs.
+[00:14:04] Un mix entre Ouais. Twitter et les
+[00:14:05] blogs. Oui si si c'était du micro
+[00:14:06] bloging.
+[00:14:07] C'est micro blogging mais enfin macro
+[00:14:09] bloging.
+[00:14:10] Mais il y a un Tumblr sur les API où
+[00:14:14] Romain, je mettrai à l'écran, tu es
+[00:14:15] marqué en Ep magician. Donc c'est tu
+[00:14:17] t'es appelé le IPIA magicien et tu vois
+[00:14:19] sur les démos où quelqu'un s'était amusé
+[00:14:21] à photoshoper un peu tous les
+[00:14:23] intervenants des compes.
+[00:14:25] Voilà, je ressors les dossiers, je les
+[00:14:27] dos.
+[00:14:28] Donc non, des démos assez cool et puis
+[00:14:29] maintenant c'est des démos mondiales.
+[00:14:30] Enfin, tu vois les vidéos de démo
+[00:14:32] d'opia, elles sont vues par toute la
+[00:14:33] presse.
+[00:14:35] C'est pression quoi.
+[00:14:36] Ouais. Ouais. Non, et ça qui est
+[00:14:37] chouette, c'est que la et en plus la la
+[00:14:41] vitesse de changement là surtout cette
+[00:14:42] année, elle a été encore largement
+[00:14:44] supérieur à celle de l'année dernière
+[00:14:46] quoi. C'estd qu'en fait tu sais, on
+[00:14:47] parlait je pense il y a peut-être un an,
+[00:14:48] un an et demi, on parlait beaucoup de ça
+[00:14:50] y est, on a fait beaucoup de progrès en
+[00:14:52] IA, mais est-ce qu'on atteint un mur ?
+[00:14:53] Ça y est, c'est terminé. En fait, ça a
+[00:14:54] été tout le contraire qui s'est passé.
+[00:14:55] C'est depuis l'année passée, ça ne fait
+[00:14:57] que s'accélérer. Une
+[00:14:58] dingerie. Euh le temps qu'on mettait
+[00:15:00] avant pour pour produire un un nouveau
+[00:15:02] modèle majeur, c'était peut-être 2 ans
+[00:15:04] qui sont devenus 1 an, c'est devenu 6
+[00:15:05] mois. Maintenant, c'est 5 semaines quoi.
+[00:15:08] Entre un GPT 5.2, 5.3, 5.4, 5.5,
+[00:15:11] maintenant on est sur du 5 semaines de
+[00:15:12] moyenne en fait et et c'est pas des
+[00:15:14] changements mineurs quoi. On l'a vu avec
+[00:15:17] l'engouement des développeurs sur
+[00:15:18] certains de ces récèles récents. Donc
+[00:15:21] ouais, la la capacité à réinventer les
+[00:15:24] démos mais aussi à expliquer cette
+[00:15:25] technologie qui change si vite.
+[00:15:27] Les versions sont mineures mais les
+[00:15:28] changements sont majeurs. C'est un peu
+[00:15:30] ça. On n'est pas toujours les meilleurs
+[00:15:31] en terme de noming de de naming. De
+[00:15:33] toute façon, le naming des versions,
+[00:15:34] c'est toujours voilà content que chez
+[00:15:36] Open AI ça soit une galère aussi. C'est
+[00:15:38] une galère pour tout le monde non ? Donc
+[00:15:40] 3 ans. Alors c'est à l'intérieur c'est
+[00:15:42] quoi ? C'est le foisonnement. Moi il y a
+[00:15:43] des rumeurs comme quoi tout est géré via
+[00:15:45] via cela que vraiment ils ont réduit le
+[00:15:49] le la hiérarchie enfin en tout cas les
+[00:15:50] les temps de décision minimum. Enfin
+[00:15:52] c'est vraiment ce qu'on dit un peu en
+[00:15:53] terme d'exécution.
+[00:15:55] Vous faites vos shipping days là vous 12
+[00:15:57] jours 12 12 features sorties là.
+[00:15:59] Ah oui c'était la avant le fameux
+[00:16:00] Christmas 12 Day of Christmas. Ouais
+[00:16:02] ouais, je pense que Open c'est une c'est
+[00:16:05] une compagnie qui est qui tourne sur
+[00:16:07] Slack. En effet, on n pas d'email
+[00:16:09] interne quoi.
+[00:16:10] Oui, regarde t mail.
+[00:16:11] Mais j'ai pas de mail.
+[00:16:12] Les seuls emails que j'ai, c'est des
+[00:16:13] gens externes. Et et il y a vraiment en
+[00:16:15] fait cette envie d'avoir une émulation
+[00:16:17] en interne. La plupart des projets sont
+[00:16:20] in the open dans des channels qui sont
+[00:16:21] publics. Tu peux évidemment voir un peu
+[00:16:25] ce qui se prépare, essayer de de
+[00:16:26] comprendre. Il y a il y a pas vraiment
+[00:16:28] un, on va dire, des domaines balisés
+[00:16:30] dans la boîte. L'idée c'est vraiment
+[00:16:31] d'avoir des gens qui sont très brillants
+[00:16:33] et qui peuvent avoir accès à tout avec
+[00:16:34] le maximum d'information pour faire leur
+[00:16:36] meilleur travail quoi. Ouais, ça c'estz
+[00:16:37] impressionant ça. Moi, du coup, je me je
+[00:16:38] me pose une question parce que je me
+[00:16:40] souviens l'année dernière euh le niveau
+[00:16:43] déjà était euh enfin le rythme était
+[00:16:45] déjà euh euh extrêmement euh élevé et je
+[00:16:49] me rappelle, je disais c'est je
+[00:16:51] réalise là, tu vois, je me dis qu'un an
+[00:16:52] après, alors là, c'est niveau x 10. Euh
+[00:16:56] mais après il est chiant Romain, il est
+[00:16:58] chiant parce qu'il est il a il a
+[00:16:59] toujours l'air reposé, calme.
+[00:17:02] J'ai pourtant pas dormi assez ces
+[00:17:03] derniers mois. [rires]
+[00:17:04] Tu le vois pas moi quand j'ai pas dormi,
+[00:17:05] tu vois. C'est c'est terrible. Euh non
+[00:17:08] mais j'ose imaginer, j'ose même pas
+[00:17:09] imaginer si tu veux le euh ce que ça
+[00:17:11] veut dire. Du coup, j'aimerais savoir
+[00:17:13] enfin je serais curieux de savoir
+[00:17:15] comment toi tu t'organises pour tenir le
+[00:17:17] rythme parce que nous on voit déjà c'est
+[00:17:19] dur de on va dire de keepup euh en
+[00:17:22] externe mais alors en interne euh faire
+[00:17:25] juste l'année dernière.
+[00:17:26] Ouais.
+[00:17:26] Euh si tu veux est-ce que voilà il y a
+[00:17:28] des il y a des des choses que vous avez
+[00:17:29] mis en place, des processes que vous
+[00:17:30] avez mis en place ? Est-ce que
+[00:17:31] finalement tu dis "Bah non, je suis
+[00:17:32] juste devenu meilleur à gérer euh à
+[00:17:35] gérer tout ça ?
+[00:17:36] Euh ou est-ce que bah non, c'est juste
+[00:17:39] je suis fatigué.
+[00:17:40] Non non, heureusement que les outils se
+[00:17:43] sont améliorés aussi parce que quand je
+[00:17:44] regarde par exemple ce sur quoi je
+[00:17:45] passais mon temps il y a à peu près un
+[00:17:47] an maintenant et ce sur quoi je passe
+[00:17:48] mon temps maintenant, il y a quasiment
+[00:17:50] au plus rien de similaire quoi.
+[00:17:52] Alors que bon évidemment mon équipe a
+[00:17:53] grandi, on a plein de gens comme Katia
+[00:17:55] ici que vous connaissez à Paris mais on
+[00:17:56] a plein de gens aussi un peu partout et
+[00:17:58] surtout aux US
+[00:18:00] on est maintenant impliqué dans beaucoup
+[00:18:02] plus de lancement. Alors ce qui est
+[00:18:03] intéressant dans mon rôle et dans notre
+[00:18:04] rôle en fait de développer experience,
+[00:18:06] c'est de se dire qu'en gros on est
+[00:18:07] vraiment très très cross fonctionnel.
+[00:18:08] C'estàd qu'on on travaille à la fois
+[00:18:10] avec les chercheurs, les gens qui crée
+[00:18:11] les produits, que ce soit Chat GPT, les
+[00:18:13] PI ou bien Codex maintenant, donc ces
+[00:18:15] ingénieurs et en même temps on fait
+[00:18:17] évidemment via notre éducation, nos
+[00:18:19] vidéos, pas mal de go to market, on fait
+[00:18:20] un peu de marketing, on fait un peu
+[00:18:21] d'com et cetera. Donc tu es très très
+[00:18:22] crossfonctionnel. Et quand je regarde
+[00:18:24] ceux sur quoi on passait du temps, par
+[00:18:26] exemple il y a 1 an, c'était bah voilà,
+[00:18:27] on a toutes ces nouvelles fatures qui
+[00:18:28] arrivent dans les PI, il nous faut les
+[00:18:30] documenter. OK, bah il faut écrire la
+[00:18:32] documentation, il faut faire tout ça.
+[00:18:33] Heureusement maintenant, c'est Codex qui
+[00:18:34] écrit notre documentation quoi. Il y a
+[00:18:35] plein plein de choses comme ça qui
+[00:18:37] étaient euh
+[00:18:39] du travail qui était un peu laborieux à
+[00:18:40] faire quoi, qu'on a réussi à
+[00:18:41] automatiser. Et en parallèle dans une
+[00:18:44] dans une organisation qui grandit aussi
+[00:18:46] aussi si vite, c'est littéralement tous
+[00:18:48] les employés d'Opon maintenant qui
+[00:18:50] utilisent Codex. Plus seulement les
+[00:18:51] ingénieurs, c'est aussi en fait tout
+[00:18:53] tous les rôles chez Open qui utilisent
+[00:18:54] Codex à la fois pour faire leur travail
+[00:18:56] mais aussi pour tu vois. Là par exemple,
+[00:18:58] je suis je suis en voyage à Paris donc
+[00:19:00] clairement la journée de San Francisco
+[00:19:01] commence maintenant. Euh et bien dans
+[00:19:05] quelques heures, je demanderai à Codex
+[00:19:06] qu'est-ce qui se passe San Francisco ?
+[00:19:07] Est-ce qu'il y a des choses urgentes que
+[00:19:08] sur lesquelles je dois répondre
+[00:19:09] maintenant ? Et donc c'est vraiment un
+[00:19:11] peu comme si chaque employé avait des
+[00:19:13] super pouvoirs, un chief of staff qui te
+[00:19:16] inform sur lesquels tu es au courant,
+[00:19:19] les collaborateurs avec qui tu dois
+[00:19:20] interagir.
+[00:19:22] Heureusement du coup que ces outils sont
+[00:19:24] Ouais. Heureusement que ces outils nous
+[00:19:25] ont aussi beaucoup plus quoi. Ouais.
+[00:19:28] C'est combien ta consommation de token
+[00:19:29] par mois là ? Moi je dois être un dans
+[00:19:32] je [raclement de gorge] pense que je
+[00:19:32] peux hein, mais je dois être un dans ma
+[00:19:33] team qui est dont consommer le moins
+[00:19:35] actuellement mais je suis dans les je
+[00:19:37] pense centaines de millions de tokens
+[00:19:38] par semaine, peut-être quelque chose
+[00:19:39] comme ça. Mais je suis pas dans les
+[00:19:40] milliards.
+[00:19:41] Ah quand même hein. Quand même hein,
+[00:19:42] c'est ça va parce que là il y a Peter
+[00:19:43] Steinberg là qui vient de faire un tweet
+[00:19:45] en disant euh
+[00:19:46] qu'il est à 1300000 dollars par
+[00:19:48] Non, il a pas tweeté, il a tweeté un
+[00:19:50] screenshot
+[00:19:52] Li, on voit. Ah oui bon
+[00:19:54] 1300000 dollars sur c sur ces 40 projets
+[00:19:58] tout ça. Il y a pas de limite de token
+[00:20:00] tant qu'on fait des trucs en de la
+[00:20:01] valeur on peut on peut token. Ouais,
+[00:20:03] aujourd'hui on n' pas de limite nous
+[00:20:04] chez Open euh pour les les tokens et je
+[00:20:06] pense d'ailleurs, on voit des des gens
+[00:20:08] qui sont très euh forward looking, tu
+[00:20:10] vois comme Jensen, le CEO d' Nvidia par
+[00:20:12] exemple qui disait dans une interview
+[00:20:13] très récemment qu'il encourage tout le
+[00:20:14] monde à utiliser euh euh Codex et de
+[00:20:17] plus en plus de tokens pour justement
+[00:20:18] faire
+[00:20:18] Oui, [rires] dire surtout acheter mes
+[00:20:20] produits euh
+[00:20:22] bah après enfin
+[00:20:22] il peut hein, c'est c'est avant tout une
+[00:20:25] idée de Jensen de déployer justement
+[00:20:27] Collex à leurs 45000 employés du coup
+[00:20:28] chez Nvidia. Donc on les a aidé à faire
+[00:20:30] ça.
+[00:20:30] Ah Nvidia Nvidia ils sont sur Codex.
+[00:20:32] Ouais, tout est Nvidia sur Codex
+[00:20:33] maintenant. Donc ils ont 45000 employés
+[00:20:35] d'Nvidia qui utilisent Codex. Et donc ce
+[00:20:37] qu'on a fait, ce qui était assez unique
+[00:20:38] d'ailleurs c'est une expérience qu'on va
+[00:20:39] renouveler avec d'autres entreprises de
+[00:20:41] de grande taille, c'était de de se dire
+[00:20:43] on va faire un Codex Lab chez Nvidia à
+[00:20:45] leur HQ et on est resté entre je crois
+[00:20:48] que entre 4 et 6 semaines à leur HQ avec
+[00:20:50] plusieurs personnes d'Open AI pour aider
+[00:20:51] littéralement tout le monde à onborder
+[00:20:53] sur Codex. Pas juste les ingénieurs qui
+[00:20:54] savaient déjà écrire du code et
+[00:20:56] réinventer un peu toute leur LDLC.
+[00:20:58] C'était aussi de se dire voilà si tu es
+[00:21:00] en en sale, si tu es en finance, tu peux
+[00:21:02] bénéficier de ces outils maintenant et
+[00:21:03] d'avoir de l'entic
+[00:21:06] à ta à ta disposition quoi.
+[00:21:07] Ah c'est et et du coup chez enfin vos
+[00:21:10] déploiements par exemple Tokyo c'est sur
+[00:21:13] des une infra dédiée ou vous êtes euh
+[00:21:18] les employés aussi sont sur l'infra
+[00:21:20] globale de déploiement ou vous avez un
+[00:21:22] pool de compute dédié euh ou pas ?
+[00:21:26] Bonne question. À ma connaissance, on a
+[00:21:27] la même infra que tout le monde et je
+[00:21:28] pense que c'est important pour nous
+[00:21:29] d'ailleurs d'avoir dans CRM. Là, il y a
+[00:21:31] pas de limite et puis voilà,
+[00:21:32] à part sans doute peut-être des early
+[00:21:34] snapshots d'un modèle quelques jours
+[00:21:36] avant qu'il chip au grand public. Mais
+[00:21:38] mais sinon ouais, l'idée c'est que il y
+[00:21:40] a parfois d'ailleurs des rumeurs, ils se
+[00:21:42] disent "Ah mais est-ce que les
+[00:21:43] ingénieurs de chez Open AI, ils sont
+[00:21:44] déjà en train de coder avec le modèle
+[00:21:46] d'après et cetera Enfin non, on était
+[00:21:47] tous en train de coder sur GPT 5.4
+[00:21:49] jusqu'à il y a 2 semaines ou 3 semaines
+[00:21:51] et là maintenant tout le monde code avec
+[00:21:52] GPT 5.5 Mais c'est vraiment le modèle
+[00:21:54] que on partage le la même expérience, on
+[00:21:57] va dire que les gens qui l'utilisent à
+[00:21:58] l'extérieur.
+[00:21:59] Donc vous avez une vraie culture de
+[00:22:01] Ouais. Voilà. De release early.
+[00:22:04] Exactement.
+[00:22:05] Ce qui un peu bah c'est un peu une autre
+[00:22:07] une autre esprit que tropique quoi qui
+[00:22:09] du coup enfin est connu pour les avoir 2
+[00:22:11] mois avant et puis pendant 2 mois et
+[00:22:13] c'est en interne et puis après il
+[00:22:14] release au monde. Là vous c'est plutôt
+[00:22:16] dès que c'est prêt on sort.
+[00:22:18] Ouais. Bon on a toujours cette période
+[00:22:19] un peu de early access. On a évid
+[00:22:24] l'instant où on a un modèle qu'on qu'on
+[00:22:26] est prêt à à déployer, en fait, on le
+[00:22:28] déploie et on essaie de faire ça
+[00:22:30] rapidement. Ouais. Et toi, tu ton
+[00:22:32] équipe, elle reporte à qui ?
+[00:22:33] Elle reporte à Thibo qui est en charge
+[00:22:35] de Codex maintenant euh et qui
+[00:22:38] d'ailleurs je pense qu'il y a des
+[00:22:39] changements très intéressants chez Open
+[00:22:41] en ce moment qui est que le momentum de
+[00:22:42] Codex est tellement fort aujourd'hui. On
+[00:22:44] est passé de 3 millions d'users à 4
+[00:22:47] millions d'useurs en 2 semaines par
+[00:22:48] exemple. Donc là et je crois qu'en
+[00:22:49] France d'ailleurs le l'usage de codex a
+[00:22:51] c'est multipli par 7 depuis le début de
+[00:22:53] l'année. Donc là c'est vraiment sur une
+[00:22:54] tendance qui s'accélère un peu partout.
+[00:22:55] Début de l'épisode même he pour te dire
+[00:22:57] [rires]
+[00:22:58] j'ai pas de checké là. Euh donc ça c'est
+[00:23:01] vraiment très intéressant et euh et donc
+[00:23:04] Codex aujourd'hui a été non seulement le
+[00:23:07] produit finalement sur lequel on a ce
+[00:23:08] momentum mais c'est aussi je pense que
+[00:23:10] pas mal de de gens ne doivent pas savoir
+[00:23:12] c'est qu'on a open sourcé le codex CLI,
+[00:23:13] on a open sourcé le codex Harness.
+[00:23:16] Donc évidemment la bataille était sur
+[00:23:18] les modèles il y a à peu près un an, un
+[00:23:19] an et demi euh parce que c'était
+[00:23:21] vraiment la la façon essentielle d'avoir
+[00:23:23] accès à l'intelligence. Maintenant le
+[00:23:25] codex harness, c'est pas seulement le
+[00:23:26] modèle, c'est ce qu'il y a autour. Donc
+[00:23:27] c'est son environnement, c'est l'accès à
+[00:23:30] ses tools, comment est-ce qu'il peut
+[00:23:31] checker son travail quand il a accompli
+[00:23:32] une tâche pour vérifier si elle est
+[00:23:34] complétée ou s'il doit refaire un tour
+[00:23:35] et cetera. Et donc maintenant même chat
+[00:23:37] GPT est en train de se reconstruire
+[00:23:39] au-dessus du codex Rless. Euh et donc
+[00:23:42] c'est là qu'on voit en fait un pr
+[00:23:43] changer de modèle tuas dit quoi ? Oui
+[00:23:45] oui,
+[00:23:45] je le prendre et un autre modèle
+[00:23:47] derrière. Tu veux dire GPT ou collex ?
+[00:23:49] Colle
+[00:23:50] euh colle tu pourrais avec la version
+[00:23:52] open source si tu voulais.
+[00:23:53] Non mais tu peux même c'est bulletin tu
+[00:23:55] peux avoir ton propre end point si tu
+[00:23:56] veux
+[00:23:57] en tropique a un peu de sourcé ça si
+[00:23:58] elle aille aussi [rires] elle sourcé.
+[00:24:02] Non, c'est autre chose. C'est autre
+[00:24:04] chose.
+[00:24:04] Non, mais de toute façon, [rires] de
+[00:24:05] toute façon, ça c'est évident, hein.
+[00:24:06] Franchement,
+[00:24:08] le l'assistant de code, que soit open
+[00:24:10] code, que soit un codex ou et cetera, ça
+[00:24:11] va devenir open source. Ça va être le
+[00:24:13] standard.
+[00:24:13] Mais c'est fascinant de voir où se où se
+[00:24:15] situe finalement la répartition de la
+[00:24:16] valeur entre l'infra, le modèle, le
+[00:24:19] harness. H
+[00:24:21] euh comme je dis tout le temps, c'est le
+[00:24:23] c'est le moi le car play de l'I quoi ?
+[00:24:27] C'est c'estd que entendu que Carplay ça
+[00:24:30] a atteint ça a été partout et c'est en
+[00:24:33] train de ressort de de moins être
+[00:24:35] partout disons
+[00:24:36] parce que vu que c'était devant les gens
+[00:24:38] des devant le bah le pilote en
+[00:24:40] l'occurrence dans le cas de CarPlay,
+[00:24:42] il y a quand même une dicotomie à
+[00:24:43] résoudre entre la valeur qui est
+[00:24:45] apportée par la voiture et la valeur qui
+[00:24:46] est apportée par l'expérience de la
+[00:24:48] voiture [raclement de gorge] et donc du
+[00:24:48] coup ceux qui avaient été très loin
+[00:24:50] c'était Volvo c'est jamais sorti au
+[00:24:52] final c'était le CarPlay 2 et tout et
+[00:24:54] donc je me pose beaucoup la question
+[00:24:55] avec les harnesses
+[00:24:57] de bah finalement c'est là où tu as les
+[00:24:58] yeux des développeurs.
+[00:25:01] Le modèle il est pas vraiment une
+[00:25:03] commodité mais il alterne entre c'est
+[00:25:04] une commodité ça l' plus en tout cas on
+[00:25:06] est assez fluide sur on peut changer et
+[00:25:10] du coup je suis assez curieux de la
+[00:25:12] décision
+[00:25:14] d'open de l'open sourcé en fait en plus
+[00:25:16] de l'avoir fait en Rust qui était un
+[00:25:18] Ouais et je pense que c'est ça qui est
+[00:25:19] très intéressant donc on parle pas assez
+[00:25:20] d'ailleurs parce qu'il y a de plus en
+[00:25:21] plus d'interplay aussi entre ces
+[00:25:23] différentes couches tu vois par exemple
+[00:25:24] donc si on parle des modèles
+[00:25:26] jusqu'à GPT 5.2 and GPT 5.3 Codex, on
+[00:25:31] avait un peu cette bifurcation qui était
+[00:25:32] on a un modèle un peu mainline pour chat
+[00:25:34] GPT et on a optimisé des modèles pour le
+[00:25:37] agent coding. Donc on avait GPT 53 codex
+[00:25:40] quoi.
+[00:25:41] Et donc ça cette bifurcation elle était
+[00:25:42] pas très pratique parce qu'au fond on
+[00:25:44] avait on avait vraiment le reinforcement
+[00:25:46] learning et le post training sur le
+[00:25:47] legendicing mais on pouvait pas vraiment
+[00:25:49] bénéficier du reste. Donc depuis GPT 5.4
+[00:25:52] On a maintenant une mainline de modèle
+[00:25:54] où on a remis tout ensemble. Mais ce qui
+[00:25:56] est intéressant c'est sur le layer du
+[00:25:58] dessus. Donc on a open sourcé le Codex
+[00:26:00] Hness et on a open sourcé d'ailleurs
+[00:26:01] aussi le Codex app server qui te permet
+[00:26:03] d'interagir avec les PI. Mais ce qui est
+[00:26:05] intéressant c'est que non seulement les
+[00:26:06] développeurs peuvent regarder ce Codex
+[00:26:08] harness et comment on l'a créé puisqu'il
+[00:26:09] est open source dans le dans le ripox.
+[00:26:12] C'est aussi un harness qu'on remet dans
+[00:26:14] le post training. Et donc c'est ça la
+[00:26:15] magie, c'est qu'en fait comme ce harness
+[00:26:18] il est dans le post training,
+[00:26:19] en fait tu per tu permets d'avoir de
+[00:26:22] plus en plus de gains sur le reward
+[00:26:24] system puisqueen fait le modèle quand il
+[00:26:26] est entraîné connaît son environnement,
+[00:26:28] connaît ses tools, connaît en fait ce à
+[00:26:30] quoi il a accès et du coup tu peux avoir
+[00:26:32] de plus en plus de ce de cette loupe qui
+[00:26:34] a lieu. Donc on a le harness qui est
+[00:26:36] open source et qui est dans le dans le
+[00:26:37] post. C'est intéressant parce que ça
+[00:26:39] pour le coup quelque part rebundle le
+[00:26:42] modèle et le harness parce qu'il y a
+[00:26:44] toujours cette bon ça fait 3 ans qu'on
+[00:26:46] qu'on fait les alertons dans tous les
+[00:26:48] sens mais voilà entre le front l'epi
+[00:26:51] aujourd'hui le l'PI openi c'est un de
+[00:26:53] facto standard nous ZML on implément
+[00:26:58] et mais du coup c'est un c'est un
+[00:27:00] argument très intéressant le fait que
+[00:27:02] justement voilà comme ayant votre
+[00:27:04] harness c'est le harness qui est utilisé
+[00:27:06] en en post training Et c'est pas la même
+[00:27:08] implication que de dire on va utiliser
+[00:27:11] un autre harness parce que d'un coup
+[00:27:12] c'est les poids le mêmes qui
+[00:27:13] matérialisent cette
+[00:27:14] je pense que le fait qu'on les open
+[00:27:15] sourcer est utile aussi parce que on a
+[00:27:18] open sourcé le harness mais on a aussi
+[00:27:19] open sourcé le agency sd donc supposons
+[00:27:21] par exemple qu'une société en fait
+[00:27:23] veuille créer ses propres entic
+[00:27:24] workflows par exemple et avoir le
+[00:27:26] meilleur résultat possible avec le
+[00:27:28] modèle bah finalement comme le codex
+[00:27:30] harness et open source les Johns de est
+[00:27:33] open source c'est du code qui finalement
+[00:27:34] on peut contrôler qu'on peut
+[00:27:35] introspecter et qu'on peut finalement
+[00:27:37] mettre dans ça stack avec confiance
+[00:27:38] quoi. Et donc maintenant le grand
+[00:27:40] challenge au-dessus de ça, une fois
+[00:27:41] qu'on a le modèle et une fois qu'on a le
+[00:27:42] harness, c'est de masteriser le produit
+[00:27:44] et l'interface. C'est aujourd'hui, c'est
+[00:27:46] vrai qu'on a cette bifurcation entre
+[00:27:47] Chat GPT qui est une marque qui est un
+[00:27:48] produit que tout le monde connaît qui a
+[00:27:50] été essentiellement pour des
+[00:27:52] conversations
+[00:27:53] avec quelques avec quelques outils et le
+[00:27:56] momentum incroyable qu'on est en train
+[00:27:57] de voir sur Codex dans cette app codex
+[00:27:59] donc qui est pour à la fois Mac et
+[00:28:01] Windows où en fait c'est pas seulement
+[00:28:02] l'accès à des plugins et à des tools et
+[00:28:05] à des MCP servers dans ces dans ces
+[00:28:06] plugins, c'est aussi l'accès à des
+[00:28:08] projets, le file system et encore plus
+[00:28:10] intéressant computer use et brazer use
+[00:28:13] qui arrive bientôt en Europe. Et donc
+[00:28:14] c'est tous ces éléments combinés qui
+[00:28:16] donnent un peu tout le pouvoir de
+[00:28:18] l'entic quoi à la fois pour coder mais
+[00:28:19] aussi pour n'importe quel knowledge work
+[00:28:21] task. Et donc c'est un peu cette idée de
+[00:28:24] comment est-ce qu'on réunifie ces deux
+[00:28:26] expériences au maximum pour donner à 900
+[00:28:28] millions de gens qui utilisent Chat GPT
+[00:28:29] finalement un goût et un et un accès à
+[00:28:33] cette expérience beaucoup plus avancée
+[00:28:35] qu'on a avec une app comme Codex quoi.
+[00:28:37] Parce qu'il y a cette il y a cette
+[00:28:38] dicotomie encore aujourd'hui. Euh je
+[00:28:39] vois enfin j'ai regardé ta vidéo enfin
+[00:28:41] votre vidéo pardon euh sur Codex Formac.
+[00:28:45] J'ai encore moi cette
+[00:28:48] cette légère sission entre ce qui est
+[00:28:51] pour moi codex sur Max c'estàd ce qui
+[00:28:53] est un chat GPT
+[00:28:56] attention enfin advance quo en tout cas
+[00:28:57] agentique
+[00:28:59] euh et Codex la CLI qui pour moi est
+[00:29:02] plus une incar d'ailleurs est plus une
+[00:29:03] incarnation du de Codex puis après il y
+[00:29:05] a aussi Codex le modèle moi par exemple
+[00:29:09] j'interagis pas mal avec Codex via Z
+[00:29:12] alors pour le coup codex le modèle via
+[00:29:14] Codex l'agent via Z, via la ACP là qui a
+[00:29:18] encore une autre expérience, tu vois. Et
+[00:29:20] euh mais il y a encore pour moi, tu
+[00:29:24] vois, c'est c'est pas encore tout à fait
+[00:29:26] unifié. Je vois bien que
+[00:29:27] fonctionnellement ça l'est, hein. Ouis.
+[00:29:29] Mais il y a encore des flavors quoi, tu
+[00:29:31] vois.
+[00:29:32] On est vraiment dans cette
+[00:29:34] phase nouvelle, on va dire,
+[00:29:35] d'unification de de ce produit, on va
+[00:29:37] dire. Mais aujourd'hui déjà la Codexa
+[00:29:40] par exemple jusqu'à il y a environ 2
+[00:29:41] semaines ou 3 semaines, elle était
+[00:29:42] vraiment réservée aux ingénieurs.
+[00:29:44] C'estàd qu'en fait que tu démarrais avec
+[00:29:46] un Gitub repole, tu allais voir le dif
+[00:29:48] de ce que l'agent allait avoir créé et
+[00:29:50] cetera. Maintenant ce qui est vraiment
+[00:29:51] très intéressant dans la Codex app pour
+[00:29:53] Mac c'est que tu as non seulement tout
+[00:29:56] ce que le CLI fait, donc tu as
+[00:29:57] exactement le même code parce que c'est
+[00:29:59] le même harness, le même CLI qui tourne
+[00:30:00] derrière, mais ce que tu as en plus par
+[00:30:02] contre c'est un inap browser. Donc tu
+[00:30:05] peux voir en fait en temps réel ce que
+[00:30:06] l'agent est en train de coder. Tu peux
+[00:30:07] le commenter en temps réel et tu peux
+[00:30:09] lui dire change mais cette fonte plus
+[00:30:11] grande et bouge ça à droite. Tu peux
+[00:30:13] aussi avoir cette idée qui est je veux
+[00:30:16] designer un website
+[00:30:18] génère-moi une image de ce design. Donc
+[00:30:20] tu peux visualiser avec image gen à
+[00:30:22] l'intérieur de Codex. Tu crées des
+[00:30:24] images avec le super GPT Image 2 model
+[00:30:26] et une fois que tu aimes l'image que tu
+[00:30:28] vois, tu lui dis bah très bien GPT 5.5
+[00:30:31] implément là. Et là, c'est la meilleure
+[00:30:32] façon d'avoir du frontend engineering
+[00:30:34] aujourd'hui, c'est de partir d'une image
+[00:30:35] d'imagine et de demander à GPT 5.5 de
+[00:30:37] l'implémenter.
+[00:30:38] Et après, la magie un peu de computer
+[00:30:40] use, browser use, c'est dur de l'avir
+[00:30:43] depuis un CL et tu pourrais mais en fait
+[00:30:45] tu vois par exemple que quand tu es en
+[00:30:46] train de faire des tâches dans ton Mac
+[00:30:47] et que tu lui dis tiens, j'ai envie que
+[00:30:49] tu Q app iOS dans trois tailles d'écran,
+[00:30:52] trois simulateurs différents, fais-le.
+[00:30:54] Et là, tu vois qu'il y a trois
+[00:30:55] simulateurs qui s'ouvrent. Chacun a son
+[00:30:56] curseur, est en train de cliquer, ce
+[00:30:57] n'est pas ton curseur, tu peux encore
+[00:30:59] l'utiliser et continuer à travailler.
+[00:31:01] C'est là en fait que même les plus
+[00:31:03] convaincus du CLI chez Open AI ont
+[00:31:05] commencé à abandonner le CI. Ils sont
+[00:31:06] dit "Ah, en fait la Macup c'est très
+[00:31:08] puissant quoi."
+[00:31:09] Mais j'ai vu la vidéo, il y a eu
+[00:31:11] beaucoup. Enfin, ça veut dire que vous
+[00:31:13] avez une stratégie ou Codex enfin c'est
+[00:31:16] une marque qui fait quand même beaucoup
+[00:31:17] de choses. C'est que alors à l'inverse
+[00:31:19] d'entropique, il y a quand même cloud
+[00:31:21] cowork, cloud design
+[00:31:24] code
+[00:31:25] ils ont cloud surtout et cloud code surt
+[00:31:27] c'est cloud le le umbrella tu vois.
+[00:31:30] Ouais, c'est vrai. Mais tu vois par
+[00:31:31] exemple, tu fais des trucs avec cowork
+[00:31:32] que tu ferais pas avec codex quoi.
+[00:31:34] L'automatisation de ton ton ordi, quoi.
+[00:31:37] Tu peux tout faire là-dessus. Tu peux
+[00:31:38] déjà tout faire ce que tu ferais avec un
+[00:31:39] cow-work en fait. thèse en tout cas et
+[00:31:41] qu' une approche peut-être un peu
+[00:31:42] différente. Elle est quand même un peu
+[00:31:43] dure par rapport à un cowork tu vois.
+[00:31:45] Bah là en fait de quoi ? dernière la
+[00:31:48] dernière de
+[00:31:50] qui l'a présenté enfin qu'ils ont
+[00:31:51] présenté.
+[00:31:52] En fait, ce que notre test c'est de dire
+[00:31:53] en fait si la Codex app est est
+[00:31:55] simplifiée à l'extrême donc comme elle
+[00:31:57] est aujourd'hui maintenant tu vois plus
+[00:31:58] si tu es pas un ingénieur, tu vois plus
+[00:31:59] du tout de concept de code et autres. En
+[00:32:02] revanche, notre tête, c'est de se dire
+[00:32:03] que la l'apporfer
+[00:32:06] en fonction de tes besoins. Donc si par
+[00:32:07] exemple, je travaille en finance et que
+[00:32:09] je veux manipuler des feuilles Excel, je
+[00:32:11] demande à Collex, alors regarde cette
+[00:32:12] feuille Excel, fais-moi un forecast et
+[00:32:13] là je vais voir un artefact qui est une
+[00:32:15] feuille Excel quoi.
+[00:32:15] Ce qui est intéressant c'est qu' ce que
+[00:32:17] tu dans ta vidéo, c'est qu'ils utilisent
+[00:32:18] pas des screenshots, ils utilisent
+[00:32:21] concrètement l'arbre de la Gouille.
+[00:32:23] Modulo euh Modulo bien sûr euh
+[00:32:26] quel tout le kit quoi mais euh la démo
+[00:32:29] que tu fais avec message est
+[00:32:30] intéressante avec la sortie de chat GPT
+[00:32:31] for finance là qui est sorti récemment
+[00:32:33] c'est un peu ça euh chat GPT for finance
+[00:32:35] c'est plus un produit qui est donc dans
+[00:32:37] chat GPT là je parlais vraiment de
+[00:32:39] l'approit un knowledge worker en fait
+[00:32:41] qui doit accomplir des tâches imagine
+[00:32:43] que ton ta tâche par exemple aujourd'hui
+[00:32:44] c'est je dois faire une présentation
+[00:32:45] pour mon board demain euh et ben tu vas
+[00:32:48] pouvoir demander à Collexex alors
+[00:32:49] prends-moi tout le contexte de ce qu'on
+[00:32:51] a fait la stratégie voilà le document
+[00:32:52] que j'ai écrit pris la semaine dernière
+[00:32:53] et cetera et donc Codex va être capable
+[00:32:55] de te créer une présentation avec en
+[00:32:57] générant des images, en générant les
+[00:32:59] textes et cetera. Et là pour le coup, si
+[00:33:00] tu le fais dans la Codexap, tu vas
+[00:33:02] interagir avec un artefact qui est une
+[00:33:03] présentation quoi. Tu vas pas voir qu'il
+[00:33:05] y a du code qui a été créé.
+[00:33:07] Ce que je veux dire, ce que je veux
+[00:33:07] dire, c'est que vous positionnez Codex
+[00:33:10] sur tous les autres trucs qui sont pas
+[00:33:12] du chat alors que les concurrents vont
+[00:33:14] avoir plusieurs appoi, plusieurs noms.
+[00:33:17] Tu vois, quand tu es sur Claud, tu fais
+[00:33:19] différence entre cowork et euh
+[00:33:20] toi, oui, je connais personne. Toi, oui,
+[00:33:23] je mais je connais personne qui fait la
+[00:33:24] différence entre B. Par exemple, ma
+[00:33:25] femme, je vois très bien, elle fait pas
+[00:33:27] la même chose dans c que dans que dans
+[00:33:29] code.
+[00:33:30] Mais donc, c'est la stratégie qu'on a en
+[00:33:31] place pour essayer d'unifier ces
+[00:33:32] expériences. Justement là, tu vois étape
+[00:33:34] par étape, c'était on unifie les modèles
+[00:33:36] OK.
+[00:33:37] Puis onifie les harness. Donc depuis
+[00:33:38] quelques semaines maintenant toutes les
+[00:33:39] nouvelles fatures qu'on a lancé,
+[00:33:40] notamment les agents partagés dans chat
+[00:33:42] GPT sont aussi créés par-dessus le Codex
+[00:33:44] Runless. Hm
+[00:33:44] hm.
+[00:33:45] Et l'étape suivante, c'est comment
+[00:33:46] est-ce qu'on reunifie ces expériences
+[00:33:47] produits et ces deux marques qui
+[00:33:49] finalement avec Chat GPT qui est une
+[00:33:51] marque connue de tout le monde, Codex
+[00:33:52] qui est une marque en en qui est en
+[00:33:55] train de d'émerger très vite mais qui
+[00:33:56] émerge encore
+[00:33:57] et comment est-ce qu'on fait en sorte
+[00:33:59] d'avoir le bon produit, la bonne
+[00:34:00] interface pour la bonne tâche quoi Ouais
+[00:34:01] mais quand tu as 900 millions d'users 4
+[00:34:03] millions c'est émergent quoi, tu vois.
+[00:34:05] Non, mais le truc c'est que à un moment
+[00:34:06] donné, il y a je enfin je pense qu'il y
+[00:34:08] a un sujet de vu le par qu'en plus c'est
+[00:34:10] lié aussi à la population mais vu la la
+[00:34:12] trajectoire euh de codex en tout cas du
+[00:34:15] code H
+[00:34:16] h
+[00:34:16] et donc de codex, il se pose à un moment
+[00:34:18] donné, enfin sans liquer mais j'imagine
+[00:34:20] mais il se pose à un moment donné un
+[00:34:21] sujet de cannibalisation quoi. Les
+[00:34:23] marques est la marque étant un asset
+[00:34:27] des modèles des providers close close
+[00:34:30] weight
+[00:34:31] bah à un moment donné oui c'est
+[00:34:33] important la marque cloud c'est
+[00:34:35] important chat GPT c'est important
+[00:34:38] in itself
+[00:34:39] après évidemment il y a les modèles et
+[00:34:40] cetera, mais in itself c'est important
+[00:34:43] et donc bah quand tu as un truc qui si
+[00:34:45] tu tires le trait et que ça va à mon nez
+[00:34:47] tu te dis ouais mais on peut pas mettre
+[00:34:50] nos œufs là-dessus et puis si c'est à
+[00:34:52] gauche c'est pas à droite. et
+[00:34:53] vice-versa. Et donc je trouve ça
+[00:34:55] intéressant de voir l'approche que vous
+[00:34:56] avez euh alors je la prends comprends un
+[00:34:59] peu comme ça mais en tout cas Q versus
+[00:35:01] enfin conversationnel pardon
+[00:35:03] versus antique. Euh bon j'imagine que ça
+[00:35:06] doit être débattu
+[00:35:07] mais je pense que enfin si si vous
+[00:35:08] regardez les signaux un peu des des même
+[00:35:11] de la semaine passée ou des deux
+[00:35:12] semaines passées en fait les le la road
+[00:35:15] map devient de plus en plus évidente
+[00:35:16] quand on la regarde. que par exemple la
+[00:35:17] la
+[00:35:19] demande la demande numéro 1 qu'on avait
+[00:35:21] pour la l'AP Codex, c'était je laisse
+[00:35:23] mon Mac entrouvert. Je veux lui parler
+[00:35:25] depuis la Windows, depuis mon téléphone
+[00:35:27] quoi. Euh je veux lui parler soit pour
+[00:35:29] Windows, soit pour Mac, je lui parler de
+[00:35:30] mon téléphone développeur comment les
+[00:35:32] développeurs sont dans la vallée, ils
+[00:35:33] sont comme ça.
+[00:35:33] Là par exemple, plutôt que lancer une
+[00:35:35] app codex indépendante pour iPhone,
+[00:35:36] c'est tu utilises juste simplement ta
+[00:35:38] chat GPT app. Dans ta chat GPT app, tu
+[00:35:40] as Codex et tu as tous tes projets on
+[00:35:42] the side. H
+[00:35:43] donc en fait tu peux avoir tes
+[00:35:44] conversations pour personnelles pour
+[00:35:46] planifier ton voyage la semaine
+[00:35:47] prochaine tout comme tu peux commencer à
+[00:35:49] écrire de codes depuis depuis ton
+[00:35:50] commute parce queen fait tu as accès à
+[00:35:52] tes à tes projets depuis ta chat GPT
+[00:35:55] app. Donc ces deux expériences
+[00:35:57] finalement commencent par faire de plus
+[00:35:59] en plus de pingpong entre elles parce
+[00:36:00] que justement l'idée c'est de
+[00:36:01] C'est ça. Ouais. de faire en sorte que
+[00:36:03] pour tous ces gens qui sont sur chat GPT
+[00:36:05] qu'on a envie de continuer à à fournir
+[00:36:07] une expérience la meilleure possible
+[00:36:10] puisse découvrir le pouvoir de Codex
+[00:36:12] pour faire encore plus de tâches de plus
+[00:36:13] en plus complexes dans leur quotidien
+[00:36:16] que ce soit écrire du code ou bien
+[00:36:17] d'autres choses quoi. D'ailleurs, un fun
+[00:36:19] fact aussi c'est que depuis GPT 5.3
+[00:36:22] Codex c'est c'était le premier modèle
+[00:36:25] qui s'est aidé dans son propre training.
+[00:36:28] D'accord. C'estd que c'est le modèle qui
+[00:36:29] est capable de ce qu'on appelle babysit
+[00:36:31] some runs fix some bugs pendant le
+[00:36:34] training run parce que c'est un process
+[00:36:36] qui peut durer pendant plusieurs
+[00:36:37] semaines et donc c'était le premier
+[00:36:38] modèle qui était capable de justement
+[00:36:40] s'auto débugger pendant son propre
+[00:36:41] training.
+[00:36:42] Je m'entraîne attends attends attends.
+[00:36:43] C'est un peu le la Toyota le
+[00:36:44] linufacturing tu vois tu sais la second
+[00:36:47] way of DevOps
+[00:36:48] c'estàd que détecter les défauts les
+[00:36:50] remonter dans la chaîne pour que ce qui
+[00:36:51] ressort de la production soit amélioré
+[00:36:53] de manière continue quoi. Tu vois
+[00:36:54] mais donc ouais tout le code
+[00:36:55] universellement chez Open maintenant est
+[00:36:57] est écrit avec Codex quoi.
+[00:37:00] Moi justement j'ai une question si tu
+[00:37:01] veux sur la le passage de la développer
+[00:37:03] expérience à l'agent expérience parce
+[00:37:05] que tu vois Codex ou d'autres agents de
+[00:37:07] code euh toi tu as fait des des docs et
+[00:37:10] des expériences développeurs pendant 10
+[00:37:11] ans.
+[00:37:12] Euh donc c'était à l'époque de la doc à
+[00:37:14] jour des des SDK des des quickst quick
+[00:37:19] PP design et tout. Tu te rappelles du
+[00:37:21] time to first world ? Tu vois, fallait
+[00:37:23] faire un Hello World en moins de 7
+[00:37:25] minutes.
+[00:37:26] Ah là c'est 7 secondes là non ?
+[00:37:27] Complètement. Et je pense que c'est pour
+[00:37:28] ça qu'on est en train de parler à la
+[00:37:29] fois de DX, donc developer experience et
+[00:37:32] aussi de EX agent experience. Et euh et
+[00:37:35] on le voit même ce sur quoi je passais
+[00:37:36] mon temps chez Stripe à l'époque,
+[00:37:37] c'était essentiellement euh l'PPI Design
+[00:37:40] qui est toujours aussi important mais
+[00:37:41] c'était aussi tout ce qu'il y avait
+[00:37:42] au-dessus. Donc c'était avoir des SDK
+[00:37:45] dans toutes les langues, c'était avoir
+[00:37:46] des docs de très très bonne qualité, à
+[00:37:48] la fois l'PPI reference, à la fois tous
+[00:37:50] ces guides et aussi c'était plein de
+[00:37:52] ball plate code, c'était faire en sorte
+[00:37:54] que peu importe si tu choisis d'intégrer
+[00:37:56] Stripe en Python, en Ruby ou en
+[00:37:57] JavaScript que ou dans ton langage, ton
+[00:37:59] choix, tu es avoir enfin tu puisses
+[00:38:01] avoir le le tous ces assets aujourd'hui
+[00:38:04] en fait dans un monde qui est
+[00:38:06] essentiellement de des développeurs qui
+[00:38:08] utilisent des tools pour s'assister à à
+[00:38:11] programmer comme Codex ou d'autres. Et
+[00:38:13] bien du coup en fait le le vrai élément
+[00:38:16] clé c'est de faire en sorte que les
+[00:38:18] agents puissent avoir accès à la
+[00:38:20] dernière documentation et qui puissent
+[00:38:22] écrire ce code pour toi correctement. Et
+[00:38:24] donc ça veut dire il y a toujours une
+[00:38:26] importance à la doc mais elle est avant
+[00:38:28] tout pensée pour que les agents puissent
+[00:38:29] l'avoir dans leur contexte et faire
+[00:38:31] ensuite que faire en sorte que ça puisse
+[00:38:32] aller dans leur contexte window. Et
+[00:38:34] c'est ça aussi fait disparaître des
+[00:38:36] choses. Par exemple, le bower plate code
+[00:38:38] plus vraiment besoin parce
+[00:38:39] qu'aujourd'hui en fait le modèle, il
+[00:38:40] sera capable d'écrire le l'intégration
+[00:38:42] dans le langage de ton choix. Euh et ce
+[00:38:45] qui est important finalement c'est que
+[00:38:47] un agent puisse signup pour ton service
+[00:38:50] ou accéder à ton service en quelques
+[00:38:51] millisecondes. Peut-être qu'un agent
+[00:38:53] doit maintenant avoir une EP en fait et
+[00:38:55] être capable de signup pour récupérer
+[00:38:56] une EP, pas de contact sales par
+[00:38:59] exemple. Et donc il y a plein de petites
+[00:39:00] choses dans l'expérience où on doit
+[00:39:01] vraiment réimaginer que le builder c'est
+[00:39:03] peut-être plus un humain derrière mais
+[00:39:04] c'est un humain qui utilise avant tout
+[00:39:05] un agent et donc c'est l'agent qui qui
+[00:39:07] fait la transaction.
+[00:39:08] Donc les fameuses app sample, les
+[00:39:09] exemples d'application dans tous les
+[00:39:11] différents langages qui mettaient du
+[00:39:12] temps à faire. Ça c'est fini ça.
+[00:39:14] Plus besoin. Ouais parce que le modèle
+[00:39:15] c'est le faire. En revanche, là où
+[00:39:17] j'essaie de passer du temps, par
+[00:39:18] exemple, c'est pas seulement c'est plus
+[00:39:19] vraiment écrire de la doc pour humain
+[00:39:22] avec des guides et des tutoriels très
+[00:39:24] compliqué ou c'est ou c'est pas c'est
+[00:39:26] Bower Play Code que tu décris, mais
+[00:39:28] c'est plutôt comment est-ce qu'on éduque
+[00:39:29] les gens sur le potentiel de la
+[00:39:30] technologie. Tu vois, on sort un nouveau
+[00:39:32] modèle, prenons l'exemple de real time
+[00:39:34] par exemple, il y a il y a 2 semaines
+[00:39:36] là, on a ces nouveaux modèles qui sont
+[00:39:37] capables du coup de converser en temps
+[00:39:39] réel, de faire des agents qui sont
+[00:39:40] capables de faire la traduction en temps
+[00:39:41] réel. Comment est-ce qu'on montre aux
+[00:39:43] développeurs les capacités de ce modèle
+[00:39:45] et comment ils peuvent l'intégrer ?
+[00:39:47] Parce que si on les fait rêver et qu'on
+[00:39:48] leur montre vraiment le potentiel de la
+[00:39:50] technologie pour leur produit, s'ils
+[00:39:52] sont convaincules, l'étape d'après
+[00:39:54] finalement c'est demander à un outil
+[00:39:55] comme Codex d'intégrer le code pour eux.
+[00:39:57] Donc au fond, c'est on revient sur
+[00:39:58] l'idée du prompt to app euh l'idée où ou
+[00:40:02] de la de la voice to app directement,
+[00:40:04] mais cette fois-ci pour des développeurs
+[00:40:06] avec du code qui est créé, c'est pas
+[00:40:08] comme les Lovable ou les Rippleit euh ou
+[00:40:10] les qui font qui font tout sans qu'on
+[00:40:13] puisse mettre les mains dedans. Là
+[00:40:14] vraiment, c'est pour les développeurs
+[00:40:15] quoi.
+[00:40:15] Avant tout, ouais, bien sûr. C'est avant
+[00:40:16] tout pour les développeurs qui vont
+[00:40:18] justement s'accélérer quoi. C'estàd que
+[00:40:19] tout ce qui était un travail de j'essaie
+[00:40:21] de comprendre les PI de Stripe ou de Twi
+[00:40:23] pour l'intégrer où je vais aller
+[00:40:24] chercher un exemple de code pour aller
+[00:40:26] copiercoller le bon snipet de quelques
+[00:40:28] lignes de code qui était à l'époque
+[00:40:29] célèbre stripe pour commencer à faire
+[00:40:31] mon premier paiement. Bah là aujourd'hui
+[00:40:33] connu c'était connu pour avoir un token
+[00:40:35] de test. Vous étiez ceux qui mettaient
+[00:40:37] un token de test directement dans la doc
+[00:40:39] pour pas avoir besoin de signup et de
+[00:40:40] tout faire. Bah là, peut-être que ça
+[00:40:42] sera tellement facile d'avoir son son
+[00:40:44] token ou son épiqui que on pourra le
+[00:40:47] faire directement avec des
+[00:40:48] ça par contre ça reste important parce
+[00:40:50] que si aujourd'hui j'utilise un outil AI
+[00:40:52] qui intègre mon intégration Stripe euh
+[00:40:55] il va avoir besoin de tester par exemple
+[00:40:56] et peut-être qu'il va justement il va
+[00:40:58] passer cette carte 42 42 pour aller
+[00:41:00] tester l'intégration et oui c'est bon
+[00:41:01] elle marche bien j'ai reçu la bonne la
+[00:41:03] bonne
+[00:41:04] et en terme d'expérience agent vous
+[00:41:06] enfin Open AI support supporte MCP
+[00:41:08] est-ce que tu penses que c'est le futur
+[00:41:09] de l'agent expérience MCP et tout et
+[00:41:12] tous les les les contextes pour agent.
+[00:41:14] Bah en tout cas ce qui est important
+[00:41:15] c'est de faire en sorte qu'on soit plus
+[00:41:16] bloqué dans ce monde de prix training
+[00:41:18] qu'on était à l'époque où on parlait
+[00:41:19] beaucoup du knowledge cutof des modèles.
+[00:41:21] On parlait ah bah là par exemple le
+[00:41:23] modèle a un knowledge cutof d'il y a 6
+[00:41:25] mois donc tout ce qui a est arrivé
+[00:41:27] depuis 6 mois le modèle ne peut pas
+[00:41:28] l'intégrer. Maintenant heureusement les
+[00:41:30] modèles sont capables d'appeler ces
+[00:41:32] outils. Et donc on a par exemple pour
+[00:41:34] notre documentation développeur un MCP
+[00:41:37] server qui expose donc toute notre
+[00:41:39] documentation. Donc à tout instant, le
+[00:41:41] modèle peut aller la chercher. Ça expose
+[00:41:43] aussi ça de façon markdown ou txt, ce
+[00:41:45] qui permet finalement d'avoir beaucoup
+[00:41:47] moins de d'occupation du contexte dans
+[00:41:49] le modèle pour faire en sorte que le le
+[00:41:50] modèle puisse voir le plus de pages
+[00:41:52] possibles qui sont qui sont nécessaires
+[00:41:54] pour faire cette intégration sans avoir
+[00:41:56] trop de contexte utilisé. Donc ouais,
+[00:41:58] finalement, l'effort qu'on allait mettre
+[00:42:00] dans les baller plates pour les humains
+[00:42:02] ou les tutoriels pour les humains, on
+[00:42:04] les met à la fois dans les outils pour
+[00:42:07] les les coding agents, donc ce MCP, la
+[00:42:10] création des PI keys et [grognement]
+[00:42:12] tout cet accès un peu programmatique et
+[00:42:14] aussi le côté éducationnel pour inspirer
+[00:42:16] les développeurs pour qu'ils puissent
+[00:42:18] savoir quel est le potentiel de cette
+[00:42:19] technologie en fait et avoir envie
+[00:42:20] d'utiliser.
+[00:42:21] Et tu en penses quoi du futur ? Enfin là
+[00:42:22] en ce moment donc c'est beaucoup de
+[00:42:23] markdown pour donner du contexte aux
+[00:42:24] agents ou des fichiers. Tu en penses
+[00:42:26] quoi de HTML qui revient en force ? Là,
+[00:42:28] c'est André Carpati qui a eu une
+[00:42:29] discussion sur HTML comme un vrai markup
+[00:42:32] language pour donner encore plus de
+[00:42:34] contexte, plus structuré aux agents.
+[00:42:35] Est-ce que c'est quelque chose quand toi
+[00:42:36] Romain Uette, développeur expérience, tu
+[00:42:39] imagines, ça serait drôle de revenir à
+[00:42:41] HTML euh back again quoi ?
+[00:42:43] Ouais, c'est un peu ce que j'ai suivi.
+[00:42:45] Oui, j'ai vu ce renouveau notamment sur
+[00:42:46] le côté un peu visuel et d'avoir un peu
+[00:42:48] plus de contexte.
+[00:42:50] En tout cas, ce qui est intéressant,
+[00:42:51] c'est aussi de voir que le autant le
+[00:42:53] problème qu'on avait avant de knowledge
+[00:42:55] a disparu, autant même le problème du
+[00:42:57] contexte est en train petit à petit
+[00:42:59] disparaître. Les contextes Windows sont
+[00:43:00] devenues bien plus grandes. Et aussi ce
+[00:43:01] qui est intéressant, c'est que dans un
+[00:43:02] outil comme Codex, mais certains le font
+[00:43:04] aussi, on a cette capacité à compacter
+[00:43:06] le contexte. Donc tu peux quand même
+[00:43:07] récupérer beaucoup de données et le
+[00:43:09] modèle va savoir décider en fait, OK,
+[00:43:11] tout ça, je maintiens en mémoire un
+[00:43:13] résumé pour pouvoir continuer à
+[00:43:14] travailler. Donc donc ouais, on va voir
+[00:43:17] les outils évoluent tout le temps et
+[00:43:18] c'est marrant parce que tu vois MCP par
+[00:43:19] exemple, ça fait un petit peu plus d'un
+[00:43:21] an que ça existe. Euh et avant ça, on
+[00:43:24] avait pas ce genre d'outil. Là
+[00:43:25] aujourd'hui, on a des Codex Plugins nous
+[00:43:27] par exemple qui peuvent packager en fait
+[00:43:28] un skill, un set de prom d'instruction
+[00:43:31] parfois un MCP. Donc euh on a
+[00:43:34] différentes itérations en fonction de
+[00:43:36] l'évolution de la technologie, mais en
+[00:43:37] tout cas ce qui est important c'est
+[00:43:38] d'avoir à la fois un un développeur qui
+[00:43:40] est augmenté par un agent et euh et que
+[00:43:43] les deux puissent retrouver en fait ce
+[00:43:45] qui leur est le plus nécessaire quoi. Et
+[00:43:47] quelque chose comme la documentation, ça
+[00:43:48] sert aux deux côtés mais finalement on
+[00:43:49] s'attend vraiment à ce que un agent lise
+[00:43:51] la doc plus qu'un humain maintenant.
+[00:43:53] Et justement est-ce que les au futur le
+[00:43:55] le futur métier de doc writer tu vois
+[00:43:57] qui était un métier qui a eu ses hauts
+[00:43:58] et ses bas au fond maintenant on est
+[00:44:00] quoi ? On est Agent Experience designer.
+[00:44:02] C'est un peu ça le futur de de truc.
+[00:44:03] On pourrait dire ça. Ouais. Écoute, je
+[00:44:04] pense que c'est un peu
+[00:44:07] quand on quand on regarde un peu
+[00:44:11] l'univers des rôles, finalement, de plus
+[00:44:13] en plus de gens ont maintenant des super
+[00:44:15] pouvoirs grâce à ces modèles et je pense
+[00:44:17] que ça rend tout le monde davantage un
+[00:44:20] builder. En fait, c'est ça qui est
+[00:44:21] intéressant. Je pense que les designers
+[00:44:22] par exemple qui s'arrêtaient peut-être à
+[00:44:24] Figma, bah maintenant peuvent
+[00:44:26] implémenter le code de leur design
+[00:44:28] puisque pourquoi pas ils ont assisté
+[00:44:29] d'un d'un agent pour le faire. Les gens
+[00:44:31] qui étaient plutôt des product managers
+[00:44:33] qui allaient s'arrêter à un document de
+[00:44:34] spec, bah maintenant peuvent builder un
+[00:44:36] prototype. Pourquoi pas ? Parce que
+[00:44:37] finalement autant autant le visualiser
+[00:44:39] et jouer avec. Bah là, quelqu'un qui
+[00:44:41] était qui qui allait uniquement écrire
+[00:44:44] la doc peut-être faire plus et va
+[00:44:46] pouvoir penser alors je l'écris pour qui
+[00:44:49] exactement qui est l'audience parce que
+[00:44:50] c'est important que l'information soit
+[00:44:51] là, c'est important aussi qu'elle soit
+[00:44:54] euh
+[00:44:56] accessible par les agents. Peut-être
+[00:44:58] qu'il faut que j'expose ça dans
+[00:44:59] différents formats, créer les tools qui
+[00:45:00] vont avec. Donc c'est oui, c'est un peu
+[00:45:02] genre comment est-ce qu'on réfléchit à
+[00:45:03] cette agent experience en général quoi.
+[00:45:05] Est-ce que tu te rappelles de ces doc
+[00:45:06] API où parfois tu disais je suis un
+[00:45:08] développeur, je sais pas Ruby ou
+[00:45:10] JavaScript, tu remplissais des trucs, tu
+[00:45:12] remplissais des fonctions, tu disais ton
+[00:45:14] niveau d'expérience et on te on te
+[00:45:16] générait, on te la générait pas mais on
+[00:45:17] te renvoyait, on redirigeait vers une
+[00:45:19] doc qui était adaptée à ton langage et à
+[00:45:20] tout ça. Mais vraiment remplis un petit
+[00:45:22] questionnement
+[00:45:22] avec les agents aujourd'hui, on tu
+[00:45:24] pourrais prompter qui tu es ton profil
+[00:45:27] avec un développeur. MD ou j'en sais
+[00:45:29] rien, profile.md
+[00:45:31] J'imagine le futur de l'expérience
+[00:45:32] développeur hein, mais on pourrait
+[00:45:33] générer une doc qui est dédiée à toi
+[00:45:36] développeur de telle boîte, dans telle
+[00:45:37] industrie de avec tel stack. Ouais. Et
+[00:45:40] en plus c'est ça la doc ne prendrait en
+[00:45:43] compte pas seulement ta stack mais elle
+[00:45:45] prendrait aussi ton ton set of skills
+[00:45:47] quoi. Oui.
+[00:45:48] Par exemple, peut-être que tu es un
+[00:45:49] junior développer qui découvre cette
+[00:45:50] plateforme ou alors tu es quelqu'un qui
+[00:45:52] l'a déjà implémenté 15 fois et qui
+[00:45:53] connaît par cœur et tu cherches juste à
+[00:45:55] avoir cet élément manquant de façon
+[00:45:57] avancée et tu as pas besoin de toutes
+[00:46:00] les les one basiques quoi. Tu as juste
+[00:46:02] envie d'aller à l'essentiel. Donc c'est
+[00:46:03] marrant parce que on pourrait adapter
+[00:46:05] une doc à elle pourrait être unique pour
+[00:46:07] chacun.
+[00:46:07] C'est comme c'est comme les Lego là.
+[00:46:09] Comme dans le film Lego là, tu as les tu
+[00:46:11] as les ceux qui ont besoin des
+[00:46:12] instructions
+[00:46:13] donc voilà et tu as les master builders
+[00:46:15] qui ont juste besoin des pièces et eux
+[00:46:16] ils trouvent
+[00:46:16] qui vont ils vont imaginer au fil de
+[00:46:18] l'eau. Ouais.
+[00:46:19] Moi justement il y a une phrase que
+[00:46:20] j'avais bien aimé dans un keinote notre
+[00:46:21] compte de New York. Le kinote avait dit
+[00:46:24] avant il fallait faire de la doc et
+[00:46:25] l'expérience développeur pour des
+[00:46:27] développeurs qui lisaient pas la doc et
+[00:46:28] maintenant faut la faire pour des des
+[00:46:30] agents qui lisent toute la docra
+[00:46:32] et c'est pas complètement
+[00:46:34] société société tu as quand même un
+[00:46:36] sujet c'est que il faut quand même aller
+[00:46:37] vérifier tu vois aujourd'hui tu es pas
+[00:46:40] 100 % autonome et donc avoir une doc qui
+[00:46:43] est quand même lisible c'est important
+[00:46:44] parce que
+[00:46:46] il faut quand même que ce soit tu vois
+[00:46:48] tu as quand même une question de qualité
+[00:46:50] et puis bah ton tes agents ils évoluent
+[00:46:52] Quand il y a un problème, c'est quand
+[00:46:53] même un humain qui va aller regarder ce
+[00:46:54] qui se passe quoi. Et quand tu as un
+[00:46:56] problème de sécurité ou quand tu as un
+[00:46:57] problème de d'un bug, finalement c'est
+[00:46:59] quand même un humain qui va les garder
+[00:47:01] on comprendre. Donc c'est important
+[00:47:02] quand même d'avoir une expérience où tu
+[00:47:04] oublies pas le développeur quoi.
+[00:47:05] Justement non au contraire et en général
+[00:47:07] on dit une bot dog pour humain c'est une
+[00:47:08] bot dog pour agent. Voilà c'est plutôt
+[00:47:10] une bot dog pour humain c'est une bot
+[00:47:11] doc pour agent. Le futur c'est quoi ?
+[00:47:12] C'est un agent qui s qui se signup
+[00:47:16] directement qui demande c'est ça ? Bah
+[00:47:18] entre autres, ouais, quand on réfléchit
+[00:47:19] finalement à se dire "OK euh j'ai besoin
+[00:47:21] d'avoir une application, elle va avoir
+[00:47:23] besoin de de l'PI de Ponei et avoir
+[00:47:26] besoin de Twiio et de Stripe." Bah
+[00:47:28] finalement est-ce que le l'agent peut
+[00:47:30] directement aller chercher son EP
+[00:47:32] lui-même et aller signup pour ses
+[00:47:34] services ? Quoi ? C'est pas des services
+[00:47:35] qui ont été pensés initialement pour
+[00:47:38] pour des agents puisquils étaient pensés
+[00:47:39] pour un humain qui signup quoi. Et
+[00:47:41] peut-être qu'évidemment il y aura un
+[00:47:42] humain qui devra dans le cas d'un Stripe
+[00:47:45] aller compléter les informations
+[00:47:47] bancaires et cetera, où est-ce que le
+[00:47:48] paiement doit être reçu. Mais pour faire
+[00:47:49] l'intégration en mode test, finalement
+[00:47:51] on peut déjà utiliser ces plateformes en
+[00:47:53] test mode quoi. Donc pareil pour Open
+[00:47:55] AI, on est en train de travailler sur
+[00:47:56] imaginer c'est quoi le futur de ces
+[00:47:58] outils. Est-ce qu'on devrait créer un
+[00:47:59] opening CLI qui puisse justement être un
+[00:48:01] dans le contexte d'un de n'importe quel
+[00:48:03] agent de code qui puisse ensuite aller
+[00:48:05] chercher les infos plutôt qu'un SDK
+[00:48:07] uniquement ? Est-ce qu'on peut aussi
+[00:48:09] ajouter un C into the mix quoi ? Et il y
+[00:48:10] a Saster, je sais pas si tu as vu, mais
+[00:48:11] ils ont sorti un index des meilleures
+[00:48:14] plateformes API pour les agents qui sont
+[00:48:16] les celles où les agents font le maximum
+[00:48:18] de tâches et selon eux la première c'est
+[00:48:20] Stripe 95 % mais si je me souviens bien,
+[00:48:22] la deuxième c'est Open AI, tu vois, en
+[00:48:23] tout cas dans leur benchmark
+[00:48:24] dans leur benchmark jusqu'où les agents
+[00:48:26] peuvent être autonomes et faire maximum
+[00:48:28] de trucs. Et ce qui était très
+[00:48:29] intéressant d'ailleurs sur le point de
+[00:48:30] Stripe qui était premier, c'est que
+[00:48:32] j'étais encore chez Stripe au moment où
+[00:48:33] on a lancé le Stripe CLI, donc était un
+[00:48:35] outil évidemment pour utiliser Stripe et
+[00:48:38] les PI dans le terminal. Et la quand tu
+[00:48:40] regardes la croissance du CLI depuis 7 8
+[00:48:43] ans, elle était euh relativement steady
+[00:48:46] quoi. C'était vraiment une cro
+[00:48:47] évidemment la croissance était positive.
+[00:48:48] Il y avait de plus en plus
+[00:48:49] d'utilisateurs, mais c'était
+[00:48:50] relativement
+[00:48:52] slow pace. Et là depuis quelques mois en
+[00:48:54] fait le le Stripe CLI qui a été inventé
+[00:48:55] il y a 7 ans est maintenant en
+[00:48:56] croissance exponentielle
+[00:48:58] puisque le les utilisateurs principaux
+[00:49:00] de ce CLI sont finalement des agents qui
+[00:49:02] veulent intégrer ce strip
+[00:49:02] et donc pour les plateformes API ou tout
+[00:49:05] il va falloir peut-être une nouvelle
+[00:49:06] pratique le Kya know your agent voilà
+[00:49:10] que les gens déclarent leur agent pour
+[00:49:12] que tu puisses les préautoriser à venir
+[00:49:14] au moins faire des applications test
+[00:49:17] aujourd'hui que tu entends dans la
+[00:49:18] vallée
+[00:49:18] j'ai pas encore entendu cet acronyme
+[00:49:20] peut-être que tu l'as inventé à Pay il y
+[00:49:22] a de semaines tout le monde parlait
+[00:49:25] enfin tout le monde quelques talks
+[00:49:27] parlent de no agent no agent
+[00:49:28] en tout cas ce qui est intéressant c'est
+[00:49:29] qu'on a toujours eu dans une société
+[00:49:31] avec ou dans n'importe quel service en
+[00:49:33] fait différents rôles différents
+[00:49:35] permissions pour des gens d'une team par
+[00:49:37] exemple tu es l'admin moi je suis juste
+[00:49:39] right access peut-être j'imagine qu'on
+[00:49:41] entre dans un monde dans lequel les
+[00:49:42] agents ont besoin de bien plus de
+[00:49:43] permission avec beaucoup plus de
+[00:49:44] granularité peut-être qu'un agent a le
+[00:49:46] droit d'utiliser deux endpément
+[00:49:49] et donc faut un peu réimaginer ça J'ai
+[00:49:51] discuté avec Aaron Parkiy qui est
+[00:49:52] aujourd'hui le mainteneur de l'aspect H
+[00:49:55] d'aspect Hute avec Dick Hart qui est
+[00:49:57] l'un des co-créateurs de Hute et Yve
+[00:49:59] Maller qui est une personne du monde de
+[00:50:01] l'identité pour il faut créer un haut
+[00:50:03] haute pour agents
+[00:50:04] avec des permissions beaucoup plus
+[00:50:05] granulaires, des délégations de
+[00:50:07] permission des délégations de permission
+[00:50:09] pour dire bah mon agent je te laisse
+[00:50:10] faire ça
+[00:50:11] issu de ce token. Tu as un token fils ou
+[00:50:13] fille pour avec des sous permissions.
+[00:50:16] Enfin voilà c'est un monde hyper
+[00:50:17] excitant. l'expérience développeur elle
+[00:50:19] est et elle elle a pas fini. On croyait
+[00:50:21] finalement l'avoir masterisé avant que
+[00:50:23] les arrivent et maintenant en fait tout
+[00:50:25] est remis sur la table parce que
+[00:50:27] finalement oui la la définition même de
+[00:50:29] ce qui un développeur a changé et le
+[00:50:31] développeur principal c'est maintenant
+[00:50:32] un agent. Alors, tu vois les premiers à
+[00:50:34] avoir euh parlé justement pour reparler
+[00:50:36] de développeur expérience, c'est Twio,
+[00:50:37] hein, franchement les premiers qui qui
+[00:50:39] sont arrivés. Euh il y a eu des gens qui
+[00:50:41] ont essayé de faire après, c'est vrai
+[00:50:42] que Stripe qui était vraiment où il y
+[00:50:44] avait écrit npm install directement sur
+[00:50:46] la sur la front page,
+[00:50:48] on l'a hein, il est là. Je sais, je sais
+[00:50:49] très bien.
+[00:50:51] C'était
+[00:50:52] alors après à la fin pour être en faire
+[00:50:54] pour utiliser Stripe, moi je suis très
+[00:50:56] très content d'utiliser
+[00:50:58] de Claude ou Codex pour ne plus aller
+[00:51:00] faire les trucs à la
+[00:51:01] C'est quand il est parti. Voilà. C'est
+[00:51:02] devenu
+[00:51:04] c'est devenu trop compliqué surtout. Il
+[00:51:05] y avait trop de choses. Le monde du
+[00:51:07] paiement c'est complexifé. Le
+[00:51:08] le monde du paiement s'est complexifié
+[00:51:09] et puis même l'Ustripe pour j'y suis
+[00:51:12] allé la semaine dernière pour rajouter
+[00:51:13] un moyen de paiement en Corée.
+[00:51:14] Franchement, j'ai cru que j'allais me
+[00:51:15] butter. Enfin, tu vois, c'est quand même
+[00:51:17] très très compliqué. Mais on il y a il y
+[00:51:20] a eu des boîtes aussi, je sais pas si
+[00:51:21] vous connaissez Mux euh qui est donc une
+[00:51:23] boîte vous connaz pas trop mais qui
+[00:51:25] était dans la vidéo euh parce que le
+[00:51:27] monde de la vidéo bah c'est un enfer
+[00:51:28] pour faire de l'encodage.
+[00:51:30] Ouais. Non mais surtout une des raisons
+[00:51:32] une des raisons pour laquelle YouTube
+[00:51:33] marche si bien c'est que c'est pas pas
+[00:51:35] juste les gens parlent de la
+[00:51:36] monétisation mais souvent bah ça gérait
+[00:51:38] tout pour toi quoi. C'était une belle
+[00:51:40] UI. Mais là ouais on sent quand même que
+[00:51:42] ben c'est un vrai sujet d'avoir de la
+[00:51:44] vraie doc à jour et il y a même des gens
+[00:51:46] ils font même plus de swagger quoi tu
+[00:51:47] vois. Ils font même plus ils font
+[00:51:48] directement bah j'ai ma doc là et j'ai
+[00:51:50] mon MCP pour ma doc.
+[00:51:51] On ne dit plus swagger on dit open
+[00:51:55] document depuis le la le passage de
+[00:51:57] Swagger à la Linux Foundation.
+[00:51:59] Ça fait combien de temps
+[00:52:00] ? 15 2016.
+[00:52:01] Oh, ça va, j'ai que 10 ans de retard.
+[00:52:03] Attends, attends, tu as toujours l'URL ?
+[00:52:05] Il y a toujours dans l'URL écrit
+[00:52:06] swagger. Non
+[00:52:06] mais non, parce que Swagger, la marque a
+[00:52:09] été racheté par Smart Bear, une boîte
+[00:52:10] qui a fait le Swagger Hub.
+[00:52:12] Ah,
+[00:52:13] donc le le le la SPEC est partie
+[00:52:15] s'appelle Open API. Voilà, Open API. Par
+[00:52:18] contre, la marque Swager a été rachetée
+[00:52:19] par une boîte
+[00:52:20] et Swagger UI a été racheté par une
+[00:52:22] autre boîte.
+[00:52:22] Non, Swagger UI, c'est un outil open
+[00:52:24] source pour faire l'UI au-dessus de des
+[00:52:25] fichiers Open API, maintenant des
+[00:52:26] formats Open API. Et Swagger a été
+[00:52:28] racheté par Smartber pour faire swagger
+[00:52:29] hub. Non mais tu vois pour se dire qui
+[00:52:30] est maintenant un MCP qui s'appelle
+[00:52:32] [rires] MCP Swagger pour Open Happy Open
+[00:52:35] Swagger MCP
+[00:52:36] mais ce qui est hyper intéressant parce
+[00:52:38] que tu parlais des enjeux de marque
+[00:52:39] entre Claude Cower Claude machin ou ou
+[00:52:41] Codex qui est en train de tout de tout
+[00:52:43] reprendre la marque c'est important le
+[00:52:45] nom est hyper hyper important
+[00:52:46] mais tu vois par exemple on a quand même
+[00:52:47] pas mal parlé de Google de vous souvenez
+[00:52:49] de Bard et puis de je sais pas quoi. Un
+[00:52:51] moment Google il y avait quatre noms
+[00:52:52] différents. Bah
+[00:52:53] Bard Vertex
+[00:52:55] alors après tu as tu as l'opposé tu as
+[00:52:57] l'opposé si tu fais un peu n'importe
+[00:52:58] quoi. Bah tout s'appelle Copilot quoi
+[00:53:00] comme Microsoft. C'estàd que aujourd'hui
+[00:53:02] copilot ça ne veut plus rien dire.
+[00:53:04] C'estd que leur marque euh c'est à la
+[00:53:06] fois un search dans Windows, un search
+[00:53:08] dans Azure, le copilote de GitHub, un
+[00:53:10] truc qui est euh ta recherche dans
+[00:53:12] SharePoint Microsoft 367 qui s'appelle
+[00:53:15] Copilot, tu vois. Donc faut faire un peu
+[00:53:16] attention, faut que ce soit quand même,
+[00:53:17] ça reste un produit cohérent, tu vois.
+[00:53:19] Copilot is the new Clippy. Voilà, c'est
+[00:53:21] Mais non, mais c'est pas vrai parce que
+[00:53:22] Clippy il était pas partout hein. Gre on
+[00:53:24] rigole mais Clippy il était quand même
+[00:53:25] que à certains endroits et était facile
+[00:53:27] à dégager. Non mais [rires]
+[00:53:31] Clippy
+[00:53:32] mais tu vois cette histoire cette
+[00:53:33] histoire quand même histoire cette
+[00:53:35] histoire de de cette histoire de marque
+[00:53:37] auprès du grand public ou du semi-r il
+[00:53:40] est important et il faut pas faut pas
+[00:53:41] faire juste n'importe quoi quoi.
+[00:53:43] Mais mais donc les annonces récentes,
+[00:53:44] elles montrent que il y a un vrai
+[00:53:45] engouement et une restructuration autour
+[00:53:47] de codex quoi. Codex, c'est un peu mais
+[00:53:49] en fait Open AI était
+[00:53:51] est le meilleur sur le B2C entre gu avec
+[00:53:54] Chat JPT, tu vois, c'est je crois que
+[00:53:56] c'est encore devant J minini en terme de
+[00:53:57] nombre d'utilisateurs et là il y a du il
+[00:53:59] y a du il y a enfin open il y a
+[00:54:01] tellement de trucs bah
+[00:54:01] c'est plus de 900 millions de d'active
+[00:54:03] users sur 900 million d'active users
+[00:54:04] mais ce que je veux dire codex c'est
+[00:54:06] pour aller dans le B2B aussi vraiment
+[00:54:07] pour reprendre le marché enterprise
+[00:54:08] quoi. Ben le marché d'entreprise, on
+[00:54:10] était déjà, on en parle pas assez je
+[00:54:12] pense parce que les gens nous
+[00:54:13] connaissent avant tout pour chat GPTC,
+[00:54:14] mais on est aussi dominant dans le
+[00:54:15] marché enterprise en fait euh dans
+[00:54:17] historiquement. Donc euh on avait juste
+[00:54:19] sans doute un retard sur le coding dans
+[00:54:20] les modèles quoi. Euh et en fait il
+[00:54:23] était évident qu'il fallait rattraper ce
+[00:54:24] retard parce que c'est important pour la
+[00:54:25] mission. Pour la mission de AGI en fait
+[00:54:27] il faut absolument avoir des modèles.
+[00:54:29] C'est toujours la mission les GI c'est
+[00:54:31] toujours
+[00:54:32] ou bien sûr la mission n'a pas changé.
+[00:54:33] Et je pense que ce qui a changé, c'est
+[00:54:34] sans doute un peu la la compréhension de
+[00:54:36] sa définition parce que quand Open a
+[00:54:37] démarré il y a presque 11 ans
+[00:54:39] maintenant, l'idée même de de créer donc
+[00:54:43] le l'intelligence artificielle
+[00:54:44] généralisée, c'était un peu un but
+[00:54:46] utopique presque parce que ils avaient
+[00:54:48] l'envie d'y aller sans savoir exactement
+[00:54:50] quelles seraient les étapes pour y
+[00:54:51] aller. Euh plus on s'en rapproche
+[00:54:53] finalement, plus on se dit là je
+[00:54:55] commence à voir des des sparkles ofi
+[00:54:57] quoi. On a des fois des moments qu'on
+[00:54:59] appelle un peu I had a feel thei moment
+[00:55:01] quoi.
+[00:55:02] Ouais. Attends, quand CH GPT2 est sorti,
+[00:55:04] on nous expliqué attention ça va être
+[00:55:06] une révolution, on n'ose pas le sortir,
+[00:55:08] ça va être impossible à gérer. On nous a
+[00:55:10] refait le coup pour chat GPT3, on a
+[00:55:12] refit tout à un moment.
+[00:55:14] Tu te rapproches, tu es jamais aussi
+[00:55:15] loin. Mais tuandit
+[00:55:17] Mythos pareil Mythos, c'est le foutage
+[00:55:18] de gueule total. Enfin, tu vois le
+[00:55:20] dernier le dernier truc de Ouais, tu te
+[00:55:23] rends compte, on a trouvé des milliards
+[00:55:24] de failles en fait, tu regardes dans les
+[00:55:25] petites truc. Non, en fait, tout a été
+[00:55:26] fait avec 4.6 avant. Donc, tu vois
+[00:55:29] une forme de pragmatisme aussi. C'est
+[00:55:31] juste ça fonctionne mais c'est très bien
+[00:55:34] mais tu vois on est on a jamais été près
+[00:55:35] aussi près du but mais dès que tu
+[00:55:37] marches vers le but ça quoi. Donc c'est
+[00:55:38] pour ça que je voulais dire que la
+[00:55:39] mission n'a pas changé. Sa définition
+[00:55:41] devient un petit peu plus complexe parce
+[00:55:42] que je pense que chacun a une définition
+[00:55:44] un peu différente maintenant de ce que
+[00:55:46] pourrait être GI mais en tout cas dans
+[00:55:48] dans la
+[00:55:48] ça fait la cuisine pour moi
+[00:55:49] mais dans la grande majorité des tâches,
+[00:55:50] on voit quand même que la la frontière
+[00:55:52] des des capacités des modèles est en
+[00:55:55] train d'avancer d'avancer d'avancer.
+[00:55:56] C'est c'est la c'est Ah, j'ai oublié le
+[00:55:58] ce nom de ce mythe mais c'est tu sais de
+[00:55:59] la flèche qui chaque moment elle avance,
+[00:56:01] elle fait la moitié de la distance. Si
+[00:56:03] tu regardes en fait et en fait si tu
+[00:56:04] fais si tu fais ce calcul là qui qui a
+[00:56:07] un paradoxe en fait ça se rattrape
+[00:56:09] jamais alors qu'en fait c'est en même
+[00:56:10] temps.
+[00:56:11] Alors voilà donc c'est l'enjeu du temps
+[00:56:13] et de des l'asymptote de la limite de la
+[00:56:15] fonction de
+[00:56:17] Ouais mais tu vois par exemple la enfin
+[00:56:18] quand tu regardes tout ce qui est
+[00:56:19] compréhension du monde réel et de la
+[00:56:21] robotique on en est tellement loin quoi.
+[00:56:23] On est vraiment vraiment très loin quand
+[00:56:25] tu auras un robot qui est capable de
+[00:56:26] prendre un œuf les trucs tout simples.
+[00:56:28] Prends un œuf déjà ça et le casser sur
+[00:56:30] le bord du truc. Pendant que tu fais tu
+[00:56:32] fais
+[00:56:32] tu sais JB d'ici est-ce que cette vidéo
+[00:56:34] sorte tu vois [rires] des monstres en
+[00:56:36] fait.
+[00:56:37] Ben alors là j'ai aucun problème parce
+[00:56:38] que juste le problème de la préhension
+[00:56:40] juste en robotique de la préhension d'un
+[00:56:42] œuf tu vas voir que c'està pas
+[00:56:43] mais justement ça me rassure parce que
+[00:56:44] comme ça je peux dire tu vois que c'est
+[00:56:46] dur voilà tu vois [rires] même les plus
+[00:56:49] ouf n'y arrivent pas.
+[00:56:51] Moi j'ai aussi une question là. Il y a
+[00:56:52] eu aussi un une offre qui est sortie aux
+[00:56:55] entreprises. Il y a vraiment l'enjeu
+[00:56:56] avec Mines ces boîtes là de forward
+[00:57:00] deploy engineer. Enfin une grosse je
+[00:57:02] pense. Ouais la company. Deploy company
+[00:57:05] ça
+[00:57:05] ou
+[00:57:06] voilà parce que et donc là c'est des
+[00:57:07] quoi c'est vous allez comme Nvidia vous
+[00:57:08] allez aider des boîtes à mettre Codex et
+[00:57:10] à et à utiliser le où c'est chatt plus.
+[00:57:13] C'est
+[00:57:13] c'est en fait généralement c'est euh
+[00:57:15] comprendre les besoins des clients,
+[00:57:17] comprendre les besoins des entreprises
+[00:57:18] et généralement en fait c'est des
+[00:57:19] besoins transverses quoi. Et euh toutes
+[00:57:21] les sociétés ont besoin de se
+[00:57:23] réinventer, réimaginer comment le
+[00:57:25] travail s'accomplit dans différentes
+[00:57:27] dans différentes fonctions et dans
+[00:57:28] encore en gros dans toutes les fonctions
+[00:57:29] hein. Et euh et donc il y a eu
+[00:57:31] effectivement ces forward deployed
+[00:57:33] engineers qui ont permis justement
+[00:57:34] d'aller dans des sociétés justement pour
+[00:57:37] les aider à réimaginer la façon dont tu
+[00:57:40] crées des agents par exemple des des
+[00:57:41] workflow et cetera. Euh notamment quand
+[00:57:43] c'est dans leur produit quoi. La la
+[00:57:44] plupart du temps c'est jamais les AI et
+[00:57:45] la partie complexe. La partie complexe
+[00:57:47] c'est souvent genre est-ce que j'ai
+[00:57:48] accès à la donnée, les permissions et
+[00:57:49] cetera. Donc tout ça c'est les FDI qu'on
+[00:57:51] fait ça très bien.
+[00:57:52] On a aussi des Solution Architects qui
+[00:57:53] font ça pour d'autres boîtes et des
+[00:57:55] déployment engineers. Mais ce qui est
+[00:57:56] intéressant de la déploy c'est d'emmener
+[00:57:58] ça plus loin. C'est de d'avoir Open AI
+[00:58:00] et des sociétés de conseils qui
+[00:58:01] partenent ensemble pour avoir encore
+[00:58:03] plus de workforce de ces FD en gros
+[00:58:05] qu'on envoie dans des sociétés pour les
+[00:58:07] aider à adopter les. Je me rappelle il y
+[00:58:08] a un an à peu près mais il y avait eu
+[00:58:09] cette ce petit statuette qui avait été
+[00:58:12] envoyé à Mckin en mode vous êtes un no
+[00:58:14] top user 100 million billion tokens tu
+[00:58:18] vois mais de tout Minec en mode vous
+[00:58:19] utilisez là au moins là au moins il y a
+[00:58:22] un vrai partenariat qui mais toi tu
+[00:58:23] disais aussi les
+[00:58:24] que dans un l'épisode où on fait les
+[00:58:26] prédictions sur LIA Oui que c'est l'IA
+[00:58:28] c'est un enjeu mais c'est surtout tous
+[00:58:30] les niveaux dans l'entreprise les
+[00:58:31] niveaux de décision les process qui sont
+[00:58:33] déjà pas bien pensés avant
+[00:58:34] bien sûr bien sûr parce que c'est c'est
+[00:58:36] le truc c'est le truc classique Et moi
+[00:58:38] je fais parce que je sais parce que j'ai
+[00:58:39] fait du du consulting stratégique pour
+[00:58:42] de l'IA rapidement et en fait mais de
+[00:58:45] toute façon je l'avais dit il y a un
+[00:58:46] bout de temps sur Open qui nous
+[00:58:48] expliquait que tout allait être dans le
+[00:58:49] chat GPT mais la vraie valeur en fait et
+[00:58:51] notamment sur hors États-Unis tout le
+[00:58:54] déploiement d'éditeur de de logiciel en
+[00:58:57] Asie, en Europe, un peu en Afrique,
+[00:58:59] c'est à travers des ESN. Alors tu les
+[00:59:01] appelles pas ESN, tu les appelles ce que
+[00:59:03] tu veux. tu l'appelles consulting
+[00:59:04] compagnie, tu l'appelles accompagnant,
+[00:59:06] tu l'appelles ce que tu veux
+[00:59:08] intégrateur, tu l'appelles solution
+[00:59:09] architecte FDE et cetera. Le le fait
+[00:59:12] c'est que les beaucoup de sociétés en
+[00:59:14] fait ont des processés
+[00:59:17] et en fait si et j'avais fait j'en avais
+[00:59:19] parler pour principalement pour vente
+[00:59:20] privée, tu vois, c'est un des problèmes
+[00:59:22] chez ventes privées que je connais assez
+[00:59:23] bien, c'est en fait entre le moment où
+[00:59:26] un un tu as un stock et le moment où tu
+[00:59:28] le mets en ligne, tu as 3 semaines et en
+[00:59:30] fait ils sont arrivés se fait "Oh Lia,
+[00:59:32] ça va être génial." Moi j'aurais dit ça
+[00:59:34] va rien changer à votre truc, pas du
+[00:59:35] tout. on va réduire notre lead time.
+[00:59:37] Bon, ils ont fait le projet, ils ont
+[00:59:38] quasiment pas augmenté réduit le lead
+[00:59:40] time. Bah ouais, parce qu'en fait, je
+[00:59:41] leur ai dit commencez juste par faire
+[00:59:42] alors avant on le faisait en UML, mais
+[00:59:44] faites un graphe de votre process,
+[00:59:45] dessignez votre process et là tu te
+[00:59:47] rends compte que comme si tu as des
+[00:59:49] validations à tous les niveaux, déjà sur
+[00:59:51] tout ton process, tu passais ton temps à
+[00:59:53] attendre et donc tu vas pouvoir mettre
+[00:59:54] de lia, tu ne changeras pas ton
+[00:59:56] problème.
+[00:59:56] En gros, tu roules à 180 pour aller au
+[00:59:58] feu rouge plus vite quoi.
+[00:59:59] C'est exactement ça. Et donc et ça c'est
+[01:00:00] vraiment embêtant et ça et je suis
+[01:00:02] content de voir qu'open commence à
+[01:00:04] changer un peu de de discours, c'est
+[01:00:06] qu'en fait tu ne peux pas le faire sans
+[01:00:07] être sur le terrain. Tu vois c'est comme
+[01:00:09] en politique, tu peux rien faire si tu
+[01:00:10] as pas des gens dans toutes les
+[01:00:11] communes. Là en fait tu es obligé d'être
+[01:00:12] dans les entreprises parce qu'en fait
+[01:00:14] l'étape numéro 1 que tu dois faire euh
+[01:00:17] c'est simplifier ton process. Et et là
+[01:00:19] c'est là où il va avoir une grosse
+[01:00:20] friction qui est pas encore assez euh
+[01:00:23] euh assez sortie, c'est que les
+[01:00:26] consultants ont pour habitude de ne pas
+[01:00:28] simplifier les process.
+[01:00:29] C'est c'est
+[01:00:30] parce que sauf un certain type de
+[01:00:32] consultant mais la plupart parce qu'en
+[01:00:34] fait plus tu as de la complexité bah
+[01:00:37] plus tu vends de jour ou quand tu es
+[01:00:40] dans une boîte di bah plus tu vends de
+[01:00:41] token. Les seuls qui simplifient tes
+[01:00:43] process c'est SAP c'est consultants SAP
+[01:00:45] ou de gros RP
+[01:00:46] parce que tu as déjà tout tu as déjà mis
+[01:00:47] tout ton argent dans SAP tu as plus
+[01:00:49] rien. Non, c'est pas ça. C'est qu'en
+[01:00:50] fait
+[01:00:52] [rires] c'est qu'en fait dans beaucoup
+[01:00:54] de déploiements SAP, en fait SAP te dit
+[01:00:57] pour ton entreprise ça c'est le bon
+[01:00:59] process et en fait c'est toi qui
+[01:01:01] remodèle ton process sur SAP et ça c'est
+[01:01:03] et tu l'as sur tu l' sur people soft et
+[01:01:06] cetera et donc eux ont simplifié des
+[01:01:08] process parce que eux ils ont benchmarké
+[01:01:09] tous les process. Alors, c'est ce qu'ils
+[01:01:11] disent, hein. C'est ce qu'ils vont. Moi,
+[01:01:12] pour avoir vu, je suis pas toujours
+[01:01:13] d'accord, mais donc voilà. Donc, en
+[01:01:15] fait, c'est c'est très cool, mais euh
+[01:01:19] mais tu as ce problème-là. Et le
+[01:01:20] deuxième problème, c'est qu'en fait là
+[01:01:23] avec de la gentique euh je mets un N
+[01:01:25] partout, j'appelle ça du N10 IT. En
+[01:01:28] fait, tu fais du shadow IT partout et ça
+[01:01:30] c'est ah c'est pas très grave, les
+[01:01:32] boîtes ont évolué. Si c'est compliqué et
+[01:01:35] et notamment il y a un vrai sujet qui
+[01:01:38] est vraiment tu appelles ça
+[01:01:40] orchestration d'agent, appelle ce que tu
+[01:01:42] veux mais vraiment gérer parce que très
+[01:01:44] très vite tu vas avoir tu vois tu vois
+[01:01:46] tu vois une boîte comme vente privée
+[01:01:48] pour donner une idée c'était 5000
+[01:01:49] personnes et 800 à l'hiti
+[01:01:53] front différent tu vois parce que c'est
+[01:01:55] l'appli qui gère ça et cetera et quand
+[01:01:56] tu regardes dans les plus grosses boîtes
+[01:01:58] LVMH D'accord ils ont des milliers et
+[01:02:00] des milliers d'applications. Donc en
+[01:02:01] agent ils vont en avoir. Hm
+[01:02:03] 20000 parce que dès que tu vas voir l'IT
+[01:02:04] et que l'IT te dit quoi ? Te dis ah non
+[01:02:06] je peux pas faire. Toi tu dis oh bah
+[01:02:08] attends fait moi je suis tout seul j'ai
+[01:02:09] fait un truc avec chat GPT avec
+[01:02:12] tu as quand même un un sujet parce que
+[01:02:13] il y a quand même une tendance qui se
+[01:02:15] dessine je pense avec Codex app euh que
+[01:02:19] là tu dis par exemple on va avoir un
+[01:02:21] fontain qui va être déployé pour une
+[01:02:23] microtâche et tout mais d'cun dirait que
+[01:02:26] si tu tires encore le trait il y a même
+[01:02:28] plus de frontend. C'estàd que c'est le
+[01:02:30] le frontend, ça devient un codex et
+[01:02:31] c'est codex qui exécute même pas d' N en
+[01:02:34] fait. Ça nêche c'est si si tu as N
+[01:02:36] validation c'est ça qui lente donc en
+[01:02:38] fait tu es obligé pour
+[01:02:39] N8N validation même tu vois
+[01:02:40] N validation tu es obligé d'aller
+[01:02:42] changer la culture de l'entreprise. Mais
+[01:02:44] justement JB tu parlais de ces problèmes
+[01:02:46] de validation et que Li n'allait pas
+[01:02:47] accélérer les workflow métiers. C'est
+[01:02:50] justement ce que tu disais dans un
+[01:02:51] épisode où on parlait des prédictions de
+[01:02:53] 2026 que vous pouvez regarder ici.
+[01:02:55] Je pense que ce qui est intéressant
+[01:02:56] avant avant même tout ça, c'est
+[01:02:57] qu'effectivement je comprends les enjeux
+[01:02:59] dont tu parles, tu vois. C'est le le le
+[01:03:01] la transformation de l'entreprise de
+[01:03:02] l'intérieur. Surtout qu'on a beaucoup de
+[01:03:03] process et cetera. C'est pour pour ça
+[01:03:05] qu'on a des FD. En revanche, ce que nous
+[01:03:06] on voit là qui est très prometteur,
+[01:03:08] c'est que GPT 5.5 ça aura été un point
+[01:03:10] d'inflexion. Là 1 million d'entreprises
+[01:03:12] qu'ont déjà adopté GPT 5.5 dans la
+[01:03:13] première semaine. On a jamais vu ça pour
+[01:03:15] un modèle qu'on avait lancé avant.
+[01:03:17] Pareil pour ce qui est de la des de
+[01:03:19] l'adoption en terme de nombre de token,
+[01:03:21] nombre d'usage de codex en fait. Donc on
+[01:03:23] voit cet engouement que nous on a vécu
+[01:03:25] en fait en interne qui est que tout le
+[01:03:26] monde chez Open utilise la Codex app. On
+[01:03:28] le voit en fait dans d'autres boîtes et
+[01:03:29] ça c'était pas possible avec les modèles
+[01:03:31] d'avant. Donc je pense qu'on a des vrais
+[01:03:33] gains de ça ça Ouais mais ça c'est vrai.
+[01:03:35] Alors d'abord c'est vrai avec deux
+[01:03:37] Kavat. Je quand je suis dans Gémini dans
+[01:03:40] Google Slide et que je veux lui demander
+[01:03:41] de me redessiner une slide, il est pas
+[01:03:43] capable de me déplacer les éléments, il
+[01:03:45] m'en fait une image évidemment, il est
+[01:03:47] pas capable de la faire la bonne
+[01:03:48] résolution. Donc c'est toujours fou.
+[01:03:49] J'aimerais entendre la vie de Romain sur
+[01:03:50] Jemin. [rires]
+[01:03:51] Non non mais c'est toujours flou. Enfin,
+[01:03:52] je veux dire quand même, on est en 2026,
+[01:03:54] ils te pont une image floue et c'est des
+[01:03:56] slides que tu peux pas éditer.
+[01:03:57] Demande la Colex. Et et alors et donc
+[01:03:59] pour chat GPT pour chat GPT c'est
+[01:04:00] pareil, tu lui demandes de changer tu
+[01:04:02] lui demandes juste de changer un logo
+[01:04:03] sur une photo que tu as généré et il
+[01:04:05] change tout le reste de la photo. Non,
+[01:04:06] juste cette zone là, je veux pas que tu
+[01:04:07] ches. J'ai essayé j'ai essayé justement
+[01:04:10] pour la soirée qu'on va faire à néon
+[01:04:12] noir pour Keyber pour lancement de Kyber
+[01:04:14] en juin, j'ai eu le même problème tu
+[01:04:16] vois. Donc à un moment il a il a
+[01:04:17] complètement donc
+[01:04:18] moi j'ai une expérience inverse tu vois.
+[01:04:19] Non non pour le coup moi j'ai une très
+[01:04:21] bonne expérience. Moi j'ai fait des
+[01:04:22] poster pour la soirée [rires] là et
+[01:04:23] c'est moi j'arrivais à changer un
+[01:04:25] élément. Alors de temps en temps,
+[01:04:26] j'avoue que parfois il changeait tout
+[01:04:27] mais la plupart du temps j'arrivais à
+[01:04:29] changer sur GPT 2 normalement le modèle
+[01:04:31] est très très puissant par rapport à ce
+[01:04:32] qu'on avait avant. par rapport à ce que
+[01:04:34] tu avais avant. Oui, mais tu vois
+[01:04:35] résultat quoi qu'il arrive là, moi je me
+[01:04:38] mets dans le cash suivant privé. Bah
+[01:04:39] quoi qu'il arrive chaque sortie d'image,
+[01:04:41] je vais la valider parce que c'est un
+[01:04:42] truc qui part sur mon site web et
+[01:04:44] cetera. Donc en fait la qualité, elle
+[01:04:46] est pas encore là. On va alors tu me
+[01:04:48] diras on en reparle dans un an, je suis
+[01:04:50] d'accord mais aujourd'hui tu vois tu es
+[01:04:52] encore à te dire
+[01:04:52] mais tu vois une boîte de créa qui te
+[01:04:55] fait le truc. Tu avais trois échanges
+[01:04:57] d'email. Il y a pas de problème. Le
+[01:04:59] problème c'est que ton problème souvent
+[01:05:02] dans tes boîtes, c'est n'est pas limité
+[01:05:04] par la technique et par les tools. C'est
+[01:05:07] souvent limité
+[01:05:08] par la validation, par la performance et
+[01:05:11] surtout par générer les specs. C'estd
+[01:05:12] que je vois tu arrives, tu te mets tous
+[01:05:13] d'accord combien de temps tu as à
+[01:05:15] mettre. Donc à un moment si tu
+[01:05:16] accélères,
+[01:05:17] tu peux faire l'argument que une une
+[01:05:20] grande partie de la friction
+[01:05:22] du process
+[01:05:24] forcément de l'intervention humaine,
+[01:05:26] même si ça compte, vient du tooling
+[01:05:28] autour de l'intervention humaine. Parce
+[01:05:29] que soudainement, ah oui, mais je te dis
+[01:05:31] une connerie, mais le backoffice où je
+[01:05:33] valide ou invalide machin. Alors, tu as
+[01:05:35] tu as le niveau zéro, c'est l'email,
+[01:05:37] tu vois. Mais l'email après tu as le
+[01:05:38] backlog. On peut faire l'argument que
+[01:05:40] dans un cas euh d'agentique au sens euh
+[01:05:43] individuel, c'estàd take over ma machine
+[01:05:45] en fait.
+[01:05:46] Euh ben la friction liée au process du
+[01:05:50] coup liée au tooling liée au process bah
+[01:05:53] diminue fortement voire lié à l'individu
+[01:05:55] diminue en ça c'est parce que tu es
+[01:05:57] vraiment orienté boîte tech en fait si
+[01:05:59] je suis désolé mais là là enfin tu vois
+[01:06:02] quand quand tu prends des boîtes
+[01:06:04] d'industriel quand tu boîtes des boîtes
+[01:06:06] de service quand tu boîtes et cetera, le
+[01:06:08] sujet numéro 1 c'est se mettre d'accord
+[01:06:10] sur qu'est-ce qu'on fait ça ça prend
+[01:06:11] un/ers de ton temps et et là pour le
+[01:06:14] moment comme C'est négocier en fonction
+[01:06:17] de la politique interne, des envies de
+[01:06:18] chacun. Euh la génération de spec en
+[01:06:21] fait c'est ça qui prend du temps. Peu la
+[01:06:23] blague. C'est un peu Non mais je t'en
+[01:06:24] prie. Vas-y. Vas-y.
+[01:06:25] Non, c'est un peu la blague des
+[01:06:26] designers qui disaient euh avec Lia, on
+[01:06:28] accélérera tout mais il faudra quand
+[01:06:31] même attendre les specs. Faut avoir
+[01:06:32] faudra avoir des specs précises de du
+[01:06:35] client. Bon bah ça va, on est
+[01:06:36] tranquille. Tu vois, on a voilà c'est
+[01:06:38] toujours un peu ça quoi. Mais toi c'est
+[01:06:39] quoi ta stack toi aujourd'hui en tant
+[01:06:42] que en tant que développeur ? C'est quoi
+[01:06:43] ta stack complète ? Tu utilises quoi tes
+[01:06:46] un peu tout ? J'ai toujours été un
+[01:06:48] JavaScript guy donc beaucoup de
+[01:06:49] Typecript toujours et je t'entendais
+[01:06:51] dire Rust tout à l'heure moi pour moi je
+[01:06:52] t' connu bien sûr bien sûr conx en
+[01:06:55] R éant écrit en rest donc ouais
+[01:06:59] maintenant je commence à faire un peu
+[01:07:00] les deux et c'est ça qui est assez
+[01:07:02] intéressant de notre team un peu
+[01:07:03] developer experience c'est qu'on est
+[01:07:04] capable de à la fois écrire du code
+[01:07:06] contribuer à la Codex appribuer au Codex
+[01:07:08] CLI j'ai un un des ingénieurs de ma team
+[01:07:10] par exemple qui a fixé pas mal de bugs
+[01:07:12] pour la Windows app tu vois pour le
+[01:07:13] lancement faire en sorte que le
+[01:07:15] sandboxing pour Windows
+[01:07:16] Windows fonctionne très bien et puis
+[01:07:19] aussi sur appli.
+[01:07:20] Ouais. Et puis et puis démocratiser la
+[01:07:22] technologie aussi. Donc je passe pas mal
+[01:07:23] de mon temps à à essayer de me mettre
+[01:07:25] dans les dans les baskets de quelqu'un
+[01:07:27] qui prend nos outils comme Codex,
+[01:07:28] l'utilise avec différentes stacks. Euh
+[01:07:31] tu parlais tout à l'heure de de démo
+[01:07:33] Steve, essayer d'imaginer en fait ouais
+[01:07:35] comment est-ce qu'on peut créer des apps
+[01:07:37] de traduction, créer des apps mobiles.
+[01:07:39] Je fais pas mal de Swift aussi pour
+[01:07:40] tester sur iOS donc touche un peu à tout
+[01:07:42] je pense pour imaginer. Ouais,
+[01:07:43] mais toi tu es plutôt app ou CLI ou les
+[01:07:45] deux ?
+[01:07:45] Complètement app maintenant. J'étais CLI
+[01:07:47] jusqu'à peu près bah jusqu'à fin janvier
+[01:07:49] en fait quand notre app est sortie début
+[01:07:51] février et et après ouais depuis j'ai
+[01:07:54] pas
+[01:07:54] Et il y a des politiques chez Open Air
+[01:07:56] un peu comme chez Microsoft à l'époque
+[01:07:57] où tu as le droit d'utiliser que des
+[01:07:59] trucs Microsoft ou chez Google et tout.
+[01:08:01] Non, vous avez des politiques un peu
+[01:08:02] comme ça où on vous avez le droit
+[01:08:04] d'utiliser ce que les salariés ont le
+[01:08:05] droit d'utiliser d'autres trucs ou
+[01:08:06] vraiment on vous demande de tester le
+[01:08:07] produit de E dog food. Tu vois ? Il y a
+[01:08:10] un peu tout ça. Je pense que c'est les
+[01:08:12] gens sont empowered d'utiliser ce qu' ce
+[01:08:15] qu'ils souhaitent. Alors après, on a pas
+[01:08:16] accès à tout parce que certains sont
+[01:08:17] bloqués.
+[01:08:17] Oui, certains sont bloqués. Ah ou sont
+[01:08:18] pas bloqués par nous mais bloqués par
+[01:08:19] les autres.
+[01:08:21] Mais [rires]
+[01:08:22] oui oui c'est vrai. Enfin c'est trop
+[01:08:24] mais sinon oui je pense que depuis je
+[01:08:27] l'ai vu d'ailleurs un changement énorme
+[01:08:28] qui étaient les meilleurs ingénieurs
+[01:08:29] d'opi fin d'année dernière étaient
+[01:08:32] encore globalement à écrire du code
+[01:08:34] eux-mêmes à partir de GPT 53 codec. Ça a
+[01:08:36] été le point d'inflexion en fait. et et
+[01:08:39] même quelqu'un comme Greg Brockman en
+[01:08:40] fait était encore sur IMAX en décembre,
+[01:08:42] il est passé à la Macap quoi en janvier,
+[01:08:44] enfin en février dès qu'elle est sorti.
+[01:08:45] Donc c'était assez hallucinant de voir
+[01:08:47] la vitesse de changement.
+[01:08:48] Ils en avent encore sur Vim
+[01:08:50] euh très rarement quand ils ont plus
+[01:08:52] quand ils ont besoin d'exister un
+[01:08:54] fichier à la main sans doute, ce qui
+[01:08:55] doit être très rare mais
+[01:08:56] oh dégueulasse.
+[01:08:58] Mais non, c'est fou de se dire que ouais
+[01:09:00] tout le monde utilise la Codexab
+[01:09:02] maintenant par défaut pour tout créer
+[01:09:03] quoi.
+[01:09:03] Ouais. Non, ça c'est
+[01:09:04] moi j'ai pas réussi à m'y
+[01:09:05] [raclement de gorge] faire encore mais
+[01:09:06] j'ai pas j'ai pas testé autre mesure
+[01:09:07] mais mais la vidéo de la release que
+[01:09:09] vous avez faite récemment là du coup euh
+[01:09:12] m' rendu
+[01:09:12] après tu es quelqu'un qui a toujours
+[01:09:13] vécu dans le terminal aussi parce que tu
+[01:09:14] as toujours beaucoup beaucoup fait des
+[01:09:16] command tools mais tu sais je suis euh
+[01:09:20] j'ai une forme de
+[01:09:22] ma madeleine de prou c'est visual studio
+[01:09:24] quoi. Tu vois moi j'ai toujours un 2003
+[01:09:27] bien sûr lequel
+[01:09:28] j'ai cru que tu allais dire autre chose
+[01:09:30] tu allais dire le 6
+[01:09:32] excuse-moi
+[01:09:33] c'était le premier
+[01:09:35] le
+[01:09:35] premier maison
+[01:09:37] c'était mon non c'était mon premier en
+[01:09:38] moi aussi forcément
+[01:09:39] mais celui où vraiment moi j'ai eu le
+[01:09:41] machin c épisode 2003.1 1 mais euh DNET
+[01:09:47] DNET 2 beta mais euh donc du coup j'ai
+[01:09:49] quand même cette si tu veux ce côté un
+[01:09:50] peu je suis plutôt un IDE guy que un
+[01:09:54] éditor guy
+[01:09:55] euh tu vois j'étais sur VS Code très
+[01:09:57] vite qui était un peu le middle ground
+[01:10:00] tu vois vie mais j'ai jamais réussi à
+[01:10:01] m'y faire
+[01:10:02] du coup je suis quand même curieux de
+[01:10:03] voir l'incarnation
+[01:10:05] euh Codex A parce que c'est vrai qu'il y
+[01:10:07] a des choses dans la CLI qui me qui me
+[01:10:10] dérangent moi j'aurais aimé que ce soit
+[01:10:11] moi c'est Z je je suis En ce moment, je
+[01:10:13] suis sur Z,
+[01:10:15] ça aurait été j'aurais aimé que ce soit
+[01:10:17] l'interaction avec Z, mais j'avoue que
+[01:10:20] j'arrive. Pourtant, j'utilise Codex la
+[01:10:22] CLI à travers Z, donc pas dans le
+[01:10:23] terminal mais dans l'intégration ACP là.
+[01:10:25] Ouais.
+[01:10:26] Euh, il y a encore, on n'y est pas
+[01:10:28] encore donc je suis curieux de voir
+[01:10:30] l'expérience native.
+[01:10:31] Moi je reste en CL hein. Codex pour le
+[01:10:33] web principalement et Cloud pour Claude
+[01:10:37] code pour pour le Go et le Rust. Par
+[01:10:39] contre, il y a un truc qui m'a qui qui
+[01:10:40] m'ou Tu devrais tester GPT 5. Pour le
+[01:10:43] reste.
+[01:10:43] J'essaie juste après moi.
+[01:10:45] Du coup,
+[01:10:46] ouais,
+[01:10:46] on va accélérer l'pisode juste pour
+[01:10:47] tester.
+[01:10:48] Voilà. Non, mais par contre, il y a un
+[01:10:49] truc qui me qui m' m'a fasciné moi avec
+[01:10:50] les avec les agents et de manière
+[01:10:52] générale, enfin les CLI, parce que c'est
+[01:10:54] ça qui a été le premier mon premier
+[01:10:56] contact, c'est que jusqu'à jusqu'aux
+[01:10:59] agents, on va dire jusqu'à jusqu'au CLI,
+[01:11:02] on nous affichait tous les tokens et à
+[01:11:05] partir du reasoning euh et c'était un
+[01:11:07] problème en fait de le reasoning, le
+[01:11:09] spinning wheel, je me souviens, tu vois,
+[01:11:11] [raclement de gorge]
+[01:11:11] euh c'était chiant quoi. Et il y a un
+[01:11:14] truc qui s'est passé avec les C, les
+[01:11:15] agents même d'ailleurs Codex le cache,
+[01:11:17] il cache les output des programmes qui
+[01:11:19] tu peux les voir mais
+[01:11:20] tu peux les voir quand mme tu peux voir
+[01:11:21] mais par défaut il te les cache.
+[01:11:23] Et deuxièmement euh quand il raisonne,
+[01:11:25] il te dit working. Il te met même le
+[01:11:27] temps que ça prend. Et ce qui avant
+[01:11:29] était une un problème si tu veux, on
+[01:11:32] cherchait à minimiser ce temps-là le
+[01:11:34] plus possible. Maintenant j'en ai plus
+[01:11:36] rien à
+[01:11:36] Ouais mais ce que je trouve que je
+[01:11:37] trouve je trouve ça assez formidable,
+[01:11:39] assez assez remarquable. Ce que je
+[01:11:41] trouve un peu chiant euh encore pour les
+[01:11:43] app, c'est un peu la gestion des tabl
+[01:11:45] des onglets, tu vois. Moi, j'ai envie
+[01:11:46] d'avoir un onglet sur tu vois, j' plein
+[01:11:50] de tâches quoi.
+[01:11:50] Bah, je crois qu'ils doivent gérer ça.
+[01:11:51] Ça doit être Ouais, mais je trouve que
+[01:11:53] l'U assez ouf là-dessus, tu vois. Alors,
+[01:11:55] en cli, moi j'ai un terminal, j'ai tous
+[01:11:57] mes onglets dans le terminal et j'ai
+[01:11:59] tous mes codes
+[01:12:02] codex Claude et cetera qui bossent
+[01:12:03] chacun dans un terminal. Du
+[01:12:04] coup, c'est c'est ma question sur le sur
+[01:12:06] l'app. J'ai peur que ça me regne ce qui
+[01:12:09] dans le CLI ne me gênait plus. Ouais. En
+[01:12:12] tout cas, on continue d'investir
+[01:12:14] évidemment le CLI, donc je pense qu'il
+[01:12:16] utiliser ce qui te convient le mieux
+[01:12:18] après le après l'app. Honnêtement, moi
+[01:12:21] quand j'utilise l'AB de plus en plus, ça
+[01:12:23] me fait d'ailleurs penser beaucoup à à
+[01:12:25] ma première aventure avec Jolie Cloud
+[01:12:27] qui était à l'époque, tu vois, j'avais
+[01:12:28] une interface pour laquelle j'essayé de
+[01:12:30] connecter tous mes services en ligne et
+[01:12:33] et je me rappelle Steve, tu nous as aidé
+[01:12:34] à l'époque à scaler ça avec tu vois
+[01:12:38] Facebook, Dropbox, Flicker à l'époque,
+[01:12:40] tout service. En fait, quand tu regardes
+[01:12:42] cette Codex app, une fois qu'elle peut
+[01:12:43] se connecter à tous tes services en
+[01:12:45] ligne, à donc ton Slack, ton Gmail, ton
+[01:12:47] calendrier, tes ton gitub, ton linear
+[01:12:49] pour tracker les bugs et cetera et que
+[01:12:51] tu commences à avoir computer use et que
+[01:12:53] tu commences aussi à accéder avec des
+[01:12:55] vrais soundbox et auto review ton file
+[01:12:56] système, en fait, tu as tu as
+[01:12:57] l'interface ultime qui a accès à tout
+[01:12:59] pour exécuter n'importe quoi. Pourquoi
+[01:13:00] ? Pourquoi j'ai besoin d'une interface ?
+[01:13:01] C'est ça ma question.
+[01:13:03] Bah, je pense que la la vraie la vraie
+[01:13:06] évolution par contre, je pense que c'est
+[01:13:08] voice as interface clairement. Moi par
+[01:13:09] exemple, je ne tape plus mon ordi quoi.
+[01:13:11] J'ai plus du tout le temps de taper.
+[01:13:12] C'estd que ce qui ce qui se passe, on
+[01:13:13] parlait beaucoup de prompt engineering.
+[01:13:15] D'ailleurs, il y a un an, un an et demi.
+[01:13:16] À l'époque, je me souviens de gens qui
+[01:13:17] disaient "C'est quoi ton prompt ? Est-ce
+[01:13:19] que je peux l'utiliser ? Est-ce que je
+[01:13:20] dois dire que je suis un est-ce que le
+[01:13:21] modèle est un staff software engineer IQ
+[01:13:23] 140, you need to write this function et
+[01:13:25] cetera." Et donc à l'époque du pair
+[01:13:27] programming, on était encore "J'ai mon
+[01:13:28] code qui est ici, je vais essayer
+[01:13:29] d'avoir le modèle qui écrit la meilleure
+[01:13:31] fonction possible pour que je la
+[01:13:32] remette." Maintenant, ce qui se passe,
+[01:13:34] c'est que moi avec un GPT 5.5, quand je
+[01:13:36] démarre, je je dicte. Quand je commence
+[01:13:38] à dicter, je ne sais même pas ce que je
+[01:13:39] vais encore dire. Je brainstorm à haute
+[01:13:41] voix, je change d'avis trois fois, je
+[01:13:44] laisse tout, j'envoie tout à collecte
+[01:13:46] c'était ma question. Donc là, tu es très
+[01:13:47] voice coding donc voilà. Mais et en
+[01:13:50] terme de validation, est-ce que tu es
+[01:13:51] comme Steve dès que tu le vois dans une
+[01:13:52] direction un peu cheloue, tu le stoppes
+[01:13:54] et tu dis "Attends on repart, tu laisses
+[01:13:56] complètement autonome tes agents, tu as
+[01:13:57] un plusieurs agents. Comment est-ce que
+[01:13:59] tu es test based development ou guard
+[01:14:02] rails based development C'est ça. Bien
+[01:14:04] dit
+[01:14:05] parce que tu vois, il y a tu tu vois je
+[01:14:06] sais pas si tu vois un peu la la
+[01:14:07] différence
+[01:14:09] mais voilà, je suis curieux de savoir si
+[01:14:10] tu as compris. Je suis curieux de
+[01:14:11] savoir.
+[01:14:12] Euh généralement les modèles sont très
+[01:14:14] très bons à tester leur travail. Donc je
+[01:14:16] suis plutôt en fait à genre vas-y va au
+[01:14:19] bout et ouais vas-y va au bout et et
+[01:14:21] dis-moi s'il te manque quelque chose
+[01:14:22] quoi. Moi ce que je trouve très très
+[01:14:24] impressionnant dans le dans le dernier
+[01:14:25] CLI, je sais pas si vous vous avez déjà
+[01:14:27] testé ou pas mais c'est le cette
+[01:14:28] fonctionnalité de slash goal.
+[01:14:31] Ah ouis alors là pour moi en tout cas
+[01:14:33] dans les deux dernières semaines c'est
+[01:14:34] un peu le le field moment parce que en
+[01:14:37] fait tu peux donner une tâche
+[01:14:38] extrêmement compliqué la plus complexe
+[01:14:39] que tu puisses imaginer extrêmement
+[01:14:41] ambitieuse. Ça peut être genre va
+[01:14:42] chercher tout mon backlog linéaire il y
+[01:14:44] a 67 bugs dans cette histoire je veux
+[01:14:46] que je me réveille demain matin et que
+[01:14:47] tous ces bugs so corrigés continu
+[01:14:50] très très long terme goal. Et là, on a
+[01:14:51] Peter Steinberger par exemple qui
+[01:14:53] souvent travaille sur des tâes très
+[01:14:54] complexes avec avec Open Claw et il a
+[01:14:57] son slash goal qui continue de
+[01:14:58] travailler pendant 3 jours non
+[01:15:00] interrompus genre relentless genre
+[01:15:02] bah slash goal développe et di
+[01:15:05] ça c'est un truc qui est vraiment très
+[01:15:07] cool pour le coup et là pour moi j'ai
+[01:15:08] l'impression de me dire ok là on a
+[01:15:10] vraiment des modèles qui sont tellement
+[01:15:11] agentiques et qui sont capables de
+[01:15:13] tester leur travail et d'itérer au fil
+[01:15:15] de l'eau. Ça peut être prendre des
+[01:15:16] screenshots. Est-ce que le screenshot
+[01:15:17] correspond au design ? Non, toujours
+[01:15:19] pas. Donc je continue, il faut que je
+[01:15:20] bouge des composants et cetera et là tu
+[01:15:22] te dis "Ah ouais quand même je je peux
+[01:15:23] tu peux imaginer voilà j'ai une code
+[01:15:25] base de 50 millions de lignes de code
+[01:15:26] j'y ai pas toucher depuis 3 ans. Aucun
+[01:15:28] ingénieur des dispo pour travailler
+[01:15:30] dessus va tout migrer prends ton temps.
+[01:15:31] Faut que ce soit bien fait le modèle
+[01:15:33] part peut bosser 3 4 jours. Terminé.
+[01:15:34] Ouais tu lui dis prends ton temps.
+[01:15:36] Euh tu as pas toujours besoin parce que
+[01:15:37] slash goal va aller au bout du au bout
+[01:15:39] du au bout du parce que tu pas en face
+[01:15:41] parce que tu pour ton quota. Ouais, mais
+[01:15:43] voilà, mais c'est ça, c'est ça. Mais vu
+[01:15:44] que vous avez pas de quota euh enfin,
+[01:15:46] vous avez s peut-être des quotas mais
+[01:15:47] ils sont peut-être pas atteints, j'en
+[01:15:47] sais rien. Mais c'est vrai que quand tu
+[01:15:48] as des quotas en ce moment là, les
+[01:15:50] factures token et tout, token maximot.
+[01:15:53] Mais après là, on parle de tâches quand
+[01:15:54] même qui qui évidemment sont des tâches
+[01:15:56] utiles pour une entreprise et qui
+[01:15:57] coûteraiit sans doute des millions de
+[01:15:58] dollars à faire par des par des par des
+[01:16:00] humains. Tu vois, genre une migrée une
+[01:16:02] codebase très complexe qui doit être
+[01:16:03] mise à jour. C'est généralement un
+[01:16:05] projet qui se fait sur plusieurs mois,
+[01:16:07] qui se fait sur plusieurs ingénieurs qui
+[01:16:08] doivent être monopolisés pour juste
+[01:16:10] faire ça.
+[01:16:10] Ouais. C'est pour ça qu'on veut on veut
+[01:16:13] GPT Pro pour les entreprises
+[01:16:15] parce que le problème c'est
+[01:16:15] qu'aujourd'hui, je te l'ai je te l'ai
+[01:16:16] dit, je dis tout temps, je m'en plains,
+[01:16:18] il y a pas de GPT Pro pour entreprise.
+[01:16:20] Il y a GPT Pro pour l'individu.
+[01:16:22] En gros, tu as 200 dollars pour
+[01:16:23] l'individu pour un truc entre du coup tu
+[01:16:25] peux pas avoir ton système où tu dis bah
+[01:16:26] j'ai un nouvel ailleur, je l'on board,
+[01:16:28] je lui rajoute un site et la boîte elle
+[01:16:30] paye.
+[01:16:31] Il y a ce truc là mais ça coûte 30
+[01:16:32] balles.
+[01:16:32] Et bien écoute, c'est
+[01:16:33] et comme ça coûte 30 balles, tu as les
+[01:16:34] quotas à ballle.
+[01:16:37] On va remonter ce feedback. Ça c'est
+[01:16:38] relou. Ou alors ou alors ou alors faites
+[01:16:41] pas faites un slash euh les résultats
+[01:16:45] sont mitigés. C'estàd que quand c'est
+[01:16:48] certaines tâches, c'est hyper bien.
+[01:16:50] Genre du reil facto de code un peu
+[01:16:51] compliqué ou un prototype un peu
+[01:16:54] compliqué où je donne grosso modo une
+[01:16:57] page de doc et il se débrouille. Quand
+[01:16:59] c'est chercher des trucs sur le web.
+[01:17:02] Alors, c'est peut-être dû à maintenant
+[01:17:03] tous les euh tous les antibotes et
+[01:17:06] cetera, mais je trouve que le résultat,
+[01:17:08] par exemple, ce que je faisais un peu
+[01:17:09] avant qui était trouve-moi toutes les
+[01:17:11] références de certaines confes et
+[01:17:13] certaines vidéos sur internet avec ces
+[01:17:15] mots-clés, euh les résultats aujourd'hui
+[01:17:18] sont assez assez mauvais. Euh donc
+[01:17:21] plutôt sur le l'index du search, je te
+[01:17:22] dirais.
+[01:17:23] Ouais.
+[01:17:23] OK. J'ai pas vraiment testé le Smash
+[01:17:24] Gold dans ce use case, mais
+[01:17:25] j'ai je te donne un un use case que j'ai
+[01:17:28] testé il y a pas très longtemps. Donc
+[01:17:29] ça, j'ai trouvé. Et alors ça tu me dire
+[01:17:31] bah c'est en fait c'est que l'externe
+[01:17:32] dit bah non en fait bloque les les botes
+[01:17:35] mais mais c'est vrai que par exemple
+[01:17:38] rechercher des des vidéos YouTube
+[01:17:39] rechercher des des des podcasts et
+[01:17:41] cetera, c'est beaucoup moins bien
+[01:17:43] qu'avant.
+[01:17:44] C'est ça c'est ça qui est bien dans la
+[01:17:44] French. reçoit les gens, on leur fait
+[01:17:46] les demandes en live comme ça.
+[01:17:47] Non, c'est pas une demande spéciale.
+[01:17:48] C'est pas spécial. C'est pas spécial
+[01:17:50] pour chat GPT et pour
+[01:17:53] clairement gold c'est une pour moi une
+[01:17:55] des killer features
+[01:17:58] c'est la fure de ce dont tu as parlé
+[01:18:00] juste avant c'est des YouTube DL quoi
+[01:18:02] en fait si tu veux ça change mon rapport
+[01:18:05] euh mais j'ai toujours cette dicotomie
+[01:18:07] si tu veux entre euh ce qui compte c'est
+[01:18:11] comment on a fait le code
+[01:18:13] le code le résultat du code.
+[01:18:17] les LLM pour moi change un petit peu
+[01:18:19] inverse. Enfin, en tout cas, chamboule
+[01:18:20] la hiérarchie quoi. Euh puisque la seule
+[01:18:23] chose qu'on a, c'est nous, enfin c'est
+[01:18:24] nous les gens. Et donc le comment ça
+[01:18:27] compte
+[01:18:29] euh euh skipper si tu veux considérer le
+[01:18:33] code comme une
+[01:18:35] comme une commodité fondamentalement me
+[01:18:37] dérange mais avec un un truc comme Gaal
+[01:18:40] quand même ça tit si tu veux cette ce
+[01:18:42] voilà cette croyance en tout cas cette
+[01:18:44] doctrine chez moi
+[01:18:45] surtout et surtout si tu crées cette
+[01:18:46] confiance dans le modèle comme on a pu
+[01:18:48] voir en gros notamment pour du code
+[01:18:50] review et du bug finding et cetera quand
+[01:18:52] tu as un modèle comme GPT 5.4 et
+[01:18:54] maintenant GPT 5.5 Five sont si bon à
+[01:18:56] faire ça. Tu as confiance dans le modèle
+[01:18:58] continue de grandir, tu dis OK bah ce
+[01:19:00] stade de modèle est un aussi bon. Du
+[01:19:02] coup, je suis inquiet parce que il y a
+[01:19:04] un truc aussi avec Gaal que j'ai
+[01:19:05] remarqué, c'est que et c'est un truc
+[01:19:07] aussi qui a été très incarné. En tout
+[01:19:09] cas, pour moi, le l'étincelle qui est en
+[01:19:12] train de de prendre, c'est euh GLM, une
+[01:19:16] release de modèle qui s'appelle GLM de
+[01:19:17] chez Zi
+[01:19:18] où ils lui ont demandé de réimplémenter
+[01:19:20] un inférence en Zig en plus pour un
+[01:19:23] modèle quen et ce qui m intéressant,
+[01:19:26] c'est qu'ils ont mesuré cette fois-ci,
+[01:19:27] non plus en token, ils ont mesuré en
+[01:19:29] temps. Hm
+[01:19:29] hm. Et donc goal pour moi en fait un
+[01:19:32] sentif ça et d'ailleurs Codex t'affiche
+[01:19:34] goal achieved in machin 2 he que ce soit
+[01:19:37] et cette migration si tu veux de ce qui
+[01:19:40] est feu était le token qui est toujours
+[01:19:42] quand même la monnaie hein vers
+[01:19:45] finalement le temps et donc le temps
+[01:19:46] c'est chouette parce que le temps c'est
+[01:19:47] la valeur immédiatement la valeur
+[01:19:49] business l'outcome quoi.
+[01:19:52] m'inquiète un peu parce que je je sais
+[01:19:53] pas à quel point ça tient cette histoire
+[01:19:56] au moment où finalement tu vois voilà on
+[01:19:58] Token Max mais Token Max c'est un
+[01:20:01] concept qui il y a un an al l al l alors
+[01:20:02] qu'on paye au token n'existe pas si tu
+[01:20:04] veux enfin fondamentalement tu vois
+[01:20:06] et quand on se met à à valoriser le
+[01:20:09] résultat et ou le temps pour aller à ce
+[01:20:12] résultat bah soudainement les tokens
+[01:20:14] deviennent quelque chose de
+[01:20:16] d'extrêmement abstrait sauf qu'à la fin
+[01:20:17] ça devient la la douloureuse. Ouais,
+[01:20:20] mais ce que tu vas faire à la fin, c'est
+[01:20:21] évident. Tu que tu vas dire pour cette
+[01:20:23] tâche-là, maximum en prix ou en token
+[01:20:27] temps. Et là, il va te si jamais tu mets
+[01:20:29] maximum, tu mets plus de tunes, il va te
+[01:20:30] le faire en 3h. Si tu mets plus de
+[01:20:32] temps, il va te le faire en 3 jours. Je
+[01:20:34] me pose la question.
+[01:20:34] Ouais, mais résultat c'est hyper cool.
+[01:20:36] C'est hyper cool. C'est est-ce que toi
+[01:20:37] ta chaîne elle est grave urgente ou
+[01:20:38] est-ce que tu peux la faire dans une
+[01:20:39] semaine ? 3 mois.
+[01:20:41] 3 mois.
+[01:20:42] 3 mois mois. Et là de l'autre côté pour
+[01:20:44] les les inférences providers bah en fait
+[01:20:47] c'est bien c'estàd que dès qu'ils ont un
+[01:20:48] peu plus d'espace bah ils vont
+[01:20:50] prioritériser ta tâche. En fait c'est
+[01:20:51] dire que tu vas utiliser synchronisme tu
+[01:20:53] penses ?
+[01:20:53] Ah bah ouais en fait est-ce que ton
+[01:20:54] problème c'est token ou c'est le prix
+[01:20:55] token ? Parce qu'en fait si
+[01:20:57] il faut quand même tuas tu as pas
+[01:20:58] d'équivalent
+[01:20:58] quand tu vas quand on va revenir parce
+[01:21:01] que tu vois il y a pas mal de d'endroits
+[01:21:02] où là la fête s'arrête
+[01:21:04] particulièrement commenc à piquer Ouais.
+[01:21:05] Euh
+[01:21:08] il va y avoir un retour euh
+[01:21:10] c'est pour ça que moi je te dis tu vasir
+[01:21:11] un curseur entre tant
+[01:21:14] et argent plus que choisir si tu es en
+[01:21:16] médium en high quoi. Tuas cette tâche
+[01:21:18] mais je vous l'ai dit il y aura un token
+[01:21:19] index comme le Big Mac index pour savoir
+[01:21:20] combien coûte le token, dans quelle
+[01:21:22] région à quel moment par rapport à
+[01:21:23] Energie. Il y aura un token index pour
+[01:21:24] savoir pour quel modèle.
+[01:21:26] Ouais, il y a un un article qui est
+[01:21:28] sorti là sur les tokens cloud
+[01:21:30] euh parce qu'ils font des shadow count
+[01:21:33] en Chine et ils revendent à la au token
+[01:21:35] des subscriptions, tu vois. C'est beau.
+[01:21:37] C'est beau. On retrouve le truc. Et
+[01:21:38] c'est toujours en français le Head of
+[01:21:39] Product FI non ?
+[01:21:41] Euh oui, on a Olivier qui est qui est
+[01:21:43] là-dessus et d'ailleurs Thbo qui est en
+[01:21:45] charge maintenant de
+[01:21:46] Il est belge Tibo qui est francophone.
+[01:21:48] Bisous à toute la Belgique.
+[01:21:51] Il y a un il y a un sujet euh Moi, il y
+[01:21:54] a il y a un truc Ouais. Euh si jamais
+[01:21:57] j'en profite, je fais du
+[01:21:59] s'il existait un moyen de consommer
+[01:22:02] en fait où tu lui dis je veux pas
+[01:22:04] consommer mon cô c'est je veux être je
+[01:22:07] veux pas me taper bonjour c'est fini
+[01:22:10] dans 4 heur
+[01:22:11] je suis prêt à ce que les choses aillent
+[01:22:13] plus lentement tu vois me disyer mon
+[01:22:16] quota sur 4 heures par exemple en me
+[01:22:18] disant ah bah là là tu es que 3 minutes
+[01:22:20] avant la prochaine truc ça je suis ok
+[01:22:21] par contre dire ah ça fait 2 he que tu
+[01:22:24] bosses maintenant c'est fini jusqu'à ce
+[01:22:26] soir 19h. Bah
+[01:22:28] comme dans les voitures électriques qui
+[01:22:29] disent si vous ralentissez vous
+[01:22:31] atteindrez la destination avec batterie
+[01:22:33] tout ça le curseur très bon feedb
+[01:22:35] coût
+[01:22:36] par rapport à tant de
+[01:22:37] en fait si tu veux je dis ça parce que
+[01:22:39] aujourd'hui c'est indépendamment du prix
+[01:22:41] parce que c'est quand même un sujet
+[01:22:42] quand même un sujet de prix évidemment
+[01:22:44] c'est ce qui est difficile pour que ça
+[01:22:46] devienne l'autre bearing. H
+[01:22:47] h c'est du moment où c'est où tu mets du
+[01:22:49] on va dire du poids sur la jambe et que
+[01:22:51] tu te manges un bonjour ton cota est
+[01:22:52] flingué pendant 3 jours. tu mets plus de
+[01:22:55] poids pendant pendant 3 mois, tu es un
+[01:22:56] peu vacciné, tu vois. Après,
+[01:22:57] c'est le [rires] range anxiety des
+[01:22:59] voitures électriques, la peur de pas
+[01:23:00] avoir assez de batterie si tu voyais pas
+[01:23:02] le truc, mais là retrouver au token
+[01:23:03] anxiety, tu vois, c'est
+[01:23:04] Ah mais clairement, enfin c'est un et
+[01:23:06] c'est un petit peu matérialisé du fait
+[01:23:08] qu'il y a pas de
+[01:23:09] de plan aujourd'hui aussi parce que le
+[01:23:11] plan qui existe en fait, les quotas sont
+[01:23:13] normales de ce qu'il est pas cher, sont
+[01:23:15] bas et donc du coup tu te les manges
+[01:23:17] vite et donc du coup les gens sont un
+[01:23:19] peu mais tu as des modés peut-être.
+[01:23:21] Ouais
+[01:23:21] de quoi ?
+[01:23:22] Tu as pas un mode extra ? un mode extra
+[01:23:23] dans le modèle
+[01:23:24] pour euh payer plus. Non, justement,
+[01:23:28] j'ai essayé, j'ai j'ai été à mon cô j'ai
+[01:23:30] mis bah j'ai mis 500 balles de crédit,
+[01:23:32] ça m'a dit oui, j'en a rien à Tu
+[01:23:35] attends encore de 4 heures. Enfin, en
+[01:23:36] l'occurrence à l'époque c'était 3 jours.
+[01:23:38] Donc j'ai dû attendre 3 jours. J'étais
+[01:23:39] un peu regarder ça ensemble parce que
+[01:23:42] envoyé un message
+[01:23:43] mais tu vois, j'essaie de pas toucher
+[01:23:45] les copains tu vois. Je veux pas.
+[01:23:46] Non, non, mais on adore le feedback. Tu
+[01:23:48] dois nous voir pas mal sur sur ex en
+[01:23:50] train d'interagir avec tout le monde
+[01:23:51] tous les jours en train d'essayer de d'
+[01:23:52] tirer sur le feedback. C'est un peu
+[01:23:53] comme ça que la codex sim fonctionne.
+[01:23:55] C'est ça. Tu vois le le sujet plus que
+[01:23:57] tu vois la perte
+[01:23:57] super important. Et un point important,
+[01:23:59] peut-être qu'on a pas discuté aussi,
+[01:24:00] c'est justement on a lancé cette codex
+[01:24:01] app pour dans chat GPT. Donc l'idée de
+[01:24:04] contrôler ton codex à distance, je pense
+[01:24:05] que l'expérience, on pourrait la rendre
+[01:24:06] un peu plus un peu plus homogène et plus
+[01:24:09] intéressante. Par exemple, si tu as ton
+[01:24:10] laptop qui est fermé, si ton laptop est
+[01:24:11] fermé, en fait, il est pas reachable par
+[01:24:13] ta collecte. Il y a plein de choses sur
+[01:24:14] lesquelles on pourrait rendre un peu ton
+[01:24:15] expérience de voilà, je peux coder en
+[01:24:18] Non, mais en fait, tu fais tourner, tu
+[01:24:19] fais tourner une app codex dans cloud et
+[01:24:23] tu la stream avec Kyber sur ton
+[01:24:24] téléphone. [rires] Non mais en vrai, en
+[01:24:27] vrai, en vrai, c'est exactement ça.
+[01:24:28] C'est c'est pour ça que moi ce que de la
+[01:24:29] vidéo, on s'en fout. Donc et donc à la
+[01:24:31] fin bah non mais en fait tu tu es juste
+[01:24:33] de ton téléphone et tu parles à ton
+[01:24:35] téléphone et il fait tout. Il y a pas
+[01:24:36] enfin c'est ce que c'est ce que je veux
+[01:24:37] dire l'étape d'après c'est que tuas même
+[01:24:39] pas de connexid c'est comment est-ce
+[01:24:40] qu'on fait cette expérience que tu
+[01:24:41] décris pour quelqu'un qui a pas tes
+[01:24:42] compétences tu vois
+[01:24:45] regarde ton VS code il est passé en VS
+[01:24:46] code online. On parle du fermer et le
+[01:24:47] Mac mais en tout cas l'accessibilité
+[01:24:49] l'avélabilité de mon environnement de
+[01:24:52] travail du coup ça remet en place en en
+[01:24:54] frontine de les sujets cloud enfin
+[01:24:56] workstation client léger machin
+[01:24:59] mais il y a quand même un sujet je pense
+[01:25:01] qui va être important c'est
+[01:25:03] codex il se passe quasiment rien tout
+[01:25:05] est fait à distance puisque ça passe son
+[01:25:07] temps à appeler
+[01:25:07] toi ah non pas mo ah non clairement pas
+[01:25:10] ce que les gens aiment dans la codex et
+[01:25:12] dans le codex c en fait ce qu'ils aiment
+[01:25:14] bien c'est qu'ils ont leur
+[01:25:15] environvirement sur leur machine avec
+[01:25:17] leur node avec leur moment ils vont
+[01:25:19] faire tourner tout le cloud
+[01:25:21] évidemment et d'ailleurs ce qui est
+[01:25:22] assez marrant que tu mentionnes que tu
+[01:25:24] mentionnes ça c'est que
+[01:25:25] quand codex a démarré notre idée il y a
+[01:25:27] à peu près un an c'était de dire on aura
+[01:25:30] des coding agents qui seront in the
+[01:25:31] cloud
+[01:25:33] anymore. La vision était correcte. On
+[01:25:35] est toujours en train d'itérer sur cette
+[01:25:36] vision sauf qu'elle était un peu trop
+[01:25:38] tôt puisque les modèles étaient pas
+[01:25:39] suffisamment bons pour faire ça. Et
+[01:25:41] évidemment les ingénieurs avaient envie
+[01:25:42] d'avoir un outil qui où ils se sentaient
+[01:25:44] vraiment in the flow quoi. Et c'est
+[01:25:45] exactement ce qu'on a réussi à faire
+[01:25:47] après avec le le CLI avec maintenant la
+[01:25:49] Codex app
+[01:25:50] et maintenant que les modèles sont
+[01:25:51] meilleurs, on pourraitimager expérience
+[01:25:53] de voir où ça va aller. Vous avez eu le
+[01:25:55] débat PL request versus prompt request ?
+[01:25:57] Non, ça vous a pas parlé. Ça me parle à
+[01:25:59] moi évidemment parce que j'ai parlé avec
+[01:26:01] Peter Steinberger qui évidemment a parlé
+[01:26:02] de ça beaucoup et et je comprends par
+[01:26:04] exemple dans le monde dans le modèle
+[01:26:05] open source
+[01:26:06] quand on a en fait la capacité de
+[01:26:08] générer du code et donc un nombre de
+[01:26:11] pool request phénoménal, je comprends
+[01:26:13] qu'un Peter se dise finalement en fait
+[01:26:15] comment est-ce que je review toutes ces
+[01:26:16] pool request et comment est-ce que j'ai
+[01:26:18] la confiance qu'il y a pas un hack qui
+[01:26:20] est caché dedans, quelqu'un qui a mis
+[01:26:22] peut-être un cryptoallette ou autre
+[01:26:24] alors qu'en fait l'idée même de
+[01:26:26] l'implémentation est plus importante. la
+[01:26:28] prompe tre request que l'implémentation
+[01:26:30] en elle-même puisque du coup il pourrait
+[01:26:31] red demander à Codex de la faire quoi.
+[01:26:33] En interne, je pense que c'est un peu
+[01:26:34] différent parce que tu sais que tu
+[01:26:36] travailles avec tes teammates qui sont
+[01:26:38] bien intentionnés,
+[01:26:40] il y a un contexte de confiance bien
+[01:26:41] sûr, mais ce qui est important et qu'on
+[01:26:43] garde, c'est que même si tous les
+[01:26:45] ingénieurs écrivent du code avec nos
+[01:26:47] modèles comme 5.5, on fait en sorte que
+[01:26:50] il y a un humain qui est accountable
+[01:26:52] pour cette pool request qui a été
+[01:26:54] émergée quoi. Ben écoutez messieurs, je
+[01:26:55] pense qu'on a passé un super moment. On
+[01:26:56] était très content de t'avoir te grabé
+[01:26:59] entre deux voyages à Paris. Oui, ben un
+[01:27:00] grand plaisir. Merci à vous. On
+[01:27:02] va sauter sur l'occasion. Ça fait quoi
+[01:27:03] 12 13 ans qu'on se connaît. Et te voir
+[01:27:05] évoluer comme ça, être au cœur de la
+[01:27:07] tech mondiale, c'est super cool. Euh bah
+[01:27:09] écoutez, franchement c'était cool.
+[01:27:11] Ouais. Bon bah moi j'ai on a on a
+[01:27:13] demandé des fit là. On a le black mail
+[01:27:16] sur deux trois épisos.
+[01:27:18] [rires]
+[01:27:19] Le gars un cuir, c'est fantastique.
+[01:27:21] C'est
+[01:27:22] en tout cas il vous faut plus de tokens
+[01:27:23] quoi. Euh
+[01:27:24] ouais moins de cota.
+[01:27:27] plus de token.
+[01:27:27] Je suis sympa, tu vois. Euh
+[01:27:29] mais non, c'est cool. Félicitations.
+[01:27:31] Non,
+[01:27:31] merci à vous.
+[01:27:32] C'est c'est cool. Et est-ce que tu as un
+[01:27:33] message à passer peut-être à la
+[01:27:35] communauté à la communauté à la French,
+[01:27:37] tu vois sur je sais pas ce qui se passe
+[01:27:38] dans la tech en ce moment, ce qui se
+[01:27:39] passe en France, en Californie.
+[01:27:41] C'est quoi ton analyse ? Ouais. de
+[01:27:43] là-bas euh ce qui se passe, est-ce que
+[01:27:45] tu vois quelque chose se passer ici ?
+[01:27:47] Euh, on t'emmerde de plus en plus du
+[01:27:49] coup ?
+[01:27:50] Non, non. Moi ce que j'adore voir c'est
+[01:27:51] de revenir assez souvent quand même.
+[01:27:52] J'essaie de revenir ici en moyenne une
+[01:27:53] fois par trimestre et c'est quand même
+[01:27:55] très très cool de voir justement que il
+[01:27:58] se passe plein plein de choses bien plus
+[01:28:00] que à mon époque où moi je montais ma
+[01:28:01] première boîte joli cl d'c quoi. On
+[01:28:03] était on se connaissait tous en fait
+[01:28:04] dans la communauté française à l'époque.
+[01:28:06] Donc c'est très chouette à chaque fois
+[01:28:07] de revenir et de voir à quel point la
+[01:28:09] communauté start-up a explosé qu' a de
+[01:28:11] plus en plus de builders plus en plus de
+[01:28:12] fenders qui a des gens qui sont de plus
+[01:28:13] en plus ambitieux aussi. C'est ce qui
+[01:28:14] manquait un peu à la France. Ça c'est
+[01:28:15] bien. Et l'effervescence à San Francisco
+[01:28:17] en ce moment qui est non stop. J'ai
+[01:28:18] l'impression que la ville là-bas a une
+[01:28:20] renaissance en ce moment avec les high
+[01:28:21] puisque pas mal de gens qui ont la
+[01:28:24] vingtaine voire qui n'ont pas encore 20
+[01:28:25] ans qui drop out of college drop out of
+[01:28:27] high school maintenant pour créer des
+[01:28:29] boîtes qui sont vraiment genre all the
+[01:28:30] time building with collect. Donc
+[01:28:32] peut-être que j'encouragerai les gens
+[01:28:33] qui sont ici de faire un petit voyage
+[01:28:35] San Francisco juste pour voir un peu
+[01:28:36] pendant une semaine ce qui s'y passe.
+[01:28:37] Mais en tout cas c'est très chouette à
+[01:28:38] chaque fois pour moi de revenir et bah
+[01:28:40] de passer du temps avec vous mais passer
+[01:28:41] du temps aussi avec tous les gens qui
+[01:28:43] sont ici et qui buildent plein de boîtes
+[01:28:44] très cool comme ZML par exemple, tu
+[01:28:47] vois.
+[01:28:48] Sympa les gars, ils sont bien. Si vous
+[01:28:50] appréciez cet épisode, si vous le
+[01:28:52] regardez ou si c'est un de vos agents
+[01:28:53] qui le regarde, n'hésitez pas à le
+[01:28:54] liker, le commenter, le partager pour le
+[01:28:57] faire monter dans l'algorithme. C'était
+[01:28:58] à la French avec Romain UE. On a parlé
+[01:29:00] d'open AI, de Codex, on a parlé de
+[01:29:02] comment on code aujourd'hui à l'air de
+[01:29:04] lia générative et du token maxig. Euh
+[01:29:06] voilà, on se retrouve la semaine
+[01:29:08] prochaine pour un autre épisode à la
+[01:29:09] French. À la semaine prochaine.
+[01:29:11] Salut. Merci.
+[01:29:12] Salut.
+[01:29:12] Salut.
+[01:29:13] Donc là, on ne verra pas à l'écran avant
+[01:29:15] avant le 4 à la suite avant le truc.
+[01:29:16] Voilà. Bienvenue dans à la French. Cette
+[01:29:19] cette blague c'est Medy qui fait
+[01:29:21] bienvenue dans à la
+[01:29:22] Oh non zut, je me suis trompé.
+[01:29:24] À chaque fois qu'il dit ça, je l' su du
+[01:29:25] premier coup. On est parti.
+[01:29:30] Bienvenue dans la French des P. Ah,
+[01:29:33] [rires]
+[01:29:35] on l'a eu, on l' on l'a eu.

@@ -1,0 +1,1939 @@
+Nos 7 Prédictions pour 2026 : IA, Energie, Hardware, Financement, Talents!
+https://www.youtube.com/watch?v=cM7CGDEx0E0
+
+[00:00:00] Pour la première fois, on va vraiment se
+[00:00:01] poser la question de coût. Je vois quand
+[00:00:02] même beaucoup de Français qui veulent
+[00:00:03] revenir.
+[00:00:04] neuf Français sur 10.
+[00:00:05] Parce que là, sur les 12 prochains mois,
+[00:00:06] ça va être la galère. Clairement, et je
+[00:00:07] vois il se passe quelque chose à Paris
+[00:00:09] qui est quand même hallucinant. Il y a
+[00:00:11] un renouveau du nucléaire.
+[00:00:12] On va attendre les use cases, on va
+[00:00:13] arrêter de cramer notre thune chez
+[00:00:14] Microsoft, chez Google, chez Mistral,
+[00:00:16] chez Open AI et tout ça. Bon, c'est pas
+[00:00:18] un truc nouveau. Là, ce que j'ai jamais
+[00:00:19] vu tout court. Alors, ça c'est sûr qu'on
+[00:00:21] va un monde multipolaire, mais moi je
+[00:00:23] pense que 2026, il y a un gros clash.
+[00:00:41] Bienvenue dans À la French. Cette
+[00:00:43] semaine, nous sommes encore et toujours
+[00:00:45] avec nos deux amis experts et compères
+[00:00:47] Steve Morin. Bonjour, bonjour.
+[00:00:49] Jean-Baptiste Kempf. Salut, je suis
+[00:00:51] encore là.
+[00:00:52] Et moi avec votre serviteur. Dans cet
+[00:00:54] épisode, on va vous parler de sept
+[00:00:56] prédictions qu'on a prévu pour les 12
+[00:00:57] mois qui viennent. Il y a plein de
+[00:00:58] prédictions que vous entendez de
+[00:01:00] différentes personnes. On s'est dit que
+[00:01:02] pourquoi pas nous, ? Pourquoi on va être
+[00:01:03] Est-ce qu'on va être meilleurs que les ?
+[00:01:04] Et ben justement, c'est c'est l'avenir
+[00:01:06] qui va décider pour nous. C'est Alan Kay
+[00:01:08] hein qui disait "Le meilleur moyen de
+[00:01:09] prédire le futur, c'est de l'inventer."
+[00:01:11] Alors, nous on l'invente à notre manière
+[00:01:12] avec nos nos activités.
+[00:01:14] le whisky est bon, donc allons-y
+[00:01:16] euh
+[00:01:17] Et donc on va partir sur ces sept sur
+[00:01:19] ces sept prédictions. Et bah tiens,
+[00:01:21] Sébastien, c'est toi qui voulais
+[00:01:22] démarrer avec une prédiction un peu un
+[00:01:25] peu forte.
+[00:01:25] Il y a un vrai sujet
+[00:01:27] qui est un peu le tout s'automne de de
+[00:01:29] l'IA qui est un un problème que bah Open
+[00:01:31] AI principalement
+[00:01:33] et quelques grosses
+[00:01:35] boîtes de l'IA vont commencer un peu à
+[00:01:37] galérer cette année pour des questions
+[00:01:39] de financières. C'est-à-dire que bah la
+[00:01:40] révolution, tout le monde en parle, mais
+[00:01:42] financièrement, ça va vraiment pas.
+[00:01:45] Il y a en plus en sous-jacent des
+[00:01:47] augmentations de coûts du hardware et et
+[00:01:50] et l'utilisation finale est et pas
+[00:01:53] incroyable. C'est-à-dire que il y a des
+[00:01:54] gens pour qui notamment le live coding,
+[00:01:57] la recherche qui sont des vraies
+[00:01:58] révolutions, mais dans beaucoup de
+[00:01:59] métiers finalement, la pénétration est
+[00:02:01] beaucoup plus lente.
+[00:02:03] Et surtout bah en fait, que ils ont
+[00:02:04] besoin
+[00:02:05] aujourd'hui même, ils ont ? 700 millions
+[00:02:07] d'utilisateurs qui disent
+[00:02:09] il y a besoin
+[00:02:12] d'arriver à sur un business modèle
+[00:02:13] qu'ils n'ont pas du tout. C'est-à-dire
+[00:02:14] qu'ils perdent des dizaines de milliards
+[00:02:16] de dollars par an. Et
+[00:02:18] c'est un problème là quand même avec de
+[00:02:20] l'argent qui reste un peu plus cher que
+[00:02:21] on avait il y a quelques années. C'est
+[00:02:22] c'est un problème pour tout
+[00:02:23] l'écosystème. Et de l'autre côté du
+[00:02:24] spectre, on en parle moins, il y a quand
+[00:02:26] même pas mal de petites start-up de l'IA
+[00:02:28] qui sont en train de se faire
+[00:02:29] phagocyter. On en a vu quelques-unes fin
+[00:02:32] 2025. Moi, je pense qu'il va y en avoir
+[00:02:33] beaucoup plus. C'est que bah
+[00:02:35] les les les équations
+[00:02:37] financières, elles sont pas aussi
+[00:02:39] simples que qu'on pense. C'est pas c'est
+[00:02:41] pas Sam Altman, c'est Sam Sam
+[00:02:44] Pac-Man. [rires]
+[00:02:45] Sam Pac-Man, pourquoi ? Ça j'aime bien
+[00:02:47] comme comme idée, mais en fait, moi je
+[00:02:48] pense qu'il va y avoir un euh
+[00:02:50] [rires]
+[00:02:53] C'est super.
+[00:02:55] Franchement, les deux ils sont Je suis
+[00:02:56] désolé, il est très [rires] bien.
+[00:03:01] Je sais pas comment je repars.
+[00:03:05] Et c'est un problème pour tout
+[00:03:06] l'écosystème de start-up. Il y a
+[00:03:08] beaucoup d'argent qui est des des VC qui
+[00:03:10] ont été
+[00:03:11] vraiment focalisés que que que sur
+[00:03:13] certaines boîtes.
+[00:03:14] Ils ont mis beaucoup d'argent et donc
+[00:03:16] bah
+[00:03:17] pour faire leurs multiples, ils vont
+[00:03:19] devoir aller chercher un peu plus loin.
+[00:03:21] Et donc je pense qu'il y avoir quelques
+[00:03:23] C'est les premières grosses déconvenues
+[00:03:24] qu'on va avoir à Donc Open AI, c'est ?
+[00:03:26] Ils vont faire un Open AI, ça va aller
+[00:03:28] parce que
+[00:03:28] faire un down un down turn. Cela dit,
+[00:03:30] ils sont en train de plus ou moins
+[00:03:31] signaler que ce serait bien que le
+[00:03:33] gouvernement américain
+[00:03:35] soutienne donc le le tax payer américain
+[00:03:38] soutienne. Ouais, exactement. Je pense
+[00:03:40] que déjà ils vont
+[00:03:41] ils vont peut-être un peu se
+[00:03:42] recentraliser et se refocaliser sur sur
+[00:03:45] quel les endroits qu'ils ont plus
+[00:03:47] d'argent. Ils vont arrêter de nous dire
+[00:03:48] qu'ils font
+[00:03:49] tous les secteurs de l'IA du de
+[00:03:51] l'entreprise service à la robotique en
+[00:03:53] passant par les data center et cetera où
+[00:03:55] ils étaient vraiment partis partout.
+[00:03:57] Je pense qu'ils vont un peu se focaliser
+[00:03:59] sur leur cœur de métier. Mais surtout,
+[00:04:01] ça je pense que c'est pas très grave
+[00:04:02] parce que Open AI, ils vont ils vont
+[00:04:04] aller chercher, ils vont optimiser, ils
+[00:04:06] vont augmenter un peu leurs prix.
+[00:04:08] Je pense que c'est ceux qui sont en
+[00:04:09] dessous, c'est-à-dire que qui qui vont
+[00:04:12] qui vont galérer. Gemini
+[00:04:14] est quand même quelque chose qui est
+[00:04:16] très fort et qui est déjà dans plein de
+[00:04:18] produits. Et puis bah Google a pas
+[00:04:19] besoin que ce soit rentable. Deep Seek
+[00:04:22] V3 et d'autres Deep Seek font que Donc
+[00:04:25] en gros, tu dis que Open AI qui est un
+[00:04:26] peu la la la locomotive qui tire tout
+[00:04:29] l'écosystème de start-up innovant avec
+[00:04:31] la promesse de faire le prochain Open AI
+[00:04:33] avec une boîte Open AI qui va peut-être
+[00:04:34] les racheter. Ils ont racheté Windsurf 3
+[00:04:35] milliards, ils font ce genre de trucs.
+[00:04:37] Je je pense que les les les chiffres
+[00:04:38] vont quand même descendre un petit peu,
+[00:04:39] ça va tousser.
+[00:04:41] Ça je vais pas dire que c'est un
+[00:04:42] Ça toussote même déjà un peu.
+[00:04:43] Je vais pas C'est pas que la bulle, elle
+[00:04:46] va Je pense pas que la bulle va éclater.
+[00:04:49] Mais je pense que la bulle, elle va
+[00:04:49] commencer légèrement à dégonfler. Et on
+[00:04:51] va pas trop le voir avec des des trucs
+[00:04:54] incroyablement qui vont Je pense pas
+[00:04:55] qu'Open AI va va mourir, mais tu vas
+[00:04:57] voir
+[00:04:58] ils vont aller chercher plus d'argent
+[00:04:59] sur sur des marchés de dettes, on va
+[00:05:02] avoir le gouvernement qui va venir. Il y
+[00:05:03] a plein de petites start-up qui vont aux
+[00:05:05] États-Unis principalement. Nous, on est
+[00:05:07] toujours un peu en retard qui vont se
+[00:05:08] faire phagocyter.
+[00:05:09] En tout cas, il va y avoir une petite
+[00:05:10] concentration, rationalisation
+[00:05:12] qui serait une semi-bulle. Une
+[00:05:15] correction. Ouais, une petite
+[00:05:16] correction. Je vois bien les petits
+[00:05:17] sujets là qui ouais, on enfin on voit
+[00:05:20] bien que c'est pas tu peux pas tu vois
+[00:05:22] les arbres montent pas jusqu'au ciel
+[00:05:23] quoi. On essaie de pousser le plus
+[00:05:25] possible la taille du tronc, mais là à
+[00:05:27] un moment donné, c'est un peu comme
+[00:05:28] d'ailleurs la finance et la physique
+[00:05:29] hein. Qui commence à jouer contre toi
+[00:05:31] quoi. Open AI, Anthropic qui sucent tout
+[00:05:32] l'argent de l'écosystème, on va dire
+[00:05:34] innovant, capital risque, capital
+[00:05:36] développement,
+[00:05:37] travail
+[00:05:37] c'est pas qu'Open AI Anthropic, c'est
+[00:05:40] pour pour moi, c'est un c'est un sujet
+[00:05:42] un petit peu beaucoup plus large de de
+[00:05:45] de du domaine en lui-même en fait. Et la
+[00:05:46] course de qu'est-ce qui ?
+[00:05:49] ? Quel joueur
+[00:05:51] joue quel ? Open AI par exemple,
+[00:05:53] Anthropic joue pas le même jeu. Open AI,
+[00:05:55] c'est un play qui est quand même très à
+[00:05:57] la fin des fins
+[00:05:59] B2C, c'est-à-dire c'est un play chacun,
+[00:06:00] chaque être humain a une IA qui
+[00:06:02] qui est son compagnon ou en tout cas son
+[00:06:04] son son jumeau digital. Anthropic
+[00:06:07] beaucoup beaucoup plus enterprise. Mais
+[00:06:09] clairement, il y a vraiment une fuite en
+[00:06:10] avant en essayant de toutes choses
+[00:06:13] égales par ailleurs, bah monter tous les
+[00:06:15] potards à 11. Et puis après quand c'est
+[00:06:17] pas 11, c'est 12. Et puis lui, il a fait
+[00:06:18] ? 12 et demi. Bon bah allez, 13.
+[00:06:20] Et en voyant jusqu'à Voilà, à quel à
+[00:06:23] quel moment on peut on peut on peut
+[00:06:24] pousser la locomotive.
+[00:06:26] Et on rajoute du du bois du bois du
+[00:06:28] bois.
+[00:06:29] Et c'est vrai que bah à un moment donné
+[00:06:32] le narratif, ça fait, la finance, ça
+[00:06:34] fait, mais la physique Ouais, parce que
+[00:06:37] tu te fais rattraper Tu as un problème
+[00:06:38] de coût pour eux qui sont liés à la
+[00:06:40] physique justement, liés au matériel.
+[00:06:43] Il y a
+[00:06:44] des usages qui sont pas forcément très
+[00:06:47] rentables. Alors, il y a beaucoup de
+[00:06:48] gens qui utilisent l'IA, mais
+[00:06:49] finalement, est-ce que tu es capable de
+[00:06:51] payer 100 euros par mois ou 1000 euros
+[00:06:53] par mois pour avoir de ? Pour le moment,
+[00:06:55] la réponse, elle est non.
+[00:06:57] Et sur il y a plein de start-up qui sont
+[00:06:59] allées sur des niches en disant "Je vais
+[00:07:00] faire l'IA pour remplacer ce SAS là." Tu
+[00:07:02] avais avant tu avais tu avais tout le
+[00:07:04] monde qui allait faire le SAS de ça,
+[00:07:05] maintenant tu as l'IA de ça. Et bah sur
+[00:07:07] certains métiers, c'est très rentable.
+[00:07:09] Mais sur beaucoup, ça l'est pas. Et donc
+[00:07:11] je pense qu'il y avoir pas mal de casse
+[00:07:12] effectivement. Ma prédiction perso, en
+[00:07:14] tout cas moi, ma prédiction même en tant
+[00:07:15] qu'entrepreneur avec ZML, c'est
+[00:07:18] que l'IA en tant que produit qui est en
+[00:07:21] fait aujourd'hui ce que ce que tout le
+[00:07:22] monde on va dire poursuit en partie pour
+[00:07:25] des raisons et financières mais aussi
+[00:07:27] physiques d'engineering, c'est pas
+[00:07:29] forcément ce que ce que les gens
+[00:07:31] veulent. Ce que les gens veulent, c'est
+[00:07:32] l'IA en tant que primitive, c'est-à-dire
+[00:07:33] c'est quelque chose
+[00:07:34] par lequel par-dessus lequel on
+[00:07:36] construit des choses.
+[00:07:37] Et donc tout n'est pas un chatbot.
+[00:07:40] Et le chatbot, il est pas là par manque
+[00:07:41] d'imagination, il est là aussi parce que
+[00:07:43] bah voilà, financièrement, quand tu
+[00:07:45] regardes le prix de la mémoire, le prix
+[00:07:46] du GPU le machin, ce que les gens
+[00:07:49] veulent et cetera. Un des seuls modèles
+[00:07:51] qui fonctionne aujourd'hui, c'est le
+[00:07:52] chatbot.
+[00:07:53] Et et ça, à un moment donné, bah voilà,
+[00:07:55] il y a aussi une fatigue. Est-ce que les
+[00:07:57] gens veulent payer 200 balles par mois
+[00:07:59] pour dire "Coucou, est-ce que ça ?"
+[00:08:01] à un ? Bon, la réponse c'est pas tout à
+[00:08:03] fait et pas forcément oui. Il y a plein
+[00:08:05] de plays qui se Google fait énormément
+[00:08:08] presque quasi dumping hein en disant "Je
+[00:08:10] le mets gratos dans le Chrome." Enfin,
+[00:08:12] on parle quand même d'un truc qui est
+[00:08:13] c'est qui est sismique. Moi, je paye là
+[00:08:15] ils ont une offre projet Gemini Pro tout
+[00:08:18] tout Gemini Pro à 300 par mois qui est à
+[00:08:20] 139 jusqu'à décembre. Donc moi, je paye
+[00:08:23] ça. Bon, pour l'instant, j'ai m'en fous.
+[00:08:24] À 300, je vais me poser la question
+[00:08:26] quoi. Mais attends, c'était quand même
+[00:08:27] pas le le C'était pas le personnel Bien
+[00:08:30] sûr, bien sûr. Tu es quand même
+[00:08:31] quelqu'un qui est tech, qui comprend,
+[00:08:33] qui intéresse et que ça amuse. Euh tu
+[00:08:35] vois, par exemple, moi je vois ma mère,
+[00:08:38] je lui parle de de l'IA
+[00:08:39] tu vois
+[00:08:41] bof quoi. Et et le problème, c'est que
+[00:08:42] là, on est partis sur des sur des des
+[00:08:44] besoins qui font que il faut qu'il y ait
+[00:08:47] énormément de monde. Donc ma prédiction,
+[00:08:49] c'est qu'il y avoir un petit
+[00:08:49] dégonflement de de la bulle, que ça va
+[00:08:52] être assez compliqué pour pour pas mal
+[00:08:54] de start-up
+[00:08:55] et pas que les start-up de l'IA en fait.
+[00:08:57] Comme ça va aller pas très bien, ça va
+[00:08:58] être compliqué pour tout l'écosystème
+[00:09:00] des start-up.
+[00:09:01] Euh
+[00:09:02] Et ça va être un réalignement, une
+[00:09:04] reconcentration et c'est pas grave,
+[00:09:07] c'est des cycles qui sont réguliers.
+[00:09:09] Mais je pense que la fin de l'année,
+[00:09:11] c'est c'est là où on va avoir pas mal de
+[00:09:13] En plus, c'est c'est c'est intéressant
+[00:09:14] parce que
+[00:09:15] dans le cas de de de l'IA, euh il y a
+[00:09:18] quand même
+[00:09:19] il y a des on va dire des préceptes qui
+[00:09:21] sont un petit peu malmenés. Des vieux
+[00:09:23] préceptes qui sont un peu malmenés avec
+[00:09:24] l'IA en particulier. Est-ce que ce qui
+[00:09:26] compte, c'est la ? Est-ce que ce qui
+[00:09:28] compte, c'est le ? Est-ce que ce qui
+[00:09:30] compte, c'est la ? Et en fait, euh bah
+[00:09:34] c'est un peu tout ça et on sait pas
+[00:09:36] exactement combien
+[00:09:38] est allié à la distribution, combien
+[00:09:40] allié au compute, combien allié à la
+[00:09:42] localisation, à la voilà, à la
+[00:09:44] souveraineté géopolitique et cetera.
+[00:09:46] Tout le monde est encore en train de
+[00:09:47] chercher. Euh
+[00:09:50] Donc oui, il va y avoir un probable Et
+[00:09:51] et résultat, moi je suis assez bullish
+[00:09:53] sur toutes les choses qui vont permettre
+[00:09:54] que les start-up d'IA euh dépensent
+[00:09:57] moins. Donc que ce soit euh des
+[00:09:58] optimisations d'infrastructure, euh de
+[00:10:01] la réduction de coûts, euh
+[00:10:03] des outils pour faire de la
+[00:10:05] l'apprentissage plus rapidement et
+[00:10:06] cetera. Parce que je pense qu'il y avoir
+[00:10:08] un vrai une vraie Pour la première fois,
+[00:10:10] on va vraiment se poser la question de
+[00:10:11] coûts.
+[00:10:12] Et ben ce qui est intéressant, donc toi
+[00:10:13] tu dis qu'en terme global l'écosystème
+[00:10:15] des start-up va stagner, euh mais c'est
+[00:10:18] là qu'arrive là. 2e prédiction, un peu
+[00:10:20] comme dans "Le flambeur" là, tu sais. 2e
+[00:10:21] prédiction. Je suis pas partout.
+[00:10:23] [musique]
+[00:10:24] Toi tu penses que il y a un écosystème
+[00:10:25] qui va pouvoir qui va se tirer les son
+[00:10:27] épingle du jeu, quoi.
+[00:10:28] Ah ouais, largement. Euh déjà
+[00:10:30] Bah enfin le gâteau, l'opportunité est
+[00:10:33] est monstrueuse, il y a pas des
+[00:10:35] des opportunités, en tout cas, des des
+[00:10:37] des appels d'air comme ça euh hyper
+[00:10:39] souvent.
+[00:10:41] On voit les points d'inefficience à
+[00:10:43] plein d'endroits, donc évidemment on a
+[00:10:44] envie de se jeter dedans pour les régler
+[00:10:47] pour faire des leviers qui vont bien. Et
+[00:10:48] donc
+[00:10:49] clairement déjà que ce soit
+[00:10:51] matériellement, logiciellement,
+[00:10:53] engineering il y a tout un tas de de
+[00:10:55] sujets et moi en tout cas, ma prédiction
+[00:10:58] et après bon, je suis partie prenante,
+[00:11:00] mais aussi mon observation, c'est que
+[00:11:02] clairement et je vois il se passe
+[00:11:03] quelque chose à Paris qui est quand même
+[00:11:05] hallucinant euh et ça fait voilà,
+[00:11:08] presque 15 ans que je suis dans en tout
+[00:11:10] cas cet en écosystème start-up en
+[00:11:12] général
+[00:11:13] parisien aussi en particulier. J'ai vécu
+[00:11:16] à San Francisco, j'ai vécu à New York et
+[00:11:17] tout, mais
+[00:11:18] euh là, j'ai vu des choses euh en tout
+[00:11:20] cas, des prémices euh euh de choses qui
+[00:11:23] me qui me laissent hyper enthousiaste.
+[00:11:26] Je prends un petit exemple, on a fait à
+[00:11:27] Neon Noir il y a quelques temps déjà
+[00:11:30] maintenant euh de la euh
+[00:11:33] un meet-up hardware
+[00:11:35] où il y avait 200 personnes et à la fin
+[00:11:38] du donc des présentations, ils ont
+[00:11:39] proposé aux gens
+[00:11:40] euh de faire un open mic. Donc chacun 2
+[00:11:43] minutes venait parler de ce sur quoi il
+[00:11:45] travaille est-ce qu'il cherche des gens
+[00:11:47] et tout. Enfin, durer 4 heures. Ah
+[00:11:49] écoute, c'est pas un truc nouveau, moi
+[00:11:50] je l'ai déjà vu. Ah Enfin, cela dit, à
+[00:11:52] Paris j'avais jamais vu.
+[00:11:53] Mais bon, c'est pas un truc nouveau. Là,
+[00:11:55] ce que j'ai jamais vu tout court c'est
+[00:11:57] qu'il y avait 35 personnes qui faisaient
+[00:11:59] la queue. Hmm. La la Il y a des vidéos,
+[00:12:01] on trouvera des vidéos de gens qui ont
+[00:12:03] filmé. J'ai jamais vu ça à Paris. En
+[00:12:06] fait, ça me fait penser à souvent il y a
+[00:12:07] ce débat Californie-Europe
+[00:12:10] et on dit souvent à Los Angeles quand tu
+[00:12:12] vas à Los Angeles, tout le monde a un
+[00:12:13] script. Ouais.
+[00:12:14] monde a un script, tout le monde a un
+[00:12:15] script, un scénario. À San Francisco,
+[00:12:17] tout le monde est une start-up. Et ben
+[00:12:18] peut-être qu'à Paris, tout le monde a sa
+[00:12:20] techno IA, quoi. Ah ben je Moi, j'ai
+[00:12:22] envie d'y croire, en tout cas. Moi, je
+[00:12:24] vois des des des choses autour de moi.
+[00:12:26] Alors évidemment, je Tu vois ici, enfin
+[00:12:28] vous voyez, avec Neon Noir, on essaie de
+[00:12:30] aussi de de de mettre de l'eau au
+[00:12:32] moulin, mais euh
+[00:12:33] mais voilà, c'est c'est quand même assez
+[00:12:36] chouette. Donc euh moi, j'ai envie de
+[00:12:38] voilà, on en faut qu'on en fasse plus
+[00:12:40] euh et ma prédiction, c'est que ouais,
+[00:12:41] Paris, il va y avoir
+[00:12:43] euh un second sou- un Je vais pas dire
+[00:12:44] un second souffle, mais en tout cas euh
+[00:12:47] un souffle qu'on a pas vu depuis euh
+[00:12:49] en tout cas, selon moi, qu'on a jamais
+[00:12:50] vu. Bah déjà, tu peux pas écrire Paris
+[00:12:52] sans sans IA. Non, mais déjà, voilà,
+[00:12:54] c'est bon. Voilà. Il est fort. Il est
+[00:12:56] fort. Déjà déjà. Non, mais la formule,
+[00:12:58] c'est important. Mais euh non non euh
+[00:13:00] mais plus plus sérieusement, il y a il y
+[00:13:02] a des entreprises qui ont
+[00:13:02] pour moi, il y a il y a plein de il y a
+[00:13:04] plein de choses qui font que il y a une
+[00:13:06] convergence, mais qu'on voit déjà moi
+[00:13:08] Pour moi, c'est pas spécialement en
+[00:13:08] 2026, je le voyais déjà avant, c'est que
+[00:13:10] déjà euh on fait on sait faire de
+[00:13:12] l'électricité pas chère. Ouais.
+[00:13:14] Ça va ça va converger euh ça va pas
+[00:13:16] converger, mais là et notamment là,
+[00:13:18] Flamanville, je sais pas, on a on a un
+[00:13:19] pic à 1700 MW. Euh c'est important.
+[00:13:23] C'est important parce que il y a une
+[00:13:24] question d'énergie euh derrière. Euh il
+[00:13:26] y a une question euh quand même
+[00:13:27] géopolitique euh multiréaliste dont dont
+[00:13:30] parlera, mais il y a quand même je vois
+[00:13:31] quand même beaucoup de Français qui
+[00:13:32] veulent revenir. Euh qui sont en
+[00:13:34] Californie.
+[00:13:35] Français sur 10 qui sont là-bas, ils
+[00:13:37] sont en train de se poser
+[00:13:38] Voilà. Et qui une vraie volonté de
+[00:13:40] revenir euh
+[00:13:41] Mais bon, ils gagnent 20 millions par
+[00:13:42] an, donc ils bon, ils se posent des
+[00:13:43] questions, mais Oui, ils veulent quand
+[00:13:44] même. Et ils veulent quand même. C'est
+[00:13:46] c'est différent, c'est qu'en fait, ils
+[00:13:47] disent ouais, quand même finalement
+[00:13:48] c'est intéressant. Euh il y a euh le
+[00:13:51] fait que ben finalement les l'ingénierie
+[00:13:53] en en Europe et notamment en France
+[00:13:55] coûte relativement moins cher. Donc ce
+[00:13:56] qu'on voit pas mal, c'est justement
+[00:13:58] est très bonne.
+[00:14:00] Ouais, mais
+[00:14:01] au-delà du prix, elle est quand même
+[00:14:02] très bonne. Ton ratio, c'est toujours
+[00:14:04] output par rapport à ton prix. Donc
+[00:14:07] ça coûte quand même beaucoup moins cher
+[00:14:08] d'avoir des gens bons euh en en France
+[00:14:11] que en Californie. Euh et donc ça tu as
+[00:14:13] tu as tu as ça et le dernier truc, c'est
+[00:14:15] que ça fait maintenant 15 ans qu'on a
+[00:14:18] peut-être peut-être pas 15 ans, mais
+[00:14:19] quasiment euh la French Tech. Et ça, je
+[00:14:21] dois avouer euh Fleur Pèlerin, euh
+[00:14:24] Xavier Niel ont vraiment fait un
+[00:14:25] changement de mindset. On a eu euh bah
+[00:14:27] tout ce qui s'est passé d'abord la la
+[00:14:29] génération de
+[00:14:30] de Camping Silicon Sentier, la première.
+[00:14:32] On a eu quand même le gros euh le gros
+[00:14:36] élan autour de Station F qui était
+[00:14:37] plutôt sur les start-up que je j'appelle
+[00:14:39] euh écoles de commerce euh Il y a eu il
+[00:14:42] y a eu l'esprit il y a eu l'esprit de
+[00:14:44] Family, il faut quand même leur Voilà.
+[00:14:45] Mais donc ça veut dire que
+[00:14:47] on a le droit de faire des start-up,
+[00:14:48] c'est le truc trendy et c'est le truc
+[00:14:50] cool et c'est pas c'est pas juste des
+[00:14:51] écoles de commerce, aussi aux écoles
+[00:14:53] d'ingé et là, on a une vraie Il y a un
+[00:14:55] vrai changement et il y a bah grosso
+[00:14:58] modo, toutes les raisons de le faire.
+[00:14:59] Donc Et puis et puis on a aussi Alors,
+[00:15:01] c'était il y a 2 mois, mais il y a eu
+[00:15:03] Gradium qui a levé 100 millions, bien
+[00:15:05] sûr. Il y a Uma qui sur les les les les
+[00:15:07] robots, il y a il y a il y a tout un tas
+[00:15:09] de et et tout ça.
+[00:15:09] H, on a quand même Criteo, hein. Mais de
+[00:15:12] l'ingénierie. En fait, c'est ça
+[00:15:14] peut-être le Moi, en tout cas, j'ai j'ai
+[00:15:16] connu quand même les personas
+[00:15:18] euh on va dire les personas standards
+[00:15:21] euh des entrepreneurs euh parisiens, si
+[00:15:23] je puis dire, pas pour pas dire
+[00:15:25] français, mais en tout cas
+[00:15:26] il y a quand même un changement de
+[00:15:27] paradigme euh de bah voilà, c'est qui le
+[00:15:30] persona type
+[00:15:32] euh il y a il y a vraiment la couette
+[00:15:34] est retirée vers les ingénieurs.
+[00:15:36] il va y avoir une nouvelle un nouvel
+[00:15:37] objet gravitationnel, c'est
+[00:15:40] euh bah Yann LeCun qui a annoncé donc il
+[00:15:41] y a dont on parlera la dernière fois,
+[00:15:43] avant les fêtes là,
+[00:15:45] ça je crois ça va être 500 millions à
+[00:15:46] une à une valeur
+[00:15:47] milliards de valo.
+[00:15:48] à 3 milliards de valorisation et c'est
+[00:15:49] Alexandre Lebrun qui avait fait Wit AI
+[00:15:51] Et ils sont tous rachetés par Facebook.
+[00:15:52] et qui a fait Nabla. qui a fait Nabla et
+[00:15:54] donc il va être ? CEO de Nab- Il va il
+[00:15:56] va être chairman de Nabla, CEO de de
+[00:15:58] Ami. Ça s'appelle Ami Labs, la boîte.
+[00:16:00] Maintenant, je pense que tout le monde
+[00:16:00] sait depuis le temps, mais Ouais ouais,
+[00:16:01] mais mais donc donc il y a aussi ça qui
+[00:16:03] va jouer et puis il y a un
+[00:16:04] à 500 millions qui arrive.
+[00:16:06] C'est hyper intéressant parce que le
+[00:16:07] fait que Yann dise euh ah bah là,
+[00:16:10] ça y est, c'est mûr je peux faire
+[00:16:13] un projet comme ça avec un niveau
+[00:16:15] d'ambition
+[00:16:16] avec un accès à du financement tous les
+[00:16:19] gens, tous en tout cas, tous les VC
+[00:16:20] auxquels j'ai parlé sont excités par le
+[00:16:22] par le fait, malgré quand même on parle
+[00:16:23] de gros chiffres.
+[00:16:25] C'est quand même incroyable. Non, mais
+[00:16:26] de toute façon, et tu et tu remarqueras
+[00:16:27] ce qui est assez rigolo aussi, c'est que
+[00:16:29] euh lié à ça, pas juste dans les des des
+[00:16:30] start-up, mais tu vois par exemple, euh
+[00:16:32] tu as des des
+[00:16:34] grosses tech par exemple, je pense
+[00:16:35] principalement la Data Dog euh qui sont
+[00:16:37] en train de renforcer leur engineering à
+[00:16:39] Paris avec des des objectifs d'avoir
+[00:16:41] énormément euh de d'engineering. Et donc
+[00:16:44] tu vois des des Data Dog Data Dog
+[00:16:46] qui qui sont partis en fait aux
+[00:16:47] États-Unis, sont en train de se dire bah
+[00:16:49] attends, peut-être que le business il
+[00:16:50] reste aux États-Unis, mais je vais quand
+[00:16:51] même renforcer mon ingénierie euh en
+[00:16:53] Europe et et surtout à Paris.
+[00:16:54] Pomel, le fondateur de Data Dog a dit
+[00:16:56] que s'il devait refaire Data Dog demain,
+[00:16:57] il le ferait à Paris quand même. Il
+[00:16:59] ferait euh donner chien. Ouais, donner
+[00:17:00] donner chien. Allez. Prédiction d'après.
+[00:17:02] Non, mais cela dit, en terme de juste
+[00:17:04] pour pour finir là-dessus, sur par
+[00:17:05] exemple, pour parler de Data Dog, ils
+[00:17:06] sont en train de construire leur nouveau
+[00:17:08] euh euh leur nouveau bureau. La rumeur
+[00:17:11] est que quand ils seront finis, ils
+[00:17:12] seront ce seront déjà trop petits pour
+[00:17:14] eux, alors que c'est un quelque chose de
+[00:17:14] monstrueux
+[00:17:16] qu'ils sont en train de de construire,
+[00:17:17] en tout cas, de rénover.
+[00:17:19] Donc vraiment la la courbe elle est
+[00:17:21] Puis Yann LeCun il avait fait l'équipe
+[00:17:22] faire, le le labo Meta Fair. finir, euh
+[00:17:25] c'est un peu rigolo, on en parlait juste
+[00:17:26] avant, c'était que
+[00:17:29] tu as tu as vraiment Paris c'est le
+[00:17:30] centre de l'Europe là. Là, en tech
+[00:17:32] ouais, complètement.
+[00:17:32] Berlin finalement, c'est même s'il y a
+[00:17:34] quelques grosses scale-up à Berlin, euh
+[00:17:38] depuis Soundcloud, c'est quand même un
+[00:17:39] peu calme, alors que là, en fait, ça
+[00:17:41] quand même bouge beaucoup beaucoup à
+[00:17:42] Paris. Euh et là, je pense que Alors,
+[00:17:44] Londres n'existe plus, hein, parce que
+[00:17:46] c'est plus l'Europe et il y a il y a une
+[00:17:47] Non, mais on rigole, mais
+[00:17:48] Non, mais bien sûr, ouais, c'est il y a
+[00:17:49] il y a un vrai shift euh que que tu
+[00:17:51] sens. Euh à Dublin, en fait, c'est que
+[00:17:54] les c'est C'est de l'avant-poste C'est
+[00:17:56] du GAFAM, quoi. du du GAFAM. Et donc à
+[00:17:58] Paris, c'est vraiment le centre des des
+[00:17:59] des start-up et ça va continuer. Donc
+[00:18:01] ici, c'est pareil, quoi. Pour l'IA Oh là
+[00:18:03] là, euh Mais tu étais pas Marseillais,
+[00:18:04] toi, un petit ? Pour l'IA, j'ai dit j'ai
+[00:18:06] dit pour l'IA. Tu vas avoir des
+[00:18:07] problèmes, hein. Pour pour le foot,
+[00:18:08] Paris Ligue des Champions de foot et
+[00:18:10] peut-être Ligue des Champions de l'IA,
+[00:18:11] on va voir avec Yann LeCun. Le mercato
+[00:18:13] de l'IA était était Mais moi j'ai moi
+[00:18:15] j'espère par contre que ça va voilà, pas
+[00:18:17] s'arrêter à l'IA
+[00:18:18] qu'on va quand même un petit peu arroser
+[00:18:21] tout le le spectre entrepreneurial. L'IA
+[00:18:24] est portée par les ingénieurs parce
+[00:18:25] qu'il y a des contraintes d'ingénierie
+[00:18:26] qui sont telles qu'on peut pas s'en
+[00:18:27] abstraire.
+[00:18:28] Euh et donc bah j'espère voilà, que ça
+[00:18:30] va
+[00:18:31] on va remettre plus d'ingénierie et puis
+[00:18:33] euh
+[00:18:34] et enfin, quel plaisir.
+[00:18:36] Quel plaisir. Ah mais moi je suis je
+[00:18:38] suis entièrement d'accord. Alors moi,
+[00:18:39] j'ai une prédiction qui va un peu à
+[00:18:40] contre-courant de tout ce qui de tout ce
+[00:18:41] qui est dit. Parce que moi, vous savez,
+[00:18:43] j'organise donc des confs sur les API,
+[00:18:45] sur l'IA, sur le Green IT. Euh et
+[00:18:47] justement euh moi, avec toutes ces
+[00:18:49] confs, moi moi j'ai une prédiction qui
+[00:18:50] est que euh bah en fait, le le toutes
+[00:18:53] les les le J'appelle ça le le mensonge
+[00:18:55] de l'IA va disparaître. En fait, on a
+[00:18:57] des entrepreneurs, tu le disais, qui ont
+[00:18:59] vendu l'AGI, l'intelligence générale
+[00:19:02] artificielle, qui ont survendu survendu
+[00:19:04] survendu. On a plus de promesses pour
+[00:19:05] continuer de financer.
+[00:19:07] Mais moi, je parle surtout des
+[00:19:07] entreprises. Parce qu'encore les
+[00:19:09] entrepreneurs qui vendent, il y a des
+[00:19:10] investisseurs qui vont, bon, pourquoi
+[00:19:11] pas. Mais c'est les entreprises, là, on
+[00:19:13] voit que depuis 2 ans, elles essaient de
+[00:19:14] mettre de l'IA partout. On est sur
+[00:19:16] parfois à 95 % de taux d'échec des des
+[00:19:19] POC, des proof of concept à aller en en
+[00:19:20] allant en production. Euh et 57 % des
+[00:19:23] boîtes estiment qu'elles leur donnée
+[00:19:25] n'est pas prête pour être dans des
+[00:19:27] ragues pour l'entreprise ou pour être
+[00:19:28] mélangée à l'IA. Et donc en fait, les
+[00:19:30] entreprises, je pense qu'il y en a
+[00:19:32] énormément qui vont Je les ai vus à la
+[00:19:34] dernière conf, mais qui sont qui sont
+[00:19:35] dans l'attente et qui vont dire bah en
+[00:19:36] fait, on va voir, on va attendre les use
+[00:19:38] cases, on va arrêter de cramer notre
+[00:19:39] thune chez Microsoft, chez Google, chez
+[00:19:42] Mistral, chez Open AI et tout ça. Et euh
+[00:19:44] et en fait et et ça, ça va contribuer
+[00:19:46] peut-être ce que tu disais à faire
+[00:19:48] écrouler le système. Alors, je pense pas
+[00:19:49] qu'il va s'écrouler mais on va vraiment
+[00:19:51] arrêter euh de se poser la question et
+[00:19:52] je
+[00:19:53] et je mets ça avec ce qu'on appelle
+[00:19:55] l'enchitification. Je sais pas si vous
+[00:19:56] connaissez ce terme.
+[00:19:57] Ah oui, ouais. L'enchitification euh
+[00:19:59] l'i- c'est l'idée que euh globalement
+[00:20:01] sur toutes les plateformes, les contenus
+[00:20:03] deviennent de plus en plus mauvais avec
+[00:20:04] le temps. Mais en particulier avec l'IA,
+[00:20:06] le contenu généré par l'IA, enfin je
+[00:20:07] sais pas pour vous, moi quand je sais
+[00:20:09] qu'un article a été écrit par une IA, je
+[00:20:10] passe pas une seconde dessus. Quand je
+[00:20:12] sais qu'une vidéo elle a été générée par
+[00:20:13] l'IA, ben ça m'intéresse pas. Et je sais
+[00:20:15] pas si vous vous souvenez avant les
+[00:20:16] fêtes, il y avait il y a eu un il y a eu
+[00:20:17] Intermarché qui a fait une pub euh une
+[00:20:20] pub euh La pub du loup. La pub du loup
+[00:20:22] là qui devient végane pour pour avoir
+[00:20:24] des copains, faite que par des humains,
+[00:20:26] zéro IA. Un milliard, ils disaient le
+[00:20:27] vu. Ah ben euh ah ben Un milliard
+[00:20:29] Alors Ils allaient atteindre un milliard
+[00:20:31] de vues.
+[00:20:31] Ils allaient atteindre un milliard de
+[00:20:32] vues, oui, la tendance. Euh mais euh
+[00:20:34] alors que McDonald's dans le même temps
+[00:20:36] faisait une pub en Hollande 100 %
+[00:20:38] générée par l'IA qui s'est pris
+[00:20:40] Franchement, elle est elle est pas si
+[00:20:41] mal, mais elle a un petit goût de
+[00:20:44] un canny valley, comme on l'appelle.
+[00:20:45] Vous savez quand ça ressemble à quelque
+[00:20:46] chose fait par des humains.
+[00:20:47] La vallée du malaise. La vallée du
+[00:20:48] malaise et elle était légèrement
+[00:20:50] malaisante et ils l'ont retirée
+[00:20:51] immédiatement. Et je pense que cette
+[00:20:52] enchitification, on va on va arrêter on
+[00:20:54] va devenir exigeant sur les revenus, sur
+[00:20:56] les On va être exigeant sur les contenus
+[00:20:58] générés
+[00:21:00] euh par par l'IA, on va arrêter
+[00:21:01] d'accepter. Et donc il va y avoir cette
+[00:21:03] petite écroulement et je pense que
+[00:21:05] voilà, il va y avoir un énorme rejet, si
+[00:21:07] tu veux, des consommateurs finaux de
+[00:21:08] l'IA qui peut faire écrouler le système,
+[00:21:10] quoi. Après, dans le cas des
+[00:21:11] entreprises,
+[00:21:12] euh clairement voilà, il va il y a des
+[00:21:15] il y a des ce sont des ajustements, des
+[00:21:16] retours en avant et cetera.
+[00:21:18] Je trouve ça quand même hyper
+[00:21:19] remarquable qu'il y a quand même des
+[00:21:20] secteurs qui traditionnellement sont
+[00:21:22] hyper averse euh voilà, essayer des
+[00:21:25] nouvelles choses.
+[00:21:26] Là, on essaye alors un peu voilà,
+[00:21:28] peut-être par la hype, un peu par la
+[00:21:30] curiosité, mais il y a aussi un truc,
+[00:21:31] c'est que
+[00:21:33] moi en tout cas
+[00:21:34] pour pas parler que d'IA dans dans dans
+[00:21:36] de dans le podcast, mais
+[00:21:38] l'IA là ça a quand même euh en tout cas,
+[00:21:40] la façon dont je le modélise, euh le
+[00:21:43] potentiel de réaliser la fameuse
+[00:21:44] transformation digitale qu'on a pas
+[00:21:46] réussi à faire, parce que les données
+[00:21:47] étaient dégueulasses.
+[00:21:48] Ouais, mais
+[00:21:49] Donc là, on peut leur donner en disant
+[00:21:50] "Écoute, démerde-toi." En fait, le
+[00:21:52] problème c'est que c'est c'est une
+[00:21:53] vision euh très ingénieur C'est vrai,
+[00:21:56] c'est vrai.
+[00:21:57] du truc. Moi, ce que j'ai vu dans les
+[00:21:59] grosses entreprises, c'est que ce qui
+[00:22:00] les ralentit, finalement, c'est leur
+[00:22:02] process et c'est leur et c'est les les
+[00:22:05] les contrôles que que il y a partout.
+[00:22:07] J'ai vu plein pas mal de de start-up euh
+[00:22:09] enfin de grosses boîtes justement qui
+[00:22:10] ont euh déployé des agents IA et puis
+[00:22:12] après à la fin, ils se rendent compte
+[00:22:13] que ben c'est pas plus rapide. Ben
+[00:22:14] ouais, mais en fait, sur ton process, tu
+[00:22:16] as 12 validations manuelles. L'IA, elle
+[00:22:19] va aller plus vite entre tes tes deux,
+[00:22:20] mais ce qui va être limitant, c'est ça.
+[00:22:22] Ça me rappelle cette boîte d'assurance,
+[00:22:23] je la citerai pas Euh non, mais en fait,
+[00:22:25] ils essayaient d'implémenter DocuSign.
+[00:22:27] Mais donc ils faisaient un DocuSign et
+[00:22:29] ils l'envoyaient quand même à signer à
+[00:22:31] la main. C'est-à-dire qu'en fait, ils
+[00:22:33] ils utilisaient DocuSign pour imprimer
+[00:22:34] le PDF, mais à la fin, il fallait quand
+[00:22:36] même signer à la main, parce qu'en fait,
+[00:22:37] à un moment, quand j'avais demandé au à
+[00:22:38] la DSI, il m'avait dit "Mais on va faire
+[00:22:39] quoi de tous ces gens qui faisaient la
+[00:22:41] signature de ?" Euh et donc le process
+[00:22:44] avait pas changé, la technologie était
+[00:22:45] arrivée, mais le process avait pas
+[00:22:46] changé.
+[00:22:46] moi, le l'IA, donc moi euh
+[00:22:49] euh je je suis d'accord avec toi, mais
+[00:22:50] il y a il y a un il y a un sujet, c'est
+[00:22:52] que
+[00:22:53] c'est comme ton quand tu disais qu'il y
+[00:22:54] avait pas assez de les données étaient
+[00:22:56] pas assez bonnes ou les process sont pas
+[00:22:57] assez bons. En fait, il faut devenir
+[00:22:59] AI-first, c'est-à-dire qu'il faut
+[00:23:01] changer la façon de faire. Faut en
+[00:23:02] profiter pour changer de la valeur la
+[00:23:03] façon de faire. Et moi, je vois beaucoup
+[00:23:05] trop de de grosses sociétés, en fait,
+[00:23:06] elles ne font pas. Elles ne font pas ce
+[00:23:08] travail de simplifier.
+[00:23:09] Après, il y a quand même le risque que
+[00:23:10] du coup
+[00:23:11] chat échaudé quoi. Chat échaudé craint
+[00:23:13] l'eau froide, ils essayent,
+[00:23:15] ça marche pas. Bon, on va on va rentrer
+[00:23:18] un peu euh
+[00:23:19] Voilà les les transats pendant Est-ce
+[00:23:21] que tu disais sur les mensonges de l'IA
+[00:23:23] euh si jamais elle l'IA devient de mieux
+[00:23:25] en mieux et que tu arrives pas à le
+[00:23:25] voir, est-ce que ça va Non, c'est c'est
+[00:23:27] pas tellement que euh c'est que il y a
+[00:23:29] des vendeurs logiciels qui poussent le
+[00:23:31] fait que ça va tout transformer, on n'a
+[00:23:32] pas encore les use cases, on n'a pas
+[00:23:33] encore les chiffres de transformation,
+[00:23:35] tu as des chief data officers qui se qui
+[00:23:37] sont mis en première ligne, qui sont
+[00:23:38] plantés, euh ça marche pas, ça donne pas
+[00:23:40] les résultats escomptés, ils ont demandé
+[00:23:41] 10 millions de budget. Et donc ils vont
+[00:23:42] pas comme tu dis, chat échaudé craint
+[00:23:44] l'eau froide, ils vont pas y retourner
+[00:23:46] sans être sûrs que il y a le use case,
+[00:23:47] qu'il y a le ROI euh et que il y a le et
+[00:23:50] qu'il y a le système à la fin qui ramène
+[00:23:51] de la valeur à la boîte, quoi.
+[00:23:52] Mais cela dit,
+[00:23:53] si ça fonctionne, ça va fonctionner
+[00:23:55] fort. Ouais, mais ça c'est ça tout le
+[00:23:57] monde a envie quand même, donc
+[00:23:58] Ouais, mais ça c'est un discours de de
+[00:23:59] de Je me rappelle, j'ai eu ce discours
+[00:24:00] avec ce vice plein de fois. Le si ça
+[00:24:01] marche, ça fonctionne. Ouais, mais le
+[00:24:02] problème, c'est que les indicateurs Le
+[00:24:05] problème, c'est que pour moi, c'est
+[00:24:06] qu'il faut il faut faire une
+[00:24:07] transformation forte
+[00:24:09] en interne pour se être capable
+[00:24:12] d'automatiser beaucoup plus et surtout
+[00:24:14] de faire de la validation a posteriori.
+[00:24:17] Et ça, de toute façon, c'est ce que je
+[00:24:17] vois dans toutes les les entreprises,
+[00:24:19] c'est que
+[00:24:20] et l'État français, hein, qui est le
+[00:24:21] spécialiste, c'est que quand on veut
+[00:24:23] réduire les coûts, qu'est-ce qu'on ? On
+[00:24:25] rajoute des contrôleurs. Et on rajoute
+[00:24:26] des contrôleurs à toutes les étapes pour
+[00:24:28] être sûrs de la qualité et cetera. Or,
+[00:24:30] qu'est-ce que ça ? C'est que en fait, ça
+[00:24:31] rajoute beaucoup de coûts cachés, ça
+[00:24:33] beaucoup d'inefficience. Alors qu'en
+[00:24:35] fait, ce qu'il faut faire, c'est ce que
+[00:24:36] tu fais en informatique, c'est que tu
+[00:24:37] fais des tests end-to-end. C'est que la
+[00:24:39] première chose que tu fais, c'est que
+[00:24:40] toi tu vas et tu regardes est-ce que il
+[00:24:42] y a un impact. Il faut apprendre à les
+[00:24:44] mesurer la qualité en sortie
+[00:24:46] plutôt que de de de de changer le
+[00:24:48] process. Et avec l'IA, ça va être encore
+[00:24:49] plus le cas. Donc pour avoir un truc,
+[00:24:51] une transfo IA efficace, il faut mesurer
+[00:24:54] mieux la sortie et faire moins de check
+[00:24:57] point
+[00:24:58] au au centre. Donc que les entreprises
+[00:24:59] mettent du temps à adopter euh l'IA, ce
+[00:25:02] qui fait que les résultats vont pas être
+[00:25:03] euh au rendez-vous et que ça va créer
+[00:25:06] beaucoup de questions dans l'écosystème,
+[00:25:07] c'était la troisième prédiction. Euh
+[00:25:09] pour moi, la quatrième prédiction, c'est
+[00:25:11] tout ce qui va être travail sur les SLM,
+[00:25:13] donc les small language models qui va un
+[00:25:15] peu dans toute la la la vibe de on va
+[00:25:18] essayer de justement pas mettre tous les
+[00:25:20] potentiomètres à 11 comme le dit Steve,
+[00:25:22] mais de euh faire des choses euh
+[00:25:25] moins gros, euh moins consommateurs en
+[00:25:27] RAM, moins consommateurs en ressources
+[00:25:30] pour voir qu'est-ce qu'on peut
+[00:25:30] optimiser. Parce que là, on est arrivés
+[00:25:32] on est à on on est arrivés très vite à
+[00:25:33] des choses incroyables. Euh
+[00:25:36] mais est-ce qu'on est capable de faire
+[00:25:37] aussi bien ou un peu moins bien, mais
+[00:25:39] avec beaucoup ? Euh et donc notamment
+[00:25:42] d'avoir des des modèles qui sont
+[00:25:44] spécialisés dans une seule tâche. Nous
+[00:25:46] nous on a eu le cas, c'est qu'on avait
+[00:25:47] fait une démo au CES en en 2025 qui
+[00:25:49] était
+[00:25:51] euh la traduction automatique de
+[00:25:52] sous-titres, donc la génération
+[00:25:53] automatique de sous-titres, mais la
+[00:25:54] traduction et et le modèle de
+[00:25:56] traduction, il est énorme, mais il fait
+[00:25:58] toutes les langues vers toutes les
+[00:25:59] langues. Si jamais tu disais "Ben non,
+[00:26:00] en fait, ce qui m'intéresse, c'est juste
+[00:26:01] deux langues vers une seule langue",
+[00:26:03] puisque en général, tu lis qu'une seule
+[00:26:04] langue, en fait, ça réduit ton ton ton
+[00:26:06] ton modèle de telle façon à ce que tu
+[00:26:07] peux le faire tourner sur ton téléphone.
+[00:26:08] Donc les LLM, c'est ? C'est des
+[00:26:10] dizaines, des centaines de milliards de
+[00:26:11] paramètres qui sont extrêmement lourds.
+[00:26:13] Et là, l'idée des des small language
+[00:26:15] models, c'est ?
+[00:26:16] Bah, je pense que la target c'est ça va
+[00:26:18] 600 millions, 100 millions, quoi. C'est
+[00:26:20] ça.
+[00:26:21] C'est euh Alors, en fait, il y a il y a
+[00:26:23] il y a plein de problèmes qui qui qui
+[00:26:25] s'entrecroisent. Il y a un sujet donc de
+[00:26:27] taille,
+[00:26:28] mais qui va être le sujet de taille, il
+[00:26:29] y a un sujet qui est quand même souvent
+[00:26:31] mis de côté, c'est le sujet tout
+[00:26:32] simplement de distribution.
+[00:26:34] Euh parce qu'il faut l'envoyer, il faut
+[00:26:35] le trimballer le bouzin.
+[00:26:37] Euh donc ça c'est euh donc le le
+[00:26:39] problème donc tu as des gens euh
+[00:26:41] qui ont des qui ont des travaux
+[00:26:42] incroyables. Les IA font par exemple des
+[00:26:44] des travaux incroyables sur les tout
+[00:26:45] petits modèles, on parle de
+[00:26:46] entre 100 et 300 millions de de de de
+[00:26:49] paramètres qui paraît quand même déjà
+[00:26:50] enfin, c'est quand même déjà un peu
+[00:26:52] voilà, beaucoup. Non, mais ça veut dire
+[00:26:53] que ça tourne sur ton téléphone.
+[00:26:54] Ça tourne sur ton téléphone, mais le
+[00:26:55] problème, il est par contre pas d'un
+[00:26:57] point de vue Ce qui est intéressant dans
+[00:26:58] le cas des des des langages
+[00:27:00] des langages de langue, c'est que le
+[00:27:01] problème en tout cas, le le facteur
+[00:27:03] limitant pour que ces trucs-là se
+[00:27:04] distribuent sur le edge, comme on
+[00:27:06] l'appelle, c'est pas tant la capacité de
+[00:27:08] calcul, c'est vraiment le le fait de
+[00:27:09] l'envoyer et puis de le mettre à jour et
+[00:27:11] cetera. Mais par contre, il y a un sujet
+[00:27:14] quand même du coup de spécialisation et
+[00:27:16] qui est en fait qui est hyper
+[00:27:17] orthogonale euh finalement avec ce sujet
+[00:27:19] de distribution, mais mais en même temps
+[00:27:21] extrêmement croisé, puisque si par
+[00:27:23] exemple voilà, JB, il a un modèle de
+[00:27:24] traduction dans VLC
+[00:27:27] et que moi j'ai un modèle par exemple de
+[00:27:28] correction orthographique, je dis des
+[00:27:29] bêtises, mais euh ou de ou reformulation
+[00:27:32] ou de summarisation, comme on m'appelle,
+[00:27:33] de de résumer euh dans mon autre appli,
+[00:27:36] et ben en fait, ces modèles qui sont
+[00:27:37] spécialisés sont spécialisés par usage,
+[00:27:39] donc très optimisés, mais il faut quand
+[00:27:42] même du coup les envoyer sur les
+[00:27:43] verticaux auxquels ils s'adressent, par
+[00:27:45] opposition à un play qui est beaucoup
+[00:27:47] plus euh ben voilà, par exemple, iOS
+[00:27:49] ship avec un modèle un peu généraliste
+[00:27:51] qui sait tout faire. moins spécialisé,
+[00:27:52] qui sait tout faire, mais qui est déjà
+[00:27:54] là. Donc euh c'est c'est c'est hyper
+[00:27:56] intéressant
+[00:27:57] peu l'idée des modèles en cascade, quoi.
+[00:27:58] Tu as un modèle un peu généraliste qui
+[00:28:00] comprend la requête et qui est capable
+[00:28:01] de rebalancer à des modèles Clairement,
+[00:28:03] vu vu les potentiels de ce qu'on veut
+[00:28:05] faire, il y a quand même un un très fort
+[00:28:07] euh besoin de spécialisation. Parce que
+[00:28:10] simplement, en fait,
+[00:28:11] ben c'est débile de faire tourner autant
+[00:28:12] de calculs pour un résultat qui est ben
+[00:28:15] qui est le même, en fait, tout
+[00:28:15] simplement.
+[00:28:16] et surtout que là, tu vas avoir une
+[00:28:17] pression Donc tu as une pression en en
+[00:28:19] mémoire, hein, en hardware, euh tu as
+[00:28:22] beaucoup d'endroits où en fait, ben tu
+[00:28:23] peux te permettre d'avoir 1 Go de RAM
+[00:28:25] pour ton pour faire tourner ton ton
+[00:28:27] modèle, tu peux pas euh te permettre
+[00:28:28] d'en avoir 10 ou 40 ou 80. Euh donc ça
+[00:28:32] veut dire qu'il y a plein d'endroits où
+[00:28:33] tu pouvais pas le faire tourner. Ça veut
+[00:28:34] dire aussi que c'est au niveau CPU, ben
+[00:28:36] c'est plus simple à faire tourner, hein.
+[00:28:37] Tu as plus besoin d'avoir euh des des
+[00:28:40] milliards de Tensor Core, juste un peu
+[00:28:41] moins. Donc il y a il y a il y a aussi
+[00:28:43] ça. Euh et donc c'est c'est moins cher à
+[00:28:46] distribuer, moins cher à à faire
+[00:28:49] l'inférence, moins cher en en mémoire.
+[00:28:52] Par contre, effectivement, ben c'est
+[00:28:53] plus de travail à entraîner, puisque si
+[00:28:56] Ah ben ouais, ouais. ce que je comprends
+[00:28:57] bien, c'est qu'en fait, pour
+[00:28:57] spécialiser, il faut d'abord prendre un
+[00:28:59] gros modèle que tu vas spécialiser. Donc
+[00:29:00] tu commences par Les gens disent "Ah ben
+[00:29:01] c'est super, ça coûtera moins cher à
+[00:29:02] entraîner." Euh non, je crois pas. Mais
+[00:29:04] je pense qu'on va en voir et d'ailleurs,
+[00:29:06] on le voit déjà, euh OCR, qui est donc
+[00:29:09] la reconnaissance
+[00:29:10] d'images, c'est quasiment devenu un un
+[00:29:12] un domaine à part entière des LLM. Euh
+[00:29:14] il y a il y a même des OCR Arena, donc
+[00:29:17] euh c'est un peu ce qu'on commence à
+[00:29:19] voir, c'est que tu vois s'il y a quelque
+[00:29:20] chose qui existe déjà, qui est déjà une
+[00:29:22] pré-spécialisation, ils sont pas encore
+[00:29:24] tout petits, mais ça va ça va
+[00:29:25] complètement dans le dans dans ce qu'on
+[00:29:27] disait tout à l'heure, c'est-à-dire les
+[00:29:29] IA comme couche de base.
+[00:29:31] Quand on voit un modèle d'OCR mieux,
+[00:29:34] toutes les boîtes se disent "Ah, je peux
+[00:29:35] m'en servir euh pour faire voilà, ce
+[00:29:38] process lit, ce process ça, machin
+[00:29:39] machin." Et pas par opposition à le
+[00:29:41] modèle d'OCR est un produit que euh la
+[00:29:44] personne copie-colle, quoi. Et j'en
+[00:29:46] avec une chercheuse de l'Inria qui
+[00:29:48] s'appelle Marie Panawane qui a créé une
+[00:29:50] startup qui s'appelle Sky ID qui elle
+[00:29:51] disait le les SLM, il y avait un autre
+[00:29:53] nouvel enjeu, c'était la modèle
+[00:29:54] extraction. C'est-à-dire maintenant que
+[00:29:55] tu vas utiliser la distribution,
+[00:29:57] maintenant tu vas avoir devoir mettre
+[00:29:58] plein de modèles sur plein de devices,
+[00:30:00] des ordinateurs, des téléphones. Si les
+[00:30:01] modèles sont entre guillemets close
+[00:30:03] source ou ou pas open weight, et ben il
+[00:30:06] y a il y a un problème d'extraction de
+[00:30:07] modèle, de rétro-engineering et donc
+[00:30:09] elle elle fait une startup dédiée à ça.
+[00:30:10] Mais c'est-à-dire qu'il y a des nouveaux
+[00:30:11] enjeux si c'est pas des modèles open
+[00:30:12] source.
+[00:30:13] Donc il y a il y a des nouvelles
+[00:30:14] menaces, des nouveaux enjeux par rapport
+[00:30:16] à ces modèles.
+[00:30:16] que euh enfin pour que l'IA devienne euh
+[00:30:19] enfin elle est déjà une brique de base.
+[00:30:21] Donc pour qu'elle pour qu'elle prenne
+[00:30:23] son potentiel jusqu'à qu'elle réalise
+[00:30:24] son potentiel,
+[00:30:26] est-il un autre choix possible
+[00:30:27] réalistement que l'open ?
+[00:30:29] Et donc c'est ce que je disais tout à
+[00:30:30] l'heure, open source et infra pour l'IA.
+[00:30:33] Moi ça c'est assez bullish. Et s'il y a
+[00:30:34] pas les et là là où là où je te suis sur
+[00:30:35] la la la tendance, c'est que s'il y a
+[00:30:37] pas les SLM, c'est un papier Nature en
+[00:30:38] 2020 fin 2024 qui disait que faudra
+[00:30:42] remplacer 10 milliards de devices quoi.
+[00:30:44] À cause de la consommation et à cause
+[00:30:46] euh la consommation de CPU, de batterie,
+[00:30:48] de genre de choses. Euh faudra si on met
+[00:30:50] pas des puces GPU directement dans dans
+[00:30:52] dans dans les devices dédiés à aux IA
+[00:30:54] génératives, faudra remplacer 10
+[00:30:55] milliards Est-ce que tu as encore le
+[00:30:56] droit de dire que c'est des ?
+[00:30:59] Euh pour la plupart, c'est des GPU.
+[00:31:01] Ouais mais bon NPU TPU enfin tu vois je
+[00:31:04] veux dire Oui mais ça ça existe mais tu
+[00:31:06] vois même dans le enfin
+[00:31:08] tu tu peux parler de ça existe tu vois
+[00:31:10] même dans le dans l'iPhone qui est euh
+[00:31:12] probablement le NPU le plus depuis
+[00:31:14] plusieurs générations d'ailleurs
+[00:31:16] déployé aujourd'hui en fait pour pour
+[00:31:18] des raisons euh de contraintes de
+[00:31:20] programmation en fait, tu t'en sers pas,
+[00:31:22] tu te sers que du euh Ouais mais j'ai
+[00:31:24] payé c'est du GPU.
+[00:31:25] C'est un nom commun GPU. Allez, tout est
+[00:31:27] tout est un GPU même si c'est un TPU un
+[00:31:28] NPU, c'est un GPU. Voilà, c'est c'est
+[00:31:31] c'est comme ça quoi.
+[00:31:32] Ben lié à ça, euh on arrive à la 5e
+[00:31:35] prédiction. Euh ben c'est la toute la
+[00:31:37] contrainte hardware quoi. Ah ben oui euh
+[00:31:39] contrainte hardware qui est quand même
+[00:31:40] monstrueuse
+[00:31:42] euh tout le monde se jette dessus. En
+[00:31:44] fait, c'est simple là. On voit comment
+[00:31:46] ça fonctionne.
+[00:31:47] On se dit ben c'est pas optimal. Bon ben
+[00:31:49] on a envie d'en faire de faire quelque
+[00:31:50] chose de beaucoup plus optimal donc
+[00:31:52] il y a une une une vague de fond qui a
+[00:31:54] démarré il y a 2 ans et demi quoi pour
+[00:31:56] faire simple.
+[00:31:57] Pas forcément autour de chat GPT mais
+[00:31:58] euh
+[00:32:00] évidemment aidé par chat GPT
+[00:32:02] euh de ben voilà de nouveaux types de
+[00:32:04] calcul. Après comme on en parlait la
+[00:32:06] dernière fois,
+[00:32:07] c'est toujours le le problème, c'est on
+[00:32:10] démarre une voiture en 5e quoi, on est
+[00:32:11] en côte.
+[00:32:12] Mais voilà, on on on on injecte, on a
+[00:32:16] des choses qui vont sortir là cette
+[00:32:17] année.
+[00:32:18] En tout cas moi que j'ai vu de mes yeux
+[00:32:21] euh qui sont absolument hallucinantes
+[00:32:24] avec des ordres de grandeur, on parle
+[00:32:25] quand même d'un ordre de grandeur pour
+[00:32:26] certains
+[00:32:27] euh de performance au-dessus d'un
+[00:32:30] Nvidia, au-dessus du dernier de chez
+[00:32:31] dernier d'Nvidia.
+[00:32:33] Donc euh là
+[00:32:35] la clairement, il y a les les les cartes
+[00:32:37] vont se vont se En tout cas, on a tous
+[00:32:39] envie que les cartes soient rebattues
+[00:32:41] sur ce sujet-là. Euh et donc moi ma
+[00:32:44] prédiction, c'est que
+[00:32:46] clairement, ça va être hyper hyper hyper
+[00:32:48] compétitif.
+[00:32:48] a les on a les composants pour ça, on a
+[00:32:50] les matériaux pour ça, les matières
+[00:32:51] premières, on a
+[00:32:52] Ah mais oui après mais après c'est
+[00:32:53] toujours le problème. Le problème, c'est
+[00:32:54] où est-ce que tu mets la ?
+[00:32:56] Tu vois est-ce que tu tu tu décides la
+[00:32:58] limite comme étant on étant
+[00:33:00] on a le ? Est-ce qu'on a les cerveaux
+[00:33:03] qui fabriquent, qui ?
+[00:33:05] Est-ce qu'on a donc moi mon mon point de
+[00:33:08] vue de toute façon euh pour pour en
+[00:33:09] avoir parlé tous ensemble plusieurs
+[00:33:10] fois, mon point de vue, c'est que le
+[00:33:12] sujet je je peux parler de souveraineté
+[00:33:13] parce que
+[00:33:14] mais le sujet de souveraineté, c'est un
+[00:33:16] sujet simplement de d'échange, c'est un
+[00:33:17] sujet de levier, c'est où est-ce que tu
+[00:33:18] t'arrêtes en disant bon ben toi tu as ce
+[00:33:20] que j'ai pas, moi j'ai ce que tu as pas.
+[00:33:21] On est en bonne entente. Et donc et donc
+[00:33:24] ouais, on a en tout cas là aujourd'hui
+[00:33:26] on a des gens euh il y a deux boîtes qui
+[00:33:28] me viennent à l'esprit, il y en a pas il
+[00:33:29] y a pas qu'eux mais en tout cas sur le
+[00:33:31] sur le sujet de l'IA, c'est clairement
+[00:33:33] euh Visora, SiPearl. Ce sont des boîtes
+[00:33:35] qu'on appelle fabless.
+[00:33:37] Euh Visora qui fait un accélérateur IA
+[00:33:40] SiPearl qui fait carrément un CPU.
+[00:33:42] Euh alors après du coup c'est un CPU
+[00:33:44] ARM. Est-ce que on dit que l'IP ARM ARM
+[00:33:47] c'est euh euh UK. Pour ceux qui savent
+[00:33:49] pas, c'est euh en Angleterre, Cambridge.
+[00:33:51] Euh est-ce que voilà, on considère que
+[00:33:54] c'est ? Oui mais en même temps, c'est
+[00:33:56] fabriqué par TSMC à Taiwan alors. Donc
+[00:33:58] c'est toujours le débat le débat infini.
+[00:34:00] Moi mon point de vue, c'est eh tant
+[00:34:01] mieux, ça marche. C'est fait. Les deux
+[00:34:04] en plus sont tape out. Donc euh on parle
+[00:34:06] quand même de
+[00:34:07] de sujets quand même très chouettes. Euh
+[00:34:09] pour revenir un petit peu euh
+[00:34:11] euh sur ce que dit Steve, euh moi je je
+[00:34:14] fais un peu un peu différent, je pense
+[00:34:15] que ce qui va arriver, c'est pas 2026.
+[00:34:17] C'est pas sur les 12 prochains mois
+[00:34:18] parce que là sur les 12 prochains mois,
+[00:34:20] ça va être la galère parce que euh déjà
+[00:34:22] Nvidia a décidé de a a du mal à sortir
+[00:34:25] pas mal de cartes donc euh leur leur
+[00:34:26] sortie est beaucoup moins élevée que
+[00:34:28] celle que qui qui devaient faire.
+[00:34:31] Résultat, ils ont annoncé qu'ils
+[00:34:32] allaient euh livrer 30 % ou 40 % de
+[00:34:35] moins de GPU euh grand public. Ouais.
+[00:34:38] Grand public.
+[00:34:39] Ouais. Mais donc ça veut quand même dire
+[00:34:40] que Et vous tout réservez au data center
+[00:34:42] quoi, c'est ça. C'est ça. Ouais mais
+[00:34:43] attention. Il y a quand même Nvidia
+[00:34:45] s'est pris une tôle, ils se sont pris
+[00:34:46] une tôle avec Blackwell.
+[00:34:47] Faut pas oublier que malgré sous les
+[00:34:49] trucs, c'est la tôle de Blackwell qui
+[00:34:52] qui revient les hanter quoi.
+[00:34:53] Ouais mais qui qui est complètement
+[00:34:54] self-inflicted parce que
+[00:34:56] ils ont ils ont décidé de passer enfin
+[00:34:58] en tout cas Jensen a décidé qu'ils
+[00:35:00] allaient faire une génération tous les
+[00:35:01] ans alors qu'ils mettaient grosso modo 2
+[00:35:03] ans et demi à 3 ans avant. Évidemment,
+[00:35:05] c'était pas réaliste. Euh les Blackwell,
+[00:35:07] les B200, c'est GB200, c'est une cata
+[00:35:09] euh et ils ont mis quasiment 1 an à
+[00:35:11] corriger pour avoir les B300, les GB300.
+[00:35:13] Euh mais ce que je veux dire, c'est que
+[00:35:15] donc Nvidia dit euh donc les chips
+[00:35:17] coûtent toujours très chers, leur yield
+[00:35:19] est pas très bon donc ça met plus de
+[00:35:20] temps à sortir. Ils ont décidé grosso
+[00:35:22] modo d'arrêter un petit peu enfin en
+[00:35:23] tout cas de ralentir sur la partie grand
+[00:35:25] public donc pas pour les gens qui
+[00:35:26] achètent des ordinateurs euh c'est
+[00:35:28] embêtant. Euh
+[00:35:30] il y a euh le prix de la RAM donc qui
+[00:35:32] est en train de faire un x 4 x 5 x 10
+[00:35:35] euh avec quand même euh Hynix euh de
+[00:35:38] l'écoréen.
+[00:35:40] Euh SK Hynix hein qui était euh qui a
+[00:35:42] décidé de ne plus faire de grand public.
+[00:35:43] Non, c'est Micron. Micron pardon, tu as
+[00:35:45] raison. Euh donc en fait, il t'en reste
+[00:35:47] il te reste trois fabricants de RAM euh
+[00:35:50] mon mondiaux, il y en avait quatre,
+[00:35:52] maintenant il y en a un qui est parti et
+[00:35:53] qui te dit ben en fait Il y a plus de
+[00:35:55] GPU grand public, il y a plus de RAM
+[00:35:56] grand public, les prix explosent.
+[00:35:57] Les SSD SSD attends et attends, tu
+[00:35:59] achetais Crucial, tu sais tu achetais
+[00:36:00] des trucs Crucial. Euh mais c'est du
+[00:36:01] Micron. Tu achètes plus Crucial. Enfin
+[00:36:03] en tout cas, c'est c'est fini donc tu as
+[00:36:04] plus de SSD, tu as plus de RAM, donc ton
+[00:36:06] prix commence à augmenter euh très
+[00:36:08] fortement donc tes contraintes en fait
+[00:36:09] euh financières vont arriver euh très
+[00:36:11] fortement. La Chine est en est sur son
+[00:36:14] énorme plan euh pour faire eux-mêmes
+[00:36:16] leur chip euh Day One, ils ont dit
+[00:36:18] qu'ils avaient un concurrent de ASML euh
+[00:36:21] qui était prêt, en tout cas c'est ce
+[00:36:22] qu'ils disent. Mais pour moi tout ça va
+[00:36:23] converger. C'est l'année 2026 va être
+[00:36:26] difficile hardware. Euh et ça va
+[00:36:28] effectivement, on aura les Visora, on
+[00:36:29] aura les SiPearl, on aura les Chinois
+[00:36:31] mais c'est plutôt pour un peu plus loin
+[00:36:33] parce qu'on a mis un peu trop de temps.
+[00:36:34] Donc le prix du hardware pour moi va
+[00:36:36] augmenter fortement cette année et ça va
+[00:36:38] impacter tout le monde. Mais il y avait
+[00:36:39] un papier qui est sorti qui disait que
+[00:36:40] alors soit les prix vont vraiment
+[00:36:42] augmenter, soit on aura des téléphones,
+[00:36:44] on aura des devices qui auront moins de
+[00:36:45] mémoire que l'année d'avant parce que et
+[00:36:47] c'est pas et c'est pas disponible pour
+[00:36:48] le pour le consommateur
+[00:36:49] des ? Tu as acheté ta 1080 ? La 1080 Ti
+[00:36:53] qui est quand même la meilleure carte
+[00:36:54] ever elle a maintenant 10 ans.
+[00:36:56] Elle avait déjà 8 et 16 Go de RAM.
+[00:36:58] Aujourd'hui, tu achètes des des C'est 24
+[00:37:00] et 32 ouais. Même pas. Une 4090 4070, la
+[00:37:04] plupart des gens, ils sont encore à 16.
+[00:37:06] Donc tu as tu as une vraiment déjà une
+[00:37:07] limitation et là elle va être encore
+[00:37:09] plus forte.
+[00:37:09] Je viens de regarder le nombre de mémo
+[00:37:11] la la taille de la mémoire sur les
+[00:37:12] téléphones. Euh les iPhones derniers,
+[00:37:14] c'est 6 Go depuis des années et des
+[00:37:16] années.
+[00:37:17] Euh alors après je parle des iPhones
+[00:37:19] parce que les Android, c'est un peu
+[00:37:20] différent. Mais euh mais en tout cas
+[00:37:22] oui, à un moment donné, on atteint un
+[00:37:24] plateau de d'usage
+[00:37:27] et euh et c'est good enough. Par contre,
+[00:37:29] ce qui est intéressant comme tu je pense
+[00:37:30] comme comme tu comme tu le prédis, c'est
+[00:37:31] que
+[00:37:32] ben en fait, on s'est habitué à un
+[00:37:34] certain certaines choses.
+[00:37:36] Il va y avoir une correction. Alors nous
+[00:37:37] en tant qu'ingénieurs, on est content
+[00:37:39] parce que ça va faire ça va remettre un
+[00:37:41] peu le focus sur le
+[00:37:43] sur l'optimisation, sur l'efficience.
+[00:37:44] Moins d'électrons, plus de zic quoi.
+[00:37:46] Voilà, ouais. Non parce qu'il y avait un
+[00:37:47] dicton Il le dit bien quand même, c'est
+[00:37:49] fort. Non parce qu'il y a un dicton il y
+[00:37:50] a un dicton qui dit que euh plus il y a
+[00:37:52] plus le hardware est puissant, plus le
+[00:37:55] logiciel est lent, c'est-à-dire on on
+[00:37:56] arrête de faire les efforts. Et ça me
+[00:37:58] fait penser un peu à tout le
+[00:37:59] développement sur console. Quand le
+[00:38:00] hardware était contraint, il y avait
+[00:38:02] énormément d'optimisation software qu'on
+[00:38:04] faisait qu'on fait plus quand le
+[00:38:05] hardware évolue quoi.
+[00:38:06] tout le temps que alors c'est grand très
+[00:38:09] grandement porté par l'IA parce que l'IA
+[00:38:10] remet ces ces contraintes dites compute
+[00:38:13] de calcul au centre de la conversation.
+[00:38:16] Euh mais il y a des énormes parallèles
+[00:38:18] avec l'informatique des on va dire fin
+[00:38:20] 80, début 90 où chaque année,
+[00:38:23] l'innovation, c'est le truc qui
+[00:38:25] aujourd'hui nous paraît débile mais
+[00:38:26] parce que voilà, on est contraint. Et
+[00:38:27] puis surtout quand tu regardes de c'est
+[00:38:29] très intéressant les les les consoles
+[00:38:31] euh de l'époque, les jeux au début du
+[00:38:33] cycle et en fin de cycle ça a rien à
+[00:38:35] voir, rien à voir. Le le plus
+[00:38:37] incroyable, c'était la PS3 euh qui était
+[00:38:39] donc avec ce processeur euh Cell là qui
+[00:38:42] avait un qui était un corps processeur
+[00:38:44] avec 8 microprocesseurs.
+[00:38:46] ouais. Alors tu en avais six qui étaient
+[00:38:47] activés pour une question de de
+[00:38:49] fabrication euh mais surtout tu
+[00:38:51] commençais et en fait le le CPU le le
+[00:38:53] vrai CPU au centre, il était assez assez
+[00:38:55] pourri même au moment où c'est sorti
+[00:38:57] quoi. Euh et le résultat, c'est qu'en
+[00:38:59] fait, ils ont appris à programmer et à
+[00:39:00] la fin à la fin du cycle de la PS3, les
+[00:39:03] jeux, ils avaient rien à voir avec le
+[00:39:05] début du cycle.
+[00:39:05] Qui étaient d'ailleurs enfin pour pas
+[00:39:07] mal de jeux, c'est même aujourd'hui
+[00:39:08] encore visuellement très très
+[00:39:09] impressionnant. Euh et et ça c'est ça
+[00:39:11] c'est ça c'est assez rigolo, c'est que
+[00:39:13] quand tu es contraint, tu vas dans ta
+[00:39:15] contrainte.
+[00:39:16] Tu réfléchis quoi.
+[00:39:17] Ben en fait oui mais ça veut dire que
+[00:39:18] c'est plus lent et donc comme on est
+[00:39:20] dans une une société où maintenant tu es
+[00:39:22] habitué à avoir des innovations très
+[00:39:23] très très très vite, en fait ben le la
+[00:39:25] difficulté, c'est que ben tu peux pas
+[00:39:26] toujours le faire. Euh mais je sais pas
+[00:39:28] si tu as vu, il y a il y a pas
+[00:39:29] longtemps, il y a un jeu vidéo qui est
+[00:39:30] qui a fait une réduction de 81 % de ses
+[00:39:34] assets qui faisaient 169 Go et puis ben
+[00:39:36] ils ont fait une release une et ils sont
+[00:39:38] passés à 21 Go.
+[00:39:40] Et en fait, ça montre ça, c'est que
+[00:39:43] quand tu t'en quand tu en as rien à
+[00:39:45] faire, tu en as rien à faire et tu tu tu
+[00:39:47] tu t'y vas quoi. Mais 80 % non mais tu
+[00:39:49] vois, c'est c'est c'est c'est énorme.
+[00:39:51] Non, parce que si tu tu tu t'en fous, tu
+[00:39:53] t'en fous.
+[00:39:53] c'est ce que je c'est ce que je dis.
+[00:39:54] C'est ce que je dis. Pourquoi pas enfin
+[00:39:56] tu vois, ils sont passés de 160 Go à 20,
+[00:39:57] pourquoi pas ? Ouais mais ils avaient
+[00:39:58] plein de textures, ils ont pas regardé
+[00:40:00] et puis en fait les trucs étaient
+[00:40:01] copiés. Mais oui mais ça leur permettait
+[00:40:02] de sortir leur jeu plus vite. Or, c'est
+[00:40:04] une question en fait de capitalistique,
+[00:40:06] c'est-à-dire qu'en fait ton but là
+[00:40:07] c'était de de de ouais ça passe.
+[00:40:10] Donc tant que ça passe, je le sors. Euh
+[00:40:12] euh mon LLM, je l'entraîne tant que j'ai
+[00:40:13] des me On verra si on est pas morts
+[00:40:15] ouais. Voilà, je je l'entraîne au
+[00:40:16] maximum. Dès que j'ai dépassé les
+[00:40:17] benchmarks, hop je le sors tu vois. Et
+[00:40:18] donc là on a une contrainte importante
+[00:40:21] euh on on l'a vu déjà avec la la Chine
+[00:40:23] qui a commencé à euh avec tout ce qui
+[00:40:24] était Deep Seek de faire des modèles
+[00:40:26] plus contraints euh qui qui euh euh
+[00:40:30] Gemma, Delsa et tout ça enfin plein de
+[00:40:32] technos dans le modèle pour consommer
+[00:40:34] moins de RAM euh et être plus efficace
+[00:40:36] en inférence. Euh on va le voir partout
+[00:40:39] et ça c'est plutôt cool.
+[00:40:40] Ouais en effet. Et ben écoute donc en
+[00:40:41] gros, contrainte sur le hardware. Moi
+[00:40:42] j'ai j'ai un j'ai un petit euh dicton
+[00:40:44] que je dis tout le temps, c'est euh bah
+[00:40:46] déjà euh comme on disait, la contrainte
+[00:40:47] c'est plus facile que euh que la
+[00:40:49] discipline mais surtout il y a un petit
+[00:40:50] truc que j'aime bien voilà pour pour euh
+[00:40:52] pour piquer, c'est de dire que voilà les
+[00:40:55] Américains pour eux la contrainte ça
+[00:40:56] existe pas.
+[00:40:57] Euh
+[00:40:59] en tout cas l'efficience c'est pas un
+[00:41:01] sujet vraiment hyper central. Euh les
+[00:41:04] Chinois le font par contrainte.
+[00:41:06] Nous on le fait par goût.
+[00:41:08] C'est c'est classe ça. Voilà. C'est
+[00:41:10] classe. Euh non mais justement tu
+[00:41:11] parlais de des États-Unis, c'est une
+[00:41:13] phrase de Jean-Marc Jancovici qui dit
+[00:41:14] que les États-Unis ils ont une culture
+[00:41:15] de leur géographie, c'est-à-dire qu'ils
+[00:41:17] ont pas eu de limite et donc ils ont une
+[00:41:18] culture de l'abondance depuis le début.
+[00:41:20] Et justement on en arrive à notre 6e
+[00:41:22] prédiction, euh bah c'est sur l'aspect
+[00:41:24] contrainte énergétique euh parce que
+[00:41:27] tout ça tout ça, le hardware, le
+[00:41:29] compute, euh l'IA, les les 800 millions
+[00:41:31] d'utilisateurs de Open AI, les 600
+[00:41:33] millions de Gemini, et ben ça a des
+[00:41:35] grosses contraintes énergétiques et
+[00:41:36] aujourd'hui l'énergie devient une des
+[00:41:37] contraintes fortes du système parce que
+[00:41:39] là on parle de data center de 1 Go,
+[00:41:41] 2 Go
+[00:41:43] euh mais on on a pas on a pas le réseau
+[00:41:44] pour ça. Il y en a il y a il y a un un
+[00:41:47] rapport qui est sorti justement qui
+[00:41:48] montre que il faut 5 à 7 ans pour faire
+[00:41:50] des lignes de tension pour supporter
+[00:41:52] tout ça. Bah on les a pas, aux
+[00:41:53] États-Unis ils les ont pas. Euh ils
+[00:41:54] étaient encore le mois dernier en en
+[00:41:56] panne de courant à San Francisco hein
+[00:41:58] donc euh donc donc ils les ont pas. Même
+[00:42:00] en Europe on les on on on a un système
+[00:42:02] nucléaire, on a on a on a un
+[00:42:04] une infrastructure mais on n'est pas
+[00:42:06] prêts à ça. Et je crois que même à un
+[00:42:08] moment tu me disais tu nous disais la
+[00:42:09] dernière fois que même en terme de
+[00:42:11] backup, on on est même pas prêts euh Ah
+[00:42:13] bah c'est sûr euh mais euh ce qui est
+[00:42:15] assez intéressant c'est que
+[00:42:17] il y a quand même un un shift vers le
+[00:42:19] nucléaire. Il y a un renouveau du
+[00:42:20] nucléaire qui est assez qui est qui est
+[00:42:22] assez rigolo euh après euh des années de
+[00:42:25] désamour euh même en même en France qui
+[00:42:28] alors qu'on est plutôt pro pro nucléaire
+[00:42:29] globalement par rapport à aux autres
+[00:42:31] nations, mais on a quand même par
+[00:42:32] exemple la Microsoft qui a quand même
+[00:42:33] racheté une partie ou de de de Three
+[00:42:35] Mile Island. Euh on a quand même euh des
+[00:42:38] débats où on se dit on va peut-être
+[00:42:40] construire des data centers à côté euh
+[00:42:42] des euh euh des centrales nucléaires ou
+[00:42:45] euh de dire euh est-ce qu'on ce qu'on
+[00:42:47] voit en en France c'est euh reprendre
+[00:42:49] des anciens sites industriels qui sont
+[00:42:50] déjà sur des lignes à haute tension euh
+[00:42:52] et parce que ben c'est plus simple de
+[00:42:54] construire un data center euh là où il y
+[00:42:56] a déjà une ligne qui ramène 100 Go que
+[00:42:58] de dire ah bah non moi je me mets là
+[00:42:59] parce que ça m'arrange pour le réseau
+[00:43:01] euh informatique puisque à l'origine les
+[00:43:03] DC les data centers on les plaçait dans
+[00:43:05] les nœuds de réseau et là tu vas dire
+[00:43:06] bah non. En fait euh ma contrainte c'est
+[00:43:08] ramener euh mon c'est de réutiliser euh
+[00:43:11] 100 Go et ce qu'on ce qu'on voit en tout
+[00:43:13] cas, il y a eu des rapports de RTE il y
+[00:43:15] a pas très longtemps
+[00:43:17] euh mi-décembre si je me souviens bien
+[00:43:19] euh qui disait que euh on avait la
+[00:43:22] consommation en France d'énergie était
+[00:43:23] en train de descendre et on était
+[00:43:25] capable de produire beaucoup plus. On a
+[00:43:27] fait beaucoup de travaux sur les
+[00:43:27] centrales nucléaires. Euh donc il y a il
+[00:43:30] reste de la capacité en tout cas en en
+[00:43:31] en Europe, en tout cas en France, euh
+[00:43:33] qui a pas trop autre autre part. Donc
+[00:43:35] normalement il y a un il y a une carte à
+[00:43:36] jouer euh pour euh pour la France. C'est
+[00:43:38] c'est Patrick Pouyanné qui disait euh
+[00:43:40] que le on est on est très focus sur les
+[00:43:42] moyens de production.
+[00:43:44] Euh c'est normal parce qu'on est le
+[00:43:45] vieux continent.
+[00:43:46] Mais le la contrainte de de de
+[00:43:49] déploiement d'une manière générale à
+[00:43:51] l'échelle mondiale, c'est pas la
+[00:43:52] production, c'est les réseaux.
+[00:43:54] Et nous on est habitué parce que ça
+[00:43:55] s'est fait sur des centaines d'années
+[00:43:57] mais il il disait quand vous il y a
+[00:43:59] quand il y a rien, c'est pas faire la
+[00:44:00] centrale qui me prend du temps, c'est de
+[00:44:01] faire les dizaines de milliers puisque à
+[00:44:04] un moment donné bah il y a bien une
+[00:44:05] tranchée qui est creusée, il y a bien un
+[00:44:06] câble qui passe dedans.
+[00:44:07] Et euh je je trouve ça fascinant parce
+[00:44:09] que là on en est clairement à dire bah
+[00:44:10] bah voilà le truc qui passe là, on se
+[00:44:12] met là quoi. Ça va plus vite d'amener
+[00:44:13] une fibre euh ou
+[00:44:15] euh que que que que d'amener 100 Go.
+[00:44:17] Euh bon après on est quand même enfin en
+[00:44:19] terme de de de capa stricto sensu de
+[00:44:21] production
+[00:44:23] à un moment donné tu regardes quand même
+[00:44:24] tu fais la règle de trois tu vois quand
+[00:44:26] même que le nucléaire c'est quand même
+[00:44:27] euh sacrément puissant quoi.
+[00:44:29] quand même hein, Flamanville a dépassé
+[00:44:31] les 1600
+[00:44:33] Go.
+[00:44:34] Et alors c'est intéressant parce qu'il y
+[00:44:35] avait cette discussion C'est c'est c'est
+[00:44:38] c'est c'est probablement la la la
+[00:44:39] centrale qui produit le plus au monde
+[00:44:42] sur sur sur un seul un seul lieu. Mais
+[00:44:44] c'est intéressant parce qu'il y avait
+[00:44:45] cette cette conversation euh tu tu as tu
+[00:44:47] as tu as connu euh de de dire est-ce que
+[00:44:49] vraiment les les les réacteurs voilà
+[00:44:52] EPR2, c'est-à-dire donc des gros
+[00:44:54] réacteurs 1600 euh euh Go,
+[00:44:57] c'est quelque chose qui est pas un peu
+[00:44:58] anachronique par opposition
+[00:45:00] historiquement c'était les 900 Go puis
+[00:45:02] 1000 Go. Euh euh est-ce que c'est pas un
+[00:45:04] peu ? Est-ce qu'on devrait pas un petit
+[00:45:06] peu plus ? Euh voilà. Là clairement avec
+[00:45:10] l'IA au contraire on commence à se
+[00:45:11] demander si c'est si on ferait pas même
+[00:45:13] des 3 des des des
+[00:45:15] des 3 Go.
+[00:45:16] Euh il y a énormément plus de leçons qui
+[00:45:18] ont été apprises hein donc c'est euh
+[00:45:20] c'est c'est incroyable mais là on parle
+[00:45:21] quand même des enfin 1600 Go c'est
+[00:45:23] monstrueux quoi, c'est Mais moi j'avais
+[00:45:25] essayé de faire le calcul sur un data
+[00:45:26] center d'1 Go
+[00:45:27] euh donc ils disaient en moyenne c'est 2
+[00:45:29] ans pour le ça remettrait 2 ans pour le
+[00:45:31] construire, ça serait genre 15 à 30
+[00:45:33] milliards d'euros d'investissement euh 5
+[00:45:36] à 7 ans pour faire les réseaux comme tu
+[00:45:37] disais, les infrastructures haute
+[00:45:38] tension euh mais euh et la facture
+[00:45:41] énergétique c'était genre 800 millions
+[00:45:43] d'euros par an. Euh hum donc c'est pas
+[00:45:46] tant que ça finalement on
+[00:45:47] Bah ça fait ça ça fait 7 milliards sur
+[00:45:50] sur sur 8 ans quoi la la la durée de
+[00:45:52] vie. Mais ça pose des vrais enjeux
+[00:45:54] énergétiques même de de capacité parce
+[00:45:55] qu'après il y a tout le délestage
+[00:45:57] numérique, c'est-à-dire qu'on va on va
+[00:45:58] faire en sorte que euh de prioriser des
+[00:46:00] services par rapport à d'autres sur des
+[00:46:01] quantités aussi grosses quoi. Après
+[00:46:02] quand tu regardes tu vois même si tu
+[00:46:04] prends l'échelle du réseau français
+[00:46:06] euh les ordres de grandeur alors je veux
+[00:46:07] pas me faire vilipender dans les
+[00:46:08] commentaires mais les ordres de grandeur
+[00:46:10] à peu près c'est entre 50 et 60 Go
+[00:46:13] de consommation euh l'été
+[00:46:15] euh entre 110 et 120 Go
+[00:46:17] de consommation l'hiver.
+[00:46:19] On parle quand même de deltas qui sont
+[00:46:21] de 50 Go,
+[00:46:22] c'est quand même colossal, c'est
+[00:46:24] monstrueux et ça c'est là.
+[00:46:26] C'est pas plus tard machin machin, c'est
+[00:46:28] là. Donc euh est-ce que par exemple il y
+[00:46:30] a un truc qu'on dit tiens bah l'été en
+[00:46:32] fait euh la centrale qui peut-être ne
+[00:46:34] valorise pas son courant aussi bien, bah
+[00:46:37] il y a peut-être des clients maintenant
+[00:46:38] qui sont là et que eux peuvent se faire
+[00:46:40] délester l'hiver, ils s'en foutent. Euh
+[00:46:42] il y a des quand même des En tout cas il
+[00:46:43] y a des questions qui sont moi je trouve
+[00:46:45] absolument hyper intéressantes et qui me
+[00:46:46] passionnent.
+[00:46:47] Et pour finir sur le sujet, il y a
+[00:46:48] vraiment deux rapports qui qui sont
+[00:46:49] intéressants, il y en a un qui montrait
+[00:46:50] qu'avec tout l'investissement fait par
+[00:46:52] les promis par les USA, euh il y a pas
+[00:46:55] euh on a on aura pas les data centers
+[00:46:56] avant 5 ou 6 ans même si on mettait
+[00:46:58] toute la construction, toute la supply
+[00:46:59] chain dédiée à la construction des data
+[00:47:01] centers. Annonçons autant. Je veux dire
+[00:47:03] après tout puisque ça on s'en fout voilà
+[00:47:05] exactement. Bah oui. Ouais mais sauf
+[00:47:06] qu'on est quand même C'est parce qu'on a
+[00:47:07] fait au sommet de l'IA, on a dit qu'on
+[00:47:09] allait
+[00:47:09] [rires]
+[00:47:10] Mais moi je suis très content parce que
+[00:47:11] on est quand même euh on on on est quand
+[00:47:13] même perméable à ça.
+[00:47:15] Et donc à un moment donné, il faut quand
+[00:47:17] même qu'on ait euh aussi cette comme tu
+[00:47:19] disais la dernière fois, la culture elle
+[00:47:21] elle elle elle arrive par la tête.
+[00:47:23] Et donc si on a ce côté hyper bullish,
+[00:47:25] pas forcément IA au sens large, mais ce
+[00:47:28] côté un peu hyper bullish de dire eh oh
+[00:47:29] à un moment donné on fait les chiffres
+[00:47:30] et les chiffres ils sont plutôt dans
+[00:47:31] notre faveur et ben on le dit et puis
+[00:47:34] voilà. Et et le le dernier rapport dont
+[00:47:36] je voulais parler c'est le rapport
+[00:47:37] Thalès euh le rapport Assen sur l'idée
+[00:47:40] des data centers dans l'espace alors on
+[00:47:41] fera je pense une émission dédiée parce
+[00:47:43] qu'il y a plein de sujets techniques
+[00:47:44] Ah yeah ouais alors là on rigole bien
+[00:47:45] avec ça. Mais pour faire un data center
+[00:47:47] d'1 Go euh en gros euh si je crois que
+[00:47:49] le calcul c'était 1500, faudrait 1500
+[00:47:52] euh envois de fusée euh construire Toi
+[00:47:54] qui a fait de la physique des matériaux
+[00:47:55] parce que moi il y a une question que je
+[00:47:56] me j'ai alors je j'admets, j'ai pas fait
+[00:47:58] mon entier, j'ai pas regardé.
+[00:47:59] Comment tu dissipes la chaleur dans ?
+[00:48:01] Parce que moi c'est quand même le truc
+[00:48:02] où je me dis il y a pas d'air, il y a
+[00:48:03] pas de
+[00:48:04] d'air donc c'est vraiment que la
+[00:48:05] radiation. Le vide c'est un isolant.
+[00:48:06] Mais justement c'est via de la radiation
+[00:48:08] infrarouge. En gros c'est l'idée alors
+[00:48:09] il y a tout un enjeu dans le rapport et
+[00:48:11] mais franchement je pense qu'il faut
+[00:48:12] qu'on le détaille, qu'on fasse un
+[00:48:13] épisode dédié parce que c'est hyper
+[00:48:14] intéressant. On fera ça mais c'est
+[00:48:16] principalement de la radiation
+[00:48:17] infrarouge pour essayer de d'évacuer
+[00:48:19] cette chaleur parce que certes tu as un
+[00:48:21] coup d'électricité à zéro
+[00:48:22] potentiellement avec les panneaux
+[00:48:23] solaires qui sont sur place et par
+[00:48:25] contre il va falloir évacuer cette
+[00:48:26] chaleur, il va falloir l'évacuer en très
+[00:48:27] grande quantité et aujourd'hui on a pas
+[00:48:28] les solutions techniques Mais parce que
+[00:48:30] le vide, l'espace c'est froid donc
+[00:48:32] pourquoi ça marche ?
+[00:48:33] Ouais c'est froid mais c'est un isolant
+[00:48:34] euh il faut il faut que ça conduise les
+[00:48:36] chaleurs à bonne vitesse. Les gens ne
+[00:48:37] savent pas ce que c'est la chaleur.
+[00:48:39] C'est la chaleur Chaleur c'est
+[00:48:40] l'excitation de particules. Si tu as pas
+[00:48:41] de particules, tu as un problème. Donc
+[00:48:43] en fait les
+[00:48:44] en fait c'est c'est juste que Une
+[00:48:46] transmission d'énergie. En fait ouais,
+[00:48:48] c'est-à-dire que bizarrement la chaleur
+[00:48:49] c'est un concept qu'on comprend très
+[00:48:51] bien en tant que humain parce qu'on le
+[00:48:53] ressent, mais c'est un concept qui est
+[00:48:54] relativement compliqué. C'est-à-dire
+[00:48:56] comprendre ce que c'est que la la la par
+[00:48:58] exemple le zéro absolu, le zéro Kelvin,
+[00:49:00] comprendre en fait ce que c'est la
+[00:49:02] chaleur et et la chaleur dans l'univers,
+[00:49:04] c'est quelque chose qui est compliqué
+[00:49:05] parce que ça va un peu à à l'inverse de
+[00:49:07] de de de ce à quoi tu t'attends puisque
+[00:49:09] ce que tu ce que tu t'attends c'est un
+[00:49:10] truc qui ressemble à un liquide. Euh la
+[00:49:12] chaleur c'est une sorte de liquide qui
+[00:49:13] se qui se déplace. Or ça n'est pas du
+[00:49:15] tout ça. Et donc c'est c'est c'est pour
+[00:49:17] ça qu'on a tous du mal. Mais ça c'est
+[00:49:18] hyper important juste parce que euh
+[00:49:20] pardon Mehdi, excuse-moi mais c'est
+[00:49:21] hyper important parce que dans les dans
+[00:49:22] les narratifs data center in space
+[00:49:26] ce point-là est quand même un point qui
+[00:49:27] est quand même pas voilà anodin,
+[00:49:30] complètement mis de côté et on est hyper
+[00:49:32] hypé parce qu'on se dit le le le vide
+[00:49:33] c'est froid alors bon bah c'est bon. Sur
+[00:49:35] la dernière prédiction, bah l'idée c'est
+[00:49:36] vraiment de parler de bah de
+[00:49:38] géopolitique, aller aux quelques petites
+[00:49:41] prédictions qu'on peut avoir. Mais c'est
+[00:49:42] ? On va ? Sur un monde ? Sur
+[00:49:44] sûr qu'on va un monde multipolaire, mais
+[00:49:46] moi je pense que 2026 il y a un gros
+[00:49:48] clash.
+[00:49:51] Je vote quand même j'en ai marre du
+[00:49:53] narratif. Euh en tout cas euh il va euh
+[00:49:57] il va avoir un un un vrai clash avec les
+[00:50:00] midterms qui arrivent aux États-Unis qui
+[00:50:02] sont quand même novembre 2026. Euh je je
+[00:50:05] je sens bien soit euh le le data privacy
+[00:50:08] framework qui part qui part en vrille ou
+[00:50:10] ou Trump euh et et et et sa clique qui
+[00:50:13] commence à euh à vraiment arriver plus à
+[00:50:16] à à gérer leur euh leurs incohérences
+[00:50:20] parce qu'ils ont quand même pas mal
+[00:50:20] d'incohérences et la réponse c'est euh
+[00:50:23] ça peut être géré euh sur la
+[00:50:24] géopolitique externe. Donc je m'attends
+[00:50:26] quand même à un petit un un clash pas
+[00:50:28] forcément guerre mais en tout cas Après
+[00:50:30] moi je suis je trouve enfin je le prends
+[00:50:33] ça fait chier, mais je le prends quand
+[00:50:34] même comme un plutôt un bon signe parce
+[00:50:35] que il y a 10 ans, 15 ans, on avait rien
+[00:50:38] à de nous
+[00:50:40] euh et maintenant ils nous trollent.
+[00:50:42] Donc je pense qu'on bosse pas trop mal,
+[00:50:44] on va plutôt dans le bon sens puisque
+[00:50:46] maintenant déjà on est sur le radar.
+[00:50:48] Non seulement on est sur le radar, mais
+[00:50:48] en plus on se fait troller. Donc voilà,
+[00:50:51] troll en retour mes amis.
+[00:50:52] Mais il y avait un chiffre, c'est les
+[00:50:53] États-Unis à la sortie de la Seconde
+[00:50:54] Guerre mondiale, c'est 45 % du PIB
+[00:50:56] mondial. Hmm. Euh là on est à 15, on est
+[00:50:59] à on est à peu près à 15 et ça va
+[00:51:00] descendre à 10 d'ici 2030. Euh donc si
+[00:51:03] tu veux c'est vraiment une une puissance
+[00:51:05] pas en déclin parce qu'elle est quand
+[00:51:06] même en en puissance, mais ce que je
+[00:51:07] veux dire en rapport de force c'est la
+[00:51:09] c'est c'est surtout une question enfin
+[00:51:10] c'est principalement une question de de
+[00:51:12] démographie en fait et ça c'est et ça je
+[00:51:13] pense que les gens oublient c'est que le
+[00:51:15] facteur numéro 1 c'est la démographie
+[00:51:17] euh et c'est que quand tu as des
+[00:51:18] démographies européennes euh ou
+[00:51:21] américaines et qui qui se réduisent par
+[00:51:24] rapport euh à d'autres pays, par rapport
+[00:51:26] à l'Amérique du Sud, par rapport à toute
+[00:51:28] l'Afrique, par rapport à une partie de
+[00:51:29] l'Asie du Sud-Est et ben en fait c'est
+[00:51:31] important parce qu'en fait la richesse
+[00:51:32] elle se fait aussi au nombre de bras.
+[00:51:34] Donc tu tu regardes effectivement la
+[00:51:36] richesse par habitant elle augmente euh
+[00:51:38] mais c'est sûr que au global
+[00:51:39] culturellement il y a le l'impact moi je
+[00:51:42] suis un enfant des années 80 l'impact il
+[00:51:44] est il il est plus le même il suffit de
+[00:51:46] regarder aujourd'hui je crois et sous
+[00:51:49] sous couvert de fact-checking s'il vous
+[00:51:51] plaît que je crois que le le le style de
+[00:51:53] musique le plus populaire en France
+[00:51:55] c'est le rap français.
+[00:51:57] C'est même plus tu vois j'ai connu moi à
+[00:51:58] l'époque
+[00:52:00] Ouais enfin quand même tu vois la
+[00:52:01] culture tu vois même musicale ou ou
+[00:52:04] filmographique c'est enfin je veux dire
+[00:52:06] le plan Marshall le délire c'est de dire
+[00:52:08] vous mettez nous vous mettez nos films
+[00:52:09] chez vous hein. Et ça a marché tant
+[00:52:11] mieux et ça c'est très eurocentrique
+[00:52:13] mais quand tu vas notamment en en Inde
+[00:52:16] ou en
+[00:52:16] Chine en Inde et en en en Asie du
+[00:52:18] Sud-Est tu as une une désaméricanisation
+[00:52:22] je sais pas si c'est un mot mais en tout
+[00:52:22] cas je l'ai inventé euh mais euh qui
+[00:52:25] arrive et qui est assez fort tu as alors
+[00:52:28] pour plein de raisons hein qui sont
+[00:52:29] probablement des raisons politiques
+[00:52:30] intérieures mais en tout cas les
+[00:52:31] gouvernements chinois, les gouvernements
+[00:52:33] russes et et pas mal sont euh à se
+[00:52:35] recentrer euh sans être pro-américains.
+[00:52:38] Euh mais et ça il faut pas le négliger
+[00:52:41] hein. Mais ça je pense ça ça arrivait
+[00:52:43] même enfin c'était une une vague de fond
+[00:52:45] c'est pas du coup lié. Peut-être que
+[00:52:47] Trump est peut-être un accélérant ou
+[00:52:49] quelque chose comme ça ou un ou un
+[00:52:50] catalyseur. Mais moi mon mon gut feeling
+[00:52:53] c'est que ça fait longtemps que c'est
+[00:52:55] clairement la la trend elle est
+[00:52:56] que là tu te rends compte quand même que
+[00:52:58] la première fois où tu as un Trump tu te
+[00:53:00] dis ah bon c'est les Américains bon
+[00:53:02] c'est une c'est une bêtise tout le monde
+[00:53:03] a le droit de faire une bêtise. Là c'est
+[00:53:05] la deuxième fois ils y retournent ils en
+[00:53:08] veulent Mais ils veulent en vrai bah
+[00:53:09] tant mieux. Et et et ils sont en train
+[00:53:11] de s'auto-polariser quand même même en
+[00:53:14] interne enfin les les moi qui vais
+[00:53:15] souvent aux États-Unis c'est c'est c'est
+[00:53:17] très étonnant de voir ces deux pays en
+[00:53:20] interne qui commencent à se friter
+[00:53:22] sur beaucoup de sujets et surtout
+[00:53:24] surtout tout est devenu politique.
+[00:53:26] Tu achètes la voiture que tu achètes
+[00:53:27] c'est un un signe politique. Euh la
+[00:53:30] le le sport que tu regardes à la télé si
+[00:53:32] tu regardes plutôt du baseball ou du
+[00:53:33] football américain c'est devenu un un
+[00:53:34] acte politique. Je je m'attends à un
+[00:53:36] clash je peux pas dire quel type de
+[00:53:38] clash parce que je je
+[00:53:39] Et tu es prêt à remplir toutes tes
+[00:53:40] données de réseaux sociaux quand quand
+[00:53:42] tu vas passer dans ? Bah de toute façon
+[00:53:43] moi ça fait un bout de temps que je suis
+[00:53:44] pas plus trop sur les réseaux sociaux.
+[00:53:46] Justement c'est ça qui va être louche
+[00:53:47] ils vont te dire c'est bizarre vous avez
+[00:53:48] pas de compte sur les réseaux sociaux
+[00:53:49] monsieur ?
+[00:53:49] vois mon Facebook il est vide, j'ai plus
+[00:53:51] d'Insta, j'ai plus de TikTok j'ai plus
+[00:53:53] de X Ouais comme un comme un comme un
+[00:53:55] comme un comme un bon espion monsieur
+[00:53:57] C'est c'est c'est ce que dirait un mec
+[00:53:58] qui a des choses à se reprocher.
+[00:54:00] Euh moi malheureusement le seul endroit
+[00:54:01] où je poste c'est sur LinkedIn et
+[00:54:03] franchement LinkedIn pour moi c'est un
+[00:54:04] c'est un dump de tiens j'ai fait ça
+[00:54:06] Attends qu'il regarde tes hashtags toi
+[00:54:07] tu vas voir.
+[00:54:08] On va te trouver un truc. Tu sais ce que
+[00:54:10] disait ?
+[00:54:11] Ouais écrivez écrivez euh
+[00:54:13] D'une de l'homme le plus honnête je
+[00:54:14] trouverai de quoi le faire condamner. De
+[00:54:16] quoi le de quoi le faire ? Et ben je te
+[00:54:17] remercie. Le faire pendre merci. Et
+[00:54:18] c'est c'est ça et non dernier vraiment
+[00:54:20] tout dernier truc c'est sur la Chine la
+[00:54:22] Chine elle a ses géants elle a Baidu,
+[00:54:24] elle a Tencent, elle a elle a elle a ses
+[00:54:25] géants la Chine elle a elle a le nombre,
+[00:54:27] elle a l'économie Elle a les terres
+[00:54:29] rares. Elle a les terres rares en tout
+[00:54:30] cas elle a le raffinage des terres rares
+[00:54:31] 90 % du raffinage des terres rares c'est
+[00:54:33] la Chine et c'est la première fois que
+[00:54:34] la Chine vient de faire une une loi
+[00:54:35] extraterritoriale. Vous savez le seul
+[00:54:37] pays
+[00:54:38] le premier pays qui avait une loi
+[00:54:39] extraterritoriale c'était les États-Unis
+[00:54:40] avec le dollar ils disaient si vous
+[00:54:41] utilisez le dollar vous devez respecter
+[00:54:42] certaines règles et sinon on se
+[00:54:44] l'applique même en dehors de notre
+[00:54:45] territoire. L'Europe l'avait fait avec
+[00:54:47] le RGPD en disant euh si vous euh
+[00:54:50] vous devez appliquer nos règles
+[00:54:51] d'éthique
+[00:54:52] en dehors des du territoire européen euh
+[00:54:54] de suite et maintenant même la Chine sur
+[00:54:55] les terres rares elle a dit si vous
+[00:54:56] utilisez des terres rares chinoises en
+[00:54:57] dehors du territoire chinois vous devez
+[00:55:00] bah respecter un certain vous devez
+[00:55:01] déclarer ce que vous faites. Donc voilà
+[00:55:02] donc on voit vraiment ces trois pôles
+[00:55:04] qui essaient de d'avoir une une une un
+[00:55:07] impact en dehors de leurs propres
+[00:55:08] frontières et c'est ce que j'avais
+[00:55:10] essayé de baptiser une fois on est passé
+[00:55:11] du soft power voilà euh et donc du
+[00:55:14] software à la soft war quoi c'est un peu
+[00:55:16] la la guerre la guerre froide un peu
+[00:55:18] comme ça quoi.
+[00:55:22] [applaudissements]
+[00:55:23] Quand tu as pas l'habitude Ouais ça ça
+[00:55:25] choque la première fois.
+[00:55:26] Pourtant moi j'ai l'habitude et ça me
+[00:55:28] c'est c'est beau. Ouais mais j'ai j'ai
+[00:55:29] travaillé celui-là j'ai travaillé
+[00:55:30] celui-là. Bah voilà c'était sept
+[00:55:31] prédictions pour les 12 mois qui
+[00:55:32] viennent on va voir on se retrouve dans
+[00:55:34] un an pour voir si on avait raison ou
+[00:55:35] pas et puis en milieu d'année pour voir
+[00:55:37] si c'est en train de se confirmer. Euh
+[00:55:38] donc voilà c'était à la French allez et
+[00:55:41] puis en commentaire dites-nous si vous
+[00:55:42] êtes d'accord ou pas dites-nous si vous
+[00:55:43] avez d'autres prédictions qui qui sont
+[00:55:45] contraires aux nôtres n'hésitez pas à
+[00:55:46] commenter. Pareil vous n'hésitez pas à
+[00:55:48] vous inscrire à à mettre un pouce bleu
+[00:55:51] pour donner de la force aux vidéos et à
+[00:55:53] nourrir l'algorithme. C'était à la
+[00:55:55] French à la semaine prochaine. Vous avez
+[00:55:56] pris des bonnes résolutions pour ?
+[00:55:58] Euh bah de pas prendre de résolution euh
+[00:56:00] voilà ça
+[00:56:01] Tu as pas dit que tu arrêtais de fumer
+[00:56:03] arrêter le Coca ? Coca Zéro faut que
+[00:56:05] j'arrête. Ouais mais c'est peut-être une
+[00:56:07] pas mal. Moins de chocolat cette année.
+[00:56:08] Moi je vais pareil je prends des
+[00:56:10] résolutions quand même
+[00:56:11] un peu quand même radical. Moi j'ai
+[00:56:12] décidé de commencer la drogue. ? Moi
+[00:56:15] j'ai rien du tout je prends rien du tout
+[00:56:17] je bois de l'eau pétillante.
+[00:56:18] Non mais ça filme pas je vais te le dire
+[00:56:19] hein. Non mais c'est vrai. J'ai pas trop
+[00:56:21] pris de vacances
+[00:56:22] je sais
+[00:56:23] je sais pas quand je vais avoir des
+[00:56:24] vacances mais
+[00:56:25] euh là de toute façon je repars là aux
+[00:56:27] US
+[00:56:28] là donc
+[00:56:30] Je
+[00:56:31] je suis content j'ai enfin fini ma to-do
+[00:56:33] list euh parce que avec tout ce que j'ai
+[00:56:35] fait l'été dernier en fait j'étais trop
+[00:56:36] en retard donc je suis assez content.

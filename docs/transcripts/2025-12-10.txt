@@ -1,0 +1,1520 @@
+Pourquoi Google is so back? OpenAI en Code Rouge🚨?
+https://www.youtube.com/watch?v=IoWJFSSDrik
+
+[00:00:00] [musique]
+[00:00:08] [musique]
+[00:00:16] Bienvenue dans Ala French, le podcast
+[00:00:18] qui va parler de tech de classe mondiale
+[00:00:21] en français. On va parler d'IA, on va
+[00:00:23] parler de cybersécurité, d'open source,
+[00:00:24] d'infra, de design, d'éthique, de tout
+[00:00:27] ce qui concerne les sujets tech. Euh
+[00:00:28] l'idée c'est d'être exigeant mais
+[00:00:30] accessible et que vous écoutiez un peu
+[00:00:32] ce qui se passe dans les discussions.
+[00:00:33] Donc on va inviter euh tous les
+[00:00:35] experttech mondiaux qui sont
+[00:00:37] francophones et on va leur poser des
+[00:00:39] questions avec euh mes deux potes depuis
+[00:00:41] quoi 12 13 ans
+[00:00:42] ou là beaucoup plus.
+[00:00:43] Je compte plus parce que ça fait trop
+[00:00:45] mal. On compte plus quand on avait
+[00:00:46] encore quand on avait encore tous les
+[00:00:47] cheveux sur la tête.
+[00:00:48] Moi ça va.
+[00:00:49] Ouais j'avoue que j'avoue que j'avoue
+[00:00:50] que c'est pas mal. Jean-Baptiste, toi tu
+[00:00:52] es quoi ? Président de vidéo ?
+[00:00:53] Ouais principalement. C'est comme ça que
+[00:00:55] les gens me connaissent he. VLC Vidéolan
+[00:00:57] Project Leader VLC. Ouais, exactement.
+[00:00:58] Voilà. Euh, toi, tu as fondé quoi ? Une
+[00:01:00] dizaine de boîtes.
+[00:01:01] Ouais, j'ai créé pas mal de boîtes,
+[00:01:02] certaines que je pourrais appeler des
+[00:01:03] start-up et sinon pas mal de petites
+[00:01:04] boîtes, une dizaine.
+[00:01:05] Aujourd'hui, tu es CO de Kyber.
+[00:01:07] Ouais, ça c'est mon nouveau projet.
+[00:01:08] Projet qui fait
+[00:01:09] euh du contrôle de machine à distance,
+[00:01:11] de robot, de drone. On va en reparler.
+[00:01:13] En gros, tout ce qui est dès qu'il faut
+[00:01:14] streamer du de la vidéo,
+[00:01:15] en fait, c'est c'est plus utiliser le
+[00:01:17] streaming, c'est utiliser le streaming
+[00:01:18] de vidéo pour contrôler des machines.
+[00:01:19] Donc, ça veut dire que c'est pas du
+[00:01:21] temps, c'est pas de la base latence,
+[00:01:22] c'est vraiment du temps réel et c'est
+[00:01:23] pas juste de la vidéo, c'est de l'audio,
+[00:01:25] des capteurs et surtout le contrôle.
+[00:01:27] Donc pour que tu fasses du cloud gaming
+[00:01:29] ou du drone à distance. Et euh tu viens
+[00:01:30] d'être, je crois nommé à l'European Open
+[00:01:33] Source Academy. Academy.
+[00:01:34] Ouais, je suis membre la European Open
+[00:01:36] Source Academy parce que plein de sujets
+[00:01:37] de souveraineté avec euh plein de
+[00:01:39] changements géopolitiques, on va en
+[00:01:40] parler plein de fois et euh donc la
+[00:01:42] Commission européenne commence un peu à
+[00:01:43] se bouger et euh il voit bien que
+[00:01:45] l'angle open source, c'est un un angle
+[00:01:47] clé pour faire de la souveraineté ou de
+[00:01:48] l'autonomie numérique. Et donc, il y a
+[00:01:50] plusieurs choses et notamment un organe
+[00:01:52] qui s'appelle la European Open Source
+[00:01:53] Academy notamment qui est présenté
+[00:01:55] présidé par le mec de de Curl Daniel
+[00:01:57] Stenberg. Et donc je fais partie de de
+[00:01:59] cet organe.
+[00:01:59] Et tu es Father of Dragons, King of the
+[00:02:02] Seven Kingdoms, King of the North.
+[00:02:04] King of the North.
+[00:02:05] King of the Mem surtout. Ouais, il y a
+[00:02:06] un peu trop de mêm sur Redit mais
+[00:02:08] effectivement.
+[00:02:09] Et le deuxième qui va être avec nous,
+[00:02:10] c'est Steve Morin.
+[00:02:12] Bonsoir.
+[00:02:13] Et ben écoute Steve, on est chez toi là.
+[00:02:16] Ravi de Quelle fierté.
+[00:02:18] Bah ouais, des mail de de faire
+[00:02:21] de faire à la French chez nous. En fait,
+[00:02:23] on est exactement Alors, on est aussi
+[00:02:24] chez nous, on y va que chez nous. On est
+[00:02:26] aussi euh euh avec du coup bah nous euh
+[00:02:30] Zdml, Drydell et UMA, on est en train de
+[00:02:32] créer un lieu euh qu'on voilà qui
+[00:02:35] s'appelle néon noir. Euh et l'idée
+[00:02:39] voilà, c'est de créer un petit peu un
+[00:02:41] objet gravitationnel
+[00:02:43] autour de l'IA, mais pas que puisqu'on
+[00:02:46] est quand même très dans l'IA, les font
+[00:02:48] des humanoïdes. Ah alors on a on est on
+[00:02:50] est à des petits coquins euh puisqueen
+[00:02:53] fait on est exactement au dernier étage
+[00:02:55] tout le dernier étage euh de l'immeuble
+[00:02:56] de la BPI à Richulieu Droua moi ça fait
+[00:02:58] bizarre.
+[00:02:59] Donc voilà, c'était 1500 m² là de Ouais
+[00:03:02] il y a de la place imposé ton style.
+[00:03:04] faudrait que tu répares deux ou trois
+[00:03:05] trucs mais on est euh
+[00:03:06] et voilà, je peux pas me réinventer non
+[00:03:07] plus trop et voilà je Mais ça va être le
+[00:03:09] lieu des événements IA, le lieu de de
+[00:03:11] l'IA à Paris quoi.
+[00:03:12] Oui, en fait c'est c'est voilà c'est de
+[00:03:14] se l'idée c'est de se retrouver euh de
+[00:03:17] bah voilà faire exactement ce qu'on est
+[00:03:18] en train de faire aujourd'hui. Euh euh
+[00:03:21] laassendipité ça fonctionne euh et il y
+[00:03:25] a plein de gens chouettes qui font des
+[00:03:26] trucs incroyables. Euh et donc
+[00:03:28] maintenant on a un endroit où se
+[00:03:30] retrouver tous. Euh
+[00:03:31] tu as déjà fait pas mal d'événements
+[00:03:32] déjà ici ? On a déjà eu déjà eu un
+[00:03:34] événement sur le cloud souverain déjà
+[00:03:36] euh il y a un mois cloud souverain de
+[00:03:39] nos amis de Placard qui organisé ça pas
+[00:03:41] que mais je pardonner à ceux qui ont au
+[00:03:43] coorganisateur mais du coup ça a très
+[00:03:44] bien marché pour ceux qui sont venus
+[00:03:45] merci à vous d'être venu et puis ça a
+[00:03:49] très bien marché on était à peu près 150
+[00:03:50] 200 quelque chose comme ça on a un
+[00:03:53] événement dans 4 jours.
+[00:03:56] Voilà, on espère que que pas mal de de
+[00:03:59] nos chers auditeurs viendront en tout
+[00:04:01] cas auront l'occasion de venir. Et moi
+[00:04:03] ce que j'aime bien, c'est qu'il est un
+[00:04:04] peu secret parce qu'il est pas encore
+[00:04:05] sur Google Maps. On peut pas le trouver,
+[00:04:07] faut juste vous connaître pour pouvoir y
+[00:04:08] aller. Ça c'est cool. Je tiens
+[00:04:10] tu noteras même que si tu mets l'adresse
+[00:04:12] sur Apple Maps, il t'envoie à
+[00:04:16] m'a dit ça.
+[00:04:17] Ouais. Donc c'est plus que sur Google
+[00:04:18] Maps tu si tu as le nom du lieu, tu
+[00:04:20] trouves rien et si tuappelle Maps même
+[00:04:22] quand tu mets l'adresse, il t'envoie à
+[00:04:23] l'autre bout quoi.
+[00:04:24] Est-ce que je l'ai fait un peu Pokémon
+[00:04:25] Go ? On saura jamais. Euh mais voilà,
+[00:04:28] c'est pas gentil de te moquer.
+[00:04:29] Et c'est parti parce que aujourd'hui, on
+[00:04:31] va parler de deux sujets. On a baptisé
+[00:04:35] le l'épisode Comete Wars, l'Europe
+[00:04:37] contreattaque. On va parler d'Open AI et
+[00:04:39] on va parler de AWS qui sort les puces
+[00:04:43] Tranium justement. Donc ça ça va être
+[00:04:44] hyper intéressant. et on va parler de
+[00:04:46] ben comment euh l'Europe contre-attaque
+[00:04:48] avec euh trois start-ups qui sont en
+[00:04:50] train de de challenger un peu tout ça.
+[00:04:52] Euh alors, on va commencer par Open AI.
+[00:04:54] Euh Open AI qui vient de sortir le code
+[00:04:57] rouge, le red code.
+[00:04:58] Aïe
+[00:05:00] aïe aïe aïe. C'est rigolo parce qu'en
+[00:05:01] fait il y a quelques années, c'est
+[00:05:02] Google qui nous a fait le coup hein, en
+[00:05:03] disant "Oh là là, au secours, on va tous
+[00:05:05] mourir." Et là, on a la même chose en
+[00:05:07] fait sur Open E qui qui continue à
+[00:05:10] perdre des sommes monstrueuses. Donc ils
+[00:05:13] perdent quoi ? 10 milliards par an, même
+[00:05:15] plus. Et donc là, Sampin a dit "Au
+[00:05:18] secours" parce que notamment il y a il y
+[00:05:20] a il y a Google avec Gini 3 qui est
+[00:05:22] arrivé et qui fait un truc qui
+[00:05:23] fonctionne bien parce que Gini 3
+[00:05:25] honnêtement ça marche bien quoi. Alors
+[00:05:27] moi ça me fait rigoler parce que je ça
+[00:05:28] fait ça fait à peu près 4 ans que
+[00:05:30] j'entends que j'entends Steve qui fait
+[00:05:32] "Non mais Google c'est un géant qui
+[00:05:34] dort. Tu vas voir quand ils vont se
+[00:05:34] réveiller Google c'est un géant qui
+[00:05:35] dort." Alors que moi j'étais non mais
+[00:05:37] regarde Yama c'est trop bien, c'est trop
+[00:05:38] bien. C'est les premiers avec faire de
+[00:05:39] l'open source. Et en fait bah c'est
+[00:05:41] exactement ce qui s'est passé.
+[00:05:43] C'est-à-dire que bah Google a a commencé
+[00:05:47] à activer un peu doucement depuis 2 ans
+[00:05:48] mais alors que normalement c'est eux qui
+[00:05:50] sont à la base des Transformers. Donc en
+[00:05:51] théorie, ça aurait été eux qui aurait dû
+[00:05:53] être les premiers à faire quelque chose
+[00:05:54] et pourtant ils sont fait complètement
+[00:05:56] voler la vedette par Open puis ensuite
+[00:05:57] par Meta qui a quand même pris le lead
+[00:05:59] avec Y le tout ça. Et là ça y est, ils
+[00:06:02] ont ils ont donc on a eu plusieurs
+[00:06:04] générations de Jimi, Gini 3, c'est quand
+[00:06:07] même assez bluffant et surtout c'est
+[00:06:09] intégré dans des produits et ça c'est ça
+[00:06:11] c'est vraiment moins la différence c'est
+[00:06:12] que tu l'as dans tout Google Doc, tu
+[00:06:13] l'as dans tout ton Gmail, tu l'as dans
+[00:06:15] tous les outils Google. Ils ont lancé
+[00:06:17] Antigravity, bon qui marche pas très
+[00:06:19] bien euh et du truc de code et c'est
+[00:06:22] intégré partout. Et puis surtout, comme
+[00:06:23] ils ont leurs propres puces, puisquils
+[00:06:25] ont une intégration verticale euh de
+[00:06:27] leurs puces jusqu'aux soft, jusqu'aux
+[00:06:29] produits, en fait, ils ont des coûts
+[00:06:30] bien plus faibles et donc euh et puis
+[00:06:32] surtout ils ont une masse euh ils ont
+[00:06:33] une une quantité de de tunes
+[00:06:35] monstrueuses, quoi. Et donc euh bah pour
+[00:06:37] Open A qui continue à perdre de
+[00:06:38] l'argent, euh qui fait pas beaucoup de
+[00:06:39] revenus par rapport à ce qu'il devrait
+[00:06:41] faire et qui ont pas beaucoup
+[00:06:43] d'intégration dans des produits FIN, ben
+[00:06:46] ça commence un peu à faire à faire peur.
+[00:06:48] Et puis tu as les et tu as les Chinois
+[00:06:50] de l'autre côté. En tu vois, il y a ils
+[00:06:52] étaient quand ils sont sortis chat GPT 2
+[00:06:54] et puis 3, ils étaient vraiment c'était
+[00:06:57] top top of the mind. Et là ben ils ont
+[00:06:59] il y a plein d'autres modèles que soient
+[00:07:01] les modèles open weight comme Meta,
+[00:07:04] l'ama que ce soit les Chinois Dipsic ou
+[00:07:06] quen
+[00:07:08] donc il y a il y a un vrai changement et
+[00:07:09] c'est rigolo c'est que il y a quelques
+[00:07:11] années Sundai il a fait la même chose
+[00:07:12] justement qui a lancé tout ce projet
+[00:07:14] Jimmy a dit à Google code raid on va
+[00:07:16] tous mourir et c'était à cause d'op
+[00:07:19] sundar pardonar
+[00:07:20] sundar quelqu'un qui va le de Google
+[00:07:23] [rires]
+[00:07:24] et et surtout mais à l'époque c'était
+[00:07:25] parce qu'ils avaient commencé à voir
+[00:07:26] Perp City
+[00:07:28] Donc il y a 3 ans, Perplexity arrive en
+[00:07:30] mode on va challenger la recherche avec
+[00:07:32] Lia. Google met code rouge parce que il
+[00:07:34] comme toujours ils ont toujours tout
+[00:07:36] inventé Google ils avaient donc
+[00:07:37] Transformers ils avaient le projet
+[00:07:38] Lambda je peux vous lambda qui était un
+[00:07:41] peu le potentiel chat GPT qu'ils ont pas
+[00:07:43] sorti
+[00:07:44] et euh
+[00:07:44] ils avaient palm il ils avaient palm ils
+[00:07:47] avaient et donc ils sortent JPT sort ils
+[00:07:50] sortent Bard en 2023 enfin ils ont sorti
+[00:07:52] un million de trucs
+[00:07:53] tout le monde se [rires] fout de leur
+[00:07:54] gueule
+[00:07:55] voilà tout le monde se et à chaque fois
+[00:07:56] à chaque fois je me moquais un petit peu
+[00:07:57] et ce qu'il fait tu verras quand ils
+[00:07:59] vont se réveiller ça va être des tueurs
+[00:08:00] et effectivement
+[00:08:01] moi je me délecte depuis depuis depuis
+[00:08:03] de semaines
+[00:08:05] de enfin modélectens parce que voilà on
+[00:08:07] a bien rigolé quoi,
+[00:08:08] c'est bien foutu de ma gueule et
+[00:08:09] maintenant j'ai le j'ai le dernier
+[00:08:11] non mais surtout
+[00:08:13] toutes les boîtes qui ont Google
+[00:08:15] Workspace activé c'est incl
+[00:08:18] juste un un truc là-dessus parce que
+[00:08:19] peut-être il y a un petit contexte à
+[00:08:21] avoir c'est que quand même Google
+[00:08:23] entraîne tout leur modèle c'est les
+[00:08:25] seuls qui entraînent leur modèle sur
+[00:08:27] leur GPU alors on pourrait croire "OK
+[00:08:30] c'est fini c'est bon ils vont nous
+[00:08:31] rouler dessus tu euh mais l'opportunité
+[00:08:36] pour nous tous, c'est que Google il a
+[00:08:37] ils ont les produits sur lesquels les
+[00:08:38] déployés et donc ça fait qu'évidemment
+[00:08:41] ils vont pas se cannibaliser risquer de
+[00:08:43] cannibaliser la Cashk ou Google Cloud
+[00:08:46] Workspace
+[00:08:48] et donc ça c'est la brèche qui fait que
+[00:08:50] bah ils sont un petit peu ils ont un peu
+[00:08:52] le cul entre deux chaises si je puis
+[00:08:53] dire. Sachant que de l'autre côté, il
+[00:08:55] faut quand même savoir que la marge
+[00:08:57] brute sur Herer, donc c'est donc les
+[00:08:59] fameux H1 pour ce qu'on entendu de
+[00:09:01] parler, les GPU Nvidia qui ont arrosé le
+[00:09:03] marché il y a il y a 2 ans, c'est 91 %.
+[00:09:06] [musique] Champions League.
+[00:09:08] Quand on enlève le middleman, on a quand
+[00:09:09] même des avantages un peu financiers
+[00:09:10] structurels. Coup de chance, ils ont les
+[00:09:12] produits. Allons-y. On va revenir sur
+[00:09:13] Open AI. Et moi, il y a un truc qu'un
+[00:09:15] googler m'a dit justement sur l'aspect
+[00:09:18] Jemini versus Open AI chat JPT, c'est
+[00:09:20] que euh Chat JPT a des problèmes enfin
+[00:09:22] Open a des problèmes de données d'accès
+[00:09:24] aux données. Ils ont fait des deals avec
+[00:09:25] Redit, ils ont fait des deal avec des
+[00:09:26] médias pour vraiment acheter les données
+[00:09:28] et entraîner
+[00:09:29] avec des réseaux sociaux et et donc ils
+[00:09:32] sont très bons dans le post training.
+[00:09:33] Donc ils ont des limites sur la quantité
+[00:09:35] de données. Par contre dans post
+[00:09:36] training le fine tuning ou tout ce qui
+[00:09:38] est l'approche vers l'utilisateur, ils
+[00:09:39] sont extrêmement bons là-dedans parce
+[00:09:41] qu' ils peuvent pas être bons sur la
+[00:09:42] donnée de départ. Google, c'est
+[00:09:43] l'inverse. Google, ils ont toute la
+[00:09:45] donnée. Ils ont YouTube, ils ont Gmail,
+[00:09:47] ils ont plusieurs applies. Ils ont quand
+[00:09:49] même Google search qui a indexé tout le
+[00:09:51] web quoi.
+[00:09:52] Et qui et qui a indexé tout le web. Et
+[00:09:53] donc si tu veux, ils ont ce préraining,
+[00:09:55] ils ont cette quantité de données qui
+[00:09:57] font qu'ils ont pas besoin d'être aussi
+[00:09:58] bons derrière sur le le post training
+[00:09:59] qu'un open AI et ils le feront après.
+[00:10:02] Donc les gens voient la marge de
+[00:10:03] progression dans Gemini que dans Open
+[00:10:05] AI, on sait que leur marge de
+[00:10:06] progression eux c'est sur la quantité de
+[00:10:08] données que Google n'a pas quoi.
+[00:10:09] Et ben d'ailleurs c'est assez
+[00:10:10] intéressant, c'est que tu vois que par
+[00:10:12] exemple il y a par exemple la version 3
+[00:10:14] de chat GPT, ça a été un changement
+[00:10:16] incroyable.
+[00:10:18] Les versions d'après, bon, c'était mieux
+[00:10:19] mais tu vois il y a tu sens quand même
+[00:10:21] que les évolutions, chaque nouvelle
+[00:10:23] version de chat GPT, elles sont elles
+[00:10:24] sont moins fulgurantes. D'ailleurs, tu
+[00:10:26] as le même sujet chez Meta entre le
+[00:10:27] Yamad 3 4 ou 4, c'est pas pas aussi
+[00:10:31] bien. Et donc en fait, tu te rends bien
+[00:10:33] compte que quand même Google là c'est
+[00:10:36] l'amélioration, elle est constante,
+[00:10:37] enfin elle est importante.
+[00:10:38] Mais surtout ils se sont ils sont quand
+[00:10:40] même un petit peu Google c'était le
+[00:10:41] géant qui dormait euh on va dire parce
+[00:10:44] que quand on regardait les chiffres, bon
+[00:10:46] ben voilà, exactement ce que tu viens de
+[00:10:47] dire, l'accès à la donnée, l'accès à la
+[00:10:48] search depuis 20 ans. Ils ont quand même
+[00:10:50] tout internet depuis au bamo 20 ans.
+[00:10:52] Non mais c'est pire que ça, c'est qu'en
+[00:10:54] fait tout internet c'est modifié pour
+[00:10:57] être Google search. Toi, tu as duation,
+[00:11:00] tuas ton AdSense, tu as tous tes ADWs,
+[00:11:02] tu as tout ton Google Analytics, tu as
+[00:11:03] tous tes web insight. Donc en fait tout
+[00:11:05] le monde a modifié ses tous ces sites
+[00:11:08] web pour être Google compatible
+[00:11:10] et pour être prêt à Google. Donc en fait
+[00:11:12] et là c'est un vrai c'est c'est ça c'est
+[00:11:13] ça fait que en fait ils ont une
+[00:11:14] compréhension du web en tout cas ils ont
+[00:11:16] les données pour faire une compréhension
+[00:11:17] du web
+[00:11:19] qui est génial. Et deuxièmement sur la
+[00:11:21] partie vidéo avec YouTube, ils ont quand
+[00:11:23] même peut-être un des trucs où ils ont
+[00:11:25] le plus gros répository de vidéos au
+[00:11:27] monde. Alors pas forcément toujours de
+[00:11:28] grande qualité hein, contrairement à
+[00:11:29] notre podcast,
+[00:11:32] mais euh ça fait quand même énormément
+[00:11:34] de masse et ils ont toutes les analytics
+[00:11:36] d'utilisation. Euh c'est sur l'image où
+[00:11:38] ils ont peut-être un peu moins, tu vois,
+[00:11:40] ils avent fait un gros truc sur Google
+[00:11:41] image et puis après ils ont un peu
+[00:11:42] laissé tomber. Mais donc c'est vrai que
+[00:11:44] ils ont une bonne compréhension des
+[00:11:45] données et de toute façon maintenant
+[00:11:47] dans l'IA la sujet c'est comment tu
+[00:11:48] récupères les meilleures données puisque
+[00:11:50] tu sais à peu près tout s'entraîner tout
+[00:11:51] le monde a de l'argent euh
+[00:11:53] et encore et encore parce que il y a
+[00:11:55] quand même un nivellement euh c'est pas
+[00:11:57] moyen que les labos explosent qu' on
+[00:11:59] voit des labos apparaître en en ce
+[00:12:00] moment en Chine mais pas que. Euh moi,
+[00:12:03] pour moi, mon analyse, c'est que
+[00:12:04] vraiment le poids qu'ils avaient, le
+[00:12:06] boulet qu'ils avaient au pied, c'est que
+[00:12:08] en fait, ils étaient tellement occupés à
+[00:12:09] seorganiser en permanence. Pour ceux qui
+[00:12:10] connaissent un petit peu de l'intérieur,
+[00:12:12] c'est des réorgs permanentes, on change
+[00:12:14] trois fois de boss dans l'année sur des
+[00:12:16] années. Peut-être que là, ça leur a
+[00:12:18] donné un petit peu le côté de se dire
+[00:12:19] "On va focusser un petit peu sur ça et
+[00:12:21] voilà." Et c'est vrai un des trucs dont
+[00:12:22] tu dont un un des trucs qui moi me
+[00:12:24] gonfle chez Google pour bien connaître,
+[00:12:26] c'est justement ce ce cette habitude des
+[00:12:28] perf review qui était quand même euh
+[00:12:30] très négative et qui fait que tu avais
+[00:12:32] euh tu avais toujours ce truc où en fait
+[00:12:34] fallait montrer plein de petites plein
+[00:12:36] de petites nouveautés histoire que tes
+[00:12:38] potes te notent mieux pour avoir tes tes
+[00:12:40] performances. Et ça ça a changé il y a 2
+[00:12:42] ans 2 ans et demi. Il y a eu un vrai
+[00:12:43] changement chez Google et pour justement
+[00:12:45] se focaliser un peu plus sur les
+[00:12:46] produits et pas avoir qu de messagerie
+[00:12:48] qu de wallet ou
+[00:12:51] ou parce que le peut-être pour un peu un
+[00:12:53] petit peu de contexte le voilà la
+[00:12:55] malédiction de Google c'était qu'on
+[00:12:56] était promu à créer des choses pas à
+[00:12:58] maintenir des choses ou à améliorer des
+[00:13:00] choses.
+[00:13:00] Est-ce que tu as fait ton stage chez
+[00:13:01] Google à l'époque toi ? il y a 2007 donc
+[00:13:04] il y avait les OKR objective key and
+[00:13:05] results et et évidemment bah déjà plus
+[00:13:09] c'est visible bah plus on est mis en
+[00:13:11] avant et surtout quand c'est une
+[00:13:12] création bah forcément on a plus de
+[00:13:15] chance d'être promu. Donc en fait
+[00:13:16] structurellement c'est la difficulté
+[00:13:17] qu'ils avaient hein.
+[00:13:18] Structurellement en fait on a une on a
+[00:13:20] une on est encouragé à créer pas
+[00:13:23] améliorer et créer du visible. créer du
+[00:13:25] visible
+[00:13:26] et et et ça c'est tu vois par exemple tu
+[00:13:28] regardes il y a plein d'API dans Chrome
+[00:13:30] genre par exemple moi je connais bien
+[00:13:31] web audio qui sont des très mauvaises
+[00:13:33] API parce qu'en fait il y a quelqu'un
+[00:13:35] qui l'a lancé il a été promu parce que
+[00:13:36] il a fait des super démos parce qu'en
+[00:13:38] fait c'est pas juste ton chef qui te not
+[00:13:41] 360 et donc en fait tu as intérêt à
+[00:13:43] faire des trucs qui claquent et pas des
+[00:13:44] trucs qui tiennent bien quoi. Il y a
+[00:13:46] évidemment des mecs et des nanas qui
+[00:13:49] sont là qui qui font mais pour avoir il
+[00:13:51] faut être visible et et résultat et
+[00:13:54] surtout il y avait des perf review très
+[00:13:55] régulièrement. Donc par exemple, tu
+[00:13:56] pouvais pas lancer un projet trop long
+[00:13:58] parce qu'en fait tu allais pas avoir de
+[00:14:01] d'augmentation et de bonus et cetera et
+[00:14:03] ça ça a changé chez Google. Et
+[00:14:05] d'ailleurs on voit justement moi je
+[00:14:06] trouve qu'il y a une amélioration de la
+[00:14:07] qualité ou des nouveaux produits
+[00:14:08] justement depuis qu'ils ont changé ça
+[00:14:10] parce que dans les années 2010 de 2020
+[00:14:11] c'était connu. Il y avait le Google
+[00:14:12] Graveyard, c'est l'endroit tout voilà
+[00:14:15] Kill by Google tous les projets Google
+[00:14:16] Mort, il y en avait plusieurs dizaines.
+[00:14:19] Mais justement, il y a un site web qui
+[00:14:21] mesure tous les projets Google qui sont
+[00:14:22] morts et qui aurait vécu. Vous vous
+[00:14:24] rappelez de Google Wave ?
+[00:14:25] Ouais. Ouais, c'est la difficulté, c'est
+[00:14:27] que en plus ce qu'ils font techniquement
+[00:14:29] c'est bien.
+[00:14:30] Ah mais c'est
+[00:14:30] donc c'est un peu chiant parce que en
+[00:14:31] plus bah il y a des trucs sympas quand
+[00:14:33] même. Je vois ce que vous voulez dire
+[00:14:35] mais
+[00:14:36] donc c'est un peu chiant. Wave c'était
+[00:14:38] incroyable. Circle c'était après bon
+[00:14:41] c'est incroyable mais on se heurte à un
+[00:14:42] moment donné la technique se heurte à la
+[00:14:45] vraie vie et la vraie vie c'est surtout
+[00:14:47] il y a un autre problème mais qu'on pas
+[00:14:49] mal de de grosses grosses boîtes
+[00:14:50] américaines c'est qu'en fait si tu
+[00:14:52] lances un deuxième business qui n'est
+[00:14:54] pas aussi rentable en fait comme tu as
+[00:14:56] des actionnaires en fait tu tu mesures
+[00:14:58] en fait ta marge. Et par exemple c'est
+[00:14:59] ce qui s'est passé chez Intel. Je
+[00:15:01] rappelle que Intel à un moment
+[00:15:02] cartonnait. Ils avaient une branche qui
+[00:15:04] faisait de l'arme qui s'appelait XL.
+[00:15:07] Ouais c'était XL crois je crois. Euh et
+[00:15:09] en fait la marge, elle était à 10 % 12 %
+[00:15:11] alors que Intel fa c'estit 40 % de
+[00:15:12] marge. Et en fait les actionnaires ont
+[00:15:14] ont forcé à à spin-off. Et Google a le
+[00:15:16] même problème, c'est qu'en fait euh
+[00:15:18] Google search ramène tellement d'argent
+[00:15:20] que tous les autres projets rortent
+[00:15:22] rien. Et donc même, tu vois, par exemple
+[00:15:24] Google, Gmail ou Workspace, ça pendant
+[00:15:25] très longtemps ramené vraiment rien en
+[00:15:27] en marge. Et donc il faut avoir une
+[00:15:30] vraie volonté de quelqu'un haut pour le
+[00:15:32] maintenir, tu vois. Et et ça c'est un
+[00:15:33] peu la malédiction
+[00:15:34] parce que justement là Openia ils sont
+[00:15:36] en code rouge euh là donc il devaient
+[00:15:38] mettre de la pub dans le chat GPT. Vous
+[00:15:40] vous rappelez quand ils nous disait
+[00:15:40] qu'ils allaient changer le monde et
+[00:15:41] qu'ils allaient guérir le cancer. Bon
+[00:15:43] ben il il font de la pub ils font de la
+[00:15:45] pub. Ils avaient ils font érotica donc
+[00:15:47] en gros ils font du ils font du porn sur
+[00:15:49] le sur le truc. Euh bon peut-être qu'ils
+[00:15:52] géreront cancer un jour en attendant.
+[00:15:53] Voilà. Et donc ils ont mis en retard.
+[00:15:56] Ils voulaient faire une app un device de
+[00:15:57] santé qu'ils ont mis de côté. Enfin là
+[00:15:59] ils ont tout mis de côté toi. Et
+[00:16:00] ils avaient pris i aussi. Non, c'est ça
+[00:16:02] le Ouais, c'est ça. Pour faire une sorte
+[00:16:04] de device et tout. Donc là, ils ont tout
+[00:16:05] arrêté pour gagner la bataille
+[00:16:07] conversationnelle parce qu'ils sont
+[00:16:07] attaqués de partout. Toi, code rouge, ça
+[00:16:10] t'évoque quoi ?
+[00:16:12] Bah moi je moi je suis absolument fan de
+[00:16:14] tout ce qui se passe en fait.
+[00:16:16] euh la contrainte est la merde de
+[00:16:18] l'innovation. Euh et donc euh sentir un
+[00:16:20] petit peu le feu sous ses pieds. Euh euh
+[00:16:22] Open c'est quand même des gens qui sont
+[00:16:23] très compétents. Euh il y en a pas enfin
+[00:16:26] de ce que me disent les gens du domaine,
+[00:16:27] il y en a pas beaucoup de gens très
+[00:16:29] compétents. Il y a plein de gens qui
+[00:16:30] font des choses, hein, attention, mais
+[00:16:31] euh c'est vraiment un un acteur clé. Euh
+[00:16:35] donc moi, au contraire, je j'attends de
+[00:16:37] voir j'attends de voir ce qui vont
+[00:16:39] sortir. Après, faut quand même se faire
+[00:16:41] de rêve. Encore une fois,
+[00:16:45] OpenI est à la mercie en tout cas pour
+[00:16:47] l'instant
+[00:16:49] de de fabricants Google des FM. Donc il
+[00:16:52] y a toujours cette économie d'échelle
+[00:16:53] Google, ils peuvent se permettre de
+[00:16:55] mettre Gemini dans Chrome. L'échelle euh
+[00:16:59] de d'un Gemini dans Chrome, c'est
+[00:17:01] absolument colossal. Euh et ça c'est
+[00:17:05] quelque chose que peu d'acteurs peuvent
+[00:17:06] se permettre même le mettre gratuit dans
+[00:17:07] leur casin parce que là à l'heure
+[00:17:09] actuelle euh Open AI c'est 800 millions
+[00:17:11] d'eurs par semaine. C'est ce qui c'est
+[00:17:13] qui c'est qui clam Google ils disent
+[00:17:15] qu'ils sont à peu près à 450 à peu près
+[00:17:17] 450 millions par mois mais bon ils sont
+[00:17:19] en train de ils sont en train de monter
+[00:17:21] très très vite. Moi la question que
+[00:17:22] j'avais sur sur Open AI parce que on
+[00:17:24] connaît des gens qui travaillent chez
+[00:17:25] Open AI et moi je trouvais ça ouf. Ils
+[00:17:27] disent que ils sont je dirais que par
+[00:17:28] Slack. Il y a plein d'équipes qui font
+[00:17:30] plein de trucs. Il y a les meetings sont
+[00:17:31] quasiment interdits. Euh les vraiment
+[00:17:33] les les meetings vidéos en tout cas. Bon
+[00:17:35] après ils ont des channels et tout mais
+[00:17:37] ça chip dans tous les sens donc mais
+[00:17:38] c'est ça c'est un peu trop. Et là le
+[00:17:40] code rouge c'est de dire on refocus. Tu
+[00:17:41] les écoutais, ils allaient faire de la
+[00:17:42] robotique, ils allaient enfin tu vois,
+[00:17:44] ils allaient faire leur data center et
+[00:17:45] cetera. Et donc si tu écoutes en fait il
+[00:17:46] faisaient ils allaient faire beaucoup de
+[00:17:47] choses et là tu as l'impression quand
+[00:17:48] même qu'ils vont se focaliser. Ils
+[00:17:49] allaient faire de l'enterprise, du
+[00:17:50] service et là ils se en tout cas ils ont
+[00:17:52] l'air de se bouger. Moi je suis ravi
+[00:17:54] hein parce que je suis d'accord hein. Ça
+[00:17:55] va il y a un vrai changement. C'est que
+[00:17:57] là tout le monde a bien compris
+[00:17:58] l'importance de de ces modèles d'IA en
+[00:18:01] général. Donc tout le monde va commencer
+[00:18:03] à rediscuter en disant "OK, qu'est-ce
+[00:18:04] qu'on fait maintenant ?" Et euh bah
+[00:18:06] peut-être que finalement ce sera
+[00:18:07] peut-être pas Open gagnant.
+[00:18:08] Et justement donc ils ont ils sont
+[00:18:10] engagés sur plusieurs centaines de
+[00:18:11] milliards d'investissements de compute.
+[00:18:13] Donc là maintenant c'est important, les
+[00:18:14] gens vont voir s'ils vont faire de la
+[00:18:15] tune. Et c'est l'enjeu du compute et
+[00:18:16] c'est la sortie de AWS Tranium
+[00:18:19] Tranium 3 au passageum
+[00:18:21] TR. Donc 3è itération du euh du chip
+[00:18:25] donc de la puce de Amazon de AWS.
+[00:18:29] Hyper intéressant WS pour ça. Euh c'est
+[00:18:32] quand même le premier cloud mondial de
+[00:18:34] loin.
+[00:18:34] Euh oui, de loin de loin c'est un
+[00:18:36] euphémisme absolument c'est les mecs qui
+[00:18:38] ont inventé le club. Absolument. Et donc
+[00:18:40] il y a il y a toujours cet enjeu euh
+[00:18:42] voilà dans tout ce qui est puce et
+[00:18:43] cetera d'accès finalement parce que
+[00:18:45] c'est bien beau d'avoir une puce si
+[00:18:46] personne peut l'acheter, si personne
+[00:18:47] peut s'en servir euh ça ne sert à rien.
+[00:18:49] Dans le cas d'AWS bah il y a des chances
+[00:18:51] que vous soyez déjà client d'Aws d'une
+[00:18:53] manière ou d'une autre. Elles sont là
+[00:18:54] dispo clique cliqueta. Vous êtes tous
+[00:18:57] clients d'WS.
+[00:18:58] Voilà tous des cons.
+[00:19:00] Moi aussi
+[00:19:01] la la puce en elle-même est
+[00:19:02] intéressante. Euh
+[00:19:04] on a assez de détails ou pas ?
+[00:19:05] Ouais ouais ouais. On a quand même pas
+[00:19:06] mal de choses. Alors,
+[00:19:07] ils se sont mangés un petit peu un petit
+[00:19:09] mur euh à WS avec la 1 Trainium 1
+[00:19:12] féancia qu'ils avait à l'époque. Euh et
+[00:19:15] Tranium 2, c'était la façon dont on
+[00:19:17] programme les les puces, on va dire,
+[00:19:19] quand il y en a plusieurs.
+[00:19:20] H
+[00:19:21] Et euh dans pour faire ça, dans un
+[00:19:23] modèle GPU, toutes les puces peuvent se
+[00:19:25] parler entre elles. Euh ce qu'on appelle
+[00:19:26] du pire tout pire. Euh les modèles
+[00:19:29] traium, c'était ce qu'on appelle un un
+[00:19:31] maillage, quoi, une grille. Et donc bah
+[00:19:33] dès qu'on voulait parler à l'autre bout
+[00:19:35] de la grille, les performances étaient
+[00:19:36] pourries et ça c'était quand même un
+[00:19:37] changement de programming modèle qui
+[00:19:39] était assez difficile pour les
+[00:19:40] développeur.
+[00:19:40] Il faisit juste le pire quoi.
+[00:19:41] Il faisait voilà juste le pire.
+[00:19:44] Là la la le gros changement non une
+[00:19:47] grille donc Google par exemple avec TPU
+[00:19:49] c'est ce qu'on a il s'appelle un 3D
+[00:19:50] Taurus. Donc c'est un une grille en 3D,
+[00:19:52] un cube quoi pour faire voilà ça parce
+[00:19:54] que ça boucle mais
+[00:19:57] non mais bon euh
+[00:19:59] là ils ont vraiment adopté un nouveau
+[00:20:00] modèle qui est de dire maintenant on
+[00:20:02] fait du pire to pire donc avec leur
+[00:20:03] fameux switch donc la plus en LM est
+[00:20:05] très bien plus de vitesse, plus de
+[00:20:07] mémoire
+[00:20:08] conférence et training.
+[00:20:09] Ouais les deux sont compatibles. Il faut
+[00:20:11] quand même savoir que Amazon niveau
+[00:20:12] réseau, c'est quand même très très bon.
+[00:20:15] H
+[00:20:15] en training, le besoin c'est quand même
+[00:20:17] le réseau euh au-delà du du de la de la
+[00:20:21] la capacité de calcul en particulier, la
+[00:20:22] mémoire. Donc bonne puce. Après,
+[00:20:25] on a la taille des puces, on on a des
+[00:20:26] infos là-dessus.
+[00:20:27] Je crois que c'est du 4 nanom euh ou du
+[00:20:29] 3 nanom. Combien
+[00:20:30] ? Donc c'est quand même de la location.
+[00:20:32] Non, on a pas d'info là-dessus. Par
+[00:20:33] contre,
+[00:20:35] ils ont quand même un petit problème. Ça
+[00:20:36] reste quand même le logiciel. Euh et là
+[00:20:39] c'est là où le babless en tout cas de la
+[00:20:42] communauté c'est que c'est une très
+[00:20:43] bonne puce mais est-ce qu'on va pouvoir
+[00:20:45] la programmer correctement ?
+[00:20:46] Pourquoi en gros elle est pas c'est quoi
+[00:20:48] c'est pas assez programmable ? quoi en
+[00:20:50] fait le problème et moi avec Skelway je
+[00:20:52] l'ai pas mal vu, c'est que en fait tu as
+[00:20:54] plein d'autres personnes qui font
+[00:20:56] d'autres puces, tu vois. Et aujourd'hui
+[00:21:00] un entraînement tu vois ça te coûte
+[00:21:01] entre 100 millions et 100 millions voire
+[00:21:04] plus. Et euh la norme de base, c'est
+[00:21:08] grosso modo torche sur Quda. Et ça,
+[00:21:10] c'est la norme. Euh et donc tous les
+[00:21:12] gens sont habitué à ça. Le problème
+[00:21:13] c'est que CUDA donc c'est un peu le
+[00:21:15] langage de programmation euh
+[00:21:17] bas niveau
+[00:21:18] bas niveau mais pas assembleur. Donc
+[00:21:19] c'est c'est le seul le plus bas niveau
+[00:21:21] où tu peux facilement accéder.
+[00:21:24] Et bah c'est très lié aux
+[00:21:26] implémentations de Nvidia. Donc en fait
+[00:21:28] et au suort qui fonctionne bien sur CUDA
+[00:21:31] qui a été testé sur Nvidia. Donc en fait
+[00:21:32] quand tu vas faire une autre puce, il
+[00:21:34] faut que tu sois compatible p torche de
+[00:21:36] fait et tu vas dois aussi être
+[00:21:38] compatible bug pour bug de de Nvidia. Et
+[00:21:41] ça c'est le problème c'est que toute LIA
+[00:21:44] est fait en en en nombre à virgule en
+[00:21:46] flottant. Et donc euh chaque chaque
+[00:21:49] petit déviation en fait comme c'est
+[00:21:52] notamment des réseaux neurones récursifs
+[00:21:53] euh chaque déviation de quelques pouem
+[00:21:57] ça fait
+[00:21:57] tu appelleras ça des signation des bugs
+[00:22:00] et donc ça compound et ça devient énorme
+[00:22:02] et donc tu as il faut vraiment être très
+[00:22:04] très proche et donc en fait pour
+[00:22:06] notamment sur le le training euh bah
+[00:22:10] c'est très compliqué parce que toi en
+[00:22:11] tant que start-up je suis une start-up
+[00:22:12] IA j'ai levé 200 millions.
+[00:22:15] tu as pas envie de prendre un risque
+[00:22:17] pour ton entraînement qui coûte 100
+[00:22:18] millions. Donc en fait, tu vas utiliser
+[00:22:20] du Nvidia. Et donc euh c'est vraiment
+[00:22:23] compliqué en fait de d'oser rentrer
+[00:22:25] parce que il faut tu as toute la
+[00:22:27] communauté et toute la communauté s'est
+[00:22:29] fait autour de CUDA et donc tu as des
+[00:22:31] euh du Cubernetes euh du Nvidia Docker
+[00:22:34] et puis après tu as toutes les libres
+[00:22:35] au-dessus quoi. Donc c'est assez
+[00:22:36] compliqué, il faut être voilà sur
+[00:22:38] l'inférence tu as c'est plus ouvert sur
+[00:22:40] l'inférence parce que sur l'inférence
+[00:22:41] finalement si tu as une réponse donc ça
+[00:22:44] c'est le run hein. Si tu as une réponse
+[00:22:45] un peu fausse bon bah c'est pas grave tu
+[00:22:47] vas relancer la réponse. ton coût en
+[00:22:49] fait il est de l'ordre de 1 dollar. Donc
+[00:22:51] là par exemple, donc tu as évidemment il
+[00:22:53] y a AMD, après tu as des trucs en France
+[00:22:54] comme Vessora, il y a des gens comme
+[00:22:56] Cerebras,
+[00:22:58] Furiosa, il
+[00:22:59] CBR qui faisait à la base quand même du
+[00:23:01] training hein, pas oublié
+[00:23:03] et et tout ceux en fait finalement ils
+[00:23:04] ont beaucoup plus de résultats sur le
+[00:23:05] l'inférence que sur le training. Là euh
+[00:23:07] c'est pour ça que je posais la question,
+[00:23:08] la difficulté de du
+[00:23:11] c'est quand même courageux he parce
+[00:23:12] qu'il faut quand même saluer pour info,
+[00:23:13] aujourd'hui les modèles sont entraînés
+[00:23:15] euh concrètement sur du Nvidia et TPU
+[00:23:18] avec la puce de Google en particulier.
+[00:23:21] TPU T
+[00:23:21] mais du coup voilà arrivé sur du trum
+[00:23:23] et X et Meta sont les seuls qui ont fait
+[00:23:27] des entraînements sur AMD mais c'est
+[00:23:29] parce que en fait eux ils ont tellement
+[00:23:31] de gens ils ont tellement de puissance
+[00:23:33] XC il fait pas d' MD
+[00:23:34] X c'est du GB c'est du H200 Bah ils
+[00:23:37] disaient qu'ils en avaient fait
+[00:23:40] on tu touches un point intéressant
+[00:23:41] ils ont dit qu'ils en fait en tout cas
+[00:23:43] ça veut dire potentiellement révélation
+[00:23:45] non mais ce que ça veut dire c'est que
+[00:23:46] des très très gros
+[00:23:47] mais très très gros en fait peuvent se
+[00:23:49] permettre comme Google, c'estd qu'en
+[00:23:51] fait ils maîtrisent tellement toute la
+[00:23:52] stack que ils peuvent se dire bah si je
+[00:23:53] suis pas compatible avec CUDA comme ça,
+[00:23:55] c'est pas grave. Mais pour les les les
+[00:23:58] autres de l'IA euh des entraînements que
+[00:24:00] je vais dire euh pour les même des gros
+[00:24:02] hein mais pas aussi gros, c'est c'est un
+[00:24:04] risque fort
+[00:24:04] parce que quand tu discutes avec les euh
+[00:24:06] les les personnes d'invidia, ils te
+[00:24:07] disent euh tu leur disent si vous êtes
+[00:24:09] une boîte hardware, on fait des GPU, il
+[00:24:10] disent non non non, on est une boîte
+[00:24:11] software.
+[00:24:12] Ça fait 20 ans, 25 ans qu'on investit
+[00:24:14] dans CUDA, dans les écosystèmes
+[00:24:16] développeurs, dans les développeurs
+[00:24:17] tools et en fait notre vrai, ils disent
+[00:24:19] pas qu'ils ont du monopole et je crois
+[00:24:20] ils ont pas le droit de le dire qu'ils
+[00:24:21] ont monopole parce que tu le dis, est-ce
+[00:24:22] que vous avez le monopole ? Non mais il
+[00:24:25] disent en fait on est une boî c'est le
+[00:24:27] software qui fait que les gens
+[00:24:28] continuent d'utiliser Nvidia en tout cas
+[00:24:29] si tu veux c'est ça attention attention
+[00:24:31] parce que dans le cas d' Nvidia il faut
+[00:24:33] quand même pas oublier qu'ils ont quand
+[00:24:34] même l'avantage du premier parce que
+[00:24:37] c'est les premiers à l'époque à avoir
+[00:24:38] fait ce qu'on appelle les shaeders et
+[00:24:40] donc pour ceux qui étaient là le GP GPU
+[00:24:43] et cetera, il y a une grosse partie du
+[00:24:45] software qui a été fait pas par eux mais
+[00:24:48] par la communauté.
+[00:24:49] Exactement. Donc il y a vraiment un
+[00:24:50] effet de volant d'inertie qu' faut pas
+[00:24:52] qu'il faut pas ignorer.
+[00:24:54] Et ce qui est intéressant et moi c'est
+[00:24:55] ce que je dis souvent, c'est que il y a
+[00:24:57] en fait la culture soft et la culture
+[00:24:59] hard, elle est vraiment c'est deux
+[00:25:00] choses différentes. Il y a pas beaucoup
+[00:25:02] de sociétés qui sont bonnes dans les
+[00:25:04] deux. Il pour moi, il y en a deux. Il y
+[00:25:06] en a une qui s'appelle Nvidia et l'autre
+[00:25:07] qui s'appelle Apple. Et bizarrement,
+[00:25:09] c'est les deux plus grosses
+[00:25:09] capitalisations. Tu vois Google
+[00:25:11] classiquement en hardware, bah c'est
+[00:25:12] catastrophique. Microsoft, même remarque
+[00:25:15] en fait. Et puis de l'autre côté Intel,
+[00:25:17] AMD, leur soft, c'est toujours une
+[00:25:19] catastrophe et et et c'est culturel.
+[00:25:21] C'estàd que tu vois,
+[00:25:22] enfin dans le cas d'Intel, permettez-moi
+[00:25:24] de vous interrompre, mais dans le cas
+[00:25:24] d'Intel, il y a quand même des belles
+[00:25:25] choses.
+[00:25:26] Ouais. Même vous savez MKL, c'est
+[00:25:28] magnifique.
+[00:25:29] D'accord. Excuse-moi.
+[00:25:30] Oui. Bon, oui. Open CDP,
+[00:25:32] tu vois, Intel classiquement, c'est
+[00:25:34] toujours catastrophique. Tu as toujours
+[00:25:35] les drivers.
+[00:25:36] Oui, ça c'est vrai.
+[00:25:37] Ouais, mais en fait tu vois c'est une
+[00:25:39] question de culture. Moi, j'en ai parlé
+[00:25:41] avec Lisa de AMD. Je lui dit en fait euh
+[00:25:43] vous avez pas de culture logicielle
+[00:25:44] Lisa euh Lisa Lisa du coup
+[00:25:48] et elle m'a dit et elle m'a dit et je
+[00:25:50] lui ai dit votre problème c'est que euh
+[00:25:52] tu vois vos drivers en fait euh les les
+[00:25:54] drivers et v truc Radéon tu vois euh bah
+[00:25:57] avec le truc en DNET qui consommait 1 Go
+[00:25:59] de RAM c'était catastrophique et ça
+[00:26:01] continue à être catastrophique. Et
+[00:26:02] Nvidia la ple les joueurs, ils utilisent
+[00:26:03] Nvidia parce que les drivers sont bons
+[00:26:05] et elle me dit mais non mais ça c'est
+[00:26:06] pas important maintenant on fait de l'IA
+[00:26:07] et en fait je pense qu'elle a tort.
+[00:26:08] L'important c'est qu'il faut avoir une
+[00:26:10] culture et la culture elle arrive par la
+[00:26:12] tête et quand tu écoutes Jensen, il te
+[00:26:13] dit on est une boîte software. Ce qui
+[00:26:14] n'est pas vrai, il le sait mais c'est en
+[00:26:16] en forçant alors que c'est une boîte de
+[00:26:18] hardware avoir une culture soft en fait
+[00:26:20] il est capable de faire cet équilibrage
+[00:26:22] Steve Jobs
+[00:26:22] génial. Et je je retrouverai la vidéo de
+[00:26:25] Steve Jobs qui disait
+[00:26:27] pour faire du bon logiciel, on avait le
+[00:26:29] choix de laisser le hardware aux autres.
+[00:26:31] Mais non, je pense qu'il faut faire du
+[00:26:32] très bon hardware. Pour faire du bon
+[00:26:34] logiciel, il faut maîtriser toute la
+[00:26:35] chaîne. Il le dit dans une vidéo.
+[00:26:55] Il a dit plein de trucs. Mais c'est très
+[00:26:56] difficile. Il y a pas beaucoup de boîes
+[00:26:57] parce que équilibrer, être bon en
+[00:26:59] software qui a une culture finalement
+[00:27:00] d'opex de fail et cetera et une boîte
+[00:27:04] hardware où tu fais des planifications
+[00:27:07] c'est compliqué parce que c'est quand
+[00:27:09] même un problème qui est pas juste un
+[00:27:10] sujet de volonté parce que il y a cette
+[00:27:12] vue dans et ça se voit d'ailleurs dans
+[00:27:14] les dans les dans les dans les
+[00:27:15] structures d'organisation de de boîte
+[00:27:17] hardware que bah il y a pas de software
+[00:27:19] s'il y a pas le matériel qui le fait
+[00:27:21] tourner. Et donc c'est peut-être ça le
+[00:27:23] le vent de face auquel ils doivent et
+[00:27:25] c'est vrai que c'est quelque chose qui
+[00:27:26] est extrêmement du point de vue et de la
+[00:27:28] culture
+[00:27:28] mais c'est culturel tu vois par exemple
+[00:27:29] moi avec VLC je le vois tu vois j'ai
+[00:27:31] toujours des présentations des nouveaux
+[00:27:33] chips en avance de NVK AMD Intel tu vois
+[00:27:35] à chaque fois mais c'est le consumeur he
+[00:27:37] pas et à chaque fois et quand tu parles
+[00:27:38] avec Nvidia il parle toujour on a
+[00:27:41] développé ça comme comme soft regardez
+[00:27:43] ça qu'on a dans NVank et cetera et les
+[00:27:45] autres me disent oui alors le hardware
+[00:27:46] il commence il saisirait ça et en fait
+[00:27:48] juste c'est une question de de mentalité
+[00:27:50] et donc il y a un vrai sujet et là c'est
+[00:27:52] vrai que Google
+[00:27:54] arrive et est capable de maîtriser un
+[00:27:55] peu les deux
+[00:27:56] et c'est c'est la tendance du custom
+[00:27:57] silicone là tu sais bah Apple qui s
+[00:27:59] propre puce Google qui a ses TPU NBID
+[00:28:02] bon casspu AWS qui se met à avoir
+[00:28:04] trenium parce que je veux dire ils vont
+[00:28:06] tous ils vont tous avoir leur puce en
+[00:28:07] fait il y aura un code rouge chez Nvidia
+[00:28:09] dans quoi il y a un petit souci
+[00:28:10] fondamental dans dans cette histoire
+[00:28:12] c'est que c'est que malheureusement dans
+[00:28:14] ce jeu-là
+[00:28:16] euh donc c'estàdire c'est simple he
+[00:28:18] c'est le jeu de la compatibilité
+[00:28:20] malheureusement c'est tout rien et il y
+[00:28:21] a beaucoup de il faut peut-être 10 fois
+[00:28:24] l'effort pour faire le dernier demi %
+[00:28:25] que faire les que faire tout ce qu'il y
+[00:28:27] avait avant et ça c'est une leçon par
+[00:28:29] exemple c'est un chemin que prend
+[00:28:31] particulièrement AMD on voit l'effort
+[00:28:33] qui mettent derrière mais avant eux il y
+[00:28:34] a eu Google euh pour ceux qui se
+[00:28:36] rappellent de P Torch XLA euh donc c'est
+[00:28:39] un c'est voilà c'est vraiment remplir
+[00:28:40] l'océan
+[00:28:41] que ce soit bug for bug ou dans les
+[00:28:43] détails et malheureusement pour enfin
+[00:28:45] quand on est dans un sujet de
+[00:28:46] compatibilité le diable est dans les
+[00:28:48] détails et voilà le 1000 Le dernier
+[00:28:51] probablement celui qui qui tue beaucoup
+[00:28:53] de gens.
+[00:28:53] Moi cette histoire de train m'a fait m'a
+[00:28:55] m'a un peu m'a un peu interloqué pas
+[00:28:58] pour parce que Google fait les siens,
+[00:29:00] AWS c'est les siens et Microsoft quand
+[00:29:02] même Azure c'est quand même une grosse
+[00:29:03] partie du cl. Alors, Microsoft, ils ont
+[00:29:05] ils ont une puce qui prépare euh pour
+[00:29:08] l'inférence euh
+[00:29:11] il ont annoncé alors on sait pas
+[00:29:13] et leur modèle à part ils ont ch
+[00:29:14] la question avec Microsoft c'est que ils
+[00:29:16] vont comme Google a les produits sur
+[00:29:18] lequels il a déployé ça va être
+[00:29:19] évidemment Office la cash code Microsoft
+[00:29:21] ça reste quand même Office
+[00:29:22] Teams
+[00:29:23] Ah mon dieu
+[00:29:24] oh my god
+[00:29:26] Teams mon dieu tu es toujours
+[00:29:28] mais il il est clair que euh en fait il
+[00:29:31] y a de il y a deux choix possibles. ou
+[00:29:32] tu le déploies sur tes produits et tu et
+[00:29:35] tu du coup tu enfin tu fais tes marges.
+[00:29:37] Je rappelle quand même encore une fois
+[00:29:38] Nvidia à 91 % de marge ou finalement tu
+[00:29:41] l'offres tu l'ouvres à des tiers. Il y a
+[00:29:43] il y a un play risqué, il y a un play
+[00:29:45] beaucoup moins risqué. Donc c'est très
+[00:29:46] probable qu'il l'utilise comme levier de
+[00:29:48] marge sur leurs produits à eux ce que ne
+[00:29:50] peut pas faire par exemple Amazon. Euh
+[00:29:53] et peut-être que si ça se passe bien, un
+[00:29:54] jour on en trouvera dans Azur.
+[00:29:56] Ouais, parce que toi tu dis comme Amazon
+[00:29:57] en fait il ils vendent ça en cloud alors
+[00:29:59] que Amazon n'a pas de produits
+[00:30:01] strictosensus sur lesquels le déployer.
+[00:30:03] B
+[00:30:03] B B2C quoi. Enfin
+[00:30:04] ouais même B2B euh tu vois il y a pas de
+[00:30:07] office Amazon si je puis dire euh
+[00:30:09] et des gros et des gros sle peut-être
+[00:30:11] et des grosses s par exemple un Sales
+[00:30:14] Force un SAP. Alors après ça va des
+[00:30:16] partenair après ça va être des
+[00:30:17] partenariats, mais le modèle il est il
+[00:30:19] est finalement assez euh assez simple,
+[00:30:21] c'est que tu vas avoir euh Apple l'année
+[00:30:23] dernière avait signé un partenariat avec
+[00:30:25] Amazon pour acheter, je crois quelque
+[00:30:27] chose comme 100000 trenium. Euh bon
+[00:30:29] voilà, quand tu mets ce genre de de
+[00:30:31] fric, tu dis à Amazon tu es gentil mais
+[00:30:33] c'est tes gens qui vont le faire marcher
+[00:30:35] sur mes problèmes. Et ça c'est le on va
+[00:30:38] dire l'effet un petit peu pervers de
+[00:30:39] cette de cette approche qui est qui est
+[00:30:41] cohérente hein, c'est pas un sujet,
+[00:30:43] c'est que bah du du côté d'Amazon, tu
+[00:30:45] deviens quelque part une grosse boîte de
+[00:30:47] consulting parce que manifestement chez
+[00:30:49] le customer en face, bah il y a des
+[00:30:51] squelettes dans les placards et quand tu
+[00:30:53] les trouves et c'est comme ça que les
+[00:30:54] coups explosent, que les les annonces en
+[00:30:57] grande pompe des fois se se
+[00:30:58] matérialisent pas toujours pas. Parce
+[00:30:59] que moi je parlais je parlais du code
+[00:31:01] rouge chez Nvidia potentiellement et et
+[00:31:03] parce que vous avez vu que MTA annonçait
+[00:31:05] qu'ils allaient passer sur Google TPU
+[00:31:08] euh il y a Anthropique ils ont dit que
+[00:31:10] allaient tester. Ils ont pas dit qu'ils
+[00:31:11] allaient tout passer. Ouais mais bon tu
+[00:31:12] sais ce que ça veut dire quand tu
+[00:31:13] commences à dire on va tester un truc et
+[00:31:15] que tu fais l'annonce c'est que tu
+[00:31:17] commences à tu vois à quitter le navire.
+[00:31:18] Tu vois ce que je veux dire ? Bah
+[00:31:19] ça coûte hyper enfin je suis désolé
+[00:31:20] coûte hyper cher
+[00:31:21] mais ça coû ça coûte trop cher. On est
+[00:31:22] d'accord. Il y a Anthropique qui a dit
+[00:31:24] qu'ils allaient commencer à tester
+[00:31:25] aussi. Et tout ça c'est des leviers
+[00:31:26] finalement sur parce que ce que Jensen
+[00:31:29] donne Jensen reprend [rires] donc et peu
+[00:31:31] importe la taille faut pas prendre
+[00:31:35] d'ailleurs à propos de ça Trum c'est ils
+[00:31:37] ont dit combien de mémoires il pouvaient
+[00:31:38] adresser parce que c'est quand même un
+[00:31:39] sujet sur beaucoup de modèles.
+[00:31:41] Euh je crois que c'est
+[00:31:44] 192 Go quelque chose comme ça. Donc on
+[00:31:46] est bien, on est bien. Mais le problème
+[00:31:47] c'est que malheureusement c'est pas la
+[00:31:49] taille de la mémoire ni la vitesse.
+[00:31:50] C'est que tu te tu as des limites
+[00:31:51] physiques dans le cas de modèle où tu as
+[00:31:52] beau avoir la plus grande mémoire.
+[00:31:54] Certes, tu fais tomber ça sur un seul
+[00:31:56] GPU, mais malheureusement vu qu'il faut
+[00:31:58] lire toutes les mémoires à chaque token,
+[00:32:00] à chaque bout de mots que tu génères,
+[00:32:01] c'est beaucoup de la
+[00:32:02] et ben à un moment donné, voilà, la
+[00:32:03] physique te rattrape. Donc ça fait pas
+[00:32:05] tout. Et malheureusement, c'est pareil
+[00:32:07] le ce qu'on appelle le scale,
+[00:32:08] c'est-à-dire donc d'aller sur d'autres
+[00:32:11] donc de d'horizontaliser, de mettre
+[00:32:12] d'autres puces, ça fait pas tout non
+[00:32:13] plus. Mais en tout cas, c'est
+[00:32:14] intéressant puisque là on se heurte la
+[00:32:16] raison pour laquelle Meta qui a quand
+[00:32:18] même les capacités et qui fait ils ont
+[00:32:20] un chip qui s'appelle MT102 je crois
+[00:32:22] d'inférence donc quand même ils ont
+[00:32:24] quand même la capacité de faire quelque
+[00:32:26] chose se dit je vais aller voir TPU je
+[00:32:28] pense pas que ce soit pour les beaux
+[00:32:29] yeux de TPU je pense que c'est
+[00:32:30] simplement une manière de dire aussi
+[00:32:32] regarde euh il y a quelqu'un d'autre
+[00:32:35] ouais
+[00:32:35] potentiellement donc peut-être que la
+[00:32:37] marge on va en discuter
+[00:32:38] c'est comme les compagn aériennes qui
+[00:32:39] achètent un peu d'Airbus un peu de
+[00:32:40] Boeing pour Ouais mais à un moment tu
+[00:32:42] vas enfin si si ta façon de les
+[00:32:44] programmer c'est différent, bah tu vas
+[00:32:45] pas pouvoir, il va falloir un moment que
+[00:32:47] tu fasses un choix quoi ou en tout cas
+[00:32:48] deux choix, tu veux pas en avoir trois
+[00:32:49] ou quatre. Donc Open AI, code rouge
+[00:32:52] parce que la partie consumer, elle est
+[00:32:53] challengée. Euh Nvidia, alors c'est pas
+[00:32:56] encore code rouge mais ils sont
+[00:32:57] challengés par AWS Tranium, par Google,
+[00:32:59] par tout le monde là qui essaie
+[00:33:00] justement de de rebattre les cartes en
+[00:33:02] terme de puce. Et tu parleras de ZML
+[00:33:04] parce que je sais que ZDML à un moment
+[00:33:05] dans une autre émission, mais c'est
+[00:33:06] exactement ce que vous essayez de faire.
+[00:33:08] Euh et donc bah de l'autre côté, on a
+[00:33:10] quoi ? Donc donc on a eu plusieurs
+[00:33:12] annonces là intéressantes. On a eu des
+[00:33:13] lancements, on a eu Mistral Gradium et
+[00:33:16] on a Huma là qui qui fait qui fait des
+[00:33:18] choses intéressantes. Bah l'idée l'idée
+[00:33:19] c'est de dire un peu qu'est-ce qui
+[00:33:20] qu'est-ce qu'il ont sorti. Alors Mistral
+[00:33:22] ils ont sorti Mistral 3, ça a été
+[00:33:24] annoncé par Arthur Mench derrière. Donc
+[00:33:26] Mistral Mistral 3 c'est quoi ? C'est un
+[00:33:28] ensemble de de modèles c'est
+[00:33:30] grand large pour 495 milliards de
+[00:33:32] paramètres. Là, ils ont ministral le
+[00:33:34] petit, c'est ça. Ils ont tout et puis
+[00:33:36] toutes leur gamme toute la gamme stral
+[00:33:39] Pixal, Matstral
+[00:33:43] honnêtement super mode. [rires]
+[00:33:46] Honnêtement, ton horoscope généré paral,
+[00:33:51] il y a moyen que tu fasses pas mal de
+[00:33:53] C'est un bon business à mon avis. Alors,
+[00:33:54] je connais deux trois stades sur ce
+[00:33:55] sujet-là, je peux vous confirmer mais
+[00:33:58] non, écoute, moi je je très bon modèle
+[00:34:01] euh état de l'art sur les modèles dit ce
+[00:34:03] qu'on appelle de non raisonnement. C'est
+[00:34:04] pas des modèles de raisonnement donc
+[00:34:06] c'est pas ceux où on a le petit truc où
+[00:34:07] on attend euh et particulièrement open
+[00:34:09] source.
+[00:34:10] Ouais. Donc moi je considère open weight
+[00:34:12] s'il te plaît
+[00:34:15] voudrais de
+[00:34:16] open sour open weight tu rappelles la
+[00:34:17] différence
+[00:34:18] en fait normalement dans l'idée de
+[00:34:20] l'open source et quand tu prends les
+[00:34:21] définitions de l'open source c'est que
+[00:34:22] tu as tout pour reproduire la même chose
+[00:34:25] c'estd on te donne toutes les informes
+[00:34:27] or là tous les modèles sont des open
+[00:34:29] weight c'estàd qu'on te donne euh
+[00:34:32] le résultat de l'entraînement tu peux
+[00:34:33] l'utiliser comme de l'open source un peu
+[00:34:35] comme tu veux mais on t'a pas donné
+[00:34:38] la la recette deation ingas tu asas pas
+[00:34:41] les ingrédients, tu as pas la recette
+[00:34:42] mais tu as la photo du truc final quoi.
+[00:34:44] Ouais, mais surtout tu peux l'utiliser
+[00:34:44] comme tu veux. Donc c'est pas mal, c'est
+[00:34:46] très bien mais c'est pas de l'open
+[00:34:47] source, c'est quand même vrai. Mais du
+[00:34:49] coup voilà, état de l'art sur le sur le
+[00:34:51] sur les modèles ce qu'on appelle de non
+[00:34:53] raisonnement. Donc moi en ce qui me
+[00:34:54] concerne comme on dit, we are so back.
+[00:34:57] Euh donc félicitations à eux, c'est une
+[00:35:00] c'est une très belle réussite et j'en
+[00:35:02] veux preuve le fait que euh amécorne
+[00:35:05] française
+[00:35:06] voilà non mais nos amis d'autres atti
+[00:35:08] [rires] 12 12 milliards quoi.
+[00:35:09] Je crois que ça vaut plus 16 non dollar
+[00:35:14] mais non mais j'en veux pour preuve le
+[00:35:16] que que nos amis d'outre atlantique les
+[00:35:18] compar maintenant à des modèles qui sont
+[00:35:20] autre chose. des modèles de raisonnement
+[00:35:22] euh du coup voilà pour un petit peu
+[00:35:24] biser la comparaison et voilà ça veut
+[00:35:25] dire qu'il faut quelque chose de plutôt
+[00:35:26] bien.
+[00:35:27] Puis le Marseillais que je suis
+[00:35:28] maintenant il est content qu' s'appelle
+[00:35:29] Mistral.
+[00:35:30] Voilà [rires]
+[00:35:30] et Mistral c'est pas du vin.
+[00:35:33] Prochaine boîte s'appelle Tramontania
+[00:35:34] quoi.
+[00:35:34] Tramonia c'est au-dessus [rires] c'est
+[00:35:36] moins bien mais c'est moins fort mais
+[00:35:38] c'est cool quoi.
+[00:35:39] Donc non il y a eu Mistral il y a eu
+[00:35:40] voilà Gradium incroyable modèle de voix
+[00:35:43] donc ce qu'on appelle du voice to voice
+[00:35:46] qui était à l'origine ce qui avait été
+[00:35:47] fait sur Qutai et Moshi quoi.
+[00:35:49] Exactement. Exactement. C'est bon, c'est
+[00:35:51] pas c'est pas des gens qui viennent qui
+[00:35:53] débarquent, hein. C'est des gens qui ont
+[00:35:54] énormément de d'expérience dans le
+[00:35:56] domaine chez Deep Mind, bon chez tout ce
+[00:35:58] qui va bien. Euh et l'approche qu'ils
+[00:36:01] avaient euh fondamental, plus puriste,
+[00:36:03] on va dire, moins incrémental, moins
+[00:36:04] pragmatique euh qu'avait un openai, qu'
+[00:36:07] avait jusqu'à présent, c'est que eux,
+[00:36:08] ils font vraiment du son vers du son. Le
+[00:36:11] modèle est entraîné du son vers du son.
+[00:36:13] Et ce qui est quand même assez fou pour
+[00:36:15] l'avoir essayé euh bon il y a il y a
+[00:36:16] quelques il y a quelques mois, c'est que
+[00:36:18] à un moment donné, on commence à se
+[00:36:20] poser la question si on parle à
+[00:36:21] quelqu'un. Alors moi, je sais très bien
+[00:36:23] que non, mais moi ça m'est arrivé des
+[00:36:24] gens qui rentrent dans la pièce pendant
+[00:36:25] que je parlais et ils me disent "Tu
+[00:36:26] parles à qui ?" Je dis à un modèle et je
+[00:36:28] les vois devenir tout blanc. Pour ceux
+[00:36:29] qui savent pas, en fait souvent tous les
+[00:36:31] choses qui sont en son tout son, ils
+[00:36:33] font ils prennent le son, ils
+[00:36:34] transforment en texte, ils font du LLM
+[00:36:36] sur le texte, donc ils font du
+[00:36:37] du speech to text
+[00:36:39] du whisper, ensuite ils font un LM
+[00:36:41] classique et ensuite ils font du tex to
+[00:36:43] speech notamment Eleven Labs, tu vois
+[00:36:45] qui qui est aussi une grosse startup
+[00:36:48] européenne quand même.
+[00:36:50] Et là eux ils font vo
+[00:36:53] sur la latence, c'est pas mal parce que
+[00:36:54] tu as l'impression que c'est une vraie
+[00:36:55] conversation. tu as le problème de la
+[00:36:56] latence, mais la latence, elle a été
+[00:36:58] quelque part réduite. Alors la la la
+[00:37:01] limite maximale de latence avant qu'il y
+[00:37:02] ait un problème de conversation, c'est à
+[00:37:03] peu près 300 miseondes. C'est ce qui est
+[00:37:05] à peu près gardé comme un je sais que
+[00:37:07] toi dans dans le real time mais
+[00:37:09] conversationnel, le vrai problème pour
+[00:37:11] moi qui avait ces modèles là, c'est que
+[00:37:13] on avait des conversations avec eux qui
+[00:37:14] étaient quand même très
+[00:37:15] transactionnelles. C'est-à-dire qu'on
+[00:37:17] parle, il te répond. L'avantage quand
+[00:37:19] même du modèle euh du coup à l'époque
+[00:37:21] Mochi de donc de QAI et maintenant de
+[00:37:23] Gradium, c'est que vu que c'est
+[00:37:24] permanent en fait le modèle peut te
+[00:37:26] répondre pendant que tu lui parles et tu
+[00:37:28] crées ta pensée et ça donne un effet
+[00:37:30] quand même de fluidité qui est quand
+[00:37:31] même assez pour moi vraiment proche de
+[00:37:33] de la conversation avec l'être humain et
+[00:37:36] on peut se parler en même temps que on
+[00:37:37] parle quoi.
+[00:37:37] Absolument comme on fait tu vois [rires]
+[00:37:40] mais l te couper et tu la coupes elle
+[00:37:42] s'arrête immédiatement elle continue pas
+[00:37:43] la cour. Voilà, parce que là si vous
+[00:37:44] faites les faites l'essai à nos à nos
+[00:37:47] chers auditeurs avec Open quand il se
+[00:37:49] met à répondre et qu'on et qu'on
+[00:37:50] rerépond, il s'arrête déjà, il s'arrête
+[00:37:53] pour pas se contaminer
+[00:37:54] mais il s'arrête aussi pour parce que
+[00:37:55] bah voilà le là Mochi n'a pas ce
+[00:37:57] problème, le modèle de Gradium n'a pas
+[00:37:59] ce problème. Ils ont fait d'ailleurs une
+[00:38:00] démo sur scène incroyable avec un petit
+[00:38:02] robot. Maybe accent accent.
+[00:38:08] Salut, je suis Alain, ton pote de
+[00:38:10] Québec. On va danser en français
+[00:38:11] maintenant. C'est ça. Allez, bouge les
+[00:38:13] hanches, respire et laisse la musique te
+[00:38:15] guider.
+[00:38:16] Parce que derrière, il y a pas que un
+[00:38:17] modèle de voix, il y a aussi un LM pour
+[00:38:19] le savoir, le raisonnement.
+[00:38:20] C'est assez bluffant. Ils ont annoncé
+[00:38:22] une très belle levée de fond. We are so
+[00:38:24] back encore.
+[00:38:26] En fait, ce qui est quand même très
+[00:38:27] cool, c'est que tu te rends compte quand
+[00:38:29] même et Cocor en peu c'est que bon, tu
+[00:38:30] as les Américains, les quatre cinq gros
+[00:38:33] Américains, tu as deux trois labo
+[00:38:35] chinois Dipsy Quen et après on pourra
+[00:38:37] discuter lesquel, mais c'est ce France,
+[00:38:39] tu as quand même encore des choses qui
+[00:38:41] se passent et et qui tirent l'Europe
+[00:38:43] quoi. Donc la troisème voix, elle est
+[00:38:44] vraiment là. Et
+[00:38:45] trème voix.
+[00:38:46] Ouais, tu as vu ?
+[00:38:47] Bravo. Deuxème voix.
+[00:38:49] Ah, la pile s'est barré donc je pense
+[00:38:51] que c'est mort.
+[00:38:54] 3è voix, c'est pas mal ça. 3è voix. Bah
+[00:38:56] ouais et surtout euh c'est ça je pense
+[00:38:58] qui va d'arriver pas mal de l'attaque
+[00:39:01] européenne et française autour de
+[00:39:03] vraiment avoir une vraie troisème voie
+[00:39:05] européenne souveraine. Et et ce qui est
+[00:39:06] cool c'est que on parlait d'open tout à
+[00:39:08] l'heure code rouge qui se recentre sur
+[00:39:10] le chat et ben ça laisse des fenêtres
+[00:39:12] ouvertes sur là où ils sont plus
+[00:39:13] potentiellement sur la voie ou autre
+[00:39:14] chose et ça fait à cuta peut-être que la
+[00:39:16] multimodalité
+[00:39:17] la robotique
+[00:39:17] la robotique
+[00:39:18] la robotique
+[00:39:19] les modèles du monde comme on appelle
+[00:39:20] les world models
+[00:39:21] avec peut-être quelques annonces d'ici
+[00:39:23] les prochaines semaines qui vont faire
+[00:39:25] de bien plaisir c'était un peu la
+[00:39:26] question hier dans K Apple Puls euh on a
+[00:39:30] j'ai quand même posé la question on
+[00:39:31] stage c'est quoi un world model parce
+[00:39:32] que ce qui est un peu embêtant c'est que
+[00:39:33] tout le monde dit qu'ils vont faire des
+[00:39:34] word model tout le monde pas la même
+[00:39:37] compréhension définition de ce que c'est
+[00:39:39] mais c'est vrai que tu vois il y a il y
+[00:39:41] a Lequin qui dit bah en fait les LLM ça
+[00:39:43] va pas être suffisant pour atteindre la
+[00:39:45] GI la Global Intelligence il y a
+[00:39:48] beaucoup de gens qui disent bah en fait
+[00:39:49] il faut avoir une vraie compréhension
+[00:39:50] parce que LLM c'est pas suffisant il y a
+[00:39:52] beaucoup de discussions sur comprendre
+[00:39:54] le monde. Il y a General Intuition. Donc
+[00:39:55] il y a il y a beaucoup de choses qui se
+[00:39:56] passent là-dessus et je pense que
+[00:39:57] l'Europe c'est euh et notamment la
+[00:40:00] France qui le le le point
+[00:40:02] et puis euh il y a Yan Lequin qui a
+[00:40:04] annoncé euh je crois hier on stage que
+[00:40:06] euh bah sa prochaine sa prochaine boîte
+[00:40:10] de voilà pour laquelle il est parti de
+[00:40:11] MTA allait être incorporé en France en
+[00:40:14] France
+[00:40:15] et en fait et d'ailleurs mais mais
+[00:40:16] il a annoncé on stage donc
+[00:40:18] non mais et puis c'est
+[00:40:19] et puis c'est un entrepreneur français
+[00:40:20] c'estàdire que les annonces moins il les
+[00:40:22] respecte
+[00:40:22] et puis et puis celle et puis en même
+[00:40:24] pour ceux qui qui n'ont pas de conteste
+[00:40:26] quand même. Yan Lequin, c'est un des
+[00:40:27] grands-pères euh il est pas si je le
+[00:40:30] grand patron 89 quand même de de Lia,
+[00:40:35] c'est entre autres sur son travail que
+[00:40:38] c'est pas c'est pas Luc Julia le père de
+[00:40:39] lien.
+[00:40:41] Allez allez euh changement de [rires]
+[00:40:44] changement
+[00:40:46] de sujet. Non et tu parlais de donc de
+[00:40:48] robotique world models. On a
+[00:40:51] des puces par des puces absolument
+[00:40:53] incroyable. Vissorac a annoncé il y a
+[00:40:54] quelques semaines son fameux tapeout.
+[00:40:57] Absolument chez TSMC.
+[00:40:58] Chez TSMC 5 nanom
+[00:41:01] euh donc accès à de la technologie quand
+[00:41:03] même assez frontière. Bon moi je lis je
+[00:41:07] lis les spec, je suis je suis vendu
+[00:41:08] hein. Donc bravo à eux.
+[00:41:11] Je suis vendu en tout cas à l'histoire.
+[00:41:13] Donc moi donner mon argent. Non, mais
+[00:41:15] bravo à eux aussi quand même parce que
+[00:41:16] on parle quand même de sujets qui sont
+[00:41:18] quand même extrêmement complexes. Euh,
+[00:41:21] ils ont quand même la reconnaissance euh
+[00:41:23] voilà, avoir accès à du 5omè chez TSMC,
+[00:41:26] c'est pas toi qui tape à la porte qui a
+[00:41:27] accès. Ils avaient quand même euh un un
+[00:41:29] beau poids et puis ils ont je crois euh
+[00:41:30] annoncé aussi euh une levée de fond euh
+[00:41:33] pour soutenir ça. On attend de voir les
+[00:41:35] prototypes l'année prochaine mais bravo
+[00:41:37] à eux. Et dernière arme de dans la
+[00:41:40] contre-attaque, bah c'est une boîte qui
+[00:41:41] est tout au fond, tout à droite là.
+[00:41:43] Uma, c'est Uma
+[00:41:44] Oma qui est fait des humanoïdes. Et
+[00:41:46] alors donc bon, je viens de comprendre
+[00:41:48] le nom. Humanoïde. Non, c'est Humanity.
+[00:41:51] Ah voilà voilà. Mais tu as pas mal
+[00:41:54] d'autres boîtes de robot en
+[00:41:55] non mais en fait moi ce que j'aime bien
+[00:41:56] avec Uma c'est que il a une approche en
+[00:41:59] tout cas comment Remy l'incarne. Alors
+[00:42:01] c'est pas que Remy évidemment mais comme
+[00:42:03] Remy on a parlé Remy Caden de l'ancien
+[00:42:06] de de Hugging Face mais bon il y a tout
+[00:42:08] un tas de l'équipe ont un ex huging face
+[00:42:11] un ex Nvidia un ex Tesla tous des ex il
+[00:42:15] manque tous des phases polytechniqu ils
+[00:42:16] sont tous ex ce qui est hyper
+[00:42:17] intéressant c'est que ils ont vraiment
+[00:42:19] une approche euh déjà premièrement que
+[00:42:21] la robotique c'est pas le futur c'est
+[00:42:23] maintenant moi je suis assez fan donc on
+[00:42:26] n'est pas vraiment dans le truc
+[00:42:27] futuriste, on n'est pas dans le 63 PO
+[00:42:28] même si hein ça ça ressemble Mais c'est
+[00:42:31] pas quelque chose de demain, c'est
+[00:42:32] quelque chose d'aujourd'hui. Et
+[00:42:33] deuxièmement, moi je trouve qu'ils ont
+[00:42:35] une approche quand même qui est qui est
+[00:42:36] qui est assez courageuse euh peut-être
+[00:42:38] même à la limite un petit peu du du
+[00:42:40] contre-courant, c'est que eux ils
+[00:42:42] s'intéressent autant, on va dire aux
+[00:42:43] articulations, aux joints
+[00:42:45] que au modèle exactement qu'au modèle du
+[00:42:47] monde. et ils ont pour ceux qui auront
+[00:42:49] l'occasion de de venir les voir des
+[00:42:52] démos de choses qui paraissent un petit
+[00:42:54] peu voilà d'épaules de coude qui sont
+[00:42:57] absolument incroyables parce que c'est
+[00:42:58] des sujets qu'on qu'on se posait pas et
+[00:43:00] puis évidemment une fois qu'on leur a
+[00:43:01] parlé bah les problèmes chez les autres
+[00:43:03] on les voit partout.
+[00:43:04] C'est c'est pas le terme quoi. C'est
+[00:43:05] Ah non non [rires] c'est un vrai robot
+[00:43:08] et mais c'est les anciens de le robot
+[00:43:10] chez Ging Face fait le robot chez Ging
+[00:43:12] Face
+[00:43:14] tout ça. Donc bah écoute donc qu'est-ce
+[00:43:16] qui se passe là ? On a allez on va pas
+[00:43:18] dire qu'op est facile, on va pas dire
+[00:43:20] que Nvidia est challengé, il valent
+[00:43:22] quand même 5000 milliards à l'heure à
+[00:43:23] laquelle on parle. 49 4300 non mais euh
+[00:43:28] ouais ou 5002 plutôt. quand il
+[00:43:30] valit 3000 et que les mecs disaient
+[00:43:31] c'est le plateau, ça ira pas plus haut.
+[00:43:33]  mais ça monte les arbres montent
+[00:43:34] pas jusqu'au ciel mais Nvidia on
+[00:43:36] sait pas qu s'arrêter. Mais donc mais il
+[00:43:39] y a il y a une place il y a une place
+[00:43:40] pour l'Europe sur
+[00:43:41] plus qu'une place il y a une opportunité
+[00:43:43] en fait surtout je pense que tu vas
+[00:43:44] avoir une multipol polarisation du monde
+[00:43:47] qui fait que il va avoir des des zilos
+[00:43:50] différents et qu'on va pas être euh
+[00:43:53] forcément winner comme on a eu et puis
+[00:43:56] les Européens vont commencer à se rendre
+[00:43:57] compte que les Américains sont plus
+[00:43:58] forcément alignés géopolitiquement
+[00:44:01] militairement et donc technologiquement
+[00:44:03] avec les Européens. Et donc pas mal de
+[00:44:05] gens se posent la question disant
+[00:44:06] peut-être qu'on va arrêter d'envoyer
+[00:44:07] tout notre argent dans la technologie
+[00:44:08] américaine et en développer. Mais
+[00:44:09] quelque part, moi j'ai envie j'ai envie
+[00:44:10] de dire quelque part tant mieux puisque
+[00:44:12] la contrainte c'est quand même vachement
+[00:44:13] plus facile que la discipline et donc
+[00:44:17] voilà ouais je voilà je acheter mon
+[00:44:20] livre [rires] mais acheter mon livre
+[00:44:22] c'est voilà
+[00:44:23] sur Amazon sur Amazon
+[00:44:26] 10 exemplaires
+[00:44:27] mais que sur Amazon parce que les frais
+[00:44:29] de por et euh et mais mais voilà c'est
+[00:44:31] quand même vachement plus vachement plus
+[00:44:33] facile et bah il y a pas de secret je
+[00:44:36] dis pas que c'est c'est à cause en tout
+[00:44:38] cas on a des On a on a quand même un
+[00:44:40] sacré paquet de choses qui se passe.
+[00:44:41] Elle se passe pas dans le vide, c'est
+[00:44:43] des gens qui les incarnent. Et donc
+[00:44:45] bravo à bravo à eux parce que c'est pas
+[00:44:48] facile et l'opportunité est grande donc
+[00:44:49] tant mieux
+[00:44:50] quand même il faut qu'il y ait un peu
+[00:44:51] plus d'argent qui soit mis dans la
+[00:44:53] techque européenne. Donc faut aussi que
+[00:44:55] les gouvernements mais surtout les
+[00:44:57] grosses entreprises du CAC 40, les
+[00:44:59] Allemandes, les arrêtent d'acheter que
+[00:45:01] de l'Américain et réinjecte de l'argent
+[00:45:03] dans les dans les entreprises
+[00:45:05] européennes.
+[00:45:05] Tu le vois l'entrepreneur qui est en
+[00:45:06] train de lever des fonds là, tu le sens
+[00:45:08] ? Tu le sens ?
+[00:45:09] C'est un point lui et moi on n'est pas
+[00:45:10] d'accord. Je pense qu'ils le feront mais
+[00:45:11] parce que c'est pas parce que c'est
+[00:45:12] français parce que c'est bien.
+[00:45:14] Ouais mais non parce que il y a une
+[00:45:16] question, ils le feront parce que c'est
+[00:45:17] bien mais en fait tu as une tu as
+[00:45:19] toujours une adhérence. On a toujours
+[00:45:20] fait comme ça. Alors on continue j'ai
+[00:45:22] acheté du Microsoft. Alors je continue à
+[00:45:23] acheter du Microsoft.
+[00:45:24] Et ben et ben j'ai envie de te dire la
+[00:45:25] question. Mettons notre énergie sur
+[00:45:26] comment faire en sorte que c'est ce soit
+[00:45:29] acheter autre qui soit vu comme quelque
+[00:45:31] chose de contrariant de contrariant. Ça
+[00:45:33] y est, tu vois, même moi je fais un
+[00:45:34] anglicisme
+[00:45:35] euh et faire en sorte que ce soit
+[00:45:37] justement acheter le meilleur truc euh
+[00:45:39] il se trouve qu' il se trouve qu'il est
+[00:45:40] français qu'il soit vu comme le truc à
+[00:45:42] évidemment à faire sous risque de et ben
+[00:45:45] je vous propose d'en parler au prochain
+[00:45:46] épisode parce que je pense que c'était
+[00:45:48] déjà très riche. C'était à la French
+[00:45:50] donc le podcast qui parle pas de French
+[00:45:52] mais de tech à la French. à la semaine
+[00:45:55] prochaine.

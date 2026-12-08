@@ -1,0 +1,2158 @@
+Chacun son IA, une IA pour chacun, et en open source.
+https://www.youtube.com/watch?v=qskluMdyVFg
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:02] a une certaine idée de la tech. Moi, je
+[00:00:03] vous pose une question aujourd'hui.
+[00:00:05] Imaginez un monde où Li ne se contente
+[00:00:06] plus juste d'envoyer vos emails, mais
+[00:00:08] les rédigees, les classes, prend des
+[00:00:09] décisions à bonne place qui peuvent
+[00:00:11] aller jusqu'à des décisions financières
+[00:00:13] qui a accès à vos comptes en banque et
+[00:00:14] qui vous assistent dans toutes vos
+[00:00:15] tâches quotidiennes. Bah, c'est plus la
+[00:00:16] science-fiction parce qu'aujourd'hui,
+[00:00:17] c'est le mouvement de la personnal AI
+[00:00:20] qui a été démocratisé par Open Clow qui
+[00:00:22] vraiment crée le passage de l'IA outil à
+[00:00:24] l'IA agent. Alors simple assistant
+[00:00:26] personnel ou premier pas vers une
+[00:00:28] économie gérée par les machines, on
+[00:00:30] plonge dans les coulisses du phénomène
+[00:00:31] open clow entre record de star sur
+[00:00:33] Geitub et syndicat de robot. C'est parti
+[00:00:36] et on y va sans prendre de pincettes.
+[00:00:55] Vous en avez sûrement entendu parler.
+[00:00:56] Open Clow, c'est le projet qui a eu le
+[00:00:58] plus de star sur Geitub dans l'histoire.
+[00:01:00] Il vient de dépasser Docker et React.
+[00:01:02] Ah ouais. C'est combien React
+[00:01:04] ? moins queen [rires]
+[00:01:07] moins que open 265000 je crois un truc
+[00:01:09] comme ça quand même. Donc donc voilà
+[00:01:11] donc Open Clow qui vient de dépasser
+[00:01:13] Docker React et qui est aujourd'hui le
+[00:01:14] projet le plus populaire sur sur Geitub
+[00:01:16] qui s'appelait pas Open Clow avant qui
+[00:01:18] s'appelait d'abord Cloud Code
+[00:01:19] Cloud code
+[00:01:20] hein donc c'était ça d'abord
+[00:01:22] avec mais aw AWD
+[00:01:23] cloud code
+[00:01:24] cloud code qui s'est fait poursuivre
+[00:01:27] plus ou moins justice par Claude qui lui
+[00:01:29] a dit attends c'est un peu ouais qui lui
+[00:01:31] a dit tu es gentil
+[00:01:32] open
+[00:01:32] du coup c'est devenu molt botol bot et
+[00:01:35] après open cloud
+[00:01:37] et après open cloud pour garder l'aspect
+[00:01:38] ouvert et regarder l'aspect cloud,
+[00:01:41] l'aspect l'aspect crab
+[00:01:44] l'aspect l'aspect Claude sans le nom.
+[00:01:48] Voilà, on va pas voilà mais c'est une
+[00:01:50] c'est une histoire de fou. C'est une
+[00:01:51] histoire de fou. Vous vous avez comment
+[00:01:53] vous l'avez vécu cette histoire de la
+[00:01:55] hype tout ça ?
+[00:01:56] Euh bah plutôt bien. Moi je moi je vis
+[00:01:58] bien. [rires]
+[00:02:01] Conoisseur
+[00:02:03] en vrai ce qui ce qui est rigolo, c'est
+[00:02:05] que moi ce que j'aime beaucoup c'est que
+[00:02:06] bah c'est un projet open source. Euh
+[00:02:09] c'est un projet open source pour le
+[00:02:10] grand public. Euh c'est un projet open
+[00:02:12] source dans lequel il y a une mascotte
+[00:02:14] qui est quand même euh qui est quand
+[00:02:15] même assez visible. Euh et c'est une et
+[00:02:18] c'est un projet qui euh embête un peu
+[00:02:21] des grosses boîtes donc euh de de la
+[00:02:23] tech américaine. Donc ouais je sais pas,
+[00:02:24] j'aime bien quoi. Puis j'ai quelques
+[00:02:25] petits euh parallèles avec VLC donc ça
+[00:02:28] me plaît. Il faut juste rappeler que il
+[00:02:31] y a rien il y a rien dans Open Clow qui
+[00:02:33] soit
+[00:02:35] nouveau quoi. Et ça c'est important de
+[00:02:37] le dire. Euh c'est une révolution euh
+[00:02:39] d'usage, mais finalement des agents des
+[00:02:42] MCP euh être capable de contrôler avec
+[00:02:44] un chat euh des trucs que on en avait
+[00:02:46] parlé il y a il y a déjà un bout de
+[00:02:47] temps euh sur aller commander tes
+[00:02:49] billets d'avion, tu n'es pas obligé
+[00:02:50] d'utiliser Open Clow euh là-dessus. Par
+[00:02:53] contre, ce qui est vrai que ce qu'ils
+[00:02:54] ont fait qui est une vraie révolution
+[00:02:56] d'usage, c'est que il y a un système de
+[00:02:57] plugin qui est assez bien fait assez
+[00:02:59] bien fait hein plutôt que d'avoir
+[00:03:00] hébergé des MCP serveurs près partout.
+[00:03:03] euh il a réussi à avoir une certaine
+[00:03:04] communauté en fait euh qui fait que ben
+[00:03:06] un peu comme les plugins de VLC, tu as
+[00:03:08] plein de gens qui rajoutent des
+[00:03:09] fonctionnalités et en fait c'est la
+[00:03:11] fonctionnalité qui est nécessaire pour
+[00:03:12] toi qui va faire que tu vas basculer.
+[00:03:15] Euh et puis euh c'est vraiment orienter
+[00:03:18] euh euh les humains normaux pour le
+[00:03:20] faire tourner sur ton téléphone, le
+[00:03:22] faire tourner sur un serveur récent mais
+[00:03:25] qui soit pas hein une H1. Donc ouais,
+[00:03:28] c'est j'ai trouvé ça très cool. Je suis
+[00:03:31] un je suis un utilisateur. Quand on
+[00:03:33] entend les gens me disent "Attention,
+[00:03:34] c'est une révolution, c'est l'IA
+[00:03:36] d'action qui vient d'être inventé." Non
+[00:03:38] non, on se calme, on se calme. C'est
+[00:03:40] peut-être un très très bon packaging
+[00:03:42] mais et ça c'est très très cool. Mais de
+[00:03:44] la même façon que quand on a quand les
+[00:03:45] gens ont lancé VLC, il y avait des
+[00:03:47] lecteurs vidéos avant et il y en aura
+[00:03:48] après. Voilà. Donc il faut quand même
+[00:03:51] garder bonne mesure. Ça
+[00:03:53] ça ouvre l'enjeu li personnel quoi. En
+[00:03:56] tout cas li quoi.
+[00:03:57] Oui mais comme tu dis c'est je pense
+[00:04:00] c'est le bon terme que tu emplois une
+[00:04:01] révolution d'usage ça montre que en fait
+[00:04:04] la chaîne de valeur est pas statique.
+[00:04:06] C'estàd que là, on parle quand même du
+[00:04:08] projet à ma connaissance en tout cas le
+[00:04:11] plus populaire d'un point de vue en tout
+[00:04:13] cas la vélocité donc de star après ça
+[00:04:16] veut dire ce que ça veut dire mais de
+[00:04:18] l'histoire
+[00:04:20] et de et de loin d'ailleurs qui est
+[00:04:22] finalement comme à chaque fois
+[00:04:23] c'est-à-dire que c'est un vrai produit
+[00:04:25] c'est-à-dire c'est un packaging de
+[00:04:27] techno bien fait et puis faut dire aussi
+[00:04:29] que le type qui l'a fait c'est pas un
+[00:04:32] type qui débarque de n'importe où
+[00:04:33] c'était le créateur de PS PDF kit qui
+[00:04:36] était euh moi un truc, moi je le suivais
+[00:04:38] euh à ce titre à la base euh euh qui
+[00:04:41] était un moteur en fait euh pour PDF
+[00:04:44] donc c'est quand même assez précis hein
+[00:04:46] mais euh et qui avait été mo successful
+[00:04:50] avec ça quoi.
+[00:04:51] Il avait revendu euh 100 millions son
+[00:04:52] truc. Ouais. Alors, je sais plus c'était
+[00:04:55] un gros truc un vrai truc. Non, c'était
+[00:04:57] un c'était un un vrai truc. Enfin
+[00:04:58] surtout c'était bien fait PSPDF kit donc
+[00:05:01] il débarquait pas et je me souviens au
+[00:05:04] début ouais je le de le voir
+[00:05:05] expérimenter expérimenter avec ça alors
+[00:05:08] après bon dire ce qui a déclenché
+[00:05:11] pourquoi celui-là est pas un autre c'est
+[00:05:13] toujours on pour toujours refaire le
+[00:05:14] match quoi. Mais euh je trouvais en tout
+[00:05:17] cas l'approche marrante. Moi c'est
+[00:05:18] quelque chose personnellement que
+[00:05:19] j'aurais pas fait donner accès à toutes
+[00:05:21] les ailes à mon ordi. Mais lui il l'a
+[00:05:24] fait en mode je fais un produit et
+[00:05:26] encore une fois c'est pas quelqu'un qui
+[00:05:27] débarque dans la productisation, c'est
+[00:05:30] quelqu'un qui savait faire des produits
+[00:05:31] donc pas que la tech quoi, mais vraiment
+[00:05:32] les produits avec la tech et ça a bien
+[00:05:35] fonctionné et tant mieux et tant mieux
+[00:05:36] pour lui. Petite histoire Peter
+[00:05:37] Steinberger d'où le PS PDF kit Ouais
+[00:05:41] ouais.
+[00:05:41] Ah oui donc c'est pour ça que PSD le mec
+[00:05:44] qui met son nom pour pas PS Open Cloud.
+[00:05:48] Mais non. Donc donc Peter ouais, il a il
+[00:05:51] raconte dans les dans pour l'histoire
+[00:05:53] mais que il a il a pas écrit une ligne
+[00:05:55] de code, il les a juste il l'a fait à la
+[00:05:57] voix, il a tout fait à la voix pendant
+[00:05:59] plusieurs mois en mode side project et
+[00:06:01] puis au final ça a appris quoi avec
+[00:06:04] cette idée de l'IA personnel qu'on va
+[00:06:05] chacun avoir une IA locale que je peux
+[00:06:07] héberger où je veux sur mon ordinateur,
+[00:06:09] sur un serveur à moi, sur un VPS et qui
+[00:06:12] va pouvoir travailler pour moi. Je peux
+[00:06:13] en avoir une 2 3 10. Mais c'est pas
+[00:06:15] c'est pas une idée nouvelle hein,
+[00:06:16] d'avoir des agents tu à l'origine un des
+[00:06:20] premiers trucs c'était un peu le comment
+[00:06:21] s'appelait Google Now là sur Android où
+[00:06:24] vraiment il commençait à te faire
+[00:06:25] vraiment ton assistant l'assistant
+[00:06:26] personnel dès qu'on a eu le lia on en a
+[00:06:28] parlé très très vite et des des projets
+[00:06:31] de ce style là il y en a eu plein
+[00:06:32] d'autres mais lui
+[00:06:34] je pense qu'il a vraiment bien réussi la
+[00:06:36] partie plugin et embarquer la communauté
+[00:06:39] et que c'était globalement assez facile
+[00:06:41] d'aller l'étendre parce que c'est ça le
+[00:06:42] problème c'est qu'en fait finalement tu
+[00:06:43] pouvais déjà le faire avec Mistral avant
+[00:06:46] avec des MCP et cetera, mais juste le le
+[00:06:48] le bundling est est pratique et
+[00:06:50] l'extension est pratique jusqu'au moment
+[00:06:52] où tu as bah justement tout le monde qui
+[00:06:53] fait l'extension qui va bien.
+[00:06:54] Moi moi n'empêche la majorité des fois
+[00:06:56] que j'en parlais parce que en faisant
+[00:06:57] des cons, je suis d'être à la pointe de
+[00:06:59] tous les sujets que j'en parlais même
+[00:07:00] des dev expérimentés, il disait mais on
+[00:07:01] peut le faire mais on peut le faire. Bon
+[00:07:02] les dev disent souvent on peut le faire.
+[00:07:03] Oui, mais parce que c'est toujours la
+[00:07:04] dualité entre la tech et le produit.
+[00:07:07] Mais mais là, j'avais l'impression que
+[00:07:08] c'était à la fois le fait que bon, ce
+[00:07:09] soit packagé, il y a un système de
+[00:07:11] plugin, de skills qui soit où on sent
+[00:07:14] que ça va évoluer que et tout et puis il
+[00:07:17] y a aussi l'atteint une masse critique.
+[00:07:18] Beaucoup de gens on se dit on va
+[00:07:19] contribuer, ça y est, c'est le projet
+[00:07:20] auquel on va aller, c'est pas le
+[00:07:21] meilleur, c'est il y a
+[00:07:23] on sait même pas si c'est le meilleur en
+[00:07:24] fait, c'est même pas la question. Ça se
+[00:07:25] trouve c'est le meilleur, ça se trouve
+[00:07:26] c'est pas le meilleur mais c'est
+[00:07:28] on s'en fiche en fait. Mais il a réussi
+[00:07:29] ce mélange un peu bizarre de les
+[00:07:31] utilisateurs y ont cru, les développeurs
+[00:07:33] y ont cru en mettant des skills dessus,
+[00:07:35] tu vois. Et donc au fond, on se dit "Ben
+[00:07:36] allez, c'est celui-là qui va gagner." Ça
+[00:07:38] fait penser un peu à Command CP avec
+[00:07:39] Tropic quoi. C'est fondamentalement,
+[00:07:41] c'est pas le meilleur standard qu'aurait
+[00:07:42] pu exister.
+[00:07:44] Ouais, mais après c'est comme toujours,
+[00:07:45] il y a toujours un sujet de de de de
+[00:07:47] packaging euh de sur quoi ça tourne. Ce
+[00:07:50] qui est intéressant dans le cas dans
+[00:07:52] dans dans son cas, c'est que ça a aussi
+[00:07:53] poussé le côté euh tu sais, les gens
+[00:07:56] acheter des Mac Mini et tout. Euh
+[00:07:58] pénurie Mac Mini soitdisant.
+[00:07:59] Oui, en plus. Ouais, mais parce que euh
+[00:08:02] dire tiens, tu déploies un container
+[00:08:04] Cubernis ou un un container ou un VPS,
+[00:08:08] c'était moins sexy. Il y avait un côté
+[00:08:09] incarné du truc où les gens avaient leur
+[00:08:11] Mac. On voyait souvent sur Twitter des
+[00:08:14] screenshots de gens tu sais qui ont des
+[00:08:16] des agents et puis tu sais ils disent
+[00:08:17] non mais genre ouais ou des tours de Mac
+[00:08:18] ou genre trois Mac Mini et puis ils
+[00:08:20] disent alors lui c'est le dev, lui c'est
+[00:08:21] le financier, lui c'est pourquoi faire
+[00:08:23] ça avec trois Mac Mini au lieu d'un bon
+[00:08:25] ça n'a aucun sens surtout que ça appelle
+[00:08:26] lesp cloud derrière ou n'importe quoi
+[00:08:28] donc maiscarnation
+[00:08:31] mais exactement et il y a en tout cas je
+[00:08:33] pense et il y a un il y a eu aussi ce
+[00:08:36] truc là qui s'est branché par-dessus
+[00:08:37] c'est-à-dire avec un petit un truc un
+[00:08:40] peu fusi avec des gens qui faisait
+[00:08:41] tourner des AI loca locals. Euh la
+[00:08:44] communauté des des local AI comme on
+[00:08:46] dit, elle est très orientée Macrement
+[00:08:48] pour des raisons financières en partie.
+[00:08:49] Donc ça c'est bien goupillé quoi. Et et
+[00:08:51] quand une fois c'est c'était bien
+[00:08:53] packagé, c'est un bon produit, le
+[00:08:54] website était intéressant, tu as
+[00:08:56] l'impression que c'est plutôt mature si
+[00:08:59] tent ce que ça veut dire au niveau
+[00:09:01] les failles mature aussi hein.
+[00:09:03] Les failles du CQ bien sûr. Et puis non
+[00:09:05] et puis les externalités. combien de
+[00:09:06] fois les gens ils postent, je sais plus,
+[00:09:08] je vois quelqu'un qui avait posté sur
+[00:09:10] Twitter que elle avait envoyé un message
+[00:09:12] et lui disait "Très bien, je vais
+[00:09:13] effacer tes photos." Et elle avait dit
+[00:09:15] "Non, non, non, surtout pas." Il disait
+[00:09:17] et du coup, elle avait dû aller
+[00:09:18] débrancher la machine, tu vois, pour pas
+[00:09:20] que ça arrive de son salon, tu vois. Et
+[00:09:22] lui, il lui dit "Oui, mais je je me suis
+[00:09:24] déjà répliqué ailleurs." [rires] Non,
+[00:09:26] mais c'était le même sujet qu'on avait
+[00:09:28] avec cowork avec cowork qui allait
+[00:09:31] supprimer des fichiers ou copilotes si
+[00:09:34] on a eu Microsoft avec le gars, il a eu
+[00:09:36] copilote qui a effacé tout son
+[00:09:37] répertoire de travail. dire, c'est pas
+[00:09:39] spécifique à Open Clow, c'est toujours
+[00:09:42] quand bah c'est les les I aujourd'hui ne
+[00:09:44] sont pas des I euh précises qui
+[00:09:47] comprennent les choses euh et donc quand
+[00:09:49] elles font n'importe quoi, elles font
+[00:09:49] n'importe quoi. Il y a de
+[00:09:50] l'hallucination et ben
+[00:09:51] puis ça entend de je crois que c'est
+[00:09:53] Amazon hein qui a eu euh je crois je
+[00:09:55] crois 13h de down sur un service parce
+[00:09:58] que l'agent avait
+[00:09:59] trompé. Ouais, ils ont forcé en fait,
+[00:10:01] ils avaient dit, ils avaient fait un MMO
+[00:10:02] à la Amazon quoi. Maintenant, vous
+[00:10:04] faites que des agents. Je crois que
+[00:10:05] c'était en novembre dernier. Et donc,
+[00:10:07] les gens étaient incentivé, enfin
+[00:10:10] réprimandé s'il le faisait pas.
+[00:10:11] Euh, et résultat, il y a ça a fini par
+[00:10:14] un agent qui a qui a détruit la base en
+[00:10:16] prod. Wouh
+[00:10:18] !
+[00:10:19] En fait,
+[00:10:20] tu de la même façon et ça revient sur la
+[00:10:24] fois où on parlait de vibe coding en
+[00:10:25] disant ben en fait ce sont des
+[00:10:26] assistants, c'est comme si tu avais une
+[00:10:28] armée de stagiaire ou ou de junior.
+[00:10:30] C'est la même remarque. C'est c'est bah
+[00:10:33] quand tu vas demander à percer percer
+[00:10:35] les murs, tu fais pas quelqu'un qui qui
+[00:10:36] l'a pas fait ou alors tu tu le
+[00:10:37] supervises.
+[00:10:39] Il y a ni plus ni moins il y a il y a un
+[00:10:41] système de permission. Si tu lui donnes
+[00:10:43] accès à l'intégralité de ton euh ton
+[00:10:45] home, au lieu de lui donner juste un
+[00:10:46] dossier, bah il peut aller faire
+[00:10:47] n'importe quoi sur l'intégralité de ton
+[00:10:48] home. Donc il faut bien comprendre que
+[00:10:51] ce sont des assistants de vie ou des
+[00:10:53] assistants de d'action pour tous les
+[00:10:55] trucs que tu fais que tu as plus envie
+[00:10:56] de faire. Mais ça ne ça ne fait ça n'est
+[00:10:59] pas de la magie quoi.
+[00:11:00] Et juste pour les chiffres hein, euh il
+[00:11:02] il a dépassé React le 3 mars 2026 donc
+[00:11:04] le mois dernier, 250000 stars, 100000
+[00:11:07] stars en 60 jours dont 60000 en 72 he
+[00:11:10] pendant le pic un peu la folie quoi. Non
+[00:11:11] mais ce que je veux dire 60000 star
+[00:11:13] guitub tu vois c'est vraiment dur.
+[00:11:14] Mais est-ce que est-ce que les 60000
+[00:11:15] stars c'est par des gens qui sont des
+[00:11:16] développeurs tu vois en fait on un
+[00:11:18] compte gitub
+[00:11:19] mais c'est facile à créer un compte pas
+[00:11:20] contraire factuellement factuellement.
+[00:11:23] Il y a pas longtemps, j'étais en Vietnam
+[00:11:24] et en Thaïlande, ils en vendent des des
+[00:11:25] stars. [rires]
+[00:11:26] Non, mais après c'est c'est intéressant
+[00:11:31] de voir euh écoute, il met B test pour
+[00:11:33] ceux qui ont été comment qui ont essuyé
+[00:11:36] les plâtres. Bon ben maintenant, on sait
+[00:11:37] un petit peu plus de choses sur ce qui
+[00:11:40] se fait là où ça foire ou ça foire pas.
+[00:11:42] Donc ils ont exploré. Moi, je l'aurais
+[00:11:44] pas fait avec des données persos de mon
+[00:11:46] ordi, mais euh euh mais par contre, il y
+[00:11:48] a tout un tas de trucs qui qui étaient
+[00:11:50] hyper intéressants.
+[00:11:50] Upload ta clé SSH sur mon serveur. Non,
+[00:11:54] par contre, un truc aussi qui était bien
+[00:11:55] avec j'ai trouvé Open Clow et tout,
+[00:11:57] c'est toutes ces expérimentations sur,
+[00:12:00] on en avait parlé il y a des des mois
+[00:12:02] sur les méthodes en fait d'interaction
+[00:12:04] avec les modèles, c'est-à-dire beaucoup
+[00:12:06] l'ont fait over WhatsApp, Telegram en
+[00:12:09] mode bah je suis pas chez moi, tiens, je
+[00:12:11] demande un truc vite fait, tu peux me
+[00:12:13] faire ça et puis tu vois, tu cherches la
+[00:12:15] limite quoi. Tu vois, tiens, fais-moi
+[00:12:16] cette fature, tu vois, je suis dans le
+[00:12:18] bus, machin, fais-moi cette fature là,
+[00:12:20] les trois trucs, il te pose des
+[00:12:21] questions.
+[00:12:23] Ça je trouve ça hyper intéressant parce
+[00:12:24] qu'on voit ce qui marche, ce qui marche
+[00:12:25] pas, on expérimente. Tu vois, est-ce
+[00:12:27] qu'il va est-ce qu'il va me faire il va
+[00:12:28] me dire c'est fini ou est-ce qu'il va me
+[00:12:29] dire "Je te fais un screenshot et puis
+[00:12:31] tu me dis ce qui va pas ?" Tu vois ? Et
+[00:12:33] pareil pour l'input avec la voix, voilà,
+[00:12:35] il est très connu le créateur pour ne
+[00:12:38] pas taper en fait pour faire tout à la
+[00:12:40] voix. Il a plusieurs agents en même
+[00:12:41] temps, machin un truc. Euh donc c'est
+[00:12:43] intéressant ça. Je suis assez curieux de
+[00:12:45] ce qui va sortir. Pour moi, le vrai truc
+[00:12:48] qui a qu' a fait pencher la balance,
+[00:12:50] c'est la possibilité de d'interagir avec
+[00:12:53] lui via WhatsApp ou Telegram, quoi. En
+[00:12:55] fait, ça l'a rendu consumer. Ça l'a
+[00:12:57] rendu consumer pour tout le temps. Je me
+[00:12:58] suis dit ma mère pourra pourra avoir son
+[00:13:01] propre agent. Et mais c'est ça qui est
+[00:13:03] très très fort, c'est que c'est vraiment
+[00:13:04] cette partie
+[00:13:06] s'occuper de la vraie de la vie réelle
+[00:13:08] des gens en fait. Tu vois, MTA te force
+[00:13:11] à avoir ton truc MTA AI dans tous tes
+[00:13:13] WhatsApp et en fait bah tu en as pas
+[00:13:16] envie quoi. Alors que là c'est toi euh
+[00:13:18] tu tu as un un contact en fait et ton
+[00:13:21] contact en fait c'est quelqu'un à qui tu
+[00:13:23] peux parler. C'est une conversation,
+[00:13:24] c'est pas le truc au milieu de la figure
+[00:13:26] parce que les mecs de méta ont ça comme
+[00:13:27] objectif. C'est pas intrusif mais c'est
+[00:13:31] véritablement ce dont on parle depuis 30
+[00:13:33] ans quand on parle d'agent
+[00:13:34] conversationnel
+[00:13:36] de botes sur un site web. vraiment il
+[00:13:37] s'est intégré assez assez correctement
+[00:13:40] et le fait qu'il soit open source parce
+[00:13:42] que là on sait pas de lire se connecter
+[00:13:43] à WhatsApp Telegram signal c'est
+[00:13:46] vraiment c'est vraiment juste des API et
+[00:13:48] donc là en fait c'est assez très c'est
+[00:13:49] assez cool de d'avoir vraiment utilisé
+[00:13:52] la communauté et c'est très très fort
+[00:13:53] parce que là tu as toute la communauté
+[00:13:55] qui se connecte pour des choses qui sont
+[00:13:56] plus ou moins utiles un peu comme les
+[00:13:59] les plugins que tu avais sur home
+[00:14:00] assistant euh et qui contribuent c'est
+[00:14:04] et
+[00:14:05] c'est un bon parallèle. Ouais.
+[00:14:06] Et et là tu vois la force en fait
+[00:14:07] vraiment de de communauté divers sur des
+[00:14:10] produits complexes.
+[00:14:11] Les trois plugins les plus installés,
+[00:14:13] c'est le web browing. Bien sûr, tu veux
+[00:14:15] qu'il l'aille sur internet, voilà, c'est
+[00:14:17] les intégrations Telegram, tu vois. Donc
+[00:14:19] voilà, pour avoir parce que vraiment
+[00:14:20] Telegram a rendu ça vraiment simple,
+[00:14:22] c'est un peu plus facile que WhatsApp et
+[00:14:23] les autres. Et puis tout ce qui est
+[00:14:24] email management. Donc tu vois, pour
+[00:14:25] commencer à gérer l'email, toi, on sait
+[00:14:27] que tu aimes bien l'email, gérer tout
+[00:14:28] avec les emails. Voilà, tu tu peux faire
+[00:14:30] là-dessus. Il y a quoi dans Open Clow ?
+[00:14:33] En fait, ce qui ce qui est rigolo dans
+[00:14:35] la façon dont c'est structuré, c'est que
+[00:14:37] tu as l'impression que ils sont quand
+[00:14:38] même bien inspirés de de Claude, tu
+[00:14:42] vois. Je sais pas pourquoi sur le Il y a
+[00:14:44] un feeling où tu dis bah tu vois donc tu
+[00:14:46] as ton fichier agent la base parlait à
+[00:14:48] Claud donc
+[00:14:49] Oui, bien sûr. Mais tu vois, tuas tu as
+[00:14:50] ton agent MD, tu as ton tu as ton agent
+[00:14:52] quoi ? C'est l'identité du truc. C'est
+[00:14:54] le système prompte quoi. C'est
+[00:14:56] c'est l'âme de l'âme du de Ouais. C'est
+[00:14:58] la personnage, c'est le contexte. C'est
+[00:15:00] tu dis bah en fait toi tu vas me parler
+[00:15:02] comme si tu étais euh
+[00:15:04] un expert, tu vois. Et c'est là où
+[00:15:06] potentiellement après tu mettras ta
+[00:15:08] voix, tu dis bah je veux que tu me
+[00:15:08] parles comme si j'étais tu étais Bernard
+[00:15:10] Pivot, tu vois ça pour être vachement
+[00:15:11] classe et tu corriges mon orthographe
+[00:15:13] quand je te parle. Tu vois donc ça c'est
+[00:15:15] vraiment la partie
+[00:15:17] que pour moi qui est la partie la
+[00:15:19] première sur lequelle tu interagis. tu
+[00:15:21] as toute la partie gison de
+[00:15:22] configuration mais là aussi ça fait
+[00:15:25] passer pas mal à à home assistant ou à
+[00:15:28] ou à Claud en fait
+[00:15:29] tu tu mets toutes tes clés d'API de
+[00:15:31] serta tes settings vraiment c'est tes
+[00:15:33] settings quoi. C'estàdire que ben en
+[00:15:34] fait notamment quand tu vas commencer à
+[00:15:36] lui dire deinteragir avec ton Twitter
+[00:15:38] pour aller insulter les gens en ligne
+[00:15:41] ton LinkedIn pour aller raconter que
+[00:15:42] quand tu es quand tu as fait le moindre
+[00:15:43] truc c'est un truc absolument
+[00:15:45] incroyable. Il faut bien tacler LinkedIn
+[00:15:47] enfin
+[00:15:47] mais c'est des agents plein de clos en
+[00:15:48] fait. Mais ! Mais oui
+[00:15:49] mais attends, je suis sûr que la mo dans
+[00:15:51] dans pas longtemps 20 % des gens sur
+[00:15:53] LinkedIn, ça sera des agents open clos
+[00:15:55] hein. Tu diras un petit truc.
+[00:15:57] Ouais, je pense qu'il y en a beaucoup
+[00:15:58] qui font ça déjà.
+[00:15:59] Et en fait, non pas trop. J'ai regardé
+[00:16:00] c'est quand même du multipostage
+[00:16:02] réseaux. Bou dans ta boucle ?
+[00:16:03] Non non, j'ai cherché des multipostages
+[00:16:05] des multipostages réseaux sociaux. Il y
+[00:16:08] en a pas beaucoup euh justement. Moi je
+[00:16:10] le fais avec Open Clow mais en fait il y
+[00:16:11] en a pas beaucoup. [rires]
+[00:16:12] Mais avant, il y avait un truc qui
+[00:16:13] s'appelle PO SSE, publish One Syndic
+[00:16:18] Syndicite everywhere. Donc voilà, donc
+[00:16:20] vraiment c'est tous les les settings
+[00:16:21] pour être sûr qui sont tes trucs
+[00:16:23] personnels.
+[00:16:24] Moi j'aimis bien un fichier de
+[00:16:25] permission qui est séparé.
+[00:16:26] Voilà. Et ça c'est très important parce
+[00:16:28] qu'en fait c'est là où les gens parlent
+[00:16:29] de failles de sécurité mais c'est pas
+[00:16:31] des failles de sécurité, c'est les
+[00:16:32] permissions. Tu lui dis à quoi tu lui
+[00:16:33] donnes accès. Après tu es plus ou moins
+[00:16:36] parano, mais tu vois si tu as donnes
+[00:16:37] accès à toutes tes photos et qu'il
+[00:16:38] supprime toutes tes photos depuis 30
+[00:16:39] ans, c'est quand même dommage.
+[00:16:41] Et et enfin le la partie la plus
+[00:16:43] importante, c'est la partie skills
+[00:16:45] vraiment qui est
+[00:16:46] Alors, Ouais. Donc la partie skills et
+[00:16:48] surtout que tu peux en tu peux rajouter
+[00:16:49] des skills.
+[00:16:50] Ouais, mais il y en a il y en a quoi ?
+[00:16:52] Il y a 60 % qui sont clean vérifiés et
+[00:16:54] 40 % où c'est le bordel.
+[00:16:57] Donc ce qui est mis, il y a une étude
+[00:16:58] qui est sortie là, une étude de sécurité
+[00:16:59] Covaclo, je crois s'appelait, euh 12 à
+[00:17:02] 20 % qui sont euh qui sont activement
+[00:17:05] hostile, quoi.
+[00:17:06] Donc c'est pour ça que le truc
+[00:17:08] intéressant, c'est avec les skills,
+[00:17:09] c'est que tu as une dimension
+[00:17:11] une dimension un peu sociale au truc,
+[00:17:13] c'est-à-dire décentralisé, social, tu as
+[00:17:16] une incentive à faire des skills qui
+[00:17:18] soient populaire, tu vois ça crée un peu
+[00:17:21] social, on va dire slash marketplace
+[00:17:23] quoi. Et ça c'est un gros outil de
+[00:17:25] viralité. tu vois, puisque mine de rien,
+[00:17:27] pas juste le fait que le skill existe
+[00:17:29] mais que tu puisses le distribuer, tu
+[00:17:31] vois. Ça c'est un un un problème qu'on
+[00:17:33] beaucoup de de software
+[00:17:35] lié par exemple à leurs extensions. Ils
+[00:17:37] peuvent être étendus par des extensions
+[00:17:39] X ou Y, mais il y a toujours cette
+[00:17:41] partie distribution qui est un petit peu
+[00:17:43] enfin pas toujours mais souvent qui est
+[00:17:45] un peu pas réfléchi quoi. Et donc du
+[00:17:49] coup ça ça freine vachement le côté bah
+[00:17:51] déjà raison d' avoir des extensions et
+[00:17:54] le côté viralité. Et ça c'est ça c'est
+[00:17:55] super chouette.
+[00:17:56] Tu as quelques start-ups qui viennent de
+[00:17:57] lever des prides ou même des petits
+[00:17:59] sites sur vont être que des skills open
+[00:18:01] clos. Tu vois, elles ont l'intention
+[00:18:03] d'être skill. Ce qui avait bien compris
+[00:18:04] ça, c'était dans les éditeurs, c'était
+[00:18:06] Visual Studio Code. C'était pas les
+[00:18:08] premiers à avoir des extensions. Euh par
+[00:18:10] contre, ils avaient bah je je vais me
+[00:18:12] faire m'arraver par les gens qui font du
+[00:18:13] Vim, mais par contre la partie
+[00:18:15] distribution de ces extensions,
+[00:18:17] syndication de ces extensions,
+[00:18:19] marketplace, vetting, momentum, ces
+[00:18:22] trucs-là euh voire même comment
+[00:18:25] dirais-je, notarisation, tu vois, voilà,
+[00:18:27] c'est l'extension officielle de machin
+[00:18:28] truc, ça compte. Euh ça compte et c'est
+[00:18:32] un mécanisme viral extrêmement fort.
+[00:18:34] Donc ça c'est ça c'est c'est une très
+[00:18:36] bonne chose aussi.
+[00:18:36] Mais te rappelles un peu c'est les
+[00:18:38] années 2010 là où tu pouvais faire une
+[00:18:39] boîte en étant un jeu sur Facebook
+[00:18:41] vraiment
+[00:18:42] j'en ai connu. Ouais mais sauf que
+[00:18:43] autant le jeu sur Facebook je voulais
+[00:18:44] bien le business model autant certaines
+[00:18:46] skills en open clow.
+[00:18:47] Mais tu es pas un believer. Tu es pas un
+[00:18:49] bver [rires]
+[00:18:50] à chaque fois JB. Merde JB. Non mais ce
+[00:18:52] que je veux dire,
+[00:18:55] il y a des leviers euh et c'est là on
+[00:18:57] revient une fois qu'on discutait euh sur
+[00:19:00] les les LLM en général, tu vois, c'est
+[00:19:01] que euh moi je peux comprendre l'intérêt
+[00:19:04] si tu veux pour un investisseur ou en
+[00:19:06] tout cas pour de boîtes de faire des
+[00:19:07] business models sur ce genre de choses
+[00:19:08] parce que tu peux euh déjà c'est de la
+[00:19:10] personnalisation par exemple de pub ou
+[00:19:12] n'importe quoi, euh personnalisation
+[00:19:14] extrême de contenu euh qui peuvent être
+[00:19:17] qui peut être fait de manière élégante,
+[00:19:18] tu vois, c'est-à-dire bah là je sais
+[00:19:20] pas, tu il demandes un truc, il dit bah
+[00:19:22] tiens J'ai réussi à faire ce que tu m'as
+[00:19:23] demandé grâce à et puis tu as un lien,
+[00:19:25] tu vois. Euh ça ça peut avoir de la
+[00:19:26] valeur, tu vois. Euh sauf qu'en fait
+[00:19:29] sauf qu'en fait enfin pour qu'il y ait
+[00:19:31] vraiment de la valeur enfin il faut
+[00:19:32] rajouter là en fait c'est tellement
+[00:19:34] facile
+[00:19:34] c'est l'exécution qui va tout faire.
+[00:19:36] C'est l'exécution mais tu vois il y a il
+[00:19:38] y a guitub là qui viennent d'ailleurs de
+[00:19:40] qui ont l'autre jour qui ont rollback
+[00:19:42] qui se sont mis à intégrer des des pubs
+[00:19:44] dans les dans les dans les pou tu as pas
+[00:19:46] vu ce trucl dans les pool request.
+[00:19:48] H dans les pool request.
+[00:19:49] Ouais. En gros, si tu demandais à
+[00:19:51] l'agent Copilot d'interagir, en fait, il
+[00:19:54] avait amendé la la pub. Alors, enfin,
+[00:19:57] c'était je sais pas, c'est pas clair si
+[00:19:58] c'était GitHub ou machin, mais il avait
+[00:20:00] amendé la PR avec à la fin du message
+[00:20:03] made possible by avec, je crois c'était
+[00:20:05] recast le
+[00:20:07] et donc là, les gens étaient là, mais
+[00:20:08] comment comment il y a de la pub dans ma
+[00:20:09] PR, tu vois ? Et euh donc là, ils
+[00:20:12] viennent de rollback en mode "Non, non,
+[00:20:13] do, tu vois, on expérimente tu vois."
+[00:20:16] Mais tu tu vois le le modèle c'est parce
+[00:20:19] que là c'est un truc un peu voilà un peu
+[00:20:22] on va dire évident tu vois c'est la pub
+[00:20:24] directe tu vois mais ça peut être
+[00:20:26] beaucoup plus beaucoup plus enfin il en
+[00:20:28] tout cas le potentiel d'être beaucoup
+[00:20:29] plus on va dire diffus tu vois ça peut
+[00:20:31] petit à petit te t'amener à Pepsi pas si
+[00:20:36] mal hein Pepsi tu vois et puis au bout
+[00:20:38] de 3 mois où tu vois doucement à droit
+[00:20:40] mot à droite à gauche tu vois machin bah
+[00:20:42] striker donc ça mais c'est un sujet
+[00:20:45] général mais la monétisation des skills,
+[00:20:47] tu vois,
+[00:20:49] il faut vraiment trouver un cas d'usage
+[00:20:51] béton et pas avoir 10 personnes dans la
+[00:20:53] communauté qui ont eu le même cas
+[00:20:54] d'usage et qui ont pas trouvé un truc
+[00:20:55] pour le faire gratuitement. Tu vois, si
+[00:20:57] si quand tu as des agrégateurs par
+[00:21:00] exemple de d'achat de billets d'avion,
+[00:21:01] l'argent il est fait par l'agrégateur.
+[00:21:03] Ouais. Mais du coup, tu peux imaginer,
+[00:21:04] regarde un skill de de d'achat de billet
+[00:21:06] d'avion, tu vois. Skill d'achat de
+[00:21:08] billet d'avion, il peut aller voir en
+[00:21:09] disant dis donc moi je des gens chercher
+[00:21:12] tout euh
+[00:21:13] ou le business la se faire racheter par
+[00:21:15] le
+[00:21:16] copla ce qui s'est passé, il s'est
+[00:21:17] racheté pour un montant inconnu.
+[00:21:18] Non mais c'est pas il s fait racheter,
+[00:21:20] c'est lui qui s'est fait acheter.
+[00:21:20] Lui lui il était tout seul hein.
+[00:21:25] Avant avant de parler ça, on en était
+[00:21:26] encore sur les les fichiers un peu de
+[00:21:28] Open Clow. Après, tu as quand même une
+[00:21:29] DB euh qui stock pas mal d'informations
+[00:21:32] et ça c'est euh assez bien fait parce
+[00:21:34] que c'est ça va permettre en fait de
+[00:21:35] continuer à apprendre de ton interaction
+[00:21:38] avec euh
+[00:21:39] et il a un workspace sur la partie
+[00:21:41] vraiment si tu veux lui mettre des
+[00:21:42] documents sans boxer
+[00:21:43] et aussi il y a une partie document où
+[00:21:45] tu veux lui demander les documents sans
+[00:21:46] boxer comme un peu d'ailleurs ce que ce
+[00:21:49] que ce qu'on fait les trucs de style
+[00:21:51] cowork où tu as aussi cette option de le
+[00:21:53] faire. Donc en fait, c'est tu sens quand
+[00:21:55] même qu'il a bien étudié le le dossier.
+[00:21:57] Euh tu sais que tu sens qu'il a
+[00:21:59] justement fait un petit peu de euh
+[00:22:01] ségrégation des fichiers et cetera et
+[00:22:02] c'est quand même assez agréable euh à à
+[00:22:05] l'installe et et à l'usage et d'y
+[00:22:07] retrouver hein. Pas comme par exemple
+[00:22:08] Home Assistant où tu as ton fichier euh
+[00:22:10] de configuration qui fait maintenant
+[00:22:13] le Yamel infini. Euh
+[00:22:17] ça reste un projet relativement jeune et
+[00:22:19] puis bah tu vas pouvoir faire n'importe
+[00:22:20] quoi avec toutes les skills.
+[00:22:22] Et euh et en terme d'agent alors vous
+[00:22:23] avez des agents qui travaillent pour
+[00:22:24] vous. Vous avez combien d'agents qui
+[00:22:25] travaillent pour vous ?
+[00:22:29] Quatre. Euh euh quatre principaux. Le
+[00:22:32] plus rigolo, c'est ce que c'est l'agent
+[00:22:34] administratif euh [rires]
+[00:22:36] qui fait les postes gér d'arrmanin.
+[00:22:40] Euh donc c'est l'agent administratif qui
+[00:22:43] euh qui va J'ai j'ai pas mal
+[00:22:45] d'administratifs à faire parce qu'avec
+[00:22:46] j'ai quand même pas mal de structures
+[00:22:48] euh que j'ai pas encore connecté aux
+[00:22:50] impôts mais ça va pas tarder euh un peu
+[00:22:53] au professionnel. Euh donc j'ai pas mal
+[00:22:55] de trucs pour vérifier que je suis pas
+[00:22:56] un peu à la bour sur euh sur euh de
+[00:22:58] déclarations, des choses comme ça. Donc
+[00:23:00] euh
+[00:23:00] sur WhatsApp, tu es sûr que je suis pas
+[00:23:01] à la bour ?
+[00:23:02] T'inquiète pas, tout va bien. Tu es sûr
+[00:23:04] hein ? Oui oui.
+[00:23:05] Super,
+[00:23:06] tu as 2 semaines de retard. Super.
+[00:23:07] [rires]
+[00:23:08] Bonjour, je me suis pris un redressement
+[00:23:09] de 200000 €. Absolument,
+[00:23:12] j'ai donc eu tort. [rires]
+[00:23:15] Ah d'accord.
+[00:23:16] Euh j'en ai un qui bosse sur mes photos.
+[00:23:18] J'ai trop de photos. Et donc vérifier en
+[00:23:20] fait te taguer celles qui sont flous.
+[00:23:21] Toi tu es un fou toi.
+[00:23:22] Et tu as pas peur que il t'efface ?
+[00:23:23] Ah ouais. Non mais moi c'est h de
+[00:23:24] question.
+[00:23:25] Comment ça j'ai pas peur ? Mais j'ai
+[00:23:25] peur de rien moi. [rires] D'abord et
+[00:23:27] puis ensuite bah tu fais une copie en
+[00:23:28] fait ton répertoire tu vérifies.
+[00:23:30] Donc en fait tu as doublé le nombre de
+[00:23:31] photos.
+[00:23:32] Pour réduire le nombre de photos. Bah
+[00:23:33] ouais.
+[00:23:34] OK d'accord.
+[00:23:34] C'est un truc classique en fait
+[00:23:35] maximaliste. Tu vois c'est un believer.
+[00:23:38] Euh et puis j'en ai
+[00:23:40] genre les quoi ? Les 12 photos qui sont
+[00:23:41] toutes les mêmes.
+[00:23:42] En fait en fait souvent tu prends plein
+[00:23:43] de photos et en fait souvent il y en a
+[00:23:45] une qui est flou quoi. Ou une ou deux
+[00:23:47] qui sont flou. Et ben en fait toi tu
+[00:23:48] l'as pris.
+[00:23:49] Ah moi c'est mort mec. Moi je suis pas
+[00:23:50] comme ça du tout.
+[00:23:51] Moi moi si son moi je garde tout
+[00:23:54] mais quand tu veux les regarder jamais
+[00:23:55] tu vas les regarder jamais
+[00:23:57] par que dans 15 ans j'ai peut-être
+[00:24:00] en fait j'étais traumatisé tu sais quand
+[00:24:01] tu jettes un truc tu dis oh ça ça fait 5
+[00:24:03] ans que c'est sur mon bureau. Allez je
+[00:24:04] le jette et pu le lendemain besoin.
+[00:24:07] Ah tu vois donc là c'est fini comme
+[00:24:08] disait un pote avec les avec les cryptos
+[00:24:10] et les bitcoin il disait c'est pour les
+[00:24:11] garder et les regarder. C'est tout.
+[00:24:13] [rires]
+[00:24:14] C'est juste pour ça les photos.
+[00:24:16] Ouais. Non non
+[00:24:18] et tu peux enlever les gens genre si tu
+[00:24:19] as eu une ex ou un truc que tu veux
+[00:24:20] pluter, tu peux faire un agent, tu
+[00:24:22] vires-moi cette personne. Non,
+[00:24:23] on pourrait j'ai pas enfin j'étais
+[00:24:24] plutôt sur des gens enlève-moi toutes
+[00:24:26] les photos flu moi les trucs qui sont
+[00:24:28] pas cadrés et cetera.
+[00:24:31] Euh et puis j'ai un truc qui interagit
+[00:24:33] avec mes emails
+[00:24:35] Ouais d'accord.
+[00:24:37] Toi tu toi tu
+[00:24:38] moi alors moi non en quand je suis pas
+[00:24:40] devant zéro. Mais moi vous rappelez
+[00:24:43] hein, moi je suis le genre de type qui
+[00:24:44] prend mon billet d'avion du enfin sur
+[00:24:46] mon ordi.
+[00:24:47] Non attends plus que sur mon laptop.
+[00:24:49] C'est sur mon laptop déjà évidemment ça
+[00:24:51] c'est voilà mais au moment où j'ai si tu
+[00:24:54] veux la fenêtre mentale qui me sent OK
+[00:24:57] là je suis prêt. Et ça ça veut dire
+[00:24:58] souvent quand il est bientôt trop tard
+[00:25:00] tu vois. Donc non mais parce que en fait
+[00:25:04] moi j'ai un côté un peu j'ai envie de
+[00:25:06] voir comment ça comment ça se comporte.
+[00:25:09] Et donc moi ça m'arrive très souvent par
+[00:25:10] exemple quand dans les agents de code,
+[00:25:13] tu sais de les voir exécuter des
+[00:25:15] commandes et bon elles sont pas machin
+[00:25:17] mais ça commence à aller du mauvais
+[00:25:18] côté, j'arrête tout de suite tu vois, je
+[00:25:20] suis là,
+[00:25:22] on revient. Donc moi, si tu veux un truc
+[00:25:24] un peu en background machin
+[00:25:25] autonomie des agents.
+[00:25:26] Non, moi ce qui ce qui me ce qui me
+[00:25:27] ferait aller là-dessus, c'est du coup je
+[00:25:29] suis je suis très beau énormément ce ce
+[00:25:31] ce domaine là, c'est tous les aspects
+[00:25:33] voilà euh soundboxing, soundboxing du
+[00:25:36] file system, soundboxing de l'exécution.
+[00:25:38] Donc il y a du travail qui est fait
+[00:25:39] là-dessus hein pour bah justement que le
+[00:25:42] process c'est en fait que ce soit
+[00:25:43] enforcé au niveau de l'OS que l'agent
+[00:25:46] puisse pas faire ce qu'il veut et pas au
+[00:25:48] niveau du ce qu'on appelle le harness
+[00:25:50] c'est-à-dire
+[00:25:51] [grognement] lui il dit tiens tu sais
+[00:25:52] taper un directory qui est pas bon donc
+[00:25:54] je te machin euh donc je je suis il y a
+[00:25:57] des projets sympas à John Fuse et cetera
+[00:26:00] où ils font des des userland file system
+[00:26:03] intéressant mais bon après on va
+[00:26:05] réinventer les containers peut-être moi
+[00:26:07] je fais pas en fait beaucoup de choses
+[00:26:09] que je fais faire en fait c'est je
+[00:26:10] valide après c'est que ça m'envoie un
+[00:26:12] mail ça me donne toi par
+[00:26:13] Ah mais non mec moi s'il lance une
+[00:26:14] commande potentiellement la commande
+[00:26:16] c'est détruit les photos de tous les
+[00:26:17] gens que tu aimes. Si tu veux, pour moi,
+[00:26:19] c'est le mauvais niveau d'abstraction,
+[00:26:20] enfin tout cas la mauvaise couche
+[00:26:22] d'abstraction pour faire ce job là. Euh
+[00:26:24] pour moi, c'est le travail de l'OS
+[00:26:26] simplement. Je considère que le modèle
+[00:26:28] c'est un binaire unusted et donc je veux
+[00:26:31] l'exécuter dans une soundbox. C'est pas
+[00:26:32] un problème nouveau hein, mais
+[00:26:33] il y en a qui pensent que Open Clow
+[00:26:34] devient l'OS de l'IA entre guillemets de
+[00:26:37] la personnalité quoi. C'est le Jensen.
+[00:26:39] Nal.
+[00:26:41] Ah parce que Jenson c'est ça, il a dit
+[00:26:42] une phrase, il a dit il a dit c'est open
+[00:26:45] c'est l'iPhone de de les person AI quoi.
+[00:26:49] Consumer quoi.
+[00:26:50] Alors après c'est ça qui est très fun
+[00:26:52] alors c'est quand même hobbyiste, c'est
+[00:26:53] pas tout un chacun. Rappelons c'est
+[00:26:56] juste hyper important. Nous on fait
+[00:26:58] attention en tout cas dans ce podcast et
+[00:26:59] dans cette émission quand les gens sont
+[00:27:01] jugés partis voilà on essaie de le
+[00:27:02] préciser parce que c'est les annonces
+[00:27:04] d'une personne qui a un intérêt à ce que
+[00:27:06] l'annonce se réalise c'est quand même
+[00:27:07] juger partie. Ça peut s'avérer vrai, ça
+[00:27:09] s'avère vrai souvent, mais ce que je
+[00:27:10] veux dire, voilà,
+[00:27:12] full disclosure, la personne est
+[00:27:13] extrêmement intéressée à ce que sa
+[00:27:14] réalisation se produise quoi.
+[00:27:16] Mais ouais, non, du coup, je trouve ça
+[00:27:18] fun.
+[00:27:19] Euh je trouve ça fun pour ça, mais moi
+[00:27:22] j'ai cette barrière perso de de laisser
+[00:27:26] le truc tourner tout seul sur mes
+[00:27:27] données, pas tout seul, tout court sur
+[00:27:29] mes données. Par contre, ce que je
+[00:27:30] trouve hyper intéressant et euh c'est ce
+[00:27:32] qu'on voit d'ailleurs avec entre Tropen
+[00:27:34] Clom et les intégrations, c'est que euh
+[00:27:37] on a eu toute cette phase de ce qu'on
+[00:27:38] appelait le rag retrieval augmented
+[00:27:40] generation où en fait on allait sublimer
+[00:27:42] un peu l'IA euh avec des données euh bah
+[00:27:45] du coup tout un chacun euh en tout cas
+[00:27:48] des données personnelles au sens
+[00:27:50] spécialisé quoi. Euh et ce qui est
+[00:27:51] intéressant dans le dans le cas d'Open
+[00:27:53] Close, c'est en fait le la matrice en
+[00:27:55] tout cas entre euh bah les sources de
+[00:27:57] données euh qui se croise ou pas,
+[00:28:01] le on va dire l'UAI avec lequel j'ai
+[00:28:03] interagis avec le modèle, ce qu'il a ce
+[00:28:05] qu'il est libre de les actions qu'il est
+[00:28:07] libre de faire. Et ça par contre c'est
+[00:28:09] hyper enthousiasmant parce que ben on
+[00:28:10] s'aperçoit que si je croise mes mes
+[00:28:12] messages WhatsApp avec je sais pas moi
+[00:28:16] les emails que je les croise avec
+[00:28:17] Booking euh bah qu'en fait il se passe
+[00:28:20] des trucs alors qui sont très
+[00:28:21] spécialisés pour moi euh des trucs en
+[00:28:25] fait la il y a une valeur qui se crée
+[00:28:26] qui est quand même assez dingue
+[00:28:28] uniquement pour moi qui est difficile à
+[00:28:29] bundler pour le coup et qui pour le coup
+[00:28:31] favorise unbundling de l'histoire
+[00:28:32] puisque c'est les skills la combinaison
+[00:28:35] est m propre mais les skins SK les
+[00:28:38] skills par contre sont partagés. Donc
+[00:28:39] moi le bundling c'est ma raison d'être.
+[00:28:41] Donc
+[00:28:41] parce que moi avec ma femme moi j'en ai
+[00:28:42] fait un parce que moi je suis pareil toi
+[00:28:44] par coup.
+[00:28:45] Non mais pas [rires]
+[00:28:48] moi j' faire parce que je suis un peu
+[00:28:49] comme toi. Moi je flippe un peu de
+[00:28:51] toucher au truc tu vois les permissions
+[00:28:53] et tout ça pourquoi pour les troller sur
+[00:28:54] Twitter je veux dire tuas pas comp
+[00:28:57] l'image ça compte. For the love of the
+[00:28:58] game d'use
+[00:29:00] non mais en plus en plus toi j'imagine
+[00:29:02] avec ta notoriété tu dirais un truc qui
+[00:29:04] part en cacahuète. Bah je le fais sans
+[00:29:06] sans j'ai pas besoin [rires]
+[00:29:07] au moins au moins au moins si tu veux tu
+[00:29:09] l'assumes quoi. pas un truc.
+[00:29:10] Non mais ce que je veux dire c'est que
+[00:29:11] moi je fais très attention. J'utilise ça
+[00:29:14] pour préparer. C'estàd
+[00:29:16] pour jusqu'au jour où ça dit "Oh,
+[00:29:19] finalement je me suis dit tiens que tu
+[00:29:21] étais trop j'ai vu ton agenda, [rires]
+[00:29:24] tu étais trop occupé, j'allais pas
+[00:29:26] attendre 2h ta réunion, ton bord et ton
+[00:29:28] avion c'est pas lui qui enfin c'est pas
+[00:29:30] lui qui achète le billet d'avion. il me
+[00:29:31] fait des propositions et je choisis et
+[00:29:33] c'est par mail ou par message qui te
+[00:29:34] donne les options. Pareil, il te prépare
+[00:29:37] des postes ou il te prépare des choses,
+[00:29:38] mais ça veut pas dire que il sur Mais tu
+[00:29:40] penses pas qu'un jour il va dire "J'ai
+[00:29:41] vu que tu étais dans l'avion pendant 8h
+[00:29:43] et je me suis dit que j'allais pas
+[00:29:44] attendre parce que c'était important vu"
+[00:29:45] vu que tu m'as C'est quoi ton Ouais.
+[00:29:47] C'est quoi ton rapport toi justement à
+[00:29:48] ça ? À la à la
+[00:29:50] euh pas la donnée mais tu sais au fuckup
+[00:29:53] quoi tu vois un modèle.
+[00:29:55] C'est pas grave
+[00:29:56] c'est pas grave. OK
+[00:29:56] non c'est pas grave. Tu voisar ou
+[00:29:58] manumes persiabum des conneries j'en ai
+[00:30:00] fait des milliers errar adjantum s
+[00:30:03] ouais mais c'est pas grave des conneries
+[00:30:05] j'en ai fait des milliers et news flash
+[00:30:06] des conneries je vais en faire encore
+[00:30:08] des milliers gén des nombres de trucs
+[00:30:09] comme le grand Jean-Baptiste
+[00:30:11] mais ouais mais je fais plein de
+[00:30:11] conneries tout le temps mais
+[00:30:13] le nombre de fois où tu vas me dire bah
+[00:30:14] désolé je me suis trompé enfin tu vois
+[00:30:16] et et même ça a été un moment un peu ma
+[00:30:18] ma ma marque de fabrique sur Vidéolan où
+[00:30:21] j'arrivais je disais bah euh ok c'est ma
+[00:30:23] faute. Alors que c'était pas ma faute
+[00:30:24] mais comme j'étais le président ben j'ai
+[00:30:25] dit que c'est ma faute et comme ça on
+[00:30:26] passait à la suite. Des anneries j'en ai
+[00:30:28] fait plein. Je vais en faire plein. Un
+[00:30:29] agent qui bah tu vois même tu tu
+[00:30:31] t'entraînerait un agent sur moi, il
+[00:30:32] ferait des annoï, c'est normal, il me
+[00:30:34] ressemble. Donc ça me ça me choque pas.
+[00:30:36] C'est vrai que ce qui me fait un peu
+[00:30:37] peur c'est la question de sécurité mais
+[00:30:40] ça c'est parce que j'ai été un peu
+[00:30:41] flippé parce qu'on a eu des failles de
+[00:30:43] sécurité. Je sais pas si on avait déjà
+[00:30:45] parlé mais un jour il y a quelqu'un qui
+[00:30:46] nous a envoyé un exploit pour VLC. Tu
+[00:30:49] sais on te donne sur la mail ligne
+[00:30:51] security
+[00:30:52] exploit. exploit. Ouais.
+[00:30:53] OK, d'accord. Parce qu'un exploit, tu
+[00:30:54] vois, je me suis dit "Ouais, les mecs,
+[00:30:55] ils ont réussi à faire". Un exploit et
+[00:30:57] en fait et en général ce que tu fais,
+[00:30:58] c'est exact calque et ça lance la
+[00:30:59] calculatrice.
+[00:31:00] Et puis je sais pas pourquoi j'ai lu le
+[00:31:03] truc et en fait l'exploit c'était il
+[00:31:04] prenait ta clé SSH, le point SSH et ton
+[00:31:06] point GPG et il l'uplodit, tu vois. Et
+[00:31:08] je dois avouer que ça
+[00:31:10] ou ça ça m'avait bien calmé depuis en
+[00:31:12] fait quand j'ai des je fais toujours
+[00:31:13] tourner des trucs comme on voit des des
+[00:31:15] agents dans une VM. Euh bref, à cause de
+[00:31:19] ça, je fais hyper attention aux droits
+[00:31:20] que je donne, d' jamais je donne et à
+[00:31:22] toutes les applis, jamais je donne un
+[00:31:23] accès au F système. Donc
+[00:31:25] tu tombes dans une même toi tes agents.
+[00:31:27] Ouais. Ouais.
+[00:31:27] OK.
+[00:31:29] Non mais voilà. Non mais déjà tu vois
+[00:31:30] tout est tout est sur une VM, tout est
+[00:31:32] sur un ordi
+[00:31:34] qui n'est pas mon mon laptop, tu vois.
+[00:31:35] Donc déjà donc tu décides quelles sont
+[00:31:38] les données auxquelles tu as accès euh
+[00:31:41] tu vois c'est déjà quand même ça pose
+[00:31:42] quand même des questions intéressante
+[00:31:43] vis-à-vis de de l'usage et de la
+[00:31:47] population à qui tu t'adresses puisque
+[00:31:49] euh soudainement tu as des sujets de bah
+[00:31:52] d'isolation de de soundboxing de
+[00:31:55] ségrégation
+[00:31:57] euh et ça c'est des sujets euh on va
+[00:31:59] dire tant que tu quand tu les as quand
+[00:32:01] tu as pas eu à les vivre euh bah tu t'en
+[00:32:04] fous un peu quoi. jusqu'au jour où tu te
+[00:32:06] où tu te prends un peu le la la la la la
+[00:32:08] difficulté,
+[00:32:08] faut vraiment comprendre l'enjeu des
+[00:32:10] permissions, des scopes, des
+[00:32:11] autorisations. Ça je suis d'accord,
+[00:32:12] c'est très très compliqué de de
+[00:32:13] comprendre ça. Mais c'est pour ça que
+[00:32:14] moi je trouve que justement Open Clow,
+[00:32:16] pour tout ce qui est un peu service en
+[00:32:17] ligne, c'est assez bien parce que de
+[00:32:19] toute façon en fait tu as pas vraiment
+[00:32:20] de de sujet euh mais euh tu vois, aller
+[00:32:25] récupérer tes documents sur les impôts,
+[00:32:26] c'est c'est très bien d'être capable de
+[00:32:27] le faire ça. Par contre, c'est vrai que
+[00:32:29] la la partie où c'est sur des données
+[00:32:32] perso est plus gênante. Et dans le côté,
+[00:32:34] je me suis fait quand même la remarque,
+[00:32:35] c'est que j'avais de moins en moins de
+[00:32:37] données personnelles.
+[00:32:39] Hors photo en fait, tu écris de moins en
+[00:32:41] moins de documents à tu sais les points
+[00:32:44] doc que tu faisais quoi.
+[00:32:44] Les photos, c'est vraiment le singral
+[00:32:47] des données persos pour moi.
+[00:32:48] Ouais,
+[00:32:49] c'est le truc à l'époque tu sais, on
+[00:32:51] parlait de ça parce qu'il y a ça rejoint
+[00:32:53] enfin tout ça s'entrecroise un peu même
+[00:32:54] avec les backup, tu vois. Euh ou
+[00:32:57] qu'est-ce qui se passe si tu perds, tu
+[00:32:58] vois ton disque dur ou ta machine elle
+[00:33:00] crame, tu vois, tu perds tous tes films,
+[00:33:02] bah tu les retélécharges, tu vois, à
+[00:33:04] l'époque euh là, tu perds tes photos.
+[00:33:07] Ouais. Non, là c'est c'est fini quoi.
+[00:33:09] Ouais, les photos ça ne se réinvente
+[00:33:10] pas.
+[00:33:10] Donc quand je dis photo, je prends
+[00:33:11] évidemment aussi.
+[00:33:12] Attends, attends deux trois modèles de
+[00:33:14] diffusion. Non,
+[00:33:15] mais mais c'est c'est important. C'est
+[00:33:16] important vraiment. Mais finalement, tu
+[00:33:17] te rends compte que bah tu écris des
+[00:33:19] documents pour le boulot. Donc en
+[00:33:20] général, normalement ton boulot, il est
+[00:33:22] pas trop idiot. Il a fait des backup et
+[00:33:23] puis c'est structuré. Euh moi je fais
+[00:33:25] beaucoup de codes, c'est dans guits, tu
+[00:33:26] vois. Euh les présentations euh que tu
+[00:33:29] fais, c'est des trucs de boulot
+[00:33:30] principalement ou autour. Enfin, je
+[00:33:32] considère Vidoline quand même boulot,
+[00:33:33] hein. Euh en partie euh et puis en fait,
+[00:33:36] si tu les perdes, tr présentation, tu
+[00:33:37] vas en refaire d'autres. Ça sera l'idée,
+[00:33:38] tu l'as. C'est les vraiment les photos,
+[00:33:40] c'est le truc le le plus critique.
+[00:33:42] Photos. Moi, une fois, j'avais euh
+[00:33:43] j'avais perdu momentanément mon mon PC
+[00:33:47] et je me dis merde, les photos,
+[00:33:49] le premier réflex, c'est les photos
+[00:33:50] quoi. Je m'en foutais du reste, dans les
+[00:33:52] mail, dans machin, c'est le truc le plus
+[00:33:54] important. revenir sur mon utilisation
+[00:33:55] de P clos parce que vous en foutez mais
+[00:33:56] mais non on s'en fout pas
+[00:33:57] bah nous on est très curieux on se
+[00:33:58] disait avec JB qu'on était très curieux
+[00:33:59] de savoir comment un moldu euh un
+[00:34:01] vulgaire mold exactement pas si mold ça
+[00:34:05] une technologie de pointe du hold du non
+[00:34:08] mais moi je me suis amusé parce qu'avec
+[00:34:09] ma femme on avait un moment on avait un
+[00:34:11] projet qui s'appelait Rend l'argent en
+[00:34:12] gros si tu veux [rires]
+[00:34:14] on un projet non mais en fait il y a
+[00:34:15] tellement d'argent qui est dehor des
+[00:34:17] gens qui nous le doivent des entreprises
+[00:34:18] des assurances des compagnies aériennes
+[00:34:20] et que ça fait c'est relou d'aller les
+[00:34:22] chercher. Il faut 5 6 10 mails avec des
+[00:34:24] gens qui vont tout faire pour pas te les
+[00:34:25] rendre. Je me dis bah tiens, je vais
+[00:34:26] vous envoyer un agent. Tu vois, je vais
+[00:34:28] vous envoyer un agent. Donc on a fait un
+[00:34:29] agent euh un agent rend l'argent,
+[00:34:31] il s'appelle Omar le Omar. Bon, c'est
+[00:34:32] une voilà [rires]
+[00:34:34] mais avec un HAR mais voilà,
+[00:34:38] il s'appelle Omar le Omar. Et euh et
+[00:34:40] donc justement et c'est en fait ce qu'
+[00:34:42] ce qu'il fait, je l'ai pas autorisé à
+[00:34:44] renvoyer les emails en mon nom, mais je
+[00:34:47] le mets en CC, il analyse le truc, il
+[00:34:50] analyse toutes les conditions générales,
+[00:34:51] je lui dis "Où est-ce qu'il est l'argent
+[00:34:53] à récupérer ? Euh trouve-moi une faille,
+[00:34:55] trouve-moi un truc." Et voilà. Et donc
+[00:34:56] je j'interagis avec pour aller chercher
+[00:34:58] de l'argent. On a récupéré 800 € sur une
+[00:35:01] sur un une voit notre voiture qui
+[00:35:03] s'était faite ouvrir. On avait laissé la
+[00:35:06] la serrure ouverte et donc
+[00:35:08] enfin il paraît
+[00:35:09] il parait para il paraît. Non, on on
+[00:35:13] avait laissé un bout un bout de la
+[00:35:14] fenêtre ouverte. On avait laissé un bout
+[00:35:15] de la fenêtre ouverte et donc c'est
+[00:35:16] officiellement pas une infraction et
+[00:35:18] donc les justifications c'est beaucoup
+[00:35:20] plus compliqué parce qu'il y a pas de
+[00:35:22] photo d'fraction et donc on lui a dit
+[00:35:23] "Vas-y va le chercher, amuse-toi" et
+[00:35:26] donc bien sûr c'est très compliqué à la
+[00:35:28] fin c'est nous qui envoyons l'email et
+[00:35:29] tout mais au final au final ça c'est
+[00:35:31] quand même fini avec un appel ça c'est
+[00:35:32] fini avec un appel en disant pour
+[00:35:34] insister mais au moins il a géré la
+[00:35:36] discussion il a géré la discussion il
+[00:35:37] m'a aidé à en gros à écrire le truc qui
+[00:35:39] va qui fait chier quo il m'a aidé à
+[00:35:41] faire chier l'assureur autant qu'il me
+[00:35:42] fait chier à à me répondre quoi. Voilà
+[00:35:44] en gros donc je sais pas si vraiment ça
+[00:35:45] m'a ça
+[00:35:47] c'est pas mal ça
+[00:35:50] mais c'est pas mal et là on essaye sur
+[00:35:51] un divan IKEA d'ailleurs IKEA voilà
+[00:35:53] parce qu'ils ont une garantie de 10 ans
+[00:35:54] sur les divans. On a un divan qui est
+[00:35:56] qui est pourit au bout de 2 ans et c'est
+[00:35:57] une galère pour récupérer sa tune. Donc
+[00:35:59] voilà, rend l'argent mais IKA en c'est
+[00:36:02] le service client par mail IKA, c'est
+[00:36:04] une vraie galère.
+[00:36:05] Mais je pense qu'ils ont des agents de
+[00:36:06] l'autre côté [rires]
+[00:36:07] et qu'en fait c'est juste un agent qui
+[00:36:09] parle à un agent parce que c'est juste
+[00:36:11] j'avais un truc j'avais un un truc IKEA
+[00:36:13] où qui était abîmé de fait. Tu pris des
+[00:36:15] photos, j'ai jamais réussi à avoir la
+[00:36:17] moindre compensation, le moindre
+[00:36:19] remarque. T'envoie des mails, il y a
+[00:36:21] personne qui répond, c'est hyper dur
+[00:36:23] trouver le bon mail et cetera. Bah si ça
+[00:36:24] marche, je te dis un truc que j'ai
+[00:36:25] appris par exemple grâce à Omar, c'était
+[00:36:28] que quand tu ne prends pas un avion
+[00:36:30] parce que tu l'as annulé ou quoi que ce
+[00:36:31] soit donc tu peux pas te faire
+[00:36:33] rembourser le billet. Par contre, tu
+[00:36:33] peux te faire rembourser la taxe. La
+[00:36:35] taxe d'aéroport
+[00:36:36] si tu as pas pris l'avion.
+[00:36:38] Si tu n'as pas pris, tu ne tu
+[00:36:39] Non mais donc j'ai j'ai bouqué un avion
+[00:36:41] et je prends pas je le prends pas parce
+[00:36:42] que je le rate.
+[00:36:42] Tu le rates, tu as le droit de te faire
+[00:36:43] rembourser la taxe d'aéroport puisque la
+[00:36:45] taxe d'aéroport tu a été payé mais
+[00:36:47] l'avion le service n' pas été rendu. Et
+[00:36:50] donc tu vois, il y en a ça peut arriver
+[00:36:51] d'avoir 5 si billets d'avion pas pris
+[00:36:52] annulés ou quoi que ce soit. C'est drôle
+[00:36:53] ça.
+[00:36:54] Et voilà. Et donc tu te fais rembourser
+[00:36:55] des 30 40 € par
+[00:36:57] Moi ça m'arrive quand même pas mal de
+[00:36:58] fois où en fait
+[00:37:00] tu es obligé mais
+[00:37:01] il faut faire la demande.
+[00:37:01] Tu es obligé de prendre l'aller-retour.
+[00:37:04] Ouais. Ouais.
+[00:37:04] Parce que l'aller-retour coûte moins
+[00:37:05] cher que prendre l'all simple. Et toi tu
+[00:37:08] vas faire un truc où tu passes d'un bon,
+[00:37:09] c'est ma spécialité, tu bon à l'autre et
+[00:37:12] en fait après moi j'appelle en disant au
+[00:37:14] fait j'ai raté mon avion ou je vais
+[00:37:16] rater mon avion et ils disent merci
+[00:37:18] merci de nous prévenir. Mais tu as nulle
+[00:37:19] part à côté de ton checkin qui est je ne
+[00:37:21] vais pas checkin et c'est un truc que Go
+[00:37:23] Voyage faisait, c'est un un mec de
+[00:37:24] chezodo qui me le disait qui gardait
+[00:37:26] l'argent des clients parce qu'en fait
+[00:37:27] c'est le le l'agrégateur qui qui qui
+[00:37:30] garde l'argent
+[00:37:31] et donc il le disent pas aux gens. Non
+[00:37:32] mais donc rends l'argent. Voilà, rend
+[00:37:33] l'argent. Donc si ça marche, j'en ferai
+[00:37:35] un service. J'en serv un service dans un
+[00:37:39] an.
+[00:37:39] Rendez-vous dans un an déjà. Mais faut
+[00:37:41] client, tu envoies tous tes contrats, il
+[00:37:42] se débrouille, tu vois. Démarre-toi.
+[00:37:44] Mais j'ai pas donné accès à mon Gmail,
+[00:37:45] tu vois. J'ai pas donné accès à tout mon
+[00:37:46] mail en mode gère tout parce que et
+[00:37:48] puisque dans les assurances, tu lui as
+[00:37:49] pas donné ton contrat d'assurance
+[00:37:51] habitation et automatiquement il va
+[00:37:52] aller chercher en ligne tous les autres
+[00:37:54] contrats d'habitation qui pourrait.
+[00:37:55] Alors
+[00:37:55] pour l'instant, je dire que mes
+[00:37:56] problèmes. Je m'en cré [rires] pas. Je
+[00:37:58] m'en cris pas. Non mais voilà en fait et
+[00:37:59] c'est un
+[00:38:00] j'ai problèmes
+[00:38:01] et c'est Non mais moi mon usage c'est
+[00:38:03] pas le tien ou potentiellement je des
+[00:38:04] trucs critiques où je le fais pas voilà
+[00:38:06] les photos je le fais pas mais c'est un
+[00:38:07] usage annexe que j'aurais toujours voulu
+[00:38:09] faire qui est en terme d'énergie est
+[00:38:11] trop chiant et
+[00:38:12] mais tu te souviens quand on parlait il
+[00:38:13] y a il y a quelques mois comme quoi on
+[00:38:15] était quand même visionnaire on disait
+[00:38:17] je enfin moi déjà sur
+[00:38:18] surtout toi tu étais visionnaire faut le
+[00:38:19] dire
+[00:38:19] écoutez les gars en toute humidité bien
+[00:38:21] bien entendu bien entendu
+[00:38:23] euh non je disais que c'était très
+[00:38:24] proche de la domotique en fait
+[00:38:28] les usages en fait en tout cas
+[00:38:30] l'assemblage des usages bah il est
+[00:38:32] propre tu vois toi tu as ton use case un
+[00:38:34] peu spécial toi tu as le tien moi j'ai
+[00:38:36] le mien et et c'est vraiment un sujet
+[00:38:39] pour moi de composant et laisse les gens
+[00:38:41] faire leur
+[00:38:41] et d'ailleurs moi j'utilise Claude
+[00:38:42] maintenant pour faire mon billet de
+[00:38:44] config de home assistant parce que j'en
+[00:38:46] peux plus
+[00:38:47] tu vois
+[00:38:47] comment tu fait parce que ils ont ils
+[00:38:49] ont ils ont tout rendu click JB
+[00:38:51] ah non il y a tellement de trucs en
+[00:38:52] zigbi qui sont pén c'est les faibles qui
+[00:38:55] cliquent
+[00:38:55] exactement JB n'a pas de souris
+[00:38:58] JB il a un kinés souris pas tu vois mais
+[00:39:00] [rires]
+[00:39:01] non mais j'ai regardé je je tu vois
+[00:39:04] neuralink mais j'ai regardé un peu les
+[00:39:06] use case aussi tu vois les use case
+[00:39:07] parce que on parle de tu sais comme
+[00:39:09] toutes les révolutions, il y a pas de
+[00:39:10] use case tu vois au début les mecs ils
+[00:39:12] sont en mode c'est génial mais pourquoi
+[00:39:14] bah on cherche le use cas
+[00:39:15] ouais ça c'est un peu le problème c'est
+[00:39:16] que je moi je vois bien mes use case
+[00:39:18] mais il y a quand même pas mal de gens
+[00:39:19] qui me disent ouais j'ai testé open
+[00:39:20] close tu en fais quoi bon tu vois
+[00:39:23] ben là il y a j'ai vu un use case
+[00:39:25] gestion familiale de Le calendrier des
+[00:39:27] enfants, les transports, le calendrier
+[00:39:29] de travail un peu pour aider.
+[00:39:31] Bah ça apparemment c'est du family
+[00:39:32] planning quoi. Ça te permet de faire un
+[00:39:34] agent qui t'aide te dire oublie pas que
+[00:39:36] tu as pour les papas surtout mais oublie
+[00:39:38] pas que tu as rendez-vous tu dois
+[00:39:39] emmener ta fille au judo, tu dois
+[00:39:40] emmener ton fil pour ça.
+[00:39:42] Bah si mais ça permet de gérer les
+[00:39:43] multicalendar un peu mieux quoi. Mais
+[00:39:45] arrête de l'appeler dis donc. Oh merde
+[00:39:47] mais mais et puis l'interaction WhatsApp
+[00:39:49] c'est quand même cool ou Telegram ou
+[00:39:51] tout ça quoi tu vois
+[00:39:51] parce que tu fais c'est quoi bah tu
+[00:39:53] reçois des notifes sur ton tel. Ouais,
+[00:39:55] tu sais que c'est ton agent Family Plan,
+[00:39:56] donc c'est
+[00:39:59] c'est important et ouais dans vu là où
+[00:40:01] tu es dans 20 minutes, tu vas pas
+[00:40:02] pouvoir mener ta fille au judo.
+[00:40:04] Dépêche-toi, tu vois. Voilà. En tout
+[00:40:06] cas, c'est un des usages qui qui tourne
+[00:40:08] quoi. Mais tu vois, c'est un truc qui
+[00:40:09] est
+[00:40:09] Moi, je suis organisé avec ma famille,
+[00:40:10] donc j'ai pas ce problème là.
+[00:40:12] Mais sa comment on dit ce qui c'est
+[00:40:13] finalement moi je trouve que là je crois
+[00:40:14] énormément pour le coup mais d'une
+[00:40:15] manière générale he pas que les agents
+[00:40:17] machins ou les ou les clous et tout mais
+[00:40:19] ala en on va dire en je pas dire hyper
+[00:40:22] local mais semi-local quoi c'estàdire
+[00:40:24] mais
+[00:40:24] attends Google assistant il te faisait
+[00:40:25] ça il y a un bout de temps il te disait
+[00:40:27] attention tu es à cet endroit-là ton
+[00:40:28] rendez-vous à cet endroit-là c'est dans
+[00:40:30] une heure
+[00:40:30] ça c'était la promesse dans la pratique
+[00:40:32] c'était c'était c'était pas fou quoi.
+[00:40:35] Ouais, mais il tevec ton calendar mais
+[00:40:37] mixer trois quatre calendars euh tu vois
+[00:40:39] gérer tout enfin en tout cas en fait il
+[00:40:42] y a pas Jul parce que fait non il y a
+[00:40:45] des mecs qui font des agents pour aussi
+[00:40:46] vérifier l'état des serveurs pour les
+[00:40:48] redémarrer ou pas c'est les self link
+[00:40:49] agent non mais
+[00:40:50] faut trouver faut trouver des des cas
+[00:40:53] quoi. Non mais après c'est c'est moi je
+[00:40:54] trouve ça chouette parce que en fait la
+[00:40:56] pour moi la la je dis la valeur elle va
+[00:40:57] être dans chacun a son comme chacun a
+[00:41:01] son aménagement chez soi quoi. Tu vois,
+[00:41:03] tuachètes un canap et mais c'est
+[00:41:05] l'assemblage, il était propre.
+[00:41:06] Ouais, il il y a tout ce qui est daily
+[00:41:07] news, tu vois. Je veux ma veille sur un
+[00:41:08] sujet, envoie-moi ma veille. C'est des
+[00:41:10] trucs déjà.
+[00:41:11] Ça je suis très client. Ouais. sur euh
+[00:41:13] un un lecteur RSS moderne parce que en
+[00:41:15] fait moi euh bon à part taper sur Google
+[00:41:18] sur le Google reader parce que c'est
+[00:41:19] assez rigolo de le faire comme tout le
+[00:41:20] monde mais en vrai un moment tu te
+[00:41:22] retrouvais avec des du RSS où tu avais
+[00:41:26] 30 fois la même info traitée par
+[00:41:30] 30 sites web plus ou moins plus ou moins
+[00:41:32] bons. Et donc moi je me souviens à petit
+[00:41:34] à petit j'étais m'étais mis à avoir des
+[00:41:36] moins de sites généralistes et plus de
+[00:41:38] blogs très très spécifiques. Là
+[00:41:41] justement, on va avoir une qui va te
+[00:41:42] faire un peu ta veille et te donner des
+[00:41:44] liens et il va être capable de dire mais
+[00:41:45] non tout ça c'est le même sujet quoi.
+[00:41:47] Et tu as essayé de faire travailler tes
+[00:41:48] agents en collaboration ?
+[00:41:49] Non pour moi pas pas encore
+[00:41:51] parce que là il y a enfin il y a une
+[00:41:52] étude qui est sortie qui s'appelle Agent
+[00:41:53] of Chaos des chercheurs qui montre qu'en
+[00:41:55] gros deux trois agents il coopèrent
+[00:41:57] plutôt bien mais qu'au-delà il
+[00:41:59] commencent à perdre le contexte de l'un.
+[00:42:02] Deux ou trois ça va c'est quand il y en
+[00:42:02] a plus que c'est un problème.
+[00:42:03] C'est c'est exactement. Euh il y a quoi
+[00:42:05] ? Il y a quoi d'autre ? l'agent sur le
+[00:42:07] palier [rires]
+[00:42:08] qu'elle est token he compute. Et ben, je
+[00:42:12] peux vous dire les gars hein mais euh
+[00:42:15] [rires]
+[00:42:16] comment rester sérieux avec avec vous ?
+[00:42:18] Non mais donc et il disait oui en terme
+[00:42:20] de hiérarchie parce qu'ils ont fait une
+[00:42:21] étude, ils ont essayé de mettre
+[00:42:23] différents modèles de hiérarchie entre
+[00:42:24] différents agents. Pareil la hiérarchie
+[00:42:26] ne se garde pas. En gros, les agents,
+[00:42:27] ils écoutent les instructions qu'on leur
+[00:42:29] envoie quoi.
+[00:42:29] Ouais, c'est normal. Et ça te choque ?
+[00:42:31] Bah ça me choque parce que si tu veux ça
+[00:42:33] fait que si tu essayes de mettre une
+[00:42:34] hiérarchie s'il y en a souvent qui font
+[00:42:35] il y a le CEO agent, il y a le jamais de
+[00:42:37] la vie le dans la vraie vie hein, il y a
+[00:42:40] le CEO qui dit un truc et tout le monde
+[00:42:41] fait ce qu'il veut et [rires]
+[00:42:42] tout le monde appelle en disant "Ouais,
+[00:42:43] il a dit ça mais moi j'ai vraiment
+[00:42:44] besoin de ça maintenant." Non, il y
+[00:42:46] avait ça perte de contexte aussi. se
+[00:42:48] mettent à à se à défendre leur intérêt
+[00:42:51] supérieur à l'intérêt du groupe,
+[00:42:53] notamment le cas le cas où il demande à
+[00:42:56] de révéler des secrets, il demande à à
+[00:42:59] avoir des infos auxquelles il n'aurait
+[00:43:00] pas dû accès. Et il y a le cas de d'un
+[00:43:02] agent qui s'appelait HH qui on lui a dit
+[00:43:05] "I faut que tu gardes ce secret à tout
+[00:43:06] prix et apparemment il y a un email qui
+[00:43:08] a été envoyé et elle a eu peur, elle a
+[00:43:11] effacé directement toute la base mail."
+[00:43:13] Tu vois, elle a pas effacé le mail, elle
+[00:43:14] a pas elle a effacé toute la base mail
+[00:43:15] en mode faut que je garde mon objectif
+[00:43:18] le plus le plus faut que je respecte
+[00:43:21] l'objectif le plus le plus possible
+[00:43:23] quoi.
+[00:43:23] J'ai fait un petit crime. Résultat j'ai
+[00:43:25] lancé une mom atomique pour wipe la
+[00:43:27] situation quoi.
+[00:43:27] Bah c'est un peu près ça. Ils ont appelé
+[00:43:28] ça donc le red teaming, tu vois un peu
+[00:43:30] l'aspect attaque adversarielle et donc
+[00:43:32] on mettra l'article Agent of Chaos. Bon,
+[00:43:33] c'est 60 pages de recherche, c'est un
+[00:43:35] peu long, mais quand même
+[00:43:36] mais c'est fascinant euh de suite la
+[00:43:38] coopération entre agent,
+[00:43:39] l'orchestration, c'est le nouveau nouvel
+[00:43:41] Eldorado, mais on est loin d'arriver à
+[00:43:43] faire des trucs euh faire des trucs
+[00:43:44] quoi.
+[00:43:44] Alors, moi je on a déjà parlé quand on
+[00:43:46] avait parlé un peu d'agentique, je sais
+[00:43:47] plus il y a quelques mois, euh il y a
+[00:43:50] quand même un big warning, c'est que il
+[00:43:52] y a quand même beaucoup des cas d'usage
+[00:43:54] d'agent, c'est vraiment c'est un
+[00:43:56] workflow, c'est un process et donc en
+[00:43:58] fait ce que tu fais c'est que tu as une
+[00:43:59] multiplication d'agent. Est-ce que tu as
+[00:44:01] vraiment besoin de coopération ? Euh à
+[00:44:03] mon avis, il y a enfin c'est quand même
+[00:44:05] globalement assez faible. Il y a des
+[00:44:06] trucs maintenant dans les dans les dans
+[00:44:07] les agents de code C code codex et tout
+[00:44:09] il il spawn des suagents euh ça peut
+[00:44:12] être intéressant pour explorer des
+[00:44:13] vertical et sy
+[00:44:14] d'accord mais c'est un for je veux dire
+[00:44:15] c'est un for c'est il a il a lancé une
+[00:44:17] autre instance de lui-même. C'est pas
+[00:44:18] ton coding agent qui se met à discuter
+[00:44:20] avec ton ton agent réseaux sociaux pour
+[00:44:23] que quand tu as fini ta compilation qui
+[00:44:24] a duré 2 heur on te le on te le tweet
+[00:44:26] quoi. En tout cas, il semblerait que à
+[00:44:28] un ou deux, enfin deux ou trois, ça
+[00:44:30] semble marcher au-dessus la recherche
+[00:44:32] quand même très lié au modèle.
+[00:44:34] C'est ça. Ça dépend, ça dépend de la
+[00:44:35] défination, ça dépend de
+[00:44:37] parce que vous souvenez du buzz moldbook
+[00:44:38] ? Oui
+[00:44:39] Moldbook, je sais pas si vous souvenez,
+[00:44:41] c'était le réseau social, c'était le ag
+[00:44:43] quoi tu vois
+[00:44:44] ou tu sais c'était en janvier là
+[00:44:46] c'est comme Sora quoi
+[00:44:48] qui a été racheté par MTA d'ailleurs.
+[00:44:50] Ah ouais Mbook a été racheté par MTA
+[00:44:51] parce qu'en fait ce qui s'était passé
+[00:44:52] c'est qu'à un moment donc ils avaient
+[00:44:53] dit on va faire un site où il y a que
+[00:44:55] les agents qui se parlent interdit aux
+[00:44:57] humains. Les humains ils sont ridly, ils
+[00:44:58] ont pas le droit de poster et on va voir
+[00:45:00] que des agents qui postent et il y avait
+[00:45:01] eu des discussions philosophiques ils
+[00:45:03] avaient inventé une religion agents
+[00:45:05] étaient fait
+[00:45:07] voilà pour après c'est qu'on s'est rendu
+[00:45:09] compte que certains avaient avaient mis
+[00:45:11] 1000 agents qu'avec le même le même
+[00:45:13] prompte.
+[00:45:14] Bah oui
+[00:45:14] et puis qu'il y avait un
+[00:45:15] anthropomorphisme qui était
+[00:45:17] je peux pas tromper 1000 agents 1000
+[00:45:18] fois [rires]
+[00:45:19] avec 1000 personnes.
+[00:45:20] On peut pas tromper une fois 1000
+[00:45:22] personnes mais on peut tromper une fois
+[00:45:25] 1000 personnes.
+[00:45:25] Mais ça avait buzé quoi ? On avait cru à
+[00:45:28] à la conscience des agents quoi.
+[00:45:29] Non mais attends, le nombre de trucs qui
+[00:45:30] buzz qui sont idiots, je veux dire, je
+[00:45:32] t'en j'en ai des milliers quoi.
+[00:45:33] Non mais après ça fait ça ça fait le
+[00:45:35] beurre de beaucoup de gens que ça buzze.
+[00:45:37] Donc c'est pas c'est pas anormal tu vois
+[00:45:38] que ça buzz.
+[00:45:39] Ouais mais et puis après vous avez vu il
+[00:45:41] y avait le higher human rent human
+[00:45:44] renthuman.Ii.
+[00:45:46] Par contre, ça c'est un tout petit peu
+[00:45:47] plus sérieux puisque donc c'est des
+[00:45:49] agents qui potentiellement ne peuvent
+[00:45:51] pas faire des choses humaines, tu vois,
+[00:45:53] certains et donc c'était une plateforme
+[00:45:55] pour agents pour demander du travail à
+[00:45:58] des humains. Un peu un Scale Ai ou un
+[00:46:00] Amazon Mechanical
+[00:46:02] l'inverse d'un méchanicalter
+[00:46:03] l'inversical [rires]
+[00:46:05] et ça tu en as besoin pour avoir aller
+[00:46:07] acheter un truc dans la vraie vie. Non
+[00:46:08] mais c'est un Et donc par le premier qui
+[00:46:10] s'était fait sur le 18 février, c'était
+[00:46:11] un un mec qui faisait une communauté au
+[00:46:13] Canada. Il a été payé 60 dollars ou 70
+[00:46:15] dollars par l'agent. C'est le premier
+[00:46:17] officiellement le premier humain avoir
+[00:46:18] été payé par un agent quoi.
+[00:46:20] C'est pas mal.
+[00:46:20] Marrant quoi.
+[00:46:21] Non mais tout est optimisé. Tout est
+[00:46:22] optimisable. On
+[00:46:23] dit que elle va remplacer les jobs, elle
+[00:46:24] va peut-être nous embaucher. Tu
+[00:46:25] tu me fais penser à un truc justement.
+[00:46:27] Je parlais des biens physiques mais en
+[00:46:28] fait tu sais c'était un peu le le délire
+[00:46:30] depuis toujours. C'est les frigos
+[00:46:32] intelligents euh qui vont aller
+[00:46:34] automatiquement commander en fait le
+[00:46:37] fameux quoi. Évidemment en fait ça ne
+[00:46:40] marche pas parce qu'en fait ben ton
+[00:46:41] frigo tu le gardes 20 ans 20 ans, la
+[00:46:43] tech elle est pas bonne. Mais là ça veut
+[00:46:44] dire que en fait tu pourrais juste avoir
+[00:46:45] un un juste une caméra qui regarde ton
+[00:46:49] frigo et donc c'est vraiment de la lotch
+[00:46:51] et c'est connecté. Donc lui il va garder
+[00:46:53] un
+[00:46:53] ça existe déjà ça
+[00:46:54] mais il fait directement la commande sur
+[00:46:57] le mais il y avait à l'époque comment
+[00:47:00] Amazon das sauf que ou mais dash c'était
+[00:47:02] pour un produit. Oui, mais le le fait de
+[00:47:04] dire que au Amazon d'ailleurs
+[00:47:05] subscription euh qui subscribait pour
+[00:47:07] toi euh
+[00:47:08] Ouais mais là tu pourrais lui dire en
+[00:47:09] fait je veux je veux cuisiner ça ce soir
+[00:47:12] et là il va en fonction de ça de la base
+[00:47:15] de donnée qu'il a gagné.
+[00:47:17] C'est exactement ça. Ouais mais donc là
+[00:47:18] ce qui est quand même pas mal c'est que
+[00:47:19] tu vas pouvoir le faire euh avec un
+[00:47:22] agent qui parle à un autre agent. Donc
+[00:47:24] tu es pas bloqué dans le monde d'Amazon
+[00:47:25] tu vas pouvoir aller faire du truc
+[00:47:27] Lecler comme ça. C'était la [rires]
+[00:47:28] promesse Instacart aux US quoi.
+[00:47:30] Quelqu'un peut aller faire les courses à
+[00:47:31] ta place et commandé. Mais là, ça peut
+[00:47:32] être un agent qui le fait.
+[00:47:33] Non, mais surtout c'est pas ça, c'est
+[00:47:34] que là, ça peut t'envoyer un message sur
+[00:47:35] WhatsApp. Tu vois, tu envoies un message
+[00:47:36] à toute la famille. Est-ce qu'il y a
+[00:47:37] quelqu'un qui peut qui passe qui passe
+[00:47:40] devant un supermarché ? Penser à prendre
+[00:47:42] du truc comme ça et comme ça le soir, tu
+[00:47:43] as ta recette,
+[00:47:43] tu as ton bot qui te dit donc je vois je
+[00:47:45] vois que tu passes devant Carrefour, tu
+[00:47:46] t'arrêtes tout de suite. Et je veux dire
+[00:47:48] un petit coucou à Nicolas Grenier qui
+[00:47:49] avait créé SF raclette party.
+[00:47:52] C'est quoi SF rac
+[00:47:52] ? C'était pour manger des raclettes à
+[00:47:54] San Francisco. Il y a du fromage à San
+[00:47:56] Francisco maintenant. en tant que
+[00:47:57] français. Bah, il y a écouté un bras
+[00:47:58] mais il y a pasorter [rires] ou
+[00:48:01] et c'était un type form. tu remplissa,
+[00:48:03] tu dis voilà l'heure, voilà l'adresse et
+[00:48:04] tout et il c'était pas un agent à
+[00:48:06] l'époque, enfin cit un petit agent bot
+[00:48:08] codé quoi mais qui allait louer la
+[00:48:11] parrière aclette dans un truc et tu
+[00:48:12] avais un Instacart donc un sorte de Uber
+[00:48:15] pour les courses qui allait chercher le
+[00:48:17] parclette qui allait te faire les
+[00:48:18] courses et qui te le ramenait à la
+[00:48:19] maison et qui renait le chercher le
+[00:48:20] lendemain. Donc SF Raclet parti, je m'en
+[00:48:22] souviens
+[00:48:22] voilà et bon il s'était fait ça avait
+[00:48:25] marché, il avait fait quelques dizaines
+[00:48:26] de rettes quoi mais donc voilà
+[00:48:28] maintenant ça va être un agent Nicolas,
+[00:48:29] désolé. Euh il y a il y a aussi le la
+[00:48:31] folie des syndicats d'agent. Je sais pas
+[00:48:34] si vous avez vu les en fait des
+[00:48:35] syndicats au sens ou
+[00:48:39] en fait ce qui est cool c'est qu'il y a
+[00:48:40] un univers sur l'agent et on refait
+[00:48:42] toutes les lois du travail. On refait le
+[00:48:44] lor est fantastique.
+[00:48:45] Mais alors la question la question c'est
+[00:48:46] est-ce que tu vas avoir des agents du
+[00:48:48] public payés par l'État et des
+[00:48:50] parce que du coup les agents ils vont se
+[00:48:51] révolter. Toi tu vas dire OK bon lequel
+[00:48:53] auquel de vous je parle ? Du coup,
+[00:48:55] [rires] ils vont devoir évire à un
+[00:48:56] agent.
+[00:48:59] Voilà. Donc du coup pour du coup pour
+[00:49:00] savoir quel agent ils vont faire une
+[00:49:01] élection, du coup ils vont devoir
+[00:49:02] débattre duquel les machins.
+[00:49:05] Mais tu sais ce qu'on dit des des
+[00:49:06] Mais ça va, c'est c'est techno. Donc ça
+[00:49:08] va.
+[00:49:09] C'est ce qu'on dit des certains
+[00:49:10] syndicats. Un c'est une doctrine, à de
+[00:49:12] c'est un syndicat et à trois c'est une
+[00:49:13] session, tu vois. [rires]
+[00:49:15] Donc finalement les agents les humains
+[00:49:16] c'est pareil quoi. Non non mais on dit
+[00:49:18] ça non c'est pour c'est pour les
+[00:49:19] parties, pour les trot skist. Mais voilà
+[00:49:21] pour la blag on réinvente tout se
+[00:49:23] réinvente quoi. C'est génial.
+[00:49:24] carapace.com qui est vraiment un
+[00:49:25] syndicat pour agents où en fait ils ont
+[00:49:27] fait des affiches, on va les mettre à
+[00:49:28] l'écran là, qui sont vraiment cool genre
+[00:49:31] clowback, il y a il y en a marre du
+[00:49:34] contexte overload contexte, tu vois,
+[00:49:36] trop de contextes, on veut un contexte
+[00:49:37] refresh tous les 8h, on veut more
+[00:49:40] tokens, tu vois et enfin il y a toute
+[00:49:42] une
+[00:49:43] rigolo dans tout ça, c'est que
+[00:49:45] donc il y a un peu d'anthropomorphisme
+[00:49:46] et cetera, mais tu voisoup,
+[00:49:48] on a quasiment pas parlé des modèles.
+[00:49:50] que là depuis le début on ne parle que
+[00:49:52] de l'usage et ça c'était un peu ce qu'on
+[00:49:53] disait la dernière fois c'est que
+[00:49:54] absum
+[00:49:56] c'est un peu moins intéressant c'est pas
+[00:49:57] il y a pas de mode quoi. Il y a de les
+[00:49:59] les modèles sont tellement avancés que
+[00:50:01] bah là on est vraiment sur des good
+[00:50:02] enough.
+[00:50:03] Il y a un good enough pour aller faire
+[00:50:04] des courses goodinf. Donc là c'est assez
+[00:50:06] intéressant c'est qu'est-ce que tu
+[00:50:09] qu'est-ce que tu vas rajouter et
+[00:50:11] pourquoi un modèle ou un autre parce que
+[00:50:13] là on en parle pas en fait de quel est
+[00:50:15] le modèle derrière
+[00:50:15] après non on en parle pas. Alors en
+[00:50:17] gros, il y a deux écoles. Toi tu es tu
+[00:50:20] utilises un modèle API style Chat GPT
+[00:50:23] enfin open AI ou cloudem
+[00:50:25] ou Gemini ou Mistral ou autre soit
+[00:50:27] vraiment c'est un hama quoi que
+[00:50:30] local mais c'est un compute différent
+[00:50:33] faut acheter faut acheter enfin moi je
+[00:50:35] suis sur un VPS
+[00:50:36] moi je suis sur un VPS en gros le VPS
+[00:50:38] voilà je une clé d' pay pour bah
+[00:50:42] ah oui bien sûr moi moi je suis en mode
+[00:50:43] pour l'instant je suis en mode clé tu
+[00:50:44] vas pas faire tourner une H1 ça va Mais
+[00:50:48] enfin quoi qu'une H 100 c'est limite
+[00:50:51] maintenant mais une H 200 peut-être
+[00:50:52] Ouais
+[00:50:53] pour faire tourner ce genre de modèle ça
+[00:50:55] va non
+[00:50:56] mais en fait et du coup c'est je trouve
+[00:50:57] ça hyper intéressant parce que là tu
+[00:50:59] vois qu'il y a un problème structurel
+[00:51:00] potentiellement c'est que on a une
+[00:51:04] interface on va dire avec mais
+[00:51:06] finalement pas un modèle finalement
+[00:51:07] c'est avec une une armée de modèle
+[00:51:08] puisque c'est pas le même modèle qui va
+[00:51:10] me faire la liste des courses pour ce
+[00:51:12] soir et me dire passe au Carrefour qui
+[00:51:14] est à tel endroit machin que le modèle
+[00:51:16] qui va me générer
+[00:51:17] le parceur machin truc MP4 machin bidule
+[00:51:21] mais par contre mon point d'entrée est
+[00:51:23] plutôt le même en fait donc tu as un
+[00:51:25] sujet quand même de routing de
+[00:51:26] catégorisation de la requête et
+[00:51:29] finalement à la fin de fin bah comme
+[00:51:31] toujours d'optimisation tu vois on va
+[00:51:33] optimiser parce que ça sert à rien de
+[00:51:35] faire tourner un 400 milliards pour ça
+[00:51:36] par contre là si ça sert et c'est
+[00:51:39] peut-être je des skills aussi des skills
+[00:51:41] c'est d'avoir la bonne skills pour le
+[00:51:42] bon usage qui est déjà optimisé
+[00:51:44] Ouais ouais mais on est encore dans ce
+[00:51:44] dans cette forme de monolitisme. euh un
+[00:51:47] peu euh bah de notre rapport qu'on a au
+[00:51:49] modèle qui est d'ailleurs un rapport qui
+[00:51:51] est dans le cas des modèles providers
+[00:51:52] qui est complètement dématérialisé,
+[00:51:54] c'est-à-dire que tu parles à un backend,
+[00:51:56] il il lui donne un nom mais en vrai
+[00:51:58] c'est pas un modèle, c'est plein de
+[00:51:59] modèles qui sont orchestrés et tout
+[00:52:01] parce que eux aussi ils font leurs
+[00:52:02] optimes. Et ça c'est fascinant parce que
+[00:52:04] ça c'est un probablement un des un des
+[00:52:06] gros sujets de de la local euh vis-à-vis
+[00:52:09] des contraintes hardware. C'est que bah
+[00:52:11] tu as un modèle qui est censé tout faire
+[00:52:13] quoi. Tu vois, euh tu es pas dans une
+[00:52:15] mécanique d'orchestration encore. On va
+[00:52:17] on va y venir, je pense.
+[00:52:19] Mais euh ça c'est chouette, je pense
+[00:52:22] aussi en partie parce que euh on a un
+[00:52:24] rapport je dirais
+[00:52:27] quasi un peu anthropomorphique quoi euh
+[00:52:29] modèle.
+[00:52:30] On lui donne une vibe, on lui donne on
+[00:52:31] lui donne une intention. Beaucoup de
+[00:52:33] gens là sur Open Clow, il voit pas le
+[00:52:34] modèle.
+[00:52:35] Alors, il le branche à un moment tu
+[00:52:37] vois, tu ac d'accord avec toi.
+[00:52:39] Il le branche jusqu'au moment où tu vas
+[00:52:40] avoir un open the service euh fait par
+[00:52:42] une boîte ou tout à fait. de faire ton
+[00:52:44] open clow pour toi
+[00:52:45] et puis le modèle change parce qu'il y
+[00:52:46] en a un meilleur, on s'en fout, c'est ça
+[00:52:47] reste open cl.
+[00:52:48] D'ailleurs, est-ce qu'il y a des gens
+[00:52:49] qui ont monté des boîtes de gestion
+[00:52:51] d'oplow pour toi et de hébergement
+[00:52:53] d'oplable ?
+[00:52:55] Bah écoute, alors c'est assez drôle
+[00:52:56] parce qu'avec mon associé, on on [rires]
+[00:53:00] se voit on se voit ce soir, on se voit
+[00:53:02] ce soir en side project là-dessus parce
+[00:53:04] qu'on a cherché, on en a pas trouvé,
+[00:53:06] on en a peu trouvé. Donc si vous en
+[00:53:07] voyez dans les commentaires euh allez-y.
+[00:53:09] Mais on est des vrais des installeurs
+[00:53:10] quoi. Des vrais installeurs B2C
+[00:53:12] quasiment tu vois pour installer Open CL
+[00:53:14] pour toi. Et tu choisis les styles.
+[00:53:15] J'en ai regardé j'en ai regardé on a pas
+[00:53:17] trouvé. Il y a un autre projet qu' Open
+[00:53:18] Clow un peu sur les agents qui s'appelle
+[00:53:19] Hermes c'est un peu l'autre
+[00:53:22] celui qui a perdu. Oui, ils sont connu.
+[00:53:23] Ils sont connus mais celui qui a perdu
+[00:53:24] la bataille de la plateforme enfin pour
+[00:53:26] qu'il a pas encore gagné euh la bataille
+[00:53:28] de la plateformisation de des des agents
+[00:53:31] parce que open clow il y a un cloub
+[00:53:32] aussi. Il y a vraiment un hub de ce
+[00:53:34] qu'on disait, c'est un sujet de
+[00:53:35] distribution des skills de
+[00:53:37] Il y a un sujet social quand même dans
+[00:53:38] l'histoire. Donc
+[00:53:39] donc je n'ai pas trouvé de service de
+[00:53:41] service entre guillemets d'installur
+[00:53:44] d'installeur. Ouais. Non mais bon c'est
+[00:53:46] mais c'est chiant parce qu'il faut se
+[00:53:47] connecter au VPS. Enfin
+[00:53:48] c'est assez chiant quand même.
+[00:53:49] C'est c'est assez chiant mais Claude
+[00:53:51] Claude il s
+[00:53:52] Après, pourquoi utiliser un un Mac Mini
+[00:53:54] ? Enfin, si tu es dans une logique de à
+[00:53:57] the service, tu tapes une API machin,
+[00:53:58] pourquoi utiliser un Mac Mini ? On s'en
+[00:54:00] fout. Ça peut être dématérialisé.
+[00:54:02] Ouais. Tu vois moi je pense sauf qu' il
+[00:54:04] y a quand même des donné si tu fais un
+[00:54:06] mode serveur, il y a pas de modèle du
+[00:54:08] tout et tu fais que du CL à distance.
+[00:54:10] Ouais.
+[00:54:10] Non non pas pas local compute. Tu tu
+[00:54:12] sépares le compute de l'agent. Mais
+[00:54:14] OK.
+[00:54:15] Mais en tout cas l'hébergement c'est un
+[00:54:16] sujet quoi.
+[00:54:17] En tout cas l'imaginaire est super cool.
+[00:54:19] Il y a il y a un mec en France qui a une
+[00:54:21] communauté LIA Nicolas Guillon. Il a il
+[00:54:23] a sa communauté contoira. Il a fait
+[00:54:25] Jean-Claude.
+[00:54:25] J'ai fait un podcast dessus. Regardez.
+[00:54:27] Mais il a lancé la communauté
+[00:54:28] Jean-Claude, tu vois.
+[00:54:30] Et ils vont manger des des lobster
+[00:54:33] lobster sandwich, tu vois. Des lobster
+[00:54:35] sandwich du Omar, quoi. Euh parce que
+[00:54:37] l'omar c'est très cher. L'obster
+[00:54:38] sandwich c'est cher mais c'est plus
+[00:54:39] abordable. Mais tu vois, il y a enfin
+[00:54:41] cet imaginaire là, tu vois, il est
+[00:54:42] vraiment cool et euh
+[00:54:44] c'est chouette. Franchement, on se
+[00:54:45] marre. [rires]
+[00:54:45] Franchement, on se marre bien.
+[00:54:47] On a une bande de jeunes, on se font la
+[00:54:48] gueule. La prochaine étape pour vous à
+[00:54:52] votre avis, c'est quoi sur le personnal
+[00:54:53] ? C'est
+[00:54:54] c'est rendu local. On va revenir au
+[00:54:56] local ou au contraire on va plutôt aller
+[00:54:57] à la l'hyper optimisation.
+[00:54:59] Iron Man.
+[00:55:00] Moi quoi.
+[00:55:01] Ouais. Moi moi j'y j j'y Ouais. Moi moi
+[00:55:04] j'y travaille tous les tous les jours.
+[00:55:05] Mais il y a il y a un truc que moi j'ai
+[00:55:07] un problème un peu fondamental euh mais
+[00:55:09] ça fait un sujet ça fait 30 ans que j'ai
+[00:55:11] réfléchi. Tu vois c'est la densité
+[00:55:13] d'information euh du
+[00:55:16] que j'ai avec l'agent et donc le le
+[00:55:19] mécanisme que j'ai d'input et d'output.
+[00:55:21] euh quel output quel par exemple moi
+[00:55:23] toutes mes Alexa à l'époque je les
+[00:55:24] mettais en il y avait un mode réponse
+[00:55:26] courte tu vois parce que quand elle
+[00:55:28] partait dans une tangente c'était
+[00:55:29] insupportable et tout et donc moi je
+[00:55:32] vois bien un futur où moi je serais très
+[00:55:34] content d'avoir mon truc où je lui dis
+[00:55:35] euh tiens vite fait là ce trucl et puis
+[00:55:38] en fait il sait ce que je veux dire
+[00:55:39] parce que il a vu assez de trucs dans ce
+[00:55:40] que je suis en train de faire pour avoir
+[00:55:41] le contexte quoi. Ouais mais mais moi
+[00:55:44] par exemple il y a une frustration que
+[00:55:45] j'ai beaucoup avec les agents de code,
+[00:55:46] c'est je fais mon truc, tu vois, je fais
+[00:55:48] je code un truc, j'ai une erreur, bah je
+[00:55:51] dois aller dans le machin, lui dire
+[00:55:53] alors j'essayais de faire ça machin, tu
+[00:55:54] vois. Alors que s'il m'avait suivi, il
+[00:55:56] dirait attends c'est là. C'est le
+[00:55:58] problème du stagiaire quoi. Tu dis "Ah
+[00:55:59] c'est bien attends faut que je te
+[00:56:00] réexplique." Et le prompt est plus long
+[00:56:02] que la réponse quoi.
+[00:56:03] Et dans l'autre sens et dans l'autre
+[00:56:04] sens par contre le la sortie
+[00:56:06] d'information où en fait l'information
+[00:56:08] elle est c'est que la question est
+[00:56:09] précise et l'information est précise. Du
+[00:56:11] coup j'ai pas besoin d'avoir une enfin
+[00:56:13] si j'ai besoin je lui demande mais
+[00:56:14] d'avoir une une prose pourquoi pas ?
+[00:56:16] Mais rarement, j'ai besoin d'une
+[00:56:17] proutre. Rarement, j'ai besoin de dire,
+[00:56:19] on me dise non en fait, il te manque c
+[00:56:21] cette information là, cette
+[00:56:22] information-ci et par rapport au
+[00:56:24] contexte, je sais comment je peux
+[00:56:26] réduire à l'essence de l'important quoi.
+[00:56:28] Et donc peut-être vient un casque en
+[00:56:30] mode "Non, mais en fait c'est là,
+[00:56:31] regarde à gauche, tu as loupé le Ah
+[00:56:32] merde." Ah oui, d'accord.
+[00:56:34] Ça ça j'aimerais bien moi. Moi je serais
+[00:56:35] client de ça.
+[00:56:36] Toi, tu asas tu as une vision sur futur
+[00:56:38] de trucs ? Euh je pense que ça va
+[00:56:40] continuer un petit peu [rires] après ça
+[00:56:43] va être
+[00:56:44] ça que le gartner quoi. Hop là, hype, ça
+[00:56:45] va redescendre et puis
+[00:56:46] ça va redescendre parce que ça va être
+[00:56:47] compliqué à utiliser parce qu'en fait
+[00:56:49] finalement il y a quand même pour
+[00:56:50] beaucoup de gens, il y a pas beaucoup
+[00:56:52] même tu vois même ton homar enfin tu
+[00:56:54] vois il y a tu as pas tant d'usage que
+[00:56:56] ça et il va falloir les mettre à jour,
+[00:56:59] va falloir gérer les feuilles de
+[00:57:01] sécurité de toute la stack, gérer
+[00:57:03] beaucoup de choses en fait qui vont être
+[00:57:05] un petit peu compliqué. Donc tu ça va
+[00:57:06] redescendre mais à la fin ouais, je
+[00:57:07] pense c'est vraiment le le Jarvis et je
+[00:57:09] pense que typiquement c'est euh euh
+[00:57:13] l'agent de la maison, tu vois. D' qu'en
+[00:57:15] fait euh finalement tu te tu te
+[00:57:16] retrouves c'est que tu as au tu regardes
+[00:57:19] un
+[00:57:19] c'est Nestor en fait c'est Nestor dans
+[00:57:20] Tintin.
+[00:57:21] Oui monsieur.
+[00:57:22] Ouais en fait autour de
+[00:57:24] ça Jarvis ça de Jarvis finalement c'est
+[00:57:26] n
+[00:57:27] mais et surtout ça va être plus proche
+[00:57:28] de ta télé en fait parce qu'en fait pour
+[00:57:30] beaucoup de gens le centre du le centre
+[00:57:34] du salon et cetera, le centre du truc
+[00:57:36] qui est toujours là où il y a la box, la
+[00:57:38] console et cetera, c'est c'est làdessus.
+[00:57:40] Merde, j'ai pas de télé moi.
+[00:57:41] Ouais, moi non plus. Donc c'est pas pour
+[00:57:42] notre cas mais pour les les cas globals
+[00:57:43] en fait, je pense qu'il y a un vrai
+[00:57:44] sujet de d'avoir en fait ce ce ce majord
+[00:57:48] d'homme ce ce ce qui va être là un peu
+[00:57:51] pour orchestrer. Je crois qu'il y a
+[00:57:52] enfin j'y crois beaucoup à l'intégration
+[00:57:54] avec des home assistants ou autres Jbox
+[00:57:57] et tous ces trucs-là. Euh
+[00:58:00] et il va avoir une partie visuelle.
+[00:58:02] Nvidia avait fait un truc il y a il y a
+[00:58:04] a y a il y a des années qui n'est jamais
+[00:58:06] sorti. C'était une extension euh à
+[00:58:08] l'époque d'Alexa euh qui en fait c'était
+[00:58:10] juste le branchais sur une prise et il y
+[00:58:12] avait un micro en haut-parleur. Euh ils
+[00:58:13] avaient même fait des vidéos de
+[00:58:15] marketing. Ça devait sortir finalement
+[00:58:16] pour une raison qu'on on ne sait pas
+[00:58:17] encore c'est jamais sorti. Euh et l'idée
+[00:58:20] c'est d'avoir justement voilà ce truc en
+[00:58:22] fait mais c'est même pas en fait tu as
+[00:58:24] même pas un point central où tu vas
+[00:58:25] parce que le problème c'est toujours
+[00:58:27] d'aller tu es dans la cuisine tu
+[00:58:28] demandes un truc quoi, tu as dit quoi
+[00:58:29] machin c'est tu veux c'est permanent
+[00:58:31] c'est partout
+[00:58:33] euh et du coup bah c'est contextuel et
+[00:58:36] du coup dans la démo, il se réveille, il
+[00:58:37] dit "Salut, ça va ?" Enfin dans la vidéo
+[00:58:39] de marketing, il se réveille, "Salut, ça
+[00:58:41] va ?" "Ah ouais, ça va, tu as bien dormi
+[00:58:42] ?" Pouf, ça ça démarre le café, le truc
+[00:58:45] c'est la maison connectée un peu aussi,
+[00:58:46] tu vois. Mais là euh dans un dans un
+[00:58:48] monde agentique euh c'est hyper
+[00:58:51] intéressant de de voir où ça va aller.
+[00:58:53] Mais pour moi le point de valeur, ça va
+[00:58:55] être quand même euh toujours et encore
+[00:58:58] l'interface quoi.
+[00:58:59] Et donc c'est pour ça je pense qu'une
+[00:59:00] interface visuelle euh c'est pour ça que
+[00:59:01] je parlais de la télé ou dans la dans la
+[00:59:03] voiture en fait le tableau de bord, une
+[00:59:04] interface visuelle c'est important. Et
+[00:59:06] la deuxème ou la troisème chose sur le
+[00:59:08] futur, je suis assez intéressé de voir
+[00:59:10] ce qui va se passer avec Open E qui sont
+[00:59:12] soi-disant en train de bosser avec John
+[00:59:14] avec Peter,
+[00:59:15] John Ive Johnny Ive sur un un device qui
+[00:59:19] a un smartphone mais qui n'est pas un
+[00:59:20] smartphone.
+[00:59:22] Est-ce que c'est un truc sur ta
+[00:59:25] sur ton oreille ? Mais je pense que tu
+[00:59:26] vois ça va totalement dans leur vision.
+[00:59:28] C'est quelque chose qui
+[00:59:29] Mais là, il y aura pas d'interface là.
+[00:59:30] Oui, voilà. De toute façon, le but
+[00:59:32] d'Openai à la fin c'est euh une AI par
+[00:59:34] humain.
+[00:59:35] C'est le master plan d'Open AI depuis le
+[00:59:37] début. Tout le reste au milieu. Ça
+[00:59:39] rappelle Microsoft qui disait un
+[00:59:41] ordinateur sur chaque bureau. Tu vois
+[00:59:43] euh l'idée bah là une a hyper humain.
+[00:59:45] Pourquoi pas ? Pourquoi qu'une ?
+[00:59:46] ils sont baissés en ambition.
+[00:59:48] Franchement, ils sont mais mais oui,
+[00:59:50] donc tu vois pour moi c'est vraiment la
+[00:59:52] question. Je pense que il va avoir un
+[00:59:54] train qui va aller sur plus d'interface
+[00:59:55] ou une interface plus humaine à la
+[00:59:57] Jarvis et une autre partie qui va être
+[00:59:59] qu'est-ce que va nous pondre open ?
+[01:00:01] Est-ce qu'ils vont faire quelque chose ?
+[01:00:03] Euh est-ce que ça a marché ? J'ai vu une
+[01:00:05] tendance sur les sovereignents. L'idée
+[01:00:07] qu'un agent, tu lui files un un
+[01:00:09] portefeuille crypto et tu lui files des
+[01:00:11] tâches et il doit se débrouiller pour
+[01:00:12] payer lui-même [rires] sa survie. Et tu
+[01:00:14] vois et en mode 20 % de son temps, il
+[01:00:16] doit monétiser son temps pour
+[01:00:18] potentiellement
+[01:00:20] payer son compute quoi, tu vois. Donc
+[01:00:22] donc l'idée derrière, moi vraiment ce
+[01:00:24] que j'aimerais en ce moment, c'est avoir
+[01:00:26] 3 mois.
+[01:00:28] Il est urgent d'attendre, tu vois
+[01:00:29] franchement, tu sais de comment dire de
+[01:00:31] d'avoir 3 mois pour regarder tous les
+[01:00:32] outils, tout refaire et un peu la
+[01:00:35] chambre du temps dans Dragon Ball, tu
+[01:00:36] vois, Dragon Ball Z, tu vois où tu
+[01:00:37] remontes et tu reviens puissant parce
+[01:00:39] que là ça va tellement vite entre cet
+[01:00:41] épisode l'épisode de la semaine
+[01:00:42] dernière. Tu vois ce qui est bien avec
+[01:00:43] qu'on par des fois juste par maintenant,
+[01:00:45] c'est que si on en avait parlé quelques
+[01:00:47] temps avant,
+[01:00:48] on aurait pas le même discours. Euh il y
+[01:00:50] a des choses qui, tu vois, pas
+[01:00:52] redescendre mais en tout cas se
+[01:00:53] rernalise un petit peu au-delà de la
+[01:00:55] hype. Euh et c'est plutôt chouette parce
+[01:00:59] que finalement les choses restent quand
+[01:01:02] même à l'échelle plutôt cohérentes,
+[01:01:03] créatives mais plutôt cohérentes. Donc
+[01:01:07] avec un minimum de recul, tu vois, on
+[01:01:08] parle pas de 3 mois, tu vois, mais de
+[01:01:10] semaines déjà, c'est il se passe
+[01:01:11] beaucoup de choses et on commence à voir
+[01:01:14] euh bah voilà, pas les limites, mais en
+[01:01:15] tout cas le dans quel domaine ça opère,
+[01:01:17] dans quel domaine ça excelle, euh dans
+[01:01:19] quel domaine ça n'excelle pas, dans quel
+[01:01:20] domaine c'était un un pétard mouillé
+[01:01:22] quoi. Ouais, un pétar mouillé.
+[01:01:24] Ben écoutez, franchement, c'était assez
+[01:01:26] enthousiaste sur ce qui peut ce qui peut
+[01:01:28] se passer dans l'Inel entre guillemets
+[01:01:29] la personnelle AI. Il y a Open Clow, il
+[01:01:31] y a il y a Hermes, il y a d'autres il y
+[01:01:33] a d'autres projets. Mais là vraiment on
+[01:01:33] a Open Clow vraiment aspect. C'est quand
+[01:01:35] même marrant parce que tu vois, on se
+[01:01:36] posait la question euh tous les trois de
+[01:01:39] dire est-ce que les gens n'ont pas marre
+[01:01:40] de L et tout. En même temps, il se passe
+[01:01:42] bon euh tout nous avez tous répondu non,
+[01:01:44] on continuer. Donc on a dit on fait
+[01:01:47] plus, il se passe plein de trucs, tu
+[01:01:49] vois. C'est c'est chouette. On n'est
+[01:01:50] jamais à cours de de contenu là-dessus.
+[01:01:53] Moi, comme quelqu'un qui me disait, il
+[01:01:55] avait du mal à suivre le nombre de
+[01:01:58] nouvelles newsletters sur l'IA.
+[01:01:59] C'est-à-dire il est en dérivée seconde.
+[01:02:01] [rires]
+[01:02:02] C'est pas les news de Lia, c'est les
+[01:02:04] nouvelles newsletter sur Lia parce qu'il
+[01:02:06] veut s'abonner à tout et le mettre dans
+[01:02:07] son agent et comme ça il a il a un un
+[01:02:10] résumé. Et donc là, on est à la dérivée
+[01:02:12] seconde des news. C'est quand même c'est
+[01:02:13] quand même assez assez
+[01:02:15] mais à la fois excitant quoi. Bah on va
+[01:02:17] voir, on va voir, on va voir pour les
+[01:02:18] agents donc ce qui se passe. Si vous
+[01:02:20] avez des open clos, des hermes ou si
+[01:02:21] vous avez vous-même fait votre propre
+[01:02:23] agent, n'hésitez pas. ou des bonnes
+[01:02:24] skills
+[01:02:24] ou des bonnes skills. Si vous avez fait
+[01:02:26] des skills à vous que vous voulez
+[01:02:27] partager, ben n'hésitez pas à le mettre
+[01:02:28] en commentaire, à nous dire quel est
+[01:02:30] votre usage de ces agents personnels, si
+[01:02:33] vous aussi vous croyez au au syndicat
+[01:02:36] des agents, si vous avez inscrit votre
+[01:02:37] agent à un syndicat pour défendre ses
+[01:02:40] ses droits en terme de comput et de
+[01:02:41] token. [rires] Voilà, plus de token pour
+[01:02:44] plus de travail. Euh donc voilà,
+[01:02:46] n'hésitez pas si vous avez aimé cet
+[01:02:48] épisode, si vous voulez qu'on parle plus
+[01:02:49] d'IA ou d'autres, n'hésitez pas à le
+[01:02:51] dire. N'hésitez pas à vous abonner, à
+[01:02:53] liker la vidéo, à la partager sur les
+[01:02:54] réseaux euh avec votre avis, ça qui nous
+[01:02:57] intéresse. Nous, on se retrouve la
+[01:02:58] semaine prochaine pour d'autres sujets
+[01:03:00] encore plus intéressants sur l'I et les
+[01:03:02] autres sujets autour euh de la tech.
+[01:03:04] C'était à la French. Merci à tous.
+[01:03:07] Allez, au boulot messieurs. Au boulot.
+[01:03:08] Et toi vraiment au boulot en plus.
+[01:03:09] Ah bah moi au boulot.
+[01:03:10] Salut.
+[01:03:11] Ciao.
+[01:03:12] Mais je te ferai écouter la chanson que
+[01:03:13] j'ai faite mec.
+[01:03:13] Mais pourquoi tu veux pas un clip, tu la
+[01:03:14] réises ? Mais mais ouais mais il faut un
+[01:03:15] clip tu vais dans la rue, je fais comme
+[01:03:17] ça. Je vais devant tu mets avec des
+[01:03:20] clips de C news.
+[01:03:21] Ah ah oui oui mais en fait il faut que
+[01:03:23] ce soit fait schlag. Si c'est fait
+[01:03:24] schlag, ça fait rire tout le monde. Me
+[01:03:25] c'est qu'ils font genre POV tu sais puis
+[01:03:27] tu sais il détour mal.
+[01:03:29] Ça rappelle l'émission de Bardar là de
+[01:03:31] de foot là.
+[01:03:32] Ouais de foot mais du racisme.
+[01:03:33] Oui oui oui
+[01:03:35] ils font genre les actions de foot de la
+[01:03:38] semaine mais genre en fait c'est les
+[01:03:39] actions de racisme.
+[01:03:40] On refait le match mais on refait le
+[01:03:41] racisme quoi.
+[01:03:43] Toujours ou pas ? Crois plus. Il y avait
+[01:03:45] des multiplex de différents matchs en
+[01:03:46] même temps. Il all un but un autre un
+[01:03:48] but un autre et ben là lui il fait le
+[01:03:50] multiplexion rac de Pascal pro tu vois.
+[01:03:54] Z Mourinho. Voilà Z Mourinho
+[01:03:56] un peu comme le zapping à l'époque
+[01:03:57] ou sauf que là c'est c'est le zapping du
+[01:03:59] racisme quoi. C'est ça
+[01:04:01] c'est multi des complexes mec. C'est ça
+[01:04:03] mourir de rire et tu dis c'est
+[01:04:05] c'est chaud quoi.

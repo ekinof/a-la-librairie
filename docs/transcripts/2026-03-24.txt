@@ -1,0 +1,2690 @@
+📱 Gaël Duval a créé /e/OS, le projet open source mobile qui nous libère de Google & Apple.
+https://www.youtube.com/watch?v=jQV7498NRQw
+
+[00:00:00] Bienvenue dans la French, l'émission qui
+[00:00:02] a une certaine idée de la tech. Moi,
+[00:00:03] j'ai une question à vous poser
+[00:00:04] aujourd'hui. À quoi ressemblerait pour
+[00:00:06] vous une tech de haute qualité éthique ?
+[00:00:08] Une tech qui ne contrôle pas
+[00:00:09] l'utilisateur mais qui resterait sous
+[00:00:11] contrôle de l'utilisateur et du citoyen
+[00:00:13] qui a derrière. Parce qu'en 2026, le
+[00:00:14] constat est brutal. Nos smartphones sont
+[00:00:16] devenus des forteresses publicitaires où
+[00:00:18] chaque geste est traqué. Google et Apple
+[00:00:20] sont dominants et même des gens comme
+[00:00:22] Microsoft ou Mozilla ont mordu la
+[00:00:23] poussière en tentant de leur créer une
+[00:00:24] alternative. Mais et sans bruit, une
+[00:00:27] résistance s'organise parce que l'enjeu,
+[00:00:29] il est plus seulement technique.
+[00:00:31] L'enjeu, c'est la naissance du mouvement
+[00:00:32] de la tech bio. Des OS mobiles capables
+[00:00:35] de faire tourner des applications
+[00:00:36] quotidiennes sans aspirer vos vies
+[00:00:38] privées sur des téléphones durables,
+[00:00:40] maintenables et réparables dans le
+[00:00:41] temps. Aujourd'hui, on décode la
+[00:00:42] bataille des OS mobiles et l'avenir de
+[00:00:44] notre indépendance numérique dans notre
+[00:00:45] poche avec le pionnier des OS, open
+[00:00:47] source, desktop et mobile. C'est parti
+[00:00:50] pour à la French.
+[00:01:04] [musique]
+[00:01:08] Et pour cet épisode, on reçoit un
+[00:01:09] toolier, un pionnier des OS et des OS
+[00:01:12] mobiles qu'on va essayer de deviner
+[00:01:13] comme la dernière fois he le petit jeu à
+[00:01:15] la question pour un champion en quatre
+[00:01:17] en qu en quatre étapes. C'est moi Julien
+[00:01:19] le Per aujourd'hui mais vous allez
+[00:01:20] m'aider. Vous allez m'aider.
+[00:01:20] Ouais, d'accord. OK, c'est parti. Alors,
+[00:01:22] pour quatre points, vous vous souvenez
+[00:01:23] du jeu ? Pour quatre points, faut
+[00:01:24] essayer de deviner euh qui va être notre
+[00:01:26] invité. Alors, je suis un ingénieur
+[00:01:28] français qui en 98 a décidé que
+[00:01:30] l'informatique ne devait plus être
+[00:01:32] réservée aux experts. Je lance une
+[00:01:33] distribution Linux qui vient la plus
+[00:01:35] utilisée du monde grâce à sa simplicité
+[00:01:37] légendaire qui porte d'ailleurs le nom
+[00:01:38] d'un célèbre magicien haute forme qui a
+[00:01:41] représenté jusqu'à un utilisateur sur 6
+[00:01:43] de Linux dans le monde.
+[00:01:44] Moi je sais,
+[00:01:44] je l'ai.
+[00:01:46] C'est vous, c'est facile. Mais pense,
+[00:01:47] pense aux gens aussi. Oui bah oui oui
+[00:01:49] mais pour une fois je l'ai jamais dès le
+[00:01:51] premier là je l'ai.
+[00:01:52] Bon bah vas-y. Bah écoute si c'est toi
+[00:01:53] qui l'a vas-y je te vas-y fais le
+[00:01:54] deuxième.
+[00:01:54] 20 ans plus tard je fais un constat
+[00:01:56] singlant. Nos smartphones sont devenus
+[00:01:58] des mouchards publicitaires et bah nous
+[00:02:00] sommes les produits. Alors je décide
+[00:02:01] alors de tout plaquer pour me lancer
+[00:02:02] dans un projet fou particulièrement là
+[00:02:04] où les gérants comme Mozilla ou
+[00:02:06] Microsoft ont échoué. C'est-à-dire créer
+[00:02:07] un système d'exploitation mobile de
+[00:02:10] haute qualité, capable de protéger nos
+[00:02:12] données privées sans sacrifier le
+[00:02:14] confort de l'utilisateur.
+[00:02:18] Hop ! Et voici. Je prône une technologie
+[00:02:20] d'une haute qualité éthique, technique
+[00:02:22] et environnementale que je qualifie de
+[00:02:23] bio du numérique. Là où les gens pensent
+[00:02:25] que je serai juste un antiga garap
+[00:02:26] femme, je construis juste une
+[00:02:27] technologie sans additif, sans trackur
+[00:02:30] caché, juste du code sain, libre et open
+[00:02:32] source, transparent, évolutif sur du
+[00:02:35] hardware durable et maintenant avec des
+[00:02:37] applications qui respectent la vie
+[00:02:38] privée. Je suis le fondateur de la
+[00:02:40] fondation/I
+[00:02:42] qui propose des téléphones éthiques. Ah
+[00:02:44] là, je pense que beaucoup de gens l'ont
+[00:02:45] là à ce niveau-là. Allez, il reste un
+[00:02:47] point. Allez, le dernier
+[00:02:48] véritable artisan de la résistance
+[00:02:50] numérique du consommateur et du citoyen.
+[00:02:52] Je suis aujourd'hui la figure de prou de
+[00:02:54] l'OS mobile indépendant made in France
+[00:02:56] et made in Europe. La distribution Linux
+[00:02:58] que j'avais crée en 2018 s'appelait à
+[00:02:59] l'époque Mandrake. L'OS mobile que je
+[00:03:01] crée s'appelle aujourd'hui Murena. Vous
+[00:03:03] l'avez tous deviné, ça devient évident
+[00:03:05] maintenant. Je suis je suis Gael Duval.
+[00:03:13] Bah écoute Gaëel, on est hyper content
+[00:03:15] de te voir.
+[00:03:15] Bonjour. Ouai ben merci. Moi aussi. et
+[00:03:17] euh merci pour l'invitation.
+[00:03:18] Bah écoute, très content. Toi, tu
+[00:03:20] connais Gael depuis depuis longtemps ?
+[00:03:22] Alors moi je connaissais Gael avant de
+[00:03:23] connaître Gael parce que en fait en 99
+[00:03:26] moi sur l'ordinateur familial à un
+[00:03:28] moment je sais pas comment je me
+[00:03:29] retrouve avec un avec un DVD ou un CD
+[00:03:32] d'installation de d'un Linux et donc
+[00:03:34] évidemment c'est Drake et donc j'explose
+[00:03:37] l'ordinateur familial et après j'ai dû
+[00:03:40] galérer d'ailleurs pour réinstaller un
+[00:03:41] Windows après mon père furieux mais
+[00:03:43] c'est moi c'est comme ça que j'ai j'ai
+[00:03:45] je me suis rencontré avec Mandrek donc
+[00:03:47] il y a il y a longtemps. Ben justement,
+[00:03:49] j'étais sur quelques jours sur le
+[00:03:50] Boncoin pour essayer de trouver un CD
+[00:03:52] ROM d'installation de l'époque mais
+[00:03:53] voilà, j'ai pas réussi à trouver ça.
+[00:03:55] Je pense que si je fou, je dois encore
+[00:03:56] en avoir. Moi je garde tout. Je suis je
+[00:03:58] horde comme un malade donc je garde
+[00:04:00] c'est syndrome de Diogène du numérique
+[00:04:01] quoi.
+[00:04:01] Ouis ouais ouais. Ah non mais ouais bien
+[00:04:03] sûr. J'ai les trucs, j'ai les vieux CD
+[00:04:05] de démo, de machin de tout ce que je
+[00:04:07] peux.
+[00:04:07] Toi tu avais découvert comment le pro
+[00:04:09] Gael ?
+[00:04:09] Euh alors je connais pas Gael. Moi je
+[00:04:11] connaissais Mandrake. Mais mais moi
+[00:04:13] c'est l'A qui parle.
+[00:04:15] Ado hein.
+[00:04:16] Ah ouais ouais. Donc moi je suis Star
+[00:04:17] struck. de ouf.
+[00:04:19] 16 ans. Ouais.
+[00:04:20] Ouais, c'est ça.
+[00:04:22] Et euh et à l'époque non, c'était
+[00:04:24] incroyable. Euh c'était incroyable.
+[00:04:26] Après bon, moi j'ai été euh je le dis
+[00:04:29] hein, j'ai été team BSD.
+[00:04:31] Après,
+[00:04:31] non, mais toi tu as pas d'âme, c'est pas
+[00:04:33] ta faute. Mais on va dire mon
+[00:04:35] introduction, non, pour moi c'était un
+[00:04:37] énorme deal. Donc je suis hyper content
+[00:04:39] bah de te recevoir euh aujourd'hui et
+[00:04:42] puis en plus pas pour un pas pour rien
+[00:04:44] quoi. On parle d'un d'un gros sujet
+[00:04:46] aujourd'hui. Donc moi j'ai hâte. N on
+[00:04:48] s'était rencontré une soirée à Sekia
+[00:04:49] Capital. Euh voilà, on avait des on a
+[00:04:51] des investisseurs euh des business angel
+[00:04:53] en commun, investisseurs en commun. Donc
+[00:04:54] euh donc voilà. Ben écoute, ouais euh
+[00:04:56] donc là avec Murena, il il se passe
+[00:04:58] plein de trucs. Moi je t'avais même
+[00:04:58] invité à une confe sur la privacy
+[00:05:00] Engineering. Ouais.
+[00:05:01] Ben écoute, est-ce que tu peux nous dire
+[00:05:02] en quelques mots aujourd'hui c'est quoi
+[00:05:03] ta vision derrière Muren ? En fait,
+[00:05:05] pourquoi déjà tu t'es lancé et c'est
+[00:05:06] quoi la vision derrière
+[00:05:07] ? En quelques mots, ça fait pas beaucoup
+[00:05:09] de mots ça. Euh non mais c'est c'est
+[00:05:12] marrant parce qu'on m'a posé justement
+[00:05:13] la même question il y a il y a quelques
+[00:05:15] jours pour une interview et
+[00:05:16] ça veut dire que je n'ai aucune
+[00:05:17] originalité. Voilà.
+[00:05:18] Et non mais la question était posée un
+[00:05:20] tout petit peu différemment, c'est mais
+[00:05:22] tu es toujours tu fais toujours tu
+[00:05:25] refaismandras que tu es toujours un un
+[00:05:26] idéaliste du libre quoi. C'était ça la
+[00:05:28] question. Bah la question voilà dites
+[00:05:29] comme ça, elle est vraiment nulle. Je
+[00:05:30] suis d'accord. Et non, c'est pas [rires]
+[00:05:32] c'est pas qu'elle est nulle, mais
+[00:05:33] quelque part c'est c'est enfin merci de
+[00:05:37] me laisser m'exprimer là-dessus parce
+[00:05:38] que ouais, je suis OK, je suis peut-être
+[00:05:41] un idéaliste mais
+[00:05:43] ce qui me motive c'est plus que ça quoi.
+[00:05:45] C'est pas juste c'est pas juste le dogme
+[00:05:47] de tu vois, c'est pas j'ai pas Richard
+[00:05:49] Stalman au-dessus de mon lit faire ma
+[00:05:51] prière tous les soirs. C'est pas c'est
+[00:05:52] pas tout à fait ça.
+[00:05:53] Il vaut mieux pas. Je pense qu'il y a
+[00:05:55] vraiment la la question et c'est ce qui
+[00:05:56] m'anime et et oui, ça n'a pas changé
+[00:05:59] entre Mandrac et et Murena aujourd'hui,
+[00:06:02] c'est que un, j'ai besoin d'une
+[00:06:04] motivation forte pour me lever le matin,
+[00:06:05] aller bosser. Euh et deuxièmement, c'est
+[00:06:08] euh qu'est-ce que je peux faire pour
+[00:06:11] essayer de faire un peu bouger les
+[00:06:13] choses et de d'essayer de même si je
+[00:06:15] sais qu'il y aura pas ça va pas venir
+[00:06:17] d'un seul coup, mais si on peut aller
+[00:06:18] vers un monde un petit peu meilleur
+[00:06:20] plutôt que un petit peu plus pourri, bah
+[00:06:23] je suis je ser je serais content d'avoir
+[00:06:24] contribué à ça quoi. Et et c'est c'est
+[00:06:26] vraiment ça qui m'anime et et j'essaie
+[00:06:27] de bah ouais d'essayer de de de créer
+[00:06:30] des produits qui sont plus vertuux que
+[00:06:31] ce qu'on peut trouver à côté. Voilà,
+[00:06:34] c'est tout c'est tout simple, c'est
+[00:06:35] comme ça et et accessoirement si ça peut
+[00:06:36] faire vivre aussi plutôt mon écosystème,
+[00:06:39] la France, l'Europe, enfin créer de
+[00:06:41] l'emploi ici, créer de la valeur et
+[00:06:43] cetera plutôt que tout toute la valeur
+[00:06:46] se barre à l'étranger, bah je suis
+[00:06:48] encore plus content.
+[00:06:49] Tu sa phrase un peu je n'ai jamais
+[00:06:51] changé, je ne changerai jamais, je suis
+[00:06:53] pour je suis pour le changement. Tu
+[00:06:55] vois, c'est [rires] un peu c'est un peu
+[00:06:57] cette phrase. C'était George Marcha.
+[00:06:58] Bon, c'est un peu Ouais, [rires]
+[00:07:01] c'est pas pour parler de de Mandrck,
+[00:07:03] mais je pense que pour ceux qui nous
+[00:07:04] écoutent qui ont pas connu, hein, tout
+[00:07:06] simplement, on parle d'un truc quand
+[00:07:07] même qui était c'était pas populaire
+[00:07:09] pour rien, quoi. Euh
+[00:07:10] bah attends, à côté, attends, tu te
+[00:07:11] rappelles tu te rappôt tu avais quoi ?
+[00:07:13] C'est que je rappelle enfin pour les
+[00:07:16] gens se souviennent pas pour les gens se
+[00:07:18] souviennent pas mais à l'époque enfin
+[00:07:21] tu as Debian qui est en 93 et installer
+[00:07:24] Debian jusqu'en 2007 2008, c'est un
+[00:07:27] enfer. Franchement, c'est un enfer. Moi
+[00:07:29] je me souviens mais bah en fait
+[00:07:30] finalement c'est le forc de de de D de
+[00:07:32] Debian et Ubuntu qui en fait finalement
+[00:07:35] l'aimit à se pousser se bouger bouger
+[00:07:37] les fesses. Et de l'autre [grognement]
+[00:07:38] côté tu avais quand même toute la partie
+[00:07:39] redat qui était quand même très très
+[00:07:42] vite très enterprise pas du tout
+[00:07:44] friendly pour les gens les humains
+[00:07:46] normaux et qui étaiit quand même avec en
+[00:07:47] plus il fallait certains de matériel et
+[00:07:49] c'est vrai que Mandr tu arrivé en plus
+[00:07:50] c'était il y avait un truc super cool
+[00:07:52] c'était bah c'est sûr le magicien tu
+[00:07:54] vois et ça te donnait vraiment un truc
+[00:07:56] bah c'est pensé pour les gens c'est
+[00:07:57] cool. Je fais juste un petit retour en
+[00:07:59] arrière parce que c'est une chose, tu
+[00:08:02] vois, de de le dire, c'est une chose de
+[00:08:04] le faire. Et c'est vrai que il y a quand
+[00:08:06] même un précédent qui est de dire parce
+[00:08:08] que un précédent au passage qui jusqu'à
+[00:08:10] aujourd'hui euh les seuls qui sont plus
+[00:08:13] ou moins sur le sur le segment c'est
+[00:08:15] Ubuntu mais avec un succès relatif, tu
+[00:08:17] vois. Ça fait 30 ans que cette année,
+[00:08:19] c'est l'année de Linux sur le desktop,
+[00:08:21] tu vois. En en ce qui me concerne, moi
+[00:08:22] je l'avais installé sur mon ordi. Euh
+[00:08:24] j'avais pas de notion de ce que c'était
+[00:08:25] les serveurs. Euh euh à l'époque.
+[00:08:28] C'était un truc pour moi qui était
+[00:08:29] orienté. C'était un compétiteur à à
+[00:08:31] Windows mais strict au sensus quoi. Tu
+[00:08:33] vois euh ce que ça n'est plus
+[00:08:34] aujourd'hui hein, vraiment pas tout à
+[00:08:35] fait. Tu vois, il y a un angle travail
+[00:08:37] pro machin truc et tout même pour je
+[00:08:38] sais que je vais me faire vider par
+[00:08:40] [rires] tous les gens même là-bas qui
+[00:08:42] qui bossent dessus mais mais euh et et
+[00:08:45] tu vois le te voir revenir
+[00:08:49] euh enfin de mon point de vue parce que
+[00:08:50] tu vois moi je t'ai connu j'ai connu ton
+[00:08:51] travail en tout cas à l'époque euh sur
+[00:08:54] un finalement sur un sur un domaine où
+[00:08:56] quand il réfléchit c'est enfin je veux
+[00:08:58] dire tout le monde il y a plein de gens
+[00:08:59] qui sont cassés les dents, tu vois et à
+[00:09:01] revenir sur un angle comme ça consumeur
+[00:09:03] machin orienté expérience Non mais c'est
+[00:09:05] exactement ça ex avec des bases tu vois
+[00:09:07] techniques hyper fortesign
+[00:09:10] mais on dirait que tu l'as fait de quand
+[00:09:11] à quand ? Tu as commencé donc en 98
+[00:09:13] 2006
+[00:09:14] et jusqu'en 2006 et après en 2006 tu es
+[00:09:17] parti, tu as laissé la main, tu as
+[00:09:19] Alors après je me suis fait virer de la
+[00:09:21] boîte que j'avais créé quand même c'est
+[00:09:23] une histoire connu hein.
+[00:09:24] Mais on va parler parce que c'est comme
+[00:09:26] Steve Jobs quelqueob [rires]
+[00:09:28] mais c'est pour ça qu'il est maintenant.
+[00:09:30] Mais c'est aussi on va en parler parce
+[00:09:31] que c'est on a un épisode là
+[00:09:34] nouveau CEO. C'est aussi pour ça qu'il
+[00:09:35] est CEO. Bon, on va en parler parce que
+[00:09:36] tu vois quand les mecs ils font c'est
+[00:09:38] les mecs compétents et donc ensuite
+[00:09:40] après ils se font virer alors qu'en fait
+[00:09:41] c'est eux qui ont tout fait. Non, ça
+[00:09:42] reste en France. Ouais,
+[00:09:43] ça reste ici.
+[00:09:44] Parce que tu avais fait une boîte en
+[00:09:45] France ou comment ça comment ça avait tu
+[00:09:48] avais fait la distribution ? Il y avait
+[00:09:49] une boîte comment ça s'est structuré
+[00:09:52] pour mo que tu parles ? Ouais. Ouais, il
+[00:09:53] y avait une boîte bien sûr qui était à
+[00:09:54] Paris, rue d'abouer là. Euh et euh non
+[00:09:58] non mais c'est toute une histoire mais
+[00:10:00] c'est ce que tu disais en fait le le
+[00:10:01] truc c'est que tu arrives tu as 25
+[00:10:03] ballets euh tu arrives avec un produit
+[00:10:06] Mandrac la première version euh
+[00:10:08] fonctionnel qui est téléchargé des
+[00:10:10] millions de fois dans le monde entier
+[00:10:11] assez vite et après tu fais un guide
+[00:10:14] d'utilisation enfin tu fais tout tu fais
+[00:10:15] tout ce qui va le packaging et cetera et
+[00:10:17] puis tu il y a un moment il y a quand
+[00:10:19] même un mec qui va te dire parce que bah
+[00:10:22] il y a du pognon qui arrive parce qu'il
+[00:10:23] y a des vicillis et qui t'explique que
+[00:10:25] euh bon Il faudrait peut-être que cette
+[00:10:28] boîte soit gérée dirigée par des gens
+[00:10:29] qui connaissent la musique et
+[00:10:31] [raclement de gorge] a et c'était pas
+[00:10:33] faux en vrai parce que 25 ans moi
+[00:10:35] j'étais j'étais dans le code çaav
+[00:10:37] compiler la procédure d'installation de
+[00:10:39] d'une Redate tu vois alors qu'il y avait
+[00:10:40] pas une ligne de commentaire mais par
+[00:10:42] contre ouais diriger une boîte même si
+[00:10:44] c'est dans mon appétence de créer des
+[00:10:46] projets et de et de faire des boîtes
+[00:10:48] mais je me voyais pas tu vois faire des
+[00:10:49] ressources humaines de la finance des
+[00:10:51] machins, des trucs qui me qui me
+[00:10:53] semblaient totalement surréaliste. Donc
+[00:10:55] c'était très bien comme ça. Mais mais
+[00:10:56] c'est sûr qu' un moment tu lâches le
+[00:10:57] contrôle, c'est c'est ça la question
+[00:11:00] et faut l'accepter. Mais donc oui, je me
+[00:11:03] suis fait virer de cette boîte dans des
+[00:11:04] conditions qui ont été relatées déjà
+[00:11:07] mais peu importe, c'est pas la question.
+[00:11:09] Et mais c'était une super bonne
+[00:11:10] expérience parce que parce que c'est ils
+[00:11:11] ont fait quoi ? Ils ont fait quoi une
+[00:11:13] fois qu'ils t'ont que tu es tu es sorti
+[00:11:14] ? Ils ont fait quoi de la boîte ?
+[00:11:16] Bah elle a coulé tout doucement. Ouais.
+[00:11:18] Vo tu vois il faut mettre les former cou
+[00:11:21] tout doucement de hôtel 5 étoiles en
+[00:11:24] resto 3 étoiles en tout ça
+[00:11:25] mais non mais enfin je veux dire enfin à
+[00:11:27] un moment donné il y a quand même un
+[00:11:28] sujet de d'incar je vais le redire allez
+[00:11:30] vous avez gagné je vais le redire
+[00:11:32] d'incarnation du du truc c'est enfin
+[00:11:33] quand tu enlèves le le cerveau le
+[00:11:36] le le visionnaire du truc bah ouais
+[00:11:38] après c'est autopilote et une boîte ça
+[00:11:40] gère pas que avec du RH et
+[00:11:43] et sur M donc maintenant tu fais des RH
+[00:11:44] tu fais de la finance tu tu supervisou
+[00:11:46] et j'ai envie de dire malheureusement
+[00:11:47] parce que ça me gave mais un point
+[00:11:49] ou tu as appris faut le faire quoi. Tu
+[00:11:50] as appris.
+[00:11:51] Non mais j'ai appris et puis surtout je
+[00:11:53] sais que c'est des points durs quoi.
+[00:11:55] C'est des trucs attention ça peut avoir
+[00:11:57] des conséquences.
+[00:11:57] Ah ou la culture tout ça c'est c'est
+[00:12:00] plus important
+[00:12:00] parce que moi je vais revenir justement
+[00:12:01] sur Mandrek ça avait eu un succès de
+[00:12:04] malade. Alors tu parles des installes
+[00:12:05] mais à un moment je crois c'est
+[00:12:07] mais on se rend pas compte. Enfin, je
+[00:12:08] pense je moi pour moi c'est genre
+[00:12:11] enfin quand Medy m'a dit il y a Gael
+[00:12:13] Duval qui vient, je sais quoi ? Enfin et
+[00:12:16] bon après j'ai l'œil de l'adolescent
+[00:12:17] évidemment bien sûr mais mais c'était
+[00:12:21] énorme.
+[00:12:21] C'est ta navette spatiale Discovery mais
+[00:12:23] dans le software quoi, tu vois. Non,
+[00:12:24] mais complètement c'est c'est c'est
+[00:12:28] Ouais, c'est pour moi ça a bien marqué
+[00:12:31] ma ma jeunesse, ça a bien marqué ma
+[00:12:32] culture aussi de geek mais parce que
+[00:12:34] c'était monstrueusement gros quoi. Parce
+[00:12:37] que tu as on parlait de l'histoire là
+[00:12:38] mais tu as à la sortie de Mandrex 5.1 là
+[00:12:41] tu as reçu je crois plus de 300 emails
+[00:12:43] en un jour en mode on veut travailler
+[00:12:45] avec toi quoi.
+[00:12:46] Euh exactement mais ça s'est passé une
+[00:12:47] manière un tout petit peu différente.
+[00:12:48] C'était pas en fait, j'étais j'ai lancé
+[00:12:51] la distrib
+[00:12:53] 98 et
+[00:12:55] j'ai posté l'annonce de de deux trois
+[00:12:57] sites. Il s'est pas passé grand-chose.
+[00:13:00] J'ai juste vu qu'à un moment elle était
+[00:13:01] passée sur Slash Dot et après je suis
+[00:13:02] parti, j'avais un train à prendre aller
+[00:13:04] à Marseille, passer 15 jours de vacances
+[00:13:07] et et un moment à Marseille, il y a
+[00:13:10] quelqu'un que qui qui va dont le nom va
+[00:13:14] peut-être vous parler qui s'appelait Nat
+[00:13:15] Makarevic euh qui était un un pionnier
+[00:13:18] incontournable de Linux et qui me passe
+[00:13:21] un coup de fil euh enf je sais plus
+[00:13:23] comment il arriva à me gendre sur plus
+[00:13:24] j'avais pas de portable ou il pass à
+[00:13:27] l'époque sûr il passe un coup de fil pas
+[00:13:29] quand même
+[00:13:31] et il me dit "Tu devrais peut-être
+[00:13:33] regarder tes mails et j'avais pas de de
+[00:13:36] portable de laptop, j'avais rien." Et
+[00:13:38] donc j'avais trouvé quand même une
+[00:13:39] combine euh j'ai pu me connecter avec un
+[00:13:42] Minitel. Il y avait un service qui
+[00:13:44] permet de se connecter à internet à
+[00:13:45] l'époque depuis un Minitel et pouvoir
+[00:13:48] aller consulter ma boîte mail. Et là,
+[00:13:49] j'ai fait "Oh,
+[00:13:51] effectivement, j'avais déjà plein de
+[00:13:52] mails et quand je suis rentré quelques
+[00:13:54] jours après, j'avais Ouais." dans les
+[00:13:55] 300 mails de personnes du monde entier
+[00:13:57] qui me disaient "C'est génial, est-ce
+[00:13:59] que je peux le distribuer ? Est-ce que
+[00:14:00] je peux le vendre ? Est-ce qu'on peut
+[00:14:01] t'embaucher ? Est-ce que je peux te
+[00:14:02] t'envoyer un PC ou deux PC pour pour
+[00:14:05] accélérer le développement ? Viens, je
+[00:14:07] te fais visiter mon usine euh parce
+[00:14:09] qu'on fabrique des PC, donc tu vas
+[00:14:10] pouvoir nous faire l'OS et puis on
+[00:14:11] vendra le tout." Et puis aussi des des
+[00:14:14] mails comme bah celui de Jacques
+[00:14:15] Lemarois avec qui j'ai j'ai cofondé mon
+[00:14:17] Drag qui me disait "Ça a l'air sympa.
+[00:14:21] Je pense qu'on devrait pouvoir trouver
+[00:14:22] des investisseurs avec un projet comme
+[00:14:25] ça. Est-ce que Et voilà, c'est pour ça
+[00:14:27] que c'était un c'était un début qui
+[00:14:31] était absolument dingue et après ça a
+[00:14:33] duré bah ça a été un peu comme ça
+[00:14:34] pendant plusieurs années.
+[00:14:35] Donc sur les 300 et tu as tré ton
+[00:14:36] associé dans les mails quoi. Exactement.
+[00:14:38] connaissait pas si j'avais vu de on
+[00:14:40] était sur des listes de de diffusion à
+[00:14:42] l'époque, il y avait plein de listes
+[00:14:43] genre libres tout ça puis il y avait il
+[00:14:45] y avait l'unfr aussi avec Fabien qui
+[00:14:48] mais euh ouais j'ai j'ai rencontré mes
+[00:14:51] associés déjà sur le net tu vois c'était
+[00:14:54] qui veut être mon associé par internet
+[00:14:55] par minitre mon associé par minit j'aime
+[00:14:58] bien la petite virgule de
+[00:15:00] par email mais par min
+[00:15:02] qui veut être mon associé caramel.fr
+[00:15:04] faire [rires]
+[00:15:05] ça
+[00:15:06] c'est devenu quoi caramel ça existe plus
+[00:15:07] euh ça a fondu
+[00:15:09] les gars on va faire des blagues de
+[00:15:10] boomers là
+[00:15:12] de l'audience
+[00:15:12] moi je suis client je suis client ouais
+[00:15:14] mais c'est à eux d'apprendre à un moment
+[00:15:15] donné on ramène les légendes on ramène
+[00:15:17] les légend ça c'est ta vie jusqu'à 2006
+[00:15:19] et après tu fais quoi
+[00:15:20] d'abord tu prends un an de repos
+[00:15:21] non je prends pas un an de repos parce
+[00:15:23] que parce que déjà j'ai pas le j'ai pas
+[00:15:25] fait vraiment de pognon tu vois donc je
+[00:15:27] peux pas me permettre
+[00:15:28] donc tu rembauches tu repars sur un
+[00:15:29] autre projet
+[00:15:30] ouais mais en même temps j'avais un truc
+[00:15:32] qui me trottait en tête déjà depuis un
+[00:15:34] et je repars sur Ulteo assez vite. Euh
+[00:15:38] après il y a ça a pivoté vachement mais
+[00:15:39] au départ l'idée c'était de faire un OS
+[00:15:42] euh augmenté qui tire une partie de ses
+[00:15:44] ressources de d'internet notamment toute
+[00:15:46] la partie applicative. Tu vois que tu es
+[00:15:47] pas installé les applications, tu te
+[00:15:48] branches sur une espèce de réseau
+[00:15:50] virtuel et tu avais déjà toutes les app
+[00:15:51] et tu avais juste à les exécuter avec
+[00:15:53] l'idée avant le SAF. C'était c'était ça
+[00:15:56] mais c'était c'était c'était un peu trop
+[00:15:57] tôt parce que le réseau était pas encore
+[00:15:58] vraiment assez rapide à l'époque mais
+[00:15:59] maintenant sur de la fibre ça serait
+[00:16:01] vraiment idéal entre un ça c'est Etherum
+[00:16:03] tu vois c'est partagé et joli cloud
+[00:16:06] et puis l'idée aussi que tu puisses
+[00:16:07] retrouver tes données où tu voulais donc
+[00:16:09] donc création d'un service en ligne qui
+[00:16:12] s'appelait connected desktop ou qui
+[00:16:15] était synchronisé avec tes données et tu
+[00:16:17] pouvais retrouver dans un navigateur web
+[00:16:19] tes applications Linux, tes données et
+[00:16:21] cetera. C'est euh
+[00:16:23] un peu tôt et puis pas forcément avec
+[00:16:24] les bonnes techno non plus. Euh j'aurais
+[00:16:26] dû partir en HTML 5 euh Ajax à peu près
+[00:16:31] quelle année
+[00:16:31] 2006.
+[00:16:34] Bah en fait bien sûr
+[00:16:35] Ajax
+[00:16:36] non Ajax ou
+[00:16:38] mais le début c'est le début hein. Tu
+[00:16:39] regardes l' HTML 5 ça commence très tôt
+[00:16:41] ça prend longtemps mais les premières
+[00:16:45] mais mais il aurait fallu que je sois
+[00:16:46] vraiment super pointu sur la techno pour
+[00:16:47] pouvoir se dire c'est ça l'avenir. Mais
+[00:16:49] euh et après bah on a vu ce que ça
+[00:16:51] donnait hein. Mais mais juste pour finir
+[00:16:53] sur cette partie là mais pour souvenir
+[00:16:55] je crois que c'est HP qui voulait faire
+[00:16:57] des PC distribués directement avec
+[00:17:01] il y en a eu plein.
+[00:17:02] Mais ce que je veux dire enfin on se
+[00:17:03] rend pas compte quand Windows est si
+[00:17:05] dominant enfin c'est c'est parce qu'en
+[00:17:06] plus on parle
+[00:17:08] enfin à l'époque en plus c'est peque
+[00:17:10] Windows hein. Euh
+[00:17:12] c'est quand Windows ? Non c'est plus
+[00:17:13] tard.
+[00:17:15] Ah, de mon point de vue, alors après, il
+[00:17:16] y a peut-être qu'il y a alors bon, OK,
+[00:17:18] puisque tu décides, non, est-ce que tu
+[00:17:21] considères que c'est OK, très bien.
+[00:17:22] Est-ce que tu considères que c'est
+[00:17:23] Windows XP ou Windows 98 ?
+[00:17:25] Non, c'est XP évidemment le pic Windows
+[00:17:27] c'est Windows XP. SP2
+[00:17:30] Windows
+[00:17:32] XP25,
+[00:17:37] je cède à SP2. OK mais quand même non
+[00:17:40] tu tu connais [rires]
+[00:17:42] tu connais tu connais encore par cœur tu
+[00:17:45] le la clé
+[00:17:46] que tout le monde a liqué c'est ou
+[00:17:49] [rires]
+[00:17:50] donc voilà
+[00:17:52] mais
+[00:17:55] non mais non mais du coup on parle enfin
+[00:17:57] c'est quand même à un moment où enfin il
+[00:17:59] y a pas d'autres OS quoi et en
+[00:18:02] particulier sur le desktop euh même si
+[00:18:05] le sujet du ser c'était le c'était le
+[00:18:07] moment où Mac
+[00:18:08] Enfin, Apple est revenu avec Maoses.
+[00:18:12] C'était c'était encore le début. Ouais,
+[00:18:14] c'était naissant. C'était naissant. Donc
+[00:18:16] c'est quand même c'est pas rien quoi.
+[00:18:18] Donc Ulteo un peu ce sorte de gros
+[00:18:20] ordinateur mondial distribué à travers
+[00:18:22] des app et on disait un mélange de SAS
+[00:18:25] jolie Etherum dans l'idée des ressources
+[00:18:27] partagées quoi. Mais
+[00:18:29] et ça c'est de 2006 à quelle quelle
+[00:18:31] année ?
+[00:18:31] 2014.
+[00:18:32] 2014.
+[00:18:33] Et après tu fais quoi ? Et après et on a
+[00:18:35] on a pivoté vers du B2B pour faire une
+[00:18:36] sorte de Citrix like tu vois euh et je
+[00:18:39] pense qu'il y avait un très il y avait
+[00:18:41] un énorme marché. Euh c'est juste qu'on
+[00:18:42] était on s'est pris 3 ans de RD un peu
+[00:18:44] pour rien. Du coup après euh c'était un
+[00:18:46] peu compliqué mais plus d'autres trucs
+[00:18:48] un peu. Et
+[00:18:48] tuais et tu étais pas si haut encore là
+[00:18:50] cette fois-ci ?
+[00:18:50] Non. Et là tu t'es dit
+[00:18:52] ah merde
+[00:18:52] sur la tête de ma mère. [rires]
+[00:18:55] C'est bon. Allez j'ai compris. cette
+[00:18:56] fois-ci mais c'est en fait c'est un
+[00:18:58] cheminement en fait euh ce que je te ce
+[00:19:01] que je disais tout à l'heure qu'on a un
+[00:19:02] petit peu discuté de de l'émission euh
+[00:19:06] en tant que moi j'ai appris à faire de
+[00:19:08] l'informatique donc diriger une boîte tu
+[00:19:10] as quand même un énorme syndrome dans
+[00:19:11] l'imposteur quoi. Déjà moi je l'ai un
+[00:19:13] peu à la base tu vois euh
+[00:19:16] j'ai juste fait la plus grosse distribe
+[00:19:17] lux jamais distribué j'ai juste une des
+[00:19:19] communautés de centaines de milliers de
+[00:19:20] personnes. Mais non mais c'est c'est
+[00:19:21] puissant quoi. Non mais c'est pas ça
+[00:19:22] mais tu il y a tu es obligé de passer
+[00:19:24] enfin en tout cas ce qui me concerne
+[00:19:25] j'ai pas fait d'écoles de commerce, j'ai
+[00:19:26] pas fait d'école de j'ai dû tout
+[00:19:28] apprendre sur le tas la finance les
+[00:19:30] machins comme je disais. Donc tu tu es
+[00:19:32] obligé de passer par un certain nombre
+[00:19:33] d'étapes avant de te dire euh OK j'ai
+[00:19:36] j'ai vu ce que ça a donné. Il y a eu des
+[00:19:38] trucs cools, les trucs moins cool, mais
+[00:19:40] maintenant je me sens prêt quoi. Enfin,
+[00:19:42] je c'est bon, je connais la musique,
+[00:19:44] j'étouffé, les prudomes, les machin,
+[00:19:46] enfin voilà, tu vois. Donc maintenant,
+[00:19:49] c'est bon quoi. Je veux juste pas finir
+[00:19:51] en prison.
+[00:19:52] C'est la phrase de Confucius. Là, on
+[00:19:53] apprend par trois manières. La première
+[00:19:55] c'est par la le raisonnement qui est la
+[00:19:57] plus noble. La deuxième, c'est par
+[00:19:58] l'imitation qui est la plus facile et la
+[00:20:01] troisième, c'est par l'expérience qui
+[00:20:02] est la plus amère. Ah, et là, en gros,
+[00:20:04] tu t'es dit revenu à la French. émission
+[00:20:09] philosophicéraire [rires]
+[00:20:10] par tous les soirs à 22h les gens les
+[00:20:13] gens je sais les gens ils sont oh super
+[00:20:18] merci pour parler de codec niveau tout
+[00:20:20] ça [rires]
+[00:20:21] et voilà pour non mais ce que je veux
+[00:20:22] dire on apprend aussi par l'expérience
+[00:20:24] c'est amer mais au moins on apprend bien
+[00:20:25] sûr
+[00:20:26] et et muren tu commences quand ça quand
+[00:20:28] est-ce que l'idée arrive qu'est-ce qui
+[00:20:29] fait que tu as l'idée
+[00:20:30] en fait il y a il y a c'est un peu un
+[00:20:32] cheminement mais c'est je pense qu' un
+[00:20:34] des un des points assez
+[00:20:37] clé, c'est Firefox OS. Euh ouais, je
+[00:20:41] sais mais Firefox OS, j'ai rencontré une
+[00:20:45] boîte qui bossait sur le sujet euh en
+[00:20:48] 2016 dans ces eau-là. On faisait un
+[00:20:50] incubateur de start-up à l'époque avec
+[00:20:52] des associés et parmi toutes ces boîtes
+[00:20:55] extraordinaires que j'ai pu rencontrer,
+[00:20:56] il y en avait une qui m'a demandé de les
+[00:20:59] aider sur deux trois sujets un peu
+[00:21:00] techniques et il bossait sur Firefox OS
+[00:21:03] et pour la première fois, j'ai vu
+[00:21:04] tourner vraiment Firefox OS sur un
+[00:21:06] téléphone et tout et je me suis waouh en
+[00:21:08] fait c'est cool, c'est open source, la
+[00:21:11] techno qui est utilisé, c'est super
+[00:21:13] innovant, enfin voilà et un peu au même
+[00:21:16] moment je téléphone, je me dis "Ouais,
+[00:21:18] moi j'utilise un
+[00:21:20] euh je commence à comprendre un peu les
+[00:21:22] modèles, les business modèles qui qui
+[00:21:25] sont dans les téléphones aussi bien chez
+[00:21:26] Google que enfin avec Android que chez
+[00:21:28] Apple. Et et plus je comprends le truc,
+[00:21:31] plus je me dis mais non euh c'est pas
+[00:21:33] possible, je peux je peux pas je peux
+[00:21:35] pas pour moi continuer à utiliser un
+[00:21:37] iPhone et cetera.
+[00:21:38] C'est c'est l'hygiène personnelle à ce
+[00:21:39] stade, tu vois.
+[00:21:40] C'est l'hygiène personnel. C'est et euh
+[00:21:42] et donc je me dis bon Firefox OS, ouais,
+[00:21:44] il y a sans doute un truc à faire. Et
+[00:21:46] puis il y avait quand même aussi to
+[00:21:48] Touch. Donc des des quelques projets
+[00:21:50] intéressants et puis tout d'un coup du
+[00:21:52] jour au lendemain Firefox ça s'arrête et
+[00:21:55] là je me dis tiens quand même flut euh
+[00:21:58] puis W to touch ok mais tu as pas les
+[00:22:00] apps quoi. Et moi j'ai appris amèrement
+[00:22:02] encore une fois dans mon passé que une
+[00:22:05] distribution Linux aussi belle soit-elle
+[00:22:07] avec Mandrac avec une des des icônes
+[00:22:10] magnifiques designées au Brésil par
+[00:22:12] quelqu'un ensuite qui allait bosser chez
+[00:22:14] Apple sur iOS. Exactement. Ouais. Euh tu
+[00:22:19] tu tu si si tu étais pas compatible avec
+[00:22:21] l'écosystème applicatif, euh si tu
+[00:22:24] pouvais pas tour faire tourner Office,
+[00:22:25] euh si tu pouvais pas faire tourner
+[00:22:27] Photoshop et cetera,
+[00:22:29] bah c'était compliqué quand même.
+[00:22:31] C'était vachement compliqué pour vendre
+[00:22:32] ça. Donc donc pour les applications
+[00:22:35] serveur, OK, pour des usages un peu
+[00:22:37] perso, un peu bureautique avec du libre
+[00:22:39] office, des trucs comme ça, OK, mais si
+[00:22:41] tu veux aller vendre dans des
+[00:22:42] entreprises où tout le monde utilise
+[00:22:44] Office, tout le monde a appris
+[00:22:45] Photoshop, tout bah tu es là que tu as
+[00:22:47] distribu Linux et ils te disent "Bon bah
+[00:22:49] désolé, vous êtes bien gentil" mais et
+[00:22:50] donc je m'étais dit un truc, c'est que
+[00:22:52] si je relançais un OS pour un
+[00:22:54] smartphone, c'est un moment j'ai eu ce
+[00:22:55] besoin quand même de dire j'ai besoin
+[00:22:57] d'un d'un smartphone avec un OS qui me
+[00:22:59] respecte et pas qui me vi en permanence
+[00:23:02] au boom to Tutch ça coche pas les cases.
+[00:23:04] Il y a pas il y a pas vrai pas beaucoup
+[00:23:05] d'Ap. Firefox s'arrête donc l'avenir est
+[00:23:08] quand même très incertain. Euh bon bah
+[00:23:10] qu'est-ce qu'on peut faire ? Et c'est
+[00:23:12] c'est c'est comme ça que tout est parti.
+[00:23:13] Moi à l'époque je m'étais quand même pas
+[00:23:15] mal plein de Firefox West. C'estàd que
+[00:23:18] le [raclement de gorge] VLC tournait
+[00:23:19] dessus.
+[00:23:19] Ouais bah je me je me suis j'ai eu ils
+[00:23:21] nous ont contacté assez rapidement. Euh
+[00:23:23] la première chose qu'ils nous ont dit
+[00:23:24] c'est euh non mais de toute façon enfin
+[00:23:26] le problème c'est que comme d'hab avec
+[00:23:27] Mozilla hein, c'estàd que euh il y a
+[00:23:30] plein de choses très très bien et puis
+[00:23:31] en haut tu as des idéologues euh et ils
+[00:23:34] t'ont dit non je veux pas d'Ap natif
+[00:23:36] d'accord f cétait f et je dis mais en
+[00:23:39] fait en dessous tu as bien des points
+[00:23:40] saut ah ouais mais on veut pas l'ouvrir.
+[00:23:42] Et ça en fait c'est une histoire. Je
+[00:23:43] leur dit "Vous savez quoi ?
+[00:23:46] Vous allez crever." Ah non, j'étais des
+[00:23:48] gens très très ha placés chez Mod là.
+[00:23:49] Mais non jamais de la vie, tu te rends
+[00:23:51] pas compte, tout va passer sur le web.
+[00:23:52] J'ai dis en fait tu vas voir petit à
+[00:23:54] petit là vous êtes dans la partie
+[00:23:55] d'explosion, petit à petit la puissance
+[00:23:58] des des des téléphones va courber et tu
+[00:24:01] vas voir toutes les applis vont avoir un
+[00:24:03] blob natif. Et d'aujourd'hui, si tu
+[00:24:04] regardes sur les
+[00:24:05] Mais ça ça enf ils avaient déjà fait ce
+[00:24:07] constat là dès le moment du jail break.
+[00:24:10] Mais bien sûr et surtout je sais pas
+[00:24:12] Apple va faire fait un moment une
+[00:24:14] transition très très forte dans iOS où
+[00:24:18] ils enlèvent leur garbage collector pour
+[00:24:20] passer en arc et résultat tu regardes
+[00:24:23] par exemple la consommation de RAM des
+[00:24:24] téléphones sur des applis sur sur iOS et
+[00:24:28] c'est un changement majeur
+[00:24:31] de programmation et la consommation elle
+[00:24:33] est beaucoup plus faible que sur Android
+[00:24:35] où tu as une git assez importante. Et je
+[00:24:37] leur dis, "Tu vas voir là, vous êtes
+[00:24:38] dans le moment où ça décolle, mais vous
+[00:24:39] allez voir, ça va être comme pour les
+[00:24:40] téléphones, comme pour les ordis. On va
+[00:24:42] avoir un plateau et tu vas avoir et
+[00:24:43] aujourd'hui tu regardes plateau
+[00:24:45] quasiment toute personne qui fait tout
+[00:24:47] la plupart des app elles ont à un moment
+[00:24:48] un truc de conversion d'imag et ben en
+[00:24:50] fait le truc de conversion de tout le
+[00:24:52] monde arrive et met du Z lib scale et
+[00:24:55] cetera et j'arrive et je
+[00:24:57] c'est vrai que le classique c'est genre
+[00:24:58] il ve tu veux afficher le carousel de
+[00:24:59] photos et là l'enfer commence tu vois
+[00:25:02] mais en fait tu le regardes et en fait
+[00:25:04] et surtout je me souviens donc j'étais
+[00:25:06] j'étais j'étais en Californie et je leur
+[00:25:10] dis mais surtout votre problème c'est
+[00:25:11] que vous êtes en train de m'expliquer
+[00:25:14] que vous allez pas faire du haut de
+[00:25:15] gamme, vous allez faire pour les
+[00:25:18] téléphones chip alors que des business
+[00:25:19] models où tu targetes le chip, c'est des
+[00:25:22] business models qui sont très très
+[00:25:23] compliqués. Si tu commences déjà par du
+[00:25:25] type et je dis surtout, je leur dit mais
+[00:25:27] regardez là sur votre ordi là qui tourne
+[00:25:28] là, il y avait des Linux, il y avait des
+[00:25:30] des Mac, il y avait des Windows. Quelle
+[00:25:31] est l'application qui prend le plus de
+[00:25:33] CPU et DRAM ?
+[00:25:35] Ouais, c'est le browser.
+[00:25:36] C'est le browser. Donc là, tu me dis que
+[00:25:37] tu vas aller sur des devices constreints
+[00:25:39] en utilisant une technologie encore plus
+[00:25:41] constinte sans avoir d'option
+[00:25:43] d'accélérer. Bah voilà. Et et évidemment
+[00:25:47] et je leur ai dit "Mais vous avez quand
+[00:25:48] même un émulateur euh pour les approid."
+[00:25:50] Il me dit "Non, non, on a pas besoin,
+[00:25:51] tout le monde va tout recoder." Et là,
+[00:25:53] j'étais euh
+[00:25:54] bon après alors décharge un émulateur
+[00:25:56] pour les app Android pour avoir [rires]
+[00:25:58] tu vas tu vas tu vas m'ouvrir les play
+[00:25:59] du passé. J'ai fait ça à 8 ans, je ça va
+[00:26:03] parce que Firefox il voulaiit en fait
+[00:26:05] ils avaient l'idée de faire des l'OS
+[00:26:07] pour les téléphones du reste du monde.
+[00:26:09] Il voulaient sortir des téléphones à 25
+[00:26:10] dollars. Tu vois, il y avait cette idée
+[00:26:11] du
+[00:26:12] Mais raison de plus. Malheureusement, tu
+[00:26:13] tu fais tu fais un truc basé sur un
+[00:26:15] Linux full natif et tu dis bah le
+[00:26:18] navigateur c'est Firefox et tu le
+[00:26:19] brandes Firefox. Mais non, ils sont
+[00:26:21] arrivés, il y avait pas la moitié des
+[00:26:22] API, ils leur a pris un temps
+[00:26:24] incroyable. il était en retard déjà euh
+[00:26:27] sur avec un un navigateur qui était
+[00:26:29] quand même euh déjà un peu asbine par
+[00:26:31] rapport à Chrome.
+[00:26:32] C'était geek euh encore à l'époque.
+[00:26:34] C'était Geko.
+[00:26:35] C'est toujours geko en fait.
+[00:26:36] C'est toujours geko. Ils ont ils ont Et
+[00:26:38] tu vois, il lançait à ce moment-là
+[00:26:39] cerveau cerveau, ils ont jamais réussi à
+[00:26:41] en accoucher euh tu vois et donc ils ont
+[00:26:43] voulu faire beaucoup trop
+[00:26:45] et ils n'écoutaient personne. Et puis
+[00:26:47] évidemment bah euh les téléphones enfin
+[00:26:50] c'était inutilisable.
+[00:26:51] Mais il y avait aussi les app l'App
+[00:26:52] Store, enfin ils av il y avait pas
+[00:26:53] WhatsApp quoi tu vois. Il y avait pas de
+[00:26:54] enfin ce que je veux dire vous avec
+[00:26:56] Murana vous vous on va voir l'hypothèse
+[00:26:58] que vous avez justement qui est de
+[00:26:59] réconcilier tout ça mais quand tu as pas
+[00:27:01] les app enfin il y a des gens qui disent
+[00:27:02] si j'ai pas mes app j'y vais pas quoi.
+[00:27:04] Tu vois euh donc c'est un
+[00:27:06] c'est c'est le point dur hein. C'est
+[00:27:07] c'est pour ça que je je m'étais dit euh
+[00:27:10] soit je peux faire un un OS qui restera
+[00:27:14] compatible avec l'écosystème existant.
+[00:27:17] Donc d'où le choix de d'être sur un for
+[00:27:19] Android hein. Sinon, c'est un parce que
+[00:27:22] je enfin voilà, je savais ce qui se
+[00:27:24] passerait parce qu'en 2010, Windows
+[00:27:26] avait essayé de sortir son Windows Phone
+[00:27:27] là, tu vois, avec sur leur et pareil,
+[00:27:29] ils sont pris une
+[00:27:30] tole
+[00:27:32] ils étaient pour moi en terme de
+[00:27:34] expéence, ils étaient devant tout le
+[00:27:35] monde. Je suis c'est toujours la
+[00:27:36] blessure que Windows pas marché.
+[00:27:38] Je suis désolé hein. Zun puis
+[00:27:40] l'évolution Windows Phone, c'était le
+[00:27:42] meilleur West en interaction et tout.
+[00:27:45] Sauf que évidemment, ils sont partis
+[00:27:48] aussi dans le mode, c'était le mode
+[00:27:49] l'époque sinovski en mode idéologue, il
+[00:27:52] fallait tout réécrire, c'était pas
+[00:27:53] compatible VPF, tu avais pas de truc.
+[00:27:55] Résultat les gens on pas suivi.
+[00:27:56] Mais déjà WPF à l'époque c'était c'est
+[00:27:58] je crois que ça existe enfin c'est
+[00:27:59] toujours un bordel aujourd'hui he.
+[00:28:01] Ouais bah bien sûr.
+[00:28:02] Wpf, Xamel tous ces trucs là.
+[00:28:05] Voilà ça ça a jamais tenu
+[00:28:06] sur Windows Phone, il y avait aussi un
+[00:28:07] enjeu, c'est que ils ont le noyau qu'ils
+[00:28:09] utilisaient le le corps, c'était Windows
+[00:28:11] ils ont changé deux fois Windows CE puis
+[00:28:12] Windows NT. Enfin, il y a eu un
+[00:28:13] changement à un moment. Tout à fait et
+[00:28:15] tous les tous les OM ils sont dit
+[00:28:17] c'était Windows Mobile, tu souviens pas.
+[00:28:19] C'était un truc incompréhensible.
+[00:28:20] C'était Windows Phone, c'était pas
+[00:28:21] Windows Mobile. Il y avait il y avait un
+[00:28:23] fork de ce, il y avait une version de
+[00:28:25] Windows mobile entre 6.7. Ils ont ils
+[00:28:28] ont perturbé l'écosystème un peu avec
+[00:28:30] une track et puis pareil les app, ils
+[00:28:32] ont cru qu'ils allaient allê Windows,
+[00:28:33] qu'ils allaient avoir les app et puis à
+[00:28:34] un moment
+[00:28:36] j'ai fait beaucoup de dev Windows CE.
+[00:28:37] Ouais, c'était enfer
+[00:28:39] il y avait d'autres net quoi. Ça c'était
+[00:28:41] cool. Ouais, faut quand même se rendre
+[00:28:42] compte à l'époque hein. Mais c'est après
+[00:28:44] Android et donc là
+[00:28:45] je pense que Huawei a le même problème
+[00:28:46] avec
+[00:28:46] Harmonie Honne.
+[00:28:47] Harmonie.
+[00:28:48] Et donc là quand tu lances Murena, tu
+[00:28:50] lances d'abord le projet, tu dis c'est
+[00:28:52] une boîte, tu dis juste "Je veux tester
+[00:28:53] un truc".
+[00:28:54] Non non non non, je je savais que
+[00:28:57] je veux tout péter. Non non mais j'avais
+[00:28:59] une alors ça donne le vertige un peu
+[00:29:01] quand même.
+[00:29:02] Ça peut ça peut paraître peut-être un
+[00:29:03] peu présomptueux mais il m'est arrivé un
+[00:29:05] peu le même truc avec mon drac.
+[00:29:07] C'est-à-dire qu'il y a eu un moment,
+[00:29:08] j'ai une une espèce de de sensation
+[00:29:11] intime de de que c'était possible en
+[00:29:15] fait et que fallait dérouler d'une
+[00:29:18] certaine manière mais que euh et donc
+[00:29:20] c'était assez clair dans ma tête et en
+[00:29:22] plus j'avais j'avais quand même préparé,
+[00:29:24] je me souviens, j'avais j'avais fait des
+[00:29:25] articles pour expliquer exactement ce
+[00:29:27] que j'allais faire, trois articles
+[00:29:29] successifs.
+[00:29:31] Et quand je relis les articles, tout ce
+[00:29:33] que j'ai écrit dans les articles à
+[00:29:34] l'époque, donc fin 2017, c'est
+[00:29:36] exactement ce que c'est devenu. Donc
+[00:29:38] donc tu vois, j'avais une idée
+[00:29:39] extrêmement précise de là où je voulais
+[00:29:40] aller, comment je voulais y aller. Je
+[00:29:41] savais que c'était possible pas
+[00:29:42] exactement comment parce que tu sais
+[00:29:44] c'est tu as un objectif et tu sais que
+[00:29:46] tu as 36000 routes pour pour y aller et
+[00:29:50] et il faut juste bah
+[00:29:54] accompagner le truc et sentir les
+[00:29:56] vibrations du moment des rencontres des
+[00:29:59] opportunités et tout et
+[00:30:00] et ton étoile du berger tu l'as vu quoi
+[00:30:01] ? Tu as vu la lumière ? Tu as vu le
+[00:30:03] chemin ?
+[00:30:03] Je savais que c'était possible et
+[00:30:04] tu savais que c'était une boîte et un
+[00:30:06] projet.
+[00:30:06] Alors une boîte pas forcément sur le
+[00:30:08] modèle j'étais même pas certain. Euh au
+[00:30:10] départ, on a créé Foundation justement
+[00:30:12] euh parce que je m'étais dit tiens, ça
+[00:30:14] sera peut-être euh un truc non de profit
+[00:30:15] euh même avec un esprit un peu peut-être
+[00:30:18] quand même entreprise, tu vois, faut que
+[00:30:20] ça avance et on est pragmatique. Mais
+[00:30:21] euh mais en fait non, j'avais pas
+[00:30:24] spécialement prévu de de créer une
+[00:30:25] boîte. Si je peux donner un conseil aux
+[00:30:27] entrepreneurs de la tech, c'est euh
+[00:30:31] faites euh un Kickstarter avant de de
+[00:30:34] lancer votre boîte, avant de lancer
+[00:30:36] votre produit. Euh ça permet de tester
+[00:30:38] vos idées et surtout ça permet de
+[00:30:40] clarifier pour vous-même vos idées parce
+[00:30:43] que sinon tu sais avoir des idées c'est
+[00:30:45] facile mais avoir un truc un peu
+[00:30:46] cohérent euh euh commencer à imaginer un
+[00:30:49] petit peu euh tous les problèmes que tu
+[00:30:52] vas pouvoir rencontrer mais aussi les
+[00:30:53] opportunités et tout ça euh essayer de
+[00:30:56] de formaliser ça sous un support que tu
+[00:30:58] as présenté à des gens. Bah un, ça te
+[00:31:01] demande vraiment de de bosser de tu vois
+[00:31:04] et puis après bah tu vois la réponse, tu
+[00:31:06] tu vois comment ça réagit, est-ce que il
+[00:31:08] y a de la pétence ? S'il y a zéro
+[00:31:10] réponse, si tout le monde s'en s'en
+[00:31:12] tape, bah là j'aurais peut-être laissé
+[00:31:14] tomber. Mais là, il a super bien marché.
+[00:31:18] On cherchait pas beaucoup de pognons, tu
+[00:31:20] vois. C'était plus symbolique, c'était
+[00:31:21] 25000 €. Ça me permettait de commencer à
+[00:31:23] bosser avec un avec un dev.
+[00:31:26] Et au final en 3 4 mois, on a on a fait
+[00:31:29] 100000 € tu vois. Donc quatre fois
+[00:31:30] l'objectif mais surtout j'ai eu j'ai
+[00:31:32] j'ai c'est c'est le c'est le début de la
+[00:31:36] communauté qui est derrière Murena et
+[00:31:38] derrière IOS aujourd'hui. Il s'est créé
+[00:31:40] à ce moment-là.
+[00:31:40] Mais tu es un homme de communauté MR
+[00:31:42] centaines de milliers de de personnes
+[00:31:44] dans la commune Ulte tu es montais à
+[00:31:46] 80000 ou 100000 à peu près. Tu as
+[00:31:47] toujours été un homme de communauté.
+[00:31:48] Ouais, mais ça c'est je pense que c'est
+[00:31:49] un peu ça c'est l'open source en fait.
+[00:31:52] C'est c'est un peu lié à ça je pense. Et
+[00:31:56] et puis aussi je pense c'est peut-être
+[00:31:58] il y a un truc c'est que on est alors je
+[00:32:02] je parle pour moi et mais peut-être
+[00:32:04] aussi un peu pour ceux qui sont dans le
+[00:32:05] monde de l'open source en France en
+[00:32:07] Europe. Euh on on a toujours été un peu
+[00:32:10] ignoré ou méprisé ou tu vois pas pris au
+[00:32:13] sérieux.
+[00:32:13] Ouais je suis Ouais. [rires]
+[00:32:15] Ouais. Et et en fait, notre plus grande
+[00:32:17] force, c'est d'arriver avec un projet et
+[00:32:19] dire "OK euh OK monsieur avec la cravate
+[00:32:24] et le costume mais et qui a tout le
+[00:32:26] pognon". Mais [grognement] euh regarde
+[00:32:29] en fait euh la liste de la mailing list
+[00:32:33] de Mandra qui a 800000 abonnés dessus,
+[00:32:35] tu vois. Euh voilà. Aujourd'hui euh tuas
+[00:32:38] on a 100000 100000 utilisateurs de
+[00:32:40] smartphones Murena. Euh c'est c'est ça
+[00:32:42] notre force en fait.
+[00:32:43] Ouais. ta force c'est toi tu as un
+[00:32:44] million, bah nous on est nous on est un
+[00:32:46] million. C'est un peu
+[00:32:48] c'est un peu ça.
+[00:32:48] Est-ce que tu peux réexpliquer
+[00:32:50] exactement ce qui est dans le scope de
+[00:32:52] Murina et ce qui n'est pas Qu'est-ce que
+[00:32:53] c'est exactement ? Alors déjà, on fait
+[00:32:54] du soft, on n'est pas du hard, même si
+[00:32:56] c'est plus facile en fait pour la com de
+[00:32:57] vendre, tu vois. Euh et je dis ça parce
+[00:33:00] qu'il y a il y a eu un moment il y a eu
+[00:33:01] un petite incompréhension de certaines
+[00:33:03] personnes. Euh mais euh
+[00:33:06] Murena, c'est le produit, c'est le
+[00:33:08] smartphone, c'est la tablette. Mais ce
+[00:33:09] qui ce qui est important c'est ce qui
+[00:33:10] est dedans. Et ce qu'il y a devant c'est
+[00:33:12] un OS, un OS mobile en particulier qui
+[00:33:14] qui s'appelle/E/OS.
+[00:33:16] un nom super facile à retenir, mais au
+[00:33:17] moins une fois qu'on l'a vu, on on en
+[00:33:20] fait on s'en souvient visuellement quand
+[00:33:21] même. Euh et c'est un fork d'Android.
+[00:33:24] L'idée c'est de se dire voilà Android
+[00:33:26] c'est un fork de AOSP.
+[00:33:27] Alors c'est un fork de Linos qui est
+[00:33:29] lui-même un fork d'AOSP mais bon. Alors,
+[00:33:31] AOSP c'est la partie plus
+[00:33:33] bah en fait ça veut dire pour ceux qui
+[00:33:34] savent pas, ça veut dire open source
+[00:33:36] project parce que en fait ce que les
+[00:33:37] gens comprennent pas c'est que Android
+[00:33:39] c'est pas vraiment enfin c'est c'est
+[00:33:42] quasiment de l'open washing. C'estd
+[00:33:43] qu'en fait c'est Google qui développe
+[00:33:45] quasiment tout seul dans son côté
+[00:33:46] pendant 6 mois 1 an et il te droppe le
+[00:33:49] code source à chaque grande version de
+[00:33:52] de Android. Et ensuite ce qui se passe
+[00:33:54] que chaque
+[00:33:56] vendeur de soc de de CPU a sa propre sa
+[00:34:00] propre branche en fait qui est basée
+[00:34:01] là-dessus dans lequel ils en général ils
+[00:34:03] intègrent des drivers, des firmware
+[00:34:05] spécifiques. Et ensuite tu as euh ils
+[00:34:08] vont euh avoir donc ça c'est ceux qui
+[00:34:10] font les les CPU et ensuite tu as les
+[00:34:13] fabricants, ils vont avoir une autre
+[00:34:14] version puis une version par
+[00:34:17] par ligne quoi. Et donc en fait Android
+[00:34:21] à la base c'est Android open source
+[00:34:22] project AOS mais en fait c'est pas
+[00:34:24] vraiment de l'open source c'est un peu
+[00:34:25] comme Chrome. C'est quasiment impossible
+[00:34:27] de contribuer upstream c'est quasiment
+[00:34:29] impossible d'arriver dire je veux une
+[00:34:30] nouvelle fonctionnalité donc c'est pas
+[00:34:31] vraiment un projet open source comme VLC
+[00:34:33] ou Firefox. Donc ça c'est quand même
+[00:34:34] assez important et ça s'appelle AOSP
+[00:34:36] c'est Android Open Source Project. Et ce
+[00:34:38] qu'il faut aussi comprendre c'est que
+[00:34:39] dans AOSP il manque des bouts. C'estàd
+[00:34:42] qu'il y a plein de bouts il y a pas.
+[00:34:43] Donc toute la partie euh Google Play
+[00:34:45] Services, donc toute la partie Google
+[00:34:46] Play, euh c'est un blog qui est binaire
+[00:34:49] et qui est en fait la façon dont euh
+[00:34:51] Google vous force et force les gens à
+[00:34:53] utiliser la version Google. Donc les les
+[00:34:55] fabricants doivent se faire certifier
+[00:34:58] euh et donc il pay store
+[00:35:00] si tu veux le store
+[00:35:01] tu vas avoir le store ce qui du coup tu
+[00:35:02] veux
+[00:35:03] pas que le store pas que le store mais
+[00:35:05] le location la compatibilité des apps en
+[00:35:07] fait
+[00:35:08] exactement et c'est qu'en fait il y a
+[00:35:09] des trucs il y a des app vraiment hyper
+[00:35:12] importantes notamment la location donc
+[00:35:13] pour savoir où tu es mais d'autres
+[00:35:16] notamment sur le wifi et et sur certains
+[00:35:19] stockages qui sont des choses qui sont
+[00:35:22] Google only donc toutes les apps en fait
+[00:35:23] elles viennent se elles utilisent ses
+[00:35:25] API qu'on appelle les GPS, Google Play
+[00:35:28] Services. Et donc à ce moment-là, ben en
+[00:35:30] fait tes app elles sont pas Android open
+[00:35:32] source, elles sont Android Google. Et
+[00:35:34] donc c'est très compliqué à faire. Donc
+[00:35:36] ce qui est important c'est que quand on
+[00:35:37] dit qu'on fait un quelque chose qui est
+[00:35:39] basé sur Android, on est basé sur AOS.
+[00:35:42] Exactement. Et tu as raison de dire que
+[00:35:44] en fait c'est c'est open source
+[00:35:46] seulement en partie. C'est pour ça je
+[00:35:48] fais je fais la distinction entre AOSP
+[00:35:50] et le reste parce que Android en fait
+[00:35:52] c'est AOSP plus.
+[00:35:54] tous les play services qui sont un
+[00:35:56] énorme blob proprio qui est au-dessus de
+[00:36:00] de AOSP. Donc
+[00:36:02] blob, c'est quoi ? C'est un un gros code
+[00:36:04] binaire
+[00:36:06] fermé quoi. Plus globalement on peut
+[00:36:09] mettre on peut presque mettre dedans
+[00:36:11] Chrome, Gmail, bah toute la suite des
+[00:36:14] apps de Google plus le Play Store plus
+[00:36:16] voilà. Euh
+[00:36:17] d'ailleurs toutes les apps du Play
+[00:36:18] Store, elles sont cl source.
+[00:36:20] Ouais. Alors, ce qui est rigolo, c'est
+[00:36:21] bien que tu le dises parce que au début
+[00:36:22] dans Android, tu avais la plupart des
+[00:36:25] apps basiques, elles étaient dans une
+[00:36:28] par une, elles ont été remplacées par
+[00:36:30] des versions binaires que tu n'as pas.
+[00:36:33] Et donc en fait quand tu quand tu as ton
+[00:36:35] téléphone que tu fais certifier avec les
+[00:36:37] CTS qui donc common test suite,
+[00:36:40] on va t'embaucher JB. Ouais,
+[00:36:41] tu connais ça super [rires] bien.
+[00:36:43] Tu as les GPS et tu as les Mais même tu
+[00:36:46] vois le plus ouf c'est que sur ton ton
+[00:36:48] appli téléphone du téléphone, elle est
+[00:36:50] plus open source.
+[00:36:51] Ouais.
+[00:36:52] Et elle est plus maintenue dans la P.
+[00:36:53] Et et l'importance, moi je voulais sur
+[00:36:54] les App Store, c'est juste un petit
+[00:36:55] point pour comprendre à quel point le
+[00:36:57] c'est un enjeu spécial. Quand donc à
+[00:37:00] l'époque en 2005006, Nokia est le leader
+[00:37:02] du monde du du mobile, Apple sort
+[00:37:05] l'iPhone l'iPhone et donc on voit les et
+[00:37:09] il y a un graphe qui est connu qu'on
+[00:37:10] compare les capitalisations des deux
+[00:37:11] boîtes. Globalement, elles se suivent.
+[00:37:13] Tu vois, l'iPhone ne fait pas une
+[00:37:15] différence avec Nokia. Nokia reste
+[00:37:16] leader. Bon, il voit pas l'aspect App
+[00:37:18] Store. Là, quand Apple sort l'App Store,
+[00:37:20] tu vois une décorrélation.
+[00:37:22] Ouais, mais alors attention parce que il
+[00:37:23] y a ça aussi, enfin pour l'avoir vécu en
+[00:37:25] live, pour avoir acheté l'iPhone 1 le
+[00:37:27] jour de sa sortie.
+[00:37:29] Euh
+[00:37:30] je je vivais à New York. Euh l'App
+[00:37:32] Store, c'est pas quelque chose qu'ils
+[00:37:33] ont fait euh parfois. Ça a été forcé par
+[00:37:36] eux.
+[00:37:37] Et ça existait pas dans le premier.
+[00:37:38] Ça existait pas. Et il y a eu le jail
+[00:37:40] breaking
+[00:37:41] Sidia. Enfin non, à l'époque ça
+[00:37:43] s'appelait pas Sidia. s'appelait
+[00:37:46] c'est Sidia c'était le rename déjà d'un
+[00:37:48] je me souviens plus du nom mais
+[00:37:50] ça avait un autre nom et après c'est
+[00:37:51] devenu le même truc est devenu qui
+[00:37:53] existe toujours [grognement] pour le
+[00:37:55] jail break et c'est ça qui les a forcé à
+[00:37:57] faire un store puisque et d'ailleurs au
+[00:37:58] passage pour la petite déconnade Sidia
+[00:38:00] s'installe des packages desbianes euh en
+[00:38:03] tout cas le format ça break encore c'est
+[00:38:04] encore vivant ouais moi je parle juste
+[00:38:06] de valeur en terme de de puissance de
+[00:38:09] fait de dire on va avoir des millions de
+[00:38:10] développeurs qui vont faire des millions
+[00:38:11] d'art tu vois le play d'Apple à la base
+[00:38:12] c'était est-ce ce qui était advocate par
+[00:38:15] Jobs justement parce qu'il y avait pas
+[00:38:17] d'App Store, c'était de dire non les
+[00:38:20] apps c'est du HTML5
+[00:38:22] et on a des IPI JavaScript pour faire le
+[00:38:25] machin et tout c'était de la merde mais
+[00:38:27] et 2 ans plus tard il a dit vous allez
+[00:38:28] tous faire des apps et cetera
+[00:38:32] ils ont vu laor du
+[00:38:34] ça rend quand même la discussion Firefox
+[00:38:36] OS délirante comment les mecs de Mozilla
+[00:38:39] alors que justement ils ont eu quand
+[00:38:41] même Apple qui a dit faites que des app
+[00:38:42] HTML personne n'en voulait.
+[00:38:44] Ouais, mais après il y a eu quand même
+[00:38:45] une grande période 2010 enfin tu me
+[00:38:47] corriges-moi mais 20105 où c'était
+[00:38:50] euh le le je me rappelle moi recompiler
+[00:38:53] Chrome pour ajouter le support de FMP et
+[00:38:55] tout natif. Ils étaient dans les
+[00:38:56] périodes c'est full HTML 5 tous h ils
+[00:38:59] étaient dans leur bullle dans leur
+[00:39:01] bullle tech beaucoup de gens à cette
+[00:39:03] époque là qu'on misit beaucoup. Ouais
+[00:39:04] mais ils étaient beaucoup Tech Bro
+[00:39:05] Silicone Vallé et
+[00:39:06] ah céit je te rappelle WhatsApp la
+[00:39:10] raison pour laquelle WhatsApp ça
+[00:39:11] marchait trop bien c'est que ça marchait
+[00:39:12] sur n'importe quel téléphone
+[00:39:13] future fun ou
+[00:39:14] donc attends donc Muren donc c'est un
+[00:39:16] fork d'Android
+[00:39:17] de line Edge du coup
+[00:39:18] de line Edge d'AOSP qui est lineage qui
+[00:39:21] est un for d'OSP
+[00:39:23] dans lequel tu rajoutes tes play service
+[00:39:25] 6 à toi
+[00:39:26] avant de rajouter on enlève des trucs
+[00:39:27] alors qu'est-ce que tu enlèves
+[00:39:28] tu es un peu concurrent Fdroï sur ce
+[00:39:30] sujet là du coup
+[00:39:31] on peut en reparler mais
+[00:39:33] en fait tu n Parce que dans AOSP en
+[00:39:35] fait, on pense que c'est un truc super
+[00:39:36] clean et tout mais pas pas totalement
+[00:39:38] clean.
+[00:39:40] Tu as dedans des des choses moi qui me
+[00:39:42] dépassent un peu comme
+[00:39:45] le connectivity check, tu démarres ton
+[00:39:47] téléphone, tu as un connectivity check
+[00:39:48] pour voir si tu as internet disponible,
+[00:39:50] il va déjà taper sur un serveur de
+[00:39:52] Google alors que ils auraient pu, je
+[00:39:54] sais pas, faire un pool de serveur de je
+[00:39:56] sais pas mais non, ça va déjà taper sur
+[00:39:57] un pool de Google. Donc ils savent déjà
+[00:39:59] dans n'importe quel téléphone Android
+[00:40:00] qui démarre, ils savent queil démarr tu
+[00:40:02] vois. Euh euh des trucs comme le NTP
+[00:40:05] Network protocol euh il y a un truc qui
+[00:40:07] s'appelle pool.ntp.org, tu vois qui le
+[00:40:10] pool NTP que tout le monde utilise. Bah
+[00:40:12] non Google, ils ont leur pool NTP
+[00:40:15] Google, tu vois. Donc
+[00:40:16] donc là tu changes vers Pool. Ntp. OK.
+[00:40:22] Donc là, OK. Donc tu patches Android
+[00:40:24] déjà pour éviter qu'il soit dépendant de
+[00:40:26] Google.
+[00:40:26] DNS de base. Non, c'est DNS de Google.
+[00:40:29] C'est tu as pas le choix. C'est c'est
+[00:40:30] dans le code he c'est dans le code ené.
+[00:40:33] Ouais. D'accord.
+[00:40:34] Donc OK. Donc tu fais une passe de
+[00:40:36] nettoyage de AOSP
+[00:40:38] ensuite. Mais ça c'est toi qui le fait
+[00:40:39] ou c'est le lineége qui le fait
+[00:40:40] ? Ah non, ça c'est nous ça.
+[00:40:41] OK. Donc linéage le fais pas non plus.
+[00:40:42] Ah non non non. Ah non.
+[00:40:44] Ah ouais d'accord. Donc OK. Tu vas quand
+[00:40:45] même plus loin que ligage sur la vie
+[00:40:47] privée sur A. Ensuite tu rajoutes quoi
+[00:40:49] ?
+[00:40:49] Et ben ensuite on rajoute tout ce qu'on
+[00:40:51] tout ce qu'on met pas c'est-à-dire tous
+[00:40:52] les play services propriot les on met
+[00:40:54] autre chose à la place.
+[00:40:55] Qu'est-ce que tu mets pour remplacer les
+[00:40:56] Google Play Services propri ?
+[00:40:57] Et ben Micro G.
+[00:40:58] C'est quoi Micro G ? Mais microg c'est
+[00:41:00] vraiment le truc ta couche software
+[00:41:04] c'est pas nous qui l'avons créé que tu
+[00:41:06] utilises
+[00:41:06] on bosse avec eux et notamment avec
+[00:41:08] Marvin qui est le le créateur de MicroG
+[00:41:11] Microg c'est une réimplémentation des
+[00:41:13] API de du Play Services en fait tout ce
+[00:41:15] que tu disais hein c'est location c'est
+[00:41:18] les push notification c'est en fait il y
+[00:41:21] en a beaucoup je crois il y en a plus de
+[00:41:22] 30
+[00:41:23] les push c'est quand même non trivial he
+[00:41:24] ouais bah le push de toute façon c'est
+[00:41:26] un jeu à trois bandes donc de toute
+[00:41:27] façon il y a un moment tu peux tu tu es
+[00:41:29] obligé de faire avec ou tu fais pas mais
+[00:41:30] bref
+[00:41:31] et donc Microg c'est une
+[00:41:32] réimplémentation ouverte open source
+[00:41:35] de la plupart des play services ou pas
+[00:41:37] 100 % mais 80 70 80 % euh en tout cas
+[00:41:42] tout ce qui tout ce qui est suffisant
+[00:41:43] pour que ça fonctionne à peu près
+[00:41:46] quasiment toutes les applis
+[00:41:47] Ouais donc ma banque
+[00:41:49] par exemple location euh Ouais ouais
+[00:41:51] ouais non mais non mais après il y a
+[00:41:52] d'autres sujets. Il y a pas que ça en
+[00:41:54] fait. qui a c'est vraiment tentaculaire
+[00:41:56] euh et ça dépend des banques et plein de
+[00:41:58] choses. Euh tu vois une appli banque,
+[00:42:00] elle peut elle peut s'appuyer sur sur
+[00:42:03] Play Integrity qui est le framework que
+[00:42:05] Google essaie de pousser pour vérifier
+[00:42:07] que le téléphone est bien légitime et
+[00:42:09] cetera. C'est un énorme sujet, on
+[00:42:10] pourrait on pourra en discuter pendant 2
+[00:42:12] heures. Mais euh tu en as d'autres qui
+[00:42:13] font leur propre vérification ou qui
+[00:42:15] utilisent d'autres frameworks de
+[00:42:16] sécurité euh ou qui utilise un mix de
+[00:42:19] framework de play integrity et puis des
+[00:42:20] des euh donc le fait qu'une appli
+[00:42:23] fonctionne ou pas, c'est lié à des
+[00:42:25] tonnes de facteur. Mais aujourd'hui sur
+[00:42:26] un sur un smartphone official,
+[00:42:28] c'est-à-dire ce qu'on vend avec le
+[00:42:30] bootloader loquet et cetera, on a
+[00:42:33] 95 [grognement]
+[00:42:34] 98 % des des bancaires qui fonctionnent.
+[00:42:37] Justement moi moi je suis passé moi je
+[00:42:38] suis passé à Mana depuis un mois tu vois
+[00:42:40] donc pour tester bah écoute attends
+[00:42:42] c'est pour ça que tu me rapp tu me
+[00:42:43] réponds pas non
+[00:42:43] non c'est pas c'est pas pour ça mais
+[00:42:44] franchement pou notification les
+[00:42:47] pou c'est un enfer avec Xiaomi de
+[00:42:50] toute façon ouais de toute façon j'aime
+[00:42:51] pas j'aime pas les pouches
+[00:42:52] mais si vous avez si vous avez craqué ça
+[00:42:53] c'est déjà énorme
+[00:42:54] mais tu vois depuis un mois moi bah
+[00:42:56] alors Gmail WhatsApp signal enfin et
+[00:42:58] puis ça m'a permis aussi il y avait 150
+[00:42:59] d'en enlever sans que j'utilise pas qui
+[00:43:01] servent à rien la banque ça marche enfin
+[00:43:03] tu vois c'est ça tourne quoi. En plus là
+[00:43:05] le Fair phone 6 il est joli quoi. F6 il
+[00:43:08] est chouette. Et
+[00:43:09] du coup, tu as toi tu as une strade de
+[00:43:11] dire euh je peux l'installer sur
+[00:43:15] n'importe quel télé entre guillemets
+[00:43:16] n'importe quel téléphone où est-ce que
+[00:43:18] tu as ton télé tu as ton téléphone
+[00:43:20] flagship,
+[00:43:21] tu as de la compact
+[00:43:22] h
+[00:43:23] tier 1, tier 2, tier 3.
+[00:43:24] Alors nous nous on compile pour 250
+[00:43:26] téléphones à peu près
+[00:43:27] OK
+[00:43:27] du marché alors que des
+[00:43:29] Alors ça veut dire quoi on compile pour
+[00:43:31] ça veut dire que tu compiles la OSP avec
+[00:43:34] les drivers pour 250 téléphones.
+[00:43:36] On compile EOS. Ouais
+[00:43:37] pour chacun des 250 téléphones.
+[00:43:40] Mais comment tu gères du coup50
+[00:43:44] qu'est-ce que tu dois changer à chaque
+[00:43:45] fois ? C'est un kernel différent,
+[00:43:47] c'est des mises à jour de sécurité,
+[00:43:48] c'est une nouvelle appli, enfin une
+[00:43:50] nouvelle version d'une appli.
+[00:43:51] Non mais quelle est la différence entre
+[00:43:52] deux téléphones par exemple ?
+[00:43:54] Entre deux téléphones
+[00:43:55] c'est-à-dire que tu vois aujourd'hui
+[00:43:57] j'ai un caration euh bah ils sont tous
+[00:43:59] très différents. C'est en fait AOSP
+[00:44:03] n'est pas du tout générique dans sa
+[00:44:04] manière de tu vois, c'est pas du tout
+[00:44:05] comme un Linux. où euh tu as tu as une
+[00:44:08] liste de pas possible de de drivers
+[00:44:10] toutes les cartes, tous les enfin tous
+[00:44:12] les modules de toutes les cartes, tout
+[00:44:13] le matériel du monde quasiment. Euh
+[00:44:15] c'est pas du tout pareil dans un un OSP,
+[00:44:17] tu es obligé d'être hyper spécifique,
+[00:44:19] donc tu as des blogs particuliers, enfin
+[00:44:21] euh donc tu as vraiment pour chaque
+[00:44:24] modèle, tu tu peux pas compiler te dire
+[00:44:26] tiens, je vais l'essayer de le faire
+[00:44:27] tourner sur un autre téléphone, ça va
+[00:44:29] pas du tout marcher.
+[00:44:30] Ouais, mais tu vois ça ça c'est évident
+[00:44:32] pour toi, mais je pense que même pour
+[00:44:33] nos utilisateurs, c'est pas enfin nos
+[00:44:34] viewers, c'est pas évident. [rires]
+[00:44:36] Elle est bien celle-là. C'est pas
+[00:44:38] évident parce que c'est vrai que sur un
+[00:44:39] kernel Linux, moi je me souviens quand
+[00:44:40] j'étais en 24 18 et en 26 machin, tu
+[00:44:43] activais ou c'était la grande époque, tu
+[00:44:45] déctivis tes tes modules puis maintenant
+[00:44:47] on arrêtait, on a des on a on a des on a
+[00:44:49] des kernels monstrueux dans lequels on a
+[00:44:50] des modules et tu fais du LS mode. Et
+[00:44:53] donc là, ça veut dire que
+[00:44:54] tu as pas ça en fait sur Android,
+[00:44:56] ça veut dire un Linux. Donc forcément il
+[00:44:59] y a ça aussi mais euh la spécificité de
+[00:45:02] la compilation, elle se situe pas
+[00:45:03] vraiment là. Enfin, c'est pas tout à
+[00:45:04] fait comme ça en fait. tu as tu as une
+[00:45:06] tu as tu as tu as tout un hardware layer
+[00:45:10] en fait et et en dessous tu as tous les
+[00:45:12] firmware euh qui est lié au téléphone en
+[00:45:15] fait au soc téléphone. [grognement] Ça
+[00:45:17] pour chaque modèle c'est différent. Donc
+[00:45:18] ça veut dire que tu compiles un noyau
+[00:45:20] Linux
+[00:45:21] puis tu constiles un hardware layer pour
+[00:45:25] chaque
+[00:45:25] parce que c'est pas juste un noyau
+[00:45:26] Linux. Il faut que tu compiles le noyau
+[00:45:28] Linux du SOC de la version de machin.
+[00:45:31] C'est ça.
+[00:45:31] Et parce que à la base c'est aussi une
+[00:45:33] des raisons d'être des Play Services,
+[00:45:35] c'était que euh bah les noyaux sont trop
+[00:45:37] vieux quand c'est sorti
+[00:45:40] mais que en gros que les noyaux sont
+[00:45:42] trop vieux donc en fait on peut pas
+[00:45:43] mettre à jour le Linux. Donc en fait on
+[00:45:45] peut pas mettre à jour le truc. Donc là,
+[00:45:46] j'ai liipsé le machin, le truc avec les
+[00:45:48] Linuxers et tout.
+[00:45:49] Toi, du coup, comment tu fais ? Tu tu
+[00:45:50] les remets sur main line, tu restes sur
+[00:45:52] un 3.8
+[00:45:54] sur un 3.8. Euh nous déjà, on essaie de
+[00:45:56] faire le moins possible de bas niveau.
+[00:45:58] Euh donc euh euh comme je disais, on
+[00:46:01] forge du linage donc normalement quand
+[00:46:03] c'est quand tu as déjà la version linage
+[00:46:05] euh tu as déjà tout ce qu'il faut pour
+[00:46:07] compiler pour le modèle spécifique.
+[00:46:09] Après par contre, on travaille avec les
+[00:46:10] constructeurs. Donc par exemple, ça
+[00:46:12] c'est une tablette qui vient d'un
+[00:46:14] constructeur allemand. Euh
+[00:46:15] ça ressemble un iPad. Voilà, ça
+[00:46:17] ressemble un peu à un iPad, mais euh on
+[00:46:20] a on a travaillé avec eux pour euh
+[00:46:22] adapter EOS
+[00:46:24] à leur tablette et pour que ça
+[00:46:25] fonctionne. Donc pour ça, ils nous
+[00:46:26] fournissent en général euh un BSP,
+[00:46:29] c'est-à-dire tout tout le code source à
+[00:46:32] OSP de base qui va booter sur cette
+[00:46:34] tablette et après nous, on se base
+[00:46:35] là-dessus pour faire toutes nos
+[00:46:37] adaptations, nos modifs, nos ajouts et
+[00:46:39] tout ça. Et quand tu dis booter, c'est
+[00:46:41] parce que sur chaque téléphone la
+[00:46:44] séquence de boout c'est pas la même.
+[00:46:47] Elle peut être différente parce que tu
+[00:46:48] as des socs différents. Déjà
+[00:46:49] il y a pas il y a pas de d' CPI ou de F
+[00:46:51] ouél
+[00:46:54] qui sont qui reviennent mais c'est quand
+[00:46:56] même hyper spécifique pour chaque
+[00:46:58] téléphone.
+[00:46:58] D'accord. Donc chaque grand constructeur
+[00:47:00] a son bootloader différent.
+[00:47:02] Ça reste du boot non ? J'imagine.
+[00:47:03] Euh ouais. Non mais tu as toujours des
+[00:47:05] trucs qui reviennent tout le temps. Ce
+[00:47:06] que je voulais te dire surtout c'est que
+[00:47:07] par exemple euh je me souviens quand on
+[00:47:10] compilait euh une distribution Linux. Tu
+[00:47:14] compiles la distribution, ça pouvait
+[00:47:15] prendre 3 4 heur à l'époque. Maintenant
+[00:47:18] ça prend c'est plus rapide mais et
+[00:47:20] derrière tu allais pouvoir l'installer
+[00:47:21] sur 36000 modèles de de matériel.
+[00:47:25] Euh nous c'est 2 heures de compile par
+[00:47:26] téléphone. 2 heures de compile par
+[00:47:29] téléphone.
+[00:47:31] 250 téléphones. Donc donc à chaque fois
+[00:47:33] qu'on compile, on loue des serveurs en
+[00:47:35] plus enfin on a des dizaines de serveurs
+[00:47:37] pour compiler. Puis c'est des serveurs
+[00:47:39] un peu cosest
+[00:47:41] ferme de téléphone.
+[00:47:43] Alors euh là ça c'est un gros gros sujet
+[00:47:45] les tests. Euh donc il y a une partie
+[00:47:47] des tests euh qu'on fait pas
+[00:47:50] euh notamment tous les téléphones
+[00:47:52] community a priori qu'on fait des modifs
+[00:47:54] qui sont pas trop profondes. Euh donc on
+[00:47:57] a un groupe de testeurs quand même
+[00:47:58] volontaires qui testent sur les les
+[00:48:00] téléphones qu'ils ont. Donc on nous
+[00:48:02] permet de déceler des gros trucs quoi.
+[00:48:04] Mais ça s'il y a des petites il y a des
+[00:48:07] trucs qui peuvent passer quand même dans
+[00:48:08] la raquette des cas limite quoi qui
+[00:48:10] peuvent passer.
+[00:48:10] Et par contre tous les téléphones que
+[00:48:12] nous on vend ceux-là bah on les teste
+[00:48:14] individuellement bien sûr surveilleur
+[00:48:17] pas possible.
+[00:48:18] Et donc par rapport à linéage OS la la
+[00:48:22] différence c'est sur tout ce qu'il y a
+[00:48:23] au-dessus c'est dans le Java plus que
+[00:48:24] sur le bas niveau.
+[00:48:25] C'est euh c'est bah comme je te disais
+[00:48:27] bas niveau, c'est les les modifs des
+[00:48:29] trucs qu'on voit de la de la donnée chez
+[00:48:30] Google. un donné enfin un chiffre qu'on
+[00:48:33] a'a pas cité quand même, c'est que sur
+[00:48:34] un téléphone euh Android du marché euh
+[00:48:37] c'est à peu près 12 m de données persos
+[00:48:39] qui vont chez Google tous les jours
+[00:48:41] chaque jour.
+[00:48:41] 12 M de location location, tout ce que
+[00:48:44] tu fais, ton historique de navigation,
+[00:48:46] les applications que tu utilises, que tu
+[00:48:48] télécharges, à peu près tout quoi. Sur
+[00:48:50] un iPhone c'est pas autant mais c'est
+[00:48:53] dans 6 7 8 MT donc c'est colossal. Donc
+[00:48:57] nous le but c'est vraiment ça c'est de
+[00:48:59] couper ces flux là déjà par défaut
+[00:49:02] et après on rajoute des fonctionnalités
+[00:49:03] supplémentaires de protection des
+[00:49:04] données personnel parce que ça ça c'est
+[00:49:07] le le comportement de l'OS par défaut et
+[00:49:09] et l'usage
+[00:49:11] avec le navigateur et tout ça mais tu as
+[00:49:13] aussi les apps que tu installes et ça ça
+[00:49:15] te rajoute encore des données persos
+[00:49:17] parce que tu as les trackers les
+[00:49:18] trackers c'est comme les cookies pour le
+[00:49:19] téléphone qui t'envoient aussi
+[00:49:21] énormément de
+[00:49:21] fa là tu fais quoi pour ça
+[00:49:23] alors pour ça on a développé un truc qui
+[00:49:25] s'appelle Advance privacy
+[00:49:27] et euh qui détecte ces fameux trackurs
+[00:49:30] applicatifs. Euh donc je sais pas, ça va
+[00:49:32] peut-être pas se voir à l'écran mais on
+[00:49:34] verra.
+[00:49:34] [grognement]
+[00:49:34] Et euh donc
+[00:49:35] ah du coup tu peux annoncer peut-être
+[00:49:38] détect donc tu tu es au courant euh tu
+[00:49:40] as la liste de tous les trackurs qui
+[00:49:41] sont détectés et en plus on les coupe.
+[00:49:43] Donc c'est encore plus rigolo. Maisêche
+[00:49:45] dans l' boarding parce que moi j'ai fait
+[00:49:46] l' boarding là il y a un mois et en fait
+[00:49:47] à chaque fois tu as beaucoup de
+[00:49:48] pédagogies quand tu as une app ou quoi
+[00:49:50] que ce soit tu dis ah regardez cette app
+[00:49:51] elle fait ça ça ça ça est-ce que vous
+[00:49:52] voulez l'enlever ou est-ce que vous
+[00:49:53] voulez quand même le sur iPhone tu as un
+[00:49:54] peu ça. Tu peux enlever pas mal de
+[00:49:56] Non non à ce nive à ce niveau [rires]
+[00:49:58] iPhone non mais iPhone tu as le ask apps
+[00:50:00] to do not track tu vois de de pas
+[00:50:01] tracker. Mais là vraiment tu as les tu
+[00:50:03] peux désactiver par exemple sur les
+[00:50:06] permissions sur tu peux les gérer par
+[00:50:08] application. Là tu vas plus loin, tu vas
+[00:50:09] aussi dans les trackers. Là tu vas dans
+[00:50:11] les trackers et là tu vois sur mon
+[00:50:12] téléphone perso euh il me dit là il a
+[00:50:15] bloqué 160000 fois des trackers dans les
+[00:50:18] 30 derniers jours.
+[00:50:19] Et comment tu sais
+[00:50:21] comment tu sais que c'est des trackers ?
+[00:50:22] Comment tu sais que c'est des trackers ?
+[00:50:23] Parce que c'est connu. Il y a plein de
+[00:50:25] il y a plein de projets. Voilà tu as des
+[00:50:27] listes qu'on met à jour régulièrement.
+[00:50:29] Ouais et puis que ce soit comme un bloc
+[00:50:31] quoi.
+[00:50:31] On a aussi un tes qui bosse sur le sujet
+[00:50:33] pour
+[00:50:34] Mais donc tu as une liste comme ad block
+[00:50:35] plus là où tu as
+[00:50:36] C'est un peu ça. Ouais aujourd'hui c'est
+[00:50:37] ça.
+[00:50:37] Et moi je me rappelle un truc qui
+[00:50:38] m'avait fait rire, c'est quand j'avais
+[00:50:40] monté Olympe donc l'assistant pour le
+[00:50:42] métier de DPO de Data Protection Officer
+[00:50:44] Privacy. Mon associé François Xavier qui
+[00:50:45] était un DPO reconnu. Tu nous avais
+[00:50:47] contacté pour un feedback et tu nous as
+[00:50:49] dit alors que toutes les boîtes veulent
+[00:50:51] garder les données le plus longtemps
+[00:50:52] possible. Donc elles voulit utiliser le
+[00:50:53] RGPD pour garder les données le plus
+[00:50:54] possible. G il nous appelle il dit
+[00:50:56] comment je peux faire pour garder le
+[00:50:57] moins longtemps possible ? C'est quoi le
+[00:51:00] le les minimums juridiques ? Parce que
+[00:51:01] on le sait pas mais les entreprises
+[00:51:02] doivent garder les données un certain
+[00:51:03] temps pour des raisons les juridiques
+[00:51:05] légales ou d'archivage ou
+[00:51:07] ou judiciaire potentiellement. Il lui a
+[00:51:08] dit c'est quoi le minimum ? C'est quoi
+[00:51:10] le le minimum ? Et on c'est la première
+[00:51:11] fois qu'on a dit "Merde, c'est le
+[00:51:12] premier qui nous demande ça." Et tu nous
+[00:51:14] avais challengé un peu là-dessus et on
+[00:51:15] avait dû regarder quoi. Le le truc c'est
+[00:51:16] que ton chot de savoir c'est quoi ton
+[00:51:20] approche aussi vis-à-vis quel parce que
+[00:51:22] tu fais plein de choses très poussé plus
+[00:51:25] poussé que mais c'est tu tombes quasi
+[00:51:27] dans un set modèle où par exemple il
+[00:51:30] manque pas grand-chose pour que ce soit
+[00:51:31] des téléphones par exemple pour des
+[00:51:33] gouvernements tu vois pour des gens qui
+[00:51:35] ont des des surfaces d'attaque ou des
+[00:51:37] strat modèles un peu particul gros truc
+[00:51:38] talis que les les ministres veulent pas
+[00:51:40] utiliser parce que ils utilisent leur
+[00:51:42] iPhone.
+[00:51:43] C'est une question intéressante. Euh
+[00:51:46] il y a deux sujets
+[00:51:46] tu vas loin, tu vois. C'est pas juste tu
+[00:51:48] bloques, c'est en plus tu annonces, tu
+[00:51:49] tu vois euh il y a il y a le la surface
+[00:51:51] d'attaque. Euh là pour le coup, je suis
+[00:51:54] pas on n'est pas des spécialistes de la
+[00:51:57] sécurité donc je pourrais pas te
+[00:51:58] répondre avec précision mais euh des
+[00:52:00] discussions que j'ai eu, il semblerait
+[00:52:02] que le fait enfin tout ce qu'on fait, ça
+[00:52:04] réduit la surface d'attaque. Donc oui,
+[00:52:06] probablement probablement ça aide. Par
+[00:52:08] contre, on n'est pas on n pas une
+[00:52:10] approche, tu vois, sécurité durci. On on
+[00:52:12] développe pas un téléphone pour les p
+[00:52:14] euh pour qu'il puisse échapper à la
+[00:52:16] justice. C'est pas du tout. Donc il y a
+[00:52:18] pas des trucs pas possibles dans pour
+[00:52:20] voir si la mémoire est pas corrompue des
+[00:52:22] trucs tu vois de de sécurcis qui
+[00:52:24] pourrait quand même être utile
+[00:52:25] clairement je sais pas pour des des
+[00:52:27] dirigeants pour ou dans les services
+[00:52:30] secrets qui c'est que sais-je ou c'est
+[00:52:32] pas c'est pas notre but nous notre but
+[00:52:33] c'est vraiment de dire on parle d'un
+[00:52:35] constat aujourd'hui nos données
+[00:52:37] personnelles elles sont pillées en
+[00:52:39] permanence et ça serait pas légal dans
+[00:52:41] la vraie vie avec le courrier ou le
+[00:52:42] téléphone. On veut on veut changer ça.
+[00:52:44] Donc on vous fait un produit qui change
+[00:52:46] ça par défaut pour n'importe quelle
+[00:52:48] person haute qualité éthique quoi. Tu
+[00:52:49] vois c'est un peu ça quoi. Donc tu
+[00:52:50] enlèves les les trackers à niveau de
+[00:52:52] Google, tu enlèves le Google Play, tu
+[00:52:54] mets microg, tu fais de l'antitracker
+[00:52:57] sur chacune des app.
+[00:52:58] Est-ce que j'imagine que tuas un système
+[00:53:00] de permission qui est quand même assez
+[00:53:01] avancé ? Est-ce que tu as aussi cette ce
+[00:53:05] que ce que tu avais en fait dans dans
+[00:53:06] dans certains c'est l'injection de
+[00:53:08] fausses données dans les dans les dans
+[00:53:12] les applis ? Il y avait des téléphones
+[00:53:13] Android qui faisaient ça à un moment où
+[00:53:15] en fait si tu donnais pas tout l'accès à
+[00:53:17] tes contacts,
+[00:53:19] la elle se lançait pas et donc en fait
+[00:53:20] tu avais un tu mentais à l'application,
+[00:53:23] tu lui donnais une fausse liste de
+[00:53:24] contact.
+[00:53:25] Non, on fait pas ça. Par contre, on on a
+[00:53:27] des trucs rigolos quand même. Toujours
+[00:53:29] dans Advance Privacy, tu vois, tu peux
+[00:53:31] tu peux mentir aux applications sur ta
+[00:53:33] localisation.
+[00:53:34] Voilà.
+[00:53:35] Fake location. Voilà. Et là tu vas
+[00:53:38] pouvoir dire bah je veux que Waz il
+[00:53:40] pense que je suis au milieu de l'ent
+[00:53:42] ça marche avec Pokémon Go. Je demande
+[00:53:43] pour un ami. [rires]
+[00:53:45] Alors pour avoir été de celui qui
+[00:53:46] détectait ce genre de truc, on peut pas
+[00:53:48] parce que attends ce qui est cool c'est
+[00:53:50] que Steve a été donc VIP VIP engineering
+[00:53:53] de Zenley qui était une app de pour
+[00:53:55] savoir où tes amis étaient en temps réel
+[00:53:57] tu vois
+[00:53:57] enfin tes amis tes contacts tous les
+[00:53:59] gens qui donc là toi tu parce que vous
+[00:54:00] aviez un mode gost mais ils avaient un
+[00:54:02] mode ghost à l'époque pour savoir on
+[00:54:04] avait fait ça super bien puisque le mode
+[00:54:06] ghost c'était on arrêtait d'envoyer les
+[00:54:08] positions
+[00:54:09] ouais
+[00:54:09] et donc en fait tu pouvais pas savoir du
+[00:54:11] côté de celui qui est gosté que tu
+[00:54:14] dégosté ou que la personne elle a pas de
+[00:54:16] connexion. Donc on avait fait ça plus
+[00:54:18] plutôt bien. Mais le problème c'est
+[00:54:20] c'est c'était et d'ailleurs c discussion
+[00:54:23] hyper intéressante qu'on avait eu avec
+[00:54:24] Snap à l'époque. Du coup, je serais très
+[00:54:25] curieux après que tu me racontes le
+[00:54:27] testing parce que j'ai vu ce qu'il
+[00:54:28] faisait j'ai fait une visite pour info
+[00:54:31] de ferme de testing de téléphone chez
+[00:54:32] Snap avec Uber, avec tous les gens du
+[00:54:34] machin
+[00:54:35] et on parle de téléphone posé sur des
+[00:54:37] Macs sur une armoire, c'était
+[00:54:38] dégueulasse tu vois. [rires]
+[00:54:40] là et ça bah nous on appareil donc tu
+[00:54:43] vois humeur
+[00:54:44] tu tu crois que c'est
+[00:54:45] avec non mais tu sais des téléphones
+[00:54:46] c'est rangé dans des trucs en en machin
+[00:54:48] et le téléphone tu sais tu as l'écran il
+[00:54:49] est parce que la batterie elle a gonflé
+[00:54:51] et tu lui dis mais là il y a peut-être
+[00:54:52] un risque de d'incendie oui oui d'accord
+[00:54:54] ok ça c'est l'état de l'art tu vois
+[00:54:56] mais non non on détectait le le
+[00:54:58] comment tu détectais
+[00:54:59] il y a plein de trucs mais est-ce queen
+[00:55:00] fait sur Google Play tu peux tu vois les
+[00:55:03] sujets d'intégrité du téléphone tu le
+[00:55:05] problème c'est pas un truc que tu peux
+[00:55:07] que tu peux faire par exemple tu peux
+[00:55:08] parler directement au location services
+[00:55:11] au vrai Android location services parce
+[00:55:13] qu'en fait la façon ça marche Android
+[00:55:14] c'est que tu as différents niveaux de
+[00:55:15] location et tu peux demander différents
+[00:55:17] layers. Tu peux dire par exemple je veux
+[00:55:18] la localisation cellulaire, je veux la
+[00:55:21] localisation
+[00:55:22] GPS et un des trucs que te donnaient les
+[00:55:25] Google Play Services, c'était la ce
+[00:55:27] qu'on appelle la fuse location. C'est tu
+[00:55:28] pouvais fuser le le cellulaire et le GPS
+[00:55:33] et du coup ça faisait ça faisait le truc
+[00:55:35] bien parce que le GPS ça mettit une
+[00:55:36] plombe à démarrer alors que le GPS
+[00:55:39] machin et puis du coup vu que c'était
+[00:55:40] centralisé sur le device bah si tu as
+[00:55:42] une appli qui a demandé 3 secondes avant
+[00:55:44] bah tu tu récupères tu vois une
+[00:55:46] localisation tout de suite ce qui était
+[00:55:47] important tu vois mais le problème
+[00:55:49] c'était de dire ok très bien la personne
+[00:55:50] elle fake sa localisation euh qu'est-ce
+[00:55:53] que tu fais la banni ou alors elle elle
+[00:55:57] jailbreak son téléphone et elle envoie
+[00:55:59] des faux trucs dans le dans l'appli où
+[00:56:00] elle corrom. Et le problème, c'est
+[00:56:02] jamais été détecté, ça a été de savoir
+[00:56:04] quoi faire et il y a pas de bonne
+[00:56:05] réponse en fait parce que si tu bannis
+[00:56:07] les personnes par exemple qui envoient
+[00:56:09] des fausses positions ou euh euh ou qui
+[00:56:11] essaie tu vois de de bypasser les trucs,
+[00:56:13] de bypasser l'appli pour stalker leurs
+[00:56:15] copains ou ce genre de truc, bah en fait
+[00:56:17] tu te retrouves dans une situation où tu
+[00:56:19] tu génères une sorte d'escalade
+[00:56:20] alarmement quoi, tu vois. Et ça c'est un
+[00:56:22] problème que Snap avait particulièrement
+[00:56:24] sur les trucs de de privacy où ils
+[00:56:26] allaient hyper loin, ils avaient des des
+[00:56:27] machines à obfuscation du byte code,
+[00:56:29] enfin code du machine code pour pas
+[00:56:32] justement que les gens aillent péter euh
+[00:56:35] tu vois un check de d'intégrité mais
+[00:56:37] c'est un peu sans fin. Donc
+[00:56:39] Ah mais tu vois dans Murana, moi j'avais
+[00:56:41] pas vu la le truc fake la location tiens
+[00:56:43] ça m'intéressé ça pour pour certaines
+[00:56:45] quand tu fakes la location c'est par
+[00:56:47] rapport c'est pour tout l'OS et toutes
+[00:56:49] les app en même temps ou c'est pas rap
+[00:56:50] alors ça c'était la première version et
+[00:56:52] maintenant oui c'est pas rap tu as la
+[00:56:54] granularité tu peux dire où est-ce je
+[00:56:56] veux pas qui croit que je suis
+[00:56:58] enarctique je suis en train de
+[00:56:59] et tu peux [rires] c'est pratique
+[00:57:01] et tu peux mentir sur tes contacts
+[00:57:03] sûr
+[00:57:04] sur tes contacts tu peux pas avoir un
+[00:57:06] faux adresse book où tu as où tu as
+[00:57:08] juste quasiment rien.
+[00:57:09] On pourrait ouais bien sûr mais on le
+[00:57:11] fait pas aujourd'hui. Tu fais pas à la
+[00:57:12] main tu fais
+[00:57:13] Non mais attends tu vois leichel Jar
+[00:57:15] l'applique LinkedIn là qui aspire tout
+[00:57:17] Ouais ouais non mais il y a un truc qui
+[00:57:18] serait que moi j'aime beaucoup dans iOS
+[00:57:20] c'est de choisir quand tu partager une
+[00:57:22] photo.
+[00:57:23] Tu peux choisir quelle photo
+[00:57:26] voilà
+[00:57:27] accès et
+[00:57:28] sur si elle accès à tout ou si elle
+[00:57:29] accès à juste
+[00:57:30] voilà c'est bon. J'imagine que pour les
+[00:57:31] contacts ça doit être ce sera
+[00:57:33] intéressant. Ouais, les certaines appes
+[00:57:34] de réseaux sociaux, enfin si on peut
+[00:57:36] appeler LinkedIn un réseau social, ça
+[00:57:38] arrive ça aspirer tes mail. Tu souviens
+[00:57:39] pas à un moment c'était il y avait que
+[00:57:40] des dark patterns et sans te rendre
+[00:57:41] compte envoyer des mails à tous tes
+[00:57:42] contacts.
+[00:57:43] Le skip, il le skip il est là, il est
+[00:57:45] là, il est là, il accepte tu vois merde
+[00:57:47] le doigt, tu sais, hop, il bouge.
+[00:57:48] Alors OK. Alors donc moi j'ai une autre
+[00:57:50] question. Une fois qu'on a tout ça,
+[00:57:51] est-ce que tu as aussi un système de
+[00:57:52] parce que dans Google Play Services, tu
+[00:57:54] as aussi tout tonas tu as un user, tu as
+[00:57:57] des services en ligne qui vont même si
+[00:58:00] c'est juste pour stocker la liste des
+[00:58:01] apps auquel tu as droit, tu as la même
+[00:58:02] chose.
+[00:58:04] On a développé euh App Laune qui est euh
+[00:58:08] notre store.
+[00:58:10] C'est le store ça. J'aime bien le nom
+[00:58:11] moi. App lounge.
+[00:58:13] Ouais, j'aime bien
+[00:58:13] parce que store ça fait com vendeur
+[00:58:15] quoi. Lounge ça fait vous êtes au bon
+[00:58:17] endroit tu vois.
+[00:58:17] C'est ça. C'est c'est cos
+[00:58:19] ? C'est cos. Ouais, c'est ça.
+[00:58:20] Et et le Appl il utilise plusieurs
+[00:58:23] sources d'app. Il utilise toutes les
+[00:58:26] apps du Play Store. On se branche sur le
+[00:58:27] Play Store.
+[00:58:28] Tu as le droit de faire ça ?
+[00:58:29] Euh ouais, parce qu'en fait c'est pas
+[00:58:31] nous qui nous branchons, c'est
+[00:58:32] l'utilisateur qui se branche.
+[00:58:34] Ah la petite subtilité et ben il se
+[00:58:36] branche parce que parce que il se
+[00:58:38] branche
+[00:58:39] mais avec son compte.
+[00:58:40] Ouais, c'est ça.
+[00:58:40] Et ça veut dire qu'il a besoin d'un
+[00:58:41] compte Google. Et alors, c'est ce qu'on
+[00:58:43] recommande euh parce que
+[00:58:46] euh on recommande d'utiliser un compte
+[00:58:48] Google euh spécialement fait pour ça.
+[00:58:51] Euh comme ça tu sais que voilà, il est
+[00:58:53] pour les apps euh comme ça on est on est
+[00:58:55] carré et pas
+[00:58:56] mais la notif justement elle est drôle
+[00:58:57] parce qu'il te dit connectez-vous avec
+[00:58:58] votre compte Google, il te dit on vous
+[00:58:59] recommande d'utiliser un compte Google
+[00:59:00] dédié que vous créez que pour ça que
+[00:59:02] pour aller sur le diable est dans la
+[00:59:05] dans la dans l'UX en fait quoi. Et
+[00:59:07] sinon, tu peux aller récupérer de
+[00:59:09] l'Amazon, du Huawei, du
+[00:59:12] Alors, on le fait pas mais on pourrait
+[00:59:13] mais par contre, on a Froid, on a tout
+[00:59:15] le répertoire Fdroid dedans. Et on a
+[00:59:17] aussi un répertoire de Progressive Web
+[00:59:18] Apps. Euh OK,
+[00:59:20] voilà, c'est plus analtique liberté.
+[00:59:23] Donc en fait, on a le store, on a un des
+[00:59:24] stores sans doute où il y a le plus
+[00:59:25] d'abs du monde. [rires] Ça ça je t'
+[00:59:26] étonné par contre, ça je t'is étonné.
+[00:59:28] Du coup, oui, parce que tu es pas limité
+[00:59:29] juste au Play Store mais mais tu les
+[00:59:31] testes pas. Donc tu ça se trouve, il y a
+[00:59:33] certaines app qui marcheront pas.
+[00:59:35] Tout ce qui vient de Android et de Play
+[00:59:36] Store, ça va fonctionner
+[00:59:38] même si s'ils utilisent dans Play Store
+[00:59:41] une partie de la de microg [rires] que
+[00:59:47] tu peux avoir une app qui utilise
+[00:59:50] une API un peu
+[00:59:53] par exemple par exemple intégrité
+[00:59:54] comment tu fais ? Non, bah intégrité
+[00:59:56] c'est un sujet en soi. Donc
+[00:59:57] bah vas-y.
+[00:59:57] Bah justement mais parce qu'il nous
+[00:59:58] reste deux questions justement là deux
+[01:00:00] vraies grosses questions pour finir.
+[01:00:01] Mais moi c'était un peu le l'aspect
+[01:00:03] c'est ce que tu disais sur intégrité
+[01:00:04] mais c'est Google qui a durci un peu en
+[01:00:06] 2026 là des gros trucs quoi. Il y a la
+[01:00:08] Soundbox obligée, il y a la integrity
+[01:00:10] API la Play Integrity. Play
+[01:00:11] Integrity c'est un gros sujet. Ouais
+[01:00:12] ouais. Il y a et puis il y a aussi tous
+[01:00:14] les tests de sécurité. Faut payer
+[01:00:15] maintenant des tests de sécurité pour
+[01:00:16] les développeurs. Enfin il y a eu un
+[01:00:17] gros durcissement d'appel. Tu peux plus
+[01:00:19] installer des apper
+[01:00:21] sans passer par le store.
+[01:00:22] Si si ça je crois que c'est bon.
+[01:00:25] Normalement en fait, il y a quand même
+[01:00:26] le DMA et le DSA qui font que ils
+[01:00:28] peuvent pas faire ce qu'ils veulent.
+[01:00:30] Alors le DMA donc Digital Market Act,
+[01:00:32] Digital Service Act, c'est des
+[01:00:33] réglementations européennes qui obligent
+[01:00:35] un peu à casser la concurrence des
+[01:00:37] plateformes, notamment bah des App
+[01:00:39] Store, des stores, des Play Store avec
+[01:00:40] quoi ? C'est le droit de
+[01:00:41] de à casser le monopole.
+[01:00:44] Ouais, le monopole. Ouais.
+[01:00:45] Mais donc on a le droit de télécharger
+[01:00:47] des app d'autres App Store ou de
+[01:00:48] télécharger d'autres App Store des App
+[01:00:50] Store App Store,
+[01:00:51] c'est ça en fait. Donc les app gratis en
+[01:00:53] 2014 là qui [raclement de gorge]
+[01:00:53] s'étaaient fait tuer parce que interdit.
+[01:00:55] Ben maintenant vous avez juste 12 ans de
+[01:00:57] retard les mecs. Désolé faut pas avoir
+[01:00:58] raison ni trop tôt ni trop tard ni tout
+[01:01:00] seul. Voilà. Et ben c'est
+[01:01:01] en fait basiquement ce qui a changé dans
+[01:01:02] un téléphone Android maintenant neuf est
+[01:01:05] de n'importe quelle marque enfin pas
+[01:01:07] chez nous mais c'est que tu au premier
+[01:01:09] démarrage il va te demander quel moteur
+[01:01:11] [grognement] de recherche tu veux avec
+[01:01:12] une liste. Il y a pas que ce Google
+[01:01:15] navigateur web tu veux. Euh tu vois et
+[01:01:18] c'est ça tu vois c'est du concret là. Là
+[01:01:19] ça a vraiment changé le le truc. OK.
+[01:01:21] Alors après, ils se battent tous pour
+[01:01:23] essayer d'être le plus haut dans la
+[01:01:24] liste et tout mais euh
+[01:01:26] ça pousse le truc assez petit peu
+[01:01:28] mais le le DMA en gros c'est ça, c'est
+[01:01:29] de donner le choix parce que en fait
+[01:01:31] Google et Apple ils veulent ils veulent
+[01:01:33] éviter de te donner le choix, ils
+[01:01:34] veulent qu' soit hégémonie totale. C'est
+[01:01:37] le derrière le DMA, le DSA, il y a
+[01:01:39] l'idée que le marché il doit être libre
+[01:01:40] ouvert et concurrentiel en fait et que
+[01:01:42] un nouvel arrivant comme nous, comme
+[01:01:43] Urena que nous, on doit pouvoir arriver
+[01:01:45] sur ce marché et potentiellement si on
+[01:01:47] n'est pas trop nul prendre une petite
+[01:01:49] partie de ce marché et Google, Apple
+[01:01:52] font tout ce qui est en leur pouvoir
+[01:01:54] pour contrer ça.
+[01:01:55] Et donc le durcissement, c'est quoi ?
+[01:01:57] C'est le donc les la soundbox, c'est
+[01:01:58] obligatoire maintenant, je crois. Faut
+[01:01:59] passer, faut sboxer les app.
+[01:02:01] Alors là, je sais pas. Je pense que tu
+[01:02:03] tu je pense que ce que ce dont tu parles
+[01:02:05] c'est euh pour euh les apps qui vont
+[01:02:08] tourner sur internet Android pour les
+[01:02:10] développeurs Android. Moi je parlais euh
+[01:02:12] mais nous on est on n'est pas
+[01:02:13] directement impacté par ça puisque de
+[01:02:15] toute façon euh
+[01:02:17] on a notre on a notre OS donc tu
+[01:02:19] peuxader hein. De toute façon chez nous
+[01:02:21] il y avait pas de question sur le sidead
+[01:02:23] des apps on allait pas l'interdire.
+[01:02:24] Alors c'est plus l'intégrity comme
+[01:02:25] disait JB quoi.
+[01:02:26] Ouais il y a il y a l'intégrité déjà.
+[01:02:28] Donc l'idée hein, ce que je comprends
+[01:02:30] c'est de il y a plein de chèqus qui font
+[01:02:32] que bah ils te donnent pas ils se
+[01:02:34] mettent à rescanner toutes tes app pour
+[01:02:36] vérifier si tu es bien compatible, si tu
+[01:02:38] as rien qui a été modifié, si l'appelles
+[01:02:41] ont bien été faites. Nous, on a eu un
+[01:02:42] gros fight avec Google parce que les
+[01:02:45] gens ont pas vraiment suivi mais ils
+[01:02:46] t'ont fait passer par avant tu avais des
+[01:02:48] APK, ils sont fait passer par des appag
+[01:02:50] et maintenant tu donnes ta clé privée à
+[01:02:51] Google, pas de souci et ils te disent
+[01:02:54] upload ta gué privée. Et quand nous on a
+[01:02:56] hurlé,
+[01:02:58] personne hurle.
+[01:02:59] Mais c'est c'est pour te faire croire
+[01:03:00] qu'il l'avait pas déjà. [rires]
+[01:03:02] C'est tout. C'est juste ça. Non mais
+[01:03:04] voilà. Donc et et à l'origine en fait,
+[01:03:06] il y a tout ce problème qui qui est un
+[01:03:07] peu la ce qu'on appelle la la war en en
+[01:03:11] general général computing, hein. C'est
+[01:03:12] c'est même chez Apple, hein. Maintenant,
+[01:03:14] par exemple, chez Apple, pour développer
+[01:03:15] une app, tu as obligé de de faire ce
+[01:03:18] qu'ils appellent la notarisation.
+[01:03:20] tu uploades ton app, ça va dans les
+[01:03:23] serveurs, ça vérifie que c'est une app
+[01:03:25] qui est légitime et cetera et s'ils
+[01:03:27] aiment s'ils aime pas ta gueule, bah tu
+[01:03:29] peux pas y aller quoi. Donc et
+[01:03:31] évidemment tout ça se vérifie que tu as
+[01:03:33] que tu as pas changé ton bootloader, que
+[01:03:35] tu as pas modifié une app, il y a plein
+[01:03:38] de signatures. Donc déjà c'est y a ça.
+[01:03:41] Google en plus de ça rend de plus en
+[01:03:43] plus difficile de sidelader les app.
+[01:03:45] Avant c'était clic clic, tu disais oui,
+[01:03:46] tu avais même un bouton un endroit, tu
+[01:03:48] activais surtout. Maintenant, on te dit
+[01:03:50] "Attention, tu es sûr ? Tu vas mourir.
+[01:03:52] Si tu touches ça, euh ton chien, ta
+[01:03:54] grand-mère euh et ton voisin vont être
+[01:03:56] assassiné par des drones pirates. Enfin,
+[01:03:58] tu tu es quand même euh sur une partie
+[01:04:00] un peu peur. Et là, sur euh donc là, ils
+[01:04:02] vont revenir un peu en arrière mais sur
+[01:04:03] de en tout cas pour Android, la
+[01:04:05] prochaine version qui je sais plus euh
+[01:04:07] Android 2026 qui doit s'appeler Android,
+[01:04:09] je sais même plus quel est son petit
+[01:04:10] nom. Euh
+[01:04:12] 17 je pense.
+[01:04:13] 17 Ouais mais c'est quoi son nom ?
+[01:04:15] Ils ont oublié les nom, ils ont plus
+[01:04:16] c'est un peu passé à la trappe ça.
+[01:04:17] Ouais, c'est bon. et et donc c'était
+[01:04:19] encore pire. Là, c'était euh quasiment
+[01:04:21] enfin c'était quasiment impossible. Donc
+[01:04:22] là, il y a Froid, on a signé aussi avec
+[01:04:24] Videolan euh laisser Android ouvert qui
+[01:04:27] n'est plus ouvert. Donc euh
+[01:04:30] Ouais, ça ça sert quand même. Tu sens
+[01:04:32] que tu te fais serrer. Parce que
+[01:04:33] D'où la nécessité d'avoir un OS euh
+[01:04:35] européen qui soit pas dépendant, le
+[01:04:38] moins possible. Non, mais bien exécuté
+[01:04:41] parce que franchement, moi j'étais un
+[01:04:42] Apple fan boy depuis 2000 2011, tu vois.
+[01:04:44] Et j'avais essayé une fois Android et je
+[01:04:46] dis plus jamais j'irai sur Android
+[01:04:47] honnêtement ça fait un mois. En plus le
+[01:04:49] téléphone est cool le phone 6 là
+[01:04:50] franchement il est
+[01:04:51] ils ont fait fort.
+[01:04:52] Il retrouve les iPhones que j'aimais
+[01:04:54] bien là tu vois. Ah oui le oui oui.
+[01:04:56] iPhone 8. Ouais ou les se là trucs comme
+[01:04:59] ça. En tout cas franchement gliss ou
+[01:05:00] glisse pas
+[01:05:01] euh bah tiens regarde. Voilà
+[01:05:02] qui glisse parce que tu vois moi le test
+[01:05:04] que j'ai Ah ça va.
+[01:05:05] Bah tu vois les iPhone modernes
+[01:05:06] [raclement de gorge] c'est trop relou.
+[01:05:07] C'est qu'en fait il gliss trop tu vois.
+[01:05:09] Et puis même l'os les applications que
+[01:05:11] je connaissais pas tu vois. Enfin j'ai
+[01:05:12] ce petit sentiment de liberté. qui me
+[01:05:14] fait que je voulais pas aller sur
+[01:05:16] Android et puis finalement tu vois de de
+[01:05:17] iOS Android finalement tu vois sur
+[01:05:19] Murena en tout cas je me sens je me sens
+[01:05:21] bien pour l'instant tu vois donc c'est
+[01:05:23] l'objectif donc
+[01:05:24] c'est c'est l'objectif rien un mois
+[01:05:25] quand même. Non mais franchement un mois
+[01:05:27] non mais pas et pu
+[01:05:28] pour un appareil aussi tu approche
+[01:05:29] et j'ai pas eu de rage bait là enfin de
+[01:05:31] rage tu vois où je dis ah voilà
+[01:05:33] c'est pour ça que je reviendrai sur sur
+[01:05:35] iOS non pour l'instant j'ai pas eu pas
+[01:05:36] une seule fois je me suis dit ah
+[01:05:37] faut que je revienne parce que j'ai pas
+[01:05:41] bouger d' mess
+[01:05:41] ce qui est important aussi c'est que
+[01:05:43] sur WhatsApp
+[01:05:43] oui ouais c'est ça vo c'est mieux en
+[01:05:45] tout cas
+[01:05:45] signale ou whatsapp tout ça mais voilà
+[01:05:47] ce qui est important aussi c'est que là
+[01:05:48] pour le coup sur le murena fair fun donc
+[01:05:51] c'est-à-dire une base fair phone
+[01:05:52] hardware et l'OS EOS dessus tu as un
+[01:05:55] côté durable aussi. Je pense que c'est
+[01:05:57] c'est aussi on on est on est vraiment
+[01:05:59] dans un je pense on est vraiment
+[01:06:02] positionné aussi sur un marché qui veut
+[01:06:05] de la meilleure tech et de la la tech
+[01:06:07] qui est moins impactante qui qui te
+[01:06:09] détruit pas le cerveau, qui détruit pas
+[01:06:10] la planète. Enfin, c'est vraiment je
+[01:06:11] pense que les gens ils se reconnaissent
+[01:06:13] là-dedans parce que c'est un truc plus
+[01:06:14] vertueux.
+[01:06:16] bouton switch micro et vidéo
+[01:06:19] hardware un vrai bouton qui te dit voilà
+[01:06:21] la vidéo
+[01:06:24] qui dit la vidéo et le micro ne
+[01:06:25] fonctionne pas que je vous conseille
+[01:06:26] d'avoir avec l'autre appli que je sais
+[01:06:28] pas si vous l'avez celle-là qui est une
+[01:06:29] appli en cas de les Américains ils l'ont
+[01:06:31] beaucoup tout ça c'est en cas de
+[01:06:33] contrôle de police et tout c'est une
+[01:06:34] appli qui au contraire mets la caméra et
+[01:06:36] mets la vidéo et tu peux pas l'enlever
+[01:06:38] tu vois et qui va sur un serveur et qui
+[01:06:40] va sur un serveur en mode je veux être
+[01:06:42] que le téléphone soit témoin de ce qui
+[01:06:43] va se passer donc voilà les deux tu
+[01:06:45] vois. OK, on voit bien c'est quoi la
+[01:06:46] différence entre iOS et MENA ?
+[01:06:48] iOS c'est l'OS. C'est l'OS mobile qui
+[01:06:50] tourne sur le téléphones et les
+[01:06:51] tablettes Muren
+[01:06:52] aujourd'hui.
+[01:06:53] Et Mena, il y a pas que ça. Il y a aussi
+[01:06:54] un une suite numérique,
+[01:06:55] voilà,
+[01:06:56] qui se synchronise avec le téléphone.
+[01:06:58] Genre Google Drive. Euh,
+[01:06:59] c'est un peu près ça. Avec euh de tiens,
+[01:07:02] je je vais te montrer, ça va être plus
+[01:07:03] concret, mais parce que c'est donc ça
+[01:07:04] veut dire que aujourd'hui, je pourrais
+[01:07:05] faire un concurrent de Murena basé sur
+[01:07:06] iOS.
+[01:07:08] Bien sûr, c'est fort. Je vais pas le
+[01:07:10] faire. Mais ce soir [rires] et ben ce
+[01:07:12] soir
+[01:07:13] bien sûr mais c'est normal, c'est l'opur
+[01:07:16] mais en fait la question
+[01:07:17] Ouais. Mais aujourd'hui l'open source,
+[01:07:18] il y a quand même beaucoup de gens qui
+[01:07:19] font de l'open source qui est plus très
+[01:07:20] open.
+[01:07:21] Ouais mais nous on le fait encore du
+[01:07:22] vrai open source.
+[01:07:23] OK. Et euh et ce que je dis c'est que le
+[01:07:26] l'open source ça te fait passer d'un
+[01:07:27] modèle
+[01:07:29] grosso modo le modèle proprio où tu
+[01:07:32] possèdes le code, tu vois, c'est la la
+[01:07:34] propriété
+[01:07:35] à un modèle où tu possèdes plus le code
+[01:07:37] mais tu as besoin de l'expertise. Euh
+[01:07:40] donc si tu as pas l'expertise sur open
+[01:07:42] source, tu es mort. Je veux dire, ça
+[01:07:43] sert à pas à grand-chose. Donc c'est
+[01:07:45] c'est c'est ça la règle du jeu
+[01:07:47] finalement. Et et ce qui fait que nous
+[01:07:49] on a
+[01:07:49] Claude, ça suffit pas.
+[01:07:51] Ouais, c'est clair.
+[01:07:51] On a on a de Ouais. tu donc la réponse
+[01:07:54] est oui en théorie mais en pratique pour
+[01:07:56] refaire tout ce qu'on a fait là tu as
+[01:07:57] quand même
+[01:07:59] Non mais sauf que tu as beaucoup de
+[01:08:00] choses dans iOS
+[01:08:01] slash iOS
+[01:08:03] Ouais mais non mais je dis pas que c'est
+[01:08:04] impossible mais en même temps maintenant
+[01:08:05] même le proprio un coup de cloud un coup
+[01:08:07] de codex et tu refais la même app sans
+[01:08:10] sans
+[01:08:11] regarder notre épisode du vi sur le vibe
+[01:08:13] coding quelques semaines
+[01:08:14] de challenge refaire VLC en une soirée
+[01:08:16] from scratch pour
+[01:08:18] en une soirée je le fais deux fois moi
+[01:08:19] [rires]
+[01:08:20] particulièrement VLC
+[01:08:22] tant que tu as pas faire la cloque tout
+[01:08:23] va bien.
+[01:08:23] J'ai plus faire la C3, tu vois, je le
+[01:08:26] fais deux fois. Ça c'est euh ça c'est la
+[01:08:28] suite numérique qu'on développe sur
+[01:08:29] Mirana. Donc qui synchronise avec le
+[01:08:31] téléphone. Euh et c'est intéressant avec
+[01:08:32] cette tablette là parce qu'en plus on a
+[01:08:33] même le petit clavier qui fait que ça ça
+[01:08:35] transforme ton PC. Tuas
+[01:08:37] tu tu as toutes les documents Office.
+[01:08:40] Ouais, c'est office. Tu as le mail, tu
+[01:08:42] as les calendriers tout. Donc tu as tu
+[01:08:44] as tout l'écosystème en fait. C'est
+[01:08:45] ça. Il y a un business model derrière.
+[01:08:47] Bah le business model c'est le nom des
+[01:08:48] téléphones et des abonnements pour
+[01:08:50] et tu as des abonnements pour la partie
+[01:08:51] suiteace. Ouais, c'est basique mais ça
+[01:08:54] marche.
+[01:08:54] Deux questions que je voulais te poser
+[01:08:56] pour pour finir mais c'était vraiment
+[01:08:57] sur le cas Trump HW qu'on poussé à à
+[01:09:02] sortir d'Android qu'on interdit Android
+[01:09:04] à l'utilisation de Hway et donc la Chine
+[01:09:06] a dû développer son propre Noil.
+[01:09:08] Ouais.
+[01:09:09] En tout cas la Chine en tout cas HW
+[01:09:10] est-ce que quoi c'est Harmony OS ?
+[01:09:11] Ouais. Harmony OS. Ouais.
+[01:09:13] Ça'en est où ? Tu en penses quoi ?
+[01:09:14] Est-ce que c'est vraiment une
+[01:09:15] alternative aujourd'hui crédible Android
+[01:09:17] pour le reste du monde ou pour
+[01:09:18] [raclement de gorge] le parti ?
+[01:09:19] Je pense que le c'est un super c'est un
+[01:09:20] super bel OSB. on le voit, il fait non
+[01:09:22] pas du tout
+[01:09:23] super belle OS et qui a une qui a une
+[01:09:26] particularité je pense assez innovante,
+[01:09:28] c'est que il est il est vraiment pensé
+[01:09:30] pour adresser n'importe quel objet un
+[01:09:33] peu intelligent, tu vois. C'est aussi
+[01:09:34] IoTi, c'est un peu tout quoi. Et donc
+[01:09:36] franchement, ça vaut le coup de
+[01:09:37] regarder. Moi je trouve ça je trouve ça
+[01:09:39] sympa euh et innovant. Après, il y a la
+[01:09:42] question des apps, on en revient
+[01:09:44] toujours à ça. Donc si tu as pas les
+[01:09:45] apps, euh c'est compliqué. Et c'est pour
+[01:09:49] ça qu'ils ont ils ont pas fait Android
+[01:09:51] compatibility layer Ubun to Touch avait
+[01:09:54] ça.
+[01:09:55] C'est à un moment où c'est Jo là où tu
+[01:09:57] en fait tu faisais tourner, tu avais en
+[01:09:59] même temps que ton OS, tu avais une
+[01:10:01] sorte de VM Android et tu faisais
+[01:10:03] tourner sur un une un VMAOSP les
+[01:10:06] applications dans une sorte de gel quoi
+[01:10:08] gel free BSD là pour toi là, tu vois.
+[01:10:10] Voilà. Voilà. OK. Donc intéressant de
+[01:10:12] voir que en forçant en forçant le fork,
+[01:10:15] tu vois, en forçant le fait de forquer,
+[01:10:18] il y a euh il y avait des trucs un peu
+[01:10:19] sympa, je crois, aussi dans Harmonie euh
+[01:10:21] genre euh c'était pas celui-là, c'est
+[01:10:22] pas celui qui avait fait des micro un
+[01:10:24] micro carnel et il y avait des truc, je
+[01:10:25] voulais les trucs, c'était pas juste un
+[01:10:26] fort, quoi, c'était euh
+[01:10:29] ils vont vraiment plutôt loin et
+[01:10:30] franchement je suis assez euh je trouve
+[01:10:34] que ça ça a quand même de la gueule
+[01:10:35] Harmony OS, mais il manque les apps
+[01:10:37] après attention parce que tu vois le
+[01:10:39] l'OS one os roule demo fuchia
+[01:10:42] en train de crever quoi. C'est fini
+[01:10:44] officiellement ou pas ? Bah il y a
+[01:10:45] quelques jours, ils nous ont annoncé
+[01:10:46] Aluminium OS qui était la fusion de
+[01:10:48] Android et Chrome. Donc ça veut bien
+[01:10:50] dire que tous les trucs fuchia chez
+[01:10:51] Google
+[01:10:52] c'est le vrai nom du truc.
+[01:10:54] Ouais. Aluminium moless.
+[01:10:57] [rires]
+[01:10:59] Tu imagines quand truc marketing tu vois
+[01:11:01] les gars aluminium, il faut que tu
+[01:11:04] fasses l'introduction quadricolore.
+[01:11:06] Quadricolore.
+[01:11:07] Regarde, c'est simple, tu as Chrome OS,
+[01:11:10] tu vois, c'est du Chrome.
+[01:11:11] Ah j'ai bien compris.
+[01:11:13] En fait avec Android, ils vont faire
+[01:11:14] tous les Kitcat, les chocolats, les
+[01:11:16] machins bidules là, tu sais, ils ont des
+[01:11:18] noms de bouffe là de nourriture. Non
+[01:11:19] mais je sais mais là ce que je veux dire
+[01:11:21] et là maintenant il faut faire tous les
+[01:11:21] éléments de la tap périodique, tu vois.
+[01:11:23] Chrome, Etrium, Europe German. Je suis
+[01:11:26] sûr je suis sûr que je [rires]
+[01:11:27] and cheese os burger os
+[01:11:31] i fructose corn sup [rires] os tu vois
+[01:11:33] un truc un peu tu vois
+[01:11:37] Apple tart os
+[01:11:38] voilà pop tart
+[01:11:40] oui pop tart les pop tart tous les trucs
+[01:11:42] dégueulas
+[01:11:42] peanut butter os pyngj os enfin tu vois
+[01:11:45] les trucs un peu [rires]
+[01:11:48] corn corn
+[01:11:50] ça
+[01:11:51] mais non ça on va le garder alors là je
+[01:11:52] peux dire
+[01:11:53] c'est assez important de de parler de
+[01:11:55] Harmonie OS sur les mobiles parce qu'en
+[01:11:57] fait c'est un peu ce qui est ce qui
+[01:11:58] s'est passé de façon un peu plus
+[01:11:59] discrète sur euh sur les OS de télé.
+[01:12:02] Donc en fait les OS de télé il y a
+[01:12:04] quelques années euh tu as Android télé
+[01:12:06] qui a commencé à dire utiliser Android
+[01:12:09] pour les OS de télé et là Google a dans
+[01:12:13] son Ubris bien googlienne a vraiment
+[01:12:17] serré mais beaucoup plus fort. Le
+[01:12:18] launcher était pas open source, ça
+[01:12:20] coûtait une fortune de certifier genre
+[01:12:22] on parlait de plusieurs centaines de
+[01:12:23] milliers de dollars par télé. Euh et
+[01:12:25] donc résultat bah un par un tout le
+[01:12:27] monde a drop. Donc
+[01:12:28] surtout c'est de la merde
+[01:12:29] mais c'est de la merde
+[01:12:31] pardon ça tourne à 10 fps désolé quoi.
+[01:12:35] Le SC il est pourri. Enfin
+[01:12:37] ça na rien à voir avec le SC je veux
+[01:12:38] dire les autres. aussi ça c'est le
+[01:12:40] mais donc en fait un par un Samsung
+[01:12:42] s'est barré, Sony s'est barré, Philip
+[01:12:44] s'est barré, TCL s'est barré et
+[01:12:46] aujourd'hui tu as une fragmentation des
+[01:12:48] OS de télé, tu en as une quinzaine.
+[01:12:50] Alors qu'un moment tu t'es dit "Oh là
+[01:12:51] c'est fini, on va en avoir deux ou
+[01:12:52] trois."
+[01:12:54] et et notamment chez les Chinois, il y a
+[01:12:57] aussi un travail et justement il y a il
+[01:12:59] y a on a vu Tyson he qui était quand
+[01:13:01] même un truc dont on a pas parlé qui
+[01:13:03] avait Tyson
+[01:13:04] mobile bon c'est mort mais qui était un
+[01:13:06] très bel OS et ensuite
+[01:13:07] LG aussi avait fait son OSOS donc
+[01:13:10] maintenant tu as WebOS ça existe
+[01:13:11] toujours. Tyson maintenant c'est que
+[01:13:13] Tyson télé. La partie mobile elle est
+[01:13:14] morte. Mais en tout cas je pense qu'on
+[01:13:17] va voir quelque chose qui va arriver
+[01:13:18] notamment par la Chine euh qui qui veut
+[01:13:21] plus d'androï.
+[01:13:21] Non. Dernière question sur le le
+[01:13:24] sur l'IA, le sur les téléphones, tu en
+[01:13:27] penses quoi en tant que parce queà la
+[01:13:29] fois tu tu as le software et toi tu
+[01:13:30] joues avec le hardware ? Est-ce qu'on
+[01:13:32] [raclement de gorge] y va ? Est-ce que
+[01:13:34] l'IA tu sais local un peu qui qui
+[01:13:35] appelle pas une API chez Anthopique ou
+[01:13:37] chez Open AI, c'est pour tout de suite ?
+[01:13:39] On a le hardware,
+[01:13:40] on a fait plusieurs expérimentations
+[01:13:42] pour faire tourner donc de des modèles
+[01:13:45] sur des téléphones. Euh ça fonctionne si
+[01:13:47] tu prends un petit modèle machin euh
+[01:13:51] c'est lent, c'est pas super utilisable.
+[01:13:53] Donc on on n'est pas encore on n'est pas
+[01:13:55] encore arrivé euh mais on va tout s'y
+[01:13:57] passer. Donc c'est pas la, tu vois le,
+[01:13:59] il y a pas de combat à mener contre
+[01:14:01] l'IA. Il faut juste essayer de, en tout
+[01:14:03] cas en ce qui me concerne d'amener une
+[01:14:04] IA qui soit qui soit plus respectueuse
+[01:14:07] que peut-être ce qu'il y a aujourd'hui.
+[01:14:09] Euh donc c'est vrai que le Graal c'est
+[01:14:10] tout faire tourner les modèles sur un
+[01:14:12] téléphone en offline. Est-ce que c'est
+[01:14:14] une bonne idée ? Ça se discute. Il y a
+[01:14:17] comme la question de l'énergie, de la
+[01:14:18] batterie, tout ça. Ça ça sera toujours
+[01:14:20] un bouff énergie pas possible je pense
+[01:14:21] he sauf évidemment si on optimise les
+[01:14:24] modèles mathématiques et si on fait des
+[01:14:26] trucs très sympas pour réduire
+[01:14:29] les coûts d'inférence. Mais euh donc il
+[01:14:33] y a plein de questions. Après comment
+[01:14:35] est-ce qu'on fait de l'IA propre dans le
+[01:14:37] cloud, c'est-à-dire qui respecte les
+[01:14:39] données personnelles et qui fait que on
+[01:14:41] est certain que les données personnelles
+[01:14:42] vont pas être aspirées à un moment ou un
+[01:14:43] autre. On il y a il y a plein de il y a
+[01:14:46] plein de choses qui existent déjà hein.
+[01:14:47] Tu as le chiffrement euh homomorphe qui
+[01:14:49] permet de faire ça en théorie mais là ça
+[01:14:52] tu décuple ton besoin de calcul c'est
+[01:14:54] pas tellement utilisable. Euh après, il
+[01:14:56] y a d'autres techniques qui te
+[01:14:57] permettent de de scinder euh ton ton
+[01:15:00] problème d'inférence en plusieurs euh
+[01:15:02] petits problèmes que tu vas faire
+[01:15:03] tourner à différents endroits et ça
+[01:15:04] pourrait être peut-être en partie sur le
+[01:15:05] téléphone, ce qui fait que au final en
+[01:15:07] théorie euh on va pas accéder à des
+[01:15:09] données. Donc euh il y aura probablement
+[01:15:11] une approche hybride qui me semble
+[01:15:12] aujourd'hui euh incontournable euh pour
+[01:15:15] avoir une UNIA vers tout sur un
+[01:15:17] téléphone. On explore plusieurs pistes
+[01:15:21] mais mais tout faire tourner sur le
+[01:15:22] téléphone un modèle un modèle
+[01:15:25] puissant ça me paraît pas abordable
+[01:15:28] aujourd'hui. Je plus soit toute façon
+[01:15:30] c'est c'est un problème d'OS c'est déjà
+[01:15:32] ce sera pas un problème d'appliance
+[01:15:35] de calcul et d'énergie aussi quand même.
+[01:15:36] encore, tu vois, la puissance, tu peux
+[01:15:38] euh enfin, en tout cas, un iPhone
+[01:15:39] moderne Android, enfin, je parle de
+[01:15:41] l'iPhone parce que c'est consolidé. Euh
+[01:15:43] donc, en terme de tu sais euh tu vois,
+[01:15:45] tu as quand même 24 euh
+[01:15:48] jusqu'à 36 Terraflop, tu peux bosser
+[01:15:50] quoi. Mais euh par contre le truc, c'est
+[01:15:53] qu'il va télécharger euh tu vois 40 Go
+[01:15:56] euh Allez, même pour un tu unB en BFS,
+[01:16:00] c'est c'est 15 Go. Donc, 15 Go c'est un
+[01:16:03] truc que tu peux accepter au niveau de
+[01:16:05] l'OS. Si c'est fourni avec le téléphone
+[01:16:07] ou dans les updates éventuellement au
+[01:16:09] niveau de l'applicatif, c'est mort.
+[01:16:11] Non mais tu as pas le rat un open clos
+[01:16:13] que tu auras mis sur un VPS, tu vois.
+[01:16:14] Non, par contre, il y a un vrai sujet.
+[01:16:16] Mais non, non, mais là où je te rejoins,
+[01:16:18] absolument, il y a un vrai sujet. Il y a
+[01:16:19] des manières d'hybrider la situation.
+[01:16:22] Euh, en tout cas même, mais déjà même
+[01:16:24] sur le serveur, on est déjà ras la
+[01:16:25] gueule en terme de de cap de capa de
+[01:16:27] calcul. On va à la limite de la physique
+[01:16:29] et tout. Donc il y a quand même un parce
+[01:16:31] que simplement aussi on veut des
+[01:16:32] meilleurs modèles. Donc en fait on est
+[01:16:34] pas on n'est pas prêt d'accepter de
+[01:16:36] faire tourner un un modèle local sur le
+[01:16:39] téléphone si en face tu vois tu as un
+[01:16:41] truc super bien machin. Par contre
+[01:16:43] clairement il y a des a il y a des
+[01:16:45] approches hybrides qui sont qui sont
+[01:16:46] viables. Nous on y bosse aussi et ça
+[01:16:50] peut marcher. Après bon, il faut être
+[01:16:51] smart mais par contre sur le local pur,
+[01:16:54] il y a déjà tu peux faire des trucs
+[01:16:56] quand même assez sympas, tu vois les
+[01:16:58] modèles les derniers quen qui tourne
+[01:17:00] avec full local, tu peux tourner, c'est
+[01:17:01] des modèles quand même assez puissant
+[01:17:03] mais par contre voilà, il faut se le
+[01:17:05] taper le téléchargement et donc c'est
+[01:17:07] dans l'OS et donc personne veut le faire
+[01:17:09] et donc bah pour l'instant c'est pas
+[01:17:11] fait.
+[01:17:11] Mais tu as la question de la RAM aussi.
+[01:17:13] C'est
+[01:17:14] alors oui ouais. Non mais non ça c'est
+[01:17:17] vrai. Ça c'est un très bon argument. On
+[01:17:18] se rend pas compte mais les téléphones
+[01:17:20] n'ont pas suivi l'évolution de RAM. Euh
+[01:17:22] tu vois un iPhone, je sais plus alors
+[01:17:25] pas les derniers mais il y a quelques
+[01:17:27] années, c'était je crois le max c'était
+[01:17:28] 12 Go de RAM et c'est redescendu euh
+[01:17:32] aussi par les modèles de multitasking.
+[01:17:35] Alors particulièrement sur l'iPhone.
+[01:17:36] Android c'était plus compliqué mais sur
+[01:17:38] l'iPhone le modèle c'est on te free le
+[01:17:41] SR est est est suspendu et tu seras
+[01:17:44] qu'il est sometime. Mais donc ce qui est
+[01:17:47] pas le cas l'android. Maintenant, c'est
+[01:17:48] devenu plus agressif parce que c'était
+[01:17:49] le bordel. Euh mais le background
+[01:17:53] pareil, c sujet d'énergie et tout. Donc
+[01:17:55] oui, le sujet de l'arme est hyper
+[01:17:56] important et donc c'est contra un.
+[01:17:59] Voilà, on arrive à la fin pour en savoir
+[01:18:01] un peu plus les gens où est-ce qu'ils
+[01:18:02] peuvent aller pour sur Murena
+[01:18:03] murena.com.
+[01:18:04] Murena.com et sur iOS pareil, les infos
+[01:18:07] elles sont au même endroit où tu as un
+[01:18:08] site globalement le point d'entrée c'est
+[01:18:10] murena.com. Ouais. Après euh il y a des
+[01:18:12] liens un peu partout sur EOS euh
+[01:18:13] spécifiquement sur la doc, sur plein de
+[01:18:15] choses. On a des forums, on a euh on a
+[01:18:18] un Gitlab, on a on a on a tout ce que
+[01:18:21] une boîte de soft aujourd'hui euh
+[01:18:24] [grognement] utilise mais euh mais le
+[01:18:25] point d'entrée c'est Moren à point quand
+[01:18:27] même. Et en gros des téléphones euh quoi
+[01:18:28] durable, réparable
+[01:18:30] durable, réparable, ça c'est fait pour
+[01:18:31] durer 10 ans quand même. Mais il faut
+[01:18:33] falloir l'OS pour durer 10 ans.
+[01:18:34] Exactement. Exactement. Et euh parce que
+[01:18:38] alors pour le coup le ils peuvent être
+[01:18:39] un peu cher mais s'il dure 10 ans tu
+[01:18:41] vois
+[01:18:42] en comparé un iPhone c'est un/ers du
+[01:18:43] prix hein. Du dernier iPhone 17
+[01:18:46] surtout un iPhone un iPhone au bout de 2
+[01:18:48] ans tu es tu es à 3 FPS tu vois par la
+[01:18:52] magie tu sais pas comment ça ralentit tu
+[01:18:54] vois encore il pas trop mal. Android,
+[01:18:56] c'était quand même une Qatar jusqu'à il
+[01:18:57] y a pas longtemps, c'était quand même
+[01:18:58] une grande QA
+[01:18:59] et avec dedans un OS de haute qualité
+[01:19:01] éthique et
+[01:19:02] ouais mais on fait revivre des vieux
+[01:19:04] téléphone. On a eu des cas assez
+[01:19:05] hallucinants, je me souviens du Samsung
+[01:19:08] Mini S4 par exemple qui qui est sorti en
+[01:19:10] 2013. Là, on a arrêté de le supporter
+[01:19:12] quand même mais il est même pas en c'est
+[01:19:16] un processeur 32 bits, tu vois. Euh et
+[01:19:20] tu tu réinstallais ios, c'était il y a 3
+[01:19:22] 4 ans mais ça tournait super bien.
+[01:19:24] Ouais, il y a 12 ans c'était un autre
+[01:19:25] siècle tu vois. C'était ou là là c'était
+[01:19:27] [rires]
+[01:19:28] Ben merci merci Gaëel. Bah écoutez Gael
+[01:19:31] voilà on espère que vous avez apprécié.
+[01:19:32] Félicitations parce que voilà et de voir
+[01:19:33] que 28 ans après
+[01:19:36] 28
+[01:19:37] Ah la vache
+[01:19:37] 28 ans après tu avais attaqué sur le
+[01:19:40] desktop.
+[01:19:40] Je suis je promets rien pour dans 28
+[01:19:42] ans. [rires]
+[01:19:43] Je suis pas sûr hein.
+[01:19:44] B on verra ce que ce sera dans 28 ans.
+[01:19:45] Ben c'est peut-être tes salariés qui
+[01:19:46] feront une mafia. Mafia Murena qui iront
+[01:19:49] reci
+[01:19:51] entre guillemets attends on va nous
+[01:19:52] défoncer sur ça de l'essimage
+[01:19:55] ouais les qui vont essimer qui vont
+[01:19:56] allerimer tout ça donc peut-être que
+[01:19:58] c'est c'est qu'une une école pour la
+[01:20:00] suite.
+[01:20:01] Bah merci puis nous bah franchement
+[01:20:03] c'était cool hein.
+[01:20:04] Super cool. Bah c'était cool.
+[01:20:05] Ah moi je suis trop content. Moi je je
+[01:20:06] rencontre j'ai la chance de rencontrer
+[01:20:08] rencontres pour moi. Moi c'est l'ado qui
+[01:20:10] parle depuis tout à l'heure. Moi je suis
+[01:20:11] je suis hyper content. Mais en plus
+[01:20:12] tu es toujours un ados hein.
+[01:20:13] De quoi ?
+[01:20:14] Tu es toujours un ados. Regarde les
+[01:20:15] Regarde,
+[01:20:15] je m'accroche. Je m'accroche. Regarde
+[01:20:17] les arcades.
+[01:20:18] Non mais par contre non et bravo parce
+[01:20:20] que enfin honnêtement
+[01:20:22] c'est c'est pas le sujet le plus facile
+[01:20:25] à aborder.
+[01:20:26] Le compte le mobile consumeur avec
+[01:20:28] l'angle hardware OS unification
+[01:20:31] optimisation 250 téléphones euh moi ça
+[01:20:35] me donne le vertige. Donc félicitations
+[01:20:36] et bravo hein. Et juste la petite
+[01:20:38] histoire, le nom Mandrek, le magicien
+[01:20:39] là, tu vois de N en fait c'est un
+[01:20:41] magicien qui se battait contre des
+[01:20:42] sociétés secrètes, des grandes
+[01:20:45] corporations qui essayent de contrôler
+[01:20:46] le truc.
+[01:20:47] C'était l'idée ou pas ?
+[01:20:48] Donc donc il est céit,
+[01:20:49] je peux pas répondre. [rires]
+[01:20:51] C'était à la French sur les os mobiles
+[01:20:53] avec Gael Duval. Je vous invite à vous
+[01:20:55] abonner, je vous invite à liker la
+[01:20:56] vidéo, à mettre des commentaires, à dire
+[01:20:58] si vous avez apprécié ou pas, si vous si
+[01:21:01] vous êtes team iOS, team Android ou si
+[01:21:03] comme moi, vous êtes prêt à aller sur
+[01:21:04] team EOS, euh voilà, n'hésitez pas. Et
+[01:21:07] puis on se retrouve la semaine prochaine
+[01:21:08] pour un autre épisode d'All French.
+[01:21:09] Salut.
+[01:21:10] Salut.
+[01:21:11] Et tu as vu la queue là sur le
+[01:21:13] pour Open Clow ?
+[01:21:13] Pour Open Clow. Ouais.
+[01:21:14] Ouais.
+[01:21:15] On la queue pour se faire installer Open
+[01:21:16] Close sur les smartphone.
+[01:21:17] Ils ont un énorme programme de soutien
+[01:21:19] du e-commerce dans le pays et là ils
+[01:21:21] veulent que les gens deviennent des One
+[01:21:22] People Company, tu vois. Et avec Open
+[01:21:24] Close soit-disant.
+[01:21:25] Voilà. [rires]
+[01:21:26] One people. Ouais, c'est ça.
+[01:21:27] One people Company justement, pas one
+[01:21:30] people managing one one million people.
+[01:21:33] Tu vois, quand même open source.
+[01:21:34] La Chine pas trop ça. Si si, mais en
+[01:21:36] fait si c'est des dumps, tu vois, c'est
+[01:21:37] euh Alibaba fait son truc open source,
+[01:21:39] euh Tensen fait son truc open source en
+[01:21:41] fait,
+[01:21:42] tu vois tout le monde. Là, il y avait
+[01:21:43] trois distribution chez FA qui av une
+[01:21:45] nouvelle distribution [musique]
+[01:21:46] orientée IA, il s'appelle open machin
+[01:21:48] mais en fait qu'est-ce que ça veut dire
+[01:21:48] orienté ?
+[01:21:49] Mais ils savent rien c'est mais tu
+[01:21:51] comprends c'est agentique. Agentique
+[01:21:53] quoi ? Non mais c'est agentique, c'est
+[01:21:54] de l'IA. Mais tu en fais quoi ?
+[01:21:57] C'est agentique.
+[01:21:58] Regarde, on a installé Typecript. C'est
+[01:21:59] agentique
+[01:22:00] quoi.
+[01:22:01] Ouais ouais tu vois donc c'est un peu
+[01:22:02] c'est un peu bizarre. Je dois envoyer.
+[01:22:04] Vous avez vous avez non vous avez pas de
+[01:22:05] user en Chine.
+[01:22:06] Pas ma connaissance mais euh
+[01:22:07] mais peut-être
+[01:22:08] il y a il y a le great firewall quand
+[01:22:09] même.
+[01:22:10] Il y a le Great Firewall qui nous sépare
+[01:22:11] la Chine et il y a un océan qui nous
+[01:22:12] sépare des US, tu vois. Donc [musique]
+[01:22:13] ouais mais je sais que le ça fonctionne
+[01:22:15] ce qu'on fait fonctionne en Chine ce qui
+[01:22:17] est assez étonnant quand même.

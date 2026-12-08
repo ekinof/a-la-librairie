@@ -1,0 +1,2098 @@
+Comment penser sa startup IA native en 2026
+https://www.youtube.com/watch?v=ATc5dtUdosY
+
+[00:00:00] Vous êtes dans la French et on est à
+[00:00:01] Station F pour un épisode dédié à
+[00:00:03] l'esprit startup encore plus depuis
+[00:00:05] qu'il y a il y a 15 ans vous faisiez des
+[00:00:06] SAS aujourd'hui on fait des startups IA
+[00:00:08] natives et on va voir avec Steve et JB
+[00:00:09] qu'est-ce que ça veut dire. C'est parti
+[00:00:11] dans la French.
+[00:00:28] Pour rappel, on se retrouve le 3
+[00:00:30] décembre à la French la conférence on se
+[00:00:32] retrouve le 3 décembre. Vous avez encore
+[00:00:34] la possibilité de prendre les tickets
+[00:00:35] donc n'hésitez pas on se retrouvera pour
+[00:00:37] une journée entière avec des invités,
+[00:00:38] des cadeaux, des surprises avec des
+[00:00:41] invités spéciaux de la communauté. Donc
+[00:00:43] c'est parti on se retrouve le 3 décembre
+[00:00:44] à la french.org pour prendre vos tickets
+[00:00:46] tant qu'il y en a et ben prenez-les. On
+[00:00:48] est à Station F.
+[00:00:50] On est au Google Startup Day et on a
+[00:00:52] décidé de faire un épisode dédié à
+[00:00:54] l'esprit startup à l'air de l'IA les
+[00:00:56] startups IA natives ou en bon français
+[00:00:57] AI native.
+[00:00:59] Voilà merci Med.
+[00:00:59] Merci voilà je je me suis permis de te
+[00:01:01] reprendre pendant la coupure pub.
+[00:01:02] Ouais.
+[00:01:03] Ouais parce que voilà hein non quand
+[00:01:04] même le terme AI native tu vois ça
+[00:01:06] Non puis il y a quand même une attention
+[00:01:07] au détail dans la French quand même
+[00:01:09] c'est la French
+[00:01:10] on n'est pas hein
+[00:01:11] Donc déjà on m'a dit d'arrêter de
+[00:01:12] d'utiliser le mot French maxer mais de
+[00:01:14] maxi franco-maximisation.
+[00:01:17] Euh le verbe c'est quoi du ?
+[00:01:18] Franco-maximisation c'est quand même
+[00:01:19] chaud ?
+[00:01:20] Ouais mais ça c'est l'action mais le
+[00:01:21] verbe.
+[00:01:22] Euh franco-maximiser.
+[00:01:23] Franco-maxer.
+[00:01:23] Ah non mais non maxer c'est américain.
+[00:01:25] France-maxer.
+[00:01:26] Franco-maximisation.
+[00:01:27] Maximiser c'est français.
+[00:01:28] Franco-maximiser.
+[00:01:29] Mais maximiser tu as dit mais tu as dit
+[00:01:30] maxer.
+[00:01:32] Bah maxer alors.
+[00:01:33] Voilà franco-maximisation.
+[00:01:34] d'accord.
+[00:01:35] ?
+[00:01:36] Ouais la vache OK.
+[00:01:37] on va utiliser ça maintenant.
+[00:01:38] Donc IA native ou AI native en gros il y
+[00:01:40] a 15 ans on faisait des SAS on faisait
+[00:01:42] des des des des du software as a service
+[00:01:44] et l'idée c'est qu'aujourd'hui avec l'IA
+[00:01:46] bah la manière de penser sa startup a
+[00:01:48] complètement changé. Alors vous vous
+[00:01:49] faites des outils pour l'IA des technos
+[00:01:51] pour l'IA donc ça c'est un c'est des
+[00:01:53] boîtes qu'on c'est des modèles qu'on va
+[00:01:54] pas forcément parler aujourd'hui hein
+[00:01:55] tout ce qui est et lab IA les les les
+[00:01:57] créateurs de modèles fondation. Donc là,
+[00:01:59] c'est vraiment les gens qui font des des
+[00:02:00] outils ou de l'infrastructure de de de
+[00:02:03] l'IA. Mais là, on va vraiment parler de
+[00:02:04] aujourd'hui, si on faisait un SAS pour
+[00:02:06] par exemple euh générer des euh des
+[00:02:08] assets pour le marketing ou euh tu vois
+[00:02:10] des contenus euh les pour les
+[00:02:11] départements marketing, si on faisait un
+[00:02:12] nouveau CRM ou tout la pour la fonction
+[00:02:14] vente, la fonction production, la
+[00:02:16] fonction logistique.
+[00:02:17] Qu'est-ce qui change fondamentalement
+[00:02:18] par rapport à un SAS il y a il y a 15
+[00:02:19] ans ? En tant que si on devait démarrer
+[00:02:21] une startup aujourd'hui pour euh
+[00:02:23] remplacer un process ?
+[00:02:24] En fait, il y a il y a deux grands
+[00:02:26] points pour moi, deux grandes choses qui
+[00:02:28] changent aujourd'hui. D'abord, c'est
+[00:02:29] est-ce que ton produit a de ?
+[00:02:31] Donc est-ce que le produit final avait
+[00:02:32] euh euh
+[00:02:33] a de ? Donc comment est-ce que tu as
+[00:02:35] exposé ? C'est ça que tu veux ?
+[00:02:36] Ouais, c'est-à-dire que bah tu vas avoir
+[00:02:37] un tu vas avoir un je sais pas tu fais
+[00:02:39] un CRM et directement tu as euh une chat
+[00:02:41] box MCP. Donc tu vas aller utiliser des
+[00:02:43] modèles d'IA et d'inférence pour le
+[00:02:45] client. Et il y a je construis ma
+[00:02:48] startup avec de l'IA. Et notamment avec
+[00:02:50] des agents et des agents d'agents. Euh
+[00:02:52] moi j'étais un un un un CTO Circle euh
+[00:02:56] organisé par un Vici il y a il y a
+[00:02:57] quelques jours. Et en fait euh il y a
+[00:02:58] des gens ils te disent enfin le CTO il
+[00:03:00] te dit qu'il ne fait que ça.
+[00:03:01] C'est-à-dire que la nuit euh il y a les
+[00:03:03] il il y a il y a des agents euh qui euh
+[00:03:05] codent, qui vont aller euh euh dépiler
+[00:03:07] les tickets en fait euh de features euh
+[00:03:10] sur le Linéar. Euh il y a un autre qui
+[00:03:12] rajoute des features sur le Linéar. Et
+[00:03:14] en fait euh quasiment la la startup se
+[00:03:16] code quasiment tout toute seule quoi. Et
+[00:03:18] de temps en temps, il a juste à
+[00:03:19] intervenir mais donc vraiment tu vois et
+[00:03:21] ils sont à trois et à trois ils font ce
+[00:03:23] que tu faisais comme taf euh avant ouais
+[00:03:25] à 25 quoi. Donc euh
+[00:03:27] pour moi, il y a ces deux sujets-là
+[00:03:28] qu'il faut faut traiter différemment,
+[00:03:29] c'est comment tu buildes une startup
+[00:03:31] avec de l'IA nativement. Et le deuxième
+[00:03:33] truc, c'est
+[00:03:34] qu'est-ce qui se passe si ta startup en
+[00:03:36] fait elle expose de l'IA de fait à tes ?
+[00:03:39] C'est euh mais même je je sur ce sur
+[00:03:41] cette deuxième partie, je je donne je
+[00:03:43] dirais même
+[00:03:44] tu as de l'IA euh euh comment ? Est-ce
+[00:03:47] que en fait la partie IA en fait
+[00:03:48] transpire sur ? Parce que
+[00:03:50] en gros, le point c'est est-ce que l'IA
+[00:03:52] dans ton produit est une ?
+[00:03:55] Parce que c'est pas obligé d'avoir
+[00:03:55] d'être une chatbot. Ça peut être un
+[00:03:57] dashboard, des actions, mais derrière
+[00:03:59] c'est de l'IA qui fait fonctionner la
+[00:04:02] la chose. Euh d'ailleurs pas que des LLM
+[00:04:04] hein, de l'IA en général. Euh et puis
+[00:04:06] après tu as de l'IA, est-ce que ça
+[00:04:07] transpire à ? La chatbot, c'est le truc
+[00:04:10] typique.
+[00:04:11] Euh et après les workflows sont faits
+[00:04:13] autour, mais ça reste quand même un truc
+[00:04:15] qui est quand même centré sur euh sur le
+[00:04:17] chatbot. Et puis après il y a voilà,
+[00:04:18] l'IA comme outil où en fait
+[00:04:21] euh bah ton IA elle est construite avec
+[00:04:22] des outils enfin ton IA ton ta startup
+[00:04:24] elle est construite avec des outils d'IA
+[00:04:25] et
+[00:04:26] avec du cloud code et and friends. Non
+[00:04:28] parce que là aujourd'hui moi je vois
+[00:04:29] beaucoup de startups qui sont en train
+[00:04:31] de dire bah en gros toutes mes données
+[00:04:33] depuis le jour 1 même je sais jour 0
+[00:04:36] d'ailleurs, depuis toutes les données,
+[00:04:37] sont sont dans un rag, on peut
+[00:04:40] un un modèle peut les retrouver avec les
+[00:04:42] bonnes autorisations, les bons niveaux
+[00:04:43] de de rôle. Mais ce que je veux dire, il
+[00:04:45] y a plus de données entre guillemets euh
+[00:04:47] tu sais euh legacy, la donnée qui était
+[00:04:48] pas accessible par un système. Toute la
+[00:04:50] donnée dans toute l'entreprise est est
+[00:04:52] disponible. Donc en gros, le contexte
+[00:04:54] global de l'organisation va toujours
+[00:04:55] être accessible, toujours être indexé,
+[00:04:57] toujours faire partie des métadonnées
+[00:04:59] quoi.
+[00:04:59] chose, c'est pas comment tu buildes ton
+[00:05:01] produit, ni est-ce qu'au runtime tu
+[00:05:03] utilises de l'IA, mais ça ça veut dire
+[00:05:05] toutes les tous les process de la de la
+[00:05:07] société, de la boîte sont en fait dans
+[00:05:09] l'IA quoi.
+[00:05:10] Bah moi c'est ce que je vois, c'est des
+[00:05:11] boîtes qui disent ils appellent ça des
+[00:05:12] fois le de le le cerveau de la société,
+[00:05:14] tu vois, de le le le le le brain, voilà,
+[00:05:16] ils appellent ça le
+[00:05:17] en bon français. Et il y a il y a AI in
+[00:05:19] the brain hein. Mais il y a et et donc
+[00:05:21] !
+[00:05:22] Mais donc mais donc vraiment l'idée
+[00:05:23] c'est de se dire à partir de là
+[00:05:25] Moi j'ai j'ai bien aimé quelqu'un il
+[00:05:26] m'avait dit un grand groupe c'est un
+[00:05:28] contexte tacite, c'est-à-dire que c'est
+[00:05:30] une organisation qui n'a plus de
+[00:05:31] maîtrise totale de toutes ses données,
+[00:05:33] de tout son contexte et le contexte est
+[00:05:35] en différents endroits, il est tacite,
+[00:05:36] il est pas explicite. Euh euh enfin il
+[00:05:39] est même pas implicite, il est même pas
+[00:05:39] explicite, tu vois.
+[00:05:40] comme une code base un peu euh
+[00:05:42] Et son et le rôle d'une organisation, du
+[00:05:44] métier, c'est d'expliciter le contexte
+[00:05:46] de la boîte, de le sortir par des
+[00:05:47] données, par de la documentation, par
+[00:05:50] pour qu'il soit utilisable. Dans une
+[00:05:51] boîte IA native, en fait, tout est déjà
+[00:05:54] retrieval, tu vois, tout est déjà
+[00:05:56] peut être accessible par un modèle. Et
+[00:05:58] là, ensuite, tu fais tourner des agents
+[00:05:59] au-dessus. Voilà. Ça, c'est vraiment
+[00:06:00] pour le cœur de de l'intelligence
+[00:06:02] Après, après, il y a c'est chaud en
+[00:06:03] fait, moi je suis très chaud là-dessus
+[00:06:04] parce que
+[00:06:05] autant euh ça marche bien au zéro to
+[00:06:07] one, c'est-à-dire zéro gars à 10-12, en
+[00:06:10] fait, tu as quand même tu as quand même
+[00:06:11] un gap qui arrive quand tu je vais dire
+[00:06:13] 20 personnes, mais tu vois, c'est entre
+[00:06:15] ça peut être 15, ça peut être 30, quoi.
+[00:06:16] Tu as un premier gap, en fait, de de
+[00:06:18] taille d'entreprise où déjà tu vas avoir
+[00:06:20] tu vas commencer à avoir si tu as des
+[00:06:21] clients, tu vas avoir des peut-être des
+[00:06:22] informations qui sont relativement
+[00:06:24] confidentielles, ça arrive tout de suite
+[00:06:25] très très vite. Et là, mais en fait,
+[00:06:27] malgré tout, tu as quand même du
+[00:06:28] turnover et cetera, c'est
+[00:06:29] après, ça ça tu peux euh comment
+[00:06:32] dirais-je, outiller le truc.
+[00:06:34] Ouais, mais
+[00:06:34] Enfin, il y a des il y a des gens qui
+[00:06:35] fournissent jamais
+[00:06:37] toutes tes données marketing, toutes tes
+[00:06:38] données sales, toutes tes données
+[00:06:39] techniques au même endroit, c'est un peu
+[00:06:40] chaud.
+[00:06:41] Mais là mais là mais là, il y a une
+[00:06:42] difficulté puis moi qui est un peu plus
+[00:06:43] euh même quasi Je dirais avec
+[00:06:45] grave, [raclement de gorge] c'est que
+[00:06:47] l'IA elle te permet d'aller vite,
+[00:06:49] mais malheureusement, elle t'isole.
+[00:06:51] Tu vois, ce qui avant aurait réclamé une
+[00:06:53] interaction humaine
+[00:06:54] et donc la possibilité de créer euh à
+[00:06:57] minima
+[00:06:58] du lien.
+[00:06:58] Tu vois, du lien, exactement. Alors, de
+[00:06:59] l'interruption. Exactement.
+[00:07:01] Mais aussi du lien, aujourd'hui, est
+[00:07:03] remplacée, en fait, par euh ben en fait,
+[00:07:05] un tunnel. Et euh c'est celui-ci, c'est
+[00:07:06] ce qu'ils appellent en ce moment la la
+[00:07:07] psychose de l'IA, quoi, c'est que tu tu
+[00:07:09] t'enfermes dans le truc et on te
+[00:07:11] retrouve en slip euh tu vois au milieu
+[00:07:13] du champ, quoi. Mais c'est ça qui se
+[00:07:15] passe. Euh c'était un peu parce que je
+[00:07:17] disais, c'était un peu le
+[00:07:19] le comment le la malédiction euh tu
+[00:07:21] sais, des des jeunes professionnels qui
+[00:07:23] sont très très bons, c'est que comme ils
+[00:07:25] peuvent se démerder, ils peuvent ils
+[00:07:26] peuvent rester longtemps, si tu veux, en
+[00:07:28] en en apnée, quoi. Et quand ils lèvent
+[00:07:31] la tête, ils sont pas du tout où ils
+[00:07:32] devraient être parce qu'ils ont manqué,
+[00:07:34] si tu veux, de de de de feedback. Et
+[00:07:36] donc, l'IA maintenant, c'est pour tout
+[00:07:37] le monde. Et donc, évidemment, juste par
+[00:07:39] juste sur ce sujet-là,
+[00:07:41] euh en effet, ça va tu peux aller plus
+[00:07:43] vite, mais par contre, ça crée des
+[00:07:45] silos. Et qui en fait peuvent précipiter
+[00:07:47] des des situations.
+[00:07:48] C'est un prophète c'est un proverbe
+[00:07:49] berbère ou je sais pas quoi ou italien,
+[00:07:52] tu sais c'est le proverbe que tout le
+[00:07:52] monde dit que c'est à lui, c'est euh
+[00:07:54] si tu veux aller euh vite pars tout
+[00:07:56] seul, si tu veux aller loin euh par un
+[00:07:58] groupe quoi. Et en fait, il y a il y a
+[00:08:00] justement ce que tu dis, parce que en
+[00:08:01] fait
+[00:08:01] Tout seul, on va plus vite, ensemble, on
+[00:08:02] va plus loin. C'est le
+[00:08:03] Ah !
+[00:08:05] Médi médi oui. Mettre mettre citation
+[00:08:08] euh de à la French. Euh, mais en vrai,
+[00:08:10] c'est c'est quand même c'est que
+[00:08:13] le souci, c'est que quand tu fais une
+[00:08:14] start-up, ton but c'est pas juste le
+[00:08:15] zéro à tout un, c'est c'est le un tout
+[00:08:17] mille derrière. Et donc, je vois très
+[00:08:19] bien comment ça peut marcher pour le
+[00:08:20] démarrage et c'est sûr que ça te permet
+[00:08:22] d'arriver à une traction, mais ça veut
+[00:08:23] dire qu'à un moment, il y a quand même
+[00:08:24] il va falloir switcher à un mode un peu
+[00:08:26] plus opérationnel et repeatable et ça
+[00:08:29] peut être ça peut être difficile quoi.
+[00:08:30] Parce que dans une start-up, au début,
+[00:08:31] quand vous êtes les deux, trois
+[00:08:32] associés, bah il y a le contexte il est
+[00:08:34] c'est fantastique et le contexte en fait
+[00:08:36] est partagé entre tout le monde. Tu
+[00:08:37] sais, c'est un peu le le le le euh
+[00:08:39] répliqué.
+[00:08:40] Il est il est répliqué, tout le monde a
+[00:08:41] une connaissance complète du contexte,
+[00:08:43] tu ?
+[00:08:43] tout tout est dans l'air tout le temps.
+[00:08:44] Tout est dans l'air tout le temps. Donc,
+[00:08:45] si tu veux, on retrouve un peu ça, mais
+[00:08:47] sauf que là, tu l'idée des start-ups IA
+[00:08:48] natives, elle dit je vais je vais le
+[00:08:50] garder en historique, en trace. Tu vois,
+[00:08:52] déjà dès le début, parce que je veux que
+[00:08:54] mon modèle et que mes agents puissent
+[00:08:56] être capables de le d'évoluer avec.
+[00:08:57] Moi, ce que je vois, c'est que euh alors
+[00:08:59] à trois peut-être.
+[00:09:01] Mais euh en fait, ce côté tout est dans
+[00:09:03] l'air tout le temps, il faut bien
+[00:09:04] imaginer que c'est une contrainte
+[00:09:06] euh qui tient tant qu'elle tient, hein.
+[00:09:09] Mais c'est une contrainte que lorsque tu
+[00:09:11] fais justement euh en tout cas, mon
+[00:09:13] interrogation et ma réflexion, c'est que
+[00:09:14] lorsque tu fais finalement ce saut en
+[00:09:16] disant je vais tout mettre, si tu veux
+[00:09:18] euh dans l'IA et en fait, mon seul point
+[00:09:21] d'interaction, ça va être l'IA, ça n'est
+[00:09:23] plus dans l'air.
+[00:09:24] Par définition, tu te mets
+[00:09:25] artificiellement
+[00:09:27] à séparer ton savoir qui avant était
+[00:09:29] dans l'air tout le temps. Il était dans
+[00:09:30] l'air parce que comment qu'est-ce qui le
+[00:09:31] rendait euh vivant, euh chaud dans la
+[00:09:35] tête de tout le monde euh
+[00:09:36] C'est les discussions à la machine à
+[00:09:37] café,
+[00:09:39] C'est les c'est les discussions
+[00:09:42] Donc là, tu es dans une mécanique où en
+[00:09:43] effet, par contre, le savoir, un savoir
+[00:09:45] qui était déjà, euh, chardé, eh ben, du
+[00:09:47] coup, est plus facilement accessible,
+[00:09:48] donc ça c'est génial. L'accès est euh
+[00:09:50] est commodifié. Là, ce qui avant
+[00:09:51] réclamait une interruption, une euh une
+[00:09:54] une conversation, bah, finalement, peut
+[00:09:56] être fait euh euh peut peut être fait
+[00:09:58] euh sans.
+[00:09:59] Mais de l'autre côté, avant, il y avait
+[00:10:00] pas besoin euh le le savoir n'était pas
+[00:10:02] chardé et maintenant, on le on le charde
+[00:10:04] artificiellement.
+[00:10:05] perdais au fur et à mesure du temps. Tu
+[00:10:05] sais, des fois, après 5 6 8, au-dessus
+[00:10:07] de 7 là, tu sais, tu sais, de bar
+[00:10:09] number, au-dessus de 7 8 9 10 là, tu
+[00:10:11] commences à avoir des équipes qui sont
+[00:10:12] où plus tout le monde n'a plus la
+[00:10:14] totalité du contexte sur quoi qu'il
+[00:10:15] travaille. Et donc là, c'est c'est un
+[00:10:17] petit mais juste avant, donc là, c'était
+[00:10:18] un peu le le vraiment le démarrage quoi
+[00:10:20] de la l'aspect base de connaissance,
+[00:10:22] couche d'intelligence de l'entreprise.
+[00:10:24] Mais moi, j'ai une question sur le
+[00:10:24] besoin.
+[00:10:26] Sur le besoin, parce qu'en fait,
+[00:10:27] aujourd'hui, tout le monde est plus ou
+[00:10:28] moins capable de faire une feature.
+[00:10:31] Tu vois, aujourd'hui, avec un agent.
+[00:10:33] Qu'est-ce qui change fondamentalement
+[00:10:34] dans le dans l'opportunité à créer une
+[00:10:36] nouvelle boîte pour résoudre un problème
+[00:10:38] à à des à des futurs clients, ?
+[00:10:40] Bah, le coût, en fait. C'est-à-dire
+[00:10:42] qu'en fait, euh, bah, aujourd'hui, tu
+[00:10:43] lances une une boîte que qui que il y a
+[00:10:46] 10 ans tu aurais ou 15 ans tu aurais
+[00:10:47] appelé un SAS pour
+[00:10:49] je sais pas, faire le Uber de la farine
+[00:10:51] pour pour les boulangers, bah, en fait,
+[00:10:53] tu montais une équipe, tu avais un CTO,
+[00:10:54] tu avais un sales person et là, bah, tu
+[00:10:56] es à deux. Et donc en fait, ça change
+[00:10:58] beaucoup en fait, parce que
+[00:10:59] ton coût
+[00:11:01] de boîte pour arriver à un produit, à un
+[00:11:03] MVP, il est quasiment un ordre de
+[00:11:05] grandeur plus faible. Mais donc, mais ça
+[00:11:07] veut dire aussi que comme c'est un ordre
+[00:11:09] de grandeur plus faible,
+[00:11:11] bah, ta concurrence, elle est encore
+[00:11:12] plus importante.
+[00:11:13] Mettons, un futur client peut aussi le
+[00:11:14] faire. Moi, moi, la question, c'est
+[00:11:16] comment tu qualifies le besoin à partir
+[00:11:19] quand à partir du moment où le client,
+[00:11:20] si tu veux, lui aussi, il dit "Bah,
+[00:11:21] écoute, moi aussi, quelque part, je peux
+[00:11:23] le faire d'une manière ou d'une autre,
+[00:11:24] quoi." C'est quoi le ? C'est quoi le la
+[00:11:26] barrière, ?
+[00:11:26] Il y a plusieurs choses. Il y a quand
+[00:11:27] même un un truc qui est hyper euh
+[00:11:31] qui est hyper puissant, c'est que le
+[00:11:32] coût euh bon déjà euh tout court, mais
+[00:11:34] euh le coût en temps,
+[00:11:36] qui est déjà encore une composante,
+[00:11:38] parce qu'il te faut plus 6 mois, il te
+[00:11:39] faut euh quelques jours, mais peut-être
+[00:11:41] pour moi le plus puissant euh c'est le
+[00:11:43] coût en confiance.
+[00:11:45] C'est-à-dire ce qu'avant en fait, tu
+[00:11:47] aurais il t'aurait parce que c'était euh
+[00:11:49] peut-être euh 6 mois à faire,
+[00:11:51] tu ne l'aurais pas démarré ou tu
+[00:11:52] l'aurais démarré dans 6 mois quand
+[00:11:54] peut-être les conditions sont réunies
+[00:11:56] pour qu'enfin tu puisses dire "Allez, je
+[00:11:57] vais essayer." Là, tu peux l'essayer
+[00:11:59] très vite et itérer très très vite.
+[00:12:02] Et la limite, c'est plutôt une bonne
+[00:12:03] chose. Ce qui est encore plus puissant,
+[00:12:04] c'est que tu te c'est que ça te donne la
+[00:12:06] confiance que tu peux itérer vite et
+[00:12:07] donc tu le fais. Et donc ça, c'est quand
+[00:12:09] même pour moi le de loin le truc le plus
+[00:12:11] important. Par contre, par contre,
+[00:12:13] vis-à-vis du client, bah lui aussi se
+[00:12:15] dit ça.
+[00:12:16] À une différence près, à une différence
+[00:12:18] près, c'est que c'est très bien, on peut
+[00:12:20] pronter des IA,
+[00:12:21] mais il y a quand même une personne qui
+[00:12:23] doit pronter l'IA, qui doit follow-up,
+[00:12:25] qui doit machin. Qu'est-ce qui se passe
+[00:12:26] quand on a euh un ?
+[00:12:29] Et à un moment donné, ce que tu Pour
+[00:12:30] moi, c'est que ce qui compte, c'est le
+[00:12:32] résultat un peu. Ce qui compte, c'est
+[00:12:34] les modalités d'arriver à ce résultat
+[00:12:35] bien plus.
+[00:12:37] Et donc les modalités font tout.
+[00:12:39] Parce que si tu veux, il y a un mantra
+[00:12:40] qui est connu euh qu'on euh quand tu
+[00:12:42] fais Y Combinator, les accélérateurs, en
+[00:12:44] anglais c'est "Make what people want",
+[00:12:45] tu vois, fais des choses que les gens
+[00:12:47] veulent. Parce que très souvent, il y a
+[00:12:49] beaucoup de gens qui font des produits
+[00:12:50] qu'ils pensent que les gens veulent et
+[00:12:52] souvent on se trompe parce qu'en fait,
+[00:12:53] c'est pas ce que les gens voulaient
+[00:12:54] réellement, quoi. Donc fais fais des
+[00:12:56] produits que les gens veulent vraiment.
+[00:12:57] Et donc c'est vraiment cette idée de que
+[00:12:59] que que ce Steve Blank Steve Blank, un
+[00:13:00] autre
+[00:13:01] grand penseur de l'esprit startup,
+[00:13:03] appelait la la découverte du client, la
+[00:13:04] customer discovery, tu vois, sors du
+[00:13:06] bâtiment, sors de ton bureau, va parler
+[00:13:08] aux gens, tu vois, pour vraiment
+[00:13:09] connaître leurs besoins. Le truc, moi
+[00:13:11] j'ai moi j'ai une petite thèse
+[00:13:11] là-dessus, le "Make what people want"
+[00:13:13] devient "Make what people want to
+[00:13:16] delegate".
+[00:13:17] Exactement. Tu vois, c'était exactement
+[00:13:19] le point où j'allais arriver et c'est
+[00:13:20] j'adore ce que tu disais.
+[00:13:21] Attends, j'ai mis 3 jours à penser cette
+[00:13:22] théorie, en fait il l'a pensée en 10
+[00:13:23] secondes. C'est que
+[00:13:25] tu ne peux plus faire des boîtes qui
+[00:13:26] sont le corps business.
+[00:13:28] Puisqu'en fait
+[00:13:29] les boîtes en fait elles vont pas faire
+[00:13:31] du SAS pour leur corps business parce
+[00:13:32] que c'est vraiment le truc qui qui est
+[00:13:34] clé. Mais donc par exemple euh
+[00:13:37] ta paye
+[00:13:38] sauf si tu es un cabinet comptable,
+[00:13:39] c'est jamais ton corps business. Donc ça
+[00:13:40] tu vois ça c'est ça c'est carrément
+[00:13:42] faisable.
+[00:13:43] Et donc c'est effectivement toi ce que
+[00:13:44] tu Ah tu peux l'appeler fonction support
+[00:13:47] euh les trucs que tu peux déléguer. Mais
+[00:13:48] c'est assez important parce que ça veut
+[00:13:50] dire que tu peux pas
+[00:13:52] tu peux pas aller trop trop proche du
+[00:13:54] corps du corps de de euh de ces sociétés
+[00:13:56] parce que sinon elles vont Et donc ce
+[00:13:59] que ça veut dire aussi c'est qu'il y a
+[00:14:00] un certain nombre de start-up qui ont
+[00:14:02] été financées sur les 15 dernières
+[00:14:03] années, aujourd'hui elles ne seraient
+[00:14:04] pas financées parce que euh tu peux pas
+[00:14:07] dire juste je vais prendre le vertical
+[00:14:08] et je vais faire le le le soft corps de
+[00:14:10] la verticale sauf à l'exception de s'il
+[00:14:12] y a une standardisation et une une
+[00:14:15] certification genre un core banking
+[00:14:16] quoi.
+[00:14:16] Mais moi moi je dis ça parce qu'en fait
+[00:14:17] si tu veux aujourd'hui avant le SAS il
+[00:14:19] c'était des features que t'avais pas le
+[00:14:21] temps de développer toi-même parce que
+[00:14:22] ça ça coûtait de l'argent et du temps et
+[00:14:24] de l'énergie.
+[00:14:24] c'est gratuit à développer.
+[00:14:25] Donc là si tu veux on perd ce
+[00:14:27] gratuit enfin gratuit voilà c'est 50
+[00:14:29] dollars le million de tokens
+[00:14:31] gratuit hein.
+[00:14:32] Comparé à avant en tout cas. Mais ça
+[00:14:33] c'est juste que tu es pauvre mais
+[00:14:35] [rires]
+[00:14:36] Non mais comparé à avant le nom le
+[00:14:37] nombre de développeurs qu'il fallait, le
+[00:14:38] nombre de sprints [raclement de gorge]
+[00:14:39] qu'il fallait. Donc si tu veux il y a un
+[00:14:40] ordre de grandeur.
+[00:14:41] Cela dit euh enfin
+[00:14:42] Mais on est passé à l'impression quoi.
+[00:14:44] On est passé de l'écrit du livre à
+[00:14:45] l'écrit à la main.
+[00:14:46] Pour être un peu taquin
+[00:14:47] pour être un peu taquin quand même la
+[00:14:48] question du coup euh elle se pose euh
+[00:14:51] structurellement. Il y a des il y a des
+[00:14:53] Alors pas du temps. Et et le temps est
+[00:14:56] est un coût hein. Mais la question du
+[00:14:57] coût dans certains dans certains cas
+[00:14:58] elle se pose que c'est moins cher de le
+[00:14:59] faire par un être humain que de faire
+[00:15:01] par une IA.
+[00:15:01] C'est ouais on est entièrement d'accord
+[00:15:03] mais rappelle-toi avant il fallait des
+[00:15:04] semaines des sprints 15 sprints pour
+[00:15:06] faire un truc. Tu vois les méthodes un
+[00:15:08] peu MVP aujourd'hui le MVP il existe
+[00:15:10] plus quoi. Mais on en revient on en
+[00:15:11] revient au truc qu'on disait tout à
+[00:15:12] l'heure.
+[00:15:13] Quel ?
+[00:15:14] C'est la c'est c'est pas le fait que ça
+[00:15:15] évite ça c'est chouette. Ce qui est
+[00:15:17] encore plus puissant c'est le fait que
+[00:15:19] tu saches que ça va aller est
+[00:15:21] Tu vois. Et c'est ça le truc. C'est ce
+[00:15:22] qui fait que tu prends les opportunités
+[00:15:24] qu'avant tu ne prenais pas.
+[00:15:25] Que tu testes les choses qu'avant tu ne
+[00:15:27] testais pas.
+[00:15:27] Ouais, les 40 trucs dans le backlog, tu
+[00:15:29] dis "On le fera peut-être plus tard."
+[00:15:30] La dette que tu ne voulais pas effacer
+[00:15:32] parce qu'il y avait ce truc-là que tu
+[00:15:33] n'avais pas de contrôle dessus, euh
+[00:15:35] cette lib à la con, machin que [ __ ] si
+[00:15:37] elle était patchée, mais on ouais mais
+[00:15:39] on sait pas donc on va faire tout
+[00:15:40] autour. Et c'est et c'est un peu le
+[00:15:41] caillou dans la chaussure, tu vois. Mais
+[00:15:42] les choses-là maintenant elles sont
+[00:15:43] prototypables. Elles sont testables. On
+[00:15:45] peut en parler avec un peu plus, si tu
+[00:15:47] veux, de de de de savoir.
+[00:15:49] Mais tu te rappelles le product
+[00:15:50] manager quand il disait au tech lead
+[00:15:51] dans la sprint review là que quand il
+[00:15:53] disait "Écoute." Le tech lead qui disait
+[00:15:55] "Est-ce que ça c'est prioritaire ou
+[00:15:56] est-ce que ça c'est ?" Le product
+[00:15:58] manager, il sait que s'il dit pas oui
+[00:16:00] Tout est P0.
+[00:16:01] C'est mort. Il dit il sait qu'il l'aura
+[00:16:03] pas pendant 4 mois tu vois.
+[00:16:04] ? Tu as des P0.1, 0.2, 0.3.
+[00:16:07] Mais non, alors moi tu sais comment je ?
+[00:16:08] Avant nous on appelait ça des en interne
+[00:16:10] on appelait ça des stories.
+[00:16:12] Parce que tu sais on avait toujours
+[00:16:12] quelqu'un qui arrivait dans l'équipe et
+[00:16:14] puis tu sais il il redécouvrait tout
+[00:16:16] from euh tu vois de en en en premier
+[00:16:18] principe. Et en fait on découvrait
+[00:16:20] On disait "Oui non mais ça on sait que
+[00:16:21] c'est une verrue mais en fait euh
+[00:16:24] c'est beaucoup plus profond, tu vois,
+[00:16:25] sinon ça aurait été réglé."
+[00:16:27] Et donc la story c'est en fait euh
+[00:16:28] machin et là ah ouais. Alors des fois on
+[00:16:30] avait de la chance.
+[00:16:31] Euh on arrivait à avoir, tu vois, un peu
+[00:16:33] de bande passante pour aller enfin
+[00:16:34] effacer un peu les problèmes.
+[00:16:36] Aujourd'hui, euh parce qu'il y avait la
+[00:16:38] question aussi de dire "Normalement si
+[00:16:39] on fait ça et ça, ça devrait marcher
+[00:16:41] quoi."
+[00:16:42] Mais et soudainement maintenant le faire
+[00:16:44] nous on appelait ça maintenant au boulot
+[00:16:45] on appelait ça le faire flanquer.
+[00:16:47] Tu vois, euh le faire flanquer la nuit
+[00:16:49] et le lendemain tu reviens tu as le
+[00:16:50] résultat c'est zob, c'est dégueulasse.
+[00:16:53] Mais
+[00:16:54] mais
+[00:16:55] tu l'as vu marcher une fois.
+[00:16:57] Moi ce que ça ce que ça me fait ça me
+[00:16:59] fait penser à tout ça c'est qu'en fait
+[00:17:00] j'ai l'impression qu'on va avoir de plus
+[00:17:01] en plus de boîtes plus petites et qui
+[00:17:03] vont lever moins parce que et tu vois un
+[00:17:06] modèle à à la à la Kima quasiment hein
+[00:17:08] va cartonner parce qu'en fait Kima
+[00:17:10] Ventures, le fond d'investissement qui
+[00:17:12] investit des petits tickets d'argent,
+[00:17:13] ils investissent sur tout le monde à à
+[00:17:15] près pas très cher. Alors pas tout le
+[00:17:16] monde tout le monde mais quand même
+[00:17:17] c'est eux qui investissent le plus, mais
+[00:17:19] des tickets qui sont modestes par
+[00:17:20] rapport
+[00:17:21] 150000 euros, 150000 euros jusqu'à
+[00:17:23] jusqu'à 500000 entre guillemets.
+[00:17:24] Entre 100 100 et 300000, je crois que
+[00:17:26] c'est c'est c'est c'est leur moyenne.
+[00:17:27] Mais mais
+[00:17:29] et c'est c'est un vrai sujet parce que
+[00:17:31] là, tu vas prototyper plein de trucs, tu
+[00:17:32] as deux gars, ils vont arriver, ils vont
+[00:17:34] faire un un truc. Avant, tu aurais eu
+[00:17:35] besoin de de 2 millions, tu vois, pour
+[00:17:37] arriver à peu près au même résultat. Le
+[00:17:39] et le l'autre problème, c'est qu'en fait
+[00:17:41] tu as une concurrence qui va être
+[00:17:42] vachement plus forte. C'est parce qu'en
+[00:17:43] fait finalement euh toi demain, tu peux
+[00:17:46] lancer un logiciel de RH et puis bah moi
+[00:17:47] aussi et puis Steve aussi. Et en fait,
+[00:17:49] alors que on
+[00:17:49] Non mais attends parce qu'il y a le
+[00:17:50] problème aussi, c'est que il y a aussi
+[00:17:52] un cas où le client auquel tu allais
+[00:17:53] vendre
+[00:17:54] Bah il a déjà son propre logiciel de RH
+[00:17:56] aussi en interne, tu vois.
+[00:17:57] Ouais, rigole pas mais là sur sur
+[00:17:59] Kayber, moi je suis en train de faire un
+[00:18:00] un un un mini euh Stripe, non, un mini
+[00:18:03] ERP euh pour gérer en fait tous les
+[00:18:06] aspects de la boîte, quoi.
+[00:18:06] parce que avant, pour ce client-là,
+[00:18:09] ce qu'il réclamait, une interaction et
+[00:18:11] donc une synchronisation et on se fait
+[00:18:13] un point et machin et l'ordre du jour et
+[00:18:16] tout ça tout ça et ça c'est du temps,
+[00:18:17] en fait, est réglé directement en boucle
+[00:18:20] extrêmement bas niveau de dire "Attends,
+[00:18:22] on va changer ça comme ça, on va faire
+[00:18:23] ça comme ça, on va faire ça comme si."
+[00:18:24] Mais justement, moi si tu veux là, dans
+[00:18:26] dans la théorie que je continue, il va
+[00:18:27] encore me dire "Bah je c'est exactement
+[00:18:28] ça, je l'ai je l'ai pensé à 5 minutes."
+[00:18:30] Mais
+[00:18:30] [rires]
+[00:18:31] non, c'est qu'en fait
+[00:18:32] tu vends le logiciel, vends le logiciel
+[00:18:34] que tu peux qui va pouvoir être délégué
+[00:18:37] parce qu'en fait le Avant, un SAS,
+[00:18:39] c'était ? Un SAS, c'était des features
+[00:18:41] du logiciel plus de la confiance, le
+[00:18:43] fait que le truc il allait tenir et ça
+[00:18:44] allait ça allait être géré, ça allait
+[00:18:46] être délégué. Aujourd'hui, il reste plus
+[00:18:47] que la délégation.
+[00:18:48] Il reste plus que la délégation, la
+[00:18:49] confiance et en fait, ce qui se passe
+[00:18:51] c'est que l'IA c'est quand même très
+[00:18:51] fort.
+[00:18:52] Ouais.
+[00:18:52] Ce qui est quand même très fort, mais en
+[00:18:53] fait, vu que l'IA elle est plutôt non
+[00:18:55] déterministe,
+[00:18:56] Ouais.
+[00:18:56] en fait, ce qui va se passer, c'est qui
+[00:18:58] va mieux gouverner, gérer l'IA pour ton
+[00:19:00] process que toi-même. Et au fond, c'est
+[00:19:02] plus que de la confiance. Et donc, ce
+[00:19:04] qui va se passer, on va Moi, je prends
+[00:19:06] mon exemple, mais je pense que toi aussi
+[00:19:07] tu vois
+[00:19:08] C'est plus de la confiance. En gros, moi
+[00:19:09] aussi je peux faire des agents, moi
+[00:19:10] aussi je peux faire des logiciels, mais
+[00:19:11] moi il peut halluciner, il peut faire
+[00:19:12] des conneries et en fait si tu me
+[00:19:14] montres que je vais te laisser avec un
+[00:19:16] email, tu vas me renvoyer un email
+[00:19:17] nickel, je vais te laisser avec une
+[00:19:18] adresse email entière, ça va marcher
+[00:19:20] pendant plusieurs semaines, je vais te
+[00:19:21] laisser avec toutes les emails d'une
+[00:19:22] équipe, tous les emails de fait c'est en
+[00:19:24] progression, la nouvelle rétention c'est
+[00:19:26] la c'est la le fait que les agents que
+[00:19:29] tu vas fournir tu vas fournir soit et le
+[00:19:31] produit soit plutôt déterministe.
+[00:19:33] C'est un sujet de
+[00:19:34] enfin c'est un sujet
+[00:19:35] C'est la nouvelle rétention pour moi la
+[00:19:36] la déterministe le déterminisme de l'IA.
+[00:19:37] Ouais mais en fait c'est pas le
+[00:19:38] déterminisme en fait c'est la confiance.
+[00:19:40] Et c'est et c'est quasiment et c'est et
+[00:19:42] ça d'ailleurs c'est le c'est le
+[00:19:43] Saint-Graal de
+[00:19:46] du business model de l'IA qui est de
+[00:19:48] dire je vais non pas te vendre euh de la
+[00:19:50] matière première par exemple le token.
+[00:19:53] Je vais te vendre un résultat.
+[00:19:54] Mais c'est alors si c'est
+[00:19:55] Et le résultat il a pas la même valeur
+[00:19:57] que le process qui l'a créé.
+[00:19:59] Et justement moi ce que j'aime bien
+[00:20:00] c'est
+[00:20:01] c'est qu'en fait on passe de la fin du
+[00:20:03] business model souvent dans le SAS du
+[00:20:05] siège un siège deux sièges cinq sièges
+[00:20:07] de la licence
+[00:20:08] à la production.
+[00:20:09] à la production à le
+[00:20:11] résultat quoi.
+[00:20:12] Oui alors sauf que les IA n'étant pas
+[00:20:14] déterministes
+[00:20:15] la seule chose que tu peux vendre si tu
+[00:20:18] vends ce que tu peux pas vendre un
+[00:20:19] résultat.
+[00:20:20] Si pour l'instant enfin
+[00:20:21] d'un point de vue de de celui qui fait
+[00:20:23] de l'IA. Ce que tu peux vendre par
+[00:20:24] contre c'est la probabilité de chance
+[00:20:27] que
+[00:20:28] Exactement et donc c'est un donc c'est
+[00:20:29] un sujet de marque.
+[00:20:30] Et c'est et de qualité c'est-à-dire que
+[00:20:31] à la fin
+[00:20:33] parce que n'importe qui peut produire
+[00:20:34] n'importe quoi
+[00:20:35] la question c'est
+[00:20:37] c'est quoi ton process métier qualité
+[00:20:38] qui fait que ton client il va te faire
+[00:20:40] confiance en disant bah non en fait
+[00:20:41] c'est c'est bien.
+[00:20:42] On sait que ça marche on sait que ça
+[00:20:43] marche tu vois. Par exemple
+[00:20:44] faire des fiches de paye c'est pas dur
+[00:20:46] faire des fiches de paye qui marchent
+[00:20:48] dans tous les cas et
+[00:20:50] aucun de tes employés se plaint c'est
+[00:20:52] hyper difficile. Tu vois et et en fait
+[00:20:54] la
+[00:20:55] ça va être ce niveau de qualité et ça va
+[00:20:56] être aussi une question de compliance.
+[00:20:58] Tu vois ta compta bah tu vas la déléguer
+[00:21:00] tes RH ta paye tu vas la déléguer.
+[00:21:03] après tu vois il y a il y a il y a un
+[00:21:04] contre-argument que j'entends
+[00:21:05] Allez vas-y.
+[00:21:06] avec lequel je suis
+[00:21:07] Je suis contre.
+[00:21:08] Mish, c'est le Kem contre Kem.
+[00:21:10] C'est ceux qui disent "Mais en fait, on
+[00:21:13] s'en fout."
+[00:21:14] parce que en fait, tout va être gouverné
+[00:21:16] par les contraintes.
+[00:21:18] Et donc
+[00:21:19] si en fait, ça fait pas ce qu'on veut,
+[00:21:20] s'il y a un machin, on va juste injecter
+[00:21:22] une nouvelle contrainte dans le circuit.
+[00:21:23] Mais c'est ça, mais c'est ça.
+[00:21:24] Et en fait, on va on va faire Non, mais
+[00:21:25] tu sais, c'est le Jean Allez-y, quoi. On
+[00:21:26] va Par Jean Allez-y, mais Tu sais, c'est
+[00:21:28] le En fait, tu sais cette blague
+[00:21:29] personne Je suis pas sûr qu'il y ait
+[00:21:30] grand monde qui l'a connue.
+[00:21:31] Ah ouais, il faut les connaître les
+[00:21:31] Guignols les Guignols de l'info. Alors,
+[00:21:32] pour info, les Guignols de l'info, ils
+[00:21:33] avaient fait un jeu à l'époque, vous
+[00:21:34] vous ?
+[00:21:35] Jean Allez-y, à fond à fond à fond à
+[00:21:36] fond.
+[00:21:36] sur CD-ROM, exactement. où en fait, le
+[00:21:39] Jean Allez-y, il avait il était réputé à
+[00:21:40] l'époque Enfin, les Guignols de l'info
+[00:21:41] l'avaient euh
+[00:21:42] caricaturé
+[00:21:44] comme il allait se mettre toujours dans
+[00:21:44] le terre-plein. Il allait sauter
+[00:21:46] toujours de piste et parce qu'il était
+[00:21:47] là, il était toujours à fond à fond à
+[00:21:48] fond. Alors, il y était à fond à fond à
+[00:21:49] fond.
+[00:21:50] Au premier tour, j'arrive à fond à fond
+[00:21:52] à fond à fond et là, hop, je sors.
+[00:21:54] Ouh !
+[00:21:55] Et ils avaient fait un jeu vidéo Jean
+[00:21:56] Allez-y de Formule 1.
+[00:21:58] en point of view
+[00:21:59] en fait voilà, en point Donc dans le
+[00:22:00] cockpit de la voiture, où tu avais pas
+[00:22:01] la voiture Tu avais tu avais pas la
+[00:22:02] route, tu conduisais à l'oreille.
+[00:22:04] Et tu avais C'est vrai. C'était C'était
+[00:22:05] les premiers trucs, c'était CD-ROM
+[00:22:06] multimédia Guignols de l'info et tu
+[00:22:07] avais et ils te disaient Tu avais bien
+[00:22:09] un test pour vérifier que ton speaker
+[00:22:10] gauche et droit c'était le bon. Et en
+[00:22:12] fait, tu entendais les graviers et donc
+[00:22:14] en fait, tu pilotais au bruit, quoi.
+[00:22:16] Et ben, [rires] c'est exactement ça.
+[00:22:17] C'est exactement ça.
+[00:22:18] Ça l'a fait rigoler Jean Allez-y.
+[00:22:20] Ah ben, j'espère que ben, il est Oui,
+[00:22:21] c'est c'est vrai. Mais mais tu vois, il
+[00:22:23] y a il y a quand même Non, mais il y a
+[00:22:24] quand même un argument qui est étayé,
+[00:22:27] qui est de dire "Ah mais si c'est
+[00:22:29] si ça arrive, c'est que c'est donc pas
+[00:22:31] assez défini, il suffit juste de
+[00:22:32] rajouter euh
+[00:22:33] donc c'est bien ça, c'est que donc ce
+[00:22:34] que tu vas vendre, c'est le fait que tu
+[00:22:35] as bien codé les contraintes, que tu as
+[00:22:37] bien un un output de qualité. C'est que
+[00:22:39] tu as fait un travail
+[00:22:40] de piloter la piste et de piloter à
+[00:22:43] l'oreille, enfin de piloter avec euh en
+[00:22:44] tout comment comment ? En rebondissant
+[00:22:45] sur les contraintes, tu ?
+[00:22:47] tu vois, tu vas choisir un prestataire
+[00:22:48] euh de de de de SAS et IA native, et ben
+[00:22:51] en fait, tu veux que il ait fait
+[00:22:53] justement le travail de qualité et
+[00:22:54] d'avoir mis rajouté toutes les
+[00:22:55] contraintes.
+[00:22:56] Mais mais mais tu vois, mais donc là,
+[00:22:58] sur ce sur ce point-là, OK, mais sur la
+[00:23:00] qualification du besoin, tu sais, on dit
+[00:23:02] souvent quand même euh tu réponds à un
+[00:23:03] besoin d'un client, une une peine, une
+[00:23:05] souffrance d'un client. Enfin lui, il
+[00:23:07] peut il peut quand même
+[00:23:08] s'auto-administrer tu vois avec avec
+[00:23:10] avec ses propres agents. Donc est-ce que
+[00:23:11] ça change dans la qualification du ? Je
+[00:23:13] prends juste un exemple, c'est Paul
+[00:23:14] Graham qui disait que avec l'IA, la
+[00:23:17] qualification, la connaissance du
+[00:23:19] métier, la connaissance du besoin client
+[00:23:21] devient encore plus importante. Elle
+[00:23:22] devient encore plus importante parce que
+[00:23:24] tu es en concurrence avec le client
+[00:23:25] lui-même pour faire sa propre solution.
+[00:23:26] bah oui, bien sûr.
+[00:23:27] Est-ce que vous vous souvenez, il a fait
+[00:23:28] un article qui est monstrueux qu'il faut
+[00:23:30] lire absolument, il y a un gars qui a 15
+[00:23:31] ans qui s'appelle "Do Things That Don't
+[00:23:33] Scale", faites des choses qui ne passent
+[00:23:34] pas à l'échelle. En gros, il disait plus
+[00:23:36] vous allez automatiser, plus il vaut
+[00:23:38] mieux, je vous conseille de le faire à
+[00:23:39] la main au début pour comprendre les
+[00:23:41] incertitudes.
+[00:23:42] Comprendre le contexte. Et et et
+[00:23:43] justement, il disait ne faites pas un
+[00:23:45] agent IA first pour résoudre le
+[00:23:46] problème. Faites-le à la main, faites-le
+[00:23:48] stylo-papier,
+[00:23:49] chaque ingénieur,
+[00:23:51] chacun sait en tant qu'ingénieur que
+[00:23:53] c'est le typique le quand tu abstrais
+[00:23:55] d'abord avant de faire
+[00:23:56] Un problème un problème bien exposé,
+[00:23:58] bien expliqué
+[00:24:00] est à moitié résolu.
+[00:24:00] Mais mais mais ça de toute façon, c'est
+[00:24:01] on en a déjà parlé euh sur ces plateaux
+[00:24:03] euh
+[00:24:04] comme le code
+[00:24:06] devient
+[00:24:07] un ordre de grandeur plus rapide, voire
+[00:24:08] deux ordres de
+[00:24:09] deux ordres de grandeur plus rapide, ce
+[00:24:11] qui est important, c'est le avant le
+[00:24:13] code et c'est après le code. Donc c'est
+[00:24:14] ce que tu viens de dire en disant bah
+[00:24:16] avant le code, c'est la spécification,
+[00:24:17] c'est la compréhension du métier, c'est
+[00:24:19] donc le royaume des PM, euh des gens qui
+[00:24:23] sont du produit, des gens qui ont 20 ans
+[00:24:24] de métier qui s'y mettent.
+[00:24:26] Et ce qui se passe aussi, c'est après le
+[00:24:27] code, c'est ce que tu viens de dire
+[00:24:28] Steve, c'est-à-dire euh la qualité, les
+[00:24:30] contraintes pour vérifier que ce que ça
+[00:24:32] sort est bien et qui va donner de la
+[00:24:34] confiance au client. Et donc ça, c'est
+[00:24:35] vraiment important, ça veut dire que ça
+[00:24:37] sort un peu de la technique et ça te
+[00:24:39] ramène plus au métier aussi bien à
+[00:24:40] l'entrée
+[00:24:42] qu'à la sortie. Et donc bah on va Moi,
+[00:24:44] je pense qu'on va avoir une des
+[00:24:47] des nouvelles générations
+[00:24:48] d'entrepreneurs euh qui seront
+[00:24:52] même pas CTO euh tech à la base, mais
+[00:24:54] qui sont juste
+[00:24:56] ils viennent du business, ils ont fait
+[00:24:57] 15 ans d'assurance, ils ont fait 20 ans
+[00:24:58] de de boulangerie et ils vont euh monter
+[00:25:00] les start-up.
+[00:25:01] moi je rajouterai quand même une
+[00:25:02] composante
+[00:25:03] qui euh si vous voulez mon avis dans le
+[00:25:05] monde dans lequel on vit
+[00:25:07] euh quand enfin une composante quand
+[00:25:08] même qui pour moi est importante, c'est
+[00:25:10] la composante j'appelle ça le goût.
+[00:25:12] Euh le la le problème quelque part ou en
+[00:25:16] tout cas euh
+[00:25:18] euh la conséquence que je vois euh sur
+[00:25:20] certains sujets, c'est qu'en fait il y a
+[00:25:21] une perte de goût, on fait tout en fait
+[00:25:22] aux barrières
+[00:25:24] et il y a pas de justesse.
+[00:25:26] Et euh jusqu'à présent je n'ai pas vu
+[00:25:29] d'exemple où en fait euh le goût avait
+[00:25:31] été correctement exécuté quand l'auteur
+[00:25:33] ne l'avait pas.
+[00:25:34] Donc finalement c'est la ju- bah c'est
+[00:25:35] la justesse, c'est-à-dire encore au lieu
+[00:25:37] de piloter la piste
+[00:25:39] vis-à-vis de ses bords, tu pilotes la
+[00:25:40] piste vis-à-vis de sa courbe, tu ?
+[00:25:42] Bah c'est le fameux si tu veux c'est la
+[00:25:43] différence entre le ce qu'on appelle en
+[00:25:45] anglais le guardrail, c'est-à-dire les
+[00:25:48] les barrières de protection de la route
+[00:25:50] ou le lane assist.
+[00:25:51] Le l'auto le la la la bonne direction
+[00:25:53] Simplement entre le pratique et le beau.
+[00:25:55] C'est ça en fait.
+[00:25:56] le ?
+[00:25:57] Ah le beau c'est ce que je fais.
+[00:25:58] Non mais tu sais ?
+[00:25:59] Bah pour ?
+[00:26:00] Le beau c'est ce qui est inutile parce
+[00:26:01] que si c'est utile ça ne peut pas être
+[00:26:02] beau.
+[00:26:03] Ah non non non
+[00:26:04] Non non vous avez pas compris non vous
+[00:26:06] avez pas compris.
+[00:26:06] Le gars si tu cites Cyrano il le cite
+[00:26:08] mal. Non, le beau si tu vois ce que
+[00:26:11] c'est
+[00:26:11] J'ai pas besoin de t'ex-
+[00:26:12] [rires]
+[00:26:13] J'ai pas besoin de t'ex-
+[00:26:14] J'ai pas besoin de t'expliquer, si tu
+[00:26:16] vois pas ce que c'est je peux pas
+[00:26:17] t'expliquer, tu ?
+[00:26:18] alors merci mais je dois quand même
+[00:26:20] corriger la phrase de Cyrano quand même
+[00:26:22] qui est "C'est bien plus beau lorsque
+[00:26:24] c'est
+[00:26:25] Se battre
+[00:26:26] euh pour quoi ? Euh non se battre c'est
+[00:26:28] inutile. [ __ ] j'ai un trou.
+[00:26:30] Bah voilà bah voilà et voilà.
+[00:26:32] C'est inutile, oui, mais qui se bat dans
+[00:26:34] l'espoir du ?
+[00:26:35] merci.
+[00:26:35] Non, c'est bien plus beau lorsque c'est
+[00:26:37] inutile.
+[00:26:38] Bah ouais non mais moi je suis moi je
+[00:26:39] suis un LLM sur les citations de Cyrano.
+[00:26:41] euh Cyrano c'est à peu près une une fois
+[00:26:42] par an qu'il faut le faut le revoir
+[00:26:45] se le re- se le remettre dans le
+[00:26:46] contexte ouais ouais pour
+[00:26:47] Moi c'était pas en référence à Cyrano,
+[00:26:49] c'est bien un truc qui dit que en fait
+[00:26:50] seul quelque chose qui est inutile peut
+[00:26:52] être beau parce que s'il a une utilité à
+[00:26:54] ce moment-là, il a une fonction haute et
+[00:26:56] donc la
+[00:26:57] n'est que quelque chose d'utile.
+[00:26:58] Mais je dirais même pas que c'est
+[00:26:59] inutile, je dis je dirais que la beauté
+[00:27:01] est accessoire.
+[00:27:02] Voilà.
+[00:27:02] Et c'est pour ça qu'elle a de la valeur.
+[00:27:04] Vous êtes sur la French vous êtes sur la
+[00:27:06] French télé sponsorisé par Arte les
+[00:27:08] 22h30.
+[00:27:09] Mais mais mais j'avoue que tu as
+[00:27:10] certaines performances qui sont belles,
+[00:27:11] tu vois. Il y a un mec qui avait fait un
+[00:27:13] Il y a un mec qui avait fait un un CPU
+[00:27:15] dans Minecraft, bah c'est beau, tu vois.
+[00:27:17] Oui.
+[00:27:17] C'est beau, c'est c'est complètement
+[00:27:18] inutile.
+[00:27:19] Non mais c'est le moteur.
+[00:27:20] Pas inutile.
+[00:27:20] C'est [rires] le goût.
+[00:27:21] C'est pas inutile, c'est beau.
+[00:27:23] Sinon on vivrait on vivrait dans des
+[00:27:24] containers hein on vivrait dans des
+[00:27:26] maisons faites en bois pardon.
+[00:27:30] Mais donc justement il y il y a un autre
+[00:27:31] mantra dans les startups souvent c'est
+[00:27:33] euh dans l'air SAS c'est euh 90% du
+[00:27:36] problème peut sûrement être résolu avec
+[00:27:38] 10% du travail.
+[00:27:39] Est-ce qu'aujourd'hui avec l'IA on n'est
+[00:27:41] pas C'est 90% du problème peut être
+[00:27:43] résolu avec
+[00:27:43] 1% du travail maintenant.
+[00:27:44] 1% du travail là on est vraiment
+[00:27:46] Ça veut dire qu'est-ce que ça veut dire
+[00:27:47] résolu, tu vois.
+[00:27:48] Ouais mais ça veut dire que ton client
+[00:27:50] et c'est aussi le problème
+[00:27:51] il va il va il va s'attendre pas que tu
+[00:27:53] règles 90% de ton problème. Maintenant
+[00:27:55] il va te dire "Écoute tu es mignon mais
+[00:27:56] moi je veux que tu règles 99% de mon
+[00:27:58] problème." Donc en fait les exigences en
+[00:28:00] fait
+[00:28:01] elles ont shifté en même temps.
+[00:28:02] Parce que j'ai envie de dire à un moment
+[00:28:03] donné le client il va dire "Mais
+[00:28:04] pourquoi je m'emmerde à te parler à toi
+[00:28:05] en ?"
+[00:28:05] Oui bah mais c'est
+[00:28:07] Copie-colle mon email dans Claude et
+[00:28:09] c'est bon hein. Mais c'est pour ça que
+[00:28:10] Non mais c'est pour ça que l'enjeu ça va
+[00:28:11] être de faire de lui dire "Écoute toi tu
+[00:28:14] vas essayer de faire avec l'IA et ben
+[00:28:15] moi en fait je vais le faire avec l'IA
+[00:28:16] aussi mais je vais le faire avec plus de
+[00:28:18] plus de focus, plus de de
+[00:28:20] Mais mais
+[00:28:20] plus de plus d'anticipation parce qu'en
+[00:28:22] fait ce qui est intéressant et ça ça moi
+[00:28:24] j'ai déjà vu hein sur Kyber euh
+[00:28:27] plusieurs fois c'est ton client tu lui
+[00:28:28] as fait une démo et là il dit "Bon alors
+[00:28:31] euh il vient en en réunion et il te dit
+[00:28:33] euh bon bah ouais d'accord ça c'est
+[00:28:35] super mais je voudrais ça." Et là tu
+[00:28:36] fais "Non mais en fait ça je l'ai déjà."
+[00:28:37] Il me dit "Ah ? Vous avez déjà ?" Ah oui
+[00:28:39] on vous a pas parlé parce que c'est un
+[00:28:40] truc avec c'est avancé mais et après tu
+[00:28:42] fais "Ah oui mais en fait j'aimerais
+[00:28:43] bien avoir ça." Et là tu fais "Non mais
+[00:28:44] ça aussi on on déjà." tu vois. Et là
+[00:28:46] tu sais tu as un grand plan parce qu'ils
+[00:28:47] sont arrivés avec trois ou quatre
+[00:28:48] grandes idées et en fait, toi tu avais
+[00:28:49] déjà anticipé.
+[00:28:50] Et donc, je pense que l'anticipation du
+[00:28:52] besoin client
+[00:28:54] après est vachement forte parce que tu
+[00:28:56] es spécialiste.
+[00:28:57] Il dit "J'aurais J'ai besoin de ça." Tu
+[00:28:58] dis "Attendez."
+[00:28:59] !
+[00:29:00] Attendez, c'est en train de transcrire.
+[00:29:03] C'est bon. Tu vois. Non, mais par contre
+[00:29:04] Non, mais par contre blague à part, il y
+[00:29:06] a quand même un monde où euh pour faire
+[00:29:08] suite à l'épisode qu'on avait fait sur
+[00:29:09] l'open source, les modèles de l'open
+[00:29:10] source, dans l'interaction que tu as
+[00:29:12] avec ton client,
+[00:29:13] sur tu vois ce feature request, euh moi
+[00:29:15] je vois bien un futur où en fait, il moi
+[00:29:17] en tout cas en tant que client, je suis
+[00:29:18] mais pourquoi en fait euh je parle à ?
+[00:29:20] Si tu étais open source, je parlerais
+[00:29:22] directement avec ton repo euh parce que
+[00:29:25] j'aurais mon IA, mon Claude, moi aussi
+[00:29:26] j'ai Claude hein, comme toi, hein, tu
+[00:29:27] vois. Euh et en fait, ce que je je suis
+[00:29:29] en train d'essayer de te communiquer et
+[00:29:31] que toi après tu vas re-communiquer,
+[00:29:32] machin, on va bypasser euh toi,
+[00:29:34] l'humain.
+[00:29:35] Je vais parler directement à ton truc et
+[00:29:36] moi, je vois qu'il y a un modèle euh euh
+[00:29:39] dans un modèle open source, bah ça, ça
+[00:29:41] fonctionne bien, tu vois. Parce que du
+[00:29:42] coup, alors après, il faut le monétiser,
+[00:29:44] donc on envoie un truc, mais tu vois où
+[00:29:46] la feature qui lui manquait, que ils
+[00:29:48] font un kick-off, euh ils font un
+[00:29:49] meeting, il faut des humains dans la
+[00:29:51] boucle, il faut que toi tu la
+[00:29:52] comprennes, que lui il la comprenne
+[00:29:53] parce qu'il en parle comme ça, tu vois,
+[00:29:55] avec les dents de lait.
+[00:29:55] Bah moi, c'était ma ma ma stratégie sur
+[00:29:57] Kyber, hein. C'est qu'en fait euh ce que
+[00:29:59] je Ce à quoi je m'attends, c'est que le
+[00:30:00] fait que l'open source, c'est qu'en
+[00:30:01] fait, les gens ils vont euh ils vont
+[00:30:03] faire du self-serve.
+[00:30:04] C'est-à-dire que quelqu'un dans le labo
+[00:30:05] R&D, il va il va il va commencer, il va
+[00:30:07] check-out le le code, il va tester et
+[00:30:09] une fois que ça va pas,
+[00:30:11] ça va pas.
+[00:30:12] Il va Il va Tu penses vraiment que
+[00:30:13] Claude code est assez avancé pour faire
+[00:30:15] un guide format de patch et un guide
+[00:30:16] send ?
+[00:30:17] Alors, sur Kyber, on n'utilise pas ça,
+[00:30:18] on utilise GitLab directement.
+[00:30:20] Tiens !
+[00:30:22] oui.
+[00:30:22] Ah ! Mais alors, moi je reprends un
+[00:30:24] autre mantra qui se disait à l'époque,
+[00:30:26] c'est que à l'époque donc, un des
+[00:30:27] logiciels qui gouverne le le tacite,
+[00:30:30] l'implicite, l'explicite de dans les
+[00:30:32] boîtes, c'est Excel.
+[00:30:33] Et il y avait souvent il y avait une
+[00:30:34] boîte qui disait, surtout à l'ère du no
+[00:30:35] code quand Airtable est sorti, c'est "Tu
+[00:30:37] peux faire une boîte qui fait trois qui
+[00:30:38] fait 10 millions d'ARR en 3 ans si tu
+[00:30:40] reprends Excel et que tu l'adaptes à une
+[00:30:42] industrie, tu fais un ça à partir d'un
+[00:30:43] process Excel.
+[00:30:44] Moi la question aujourd'hui, vu que les
+[00:30:46] boîtes vont faire leurs propres agents,
+[00:30:48] tu vois, vu que les boîtes vont faire
+[00:30:49] leurs propres agents, au fond, est-ce
+[00:30:50] que le truc c'est pas faire un meilleur
+[00:30:52] agent, c'est c'est pas de faire un
+[00:30:54] meilleur agent que ton client sur son
+[00:30:55] process pour qu'il te le délègue en ?
+[00:30:57] C'est Excel qui va manger encore plus.
+[00:30:59] Bah oui.
+[00:30:59] Parce que avant il avait sa macro et
+[00:31:01] cetera, tu allais vendre ton ça, c'est
+[00:31:02] lui
+[00:31:03] C'est un c'est un c'est un c'est un truc
+[00:31:04] sur stéroïdes.
+[00:31:05] Et en fait, il va dire à son truc "Ah
+[00:31:07] oui, mais là on avait pas on pouvait pas
+[00:31:08] faire ça."
+[00:31:09] "On ne peut pas faire ça, est-ce qu'on
+[00:31:11] peut le faire s'il te ?" Ah bah on l'a
+[00:31:12] fait.
+[00:31:13] Mais mais donc au fond
+[00:31:14] Ça va bricoler hein mais
+[00:31:14] Mais donc on est juste à
+[00:31:16] Ça veut dire quand même qu'il y a un
+[00:31:17] certain nombre de startups
+[00:31:19] Mais tu as un prompt d'avance par
+[00:31:20] rapport à ton client, c'est juste let me
+[00:31:21] let me prompt it for you quoi.
+[00:31:22] Ouais, presque.
+[00:31:23] Ouais. Mais ça veut dire quand même
+[00:31:24] qu'il y a un certain nombre de startups
+[00:31:25] qui ne qui ne sont plus des startups.
+[00:31:27] Il y a un certain nombre de de
+[00:31:29] problématiques.
+[00:31:29] C'est plus des startups, c'est des
+[00:31:30] entreprises quoi.
+[00:31:31] C'est une entreprise qui démarre, tu as
+[00:31:32] besoin de 10000 balles
+[00:31:35] C'est c'est c'est Enfin tu vois. Et
+[00:31:36] c'est ça pour moi qui est changeant,
+[00:31:37] c'est que il y a une typologie de
+[00:31:39] startup qui ne peut plus exister en tant
+[00:31:40] que startup. C'est deux gars
+[00:31:43] Startup ça veut dire ici un truc hein.
+[00:31:45] C'est-à-dire qu'il est C'est-à-dire que
+[00:31:46] grosso modo, tu as ce qu'on appelait
+[00:31:47] avant le friends and family et sauf que
+[00:31:49] tu n'auras que un friends and family,
+[00:31:51] c'est-à-dire que tu toi tu récupères
+[00:31:52] 4-5000 euros et puis peut-être 10, 20,
+[00:31:54] 30000 euros autour de toi et ça suffit
+[00:31:56] pour démarrer ton business.
+[00:31:57] Ouais mais attends parce que startup, la
+[00:31:58] définition moi que je garde qui pour moi
+[00:32:00] est la c'est une organisation sociale en
+[00:32:03] recherche de business model scalable,
+[00:32:05] répétable et profitable. Mais c'est pas
+[00:32:06] ça c'est les deux.
+[00:32:08] Mais oui, ça fait un couple, c'est pas
+[00:32:09] une organisation sociale à deux.
+[00:32:10] Mais non mais tu peux être une startup à
+[00:32:11] deux, à trois, à quatre mais c'est c'est
+[00:32:13] différent.
+[00:32:13] Bah non, deux et trois et quatre c'est
+[00:32:14] pas pareil hein.
+[00:32:15] Non mais tu peux Non mais ce que je veux
+[00:32:16] dire, une startup c'est un c'est un
+[00:32:17] modèle. C'est un modèle tant que tu
+[00:32:19] Enfin tu vois, tant que tu as pas un
+[00:32:20] business model scalable, répétable,
+[00:32:21] profitable, tu es dans la philosophie
+[00:32:23] startup.
+[00:32:23] Sauf qu'en fait En fait, tu peux le
+[00:32:24] faire le soir et tu vas tester en fait
+[00:32:27] 20 hypothèses et tu vas demander à
+[00:32:28] l'agent pour pour trouver jusqu'où on
+[00:32:30] peut aller financièrement quoi.
+[00:32:31] Faut
+[00:32:32] faut faut faut payer les tokens. Mais le
+[00:32:33] besoin de financement est quand même
+[00:32:34] moins
+[00:32:35] Attention, je dis pas qu'il y a Moi pour
+[00:32:37] moi startup c'est un modèle. Après tu as
+[00:32:39] startup bac par les Vici bac par
+[00:32:41] l'argent du capital risque qui est un
+[00:32:42] autre modèle et qui en fait d'ailleurs
+[00:32:44] un produit financier hein parce que
+[00:32:45] c'est juste un produit financier pour
+[00:32:47] être plus rentable que les autres
+[00:32:48] placements des retraités américains. Tu
+[00:32:49] vois c'est au fond c'est ça. Mais non
+[00:32:51] moi moi je trouvais que si tu veux le au
+[00:32:53] contraire, je trouve ça démocratisé à 3
+[00:32:56] avec à 3 avec 100000 euros de
+[00:32:58] d'argent de de de quelques de business
+[00:33:00] angel autour de toi, tu vas pouvoir
+[00:33:02] déclencher quelque chose pour ensuite
+[00:33:03] aller à
+[00:33:05] Ça change bien la typologie en fait. Tu
+[00:33:07] vois tu as plein de trucs c'est un
+[00:33:09] changement de typologie. Non mais moi
+[00:33:10] j'ai une question pour toi Mehdi.
+[00:33:12] Dans le monde du SAS on disait tout
+[00:33:13] était API
+[00:33:14] et tout devait être API et toi qui est
+[00:33:15] spécialisé API, est-ce que maintenant
+[00:33:16] tout est ?
+[00:33:17] Alors tout est MCP pas
+[00:33:19] alors il y a deux sujets.
+[00:33:21] questions et questions subsidiaires
+[00:33:22] parce que je suis un peu relou. Est-ce
+[00:33:23] que un MCP c'est une ?
+[00:33:26] Alors deux sujets.
+[00:33:27] Oh il est taquin.
+[00:33:28] Le premier sujet, je reprends quelqu'un
+[00:33:30] qui m'a cité qui s'appelle Sam Altman
+[00:33:32] [rires]
+[00:33:34] qui dit qui dit
+[00:33:35] Sam Altman et moi sommes d'accord.
+[00:33:36] qui disait ce que je disais en 2012 qui
+[00:33:38] est toute société est une société API.
+[00:33:41] C'est-à-dire every company is an API
+[00:33:43] company.
+[00:33:46] Tu vois donc c'est ce que Sam Altman a
+[00:33:47] dit quand il a dit en gros qui gagnerait
+[00:33:49] plus d'argent sur l'exposition des
+[00:33:51] modèles que le le le le chat et que chat
+[00:33:53] GPT.
+[00:34:03] Donc si tu veux ça ne change pas. Ça ne
+[00:34:04] change pas le fait d'être consommable
+[00:34:06] par d'autres. MCP donc c'est modèle
+[00:34:08] contexte protocole, c'est une sorte de
+[00:34:09] wrapper, c'est une abstraction au-dessus
+[00:34:11] de ton API pour être découvrable par les
+[00:34:13] agents. Et pour moi c'est un des points
+[00:34:15] essentiels des startups AI natives,
+[00:34:16] c'est qu'une startup AI native
+[00:34:17] aujourd'hui, elle elle va adresser des
+[00:34:19] humains clients mais surtout surtout
+[00:34:21] surtout elle est elle s'apprête déjà à
+[00:34:23] être découvrable par d'autres agents,
+[00:34:25] par d'autres softwares. Aujourd'hui on
+[00:34:26] va vendre il y a un super livre
+[00:34:28] d'ailleurs qui il y a un super livre qui
+[00:34:29] s'appelle
+[00:34:30] selling to robots
+[00:34:32] qui dit que d'ici 2030,
+[00:34:34] 60 % des décisions d'achat seront
+[00:34:36] recommandées par une IA et 30 % seront
+[00:34:38] faites directement par un bot ou un
+[00:34:40] robot.
+[00:34:40] 60 ?
+[00:34:41] Alors, euh c'est les prédictions, il
+[00:34:42] écrit le livre, il faut l'acheter, il
+[00:34:43] faut l'acheter.
+[00:34:44] Mais ce que je veux dire, c'est que en
+[00:34:46] fait c'est déjà arrivé. Quand tu es une
+[00:34:47] boîte IA native, tu as déjà compris que
+[00:34:49] tout ce que tu dois exposer, tu
+[00:34:50] l'exposes via des API aux développeurs,
+[00:34:52] mais surtout, tu l'exposes via des API
+[00:34:54] et donc via des via des serveurs MCP à
+[00:34:57] des à des agents pour exister dans le
+[00:35:00] monde des agents qui vont prendre des
+[00:35:01] décisions pour les clients. Et si tu
+[00:35:02] veux, pour moi, c'est la distribution IA
+[00:35:04] native. La distribution IA native, c'est
+[00:35:06] de d'exposer tout en MCP pour que des
+[00:35:08] agents puissent consommer, puisque on se
+[00:35:09] rend pas compte, mais les agents font
+[00:35:11] plus de clics que les humains
+[00:35:12] aujourd'hui, euh et ils et ils feront
+[00:35:14] plus d'achats que les humains bientôt
+[00:35:15] sur 10, 20, 30 euros, sur Le Bon Coin,
+[00:35:17] sur quoi que ce soit. Donc là,
+[00:35:18] extrêmement important, la distribution
+[00:35:20] d'une boîte IA native, ça passe par la
+[00:35:21] distribution aux agents. Ça, je suis
+[00:35:23] entièrement entièrement à fond
+[00:35:24] là-dessus. Et moi, j'ai une question
+[00:35:25] pour vous sur le recrutement.
+[00:35:27] Recruter dans une boîte IA native, c'est
+[00:35:30] pas c'est pas la la plus grosse décision
+[00:35:33] euh alors, il y a des périodes d'essai
+[00:35:35] et tout ça, mais comment tu ? Comment tu
+[00:35:37] ? C'est tu tu dis tu dis est-ce que tu
+[00:35:39] es meilleur qu'un ? Enfin, tu recrutes ?
+[00:35:42] D'un point de vue tech, après d'un point
+[00:35:43] de vue métier sales, OK. D'un point de
+[00:35:45] vue tech, OK.
+[00:35:46] euh euh euh euh
+[00:35:47] Non, les
+[00:35:48] Au démarrage, hein, je parle bien du
+[00:35:49] démarrage d'une boîte.
+[00:35:50] Moi, je le modélise un peu dans le sens
+[00:35:51] où parce qu'il y a un il y a une c'est
+[00:35:52] vrai, il y a un truc de dire euh on a
+[00:35:54] besoin de moins de gens.
+[00:35:56] Bah, tu recrutes ?
+[00:35:56] Bah, en fait, moi, je je pense plutôt
+[00:35:58] l'inverse. En fait, je me dis que tu
+[00:35:59] recrutes quand même. Tu juste tu fais
+[00:36:00] moi je parle de mon cas, hein.
+[00:36:02] On fait juste plus de choses.
+[00:36:04] Parce que en fait,
+[00:36:06] ce que ce que ce que tu as besoin
+[00:36:08] à un moment donné, c'est euh euh que il
+[00:36:12] y a un véhicule. Tu vois, donc tu ta IA
+[00:36:14] ton ta boîte, c'est plusieurs projets,
+[00:36:16] donc plusieurs bagnoles, quoi, et tu as
+[00:36:17] besoin que les gens les conduisent.
+[00:36:19] Tu ? Donc, euh tu as beau tu veux alors,
+[00:36:22] c'est des plus belles voitures, elles
+[00:36:23] sont mieux et cetera, mais
+[00:36:26] il Il a quand même besoin d'un pilote.
+[00:36:28] Et donc un minima là-dessus, alors
+[00:36:29] peut-être ça peut être un quelqu'un qui
+[00:36:31] qui code à la main, quelqu'un qui fait
+[00:36:32] de la gentique
+[00:36:34] machin. Mais tu as quand même un besoin
+[00:36:36] de dire ça ce cette partie-là, j'ai
+[00:36:38] besoin qu'il y ait un cerveau qui est
+[00:36:39] dédié du temps.
+[00:36:40] Ouais mais c'est
+[00:36:40] Euh qui est dédié à minima euh bah tu
+[00:36:43] vois de de l'intérêt.
+[00:36:45] Parce que ça doit vivre sans moi.
+[00:36:46] Mais en fait moi ce que je dis souvent
+[00:36:47] enfin ce que j'ai vu c'est que on
+[00:36:49] recrute pour déléguer de la charge
+[00:36:50] mentale. C'est plus que des compétences
+[00:36:52] parce que l'IA elle est quand même
+[00:36:52] capable de beaucoup de compétences.
+[00:36:54] C'est juste moi je vois beaucoup
+[00:36:55] beaucoup d'entrepreneurs enfin est-ce
+[00:36:56] que vous et vous de là qui regardez,
+[00:36:58] est-ce que une seule personne d'entre
+[00:36:59] vous et mettez-le en commentaire
+[00:37:00] travaille moins depuis qu'il y ?
+[00:37:02] Non non non non pas du tout.
+[00:37:03] Non.
+[00:37:04] Ouais plus mais je ne connais personne
+[00:37:05] qui travaille moins depuis qu'il y a
+[00:37:07] dans notre milieu encore plus parce
+[00:37:08] qu'en fait tout ce qui est possible tout
+[00:37:10] ce qui est possible est faisable mais le
+[00:37:12] problème c'est de l'IA aujourd'hui c'est
+[00:37:13] de la bande passante. En gros on nous on
+[00:37:15] nous presse le cerveau par des idées
+[00:37:18] pour des des visions pour des discuter
+[00:37:19] que parce que avant j'avais j'avais 10
+[00:37:21] trucs à faire
+[00:37:23] 10 moonshots que j'aurais adoré
+[00:37:25] exécuter. Euh il me fallait 3 mois pour
+[00:37:29] finalement choisir lequel des 10 tu vois
+[00:37:31] alors pendant 3 mois j'avais un peu
+[00:37:32] l'embarras du choix tu vois en mode ah
+[00:37:34] ça mais bon machin et là je l'ai fait je
+[00:37:36] l'ai fait là je l'ai fait tous peut-être
+[00:37:38] pas le même soir mais euh le samedi en
+[00:37:40] allant me coucher il y en a un truc qui
+[00:37:41] tourne le lendemain j'ai un résultat et
+[00:37:43] puis en fait bah du coup si ça si ça
+[00:37:46] donne quelque chose qui vaut le coup
+[00:37:47] après ça devient une vraie histoire et
+[00:37:49] là à ce moment-là il faut bien que
+[00:37:50] quelqu'un la fasse vivre sinon ça reste
+[00:37:51] à l'état d'embryon et ça c'est
+[00:37:53] d'ailleurs c'est un problème que nous on
+[00:37:55] on on a eu euh toutes les boîtes on je
+[00:37:56] pense euh particulièrement au niveau de
+[00:37:59] l'IA c'est que le nombre
+[00:38:00] d'expérimentations explose
+[00:38:02] mais après il faut quand même les passer
+[00:38:03] euh de l'autre côté et là le coup il est
+[00:38:06] ce vrai problème hein c'est que merger
+[00:38:07] toutes les branches dans la main line
+[00:38:09] Ah bah bien sûr.
+[00:38:10] euh et pour que ce soit compatible avec
+[00:38:11] tout et puis soyons très honnêtes enfin
+[00:38:13] là on parle on parle dans un futur
+[00:38:15] proche quand même
+[00:38:17] il faut quand même pas mal les bébéciter
+[00:38:18] l'IA enfin ça ça peut te produire aussi
+[00:38:20] un peu n'importe quoi ça peut délirer
+[00:38:22] euh le code il est pas toujours très
+[00:38:23] bien, les features, elles sont parfois
+[00:38:25] déterministe que les entreprises, selon
+[00:38:26] moi, vont rechercher.
+[00:38:27] Non, mais c'est surtout pour moi, tu as
+[00:38:29] un risque surtout de feature creep,
+[00:38:30] c'est-à-dire que
+[00:38:31] moi, très régulièrement, euh, je vois du
+[00:38:33] code pondu par IA et je dis "Écoute, OK,
+[00:38:35] très bien, maintenant, tu me refais le
+[00:38:36] même code, mais tu as le droit d'avoir
+[00:38:38] 30 % de lignes en moins." Et
+[00:38:39] bizarrement,
+[00:38:40] il y arrive aussi, tu vois. Donc en
+[00:38:42] fait, euh, il y a vraiment ce sujet,
+[00:38:43] c'est
+[00:38:45] à un moment, il faut la gérer la code
+[00:38:46] base, quoi, et tu peux pas dire "Je vais
+[00:38:47] avoir que des IA qui gèrent l'IA." À un
+[00:38:48] moment, tu as besoin d'un humain dans la
+[00:38:49] boucle pour
+[00:38:50] revenir et dire "Attends, non, c'est
+[00:38:52] quoi la, c'est quoi le, c'est quoi le
+[00:38:54] vrai ?"
+[00:38:55] Tu parlais des commits, je vais juste
+[00:38:56] prendre un exemple, un chiffre que
+[00:38:57] GitHub a publié là, j'étais à une
+[00:38:58] conférencière que j'organise et
+[00:39:00] c'est un chiffre qu'ils ont publié.
+[00:39:02] Juste comme ça, à votre avis, il y avait
+[00:39:03] combien de nombre de commits sur GitHub,
+[00:39:04] hein, c'est que sur GitHub, mais de
+[00:39:06] commits sur GitHub au en août ?
+[00:39:09] Bon, je vous le je vous le donne parce
+[00:39:10] que c'est compliqué, mais 65 millions.
+[00:39:12] Pour le ? Pour le ? Juste que moi.
+[00:39:14] Ah mais je pense que maintenant, c'est
+[00:39:15] par heure, hein.
+[00:39:15] Attends, mais 65 millions, on est déjà
+[00:39:17] là.
+[00:39:17] Maintenant, je vous donne donc août
+[00:39:18] 2024. Je vous donne un autre chiffre,
+[00:39:20] tout 2025, donc l'année 2025, combien de
+[00:39:23] commits à peu près sur ?
+[00:39:25] Allez, le double.
+[00:39:26] 130.
+[00:39:27] Non non non, toute l'année là, on
+[00:39:28] compare un mois avec une année.
+[00:39:30] x 12.
+[00:39:30] Oui, voilà, non, euh, avec plus un un
+[00:39:32] plus 30 ? Ça fait x x 15, on est à 1
+[00:39:35] milliard. 1 milliard de commits sur
+[00:39:37] toute l'année 2025.
+[00:39:38] 2026, 10 milliards.
+[00:39:39] Alors, maintenant, la question, c'est à
+[00:39:40] votre avis, combien de commits en août ?
+[00:39:43] Donc je août 2026.
+[00:39:44] 10 milliards.
+[00:39:45] Autant. Autant que 2025.
+[00:39:46] 2,9 milliards.
+[00:39:48] Oui, mais alors attends, donc attends,
+[00:39:49] tu imagines, 60 fois plus que le même
+[00:39:51] mois 2 ans avant ou 3 fois plus que
+[00:39:53] l'année précédente en un seul mois. Non,
+[00:39:55] mais la vélocité
+[00:39:56] Oui, mais non.
+[00:39:57] Alors là, alors du coup, oui.
+[00:39:59] si.
+[00:39:59] Non, des chiffres, mais alors moi,
+[00:40:00] maintenant,
+[00:40:01] Alors comme si c'est pas compté.
+[00:40:02] Pour avoir voilà, déjà, déjà, puis moi,
+[00:40:05] GitHub, je connais euh un peu mieux que
+[00:40:08] que Mut, mais
+[00:40:09] [rires]
+[00:40:10] mais
+[00:40:11] pour avoir vu les IA ce qu'elles font et
+[00:40:12] comment elles travaillent, les gens qui
+[00:40:15] sont derrière ces deux 2,
+[00:40:17] combien, ?
+[00:40:17] 9,9
+[00:40:18] milliards.
+[00:40:19] [ __ ] les gars, réveillez-vous quoi.
+[00:40:21] Parce que moi en effet, quand je lui
+[00:40:22] demande de faire un truc toute la nuit,
+[00:40:24] elle me sort 250 commits.
+[00:40:26] Ouais.
+[00:40:26] Parce que c'est ce que je veux.
+[00:40:28] Je veux 250 commits, je veux tout, je
+[00:40:30] veux tout tout tout.
+[00:40:31] Une fois que j'ai eu tout, je lui dis
+[00:40:33] c'est génial, j'adore, tu as tout testé,
+[00:40:35] tu as tout expérimenté, tu as été voir
+[00:40:36] le flag, le machin, le truc. Maintenant,
+[00:40:39] tu me fais
+[00:40:40] des commits atomiques reviewés par un
+[00:40:42] humain, machin. Et bizarrement, ces 250
+[00:40:44] commits deviennent 15 commits.
+[00:40:46] Ouais, ça c'est un peu
+[00:40:47] total de lignes
+[00:40:49] est à 800 alors que j'avais genre 65000
+[00:40:51] lignes, tu vois.
+[00:40:52] moi j'ai j'ai pendant très longtemps je
+[00:40:54] bossais comme ça hein. Moi un jour j'ai
+[00:40:55] découvert un Git rebase -i.
+[00:40:57] Ah oui, mais voilà.
+[00:40:58] Et voilà. Et en fait
+[00:41:00] moi pendant très longtemps, chaque merge
+[00:41:02] request j'avais vite 40, 50, 60, 70
+[00:41:04] commits.
+[00:41:05] fixup et tout, bien sûr.
+[00:41:06] et à la fin tu fais tu fixup et après tu
+[00:41:08] les re-order pour que ce soit logique,
+[00:41:10] tu vérifies que tout compile et tu te
+[00:41:11] retrouves à 10 quoi.
+[00:41:12] surtout attends attends parce que là il
+[00:41:13] y a une lecture derrière ce que ce
+[00:41:15] chiffre-là euh Medi,
+[00:41:16] c'est que ça veut dire en fait que on on
+[00:41:18] commence en fait à voir euh GitHub et
+[00:41:20] Git et cetera juste comme une forme de
+[00:41:22] backup.
+[00:41:23] Tu ? C'est comme les gens qui euh qui
+[00:41:26] faisaient qui qui bossaient tout seuls
+[00:41:27] et commitaient genre tu sais euh quand
+[00:41:29] ils faisaient contrôle S, ça committait
+[00:41:30] tout de suite. Tu ? C'est un backup en
+[00:41:32] fait. Il y a il y a pas de structure, il
+[00:41:33] y a pas de
+[00:41:34] mais c'était juste pour donner un
+[00:41:36] exemple.
+[00:41:36] Ouais mais enfin c'est peut-être pour
+[00:41:37] donner un exemple mais quand même Medi
+[00:41:38] hein.
+[00:41:39] Dernier point, c'est sur la dépendance
+[00:41:41] au modèle.
+[00:41:41] Parce qu'aujourd'hui tu vois si tu as
+[00:41:43] une startup où tu as vraiment
+[00:41:44] Tu es agentique depuis le début, tu
+[00:41:46] tournes sur Claude, sur Codex, sur
+[00:41:47] Mistral, sur
+[00:41:49] d'un supplier.
+[00:41:50] Voilà. Donc ça c'est très compliqué. Moi
+[00:41:51] un des conseils, je sais pas si vous le
+[00:41:52] backez, mais c'est tu tu peux aller à
+[00:41:54] fond sur un modèle mais ne tombe pas
+[00:41:56] dans une fonctionnalité du modèle que
+[00:41:58] seul le modèle ce modèle a, puisque
+[00:42:00] sinon tu seras dépendant de la roadmap
+[00:42:01] de quelqu'un d'autre et c'est lui qui la
+[00:42:03] contrôle et il va peut-être faire des
+[00:42:05] évolutions qui vont te bouffer quoi.
+[00:42:06] alors après pour le coup, moi je suis
+[00:42:08] personnellement, je suis pas très
+[00:42:10] dépendant d'un modèle structurellement.
+[00:42:11] Par contre, je suis je je le sens
+[00:42:13] je deviens dépendant des harnais.
+[00:42:15] Et ben donc voilà.
+[00:42:16] Des applications.
+[00:42:17] Utilise un harnais open source.
+[00:42:19] Ouais, mais
+[00:42:20] il manque tous la future.
+[00:42:22] ?
+[00:42:23] Le SSH.
+[00:42:25] Et tu penses pas que tu pourrais la
+[00:42:25] coder au lieu de te ? Tu voilà, tu
+[00:42:27] prends ton propre ton truc
+[00:42:29] Tu sais combien ça coûte de coder un ?
+[00:42:30] Ouais bah tu sais tu peux tu peux
+[00:42:31] demander
+[00:42:31] Il faut que j'attende.
+[00:42:33] Non mais c'est c'est quand même sérieux.
+[00:42:34] En fait
+[00:42:34] Non mais vous souvenez de la du du
+[00:42:36] comment de l'épisode avec Romain ?
+[00:42:38] Non.
+[00:42:39] Ouais.
+[00:42:39] Non.
+[00:42:40] Non.
+[00:42:40] Où il m'a dit "Non mais essaie l'appli
+[00:42:42] quand même." Ah le [ __ ] [ __ ] Euh
+[00:42:45] ça marche.
+[00:42:46] Mais juste
+[00:42:46] Moi je non je me dis je dis
+[00:42:47] Non mais moi je mais moi je suis devenu
+[00:42:49] dépendant d'un d'un truc qui s'appelle
+[00:42:51] Cloud Design.
+[00:42:52] Et euh
+[00:42:53] Ah ouais il m'en parlait l'autre jour il
+[00:42:54] était là c'est c'est une catastrophe.
+[00:42:55] C'est une catastrophe mais sinon le code
+[00:42:57] moi je je fais de l'open code et
+[00:42:58] justement pour éviter de de te bloquer
+[00:43:00] par le harnais. Comment tu fais pour le
+[00:43:01] ?
+[00:43:03] Je t'expliquerai après c'est un peu
+[00:43:04] compliqué.
+[00:43:04] Et n'oubliez pas, on est déjà plus de
+[00:43:07] 1000 sur le Discord à la French. Donc si
+[00:43:08] vous voulez discuter avec nous, discuter
+[00:43:11] avec la communauté, French Maxi en tout
+[00:43:12] cas franco-maximiser comme on dit, vous
+[00:43:15] pouvez vous inscrire au Discord à la
+[00:43:16] French, c'est le premier lien dans la
+[00:43:17] description. Inscrivez-vous, on ajoute
+[00:43:19] 50 personnes par jour et ce qui permet
+[00:43:21] ben de de de faire communauté ensemble
+[00:43:23] et surtout une communauté de discussion
+[00:43:24] pour rentrer en en contact avec nous et
+[00:43:26] surtout une communauté d'entraide, une
+[00:43:28] communauté d'entraide entre tous les
+[00:43:30] auditeurs de la French. Donc n'hésitez
+[00:43:32] pas, rejoignez le Discord.
+[00:43:34] On a ouvert un ? Pourquoi je suis pas
+[00:43:35] invité Medi sur le ?
+[00:43:36] Bah si, tout le monde t'attend. Tu as tu
+[00:43:37] as tu es tagué au moins 30 fois.
+[00:43:38] Ouais tout le monde l'attend tout le
+[00:43:39] temps.
+[00:43:40] Non mais c'est c'est drôle, il y a un
+[00:43:42] gars qui dit "Ah j'ai un projet que
+[00:43:43] j'aimerais présenter à votre conf à la
+[00:43:44] French le 3 décembre." Il se
+[00:43:45] reconnaîtra. Je vais faire Slip. Slip,
+[00:43:48] c'est un Lisp mais en français, tu vois.
+[00:43:50] Ah solide.
+[00:43:51] Dans l'interpréteur. Et je lui dis "Ah
+[00:43:52] bah écoute, si tu le fais, tu viendras
+[00:43:53] sur scène, tu on fera un lighting talk,
+[00:43:55] tu viendras le présenter quoi." Il a dit
+[00:43:56] "Attends, bon écoute, je vois ce
+[00:43:58] weekend, je
+[00:43:59] je je t'en je t'en reparle lundi." Je
+[00:44:01] dis "Non."
+[00:44:02] Je le fais.
+[00:44:03] [rires]
+[00:44:04] J'étais à Orléans, je vais faire un
+[00:44:05] interpréteur Lisp qui maximise qui
+[00:44:07] maximise le français. Donc déjà faut
+[00:44:09] mettre parenthèse bonjour parenthèse
+[00:44:10] sinon il te répond pas tu sais sinon ça
+[00:44:11] commence pas.
+[00:44:12] C'est bien et donc voilà. Merci aussi à
+[00:44:13] la fin.
+[00:44:14] Donc en fait et merci non mais ce que je
+[00:44:15] veux dire
+[00:44:16] Tu veux dire merci c'est le N le N ?
+[00:44:18] On est au fond on va vendre de la bande
+[00:44:20] passante, de la charge mentale et de la
+[00:44:22] capacité à rendre des choses
+[00:44:24] déterministes là où elles le sont pas.
+[00:44:25] Pour moi les les futurs produits de
+[00:44:27] start-up un peu qui veulent essayer de
+[00:44:28] faire remplacer des process dans les
+[00:44:29] boîtes ils vont donner de la
+[00:44:30] prédictibilité, de la visibilité, de
+[00:44:32] l'observabilité, une gestion des coûts
+[00:44:34] Même aussi hein et c'est vrai.
+[00:44:35] Et de la et de la qualité parce qu'ils
+[00:44:36] ont la ils ont la charge mentale que ils
+[00:44:38] ont pas quoi.
+[00:44:39] Parce que c'est toujours un peu c'est
+[00:44:40] pour ça que la transformation digitale
+[00:44:43] numérique n'a jamais eu lieu. C'est
+[00:44:44] qu'il y a un sujet de
+[00:44:46] d'agilité.
+[00:44:47] Tu vois.
+[00:44:48] Et moi c'est toujours plus bordélique
+[00:44:49] qu'on imagine.
+[00:44:50] la et de la prédiction du futur.
+[00:44:51] C'est-à-dire que
+[00:44:52] tu prépares la future d'après que ton
+[00:44:54] client va avoir besoin mais dont il ne
+[00:44:56] sait pas encore.
+[00:44:56] Mais tu vois il y a une il y a une il y
+[00:44:57] a une start-up ici là qui qui s'appelle
+[00:44:59] Playtor.
+[00:45:00] ?
+[00:45:00] Playtor ouais. En gros ce qu'ils font
+[00:45:02] c'est qu'ils font des contenus pour les
+[00:45:04] directions marketing. Mais si tu veux au
+[00:45:06] début, tu fais pas confiance, tu vas pas
+[00:45:07] lui tu vas pas autoriser un agent à
+[00:45:09] tweeter la géné un contenu généré sur le
+[00:45:11] compte officiel sans l'avoir revu.
+[00:45:12] Bien sûr.
+[00:45:13] Donc en fait tu as vraiment une une
+[00:45:14] étape de confiance, de délégation. Au
+[00:45:15] début tu vas les générer puis tu vas les
+[00:45:17] review, tu vas les augmenter puis
+[00:45:18] ensuite tu vas voir qu'ils sont de
+[00:45:19] qualité puis tu vas dire OK je les
+[00:45:20] revois pas maintenant je lui fais
+[00:45:21] confiance ça fait 3 mois que c'est de
+[00:45:22] qualité.
+[00:45:23] plus que que confiance.
+[00:45:24] ça va continuer jusqu'à OK je le laisse
+[00:45:26] poster puis ensuite je le laisse
+[00:45:27] commenter puis tu vois donc au fond tu
+[00:45:29] vois c'est c'est cette confiance là que
+[00:45:30] tu vas avoir dans l'agent qui est
+[00:45:32] pas si c'est une confiance. Je pense que
+[00:45:33] c'est plutôt enfin je je je vois
+[00:45:35] tu veux dire mais je pense que
+[00:45:36] j'emploierais plutôt le terme
+[00:45:37] Et c'est très très bien parce que
+[00:45:38] moi-même quoi sinon je ferais moi-même.
+[00:45:38] Mais après c'est le c'est le c'est le
+[00:45:39] sujet même pas de confiance pour moi
+[00:45:41] c'est le sujet de familiarité.
+[00:45:43] C'est plus que c'est un peu différent de
+[00:45:44] la confiance. Je te donne un exemple qui
+[00:45:46] est un peu similaire au tien dans le
+[00:45:49] dans le rapport qu'ont les gens. Il y a
+[00:45:51] 6 mois, toutes les boîtes me disaient
+[00:45:53] nous on déploie qui déployaient des
+[00:45:54] modèles eux-mêmes
+[00:45:55] en interne ou machin chose, ils disaient
+[00:45:57] on déploie tout on déploie pas de modèle
+[00:45:58] chinois.
+[00:46:00] Alors ça
+[00:46:01] c'est fini chez eux.
+[00:46:02] Ouais. Ils étaient là, nous machin, mais
+[00:46:04] juste pas de modèle chinois. Euh bah là
+[00:46:07] maintenant, par familiarité, bah la
+[00:46:09] digue a pété.
+[00:46:10] La porte a ! La porte a !
+[00:46:14] La porte a !
+[00:46:15] Donc en fait, c'est juste une question
+[00:46:16] d'exposition, de famille C'est pas
+[00:46:18] forcément, tu vois, un sujet d'appétence
+[00:46:19] au risque.
+[00:46:20] Non mais donc c'est un sujet de bah
+[00:46:21] tiens, à force de le voir, bah c'est
+[00:46:23] plus si étranger, quoi.
+[00:46:25] Vous avez vous vous Est-ce que dans vos
+[00:46:26] boîtes vous avez délégué un des ? Vous
+[00:46:28] avez une startup IA native qui fait un
+[00:46:30] truc en ?
+[00:46:32] Non.
+[00:46:32] [rires]
+[00:46:34] Euh
+[00:46:35] Tu vois, la paye, c'est encore un Pefit,
+[00:46:37] tu vois, c'est encore des En fait, moi
+[00:46:38] pour moi, beaucoup c'est d'anciens SaaS
+[00:46:40] qui ont mis des fonctionnalités IA. Mais
+[00:46:42] l'IA native, moi je l'ai pas encore vu.
+[00:46:43] Je le vois dans les grands groupes, mais
+[00:46:44] dans les dans les autres startups
+[00:46:45] scale-up, je le vois pas trop.
+[00:46:46] D'ailleurs, l'IA de Pefit, hein, si tu
+[00:46:47] lui demandes euh des recettes de pâte à
+[00:46:49] crêpes et cetera, euh
+[00:46:51] elle détecte bien que tu tu te fous de
+[00:46:52] sa gueule. Et là maintenant, donc
+[00:46:53] maintenant ils ont
+[00:46:54] C'est à mourir de rire. Dans Amazon
+[00:46:55] support, dans amazon.com, les mecs
+[00:46:57] disaient "Ah, j'ai Claude gratuit."
+[00:46:58] Vous avez pas vu la Amérique ?
+[00:46:59] Tu pouvais demander ce que tu voulais
+[00:47:01] pour
+[00:47:01] Non mais là là justement, c'est assez
+[00:47:03] bien C'est assez bien foutu ce qu'ils
+[00:47:04] ont fait à Pefit en IA. Euh mais mais tu
+[00:47:07] vois par exemple euh pour parler euh
+[00:47:09] d'un cas comme Pefit, hein, bah euh la
+[00:47:12] paye chez Pefit, ouais, mais le SIRH en
+[00:47:13] fait euh je vais le faire moi-même,
+[00:47:15] quoi. Parce que j'ai pas besoin de faire
+[00:47:17] un truc qui est Taylor et cetera.
+[00:47:18] la compta, le support, le légal, enfin
+[00:47:20] la banque. La Ouais, non mais là
+[00:47:22] Les Excel, les Excel
+[00:47:23] En fait, c'est des Excel ou des prompts
+[00:47:25] que je fais moi-même
+[00:47:26] contre, moi j'ai fait une une vraie
+[00:47:27] question et je commence à le voir, c'est
+[00:47:28] la question du CRM.
+[00:47:30] Je vois de plus en plus de sociétés qui
+[00:47:32] en fait ne prennent plus de CRM externe
+[00:47:34] et qui le font en interne de fait.
+[00:47:35] Customer ou ?
+[00:47:37] Customer.
+[00:47:38] Non mais quand tu vois les CRM, tu vois
+[00:47:39] bah ce qui s'est passé avec Salesforce,
+[00:47:40] quand ils ont dit "Écoute, tout le monde
+[00:47:41] se plaint de notre interface depuis un
+[00:47:43] million d'années, on va passer par
+[00:47:44] Claude directement." Enfin, tu vois.
+[00:47:45] Donc il y a cet enjeu cet enjeu
+[00:47:46] d'interface. Alors, la licence parce
+[00:47:48] qu'il y a déjà les données. Mais c'est
+[00:47:49] de réinternaliser avec un un produit
+[00:47:52] home grown ton CRM.
+[00:47:53] Ouais, tu vois, on parle d'un truc quand
+[00:47:55] quand important, tu vois.
+[00:47:55] faut bah clients, Excel encore, voilà,
+[00:47:57] on y est toujours.
+[00:47:58] Mais il faut des clients pour un Excel.
+[00:47:59] Alors, en fait, si les gens étaient
+[00:47:59] bons, ce serait pas des Excel, c'est des
+[00:48:00] Access, hein, parce que quand même
+[00:48:01] Access, c'est quand même vachement plus
+[00:48:02] fort qu'Excel. Mais en vrai, oui. Ça va,
+[00:48:04] bon.
+[00:48:04] ?
+[00:48:05] Mais d'un autre côté, regarde, tu vois,
+[00:48:06] Air table, ça aurait dû être Tu vois,
+[00:48:08] c'était un meilleur Access. Et pourtant,
+[00:48:10] là, ben, c'est un échec, quoi.
+[00:48:12] Ben, je dirais pas que c'est un échec.
+[00:48:14] C'est que ça n'a pas marché.
+[00:48:15] que ça n'a pas marché.
+[00:48:16] Non, ouais, c'est quand même rendu à 1,3
+[00:48:17] milliards. Et ils ont gardé leur partie
+[00:48:18] IA, leur leur moteur IA. Bon, on arrive
+[00:48:21] à la fin. C'est Moi, je pense que on a
+[00:48:22] bien exploré le sujet, on a donné un peu
+[00:48:24] l'état des choses. Ça serait cool, je
+[00:48:25] pense, de faire un épisode vraiment en
+[00:48:26] mode, tu vois, le le playbook, tu vois.
+[00:48:29] Le AI Native Playbook. Qu'on mette un
+[00:48:30] peu d'énergie, tu vois, avec un peu de
+[00:48:31] temps, et qu'on pense le AI Native
+[00:48:33] Playbook en mode Qu'est-ce que je fais
+[00:48:34] les 3 premières semaines, les 3 premiers
+[00:48:36] mois, tu ?
+[00:48:38] Tu installes le Cloud Code et tu token
+[00:48:39] max.
+[00:48:40] Alors, l'important, par contre, pour
+[00:48:41] être successful dans les AI Natives,
+[00:48:43] euh, parce que ça, c'est un truc qu'on
+[00:48:44] nous qu'on oublie énormément, il faut
+[00:48:46] tweeter. ? Donc, il faut se prendre en
+[00:48:48] photo au bord d'une piscine avec ton
+[00:48:49] MacBook, idéalement dans une position
+[00:48:51] euh pas très Tu sais, pas très agréable,
+[00:48:52] genre accroupi ou un truc comme ça. Mais
+[00:48:54] l'important, c'est que les autres
+[00:48:55] doivent le savoir.
+[00:48:56] doivent le savoir que toi, tu fais des
+[00:48:57] tweets et des
+[00:48:58] tu vois, euh, blessed. On en connaît
+[00:49:01] tous ceux-là, quelques-uns, ils se
+[00:49:02] reconnaîtront.
+[00:49:03] Moi, je voulais plutôt finir l'épisode
+[00:49:04] sur le fait que euh on a eu encore un
+[00:49:07] Steve Morin Google sur les derniers
+[00:49:09] épisodes. Ouais, voilà, c'est vrai.
+[00:49:10] Donc, là, on enregistre le le l'épisode,
+[00:49:13] on est le 1er octobre. Euh, et Google
+[00:49:16] hier C'est hier, ?
+[00:49:17] A sorti Jimmy Neutron.
+[00:49:20] Et c'est une tuerie. Après que Qu'est-ce
+[00:49:23] qui s'est passé il y a une ? Steve s'est
+[00:49:25] plaint de Ils font quoi, ? Quand est-ce
+[00:49:27] qu'ils ?
+[00:49:27] Donc, là, là, qu'on soit clair, ça fait
+[00:49:28] quand même la 3e fois.
+[00:49:29] [rires]
+[00:49:29] Donc, si jamais vous en avez marre
+[00:49:32] d'entendre, en fait, il faut que vous
+[00:49:33] vous preniez Steve sur A la Fraîche
+[00:49:35] Twitter.
+[00:49:35] Moi, j'appelle Sergey Brin, tu vois.
+[00:49:36] Ceci n'est pas un avis financier. Mais
+[00:49:38] [rires]
+[00:49:39] Steve a dit tout à l'heure On Steve dit
+[00:49:41] [ __ ] ils font quoi, ? Où est-ce
+[00:49:42] qu'ils en ? Moi, je dirais sur
+[00:49:43] Polymarket
+[00:49:45] 3 fois 3 fois sur 3.
+[00:49:46] On en est là.
+[00:49:47] Et ceci étant dit, c'est un beau carton,
+[00:49:49] en plus.
+[00:49:50] Oui, mais après, Google, moi, ils m'ont
+[00:49:51] ils m'ont vexé, là.
+[00:49:52] Ils t'ont vexé ?
+[00:49:53] Ah ils m'ont marre ils m'emmerdent.
+[00:49:54] Parce que soit ils disent
+[00:49:56] "Ah ouais non ils me font chier."
+[00:49:57] Raconte-nous, raconte-nous.
+[00:49:57] Bah déjà, bon il y avait l'histoire des
+[00:49:59] modèles, bon j'ai pas testé encore.
+[00:50:00] Moi j'ai testé déjà.
+[00:50:02] mais là oui mais là attends alors voilà,
+[00:50:03] parlons-en. Du grand Google,
+[00:50:06] Google nous sort "Regardez Gemini 1.5
+[00:50:08] machin." OK, très bien, tu vas à la fin,
+[00:50:10] ah il est pas dispo. Ah [ __ ]
+[00:50:12] si tu as un compte Enterprise tu peux
+[00:50:13] pas l'avoir directement.
+[00:50:14] bien. Déjà ça commence hein c'est du
+[00:50:15] grand Google, tu vois. C'est génial.
+[00:50:17] Pareil, les TPU, donc nous on se bat
+[00:50:19] comme des chiens pour avoir euh tu vois
+[00:50:21] ne serait-ce que tu vois donc là là
+[00:50:22] maintenant ils nous envoient chier ils
+[00:50:23] nous disent "Bah il y en a pas." Et
+[00:50:24] ouais mais non il y en a pas.
+[00:50:26] Bah mais très bien, OK il y en a pas. Et
+[00:50:29] derrière ils vont faire des tweets en
+[00:50:30] mode "Regardez les développeurs ont fait
+[00:50:32] des TPU." C'était à la French Google
+[00:50:34] Startup Day.
+[00:50:35] [rires]
+[00:50:36] J'en profite j'en profite j'en profite.
+[00:50:37] On va aller voir on va aller voir. Non
+[00:50:38] mais ceci étant dit euh et et ça c'est
+[00:50:40] important c'est que euh
+[00:50:43] Steve il a quand même été quand même pas
+[00:50:44] mal euh euh bullish sur sur Google
+[00:50:48] depuis le début en disant "Vous allez
+[00:50:49] voir quand Google se bouge le cul sur
+[00:50:51] l'IA ça va faire mal." Euh dès le début
+[00:50:54] alors que en plus ça avait commencé
+[00:50:55] c'est au moment où il y avait Bard
+[00:50:56] c'était catastrophique et de fait ils
+[00:50:58] livrent ils livrent une intégration
+[00:50:59] partout avec des produits enfin c'est
+[00:51:01] vraiment vraiment vraiment
+[00:51:03] impressionnant.
+[00:51:04] Mais ils m'ont déçu, je suis je suis
+[00:51:05] voilà
+[00:51:09] C'était à la French sur les startups IA
+[00:51:10] natives avec voilà un débat entre Steve,
+[00:51:12] JB et moi sur ce qui est en train de se
+[00:51:13] passer. Voilà, on espère que ça vous a
+[00:51:15] plu. Si vous êtes une startup IA native
+[00:51:16] bah n'hésitez pas à mettre à mettre
+[00:51:17] votre nom dans les commentaires
+[00:51:18] justement pour
+[00:51:19] expliquer parce qu'en fait on va avoir
+[00:51:21] un nouveau format où on va inviter des
+[00:51:22] startups pour venir expliquer ce
+[00:51:23] qu'elles font un peu pour les découvrir
+[00:51:25] ou quoi que ce soit, des startups très à
+[00:51:26] la French. Donc voilà ça va être
+[00:51:27] intéressant nous pour voir quelles sont
+[00:51:29] ces boîtes IA natives qu'on a décrites
+[00:51:30] ici pour venir bah appuyer ce qu'on a
+[00:51:32] dit ou au contraire nous dire que c'est
+[00:51:33] un peu c'est un peu différent. Si vous
+[00:51:34] appréciez l'émission, si vous appréciez
+[00:51:36] l'épisode, abonnez-vous, mettez la
+[00:51:37] cloche pour être au courant des
+[00:51:39] dernières sorties, commentez, likez et
+[00:51:41] partagez autour de vous. À la French
+[00:51:43] c'est un état d'esprit et on compte sur
+[00:51:44] vous pour ça. On On la semaine prochaine
+[00:51:46] euh pour un épisode dédié encore aux
+[00:51:48] start-up.
+[00:51:49] Allez.
+[00:51:50] Allez, c'est parti.
+[00:51:51] Et si je veux ?
+[00:51:52] Bah si tu veux pas, en plus il y a des
+[00:51:53] chances qu'on soit qu'on soit revenus la
+[00:51:55] semaine prochaine.
+[00:51:56] des chances qu'on soit revenus au même
+[00:51:57] endroit. Ils vont faire revenir les gens
+[00:51:58] justement pour le pour le tournage donc
+[00:52:00] on les remercie.
+[00:52:00] Donc on les remercie beaucoup. On sera à
+[00:52:02] Station F la semaine prochaine que pour
+[00:52:03] nous. Voilà.
+[00:52:05] C'était à la French à la à très bientôt.
+[00:52:07] Tu sais que j'ai steve@google.com.
+[00:52:09] Comment ça vous êtes à ?
+[00:52:11] J'ai un mail kemji@google.com.
+[00:52:13] Google ?
+[00:52:14] Google.com le le Google
+[00:52:16] le Google LLC ouais le truc américain.
+[00:52:18] [ __ ] tu es passé Scaleway à ? Ah tu es
+[00:52:19] comme ça toi.
+[00:52:20] Ouais.
+[00:52:21] Mais il mange tout il a il a il a pas de
+[00:52:22] loyauté lui.
+[00:52:23] Ah mais oui parce qu'avec Vianney de
+[00:52:24] Hollande ils ont dû te mettre un nom
+[00:52:26] Google.
+[00:52:27] contractor.
+[00:52:27] Voilà external contractor. Ah oui
+[00:52:29] [ __ ]
+[00:52:30] external workforce.
+[00:52:31] Ah [ __ ] ce que je devrais faire tu
+[00:52:32] sais tu sais je te dis moi tu sais que
+[00:52:33] j'ai steve@google.com.
+[00:52:35] Non ils l'ont ils l'ont donné à mon pote
+[00:52:36] qui s'appelle Steve.
+[00:52:37] Non c'est non il y a deux il y a deux
+[00:52:38] eux lui.
+[00:52:38] C'est à vie.
+[00:52:39] Avec deux ?
+[00:52:40] C'est ?
+[00:52:40] C'est à ? Une fois que tu as un @google
+[00:52:42] il
+[00:52:42] C'est ce qu'ils m'ont dit à l'époque.
+[00:52:43] C'est comme les numéros au basket là.
+[00:52:45] Tu sais vous avez l'histoire pour de ?
+[00:52:46] Non mais c'est comme le 23 de
+[00:52:47] Oui.
+[00:52:47] Il veut savoir l'histoire.
+[00:52:49] Non on veut pas savoir.
+[00:52:49] Alors ?
+[00:52:50] Merci.
+[00:52:50] C'est que pour les MVP players
+[00:52:52] normalement.
+[00:52:52] En fait quand tu es arrivé à l'époque
+[00:52:54] L'époque c'est 2007 hein. Tu Ouais tu
+[00:52:56] demandes tu dis 2007 ce que tu voulais.
+[00:52:58] Et donc pour la déconne
+[00:52:59] Euh tu tu tu tu tu donnais trois choix
+[00:53:01] quoi.
+[00:53:01] Et donc pour la déconne je mets Steve et
+[00:53:02] après je mets
+[00:53:04] S Morin un truc et tout tu vois. Et en
+[00:53:05] fait tu arrives le premier jour tu as un
+[00:53:06] onboarding et donc il y avait un Excel
+[00:53:08] quoi avec bah les gens les nouveaux et
+[00:53:10] puis chacun leur handle et moi je vois
+[00:53:11] Steve@google.
+[00:53:14] Et du coup j'étais là ah bah ah bah ah
+[00:53:16] ah bah c'est passé. Et du coup je suis
+[00:53:17] allé voir après l'IT ils m'ont dit oui
+[00:53:18] oui je dis mais qu'est-ce qui se passe
+[00:53:20] par exemple si je m'en vais et je
+[00:53:21] reviens ils m'ont dit ah non c'est une
+[00:53:23] fois qu'on t'a fait c'est fini c'est
+[00:53:24] forever.
+[00:53:25] Mais tu sais c'est comme les joueurs de
+[00:53:26] foot par exemple.
+[00:53:26] Ouais mais l'important c'est qu'on
+[00:53:27] [musique] sache que moi du coup parce
+[00:53:29] qu'on parle j'aimerais qu'on parle de
+[00:53:30] moi plutôt.
+[00:53:31] Alors Jean-Baptiste Kemf puisque on
+[00:53:33] parle de vous vous êtes beau mais par
+[00:53:34] exemple Michael Jordan aux Bulls le 23
+[00:53:36] c'est à vie plus personne n'aura le 23.
+[00:53:39] Ouais ouais ouais Wayne Gretzky au OK le
+[00:53:41] 99 ils ont ils ont mis ils ont insisté
+[00:53:43] Que si tu es MVP.
+[00:53:44] Ouais voilà, c'est ça.

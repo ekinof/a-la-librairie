@@ -1,0 +1,1700 @@
+💎 9 projets Open Source à ne surtout pas manquer !
+https://www.youtube.com/watch?v=e4JtdKbZJTg
+
+[00:00:00] C'est pas open source, c'est pas connu,
+[00:00:03] c'est pas très original, mais c'est
+[00:00:04] quand même c'est quand même mon Windows
+[00:00:07] et ben moi c'était un truc bon un peu
+[00:00:08] geikos après c'est une connaissance qui
+[00:00:10] a absolument incré qui permet en fait
+[00:00:12] d'avoir des
+[00:00:12] faut pas se tromper comme Krazuki he
+[00:00:14] dans les chiffres.
+[00:00:14] J'ai fait une erreur dans les chiffres,
+[00:00:15] c'est pas la première fois
+[00:00:17] de trilliards de token. Tronk.
+[00:00:19] Normalement, tu parles en Terratken,
+[00:00:20] c'est un enfer la domotique,
+[00:00:22] c'est queon a tous les mêmes problèmes
+[00:00:23] mais un petit peu différents.
+[00:00:30] [musique]
+[00:00:41] Bonjour et bienvenue dans la French.
+[00:00:43] Vous avez été des centaines à nous
+[00:00:44] laisser des commentaires hyper positifs
+[00:00:46] et on vous remercie beaucoup. On vous
+[00:00:48] verrez, on répond à tous les
+[00:00:48] commentaires, parfois avec un peu de un
+[00:00:50] peu de sarcasme, mais c'est pour le fun.
+[00:00:52] Et on est cette semaine avec nos deux
+[00:00:55] amis compère expert Steve Morin,
+[00:00:58] bonjour. Bonjour. Quelle joie de
+[00:01:00] revenir.
+[00:01:00] Ouais, c'est cool. Est,
+[00:01:01] on est là, on est bien,
+[00:01:02] on est reparti là. Ouais. Ouais.
+[00:01:04] Complètement content.
+[00:01:05] Et avec Jean-Baptiste Kemp,
+[00:01:07] salut,
+[00:01:08] enchanté. [rires]
+[00:01:10] et votre serviteur Medy Medja. Voilà, on
+[00:01:13] va parler de 10 projets open source
+[00:01:16] qu'on a qu'on a vu ces 12 derniers mois
+[00:01:18] qui sont soit sortis un peu avant mais
+[00:01:20] qui ont buzzé un peu plus ces 12
+[00:01:21] derniers mois ou qui sont sortis ces 12
+[00:01:23] derniers mois. Et l'idée c'est surtout
+[00:01:24] de pas parler des projets mainstream.
+[00:01:26] Tout le monde les connaît, ils ont été
+[00:01:27] couverts. Là, on va vous parler des
+[00:01:28] choses qui ont été sous le radar.
+[00:01:30] Peut-être que certains vous en avez
+[00:01:31] entendu certains, mais on pense que la
+[00:01:32] majorité euh vous allez les découvrir et
+[00:01:34] vous allez les apprécier.
+[00:01:40] Alors, on va faire un petit tour des
+[00:01:41] différents projets. On va commencer par
+[00:01:43] toi Steve. Qu'est-ce que tu nous
+[00:01:45] qu'est-ce tu es venu avec quoi
+[00:01:46] aujourd'hui ?
+[00:01:51] Euh al moi, j'ai un petit projet, alors
+[00:01:52] c'est un petit peu technique
+[00:01:54] mais en même temps, c'est hyper
+[00:01:55] important. C'est un projet qui s'appelle
+[00:01:57] Search ou URCH. qui est écrit par une
+[00:02:01] seule personne qui s'appelle H Vardanian
+[00:02:03] euh qui se trouve depuis est devenu un
+[00:02:05] copain mais à l'époque où j'ai connu le
+[00:02:07] projet, c'était pas du tout, je le
+[00:02:09] connaissais pas quoi. Et en faitch c'est
+[00:02:11] quoi euh en terme technique réel ? C'est
+[00:02:15] euh un moteur d'indexation vectorielle.
+[00:02:18] Alors ça sert à quoi un moteur
+[00:02:19] d'indexation vectorielle ?
+[00:02:22] dans l'IA, quand on parle de choses,
+[00:02:25] quand on intègre, quand on insère des
+[00:02:27] voilà des documents dans un pour qu'une
+[00:02:29] IA puisse venir les consommer, ce qu'on
+[00:02:31] appelle du rag, retrieval augmented
+[00:02:33] generation, derrière il y a ce qu'on
+[00:02:36] appelle une base de données vectorielle
+[00:02:37] qui permet de reprendre, retrouver des
+[00:02:39] petits bouts comme ça de concept, de
+[00:02:42] mots, de passages et cetera. Et en fait
+[00:02:44] donc euh userarcherch ça implente un
+[00:02:46] algorithme qui s'appelle HNSW
+[00:02:49] euh Hierarchical Navigable Small World
+[00:02:53] qui un papier qui a été publié en en peu
+[00:02:55] près en 2016. Euh et l'idée voilà c'est
+[00:02:57] de diviser l'espace vectoriel en plein
+[00:02:59] de plein de petits espaces pour donner
+[00:03:02] un ordre de grandeur. Pourquoi ? C'est
+[00:03:04] un truc un peu un peu un big deal. C'est
+[00:03:06] ce qui power absolument toutes les pas
+[00:03:08] absolument mais en tout cas la plupart
+[00:03:10] des extensions vectorielles PG Vector
+[00:03:12] sur Postgress
+[00:03:13] WV8 aussi
+[00:03:14] WV8
+[00:03:15] et et tu as pas de limite en taille de
+[00:03:17] de l'espace. tu as pas de limite en
+[00:03:18] taille de l'espace. Évidemment, c'est
+[00:03:19] quelque chose que tu décides à
+[00:03:20] l'indexation.
+[00:03:22] Euh mais non euh et alors là où ce qui
+[00:03:25] est qui est très fort c'est que bon
+[00:03:26] c'est un ingénieur incroyable euh et lui
+[00:03:29] il a vraiment inséré la partie
+[00:03:32] ingénierie dans le truc et lors de
+[00:03:34] grandeur on est passé de 5000 requêtes
+[00:03:36] par seconde avec le précédent état de
+[00:03:37] l'art qui était face qui était fait par
+[00:03:40] Facebook
+[00:03:41] euh à peu près 300000 requêtes secondes.
+[00:03:44] Donc là on parle quand même de de de
+[00:03:46] beau volume. Euh et du coup voilà, c'est
+[00:03:49] devenu un petit peu le le la brique de
+[00:03:52] base
+[00:03:52] et et tout le monde réutilise.
+[00:03:54] Écoute, pourquoi pas ?
+[00:03:55] Et j'ai une question. Est-ce que tu as
+[00:03:57] est-ce qu'on a encore des des des
+[00:03:59] moteurs de base de données vectorielles
+[00:04:00] qui sont pas open source ?
+[00:04:03] Oui, il me semble bah Wiiate, je crois
+[00:04:06] qu' est pas open source.
+[00:04:06] C'est pas open source. Je crois qu'il y
+[00:04:07] avait une partie open source. Alors
+[00:04:08] peut-être il y a des parties open source
+[00:04:09] mais pour moi c'est un open cor
+[00:04:11] en fait ce qu'ils essayent de beaucoup
+[00:04:13] ce qui se passe c'est queils vont mettre
+[00:04:14] la partie par exemple accélération GPU
+[00:04:16] close source et cetera mais peut-être
+[00:04:18] peut-être pour intéressant qui peut
+[00:04:19] intéresser
+[00:04:21] j'en suis certain d'ailleurs nos nos
+[00:04:23] auditeurs euh les GPU c'est très mauvais
+[00:04:27] pour faire de l'indexation parce que
+[00:04:30] l'indexation ça réclame très souvent ce
+[00:04:33] qu'on appelle du branching, c'est-à-dire
+[00:04:34] le fait de dire bah je vais aller on va
+[00:04:36] dire ignorer une partie
+[00:04:38] de l'espace et donc je vais aller à
+[00:04:39] gauche ou je vais aller à droite et puis
+[00:04:41] je vais descendre comme ça. Les GPU sont
+[00:04:43] très mauvais à faire ça. Donc il y a
+[00:04:44] d'autres approches pour pour aller pour
+[00:04:46] le pour le petit délire IVF par exemple
+[00:04:49] euh qui sont des bas proches un peu plus
+[00:04:51] de bruit forcé euh mais donc souvent
+[00:04:54] voilà la partie un peu GPU elle est
+[00:04:55] close le source. Bon, ça dépend vraiment
+[00:04:57] de ce qu'on fait mais voilà, j'aimerais
+[00:04:59] je voulais un peu parler du source parce
+[00:05:00] que quand j'ai découvert, j'ai vraiment
+[00:05:02] eu l'impression de tomber sur un truc
+[00:05:04] que tout le monde était en mode bah
+[00:05:05] évidemment
+[00:05:06] et il est tout seul à maintenir ça et il
+[00:05:07] est tout seul à maintenir ça
+[00:05:08] et et qu'il paye
+[00:05:10] alors ce qu'il paye c'est ses c'est ses
+[00:05:11] précédents investissements dans quelques
+[00:05:13] boîtes qui ont bien marché.
+[00:05:14] OK. Donc il est en mode en mode ah
+[00:05:16] il est en mode hackur et tout euh
+[00:05:18] ind hacker quoi, indépendant,
+[00:05:20] autofinancer.
+[00:05:22] Il fait partie d'un fond
+[00:05:22] d'investissement maintenant aussi qui
+[00:05:24] est un peu l'ancienne team de de Yandex
+[00:05:28] maintenant Nebius et cetera qui
+[00:05:30] s'appelle AL.vc qui est j'ai la chance
+[00:05:32] d'avoir comme investisseur euh et qui
+[00:05:36] sont des gens absolument incroyables,
+[00:05:37] des bons gros fat ingénieurs bien qui
+[00:05:39] tâchent quoi
+[00:05:40] et de toutes les bases vectorielles
+[00:05:41] utilisent ça pas une cone et tout ou non
+[00:05:43] pour l'instant c'est pas encore
+[00:05:43] celle qu'on connaît en tout cas. Ouais
+[00:05:45] ouais ouais. Faut quand même enfin on
+[00:05:47] voit il y a quand même un niveau pour
+[00:05:48] avoir lu le code enfin j'inviterai tout
+[00:05:49] le monde à lire le code mais voilà il y
+[00:05:51] a un niveau d'optimisation qui est quand
+[00:05:52] même rarement atteint
+[00:05:54] euh rarement atteint et
+[00:05:55] il a mastered il a mastered
+[00:05:58] base base de données vectoriel quoi.
+[00:06:00] Ah oui oui oui. Et puis en plus il a une
+[00:06:01] approche vraiment très engineering
+[00:06:03] driven. Il a un blog, j'invite aussi
+[00:06:05] j'invite aussi à le lire. Tu l'as lu son
+[00:06:07] c'est
+[00:06:09] costaud c'est velu quoi.
+[00:06:10] C'est comment j'optimise vel ? Ouais,
+[00:06:13] c'est velu.
+[00:06:13] C'est veluah. par exemple
+[00:06:15] pour ceux pour ceux à qui ça parle c'est
+[00:06:17] tiens sur telle version du processeur
+[00:06:20] Zen 4 le port 4 quand tu fais du Simed
+[00:06:23] il est pas machin et comment je passe de
+[00:06:26] 20 Go à 80 Go seconde quoi.
+[00:06:28] C'est ces ordres de grandeur qu'il
+[00:06:29] arrive à sortir. C'est le genre de truc
+[00:06:30] qu'on fait aussi dans quand on fait de
+[00:06:32] l'assembleur là dans FFMP ou Davin où tu
+[00:06:35] as quand même quelques les gars en fait
+[00:06:36] ils te disent alors moi je vais utiliser
+[00:06:37] plutôt cette instruction parce que sur
+[00:06:40] tous ces processeurs il y a une latence
+[00:06:42] de quatre dans le pipeline de quatre ces
+[00:06:44] dans le pipeline alors que d'autres
+[00:06:45] c'est trois et donc en fait c'est c'est
+[00:06:46] une connaissance qui est absolument
+[00:06:47] incroyable mais qui te permet en fait
+[00:06:49] d'avoir des gains gros gains de
+[00:06:51] performance. Alors, on rigole en plus.
+[00:06:52] Mais juste peut-être euh détail, quand
+[00:06:54] on parle de gros gain de performance, on
+[00:06:56] parle de multiples, hein. Euh les
+[00:06:58] niveaux d'optimisation que dont vous
+[00:07:00] parlez à chaque fois FFMPEG, c'est
+[00:07:01] multiple.
+[00:07:02] C'est x 10 x 20. Ah ouais, d'accord.
+[00:07:05] C'est ça. Doncarch, search, moi je suis
+[00:07:07] voilà, je voulais en parler parce que je
+[00:07:09] voulais saluer travail incroyable. Il y
+[00:07:11] a peu de fois où je suis vraiment je
+[00:07:14] suis déjà assis et ben je suis
+[00:07:15] redoublement assis quand je lis quoi.
+[00:07:17] Donc voilà, je voulais en parler. Et ben
+[00:07:19] you search lien en commentaire. Lien du
+[00:07:21] Ripo Gitub, lien vers le blog dans les
+[00:07:24] commentaires. JB toi c'est quoi un des
+[00:07:26] trois projets ?
+[00:07:31] Euh musique assistant donc rien à voir,
+[00:07:33] on ne fait pas de Lia. Ah oui euh on
+[00:07:36] musique assistant, c'est c'est un projet
+[00:07:37] qui est fait par les gens de Home
+[00:07:38] Assistant euh et qui règle un peu le la
+[00:07:41] galère que tu as chez toi. C'estd que
+[00:07:43] ben en fait tuas tu écoutes de la
+[00:07:44] musique de plein de sources différentes
+[00:07:46] que ce soit du YouTube, du Spotify, du
+[00:07:48] Netflix et même et ta collection local
+[00:07:51] et puis après tu as des enceintes
+[00:07:52] intelligentes connectées qui sont plus
+[00:07:54] intelligentes parce que il y a plus le
+[00:07:55] support et cetera et et donc bah oui
+[00:07:57] mais tu comprends j'ai acheté ma super
+[00:07:59] enceinte Bose qui va bien mais ça s se
+[00:08:01] connecté que sur cette version de
+[00:08:03] Spotify et c'est assez frustrant on a vu
+[00:08:06] avec le Chromecast les catastrophes de
+[00:08:08] de versioning et eu
+[00:08:10] et donc là c'est un c'est un agrégateur
+[00:08:12] de sources. Donc il va prendre toutes
+[00:08:13] les toutes les sources, il va les
+[00:08:14] indexer, il va faire de l'indexation,
+[00:08:16] alors pas avec search, mais il va faire
+[00:08:17] de l'indexation où il va être capable de
+[00:08:20] comprendre que c'est le même morceau,
+[00:08:22] que c'est la la même la même c'est
+[00:08:25] différentes sources mais pour le même le
+[00:08:28] même morceau de musique. Et ensuite, ça
+[00:08:29] va te l'envoyer euh de plein de façons
+[00:08:31] différentes compatibles avec Subsonic,
+[00:08:34] avec AirPlay et cetera. Donc en fait
+[00:08:36] plutôt que de devoir en fait gérer un
+[00:08:38] peu cette matrix infinie de tous les
+[00:08:41] types de sources et toutes les types de
+[00:08:43] de sortiese, ça fait un standard et qui
+[00:08:45] te donne une interface et puis c'est
+[00:08:47] fait full open source par les les mecs
+[00:08:49] de Open Assistant.
+[00:08:50] Et donc ça gère tout ce qui est multirou
+[00:08:52] audio, tous ces trucs là. Ben en fait
+[00:08:54] effectivement, ça va être capable de
+[00:08:55] gérer euh au mieux euh ton plusieurs
+[00:08:57] rooms. Euh donc euh c'est c'est une
+[00:09:00] sorte de je sais pas euh de super Sonos,
+[00:09:03] open source mais qui va marcher
+[00:09:05] multiource et multisortie. Donc tu
+[00:09:06] pourras avoir un truc en Sonos, une
+[00:09:08] sortie en AirPlay, un truc sur toi tu
+[00:09:09] t'en sers. Euh
+[00:09:10] moi je m'en sers. Ouais.
+[00:09:11] Et alors ça fonctionne ? Tu peux en
+[00:09:12] parler ? Ouais,
+[00:09:13] ça assez bien
+[00:09:15] parce que toi tu es quand même vachement
+[00:09:16] on va en parler, enfin on parle quand
+[00:09:17] même de JB Kempf quoi. Tu es quand même
+[00:09:19] hyper voilà précis sur ce genre de truc.
+[00:09:22] Euh
+[00:09:22] donc toi tu es content déjà ?
+[00:09:24] Moi je suis content de façon moi ma
+[00:09:25] musique principale en fait c'est c'est
+[00:09:27] du local. Moi j'ai j'ai très très peu de
+[00:09:30] euh très très peu de streaming. J'ai une
+[00:09:32] j'ai pas mal de films et pas mal de
+[00:09:34] musique chez moi à lire beaucoup. Alors
+[00:09:36] pas autant que sur Anna Lib là qui a
+[00:09:38] fait qui qui a indexé tout Spotify il y
+[00:09:41] a pas très longtemps dont tout le monde
+[00:09:42] a un peu à parler. Euh mais en fait,
+[00:09:45] ouais, c'est quand même assez cool parce
+[00:09:46] que euh quand tu as des tu as une
+[00:09:48] maison, quand tu as euh tu veux gérer
+[00:09:50] plein de trucs et surtout moi j'en ai
+[00:09:52] marre euh je trouve que par exemple pas
+[00:09:54] mal de DAP notamment Spotify, je trouve
+[00:09:55] ça consomme beaucoup en RAM, ça marche
+[00:09:58] jamais correctement.
+[00:09:58] Puis ça marche plus trop. Enfin, pardon,
+[00:10:00] Spotify connect. Ouais bah Spotify
+[00:10:02] Connect
+[00:10:04] et alors dernièrement j'ai pas mal
+[00:10:05] l'utiliser. He pour le coup je suis très
+[00:10:08] je suis très client de ce que tu
+[00:10:08] racontes.
+[00:10:09] Et il y a pas longtemps en fait moi j'ai
+[00:10:10] utilisé pas mal Google YouTube musique
+[00:10:13] mais parce que il y a des il y a des
+[00:10:14] choses que j'ai sur YouTube musique que
+[00:10:15] j'ai nul par ailleurs parce qu'en fait
+[00:10:16] c'est son finalement c'est juste l'audio
+[00:10:18] de trucs ont été uploadés et ça c'est
+[00:10:21] vrai que c'est quand même pas mal. Ça
+[00:10:22] t'rreg tout et ça te fait uneil simple.
+[00:10:25] Il me manque je dois il me manque un
+[00:10:27] Duke Box tu sais. J'ai envie de j'ai
+[00:10:28] envie d'avoir un hardware Duke Box qui
+[00:10:30] se connecte à musique assistant et où tu
+[00:10:32] vois tu puisses glisser comme dans un
+[00:10:35] diner américain.
+[00:10:36] Est-ce qu'on peut dire que c'est le le
+[00:10:37] VLC de la musique ?
+[00:10:39] Non, pas du tout. [rires] Tu peux pas
+[00:10:40] dire ça parce que vraiment c'est la
+[00:10:41] partie server side. Donc tu vois, c'est
+[00:10:45] euh Mais euh justement dans VLC, on a un
+[00:10:48] un playback UPNP DLNA qui pourrait se
+[00:10:51] connecter à Musique Assistant. Euh et
+[00:10:53] puis euh il y a tout un truc autour de
+[00:10:55] subsonic et che qui est une sorte de euh
+[00:10:57] de format et euh je crois que on va
+[00:10:59] intégrer ça dans VLC parce que parce que
+[00:11:01] j'ai un peu ce besoin quoi.
+[00:11:02] C'est le Winamp de de 2000 de 2026 quoi.
+[00:11:06] Si tu veux. Allez [rires]
+[00:11:08] allez. OK. Bah pareil euh lien en
+[00:11:10] commentaire pour aller voir pour aller
+[00:11:12] voir musique assistant et pour aller
+[00:11:14] tester puis euh puis et puis
+[00:11:15] l'installer. D'ailleurs, on peut
+[00:11:16] l'installer, on l'installe sur quoi ?
+[00:11:18] sur un Raspberry Paris, sur un
+[00:11:19] sur n'importe quoi. C'est vraiment le
+[00:11:21] même philosophie que que Home Assistant.
+[00:11:24] Moi ce que je fais chez moi c'est que
+[00:11:25] j'ai un petit NUC dans lequel j'ai un
+[00:11:27] des machines virtuelles avec Proxmox et
+[00:11:29] dedans j' en a un, c'est mon home
+[00:11:31] assistant et l'autre c'est mon musique
+[00:11:32] assistant et mon autre c'est Imlich pour
+[00:11:34] ma mes photos. Et ben écoutez, super
+[00:11:36] musique assistant pour ceux qui veulent
+[00:11:38] réaglomérer toute la musique qui est
+[00:11:39] fragmentée sur toutes les différentes
+[00:11:41] enceintes, services de streaming ou
+[00:11:44] locaux. D'ailleurs,
+[00:11:49] moi le le projet que je vais vous
+[00:11:50] présenter, moi c'est Common Corpus.
+[00:11:52] Common Corpus, c'est un projet, on va
+[00:11:54] dire d'open data. Euh ça vient d'un
+[00:11:57] constat qui est euh qui est que euh la
+[00:11:59] majorité des IA génératifs que vous
+[00:12:00] connaissez, Open AI, Anthropique, euh
+[00:12:02] Mistral, ils ont été euh indexés une
+[00:12:05] très grande partie du web ou la
+[00:12:06] quasi-totalité du web pour certains sans
+[00:12:09] forcément être sûr de la la validité des
+[00:12:12] droits et du copyright de ces contenus.
+[00:12:14] Donc c'est assez compliqué. Ils sont un
+[00:12:15] peu dans une logique hein qu'on connaît
+[00:12:17] un peu ask forgiveness not for
+[00:12:20] permission hein. Un peu en mode on
+[00:12:22] verra, on prend tout puis on verra
+[00:12:23] après, on négociera plus tard. Euh et
+[00:12:26] donc l'idée c'est que quand on utilise
+[00:12:28] les résultats de ces IA, quelque part,
+[00:12:29] il existe potentiellement un risque
+[00:12:31] juridique d'utilisation hein parce qu'on
+[00:12:33] en terme de en terme de droit. Et puis
+[00:12:36] c'est surtout elles sont pas forcément
+[00:12:36] éthiques parce qu'elles ont jamais
+[00:12:37] rémunéré directement les les créateurs
+[00:12:40] de ces contenus là quoi. J'avais vu un
+[00:12:42] chiffre, c'était ils avaient estimé
+[00:12:44] globalement mais que un Open AI ou un
+[00:12:47] Tropic s'ils avaient dû payer tous les
+[00:12:49] gens tout le copyright de tous les
+[00:12:50] contenus qu'ils ont pris c'était à peu
+[00:12:52] près 1800 milliards de dollars. Donc je
+[00:12:54] sais pas si vous imaginez, mais c'est
+[00:12:55] pas choquant en fait quand tu regardes
+[00:12:56] par exemple les livres, le prix d'un
+[00:13:00] livre même en version édité en fait même
+[00:13:02] en en numérique c'est 8 10 dollars le
+[00:13:05] livre en fait.
+[00:13:06] Alors et ça c'est pour l'usage de la
+[00:13:08] lecture personnelle si tu veux les
+[00:13:09] droits du livre.
+[00:13:10] Ah ouais mais c'est c'est plusieurs
+[00:13:12] milliers
+[00:13:14] Aaron Swart, il s'est quand même suicidé
+[00:13:15] parce qu'on lui avait fait soi-disant il
+[00:13:17] avait téléchargé un certain nombre de de
+[00:13:20] journaux. On était sur 0,01 % des
+[00:13:23] journaux. en revenu de ça.
+[00:13:24] Et là et là en fait tu as Open AI ou
+[00:13:27] Meta qui ont téléchargé l'intégralité
+[00:13:30] probablement sur l'IPG donc de façon en
+[00:13:32] plus totale full piratée et personne ne
+[00:13:35] dit rien.
+[00:13:35] C'est la fameuse blague des deux
+[00:13:37] prévenus qui sont en attente de leur
+[00:13:39] procès. Il y en a un qui a volé deux
+[00:13:40] bottes de foin, il y en a un qui a volé
+[00:13:41] 2 millions de dollars et il y en a un
+[00:13:42] qui dit 2 million de dollars tu vas
+[00:13:43] prendre super cher en terme de sentence
+[00:13:46] quoi. Puis il les deux sont jugés. Verdi
+[00:13:48] ? Celui qui a volé deux bottes de foin,
+[00:13:50] il prend 2 en fermes. Celui qui a volé 2
+[00:13:52] millions de dollars, il prend 2 mois
+[00:13:53] avec surcis. Et ils se regardent et puis
+[00:13:54] ils disent "Mais c'est bizarre, moi j'ai
+[00:13:56] volé deux bottes de foin et toi tu
+[00:13:58] prends si cher." Il fait "Tu crois que
+[00:13:59] les juges ils mangent du foin ?" Tu vois
+[00:14:00] ? Ça [rires] c'est un peu la même idée.
+[00:14:02] Enfin les les mecs quand ils volent, ils
+[00:14:04] volent gros, ils deviennent énormes, ils
+[00:14:06] deviennent hyper puissants. Et donc
+[00:14:07] l'idée justement de Common Corpus, c'est
+[00:14:09] de faire un jeu de données qui soit
+[00:14:11] garanti libre de droit. Donc c'est quoi
+[00:14:13] ? et du Wikipédia, c'est des données
+[00:14:16] open data dans avec des licences libres,
+[00:14:18] c'est des vidéos pareil dont les
+[00:14:20] contenus sont libres de droit et ils ont
+[00:14:22] fait tout un tout un jeu de données,
+[00:14:24] c'est à peu près 2 milliards de tokens
+[00:14:25] aujourd'hui.
+[00:14:26] Je crois que c'était 3 milliards
+[00:14:28] milliards
+[00:14:28] 3000 milliards de de 1000 milliards de
+[00:14:31] 1000 milliards. Pour moi, on parle de de
+[00:14:33] trilliards de token. Trillions de to.
+[00:14:35] Normalement, tu parles en terratken.
+[00:14:37] En terra token. Voilà, donc 2000
+[00:14:38] milliards de token. Faut pas se tromper
+[00:14:40] comme Krazuki he dans les chiffres euh
+[00:14:42] pour pour les anciens. Euh donc voilà,
+[00:14:44] donc c'est pour entraîner les IA.
+[00:14:46] Aujourd'hui, la majorité des IA euh qui
+[00:14:48] veulent être hyper fiables, souveraines
+[00:14:50] et éthiques peuvent s'entraîner sur
+[00:14:51] Common Corpus. Donc voilà, pareil, lien
+[00:14:53] en description. Et c'est fait par une
+[00:14:54] boîte française euh qui s'appelle
+[00:14:56] Playas, donc Anastasia Stasenko et euh
+[00:14:59] Pierre Carl l'anglais qui vraiment je
+[00:15:01] vous conseille de les suivre sur
+[00:15:01] LinkedIn, ils sont hyper intéressants
+[00:15:03] sur comment on fait des jeux de données
+[00:15:04] et comment on fait des modèles d'IA euh
+[00:15:06] qui respectent l'éthique du copyright et
+[00:15:09] l'éthique en général des données
+[00:15:11] personnelles. C'est soutenu aussi par
+[00:15:12] les les plus ils ont fait des trucs très
+[00:15:14] sympas genre ils ont fait des très très
+[00:15:17] beaux travaux sur les les petits
+[00:15:19] modèles.
+[00:15:20] Ouais.
+[00:15:20] Euh repousser les limites de ce qui
+[00:15:22] était possible. Euh ce qui est qui moi
+[00:15:24] je trouve ça super parce que c'est ça
+[00:15:26] fait un peu face à une sorte de de
+[00:15:28] boulimie.
+[00:15:30] On met tout à 11 en espérant que ça
+[00:15:31] passe là dire bah non il y en a encore
+[00:15:33] sous le pied. Non et ils sont très bons.
+[00:15:35] Ils font moi je trouve qu'ils font les
+[00:15:36] choses avec la bonne éthique et les
+[00:15:37] quelques fois je leur ai parlé je leur
+[00:15:38] ai dit vous imaginez que vous feriez
+[00:15:40] tout en mode hyper privé hyper vous
+[00:15:42] auriez levé beaucoup plus d'argent
+[00:15:43] beaucoup plus vite puis finalement non
+[00:15:44] il reste dans la logique de on va tout
+[00:15:46] faire bien et on y arrivera comme ça.
+[00:15:47] Donc franchement force à eux et donc
+[00:15:49] voilà allez voir Playas et Common
+[00:15:52] Corpus. C'est l'idée. Steve, qu'est-ce
+[00:15:54] que tu nous as concocté ?
+[00:16:00] Et ben puisque voilà, JB m'a m'a lancé
+[00:16:03] sur lancé sur les assistants, je faire
+[00:16:06] le petit rebond. Moi, je parlais d'homme
+[00:16:07] assistant du coup euh pour ceux qui
+[00:16:10] connaissent pas, j'imagine que il y en a
+[00:16:12] pas grand monde qui en tout cas qui
+[00:16:13] écoutent qui connaît pas mais voilà, je
+[00:16:15] voulais en parler parce que c'est quand
+[00:16:16] même un petit peu c'est pas un sujet
+[00:16:17] facile et surtout c'est un c'est un pour
+[00:16:20] moi je pense une merveille en plus c'est
+[00:16:22] européen parce que c'est danoise porté
+[00:16:23] par une boîte danoise. Donc home
+[00:16:25] assistant qu'est-ce que c'est home
+[00:16:26] assistant ? H assistant c'est une sorte
+[00:16:29] de cerveau domotique de la maison.
+[00:16:32] L'idée c'est du coup d'agréger de faire
+[00:16:34] parler un certain nombre d'écosystèmes
+[00:16:36] de
+[00:16:38] un certain nombre tu veux dire des
+[00:16:40] milliards d'écosystèmes incompatibles
+[00:16:42] par que c'est c'est un enfer la
+[00:16:43] domotique
+[00:16:44] c'est alors c'est complètement un enfer
+[00:16:45] domotique parce que en fait c'est le
+[00:16:47] problème typique de la domotique c'est
+[00:16:49] queon a tous les mêmes problèmes mais un
+[00:16:50] petit peu différents et donc chacun a
+[00:16:53] essayé de faire il y a voilà Philips Hu
+[00:16:56] tous ces trucs là a essayé de faire
+[00:16:57] c'est
+[00:16:57] Philips c'est les ampoules hein les
+[00:16:58] ampoules on croirait que c'est Philip
+[00:17:01] Genre Philip Su
+[00:17:03] Philipp
+[00:17:04] Philippe monsieur Philip Su l'idée c'est
+[00:17:06] de dire que il y a voilà il y a IKEA
+[00:17:08] avec trat free et tout mais
+[00:17:10] sachant que même IKEA tous les modèles
+[00:17:12] d'IK IKEA sont pas compatibles les uns
+[00:17:14] avec les autres
+[00:17:14] Exactement. Exactement. Et donc l'idée
+[00:17:15] c'est de dire on va faire un petit peu
+[00:17:18] d'un côté les appareils, de l'autre les
+[00:17:22] enfin on va dire la partie interaction,
+[00:17:25] c'est-à-dire les appareils qu'on peut
+[00:17:27] commander les et comment on les on
+[00:17:28] interagit avec eux, avec quoi on les
+[00:17:29] branche. Donc typiquement, j'ai ma mon
+[00:17:32] ampoule trat free de chez IKEA que je
+[00:17:35] mets sur mon home, Apple home et puis
+[00:17:38] c'est sim et ça marche ou mon Android
+[00:17:41] machin. Et alors, ce qui est génial avec
+[00:17:43] euh vraiment assistant, c'est qu'on a
+[00:17:45] cette décorrélation euh entre bah ce que
+[00:17:47] le matériel est possible, ce que enfin
+[00:17:49] ce que le matériel sait faire et ce
+[00:17:50] qu'on nous on peut autoriser dans les
+[00:17:53] spécificités qu'on a dans la domotique.
+[00:17:55] La domotique c'est vraiment un truc euh
+[00:17:56] de tout un chacun. Moi le matin à 7h30
+[00:18:00] quand je me lève, je veux que le truc
+[00:18:01] s'allume machin et tout et tout. Ça
+[00:18:03] c'est pas quelque chose qu'on peut
+[00:18:04] prévoir pour tout le monde. Et alors
+[00:18:07] l'approche qu'on qu'ont beaucoup de
+[00:18:08] fabricants, c'est d'avoir des sortes de
+[00:18:09] systèmes où on va soit mettre des
+[00:18:11] scénarios déjà faits, soit mettre des
+[00:18:14] systèmes où les gens ils peuvent décrire
+[00:18:16] mais ça marche pas bien quoi. Et donc en
+[00:18:18] fait ça ça finit quoi à la fin ? Ça
+[00:18:19] finit par la domotique chez les gens.
+[00:18:21] C'est l'ampoule connectée qui s'allume.
+[00:18:23] Voilà bleue quoi. C'est pas voilà ou
+[00:18:25] l'interrupteur qui marche pas. Donc euh
+[00:18:27] ça doit être j'arrive euh la pièce se
+[00:18:30] met à la bonne température, le divan il
+[00:18:32] s'ouvre, le frigo il le four il se met à
+[00:18:34] cuisiner. L'idée c'est que c'est que ce
+[00:18:36] petit scénario là, il est il est
+[00:18:38] extrêmement à tout à chacun parce que
+[00:18:41] mon four en fait, il se trouve qu'il
+[00:18:43] faut l'allumer deux fois parce qu'il est
+[00:18:44] un peu vieux machin. Donc tous ces trucs
+[00:18:46] là en fait c'est ce côté un petit peu
+[00:18:47] spécifique
+[00:18:49] et avec ce côté un peu agrégation ce qui
+[00:18:51] pour moi fait la force de mon assistant
+[00:18:53] et ça permet d'un point de vue tout
+[00:18:55] simplement si on est sur des sujets par
+[00:18:58] exemple voilà de de de quotidien de
+[00:19:00] qualité de vie de de rénovation même de
+[00:19:02] valorisation de biens immobilier on fait
+[00:19:04] quand même des bons en terme de
+[00:19:06] prestation qui sont quand même assez
+[00:19:08] impressionnants.
+[00:19:08] En gros si j'ai un home assistant est
+[00:19:10] connecté avec tous mes objets, ma maison
+[00:19:11] elle prend 10 % c'est ça ? Ah bah tu
+[00:19:12] peux bah moi je peux donner un truc qui
+[00:19:15] pour moi a été ch changement dans ma
+[00:19:16] vie. J'ai acheté des ampoules qui
+[00:19:18] changent de température. Donc c'est des
+[00:19:20] ampoules IKEA à 10 balles en
+[00:19:21] l'occurrence c'est des trates frit. Je
+[00:19:23] trouve que c'est les meilleurs en tout
+[00:19:24] cas pour le rapport qualité- prix.
+[00:19:25] Mais c'est pas des RGB hein, c'est juste
+[00:19:26] changement. Ouais, ça change juste la la
+[00:19:28] température, c'est ce qu'on appelle des
+[00:19:30] CCT, color changing température euh ou
+[00:19:34] CW WW mais bon cold white, warm white et
+[00:19:38] l'idée c'est que c'est des ampoules qui
+[00:19:40] sont voilà tout simplement on peut
+[00:19:41] mettre du blanc chaud, du blanc froid.
+[00:19:44] Puis dans home assistant qui les
+[00:19:46] connaît, qui les pilote, j'ai un petit
+[00:19:47] bout de programme qui a été fait par
+[00:19:49] quelqu'un de la communauté. Donc ce qui
+[00:19:50] est intéressant, c'est que du coup les
+[00:19:51] gens ils peuvent faire des petites
+[00:19:53] briques et puis on les compose comme on
+[00:19:54] veut. Et ben ce petit bout en fait ce
+[00:19:57] qu'il dit c'est que il va aller regarder
+[00:19:58] par rapport à la date et la position GPS
+[00:20:01] enfin là où j'habite, la position du
+[00:20:04] soleil et il va le matin et la journée
+[00:20:06] me faire une couleur plutôt froide, un
+[00:20:08] blanc plutôt froid et le soir un blanc
+[00:20:09] plutôt chaud. Et alors du coup la
+[00:20:11] journée c'est extrêmement revigorant
+[00:20:13] puisqu'on a un blanc qui est qui est
+[00:20:15] hyper voilà engageant et le soir c'est
+[00:20:17] très cosy et alors ça moi
+[00:20:19] personnellement en terme de qualité de
+[00:20:20] vie c'est un bon
+[00:20:22] mais en gros en gros ça fait penser tu
+[00:20:23] sais aux voitures quand elles sont toute
+[00:20:26] option sais elles valent plus cher à la
+[00:20:28] revente que les voitures pas toute
+[00:20:30] option et donc en gros ce que tu veux
+[00:20:31] dire c'est tu veux au prix l'immobilier
+[00:20:33] en ce moment
+[00:20:34] tu prends
+[00:20:34] moi toute ma maison hein c'est assistant
+[00:20:37] j'ai mes radiateurs
+[00:20:38] j'ai ma consommation électrique parce
+[00:20:40] que j'ai Oui, une extension sur mon link
+[00:20:42] qui s'appelle Linky qui est plugé dessus
+[00:20:45] français
+[00:20:46] qui me permet d'avoir toute ma
+[00:20:48] consommation électrique en temps réel.
+[00:20:50] J'ai
+[00:20:52] évidemment un certain nombre de
+[00:20:53] lumières, voir quasiment toutes mes
+[00:20:55] lumières je pense juste en on off et
+[00:20:57] puis en en allumage. J'ai mes j'ai mes
+[00:21:00] volets. Ce que j'ai pas pour le moment,
+[00:21:02] c'est que j'ai pas de de truc de
+[00:21:03] consommation d'eau. Mais bon,
+[00:21:05] ça existe hein.
+[00:21:06] Je sais que ça existe, mais il faudrait
+[00:21:07] que j'ai un un truc sur ma vanne
+[00:21:09] principale. Ouais. Euh pour le moment,
+[00:21:10] j'ai pas j'ai pas l'air d'avoir un
+[00:21:12] problème d'eau important.
+[00:21:13] mais mais j'imagine le
+[00:21:15] business. Tu sais, il y en a beaucoup
+[00:21:16] plein ils achètent des apparts et il les
+[00:21:18] retape en terme de travaux pour les
+[00:21:19] revendre mais là tu les retapes pas, tu
+[00:21:21] les prends déjà fait et tu les juste tu
+[00:21:22] les réhausses à au software assistant
+[00:21:25] quoi. C'est vrai. Mais en vrai, il y a
+[00:21:26] quand même un petit problème avec home
+[00:21:27] assistant, c'est que c'est globalement
+[00:21:29] pas hébergé. Donc c'est à toi de
+[00:21:30] l'héberger. Euh et c'est pas toujours
+[00:21:33] Oui, mais tu le mets sur un petit Oui,
+[00:21:36] mais rien que les mises à jour et cetera
+[00:21:37] pour quelqu'un de pour quelqu'un de
+[00:21:40] Tu vends le service, tu [rires]
+[00:21:42] vends le service, tu vends le software.
+[00:21:43] C'est ce qu' a fait c'est ce que faire
+[00:21:45] voilà les créateurs,
+[00:21:46] les créateurs. Laura Merlin par exemple,
+[00:21:48] c'est un peu ce qu'il faisait, tu sais,
+[00:21:48] ils avaient tout leur système, je sais
+[00:21:50] pas si ça existe encore, qui était qui
+[00:21:51] était plus ou moins avec une sorte de
+[00:21:54] petite box en fait et de fait ce que tu
+[00:21:56] fais c'est dedans, c'est une sorte d'hom
+[00:21:57] assistant. Moi j'adore assistant, il y a
+[00:21:59] quand même deux trucs qui sont un peu
+[00:22:00] moins cool, c'est que quand tu veux
+[00:22:02] faire des scénarios compliqués, faut les
+[00:22:04] programmer avec un Yamel monstrueux
+[00:22:06] et tout est centralisé dans un fichier.
+[00:22:08] C'est c'est vraiment c'est vraiment pas
+[00:22:10] très très agréable à utiliser.
+[00:22:12] Est-ce que c'est du maison à Code ?
+[00:22:13] C'est du
+[00:22:14] en fait justement, il manque un éditeur,
+[00:22:16] il manque un éditeur visuel. Par
+[00:22:17] exemple, moi j'ai un truc où il y a
+[00:22:18] plusieurs j'ai besoin de de de
+[00:22:21] programmer plusieurs interrupteurs quand
+[00:22:22] il y en a un qui s'allume, l'autre
+[00:22:23] s'allume en même temps. Tu vois, c'est
+[00:22:25] un interrupteur qui appelle un autre
+[00:22:26] interrupteur et là, tu vois, tu es
+[00:22:27] obligé de faire si jamais ça s'est
+[00:22:28] allumé, à ce moment-là, l'autre doit
+[00:22:29] s'allumer et cetera. C'est vite
+[00:22:31] compliqué. Alors que tu vois, tuas en
+[00:22:33] théorie, tu as tu as un truc qui
+[00:22:34] s'appelle les zigbi. En zigby, tu as un
+[00:22:36] truc qui s'appelle groupe. Ça a jamais
+[00:22:37] été implémenté correctement par beaucoup
+[00:22:39] des device zigbi. Donc tu essayes de le
+[00:22:40] faire dans assistant et là tu te mets à
+[00:22:42] programmer. C'est c'est pas hyper user
+[00:22:45] friendly. J'attends
+[00:22:45] des fois. Ouais, des fois j'aimerais
+[00:22:47] bien
+[00:22:47] il y a N red, tu devrais regarder si tu
+[00:22:49] es un petit peu dans le truc, si tu
+[00:22:50] aimes un peu les workflow vraiment
+[00:22:52] compliqués, Node Red, ça sert à ça.
+[00:22:53] Ouais, justement. Donc voilà, je trouve
+[00:22:54] que ça c'est pas encore très bien très
+[00:22:57] bien fait. Par contre, c'est vrai que
+[00:22:59] c'est hyper quali, ça fonctionne
+[00:23:01] toujours. Tu as une communauté assez
+[00:23:04] incroyable et pire et c'est très rigolo,
+[00:23:06] c'est que tu as pas une communauté hom
+[00:23:07] assistant, tu as des communautés de
+[00:23:09] communauté. Donc par exemple, c'estd que
+[00:23:11] par exemple il y a il y a il y a une
+[00:23:13] partie he que beaucoup de gens qui
+[00:23:15] utilisent qui est donc Zigbi ou MQTT.
+[00:23:18] Donc c'est donc justement une passerelle
+[00:23:20] et en fait tu as une communauté qui
+[00:23:21] s'est créée juste sur un seul plugin qui
+[00:23:24] est utilisé par Hom assistant mais qui
+[00:23:25] peut être utilisé par d'autres. Donc en
+[00:23:26] fait c'est assez rigolo c'est que c'est
+[00:23:27] c'est une communauté deux communautés
+[00:23:30] avec le le cœur et ça j'ai rarement vu
+[00:23:31] dans l'open source.
+[00:23:32] C'est vraiment en plus un un pardon
+[00:23:34] c'est vraiment en plus un truc
+[00:23:35] extrêmement composable. Tout se branche
+[00:23:38] bien. Zigbit ou MQTT à ce niveau-là
+[00:23:40] maintenant c'est c'est un quasi monopole
+[00:23:41] le truc. Il gère absolument tout. Par
+[00:23:42] contre, petit coup de gueule euh et ça
+[00:23:44] s'appelle home assistant, c'est que là
+[00:23:46] on passe de Zigby à Mats euh et donc là
+[00:23:49] en fait tu vas perdre beaucoup de device
+[00:23:50] parce qu'il y a tout un système de
+[00:23:51] certification avec Matters et Sred et
+[00:23:54] bah justement IKEA passe à ce nouveau
+[00:23:56] format et ça c'est un peu embêtant parce
+[00:23:58] que tu vas perdre une partie un peu où
+[00:24:00] tu allé tu allé acheter des capteurs
+[00:24:02] complètement bizarres sur AliExpress ou
+[00:24:06] par exemple Linky
+[00:24:08] et donc là c'est un bêtant c'est tout un
+[00:24:09] système de certification de
+[00:24:11] professionnalisation Et ça c'est un peu
+[00:24:13] moins rigolo. Ce qui est en plus pas
+[00:24:15] incroyable puisque à la base mateur
+[00:24:17] justement c'est fait pour une optique
+[00:24:19] d'interopérabilité
+[00:24:21] parce que l'idée c'était qu'il y avait
+[00:24:22] que H assistant et qu'à un moment donné
+[00:24:23] bah les gens ils veulent tu vois un
+[00:24:25] constructeur il veut dire bah moi aussi
+[00:24:26] mon truc il est interopérable mais et
+[00:24:29] d'ailleurs je profite un petit peu
+[00:24:30] d'ailleurs pour faire un pousser un
+[00:24:32] petit coup de gueule je peuxy
+[00:24:36] la
+[00:24:37] non si mais pour le coup euh contre un
+[00:24:39] constructeur en particulier qui
+[00:24:40] s'appelle Velux s'il vous plaît
+[00:24:43] Vux Ouais fais les Vux, ils ont un
+[00:24:47] protocole euh radio qui s'appelle IO
+[00:24:49] home control qui est fermé de chez fermé
+[00:24:52] qui est pas interopérable. Le seul moyen
+[00:24:54] si tu veux contrôler tes véux
+[00:24:56] avec home assistant c'est via une gate
+[00:24:58] cloud à la con chez eux qui tombent de
+[00:25:00] temps en temps. Euh il faut que tu
+[00:25:02] achètes un boîtier à eux qui se
+[00:25:03] connectent sur internet à leur serveur
+[00:25:05] truc qui coûte à l'époque tu avais un
+[00:25:07] truc qui coûtait que 70 € maintenant
+[00:25:09] c'est 300 balles ou 200 balles, je sais
+[00:25:11] plus. Euh donc il y a un effort qui
+[00:25:13] s'est qui s'est créé pour Reverse
+[00:25:14] Engineer le protocole protocole. Ouais.
+[00:25:16] Ouais. qui s'appelle IO IO I own Control
+[00:25:20] pardon. C'est un c'est un channel
+[00:25:22] Telegram mais franchement c'est et j'ai
+[00:25:25] remarqué d'ailleurs que Velux c'est un
+[00:25:27] peu le quasi monopole des des volets
+[00:25:30] roulants.
+[00:25:31] Euh il y a évidemment il y a pas que eux
+[00:25:33] mais un moment en France c'était assez
+[00:25:35] populaire. Il y avait Somfi, je pense ça
+[00:25:36] continue pas mal.
+[00:25:37] Bah Somfi, c'est pareil. C'est I c'est
+[00:25:39] IO contrôle ça. Il faudrait qu'il arrête
+[00:25:41] au vrai les gars. On veut contrôler nos
+[00:25:44] nos volets avec home assistant. En fait,
+[00:25:47] tu sais, ils veulent ils veulent avoir
+[00:25:48] un business model comme tout ou c'est
+[00:25:50] une subscription et donc
+[00:25:52] mais ouais, mais si tu veux moi le fait
+[00:25:53] de de m'enregistrer pour ouvrir mes
+[00:25:55] volets avec mon téléphone,
+[00:25:58] alors en plus ça pas d'accord mais j'ai
+[00:26:00] j'ai le problème, j'ai un radiateur qui
+[00:26:03] était contrôlable en Bluetooth euh et
+[00:26:06] euh bah tu sais quoi ? À un moment leur
+[00:26:09] app, elle a pas été mise à jour pour
+[00:26:13] iOS 26.
+[00:26:17] et en fait les bouts plus. Donc en fait
+[00:26:20] ce que j'ai fait c'est que j'ai dégagé
+[00:26:21] leur truc et j'ai connecté directement.
+[00:26:23] Mais tu vois c'est moi je peux le faire
+[00:26:25] la plupart des gens peuvent pas le faire
+[00:26:26] et ça je trouve ça assez embêtant.
+[00:26:29] Et ben écoutez pareil home assistant.
+[00:26:31] Alors vous avez vu ça a l'air d'être un
+[00:26:34] assez gros système. Moi je dirais un s
+[00:26:35] d'internet des objets mais des
+[00:26:36] communautés aussi un inter l'open source
+[00:26:39] de la maison mais de la maison. OK.
+[00:26:41] L'open source de la maison l'OS de la
+[00:26:44] maison quoi.
+[00:26:45] En bienfait.
+[00:26:47] En bienfait.
+[00:26:47] Ouais. Et alors que certains sont mal
+[00:26:49] faits, ils connectent un peu.
+[00:26:50] Et pour te dire, moi je paye hein euh
+[00:26:52] Nabou Kaza qui est la parce que les gens
+[00:26:53] qu' fait hom assistant, ils sont dit à
+[00:26:54] un moment donné, il faut quand même que
+[00:26:56] ça vive.
+[00:26:56] Ils ont fait une boîte qui s'appelle
+[00:26:57] Nabukaza. Alors
+[00:26:59] toi tu payes, tuas pas dit
+[00:27:00] je paye 5 balles par mois. Euh pas pour
+[00:27:02] les services de Nabouaza parce qu'il y a
+[00:27:04] des services que tu as obtiens.
+[00:27:05] J'en ai rien à Moi c'est pour
+[00:27:07] soutenir. Je veux que ça vive parce que
+[00:27:08] ça change ma vie. Et je peux te dire
+[00:27:10] pour te pour te dire un petit peu où
+[00:27:12] j'ai poussé le point chez moi tous les
+[00:27:14] interrupteurs quand tu appuies c'est pas
+[00:27:15] un truc zigbit, c'est direct, c'est une
+[00:27:18] automation dans automass assistant qui
+[00:27:20] dit "Ah siê interrupteur là et ben c'est
+[00:27:22] rock solide parce que les interrupteurs
+[00:27:24] tu vois quand ça marche pas tu vois
+[00:27:27] voilà donc non longue vie à eux et
+[00:27:31] franchement 5 balles par mois enfin
+[00:27:33] c'est
+[00:27:33] Ah bah non mais c'est ça vaut le coup
+[00:27:35] hein ! Ça vaut le coup." Bah voilà,
+[00:27:36] c'est du vol. [rires]
+[00:27:38] Ça c'est un peu c'est un peu comme
+[00:27:40] comment il s'appelait le c'était Charlie
+[00:27:42] Hebdo. C'est non Arakiri. Arakiri
+[00:27:46] c'était à l'époque Arakiri 10 francs. Si
+[00:27:48] vous si vous pouvez pas le payer,
+[00:27:50] volez-le. Voilà, c'était ça. C'était ça
+[00:27:51] [rires] le c'était ça leur baseline qui
+[00:27:53] avait écrit sur le truc.
+[00:27:57] Moi, je voulais parler d'un projet open
+[00:27:59] source qui a été développé bah par bah
+[00:28:02] par le l'État français qui s'appelle
+[00:28:05] Doc. Alors, Doc, ça fait partie de la
+[00:28:06] suite numérique. C'est plusieurs C'est
+[00:28:08] plusieurs logiciels plusieurs logiciels
+[00:28:10] pour collaborer. Mais vraiment Doc,
+[00:28:12] c'est quoi ? C'est le Google Doc. Google
+[00:28:14] Doc un peu ou le Microsoft Office 365.
+[00:28:18] Euh voilà. Mais pour les services de
+[00:28:20] l'État, alors c'est open source, ça peut
+[00:28:21] ça peut être mis partout mais c'est vrai
+[00:28:23] que ça a été implémenté directement pour
+[00:28:24] les services de l'État pour que les
+[00:28:25] services de l'État collaborent entre
+[00:28:26] eux. Il y a quoi ? Il y a édition de
+[00:28:28] texte. Il y en a qui disent c'est un
+[00:28:29] Ocean, il y en a qui disent c'est un
+[00:28:30] Google Docs. Je sais pas, tuas tu as
+[00:28:32] essayé ?
+[00:28:32] Ouais. Ouais. Bah moi je connais bien.
+[00:28:33] C'est fait par les gens de la Dinum. Euh
+[00:28:35] pour le moment, on n'est pas encore au
+[00:28:36] niveau Google Docs. Ça ressemble plus à
+[00:28:38] une sorte de de ouais de wiki+. Euh
+[00:28:42] c'est très cool. Euh ça va parce que moi
+[00:28:46] mon avis euh euh assez fort c'est qu'il
+[00:28:48] y a beaucoup trop de gens qui utilisent
+[00:28:49] un traitement de texte compliqué alors
+[00:28:51] qu'en fait euh ils ont besoin d'un
+[00:28:53] markdown, c'estàd. Et puis euh même j'ai
+[00:28:55] même tendance à dire que en fait il y a
+[00:28:56] des gens il faudrait enfin beaucoup de
+[00:28:58] gens faut arrêter de leur donner un
+[00:28:59] traitement de texte parce qu'ils font
+[00:29:00] des trucs absolument euh
+[00:29:03] très compliqués qui sont durs à lire qui
+[00:29:05] sont pas accessibles alors que un format
+[00:29:06] texte euh c'est pas mal. Et c'est vrai
+[00:29:08] que bah toute la toute la partie notion
+[00:29:11] et puis qu'on a eu aussi avec Cryptad et
+[00:29:13] cetera qui qui sont des traitements de
+[00:29:15] texte plus simples. Euh et je pense que
+[00:29:17] notamment pour les services de l'État
+[00:29:18] c'est pas mal. On n'est pas encore au
+[00:29:20] niveau Google Doc mais on va on va y
+[00:29:21] arriver. En ce qui concerne 90 % des
+[00:29:23] Google Docs que j'ai dans les boîtes où
+[00:29:26] où j'allais où il y a tu sais tous les
+[00:29:27] trucs de review de produits et tout
+[00:29:29] c'est des Google Docs. 90 % c'est il y a
+[00:29:32] pas d'histoire de traitement de texte,
+[00:29:34] c'est vraiment un O
+[00:29:36] en fait en fait d'ailleurs ce dont tu as
+[00:29:37] besoin c'est quasiment juste une sorte
+[00:29:39] de markdown avec des commentaires.
+[00:29:41] C'estd pouvoir commenter et pouvoir dire
+[00:29:44] et après Google Doc il a un truc génial
+[00:29:46] qui est cette sa partie collaborative.
+[00:29:48] Ouais la partie collaborative. Tu peux
+[00:29:49] partager un document avec plein de gens.
+[00:29:51] Ils peuvent ils peuvent traiter le
+[00:29:52] document en même temps. Ils gèrent la
+[00:29:54] synchronisation de manière assez assez
+[00:29:56] puissante.
+[00:29:56] C'est ça pour moi c'est comme dit JB euh
+[00:30:00] 80 et encore 90 je pense que je sais
+[00:30:01] plutôt 99 % des usages. Tu as pas besoin
+[00:30:04] du formatting avancé.
+[00:30:07] Tous les trucs de mise en forme c'est
+[00:30:09] complètement pour moi dans la plupart
+[00:30:10] des cas orthogonal au contenu en
+[00:30:12] lui-même. Et puis Doc quand c'est sorti
+[00:30:13] sur Hacker News, ils avaient eu je vois
+[00:30:15] plus de 2000 2000 votes. Enfin vraiment
+[00:30:16] ça a été genre un gros bou
+[00:30:18] c'est super. Bravo ! Ça a été un gros
+[00:30:20] point
+[00:30:20] en fait. Surtout ce qui est bien plus
+[00:30:22] que le projet, c'est de se rendre compte
+[00:30:23] que c'est que l'État qui est quand même
+[00:30:25] capable de dépenser 300 millions d'euros
+[00:30:28] pour la payitair et que ça marche pas.
+[00:30:31] 330 millions pour la paye de l'éducation
+[00:30:33] et ça marche pas dernièrement. 253
+[00:30:35] millions. Non mais il faut le dire. 253
+[00:30:37] millions pour le dépôt de plainte de la
+[00:30:40] de la police et ça ne fonctionne pas.
+[00:30:42] est capable quand même de se dire "Ah,
+[00:30:44] peut-être que je pourrais faire mes
+[00:30:44] propres logiciels plutôt que d'utiliser
+[00:30:46] des prestats externes et des cabinets de
+[00:30:48] conseil externes qui utilisent des
+[00:30:49] prestats qui des prestats et des
+[00:30:51] prestats et prestat."
+[00:30:52] Tu voudrais dire qu'ils auraient intérêt
+[00:30:53] à faire en sorte que ça ça coûte de plus
+[00:30:54] en plus cher Jean-Baptiste. Je comprends
+[00:30:56] pas. Je je vais pas rentrer parce que je
+[00:30:58] vais pas rentrer dans le débat
+[00:30:59] évidemment. Enfin, tu vois quelqu'un qui
+[00:31:01] te vend du jour homme, bah en fait il te
+[00:31:03] vend du Jour homme et donc lui son
+[00:31:04] objectif c'est avoir plus de jour homme.
+[00:31:06] Là c'est quand même un service de l'État
+[00:31:08] qui se met à développer et ça c'est
+[00:31:09] vraiment fort. On avait déjà eu le début
+[00:31:11] he avec autour de Datalab, Open Goove et
+[00:31:15] cetera autour de ce qui avait été fait
+[00:31:16] en riverdier tout ça. Il y avait déjà eu
+[00:31:18] un premier début et là il y avait étalab
+[00:31:21] et et là il y a un vrai sujet de OK on y
+[00:31:23] va. Donc là c'est la Dinum donc c'est
+[00:31:25] les services centraux. Je sais qu' il y
+[00:31:27] a la NCT donc les collectivités
+[00:31:30] territorielles qui commencent à regarder
+[00:31:31] ça et donc c'est c'est assez intéressant
+[00:31:33] de en tout cas moi j'aime bien la
+[00:31:35] philosophie de OK maintenant peut-être
+[00:31:37] que l'État il pourrait faire des choses.
+[00:31:38] C'est courageux en vrai.
+[00:31:39] Non c'est c'est ils sont fait taper
+[00:31:40] dessus.
+[00:31:41] Ah bah oui ouais je dis ils sont fait
+[00:31:44] taper dessus parce que quoi ça p ça
+[00:31:45] pouvait rentrer en en compétition avec
+[00:31:47] un écosystème déjà existant. Exet, c'est
+[00:31:50] exactement.
+[00:31:50] Mais moi je dis souvent quand quand tu
+[00:31:51] as l'intention de faire beaucoup mieux
+[00:31:52] et que tu fais beaucoup mieux à la fin,
+[00:31:54] ben tu avais raison d'y aller quoi.
+[00:31:55] C'est c'est à la fin de la force. Alors
+[00:31:57] oui, mais tu as toujours une question tu
+[00:31:58] as une question de tu as une question de
+[00:32:00] de moyen. C'estd que si tu arrives à
+[00:32:01] l'état quand tu as un mastodonde qui
+[00:32:03] arrive qui son dans un sujet, tu avais
+[00:32:05] des éditeurs euh qui qui vont qui sont
+[00:32:08] pas contents parce que tu arrives sur
+[00:32:09] leur sur leur projet. Moi, moi je pense
+[00:32:11] qu'il y a un vrai besoin. Euh le
+[00:32:14] problème c'est de le problème c'est que
+[00:32:17] l'ordre de grandeur de l'investissement
+[00:32:19] pour faire un Office 365 ou un un Google
+[00:32:23] Doc Drive, c'est 1 milliard d'euros. Et
+[00:32:25] là, personne a encore compris, c'est 1
+[00:32:27] milliard d'euros. C'est dire que tu peux
+[00:32:29] tu peux
+[00:32:30] attends tu parles à ISO fonctionnalité
+[00:32:32] même même enfin d'abord un les
+[00:32:35] fonctionnalités elles sont pas forcément
+[00:32:37] incroyables même dans Google Doc mais
+[00:32:39] même l'investissement c'est ce genre
+[00:32:40] d'ordre de grandeur parce que si jamais
+[00:32:43] tu veux avoir une synchronisation une
+[00:32:46] fédération avoir des gens là c'est
+[00:32:48] facile c'est l'état qui discute dans
+[00:32:49] l'état mais quand c'est une boîte qui
+[00:32:51] discute avec l'État donc Google Doc tu
+[00:32:52] peux faire tuinvite n'importe qui. Donc
+[00:32:54] c'est vraiment hyper interopérable.
+[00:32:57] Certes, toujours dans un dans un dans un
+[00:32:59] endroit maîtrisé par Google, mais
+[00:33:02] l'ordre de grandeur pour faire ça bien,
+[00:33:03] c'est très élevé et notamment les gens
+[00:33:06] et et politique en France et à l'Europe
+[00:33:08] commencent à comprendre que on parle
+[00:33:09] d'un tu un ordre de grandeur, c'est un
+[00:33:11] milliard. Un navigateur, l'ordre de
+[00:33:13] grandeur de l'investissement pour faire
+[00:33:14] un navigateur web, c'est un milliard
+[00:33:16] entre 1 à 5 milliards.
+[00:33:17] Tout est un milliard. Tout est un
+[00:33:18] milliard.
+[00:33:19] Non, non, mais une suite bureautique.
+[00:33:21] Ouais, tu vois. Et donc il faut
+[00:33:22] comprendre que les investissements mais
+[00:33:23] en même temps
+[00:33:24] après le diable est dans des détails
+[00:33:25] comme toujours hein euh
+[00:33:25] mais ils ont recruté des bons aussi
+[00:33:26] enfin en tout cas toute la chaîne que ça
+[00:33:28] soit mais c'est sûr que
+[00:33:30] que c'est qui c'est il y a il y a
+[00:33:31] Sylvain Zimmer
+[00:33:33] il y a Samuel il y a Pierre et cetera
+[00:33:35] donc ce sont des gens qui sont capables
+[00:33:37] de faire les choses euh et surtout pas
+[00:33:40] juste capable techniquement capable de
+[00:33:41] monter une vision qui va être validée
+[00:33:44] par donc là la dinium donc les services
+[00:33:46] de l'État et notamment du premier
+[00:33:48] ministre. Donc pour moi le le le truc où
+[00:33:51] j'applaudis le plus, c'est pas trop la
+[00:33:52] partie technique bizarrement, mais c'est
+[00:33:54] vraiment la partie sûr la partie transf,
+[00:33:55] tu arrives, tu arrives à vendre une
+[00:33:57] vision, tu arrives à trouver les
+[00:33:58] budgets, tu arrives à motiver des gens,
+[00:34:00] tu arrives à le déployer avec une
+[00:34:03] approche relativement produit, c'est
+[00:34:05] dire avec un résultat orienté et une
+[00:34:07] itération et une création de communauté.
+[00:34:09] Donc vraiment l'inverse de ce que fait
+[00:34:10] habituellement l'État pour les projets
+[00:34:12] informatiques à plusieurs centaines de
+[00:34:13] millions quoi.
+[00:34:14] Ouais. Puis j'ai envie de dire euh enfin
+[00:34:16] ça marche. Donc en plus non seulement
+[00:34:19] il fallait le faire mais en plus tout ce
+[00:34:20] qu'on dit euh à postériori ils ont
+[00:34:22] réussi les services d'état tomb dessus.
+[00:34:25] Bravo.
+[00:34:26] Non donc félicitations à eux. Donc Doc
+[00:34:28] qui fait partie de la suite la suite
+[00:34:29] numérique. Pareil lien en commentaire il
+[00:34:32] reste un dernier tour. Tu veux y aller
+[00:34:33] JB ?
+[00:34:37] En fait, moi ce qui m'intéresse aussi,
+[00:34:39] c'est un projet que les gens connaissent
+[00:34:40] pas trop qui s'appelle Nextgraf, euh qui
+[00:34:42] est justement euh euh un projet de
+[00:34:46] collaboration chiffrée. C'estàd que
+[00:34:48] justement quand tu vois Google Doc et
+[00:34:49] qui est plutôt qui est plutôt bien fait,
+[00:34:51] euh c'est que la force de Google Doc,
+[00:34:53] c'est vraiment la collaboration plus que
+[00:34:56] plus que la mise en forme. Et c'est ce
+[00:34:58] qu'on appelle
+[00:35:01] des CRDT. C'est une façon où chacun peut
+[00:35:03] faire une petite modification et cette
+[00:35:05] modification, elle va se répliquer à
+[00:35:07] tous les gens qui regardent le le
+[00:35:09] document. Euh c'est la synchro
+[00:35:11] collaborative, c'est un peu ça que tu
+[00:35:13] comm
+[00:35:13] c'est la synchro collaborative, c'est
+[00:35:15] euh qui te dit par exemple, ça marche
+[00:35:17] comment ? Ça te dit bah Steve, il a
+[00:35:19] modifié ce mot et il l'a mis en gras. Et
+[00:35:21] en fait tu as une façon de d'écrire en
+[00:35:23] disant Steve ce mot en gras et c'est
+[00:35:26] envoyé ensuite à tout le monde pour
+[00:35:27] faire de la collaboration.
+[00:35:28] Parce que tu as des soucis de quand même
+[00:35:29] de synchro, de cohérence de qui a édité
+[00:35:31] avant qui
+[00:35:32] voilà parce que si tu as plusieurs à
+[00:35:34] éditer un document bah s'il y a
+[00:35:35] quelqu'un qui le met en gras, l'autre le
+[00:35:36] met en itallique en fait tu as un
+[00:35:39] conflit
+[00:35:39] parce qu'on est trois sur la même
+[00:35:41] cellule spread sheet et qu'on essaie
+[00:35:42] tous de modifier en même temps quoi.
+[00:35:43] Exactement. Et donc c'est ce qu'on
+[00:35:44] appelle les CRDT. Euh et la plupart de
+[00:35:47] ces CRDT ne sont pas chiffrés. Or euh
+[00:35:49] là, ça arrive sur l'idée de d'être
+[00:35:51] capable de faire du chiffrement end
+[00:35:52] toend.
+[00:35:53] C'est-à-dire que euh la le serveur n'a
+[00:35:57] pas accès au document. Donc c'est
+[00:35:58] vraiment euh si jamais on échange un
+[00:36:00] document tous les trois euh ça utilise
+[00:36:03] un peu de chiffrement qui fait que seul
+[00:36:05] nous trois pourrons y accéder avec notre
+[00:36:08] notre wallette, avec nos notre
+[00:36:10] gestionnaire de clés. Euh et tout va
+[00:36:13] être chiffré y compris toutes les
+[00:36:15] petites modifications. Donc tu vois
+[00:36:16] c'est et surtout ça fonctionne de telle
+[00:36:18] façon que tu puisses avoir si jamais on
+[00:36:21] rajoute quelqu'un qui va accepter au
+[00:36:24] document, il va aussi récupérer les clés
+[00:36:26] pour être capable de lire document. Et
+[00:36:27] quand tu enlèves quelqu'un en fait, il a
+[00:36:29] plus accès à la suite de document et
+[00:36:31] tout ça sans que le serveur central soit
+[00:36:32] au courant. Et ça c'est très très fort
+[00:36:35] parce que pour moi c'est le futur de
+[00:36:36] justement la suite numérique, c'est
+[00:36:38] d'utiliser des choses comme ça où
+[00:36:40] vraimentas tu as de la la
+[00:36:42] confidentialité end to end. Si tu veux
+[00:36:45] pas de confidentialité, bah tu en as pas
+[00:36:47] mais au moins c'est capable de le faire.
+[00:36:48] Et pour le moment, je crois pas qu'il y
+[00:36:50] ait qui que ce soit au monde qui soit
+[00:36:51] capable de faire euh euh de la CRDT
+[00:36:54] chiffrée fédérée.
+[00:36:56] Ça active des quand même des sacrés euh
+[00:36:58] use case. Euh
+[00:37:00] bah en fait surtout une fois que tu as
+[00:37:01] ça euh tu vas pouvoir euh réfléchir à
+[00:37:04] faire des des applis. toutes tes applis
+[00:37:06] web, elles pourraient totalement chiffré
+[00:37:08] du navigateur au navigateur.
+[00:37:10] Parce que moi, il y avait un mec de chez
+[00:37:10] Apple qui m'avait dit que ils avaient
+[00:37:12] énormément galéré pour sur iCloud, sur
+[00:37:13] la suite iCloud, qui note iCloud tout ça
+[00:37:16] parce que vu qu'il s'était chiffré et
+[00:37:17] qu'il voulaient pas et qui voulaient pas
+[00:37:18] regarder les données, ils avaient
+[00:37:20] énormément de mal à faire de la
+[00:37:21] collaboration. Exactement. Exactement.
+[00:37:23] C'est et euh et et d'ailleurs enfin la
+[00:37:27] difficulté
+[00:37:28] c'était très lent d'ailleurs je me
+[00:37:28] rappelle c'était hyper lent pour faire
+[00:37:30] des modifications sur qui cloud à
+[00:37:31] plusieurs. C'était vraiment
+[00:37:32] en fait c'est très compliqué parce qu'il
+[00:37:34] faut en fait avoir ce qu'on appelle un
+[00:37:35] snapshot du du document et puis en plus
+[00:37:38] que tu puisses
+[00:37:40] amener tes modifications une par une.
+[00:37:43] Donc voilà assez cool comme projet.
+[00:37:44] OK. Next. Next graph. Ça a l'air super
+[00:37:46] solide et puis ça a l'air d'ouvrir plein
+[00:37:48] de plein d'opportunités. Steve
+[00:37:54] et ben moi c'était un truc bon un peu
+[00:37:56] geicos c'est désolé les gars. Bah
+[00:37:59] tu es au bon endroit hein.
+[00:38:00] Euh voilà ça s'appelle à la patec donc
+[00:38:02] ici donc [rires]
+[00:38:03] euh non s'appelle
+[00:38:05] à la Philippe. Oh très bien très bien.
+[00:38:07] Ça s'appelle Ghosti. Euh Ghost c'est
+[00:38:10] quoi ? C'est un nouveau terminal enfin
+[00:38:11] nouveau. Il est pas nouveau en terme de
+[00:38:13] temporalité mais en tout cas sur le
+[00:38:15] marché des terminaux des ce qu'on
+[00:38:16] appelle des terminal.
+[00:38:18] Euh c'est un petit peu le nouvel entrant
+[00:38:20] euh et j'adore en fait. C'est fait par
+[00:38:24] un mec qui s'appelle Mitchel Ashimoto
+[00:38:26] qui est
+[00:38:26] Tu connais le nom de tous les mecs qui
+[00:38:27] font tous les
+[00:38:28] Non, je le connais pas lui. Enfin vite
+[00:38:30] fait voilà mais c'était le le fondateur
+[00:38:32] de Hashi Corp pour ceux qui connaissent.
+[00:38:34] Voilà
+[00:38:34] d'ord
+[00:38:35] qui voilà il a pris ses il a pris ses
+[00:38:38] 9-0 et puis il s'est dit tiens sur quoi
+[00:38:40] je pourrais geeker
+[00:38:43] et il s'est dit je vais faire un
+[00:38:44] émulator un terminal émulator sans
+[00:38:47] compromis.
+[00:38:48] Et donc il a et il se trouve qu'il a
+[00:38:49] fait ça en zig. Bon au final il a fait
+[00:38:51] l'émulateur le plus le terminal émulator
+[00:38:53] le plus rapide. C'est devenu maintenant
+[00:38:54] depuis presque 1 an plus d'un an mon
+[00:38:57] émulateur mon terminal de choix. Je sais
+[00:38:59] pas si tu utilises toi JB
+[00:39:01] bien sûr
+[00:39:01] mais c'est très très solide. Il y a une
+[00:39:03] attention au détail qui est quand même
+[00:39:06] très très forte. Euh,
+[00:39:08] il a le temps avec ce qu'il a vendu. Il
+[00:39:10] a le temps lui he c'est ce qu'il a
+[00:39:11] vendu. Il a dit bon [rires] moi j'ai le
+[00:39:12] temps. D'ailleurs, c'est resté je crois
+[00:39:14] un an et demi 2 ans en béta privé donc
+[00:39:17] on se le passait sous le manteau en mode
+[00:39:18] tu as pas une build et tout machin. Et
+[00:39:21] c'est c'est vachement bien. Moi ça
+[00:39:23] change ma vie parce que ça on se rerend
+[00:39:26] compte un petit peu de en fait
+[00:39:27] les émulateurs de terminaux ça peut être
+[00:39:29] très rapide et puis voilà pour ceux toi
+[00:39:31] tu es soit c'est que tu passes ta vie
+[00:39:32] dans le terme moi je suis quand même
+[00:39:34] fait partie des gens qui ont un éditeur
+[00:39:35] qui est pas dans le terme
+[00:39:36] dans le terme terminal
+[00:39:37] dans le terminal pardon dans le terminal
+[00:39:39] là
+[00:39:39] euh
+[00:39:41] mais moi moi je code toujours sur Vim et
+[00:39:44] je suis toujours dans mon terminal
+[00:39:45] toi tu m'avais dit à l'époque ton setup
+[00:39:46] c'est Vim Mut
+[00:39:48] ouais
+[00:39:48] toujours. Alors Mut, non,
+[00:39:50] ça y est, ça y est, tu as
+[00:39:52] J'ai plus Mut. Mais oui.
+[00:39:53] Ah, Mut, attends, pour info, Mut, c'est
+[00:39:54] le pour les emails.
+[00:39:55] Ouais, c'est pendant très longtemps.
+[00:39:56] Euh, en fait euh je je gère beaucoup
+[00:39:58] beaucoup d'email et donc j'ai besoin
+[00:40:00] d'avoir un système d'email rapide. Euh
+[00:40:02] pour le moment, le seul truc que j'avais
+[00:40:03] trouvé bien rapide, c'était MUT. Euh
+[00:40:05] maintenant, j'ai Fast Mail qui est
+[00:40:06] vraiment rapide. D'accord.
+[00:40:08] Euh mais moi je code dans Vim, moi
+[00:40:11] j'utilise quand j'utilise des outils DI,
+[00:40:13] c'est des outils en ligne de commande.
+[00:40:15] Donc moi je passe ma vie quand je code
+[00:40:16] dans lig de commande.
+[00:40:17] Ouais parce que on avait une question là
+[00:40:19] il y a de semaines dans des
+[00:40:20] commentaires, c'était bon parlons de
+[00:40:22] choses sérieuses. Vim ou Max quoi tu
+[00:40:23] vois ? Aï
+[00:40:24] voilà et j'ai répondu pas de religion
+[00:40:28] il y a plus de débat tu vois.
+[00:40:30] Il y a Vim et puis Vim quoi
+[00:40:33] voilà [rires] tu vois en même temps il y
+[00:40:34] a jamais eu de débat. Moi, j'ai lancé
+[00:40:36] Vim un jour et euh bah je devais avoir
+[00:40:38] peut-être, je sais pas, 17 18 ans puis
+[00:40:41] c'est toujours en train de tourner. Je
+[00:40:42] sais pas réussi à sortir. J'ai mis
+[00:40:44] l'ordinateur, je l'ai mis dans une boîte
+[00:40:46] parce que je sais pas comment sortir.
+[00:40:47] Donc tant pis, j'ai condamné
+[00:40:48] l'ordinateur, on a fait une maison
+[00:40:49] autour et puis
+[00:40:50] b voilà. Choisissez vous aussi Vim ou
+[00:40:52] IAX pour ce
+[00:40:53] Non mais ouais. Non, le terminal c'est
+[00:40:54] quand même voilà l'endroit où on passe
+[00:40:56] notre notre vie. Euh en plus
+[00:40:58] entrepreneur, il y a le terminal des
+[00:41:00] avions, don on passe notre vie puis a le
+[00:41:02] terminal sur lequel des deux je préfère
+[00:41:04] hein. [rires]
+[00:41:05] Non mais il y a un vrai truc où on ça
+[00:41:07] fait plaisir de voir puis surtout ce
+[00:41:10] focus quand même sur vraiment mais
+[00:41:14] obsessif sur la performance et
+[00:41:16] et surtout il a pris quand même quelques
+[00:41:18] parties prix où il a vraiment décidé de
+[00:41:21] pas suivre ce que tout le monde lui
+[00:41:22] disait, tout ce que tout le monde
+[00:41:23] faisait avant. Et donc notamment dans
+[00:41:24] dans les émulateurs de terminal, enfin
+[00:41:27] la ligne de commande he pour les gens
+[00:41:29] normaux. Euh
+[00:41:31] il y a beaucoup beaucoup de d'historique
+[00:41:34] de compatibilité avec des terminaux qui
+[00:41:37] n'existent plus euh mais on a toujours
+[00:41:39] fait comme ça et cetera et là il arrive
+[00:41:40] en disant bah en fait j'ai plus besoin
+[00:41:42] de
+[00:41:42] Ouais. Ouais. Bah il a il a revendu à je
+[00:41:44] sais pas combien de milliards mec. qui
+[00:41:45] peut être bon ben dictateur quoi. Il le
+[00:41:46] design, il fait ce qu'il veut, il a des
+[00:41:48] choix très opinionated et il s'en fout
+[00:41:50] quoi.
+[00:41:51] Il dépend pas d'un d'un sponsor
+[00:41:54] Foundation quoi.
+[00:41:55] Voilà. Absolument. Puis ça puis ça il y
+[00:41:57] a un petit peu alors après c'est un peu
+[00:41:58] le cas aussi on voit avec beaucoup de
+[00:42:00] projets.
+[00:42:01] Alors c'était pas volontaire mais c'est
+[00:42:03] un peu le ton un peu sous-jacent de
+[00:42:05] beaucoup de projets qu'on voit avec des
+[00:42:06] des cris en zig. C'est vraiment ce focus
+[00:42:09] et évidemment ce résultat de performance
+[00:42:12] un peu next level. on a l'impression de
+[00:42:14] retrouver euh de vraiment de retrouver
+[00:42:18] voilà un nouveau, on va dire respiration
+[00:42:21] sur la perf quoi et surtout sur un truc
+[00:42:24] interactif de l'être humain, c'est quand
+[00:42:25] même c'est quand même trop chouette
+[00:42:26] quoi.
+[00:42:27] Et ça s'appelle Ghost.
+[00:42:28] Ghost.
+[00:42:29] Donc Ghost, pareil, lien en description
+[00:42:31] et en commentaire.
+[00:42:36] Euh moi, je voulais parler d'un projet
+[00:42:38] qui s'appelle Gnome. Alors, c'est Google
+[00:42:39] qui a sorti ça en 2023. Alors, c'est pas
+[00:42:41] Gnome le projet open source
+[00:42:44] que connu. Euh là, c'est vraiment un
+[00:42:46] projet gnome. C'est sur les matériaux
+[00:42:47] parce que moi je suis ingénieur
+[00:42:48] matériaux de formation, je rappelle
+[00:42:49] hein, tout ça tout ça. Donc donc voilà,
+[00:42:51] mais donc parce que vraiment en dessous
+[00:42:53] du hardware, il y a vraiment la couche
+[00:42:54] physique, hein. C'est les matériaux et
+[00:42:55] les nouveaux matériaux, il permettent
+[00:42:56] d'obtenir des nouvelles performances,
+[00:42:58] fonctionnalités qu'on retrouve plus tard
+[00:43:00] dans le software, quoi. Un peu ce qu'on
+[00:43:01] disait, le le bon hardware, ça fait le
+[00:43:03] bon software et le bon hardware, c'est
+[00:43:04] aussi de la des bons matériaux, quoi. Et
+[00:43:07] aujourd'hui à peu près une 48000
+[00:43:09] cristaux connus en en chimie. On parle
+[00:43:12] de matière organique ou inorganique.
+[00:43:14] Organique qui contient du carbone,
+[00:43:15] inorganique qui contient pas de carbone.
+[00:43:17] Et les cristaux de matière inorganique,
+[00:43:19] on en connaî 48000. Et là Google, ils
+[00:43:21] ont fait un projet diagénérative avec
+[00:43:23] les les bons modèles physiques, enfin
+[00:43:25] physique, chimie. Enfin bon, ceux qui
+[00:43:27] savent ceux qui font la physique savent
+[00:43:28] que la chimie c'est la physique mais
+[00:43:30] [rires] tiens, ça prend ça. Preuve de
+[00:43:32] chimie de de terminal.
+[00:43:33] La chimie, c'est la vie. Ouais, [rires]
+[00:43:36] mais l'idée c'est que ils ont généré à
+[00:43:38] peu près 2 millions de nouveaux
+[00:43:40] matériaux qui sont théoriquement
+[00:43:42] faisables. Donc de n 2 millions de
+[00:43:44] nouveaux cristaux qui sont théoriquement
+[00:43:45] faisables. Il y en a à peu près 400000
+[00:43:47] qui sont réalisables aujourd'hui, qui
+[00:43:50] sont vraiment réalisables et qui sont
+[00:43:51] considérés comme stables. Donc ça c'est
+[00:43:53] intéressant. Donc c'est magin on est
+[00:43:55] quasiment à x 10 l'existence de tous les
+[00:43:57] les cristaux connus. Donc tu vois, c'est
+[00:43:59] assez intéressant et ce qui est drôle,
+[00:44:00] c'est qu'ils ont même fait un modèle, un
+[00:44:02] IALAB pour les générer euh
+[00:44:06] automatiquement, pour les générer en
+[00:44:07] vrai, quoi. Donc donc c'est assez
+[00:44:08] intéressant, c'est open source et il y a
+[00:44:10] des start-ups en France qui qui se
+[00:44:11] lancent aussi dans la génération de
+[00:44:12] matériaux
+[00:44:13] et donc là c'est plutôt inorganique.
+[00:44:15] Ouais, c'est vraiment inorganique
+[00:44:16] vraiment pour l'aspect cristaux
+[00:44:18] bah qui permettent de faire ensuite les
+[00:44:20] matériaux qu'on connaît pour les
+[00:44:21] batteries, pour le pour pour la
+[00:44:23] microélectronique. Donc c'est assez
+[00:44:25] intéressant et en fait l'idée c'est que
+[00:44:26] avant on les cherchait un peu de manière
+[00:44:28] sérendipitaire, on les cherchait un peu
+[00:44:29] au hasard, c'est les chercheurs qui
+[00:44:31] imaginaient des structures et là on a
+[00:44:33] dit à mais voici les règles, vas-y
+[00:44:34] fonce. Et donc on arrive à un nombre de
+[00:44:36] matériaux assez incroyable et donc il y
+[00:44:38] a plein d'entrepreneurs qui se lancent
+[00:44:39] là-dedans. Donc voilà le projet Gnome de
+[00:44:42] Google sorti en 2023 mais vraiment ça
+[00:44:43] fait allez 12 18 mois que que ça explose
+[00:44:46] et il y a énormément de start-up qui
+[00:44:47] sont lancées par-dessus. Donc voilà,
+[00:44:50] pareil, lien dans la description. Et
+[00:44:52] last but not least,
+[00:44:57] euh moi, je voulais parler d'Apertus.
+[00:44:59] Euh Apertus, c'est un un LM open source.
+[00:45:03] Donc euh j'ai fait pas mal de conf
+[00:45:05] dernièrement et je rappelle la
+[00:45:06] différence entre vraiment ce qui est
+[00:45:08] open weight, hein, puisque la plupart
+[00:45:10] des LLM dont on parle, c'est open
+[00:45:12] weight. C'est tu peux l'utiliser comme
+[00:45:13] tu veux, mais tu sais pas comment ça a
+[00:45:14] été fait.
+[00:45:16] Ça c'est cool mais c'est pas assez. Et
+[00:45:19] il y a des gens qui ont commencé à faire
+[00:45:20] des vrais LLM open source. Alors il y a
+[00:45:22] deux grandes familles. La première c'est
+[00:45:25] Open LLM avec une communauté assez forte
+[00:45:28] en France. Mais il y a euh surtout les
+[00:45:30] suisses euh de euh le TH Zurric et de le
+[00:45:33] PFL qui ont créé une un projet qui
+[00:45:36] s'appelle Apertus et qui est donc un LLM
+[00:45:38] qui déjà est orienté à être beaucoup
+[00:45:39] plus multilangue puisque c'est un sujet
+[00:45:41] européen mais surtout il t'entraîne, il
+[00:45:43] te donne toutes les informations pour
+[00:45:45] réentraîner. C'est-à-dire que vraiment
+[00:45:46] tu as les datas, euh la structure de
+[00:45:49] données, les scripts d'entraînement,
+[00:45:52] à la fin évidemment l'entraînement, les
+[00:45:53] poids, le l'algo de pour l'inférence et
+[00:45:57] tu peux l'utiliser comme tu veux. Donc
+[00:45:58] c'est la première fois qu'il y a un vrai
+[00:46:00] euh LLM qui respecte les libertés
+[00:46:03] fondamentales euh de l'open source. Euh
+[00:46:07] c'est sûr qu'on n'est pas au niveau de
+[00:46:08] Chat GPT5 euh ni de Yamaha 6, mais euh
+[00:46:13] en tout cas c'est bien parce que ça
+[00:46:14] montre que il y a une possibilité de
+[00:46:15] faire des vrais euh euh Zia générative
+[00:46:19] euh intégralement open source et ça et
+[00:46:20] ça revient ce que tu disais tout à
+[00:46:22] l'heure sur euh sur Open Craw, c'est
+[00:46:24] qu'en fait plus il y aura de de données
+[00:46:26] ouvertes, plus on pourra justement faire
+[00:46:29] des des IA qui sont vraiment open sourc
+[00:46:30] mais c'est fou mais dès que les mecs ils
+[00:46:31] ont de la tune, ils commencent à faire
+[00:46:32] les choses pour le bien commun que ça
+[00:46:34] soit les entrepreneurs Ouaises.
+[00:46:42] Suisses on pas de l'arent mais la Suisse
+[00:46:44] de l'argent et ils font un truc mais
+[00:46:45] pour le bien commun tout. C'est vrai que
+[00:46:47] tu vois ça souvent et là il y aussi une
+[00:46:49] question qui arrive de plus en plus
+[00:46:50] forte qui est une question de
+[00:46:51] souveraineté et de de multirilatéralisme
+[00:46:54] et qui fait que bah en fait tu veux
+[00:46:56] quand même pouvoir être un peu plus
+[00:46:57] maître de ton destin parce que tu sais
+[00:46:58] pas trop ce qui va arriver dans les 30
+[00:47:00] 50 prochaines années. Et donc bah pour
+[00:47:02] un état plutôt que de payer des boîtes
+[00:47:04] de conseils pour leur faire des projets
+[00:47:05] pourris très très chers, bah peut-être
+[00:47:07] qu'on pourrait donner de l'argent à des
+[00:47:09] universités pour faire des des projets
+[00:47:11] intéressants. Non mais la Suisse c'est
+[00:47:13] impressionnant hein. Petit état, ils
+[00:47:15] sont il c'est les maîtres du chocolat,
+[00:47:16] ils produisent pas de chocolat. C'est le
+[00:47:17] mec de l'argent aussi hein.
+[00:47:18] Euh Ah oui, ils ont gagné l'Amériascope
+[00:47:20] il y a quelques années, ils ont pas de
+[00:47:21] mer autour alors qu'Americas c'est une
+[00:47:23] course de voilier et puis maintenant ils
+[00:47:24] se mettent à faire l'IA et ils font
+[00:47:25] apparemment ça bien quoi.
+[00:47:27] Bah en fait il y a quand même ils ont
+[00:47:28] quand même deux universités qui sont
+[00:47:30] très très fortes en ingénierie hein. Le
+[00:47:31] TH à Zuric et l'école politique le PFL à
+[00:47:34] Laosal et ils ont vraiment vraiment de
+[00:47:38] des des universités qui continuent à
+[00:47:40] livrer beaucoup de choses hyper
+[00:47:42] intéressantes. Le PFL est dans plein de
+[00:47:44] langages informatiqu en fait. Ils ont
+[00:47:46] vraiment
+[00:47:47] ce qu'al mais plein d'autres choses. Ils
+[00:47:48] sont hyper bons en compilateur. Donc
+[00:47:50] c'est c'est très très cool. Mais surtout
+[00:47:52] ça monte la voix. Il y a une autre voix.
+[00:47:55] Neutralité. La neutralité suisse. Voilà.
+[00:47:56] Ça s'appelle Apertus.
+[00:47:58] Ça s'appelle Apertus. Allez bonus parce
+[00:47:59] qu'on en a fait neuf bonus. On avait dit
+[00:48:01] que pour le dernier on ferait peut-être
+[00:48:02] pas un truc open source. On avait le
+[00:48:03] droit de faire autre chose.
+[00:48:08] Et toi apparemment tu as passé du temps
+[00:48:09] sur un truc. Alors c'est c'est c'est
+[00:48:12] d'abord c'est pas open source, c'est pas
+[00:48:15] connu, c'est pas très original, c'est
+[00:48:17] quand même mon coupe.
+[00:48:19] [rires]
+[00:48:20] C'est mon coup de cœur de l'année. C'est
+[00:48:21] évidemment Expédition 33 de Saintfér.
+[00:48:25] Ce jeu on m'a dit "Oh, tu veux voir
+[00:48:28] c'est bien et cetera." Je fais "Oh là
+[00:48:29] là, encore un jeu qu' on vend." C'est
+[00:48:31] c'est c'est génial. C'est frais, c'est
+[00:48:34] français.
+[00:48:36] Mais comment tu l'as pas déjà acheté ?
+[00:48:37] Ouais, j'ai grip figure-toi. Voilà, j'ai
+[00:48:40] eu la grippe.
+[00:48:41] Ça fait quelques mois que ça existe. Ou
+[00:48:42] alors c'est juste que tu as ta liste
+[00:48:43] dans Steam de trucs de de jeux non joués
+[00:48:45] et un peu élevés.
+[00:48:46] Mais je dois avouer que c'est vraiment
+[00:48:48] très très cool parce que tu sais, tu
+[00:48:50] avais un peu en musique et un peu en
+[00:48:51] jeux vidéo. Il y a il y a 10 15 ans 20
+[00:48:53] ans, on parlait de la French Touch. Moi,
+[00:48:55] je suis persuadé que les Français
+[00:48:57] doivent être très bons en jeux vidéo
+[00:48:58] parce qu'il y a une un peu une côté
+[00:49:00] créatif et là c'est vraiment génial.
+[00:49:02] C'est une équipe relativement petite,
+[00:49:04] je crois. Ils sont une trentaine quelque
+[00:49:05] chose. Il sont une trentaine et et le
+[00:49:07] jeu est passé combien d'heures dessus ?
+[00:49:08] Je je veux pas répondre à cette
+[00:49:10] question. [rires]
+[00:49:11] Tu as passé combien d'heures dessus ?
+[00:49:12] Ouais, beaucoup. euh pas autant que
+[00:49:15] certains autres jeux parce que moi il y
+[00:49:16] a quelques jeux que auquels je joue
+[00:49:17] énormément des des sortes d'open world
+[00:49:20] fait par une autre boîte française qui
+[00:49:22] s'appelle Ubisoft parce que notamment
+[00:49:24] c'est mon c'est mon benchmark pour
+[00:49:26] Kyber, c'est mon benchmark chez Shadow
+[00:49:28] et donc en fait j'ai quelques jeux qui
+[00:49:29] sont que j'ai poncé mais en fait je
+[00:49:31] continue à faire tourner parce que je
+[00:49:32] les connais très bien.
+[00:49:33] Bon au moins tu es pas comme Elon Musk,
+[00:49:34] tu payes pas des gens pour aller loin
+[00:49:35] dans finir les jeux à ta place et faire
+[00:49:36] croire que tu es un gamer quoi. Alors,
+[00:49:38] je dois avouer que c'est quelque chose
+[00:49:40] qui m'est franchement une fois traversé
+[00:49:42] traversé l'esprit notamment comme je
+[00:49:44] joue beaucoup à Pokémon Go, ce qui est
+[00:49:46] très très mal. Il y a quand même de
+[00:49:48] temps en temps, il y a quelques trucs où
+[00:49:49] tu te dis "Ah ça serait quand
+[00:49:50] même
+[00:49:51] Tu joues encore à Pokémon Go" ?
+[00:49:52] Je joue, je rejoue,
+[00:49:53] je rejoue. D'accord.
+[00:49:54] J'ai arrêté et je rejoue et je suis pas
+[00:49:57] mal.
+[00:49:57] Il y a des Évolis dans le coin. Non, il
+[00:49:58] y a pas de
+[00:49:59] mon pauvre enfant. On voit. [rires]
+[00:50:01] Voilà. Donc c'est moi vraiment mon coup
+[00:50:03] de cœur. Jeux vidéo français expédition
+[00:50:05] 33. Et ben ça marche. Et ben écoutez
+[00:50:06] voilà ça c'était 10 projets open source
+[00:50:09] étoile asterisque un dernier où on avait
+[00:50:11] le droit de de pas respecter. Voilà que
+[00:50:14] on estime moi il m'a convaincu. Je vais
+[00:50:16] l'acheter. Même si je joue pas je vais
+[00:50:17] l'acheter.
+[00:50:18] Ouais. Toi de toute façon tu supportes
+[00:50:19] toi. Toi tu supportes même si tu
+[00:50:21] utilises pas tu support.
+[00:50:21] On déconne mais en vrai euh
+[00:50:24] ça fait ça fait ça fait partie des
+[00:50:26] trucs. Tu te dis
+[00:50:28] en vrai est-ce que j'y joue ou pas ?
+[00:50:29] J'en ai rien à Bravo les gars.
+[00:50:30] Si je peux vraiment mettre une petite
+[00:50:33] pierre pierre à l'édifice, tu vois, en
+[00:50:35] tant que consommateur.
+[00:50:36] Parce que moi méia part quoi je lis pas
+[00:50:38] mais je je suis abonné.
+[00:50:38] Voilà [rires]
+[00:50:39] ça c'est un peu ça le genre de truc. Euh
+[00:50:42] voilà donc 10 projets open source ou
+[00:50:44] presque pour le dernier qui sont
+[00:50:46] sûrement très intéressants et que vous
+[00:50:47] allez découvrir. Donc voilà vous allez
+[00:50:49] voir tout est en commentaire. Bah
+[00:50:51] écoutez ça laisse présager des bons
+[00:50:53] trucs pour pour les mois qui viennent
+[00:50:55] quoi.
+[00:50:56] C'était à la French. J'espère que ça
+[00:50:58] vous a plu. N'hésitez pas pareil à vous
+[00:51:00] inscrire, à mettre des commentaires. On
+[00:51:02] a eu que 150 commentaires la dernière
+[00:51:04] vidéo. On en veut plus, on en veut plus.
+[00:51:06] On en veut 300, 400. On veut tout péter.
+[00:51:08] Donc et puis on répond à tous les
+[00:51:09] commentaires. Donc ça c'est une manière
+[00:51:10] aussi de de rentrer en contact avec
+[00:51:12] nous.
+[00:51:12] Merci à tout le monde d'ailleurs pour
+[00:51:14] les commentaires, pour enfin de prendre
+[00:51:16] le temps de nous regarder. Quelle joie.
+[00:51:18] Donc c'était à la French et puis on se
+[00:51:19] revoit. On se revoit la semaine
+[00:51:20] prochaine.
+[00:51:21] Allez au boulot.
+[00:51:21] Salut la semaine prochaine. Au boulot.
+[00:51:23] Au boulot. Tu as pris cher toi la
+[00:51:25] semaine dernière. J'ai pris tellement
+[00:51:27] cher les 40° allité pendant 4 jours les
+[00:51:30] gars. Moi à partir de l'année prochaine,
+[00:51:32] je me vaccine mais alors mais cinq fois.
+[00:51:35] Pas besoin de chauffage quoi. Et moi
+[00:51:36] c'était il y a 3 semaines, je l'ai pris,
+[00:51:37] j'ai fait 2 jours 40° le weekend et puis
+[00:51:40] ça alline blanche 2 jours. Voilà,
+[00:51:43] on est immunisé, c'est bon. On est prêt,
+[00:51:45] on est parti. Moi, j'ai fait pas mal de
+[00:51:47] releas de plein de soft. J'ai fait une
+[00:51:49] grosse release de lips Pascal Audio.
+[00:51:51] J'ai fait une release de VLC là
+[00:51:52] sponsorisée par le gouvernement
+[00:51:54] allemand. qui nous a donné des tunes
+[00:51:55] pour faire ça. Moi, j'ai reçu ce
+[00:51:56] courrier, je suis en procès à
+[00:51:58] contanthropique. Ah parce qu'ils t'ont
+[00:51:59] volé tes
+[00:52:00] parce qu'ils ont indexé ton Ils ont
+[00:52:01] indexé mes deux livres publié chez
+[00:52:03] Aurélie. Donc voilà, je vais l'ouvrir.
+[00:52:04] Ben, je vais peut-être l'ouvrir en
+[00:52:05] direct là, je veux savoir le set. Et
+[00:52:07] comment tu sais que c'est ton livre ?
+[00:52:08] Ah, tu as le settlement dedans et tout ?
+[00:52:10] Bah, je sais pas. Je crois que mes
+[00:52:11] co-auteurs m'ont envoyé, m'ont dit
+[00:52:12] "Écoute, ouvre ce courrier." Donc
+[00:52:14] OK.
+[00:52:15] Ah, sympa. Donc on va voir. On va voir
+[00:52:17] est-ce que je suis riche ou est-ce que
+[00:52:17] je vais avoir 10 balles comme d'hab. M.

@@ -1,0 +1,2510 @@
+Rachat de Hugging Face,  les modèles chinois, la bulle des tokens : L'IA devient folle.
+https://www.youtube.com/watch?v=jL22Xn87iyA
+
+[00:00:00] Bienvenue dans la French. On est reparti
+[00:00:01] pour la saison 2 avec JB, avec Steve. Il
+[00:00:04] y a eu plein de news cet été, plein
+[00:00:06] d'annonces. On va les commenter ensemble
+[00:00:07] et on va délirer sur ce qui s'est passé
+[00:00:09] et on va faire ça à la French. C'est
+[00:00:11] parti.
+[00:00:28] Vous êtes sur A French, le podcast qui a
+[00:00:30] une certaine idée de la tech et on est
+[00:00:32] de retour pour une saison 2 où on va
+[00:00:33] French maxer avec JB.
+[00:00:35] Salut, ça va ?
+[00:00:36] Avec Steve.
+[00:00:37] Bonjour à tous.
+[00:00:38] Et vous avez passé une bonne vacances ?
+[00:00:39] Pas mal, pas mal. Ah ça fait du bien.
+[00:00:42] Ouais,
+[00:00:42] ça fait du bien.
+[00:00:43] Les vacances c'est à la French hein. Les
+[00:00:45] autres ils connaissent pas trop avec une
+[00:00:46] certaine idée de la plage. [rires] Tu as
+[00:00:48] une certaine idée de de la déconnexion.
+[00:00:52] De toute façon, les vacances nous les
+[00:00:53] Français, on sait ce que c'est hein.
+[00:00:55] Ah bah attention hein. Quelque part on a
+[00:00:57] inventé.
+[00:00:58] Ouais quelque part quelque part.
+[00:01:00] Ouais si si
+[00:01:02] on va trouver une source dans Et ouais
+[00:01:05] c'est cool les vacances parce qu'on
+[00:01:06] défait tout ce qu'on a fait tu vois tous
+[00:01:07] les efforts, tout le taf, l'avance qu'on
+[00:01:09] avait prise et tout. en 5 semaines,
+[00:01:11] c'était il y a longtemps à la fin des
+[00:01:12] vacances, on s'est remis he c'est vrai
+[00:01:14] que Ouais là ouais c'est vrai. Moi je
+[00:01:15] suis
+[00:01:15] je revien va là.
+[00:01:17] Ouais ouais c'est reparti là vertical.
+[00:01:19] D'ailleurs, technique pour ceux qui
+[00:01:20] parce qu'en France on a des vacances, je
+[00:01:22] parle pour tous les salariés notamment,
+[00:01:24] prenez jamais moins de 10 jours de
+[00:01:25] vacances.
+[00:01:26] Oui
+[00:01:27] parce que je confirme ça
+[00:01:28] et parce que si tu prends moins de 10
+[00:01:29] jours, tout le monde t'attend et tu te
+[00:01:31] prends tous les mails, il y a rien qui
+[00:01:32] est délégué. Tout le monde t'attend pour
+[00:01:33] ravoir ta réponse ou ton followup. Alors
+[00:01:36] si tu es pas là 2 semaines ou 3
+[00:01:37] semaines, on fait sans toi quoi. Et bon
+[00:01:39] la version c'est que si on peut faire
+[00:01:40] sans toi pendant 3 semaines, tu sers à
+[00:01:42] rien. Donc euh c'est compliqué. Là toi,
+[00:01:43] je prends 15 jours. Tu vois, je garde
+[00:01:45] avec ta technique, j'ai qu'à dire je
+[00:01:46] suis je suis 8 mois en vacances, me
+[00:01:48] parlez pas, quoi.
+[00:01:49] Bah ouais. Ouais, mais euh
+[00:01:51] à un Pôle Emploi, enfin France travail.
+[00:01:53] Voilà,
+[00:01:54] ça fait longtemps que ça s'appelle plus
+[00:01:54] Pôle Emploi [rires] du coup.
+[00:01:55] Ouais, bah ça fait longtemps que je pas
+[00:01:56] été au chômage donc voilà, en même
+[00:01:58] temps, en même temps, c'est parti.
+[00:02:00] Ouais. Donc on va reparler de cet été,
+[00:02:02] mais on va faire trois petites annonces
+[00:02:03] avant parce que la communauté nous a
+[00:02:04] demandé des trucs pendant toute l'année
+[00:02:06] dernière qu'on avait pas forcément pu
+[00:02:07] délivrer parce qu'on avait pas le temps.
+[00:02:09] Mais on a trois supers annonces un peu
+[00:02:10] cool. La première, c'est qu'on va lancer
+[00:02:12] un Discord à la French.
+[00:02:14] Oui.
+[00:02:15] Alors, il y a un long débat. Est-ce que
+[00:02:16] c'est un Slack ? Est-ce que c'est un
+[00:02:17] groupe WhatsApp ? Une communauté signale
+[00:02:20] ou un Discord. Au final, ça a fini sur
+[00:02:23] un Discord.
+[00:02:24] Slack, faut payer.
+[00:02:25] Bah Slack, c'est chiant. Faut payer si
+[00:02:26] on a pas l'historique.
+[00:02:27] Ouais.
+[00:02:27] WhatsApp.
+[00:02:28] J'ai c'est un enfer déjà gérer WhatsApp.
+[00:02:30] J'ai tellement de conversation.
+[00:02:31] Voilà et puis WhatsApp, on sait pas trop
+[00:02:33] ce qu' marche bien. Ça marche bien.
+[00:02:35] Discord, c'est cool. C'est gu pourrais
+[00:02:36] t'inviter ou pas dans le truc parce que
+[00:02:39] invité hein. On va en discuter mais
+[00:02:41] justement donc là on vous met le lien,
+[00:02:43] on va accepter les gens 100 par 100 pour
+[00:02:44] avoir le temps de modérer et tout ça.
+[00:02:46] Donc c'est une sorte de beta privé. Donc
+[00:02:47] voilà, inscrivez-vous maintenant. Voilà,
+[00:02:50] prenez 5 secondes, inscrivez-vous sur la
+[00:02:51] liste d'attente et ça vous permettra
+[00:02:53] d'accéder au Discord à la French.
+[00:02:54] Deuxième annonce, c'est le à la French
+[00:02:56] Tour. En fait, on est invité par
+[00:02:58] tellement de conférences à venir faire
+[00:03:00] des podcasts chez eux ou à venir faire
+[00:03:01] des panels que ben on a décidé de dire
+[00:03:03] oui parce que le but c'est quand même
+[00:03:04] d'y aller. Donc on sera à bon à Paris,
+[00:03:07] on sera à Saint-Malot, on sera à
+[00:03:09] Marseille, on sera à Toulouse, on sera à
+[00:03:10] plein d'endroits. Euh donc si vous
+[00:03:12] organisez des événements, bah hésitez
+[00:03:13] pas à nous solliciter. Si ça rentre dans
+[00:03:15] la road map, on viendra. Donc ça ça peut
+[00:03:17] être cool d'aller voir les gens en vrai
+[00:03:19] quoi.
+[00:03:20] En vrai ? Ah mais en vrai les vrais gens
+[00:03:23] les gens. Non mais on avait pas parlé de
+[00:03:24] ça. On m'avait dit qu'il fallait y aller
+[00:03:26] mais pas les gens ça m'intéressait de
+[00:03:28] dire mon avis pu qu'il y a personne qui
+[00:03:29] répondent. Tu vois c'était un peu le
+[00:03:31] c'était un peu le deal mais très bien.
+[00:03:33] Le peuple n'est pas qu'une liste de
+[00:03:34] commentaires YouTube. Donc
+[00:03:36] wou le [rires] peuple n'est pas qu'une
+[00:03:38] liste commentaire YouTube.
+[00:03:39] Une série de likè news ? La trisème news
+[00:03:42] c'est la Conf à la French du 3 décembre.
+[00:03:44] On sera 1200 à French maxer le game, à
+[00:03:47] French maxer tout ça.
+[00:03:48] Bien sûr, des épisodes en live, des
+[00:03:50] invités surprises,
+[00:03:51] des cadeaux et des choses qu'on peut pas
+[00:03:54] encore révéler mais qui vont être des
+[00:03:57] trucs bien sympathiques.
+[00:03:59] Donc pareil à la French.org pour aller
+[00:04:00] voir la conf du 3 décembre. Il y a
+[00:04:02] quelques Easter eggs, quelques autres
+[00:04:05] packs sur le site, essayez les deviner.
+[00:04:07] un indice code ami code. Donc voilà,
+[00:04:09] vous vous pourrez tester par vous-même.
+[00:04:10] Donc ça c'était pour les annonces pour
+[00:04:11] la rentrée de la communauté du des
+[00:04:14] conférences dans lesquelles on va
+[00:04:15] assister et puis la troisème annonce une
+[00:04:17] confe pour se réunir et French maxer
+[00:04:19] ensemble. Allez, c'est parti pour
+[00:04:21] l'épisode. C'est
+[00:04:22] parti. On se remet en piste.
+[00:04:24] On part sur les news de l'été. Une des
+[00:04:26] grosses news de l'été, c'est Nvidia qui
+[00:04:28] nous rachète Ging Face.
+[00:04:30] Il nous rachète la fan du pays.
+[00:04:31] Et oui oui. Alors
+[00:04:34] alors Ging Face c'est quand même à la
+[00:04:35] French.
+[00:04:36] C'est à la French c'est trois Français
+[00:04:39] bon une boîte américaine
+[00:04:40] qui vont à New York
+[00:04:41] qui vont à New York faire une boîte
+[00:04:42] américaine avec des investisseurs
+[00:04:44] américains.
+[00:04:45] Ah mais bien sûr ça c'est le terroir
+[00:04:46] qu'on aime.
+[00:04:47] Mais voilà tu vois c'est élevé [rires]
+[00:04:52] c'est voilà c'est le terroir bien de
+[00:04:53] chez nous tu vois [rires] parti à la
+[00:04:56] capitale.
+[00:04:57] Ouais mais quand tu regardes Londres
+[00:04:59] c'est je crois la 9e ville française de
+[00:05:01] en terme de nombre de Français qui
+[00:05:02] vivent à l'intérieur. Je crois c'est
+[00:05:03] juste derrière Bordeaux New York. Il y a
+[00:05:05] plein de français. C'est
+[00:05:06] pas Montréal la deuxième.
+[00:05:07] Ouais, il parle français
+[00:05:08] de francophone francophone. Francophone
+[00:05:11] mais
+[00:05:12] euh Non mais c'est à la c'est à la
+[00:05:13] French quand même, tu vois. Clément,
+[00:05:15] Julien, Thomas
+[00:05:17] euh ils voulaient faire une boîte en
+[00:05:18] France. Ils ont commencé à station F
+[00:05:20] hein.
+[00:05:20] C'est vrai.
+[00:05:21] Après, ils sont partis parce que Mais
+[00:05:23] ils ont quelques business angel français
+[00:05:24] quand même, tu vois. Florian Dueto.
+[00:05:27] Oui. Bah toute la toute la bonne clique
+[00:05:28] quoi. Mais oui oui bien sûr.
+[00:05:30] Thibo Elzière, il y en a quelques-uns
+[00:05:31] comme ça qui ont investi
+[00:05:33] et puis c'est ça fait longtemps c'est
+[00:05:35] 2016 hein. 2016 2015
+[00:05:37] en disant c'est pas ridicule hein de
+[00:05:38] finir de start et de finir chez et j'ai
+[00:05:41] obtenu leur captable leur table de
+[00:05:44] capitalisation qui dit leur historique
+[00:05:45] d'investissement ou quoi que ce soit. Je
+[00:05:46] sais pas si on a le droit de le publier.
+[00:05:48] Bon, mais on va voir. E si je l'ai
+[00:05:50] obtenu, c'est que c'est public, hein.
+[00:05:52] Euh [rires]
+[00:05:53] Ah oui, même même toi.
+[00:05:55] Ah ouais. Non. Et apparemment leur
+[00:05:57] premier tour de près précide, c'était
+[00:05:59] 90000 dollars.
+[00:06:01] Ils ont levé 90000 dollars. Donc je sais
+[00:06:03] pas si tu imagines à une valorisation
+[00:06:04] d'lon8.
+[00:06:06] Donc c'est c'était à l'époque
+[00:06:08] donc il y a des mecs qui on fait 6000 x
+[00:06:10] 6000 7000 sur l'investissement.
+[00:06:12] Très solide.
+[00:06:12] C'est pas mal ça.
+[00:06:13] Pas mal quand même hein.
+[00:06:14] C'est pas mal comme
+[00:06:15] Ouais. tu mets 10000 € tu as 60 millions
+[00:06:17] d'euros quoi. Ah c'est pas mal.
+[00:06:18] C'est c'est un bon retour mais il y a eu
+[00:06:20] des dilutions entre Ouais. quelques
+[00:06:21] dilutions. Quelques dilutions. Mais mais
+[00:06:23] ce que je veux dire euh voilà faut y
+[00:06:25] croire quoi.
+[00:06:26] Non c'est cool. Euh c'est cool parce que
+[00:06:27] c'est quand même des Français. C'est
+[00:06:29] cool. C'est quand même très visible. Euh
+[00:06:31] le côté moins cool vraiment il y a deux
+[00:06:34] côtés il y a un côté moins cool et un
+[00:06:35] côté un peu bizarre. Je trouve que
+[00:06:37] Nvidia achète assez peu de boîtes
+[00:06:38] finalement par rapport à la taille et
+[00:06:41] les tunes qu'ils ont quoi. Ils sont à
+[00:06:42] quoi 5000 milliards, 6000 milliards,
+[00:06:43] 4000 milliards enfin un truc. Je trouve
+[00:06:45] qu'en fait
+[00:06:45] ça dépend si on est mardi ou jeudi.
+[00:06:46] Ouais c'est ça. Je suis désolé mais je
+[00:06:47] trouve que leur M& est assez
+[00:06:49] relativement pauvre en nombre de boîtes
+[00:06:52] quoi. Quand je compare un peu à à des
+[00:06:55] boîtes qui ont vraiment une vraie
+[00:06:56] section venture, Google Venture et
+[00:06:58] cetera, je trouve que c'est quand même
+[00:06:59] assez Ouais. assez mou. Et euh
+[00:07:02] deuxièmement, bah en fait, c'est un peu
+[00:07:03] embêtant parce que ça fait quand même
+[00:07:04] euh bah ça fait encore plus de trucs sur
+[00:07:06] Nvidia, sur LIA et il y a un vrai sujet
+[00:07:08] quand même. Ouais, il y a un petit
+[00:07:09] fagocyage mais en même temps euh enfin
+[00:07:12] pour eux, [ __ ] c'est génial pour eux
+[00:07:13] quoi. Mais tu vois, ça veut dire que ben
+[00:07:15] euh tu fais tes GPU, bah il faut aller
+[00:07:17] les chercher chez Nvidia. Tu vas
+[00:07:18] chercher tes modèles, il faut aller
+[00:07:19] chercher chez Nvidia. Tu veux les faire
+[00:07:21] tourner, c'est run chez Nvidia.
+[00:07:24] [grognement]
+[00:07:24] Après, tu il y a il y a quand même un
+[00:07:25] argument important euh Nvidia parce que
+[00:07:28] il y a il y a évidemment un angle
+[00:07:31] consolidation enfin fagocitage tu vois
+[00:07:33] un peu saon tu vois si je puis dire mais
+[00:07:36] d'un autre côté il y a aussi un allement
+[00:07:38] je pense d'intérêt qui est que l'open
+[00:07:41] source ça doit vivre et pour Nvidia
+[00:07:44] l'open source c'est une man donc c'est
+[00:07:46] pas débile je veux dire je parle pas de
+[00:07:48] ging face il y a le côté capitalistique
+[00:07:49] mais ça aligne les intérêts aussi pour
+[00:07:55] c'est typique de comer complément tu
+[00:07:57] vois ils vendent des GPU donc en fait
+[00:07:59] ils ont intérêt à aider à voir qu'il y a
+[00:08:00] plein de modèles parce que c'est c'est
+[00:08:02] le complément de rien sur les sur les
+[00:08:03] modèles américains c'est je crois que
+[00:08:05] c'est probablement le meilleur le plus
+[00:08:08] gros en tout cas contributeur de modèle
+[00:08:11] frontières américain
+[00:08:12] vi avec Nemotron
+[00:08:15] tous les trucs qu'il font physical et
+[00:08:16] cetera mais les dataset tout ça
+[00:08:18] ça vaut quoiron tu testes un peu toi mon
+[00:08:21] Non j'ai pas testé parce Euh j'ai pas
+[00:08:23] euh moi je teste un peu de modèle au
+[00:08:24] final euh mais on m'en dit du bien.
+[00:08:27] Après c'est euh
+[00:08:30] c'est du on va dire du frontière like
+[00:08:32] quoi.
+[00:08:33] C'est pas c'est pas au niveau des
+[00:08:34] modèles chinois,
+[00:08:35] c'est juste en dessous la frontière
+[00:08:36] quoi. C'est au niveau de la douane quoi.
+[00:08:38] C'est au niveau de la douane.
+[00:08:38] Ouais c'est ça quoi. [rires] C'est le
+[00:08:40] poste. C'est le poste de la douane.
+[00:08:42] C'est l'agent de la douane.
+[00:08:43] Je suis douier.
+[00:08:45] [rires]
+[00:08:47] Non non par contre gen contre con gens
+[00:08:48] qui sont beaucoup euh modè
+[00:08:52] quen douan peut-être tu vois il y a des
+[00:08:54] sujets parce que sur les sur les modèles
+[00:08:56] américains il y a enfin il y a pas mal
+[00:08:58] de boîtes qui se on va dire qui se
+[00:09:00] refusent à utiliser des modèles chinois
+[00:09:02] bon même si ça ça change aussi mais qui
+[00:09:04] du coup Nemotron c'est voilà le prochain
+[00:09:06] dans la liste quoi un peu frontière
+[00:09:08] mais mais c'était il y a pas eu MTA qui
+[00:09:10] nous a fait à nouveau enfin un modèle
+[00:09:11] open
+[00:09:12] Park ouais ouais
+[00:09:13] alors qu'ils étaient partis pour faire
+[00:09:14] des trucs c'était fini l'open sour
+[00:09:16] Moi j'ai l'impression qu'ils sont les
+[00:09:17] modèles sont pas mauvais mais j'ai quand
+[00:09:19] même l'impression qu'ils ont perdu un
+[00:09:20] peu leur quoi.
+[00:09:21] Leur superbe.
+[00:09:22] Non, je te parle pas dans la réalité, je
+[00:09:24] te parle dans la perception. Plus
+[00:09:26] personne parle. Yan Lecin est parti
+[00:09:28] faireabs.
+[00:09:29] Ouais. Non mais c'est même pas ça. Plus
+[00:09:30] personne n'en parle.
+[00:09:31] Par contre ceux qui sont nulle part là
+[00:09:32] c'est Google hein. Ah
+[00:09:34] alors là alors là je sais là je me tu
+[00:09:36] vois je je je me sentais bien sur la
+[00:09:39] prédiction mais là
+[00:09:40] pardon
+[00:09:42] il casse les balls.
+[00:09:44] Ouais. Alors que je trouve que justement
+[00:09:45] là où ils ont été de mieux en mieux,
+[00:09:47] c'est leur intégration dans Google
+[00:09:48] search.
+[00:09:48] Ah ouais. Alors ça par contre c'est
+[00:09:50] super c'est génial.
+[00:09:52] Elle est avant ça te prenait tout le
+[00:09:53] truc maintenant tu peux avoir un truc
+[00:09:54] que tu dépllies bien je retrouve plein
+[00:09:56] de fois à utiliser ça plutôt que mon
+[00:09:59] open AI ou n'importe quoi.
+[00:10:00] Et Microsoft a sorti aussi Microsoft ils
+[00:10:02] ont monté une équipe et ils ont sorti
+[00:10:03] des modèles.
+[00:10:04] Ah bon ?
+[00:10:05] Ah bon ?
+[00:10:05] Ah oui
+[00:10:06] qui qui [rires]
+[00:10:09] bah en tout cas j'ai oublié le nom de
+[00:10:10] leur modèle là. Comment ils s'appellent
+[00:10:11] ?
+[00:10:11] Ouais. Tu vois ça commence bien tu vois
+[00:10:13] j'ai oublié le nom mais je le
+[00:10:14] ressortirai en
+[00:10:14] Non mais cela dit tues un sujet
+[00:10:16] intéressant ou même avec M Park c'est
+[00:10:19] que il y a quand même un sujet d'ora
+[00:10:21] Ouais et de com
+[00:10:22] tu vois c'est le branding l'ora, ça
+[00:10:24] compte des fois même plus que les
+[00:10:26] benchmarks tu vois même s'il faut être à
+[00:10:28] gauche du côté artificial enfin du
+[00:10:30] graphe artificial analysis qui
+[00:10:31] d'ailleurs commence un peu à
+[00:10:32] frittétiller parce que les commencent
+[00:10:34] ils sont tous en train de bench maxer
+[00:10:35] donc
+[00:10:36] Ouais et sur Arc aussi
+[00:10:38] ouais c'est pareil donc il y a un vrai
+[00:10:40] sujet de de pertinence quoi. Les gens
+[00:10:43] commencent à moins moins croire les
+[00:10:45] benchmark. C'est beaucoup de bouche à
+[00:10:47] oreille. C'est genre ah il y a beaucoup
+[00:10:49] de vibes quoi.
+[00:10:50] Les discussions sur Hacker News, elles
+[00:10:52] sont vraiment et elles changent de moi
+[00:10:54] sur moi et les gens il beaucoup de R.
+[00:10:56] D'ailleurs, tu sais, tu sais pardon. Non
+[00:10:58] non, vas-y.
+[00:10:58] Non, non, mais moi ça me rappelle la
+[00:10:59] distribution. Tu sais, on dit souvent
+[00:11:01] avec Google distribution c'est le moteur
+[00:11:03] de recherche mais je me rappelle à
+[00:11:04] l'époque dans les API qui étaient donc
+[00:11:05] voilà il y avait pas de moteur de
+[00:11:06] recherche d'API et on disait la phrase
+[00:11:08] c'était comment trouver une bonne API ?
+[00:11:11] C'est bouche à oreille et et un peu de
+[00:11:14] chance tu vois.
+[00:11:14] Ouais bah là
+[00:11:15] et ben les modèles c'est un peu ça quoi.
+[00:11:16] Bah là il y a eu un gros sujet cet été
+[00:11:18] on a pas fait d'allen mais qui est monté
+[00:11:21] est en train de redescendre Mac 12. Là
+[00:11:22] c'était ce qu'on appelle les quant
+[00:11:24] c'est-à-dire les versions compressées
+[00:11:25] des modèles où il y avait même tout un
+[00:11:28] truc. Alors là pour le coup Nvidia même
+[00:11:30] moi j'avais tweeté NV FP4 is the new
+[00:11:32] mode quoi. C'est que il y avait un fort
+[00:11:35] push sur les versions quand il en 4 bits
+[00:11:37] et là on s'aperçoit que en fait ils sont
+[00:11:39] tous le bottomisés. Donc là, il y a un
+[00:11:41] ro il y a un back pédaling en arrière là
+[00:11:43] sur sur ça parce que il y a beaucoup tu
+[00:11:46] vois de d'or qui a été créé sur ces
+[00:11:48] benchmark et cetera qui dans la réalité
+[00:11:51] parce que tu utilises un provider qui
+[00:11:53] quantise extrêmement fortement tes
+[00:11:55] activations, enfin c'est c'est une
+[00:11:56] alchimie les modèles si tu enfin si tu
+[00:11:59] l'exécutes pas de la manière dont il a
+[00:12:00] été entraîné, il sera moins bon, c'est
+[00:12:01] structurel. euh qui ne retrouvait pas en
+[00:12:04] fait, on va dire la rumeur quoi. Et ça,
+[00:12:08] je l'ai entendu pas mal de beaucoup avec
+[00:12:09] les modèles avec GLM en particulier ou
+[00:12:12] ou Kimi où les gens alors plus GLM parce
+[00:12:14] que Kimi a déployé, c'est une tané mais
+[00:12:17] qui du coup disaient bah on a testé,
+[00:12:19] c'est nul ou le fameux Quen qui raisonne
+[00:12:22] pendant 30 minutes en fait c'était un
+[00:12:24] bug
+[00:12:25] euh alors qu'en fait tu vois et donc il
+[00:12:28] est en train de se dessiner, nous on le
+[00:12:29] voit aussi hein, on va dire à mon à ma
+[00:12:32] couche d'exécution quoi, une
+[00:12:34] décorelation entre on va dire bon déjà
+[00:12:36] on savait entre les tweets et la réalité
+[00:12:38] Mais du coup, une perte d'ora, enfin
+[00:12:40] c'est très instable euh là-dessus. Et du
+[00:12:44] coup, l'ora, bah c'est le truc qui tient
+[00:12:46] un peu la maison euh parce que dans la
+[00:12:48] réalité bah tu as souvent pas ce que tu
+[00:12:51] vois dans les graphes quoi.
+[00:12:52] Ouais, je je suis assez d'accord. Là, on
+[00:12:53] a eu quand même pas mal de sujets autour
+[00:12:55] de euh Entre Opiic 5, Fable, Sonné, Opus
+[00:13:00] et cetera. Ça a été [grognement] un peu
+[00:13:02] un peu l'enfer. C'est cons beaucoup de
+[00:13:04] token et surtout à un moment enfin
+[00:13:07] ils ont commencé il a commencé à te
+[00:13:09] parler mais vraiment bizarre très très
+[00:13:10] très long et là et tout le monde a
+[00:13:12] commencé à gueuler en disant ça
+[00:13:13] tu payes he
+[00:13:14] et tu payes en to [rires] Ouais mais
+[00:13:15] même surtout
+[00:13:16] sais mais c'est comme les services tu te
+[00:13:17] rappelles les services de support à
+[00:13:19] l'époque là tu sais on te fait parler
+[00:13:20] tout ça mais vous êtes sûr vous avez
+[00:13:21] testé ça vous avez testé ça en train de
+[00:13:23] payer la minut comprends ce que vous
+[00:13:24] dites laissez-moi répéter pour être bien
+[00:13:26] sûr ouais pour être bien sûr allô pardon
+[00:13:28] allô allô et
+[00:13:29] et les gens donc ont pas mal gueulé et
+[00:13:31] ils ont sorti une version 5 points un
+[00:13:33] peu plus rapidement qu'ils auraient dû.
+[00:13:34] Et le premier truc, c'est le mec de dans
+[00:13:36] Hacker News, le mec qui est je travaille
+[00:13:38] chez chiant, on vous a bien entendu,
+[00:13:41] voilà comment on a changé le mode de
+[00:13:42] façon dont il parle quoi. Parce qu'en
+[00:13:44] fait, ils ont fait que ça, regarder les
+[00:13:45] commentaires et à chaque fois qu'il y
+[00:13:46] avait une news sur Anthopique, tu avais
+[00:13:48] un pavé et sur Redit Air Techno et sur
+[00:13:50] Hacker News qui disait "Attention et
+[00:13:52] cetera." les dernières versions de euh
+[00:13:54] de Entropique 5, elle fait chier pour ça
+[00:13:55] et ça. Et tu as eu le même sujet sur
+[00:13:58] Quen, les Quen, ils sont arrivés, ils
+[00:14:00] avaient des bench absolument incroyable
+[00:14:02] et quand tu les utilisais franchement
+[00:14:04] c'était nul quoi. en pas nul mais tu dis
+[00:14:06] elle est où la magie quoi et c'était
+[00:14:08] lent et cetera et euh
+[00:14:11] et donc là vraiment la la partie bah en
+[00:14:14] fait évidemment comme il y a eu
+[00:14:15] tellement de benchmark tout le monde a
+[00:14:16] un peu benchmaxé
+[00:14:17] et donc là tu as un retour avec pas mal
+[00:14:20] de choses qui se passent sur plein de
+[00:14:21] Discord où il y a beaucoup de monde qui
+[00:14:22] parle de ça
+[00:14:23] tout d'accord avec Ness en fait
+[00:14:25] beaucoup de gens sur Hacker News et sur
+[00:14:27] Redit et sur Twitter c'est plutôt tu
+[00:14:29] vois c'est les annonces et c'est pas la
+[00:14:31] réalité quoi. Et de l'autre côté tu as
+[00:14:32] la réalité. Ouais, mais ça ça pour le
+[00:14:34] coup enfin ça a duré un mois là ce et
+[00:14:36] puis tu tu as peut-être dû voir la
+[00:14:38] course au token par seconde. Euh tout le
+[00:14:40] monde tweetait moi je suis à 300, moi je
+[00:14:41] suis à 400, moi je suis un machin mais
+[00:14:43] sauf qu'en fait c'est de la merde tu
+[00:14:45] vois et donc là ça a duré un mois.
+[00:14:46] Pendant un mois c'était le truc et là ça
+[00:14:48] redescend contraire là il y a un nous je
+[00:14:50] sens en tout cas un retour vers la et
+[00:14:52] c'est très compliqué parce que personne
+[00:14:53] n'implémente ça correctement.
+[00:14:55] Mais justement, si on revient sur le
+[00:14:57] deal Nvidia, le rachat par Gingface, en
+[00:15:00] gros Gingface c'est la principale
+[00:15:01] plateforme de distribution des modèles,
+[00:15:03] de mise en exposition, distribution. 18
+[00:15:06] millions d'utilisateurs actifs selon les
+[00:15:09] comment tu calcules, mais ils ont
+[00:15:10] quasiment 1 million de dataset, 2
+[00:15:12] millions de modèles, de ou 3 millions, 3
+[00:15:15] millions de modèles je crois. Gek face.
+[00:15:17] Par contre l'idée c'est que il y en a
+[00:15:20] qui disent qu' Nvidia en fait bon la
+[00:15:22] quasi totalité des modèles sont traînés
+[00:15:24] sur des puces Nvidia aujourd'hui. H
+[00:15:25] après il y a des gens qui arrivent
+[00:15:26] contester un peu, tu vois le le le
+[00:15:30] l'empire Nvidia et d'autres
+[00:15:32] mais là c'est qu'en contrôlant la
+[00:15:33] distribution bah ils vont pouvoir déjà
+[00:15:35] sentir un peu la tendance mettre en
+[00:15:37] avant les modèles potentiellement
+[00:15:39] entraînés sur Nvidia. En tout cas, ils
+[00:15:40] auront ils seront connectés à au système
+[00:15:42] de distribution principale quoi. Ils ont
+[00:15:44] la Grande distribution, le Carrefour, le
+[00:15:46] Hauchamp, le Walmart des modèle quoi.
+[00:15:48] Il y a un Oui, alors c'est pas du
+[00:15:50] Messenat, il y a un sujet stratégique
+[00:15:52] mais
+[00:15:53] non ? Ben ouais. Et euh non, par contre,
+[00:15:55] il y a un il y a un truc qu'on voit
+[00:15:57] nous, c'est que il y a un bah, tu vois,
+[00:16:00] il est sur ces sujets d'intelligence
+[00:16:02] aujourd'hui. Alors, particulièrement les
+[00:16:03] modèles frontières sont euh
+[00:16:07] structurés, entraînés
+[00:16:11] avec une manière de les déployer euh
+[00:16:12] déjà, on va dire, prévu, quoi.
+[00:16:14] Et donc euh je te prends un je sais pas,
+[00:16:18] un Kimi ou un ou un GLM ou un dipsic. Je
+[00:16:21] prends enfin open source hein.
+[00:16:24] Tu vois que le truc il est fait pour
+[00:16:25] open weight. Exactement. Le truc il est
+[00:16:28] fait pour être déployé sur un RAC et le
+[00:16:30] RAC il y en a pas 50. Il a été entraîné
+[00:16:34] avec les numériics d'un d'ailleurs même
+[00:16:36] pas forcément de Nvidia ou AMD
+[00:16:38] d'ailleurs de sep plateformes Nvidia.
+[00:16:41] Donc suivant comment il est Dipsy par
+[00:16:43] exemple, il détaille très bien ça. Donc
+[00:16:45] si tu fais pas exactement comme par
+[00:16:46] exemple Dipsy qui a mis dans son
+[00:16:47] technical report, en fait tu vas voir le
+[00:16:50] modèle qui tourne mais il va pas tourner
+[00:16:51] au perf d'intelligence
+[00:16:53] euh que tu t'attends. Et déjà et de
+[00:16:57] deux, les économics pour déployer ce
+[00:16:59] genre de modèle là, par exemple, je
+[00:17:00] prends l'exemple d'un d'un Kimi ou d'un
+[00:17:01] GLM,
+[00:17:03] ils sont faits pour être déployés non
+[00:17:04] pas sur des machines mais sur un groupe
+[00:17:06] de machines interconnecté d'une certaine
+[00:17:09] manière. Sinon, les économies
+[00:17:11] qui march exactement et sinon les
+[00:17:13] économics ne tu retrouves pas enfin tu
+[00:17:16] fais pas tes économics quoi. Et donc le
+[00:17:18] problème c'est que la réponse à la
+[00:17:19] plateforme de déploiement, il y en a pas
+[00:17:21] 50. ça va être du NVL 72 euh du Nvidia
+[00:17:24] machin. Et donc ce côté de dire on
+[00:17:27] regarde euh si tu veux dans dans l'open
+[00:17:29] weight comment c'est fait, il y a un peu
+[00:17:31] une sorte de particulièrement Codel Shim
+[00:17:33] qui commence à entraîner sur autre chose
+[00:17:35] que du Nvidia et donc à déployer sur
+[00:17:38] autre chose que du Nvidia. Bah comment
+[00:17:40] ça se comporte ? C'est pas c'est pas
+[00:17:42] débile parce que tu as un coup d'avance,
+[00:17:44] tu connais les commandes qui marchent
+[00:17:45] bien. Là, il y a un gros sujet sur les
+[00:17:46] quantisations, les NV, les FP4, c'est
+[00:17:48] qui a quantisé et comment.
+[00:17:49] Ouais. Tu vas voir les résultats, qui
+[00:17:51] qui les gens en fait, tu vas avoir le
+[00:17:53] marché testé, donc tu as les infos de
+[00:17:54] bah non, en fait, les gens se sont
+[00:17:55] rendus compte que pour ce type de
+[00:17:57] modèle, en fait, c'est bon. Donc, en
+[00:17:59] fait, ils vont avoir l'information pour
+[00:18:00] tout le monde quoi.
+[00:18:02] Moi je trouve ça enfin, tu vois, je
+[00:18:03] trouve que stratégiquement Nvidia est
+[00:18:04] très très fort, c'est très intelligent.
+[00:18:06] Je façon c'était soit Nvidia ou
+[00:18:08] Microsoft qui av
+[00:18:09] ils avaient [raclement de gorge]
+[00:18:10] plusieurs offres sur la table hein. Il y
+[00:18:11] avait apparemment plusieurs et plus que
+[00:18:13] deux quoi. Il y avait plusieurs offres
+[00:18:14] sur la table mais bon c'est Nvidia qui a
+[00:18:15] peut-être payer le plus cher. Après, le
+[00:18:16] problème c'est qu'ils vont voir ils vont
+[00:18:17] devoir commencer à utiliser Microsoft
+[00:18:19] Teams quoi.
+[00:18:21] Alors ça ça ouais ça mais bon s'ils
+[00:18:23] avaient été achetés par Microsoft ils
+[00:18:25] auraient SharePoint avec quoi donc [cri]
+[00:18:30] [rires]
+[00:18:30] c'est vrai
+[00:18:31] c'est peut-être ça c'est peut-être ça
+[00:18:32] qui a joué dans le deal d'ailleurs
+[00:18:33] pour 13 milliards si tu me demandes si
+[00:18:35] je dois utiliser Microsoft Teams je te
+[00:18:36] dis laisse-moi 10 minutes
+[00:18:40] back [rires]
+[00:18:42] tuachètes une machine spéciale pour ça
+[00:18:43] on parle quand même d'une certaine enfin
+[00:18:45] je veux dire on parle quand même de
+[00:18:46] Microsoft Teams quoi, tu vois c'est
+[00:18:47] [raclement de gorge] donc
+[00:18:48] mais parce qu'il y a 3 mois ils avaient
+[00:18:50] fait une grande campagne, le premier
+[00:18:51] tweet officiel de Jensen sur x.com là
+[00:18:54] sur Twitter, c'était ce fameux appel
+[00:18:57] pour que Open Wight for American AI
+[00:19:00] strategy, tu vois.
+[00:19:01] Oui, parce que c'était le gros.
+[00:19:02] Oui, mais parce que c'est le enfin ça
+[00:19:03] sert ses intérêts.
+[00:19:04] Ouais, ça sert ses intérêts. Lui, il
+[00:19:05] vaut mieux rend compte que quand il y a
+[00:19:07] la P quand le chip de Penny sort, c'est
+[00:19:09] pas pour remplacer quelqu'un d'autre que
+[00:19:12] lui quoi. Même si mais contrairement aux
+[00:19:14] autres, il est obligé de d avec Openha,
+[00:19:16] tu vois. Donc, il y a un rapport de
+[00:19:18] force si tu veux. Mais lui il a intérêt
+[00:19:19] qu'il y a beaucoup plus de modèles,
+[00:19:21] beaucoup de beaucoup plus déployés
+[00:19:23] entraîné sur Nvidia parce que c'est
+[00:19:24] monopole aussi parce que open en
+[00:19:27] tropique la suite logique c'est qu'ils
+[00:19:29] fassent leur propre puce leur propre
+[00:19:31] puce pour eux par eux euh et puis parce
+[00:19:35] que la man financière elle est pas dans
+[00:19:37] Open AI dans Tropiic, elle est dans
+[00:19:39] l'Enterprise.
+[00:19:41] Et ça c'est il va il va bien falloir
+[00:19:43] faire tourner enfin vendre ses machines
+[00:19:46] enfin en tout cas faire tourner ses
+[00:19:47] modèles dans l'enterprise
+[00:19:49] et ça bah il préférait que ce soit avec
+[00:19:51] du Nvidia et d'ailleurs si c'est c'est
+[00:19:53] fait avec du Nvidia ce sera pas fait
+[00:19:54] avec des modèles close source par
+[00:19:55] définition donc du coup enfin close
+[00:19:58] weight donc évidemment il faut pour que
+[00:19:59] cette on va dire cette vision de
+[00:20:02] l'Enterprise se réalise ça doit être du
+[00:20:03] open weight et alors moi j'entends déjà
+[00:20:06] enfin on les a vu un peu les haters qui
+[00:20:08] disent c'est pas une boîte française na
+[00:20:09] patati patata Oui oui ou
+[00:20:11] mais malgré tout malgré tout
+[00:20:13] tout le capital qui est pour les
+[00:20:15] fondateurs là bah en fait quelque part
+[00:20:18] alors peut-être un des le CEO Clément
+[00:20:20] qui lui est basé aux US donc peut-être
+[00:20:21] voilà mais les deux autres qui sont qui
+[00:20:23] sont basés en France tous les salariés
+[00:20:25] enfin il y a quasiment 200 millionnaires
+[00:20:26] comme tout à chaque fois comme tout à
+[00:20:28] chaque fois
+[00:20:31] indépendamment il y a il y a un problème
+[00:20:32] en fait on va dire qui est qui est un
+[00:20:36] peu qu'on entend régulièrement c'est Ah
+[00:20:39] oui mais encore, c'est racheté par
+[00:20:42] quelqu'un d'autre, enfin un tiers pas
+[00:20:44] français, pas européen, ce que tu veux,
+[00:20:45] tu mets le curseur où tu veux.
+[00:20:47] Euh moi moi mon avis c'est que c'est qu'
+[00:20:49] on s'en branle absolument parce que ce
+[00:20:51] qui compte c'est les gens et euh ce qui
+[00:20:54] a fait on va dire le l'essort je prends
+[00:20:58] les écosystèmes parisiens que dans
+[00:20:59] lequel j'évolue, moi j'ai vu, on va dire
+[00:21:01] après la vague de rachat qui a eu 2015
+[00:21:04] euh ce que ça a fait de cet écosystème
+[00:21:07] ce nouvel argent donc qui vient de gens
+[00:21:09] à la base he c'est incroyable. Donc là,
+[00:21:12] c'est que du bonheur. Et il faut dire
+[00:21:14] aussi, il y a un mécanisme fiscal qui
+[00:21:16] s'appelle 150 BTER, le réinvestissement,
+[00:21:19] le réinvestissement, le mécanisme de
+[00:21:21] réinvestissement qui fait que
+[00:21:23] là aujourd'hui, bon, il y a les trois
+[00:21:24] fondateurs vont avoir plus d'un
+[00:21:26] milliard, mais les salariés, ça va faire
+[00:21:27] à peu près 200 millionnaires ou
+[00:21:28] multimillionnaires. Donc ça c'est cool
+[00:21:30] parce que on va leur proposer donc ils
+[00:21:32] doivent payer la flat taxe, donc qui est
+[00:21:34] à 31,7 % maintenant. Euh mais ils auront
+[00:21:37] le choix au contraire de investir 60 %
+[00:21:39] de ce qu'ils ont gagné pour ne pas payer
+[00:21:42] d'impôts. Mais donc ils vont devoir
+[00:21:43] réinvestir 60 % de ce qu'ils ont eu dans
+[00:21:45] l'écosystème, dans d'autres start-ups,
+[00:21:47] dans d'autres PME ou ainsi de suite. Et
+[00:21:49] donc l'idée c'est que ça soit cet argent
+[00:21:51] en évitant l'impôt mais en cet argent il
+[00:21:53] soit réinvesti pour financer
+[00:21:54] l'écosystème. Ça ça évite pas l'impôt.
+[00:21:55] Ça retard
+[00:21:56] ça retarde l'impôt. Ça retarde l'impôt
+[00:21:58] mais parfois retarder c'est évité hein.
+[00:22:00] Non mais c'est un très bon mécanisme
+[00:22:03] de de création de richesse hein. le
+[00:22:05] réinvestissement euh c'est comme ça que
+[00:22:08] tu deviens tu passes de on va dire de
+[00:22:12] millionnaire à 100 millionnaire quoi.
+[00:22:14] Ouais. Non mais on est d'accord. Mais ce
+[00:22:15] que je veux dire c'est que même s'il y a
+[00:22:16] pas d'investisseurs français
+[00:22:17] officiellement dedans, il y a tous les
+[00:22:18] business angel qui étaient français, les
+[00:22:20] fondateurs, tous ceux qui sont
+[00:22:21] domiciliers, tous les salariés en
+[00:22:22] France. Enfin ce que je veux dire, va y
+[00:22:23] avoir quand même 20 30 % qui va revenir
+[00:22:26] dans l'écosystème français.
+[00:22:28] C'est c'est pas une acquisition, on va
+[00:22:30] dire euh
+[00:22:33] sur une pente descendante, quoi. C'est
+[00:22:34] une acquisition stratégique
+[00:22:37] avec des très gros chiffres derrière.
+[00:22:39] C'est super. Non non, moi je trouve ça
+[00:22:40] royal he voilà donc belle beau succès à
+[00:22:43] la French. Clément, Julien, Thomas et
+[00:22:46] toutes les toutes les toute l'équipe de
+[00:22:47] Ging Face. Alors Nvidia, ils ont fait un
+[00:22:48] gros move aussi, c'est avec Pool Side.
+[00:22:51] H
+[00:22:52] donc pareil le CTO de Pool Side
+[00:22:53] français. Ouais, leur bureau est à
+[00:22:55] Paris. Leur bureau est à Paris et
+[00:22:57] Pullside ben 6 milliards de dollars
+[00:23:01] quoi.
+[00:23:01] Ouais.
+[00:23:02] Il ont vendu une licence à
+[00:23:03] plus milliard d'investissement
+[00:23:04] plus 1 milliard d'investissement.
+[00:23:06] Euh donc c'est Nvidia, c'est quoi ?
+[00:23:07] C'est une viga qui ils ont fait un peu
+[00:23:09] une Grock, c'est-à-dire que en gros il
+[00:23:11] licencil la tech mais
+[00:23:13] Grock Q ou Grock K
+[00:23:14] Grock QR
+[00:23:16] pour faire fonctionner le système et du
+[00:23:17] coup ils ont
+[00:23:19] en part avec la licence viennent les
+[00:23:21] gens euh qui ont créé ce système. En
+[00:23:24] l'occurrence ils ont licencié euh ce que
+[00:23:27] Poolside appelle enfin le produit PSide
+[00:23:28] qui s'appelle la Model Factory. Donc
+[00:23:31] c'est la capacité
+[00:23:34] euh on va dire à itérer, à créer, à
+[00:23:36] déployer.
+[00:23:37] Donc le modèle factory quoi, déployer
+[00:23:39] des modèles. Donc c'est un truc qu'ils
+[00:23:40] avaient en interne
+[00:23:42] bah voilà pour itérer sur l'architecture
+[00:23:44] de modèle, les les prérain, les
+[00:23:47] postrain, les déployer, les tester de
+[00:23:49] manière hyper simple mais on va dire du
+[00:23:51] point de vue du chercheur quoi aussi.
+[00:23:54] Donc bah énorme succès parce que c'est
+[00:23:57] finalement le sujet stratégique
+[00:24:00] euh de on va dire en tout cas c'est ce
+[00:24:03] que Nvidia a licencié. Euh donc non bah
+[00:24:06] Royal aussi hein. Royal au bar. Euh
+[00:24:08] alors c'est pas un rachat hein, c'est
+[00:24:09] euh une licence et un investissement
+[00:24:12] ouissement
+[00:24:13] et avec évidemment un transfert de gens
+[00:24:16] quoi pour repérer pour repérer ça.
+[00:24:18] Donc donc ça c'est cool. Euh il y a eu
+[00:24:20] multiverse computing là qu' 500 millions
+[00:24:22] euh faut
+[00:24:23] pour traîn des modèles et qui rise un
+[00:24:25] modèle. Euh non mais vo ce que je veux
+[00:24:27] dire, il y a de l'argent et puis l'autre
+[00:24:29] BMO un peu de CT, c'est Mistral avec son
+[00:24:31] deal avec Microsoft donc a été un peu
+[00:24:34] contesté, un peu un peu challengé mais
+[00:24:38] donc c'est quoi ? Mistral se
+[00:24:39] repositionne en Neéocloud, il se
+[00:24:41] positionne en hébergeur de modèle. le en
+[00:24:44] fait il y a il y a un truc enfin
+[00:24:45] indépendamment de Mistral hein, il y a
+[00:24:47] un il y a un sujet en ce moment, c'est
+[00:24:49] que il y a pas de capa, il y a pas de
+[00:24:50] compute.
+[00:24:52] Donc il y a pas de compute euh on en
+[00:24:55] prend où on peut. C'est pour ça que tu
+[00:24:56] vois des boîtes qui se lèvent. J'ai vu
+[00:24:59] des des gens euh recevoir des centaines
+[00:25:02] de GPU la boîte. Ils sont trois, tu
+[00:25:05] vois. On parle de plusieurs dizaines de
+[00:25:06] millions de Capex. Ils sont trois les
+[00:25:08] gars. Ils avaient jamais fait ça avant.
+[00:25:11] Donc il y a un vrai sujet de écoute, tu
+[00:25:13] arrives à accéder à à du compute, il y
+[00:25:17] aura quelqu'un qui va te le louer.
+[00:25:18] Souvent c'est tropique
+[00:25:20] open on fait feu de tout bois quoi. Euh
+[00:25:24] et il se trouve que en France on a 9 GW
+[00:25:27] d'excédent électrique que que Mistral
+[00:25:29] avait du comput. Donc Mistral louait
+[00:25:30] déjà son infra à Open AI je crois ou en
+[00:25:33] Tropic euh pour bah pour ça et ça c'est
+[00:25:38] très très lucratif. cette fameux deal
+[00:25:39] avec XCI avec Space X là qui je rappelle
+[00:25:43] est quand même la plus la première ligne
+[00:25:45] de revenu de Space X aujourd'hui euh
+[00:25:48] donc on va dire mercantilement c'est pas
+[00:25:50] un mauvais deal quoi. Tu l'as tu l'as la
+[00:25:52] cap tu as l'accès à l'énergie
+[00:25:54] c'est le fameux compute crunch quoi.
+[00:25:56] C'est que en ce moment c'est la c'est là
+[00:25:57] il y en a pas donc celui qui a la
+[00:25:59] moindre ressource on la salle quoi.
+[00:26:00] Comme il y en a pas euh il y a une forme
+[00:26:02] de on va dire de repli sur ce qu'on
+[00:26:05] connaît quoi. parce que très bien, il y
+[00:26:08] en a pas. Donc soudainement ce que tu
+[00:26:09] devais ce que tu pouvais louer un peu à
+[00:26:11] droite à gauche, là tu dois l'acheter.
+[00:26:12] Et si tu dois acheter, qu'est-ce que tu
+[00:26:14] vas acheter ? Bah tu vas acheter ce que
+[00:26:16] tu connais quoi. La valeur sur c'est pas
+[00:26:18] pour rien qu' Nvidia fait des moves de
+[00:26:19] plus en plus en mode on te sort les
+[00:26:21] bilans financiers. La NVA ils en sont au
+[00:26:22] point où ils te disent tu trouves le
+[00:26:24] terrain, on fait tout hein. Non mais là
+[00:26:25] aujourd'hui si tu as le data center,
+[00:26:28] c'est Nvidia qui vient installer les
+[00:26:29] GPU, les brancher, les raccorder et
+[00:26:32] tout. Donc toi tu es en mode c'est du
+[00:26:34] private equity bien comme il faut, il y
+[00:26:36] a rien à faire avec une bonne marge et
+[00:26:38] tout, tout est calculé. Et alors après,
+[00:26:40] est-ce que tu vends du token, est-ce que
+[00:26:41] tu revends du compute ? Et puis tout de
+[00:26:44] suite forcément c'est des c'est des
+[00:26:46] deals plutôt gros le truc en plus parce
+[00:26:50] que l'alternative aujourd'hui si tu veux
+[00:26:51] louer je pas pour ceux qui ont essayé tu
+[00:26:53] veux louer je sais pas 1000 GPU, on te
+[00:26:55] demande 4 ans de d'engagement tu vois et
+[00:26:58] tu payes up front. [rires]
+[00:26:59] Bah donc les gens ils disent "Bah non,
+[00:27:01] je t'emmerde, je vais acheter." Quit à
+[00:27:03] lâché ce fric là, au moins dans 4 ans
+[00:27:04] j'ai sais pas rien quoi.
+[00:27:06] Allez pa j'achète. [ __ ] je suis
+[00:27:08] blindé.
+[00:27:10] Euh donc ce qui accélère si tu veux
+[00:27:12] cette cette mécanique. Donc d'un point
+[00:27:13] de vue business, je sais pas si c'est un
+[00:27:15] mauvais move de leur part. Par contre,
+[00:27:17] ça casse les couilles quoi. Euh
+[00:27:18] ouais, c'est nul quoi
+[00:27:20] ça. C'est parce que c'est un parmi euh
+[00:27:23] donc euh en tout cas sur ce sur ce
+[00:27:25] segment-là,
+[00:27:26] faire un cloud provider et faire de
+[00:27:27] l'inférence de service, enfin il y a il
+[00:27:29] y a pas de mode technologique quoi,
+[00:27:31] c'est de l'achat quoi. Euh bah dans dans
+[00:27:35] 6 mois, je demande à Claud de me faire
+[00:27:36] une stack de d'inférence de service R
+[00:27:38] from Rom Scratch. Je donne les machines,
+[00:27:39] il me fait tout quoi. À la fin il
+[00:27:41] remplace, je dis juste ne pas mets pas
+[00:27:43] VLM mais ZML quoi. Mais en vrai enfin
+[00:27:45] et pourra pas de toute façon
+[00:27:46] mais mais tu vois en vrai je suis pas
+[00:27:49] moi je comprends qu'il fasse ça. C'est
+[00:27:51] décevant quoi. Moi ce que je veux c'est
+[00:27:52] des modèles européens. Enfin Mistral
+[00:27:54] c'est intéressant parce que c'est des
+[00:27:55] modèles européens. Euh on est encore sur
+[00:27:57] Milal Mistral 35. Euh leur OCR qui était
+[00:28:00] un truc que j'ai utilisé beaucoup, bah
+[00:28:01] j'utilise plus hein. Les OCR chinois
+[00:28:03] sont bien meilleurs pour moi.
+[00:28:04] Et Mistral Grand Large, ils ont ils ont
+[00:28:06] concédé qu' c'est un ils étaient
+[00:28:08] inspirés de l'architecture de
+[00:28:10] l'architecture, on s'en fout. Ouis. Bon,
+[00:28:12] voir même e j'ai même envie de dire
+[00:28:14] voire même le prix train.
+[00:28:15] Ouais, c'est cl
+[00:28:16] c'est on en est plus là aujourd'hui. Le
+[00:28:18] le gros du temps, il est passé en post
+[00:28:20] training. Euh en tout cas, il peut être
+[00:28:22] passé en post training. L'archie
+[00:28:25] novateur sur l'archie en vrai.
+[00:28:26] D'ailleurs, si tu regardes les vraies
+[00:28:28] archives novatrices, il y en a ceux qui
+[00:28:30] en tout cas de ce que je vois ceux qui
+[00:28:32] sont vraiment frontières sur les trucs
+[00:28:34] un peu je pas sur les perf mais qui sont
+[00:28:37] très créatifs, c'est dipsic.
+[00:28:38] Ouais.
+[00:28:38] Dipsic, tu retrouves ça partout. Tu
+[00:28:40] retrouves dans dans Kimy, tu retrouves
+[00:28:42] dans dans GM.
+[00:28:43] D' c'était la fin de ma phrase, c'était
+[00:28:44] ils sont inspirés de dipsic
+[00:28:47] 4 DS 4 Flash 07 31. [ __ ] j'ai fait
+[00:28:50] des trucs, c'est tout petit, ça marche.
+[00:28:51] Ouais, mais surtout tu vois le truc il
+[00:28:52] est il est pensé architecturellement
+[00:28:54] pour être servi pas cher efficacement.
+[00:28:57] Non mais l'aspect mistral frontière sur
+[00:28:59] les modèles open source c'est c'est le
+[00:29:01] problème c'est que le problème c'est que
+[00:29:02] ça ça crée une situation et aujourd'hui
+[00:29:05] alors nous on est moins dans la merde je
+[00:29:06] pense que que les autres là-dessus mais
+[00:29:08] euh le sujet finalement on va dire la
+[00:29:12] l'attirance ou en tout cas le piège
+[00:29:14] c'est de ne faire que ça c'est ce que
+[00:29:16] fait d'ailleurs au passage ce que font
+[00:29:17] d'ailleurs tous les néocloud américain
+[00:29:20] c'est de revendre du modèle open weight
+[00:29:22] c'est-à-dire du modèle chinois
+[00:29:23] aujourd'hui hein pour être très clair
+[00:29:25] Euh c'est hyper fragile. Demain, GLM 5
+[00:29:30] point je sais pas combien sort dit vous
+[00:29:32] pouvez pas vendre. Si vous faites du
+[00:29:33] token à The service, vous pouvez pas
+[00:29:35] vendre GLM à The Service.
+[00:29:39] On va se marrer parce que justement là
+[00:29:41] donc c'est le risque parce que là on
+[00:29:42] parle d'un truc de licence si tu veux.
+[00:29:43] Tu vois demain tu dis tu as pas accès à
+[00:29:46] au donc après c'est Rubine, tu as pas
+[00:29:48] accès à Rubine. Bon il se passe 2 ans,
+[00:29:51] tu vois. Euh là, tu as pas accès à GLM
+[00:29:54] qui vient de sortir. Genre Kimi euh K3
+[00:29:57] quand il est sorti, le pring était
+[00:29:59] imposé.
+[00:30:00] Hm.
+[00:30:01] Donc là, soudainement sur open router,
+[00:30:03] ce que je prends Open Router parce que
+[00:30:04] les tweets c'est une chose, open router,
+[00:30:05] tuas un peu plus la réalité. Tu voyais
+[00:30:07] ils étaient tous au même prix et donc
+[00:30:09] quand ils sont tous au même prix, bah
+[00:30:11] open router qui s'est passé quoi c été
+[00:30:12] sur
+[00:30:13] racheté par Stripe ? Open router acheté
+[00:30:15] par Stripe 7 milliards 500 millions. Ça
+[00:30:16] c'est ça c'est ouf.
+[00:30:18] Ça c'est ouf pour moi parce que ça veut
+[00:30:20] vraiment dire que un token c'est une
+[00:30:23] nouvelle
+[00:30:25] unité économique.
+[00:30:25] Moi je
+[00:30:28] le Big Mac index, il y aura le token
+[00:30:29] index. D'ailleurs, j'ai vibe codé un
+[00:30:31] truc làdessus qui s'appelle [rires]
+[00:30:33] tokenx.dev où je référence tout le prix
+[00:30:35] des tokens mais j'ai mais exactement ce
+[00:30:37] que tu disais. Parfois on a exactement
+[00:30:38] le même prix.
+[00:30:39] Ah bah dans le cas de Kimi, c'était
+[00:30:40] imposé.
+[00:30:41] Ouais. Donc après là c'est la première
+[00:30:44] la première étape. Donc ça veut dire que
+[00:30:46] il n'y a pas de différenciation possible
+[00:30:49] sur la ne cloud
+[00:30:49] sur le néo cloud ou
+[00:30:51] ce qui veut dire que c'est un un c'est
+[00:30:53] un move prédateur de commoditisation.
+[00:30:56] Et là c'est compliqué parce que du coup
+[00:30:58] mais alors il faut revenir avec ce qu'on
+[00:31:00] disait tout à l'heure sur
+[00:31:00] l'intelligence, c'est que c'est pas
+[00:31:01] parce qu'ils sont tous au même prix
+[00:31:02] qu'ils ont tous les mêmes intelligence.
+[00:31:04] Et là donc la marge de différenciation
+[00:31:07] dans ce domaine, elle est
+[00:31:09] artificiellement complètement écrasée
+[00:31:11] que ce soit en hardware, que ce soit en
+[00:31:12] financement ou que ce soit même le
+[00:31:14] modèle, voir même le pricing, ce que ça
+[00:31:16] pouvait être ton edge au début. Quand le
+[00:31:17] modèle quand le pricing est imposé, tu
+[00:31:19] peux choisir de casser la licence hein.
+[00:31:20] Mais
+[00:31:21] écoute, j'espère juste que Mistral va me
+[00:31:23] sortir un Mistral 4 et qu' vont et qui
+[00:31:25] vont et qui vont blow my mind, mais pour
+[00:31:28] le moment, c'est pas trop ce que je
+[00:31:29] vois. Je suis un peu déçu quoi.
+[00:31:31] Mais dans le cas dans le cas mistal,
+[00:31:32] indépendamment qu'il sorte
+[00:31:34] euh qu'il sortent ou pas le le Mistral
+[00:31:37] 4, c'est que même s'il sortait Mistral 4
+[00:31:39] demain, il faut rattraper le déficit
+[00:31:42] d'ora les gars.
+[00:31:43] Parce que alors là, il y a un grave
+[00:31:44] sujet parce que tu vois Microsoft, ils
+[00:31:46] ont un modèle, moi j'en sais, je m'en
+[00:31:48] branle, tu vois. Sais même pas ce que
+[00:31:49] c'est. Pardon ? Tu vois ? Mais série de
+[00:31:51] modèles
+[00:31:51] non mais tu vois indépend
+[00:31:53] indépendamment qu'il soit bien ou pas
+[00:31:55] bien,
+[00:31:56] tu vois le souci c'est pas que le modèle
+[00:31:58] soit bien ou pas bien, le souci c'est
+[00:31:59] que
+[00:32:00] tu tu as pas si Mus Park c'est le très
+[00:32:03] bon exemple, le modèle est très bien, il
+[00:32:05] classe très bien, il est hein, ils ont
+[00:32:08] ils ont capitalisé sur un nom qui
+[00:32:09] s'appelait Libra, tout le monde en parle
+[00:32:11] et hop Mus Park. Muse tu vois c'est
+[00:32:13] peut-être le mot le moins original quoi.
+[00:32:15] Pour le coup si av
+[00:32:18] ça lama 5 il pétait le game je pense.
+[00:32:20] Bien sûr
+[00:32:20] mais tu même toi même tu sais. Donc
+[00:32:22] comme quoi rien n'est gagné et Laura
+[00:32:25] Laura
+[00:32:26] et et là c'est vrai c'est que Mistral
+[00:32:28] leur annonces bah tu vois Voxral la
+[00:32:31] dernière allance je sais même pas quand
+[00:32:32] c'était ils ont fait un truc spécial
+[00:32:34] Voxal
+[00:32:34] et peut-être mais ça fait un bout de
+[00:32:36] temps quoi. Non
+[00:32:36] parce que malgré tout ils ont quand même
+[00:32:37] énormément de demandes sur l'aspect
+[00:32:39] gouvernance quoi. Parce qu'aujourd'hui
+[00:32:40] donc le deal c'est quoi ? C'est
+[00:32:41] Microsoft qui à la fois qui achète de la
+[00:32:45] du compute à Mistral pour plusieurs
+[00:32:46] années qui met beaucoup d'argent. Voilà,
+[00:32:49] en échange, Mistral peut distribuer ses
+[00:32:51] modèles à tous les clients Microsoft sur
+[00:32:52] du Azur. Voilà. Bon bah ouais parce que
+[00:32:55] il y a des boîtes voilà qui qui jouent
+[00:32:57] le jeu et Mistral qui dit en fait moi je
+[00:32:59] ne fais plus que mes modèles je
+[00:33:00] distribue aussi d'autres modèles open
+[00:33:01] weight comme les modèles chinois et donc
+[00:33:03] je deviens agn pas ça c'est le problème
+[00:33:04] c'est que leur investissement financier
+[00:33:06] et en temps d'ingénierie se passe de
+[00:33:07] plus en plus à créer un nouveau un
+[00:33:09] nouveau ANM et Neéocloud plutôt que que
+[00:33:12] de nous sortir des modèles qui me
+[00:33:14] donnent qui soient régulièrement qui
+[00:33:15] soient dans le top of the mind sur
+[00:33:17] depuis Mistral 35 a dû sortir 3.2 3.34 3
+[00:33:20] 3 4 3
+[00:33:24] Ah, tu vois, mince quoi, les chinois,
+[00:33:25] ils t'en ont deux tous les de mois, tu
+[00:33:27] en as et ça et et ça se bat en haut et
+[00:33:29] en haut en haut des benchmark avec des
+[00:33:32] noms cools, avec les gens connaissent,
+[00:33:35] avec des gens qui testent, avec beaucoup
+[00:33:37] d' En fait, il y a ce qui est très
+[00:33:39] rigolo c'est que c'est comme dans l'open
+[00:33:40] source, c'est que tu as tu as une
+[00:33:42] communauté autour et tu as une
+[00:33:43] communauté de communauté et en fait tu
+[00:33:44] voisas tu as le deuxième ring, il te dit
+[00:33:46] "Attends, mais attends, si tu déploies
+[00:33:47] ça en faisant comme ça, on va
+[00:33:48] recompresser le KV. Cach, on va faire
+[00:33:49] ça, on va quantiser sur cette partie-là.
+[00:33:51] Je l'ai déployé comme ça sur
+[00:33:52] l'architecture. Les gens, c'est même pas
+[00:33:54] les gens de Coen ou de Dipsite qui le
+[00:33:55] font, c'est les gens autour. Et en fait,
+[00:33:56] tu crées en fait des gens qui font du
+[00:33:59] bruit qui te qui donnent là, bah c'est
+[00:34:01] un peu dommage.
+[00:34:03] Ouais. Mais par contre, ils ont
+[00:34:04] officialisé ce qu'on disait à la avant,
+[00:34:06] leurs 3 milliards d'investissement, ils
+[00:34:07] l'ont c'est beaucoup c'est plus
+[00:34:08] officiel. Donc quand même, il y a de
+[00:34:10] l'argent, il y a des contrats. La
+[00:34:12] promesse, elle dérive un peu. Mais bon,
+[00:34:14] les vents,
+[00:34:15] où va le vent quand il s'arrête ? Il y a
+[00:34:19] il y a de l'argent bien sûr et tant
+[00:34:21] mieux et bravo hein. Mais tu vois, ça
+[00:34:24] fait quand même chier de se dire que le
+[00:34:25] game c'est lever de l'argent pour
+[00:34:27] acheter du GB300 euh [ __ ] VLM dessus
+[00:34:31] et puis euh
+[00:34:33] et puis voilà quoi, tu vois. Ouais.
+[00:34:35] Enfin, je veux dire, c'est ça fait chier
+[00:34:36] dans le sens où
+[00:34:38] il est où ton elle est où ta
+[00:34:39] défensabilité
+[00:34:41] euh si ce n'est à part voilà bah toi tu
+[00:34:43] as eu accès à la ligne électrique avant
+[00:34:45] les autres, ce qui peut être un game
+[00:34:47] mais si tu veux on est loin du je pense
+[00:34:50] du potentiel d'autant que pendant tu
+[00:34:52] vois un an et demi ils ont dominé le
+[00:34:53] game. Absolument. Tu vois les mistrales
+[00:34:55] les premiers, ils sont moi je les vois
+[00:34:56] toujours dans les dans des papiers de
+[00:34:58] recherche et il compare toujours avec
+[00:34:59] des mistrales des modèles qu' un an et
+[00:35:00] demi, tu vois 2 ans. Mais tu vois, il y
+[00:35:03] a une je pense c'est passé à côté c'est
+[00:35:06] pas un mauvais deal, c'est pas un
+[00:35:07] mauvais business. Merde, merde ça aurait
+[00:35:10] pu être tellement tu comp là dans dans 6
+[00:35:13] mois le Yama est nulle part alors qu'en
+[00:35:15] fait tout le monde parle encore de
+[00:35:16] Yamaha 3 quoi. C'est très dommage.
+[00:35:17] Ah mais moi dans l'Enterprise, c'est le
+[00:35:18] probablement le top 3 des modèles
+[00:35:20] déployés, le 3.1 8B.
+[00:35:22] Ouais. Il a quand même he
+[00:35:24] hein.
+[00:35:24] Il a c'est la préhistoire.
+[00:35:26] Ah ouais bien sûr. Ah voilà.
+[00:35:28] Ouais mais les entreprises elles ont
+[00:35:28] besoin e mais les entreprises elles
+[00:35:30] aiment bien la stabilité.
+[00:35:33] French enterprise
+[00:35:34] Non mais tu vois Ouais mais tu vois il
+[00:35:35] est on est en train de se là il est en
+[00:35:37] train de se dessiner un
+[00:35:38] moi je le vois un une faille les modèles
+[00:35:42] frontières les Kimy les dipsic machin
+[00:35:44] ils sont pas enterprise compatibles
+[00:35:47] ils sont serving compatibl ils sont
+[00:35:49] faits pour ça
+[00:35:50] mais dire à une boîte si tu veux faire
+[00:35:52] ton dipsic sans enfin de manière
+[00:35:54] efficace c'est 7 millions d'euros de
+[00:35:57] capex d'investissement et après il faut
+[00:36:00] faire le le power et cetera
+[00:36:02] Parce que tu vois genre je te donne un
+[00:36:03] exemple, on oublie un peu les chiffres
+[00:36:05] mais GLM 5.2 sera une machine à 1 demi
+[00:36:07] million d'euros quand tu l'as quand tu
+[00:36:09] l'as loadé, il te reste de la place que
+[00:36:10] pour 6 KV cash. Pas beaucoup hein, tu as
+[00:36:14] d'agent. Tu as six agents pour une
+[00:36:15] machine à 1,2 million 500000 € parce que
+[00:36:19] tout est consommé par la taille du
+[00:36:20] modèle.
+[00:36:21] C'est les poids. Donc la façon dont tu
+[00:36:22] fais mais c'est les agents au risque.
+[00:36:23] Donc ça passe mais solide. Mais donc en
+[00:36:25] fait ce que tu fais c'est que tu du coup
+[00:36:27] tu déplaces ça sur sur un RAC. Mais le
+[00:36:29] RAC ça doit être du NVL 72 ou du NVL en
+[00:36:31] tout cas
+[00:36:33] voilà et donc d'un coup soudainement bah
+[00:36:34] sinon ta partie euh KV cash elle est
+[00:36:37] rikiki par rapport à ta partie poids. Le
+[00:36:39] seul moyen c'est de faire du expert
+[00:36:40] parallèle et et tu vois c'est des choses
+[00:36:42] qui et du coup si tu fais du expert
+[00:36:44] parallèle il faut que tu es la le trafic
+[00:36:46] pour justifier bah tu as les Mac Studio
+[00:36:47] 512 Go là qui arrive et que tu vas que
+[00:36:50] tu vas stacker par 10 et que tu vas lier
+[00:36:52] quoi de RAM il a combien de
+[00:36:54] ça aussi c'est une cata d'autres sujets
+[00:36:56] 30000
+[00:36:57] 30000 €
+[00:36:58] 30000
+[00:36:58] non par contre il y a sur le nouveau qui
+[00:37:00] arrive là ouais la la vente passe en
+[00:37:01] mémoire est très intéressante 1,2 TB là
+[00:37:03] ils ont fait très fort
+[00:37:04] si si on résume un peu ce qui se passe
+[00:37:06] avec les modèles chinois les GLM2 les
+[00:37:08] Kim K3 sur les dips les quen
+[00:37:11] la Chine elle quandme elle inonde le
+[00:37:13] marché de modèle de mod on en fait des
+[00:37:16] modè open weight quoi.
+[00:37:17] Ouais après c'est pas Mais oui oui. Ah
+[00:37:19] non mais c'est c'est une moi je trouve
+[00:37:22] que c'est une très très bonne stratégie
+[00:37:24] de leur part. Ils sont pas mauvais hein
+[00:37:26] mais bon on n'est pas mauvais non plus
+[00:37:27] donc c'est juste que bah ils le font.
+[00:37:29] [rires] La première étape c'est de le
+[00:37:31] faire tu vois.
+[00:37:33] et et donc c'est une c'est une très
+[00:37:36] bonne c'est une très bonne idée
+[00:37:38] d'arroser le monde entier d'autant
+[00:37:39] qu'ils ont un marché domestique. Donc
+[00:37:42] c'est une très bonne idée d'arroser le
+[00:37:43] monde entier et le jour où il change.
+[00:37:46] Disons que moi si je voulais
+[00:37:48] déstabiliser une économie l'économie
+[00:37:49] américaine pendant 2 ans, j'inonde
+[00:37:52] j'inonde ça. Je fais du bon levier
+[00:37:54] et puis à la GLM 6 qui sort, je dis "Ah
+[00:37:56] fait petit fine print, si vous vendez du
+[00:37:59] token, bah vous avez pas le droit où
+[00:38:02] vous nous versez 80 % du revenu en
+[00:38:04] fait." Et donc là bah là il y a un
+[00:38:06] paquet de leviers Neo Cloud qui vont qui
+[00:38:08] vont un peu trembler de la feuille parce
+[00:38:10] que bah c'est un peu l'anticret quoi. On
+[00:38:12] se bat sur et encore une fois Kimi a
+[00:38:14] imposé son pricing, tu allais sur Open
+[00:38:16] Router, ils étaient tous à 3 dollars,
+[00:38:18] ils étaient tous avec le même truc et et
+[00:38:22] surtout en plus t tous ne se valent pas
+[00:38:24] quand tu les utilises sur tel provider
+[00:38:26] et tel provider, tu en a le bottomiser
+[00:38:28] pas l'autre. Enfin, c'est
+[00:38:31] donc je pense qu'on a besoin de modèle
+[00:38:33] open source, open weight voir open
+[00:38:35] source mais en tout cas open weight. Euh
+[00:38:38] et donc heureusement il y a pas les
+[00:38:41] seuls à se poser la question. Enfin, je
+[00:38:42] veux dire, il y a d'autres, il y a plein
+[00:38:44] de gens en Europe qui se disent que bah
+[00:38:45] ouais là peut-être qu'il faut en faire.
+[00:38:46] Multiverse, c'est un très bon exemple
+[00:38:48] des Espagnols. Euh il y en aura
+[00:38:50] d'autres. Euh je crois qu'il y a le
+[00:38:52] gouvernement Émirati là qui a sorti
+[00:38:53] aussi un modèle.
+[00:38:55] Euh
+[00:38:57] il y en aura d'autres et puis il y a
+[00:38:58] même des boîtes qui commencent à se
+[00:38:59] faire sur le fait de faire de
+[00:39:01] l'infrastructure pour entraîner ses
+[00:39:02] propre modèle.
+[00:39:04] J'ai pas j'ai pas forcément la même
+[00:39:06] lecture. Juste surtout ce qu'il faut
+[00:39:07] dire c'est que ces modèles sont quand
+[00:39:09] même carrément bons. Euh et on en parle
+[00:39:12] assez régulièrement sur la French et
+[00:39:14] depuis un an et demi et cetera.
+[00:39:17] Quand on est tous passés là en tant que
+[00:39:19] développeur sur entropique que alors que
+[00:39:21] tu vois et chat GPT qui était le truc
+[00:39:23] est passé complètement la trappe que là
+[00:39:25] ils ont ils ont ramé comme des oufs 55
+[00:39:28] puis 56 puis d'autres choses dont on va
+[00:39:30] parler après ils sont revenus au niveau
+[00:39:32] notamment parce queopique faisait un peu
+[00:39:34] n'importe quoi dans comme on a parlé.
+[00:39:36] Euh là, moi j'ai plein de tâches. Bah en
+[00:39:38] GLM ça marche aussi bien que que
+[00:39:43] en Tropic ou que qu'open donc il y a
+[00:39:46] quand même un sujet, c'est que à force
+[00:39:48] de faire monter les frontières, quand
+[00:39:50] c'est pour répondre à tes questions de
+[00:39:52] configuration de de ta de ton ordi ou
+[00:39:56] de ton Terraform pour ton DevOps, en
+[00:39:58] fait c'est des questions relativement
+[00:40:00] simples. Bah en fait, il y a une façon
+[00:40:02] de faire et ben ils sont capables de le
+[00:40:03] faire. Donc tu as quand même déjà
+[00:40:05] énormément de choses et notamment de
+[00:40:06] dips qui est très facile à faire
+[00:40:07] tourner, qui est plus facile que les
+[00:40:08] autres à faire tourner en local. Là, il
+[00:40:11] y avait un dipsic 4 flash 0731
+[00:40:14] dont tout le monde a parlé à un moment,
+[00:40:15] très facile à faire tourner et pour
+[00:40:17] toutes les petites tâches et ben ça y
+[00:40:18] va. et donc tu consommes moins de token.
+[00:40:20] Donc en fait moi moi pour moi euh il y a
+[00:40:24] il y a quand même le sujet le gros sujet
+[00:40:26] c'est l'entrée en bourse d'open et celle
+[00:40:29] d'entreprise. Les deux cherches doivent
+[00:40:31] arriver à une capation boursière de 2000
+[00:40:35] milliards. Enfin en tout cas c'est c'est
+[00:40:36] c'est leur objectif. Ben OK, mais ça
+[00:40:40] veut dire qu'il faut qu'il fasse
+[00:40:41] beaucoup beaucoup de chiffres d'affaires
+[00:40:43] et pour le moment ils en sont très loin
+[00:40:44] et plus tu vas voir des modèles chinois
+[00:40:47] qui arrivve et qui sont bons, plus tu
+[00:40:49] vas dire écoute tu es mignon, j'ai pas
+[00:40:50] trop envie et puis surtout tu vas avoir
+[00:40:52] des néocloud qui vont te les faire
+[00:40:53] tourner. Alors certes, tu auras un
+[00:40:55] problème peut-être de de token, mais moi
+[00:40:56] je serai Chinois, je continuerai à
+[00:40:57] casser les prix pour emmerder les
+[00:40:59] Américains. Soit je les ferai tourner en
+[00:41:01] local sur Z Z ZML, quoi. Mais tu vois, à
+[00:41:03] un moment pour moi, tu as un vrai sujet
+[00:41:04] qui est que les les les Chinois mettent
+[00:41:07] une pression quasiment géopolitique euh
+[00:41:11] sur ces modèles et comme ils sont
+[00:41:14] contraints et bizarrement plus on les
+[00:41:15] contraint, plus ils s'en sortent. Là euh
+[00:41:17] on leur a dit "Ah vous avez plus d'avoir
+[00:41:18] les grosses machines ?" Ah bah
+[00:41:19] bizarrement maintenant dips ils sont
+[00:41:20] capables de faire des trucs tout petits
+[00:41:21] quoi.
+[00:41:21] C'est ça. C'est c'est dips qui s'est
+[00:41:23] entraîné sur des sur des puces non
+[00:41:24] Nvidia.
+[00:41:25] Oui
+[00:41:26] oui oui oui. Mais ça tu peux en fait non
+[00:41:28] il y a un truc en fait qu'on oublie
+[00:41:29] c'est que on voit les chiffres
+[00:41:30] d'affaires, on voit les trucs comme ça
+[00:41:31] mais ce chiffre d'affair il est payé par
+[00:41:32] quelqu'un. H
+[00:41:34] et moi j'ai eu des horror stories on va
+[00:41:37] dire first tu vois premier degré de gens
+[00:41:41] qu'on accidentellement qui ont eu des
+[00:41:43] factures des factures mais qui sont
+[00:41:45] enfin c'est pas possible en fait et donc
+[00:41:48] et je savent très bien que c'est pas
+[00:41:49] possible et donc du coup
+[00:41:50] 6 7 8 chiffres
+[00:41:51] c'est des factures à Ouais six chiffres
+[00:41:53] ouais chiffres
+[00:41:54] ouais enfin pour 15 jours he
+[00:41:56] ouais
+[00:41:56] donc ça fait mal tu vois ils étaient pas
+[00:41:58] c'était pas une facture pour toute la
+[00:41:59] boîte tu vois donc le le truc c'est que
+[00:42:02] ce chi d'affaires là qu'il faut
+[00:42:03] atteindre, il est payé par quelqu'un et
+[00:42:05] ce quelqu'un il commence enfin il se
+[00:42:07] rend bien compte que ça tient pas. Et
+[00:42:08] donc quand tu vois le prix que ça
+[00:42:09] coûterait euh
+[00:42:12] Zoda, le seul moyen que tu as de
+[00:42:14] justifier ces spend là, c'est de non
+[00:42:16] plus facturer au token, mais de facturer
+[00:42:17] à l'out et donc de fact, c'est-à-dire
+[00:42:19] facturer au résultat.
+[00:42:21] Le problème c'est que le résultat avant
+[00:42:22] de l'avoir fait
+[00:42:24] moi je me vois dans ma position hein.
+[00:42:28] Je sais que j'ai encore 1 an un an et
+[00:42:30] demi où je vais cramer du token que je
+[00:42:32] vais payer. Je sais que dans un an un an
+[00:42:33] et demi je fais tourner une grosse
+[00:42:35] partie en local. Je sais pas comment.
+[00:42:37] Mais en tout cas tel que c'est parti.
+[00:42:40] Moi je le vois, c'est opéré open code,
+[00:42:42] tu mettrais
+[00:42:43] Ouais. Bah tu fais de l'open code déjà
+[00:42:46] euh tu mets ce que tu veux derrière mais
+[00:42:47] au moins tu t'habitu harness qui est
+[00:42:49] open source, tu vois pour ne pas être
+[00:42:51] drogué
+[00:42:53] au harness propriétaire même s'ils sont
+[00:42:55] pas propriétaires de fait ils sont
+[00:42:57] propriétaires.
+[00:42:57] Mais tu estimes qu'on peut être drogué à
+[00:42:58] l'open white aussi ? Donc tu peux être
+[00:42:59] drogué à l'open weight. Ouais, mais une
+[00:43:01] fois donc en fait c'est que ton
+[00:43:02] interface de N model, tu t'obues à faire
+[00:43:04] celle-là une fois que et après euh tu
+[00:43:07] vas tu vas switcher en fonction des
+[00:43:08] coûts et ça veut dire aussi que il y en
+[00:43:09] a tu vas faire tourner en local euh
+[00:43:11] parce que tu vas pas pouvoir te
+[00:43:12] permettre d'avoir tant tant que c'est
+[00:43:15] moins de 10 % de ta masse salariale en
+[00:43:17] coup de token, ça va. Mais quand tu es
+[00:43:19] au-delà et il y a plein de cas où tu vas
+[00:43:21] être au-delà quoi.
+[00:43:21] Ouais, moi j'ai vu des cas où c'était
+[00:43:22] des multiples de la masse salariale
+[00:43:24] donc là c'est pas possible.
+[00:43:25] Bah ouais. Non.
+[00:43:26] Euh et puis tu vas pas dire à tes devit
+[00:43:28] arrête de bosser, il est 13h, tu as plus
+[00:43:30] de token, tu vois.
+[00:43:31] Puis surtout 3 mois après,
+[00:43:33] ils sont là. Bon ben, sont où les releas
+[00:43:34] ? Il avait l'exemple là de Spotify, je
+[00:43:38] sais pas si vous avez vu, ils ont fait
+[00:43:39] sorti un truc pour un peu optimiser
+[00:43:41] l'usage de token et donc dans le temps
+[00:43:43] qu'ils disent qu'ils sont hyper, tu
+[00:43:44] vois, AI native, ils sont à fond sur les
+[00:43:47] ils sont hyper sophistiqués et les gens
+[00:43:49] disaient "Ouais, c'est super mais tous
+[00:43:50] ces tokens que vous dépensez, ils vont
+[00:43:52] où
+[00:43:52] que la PL elle est plus en plus merdique
+[00:43:55] euh ce qui est le cas. C'est une la de
+[00:43:57] plus en plus merdique.
+[00:43:58] Ouais, mais Spotify, ils sont aussi fait
+[00:43:59] connaître pour avoir euh généré des
+[00:44:02] musiques avec Lia, pour faire écouter
+[00:44:04] les musique lounge, tu vois, pour payer
+[00:44:07] les artistes. Du coup, les gens se
+[00:44:08] disent "Bah, ils vont ils vont où les
+[00:44:09] tokens de c tout c enfin tout cet
+[00:44:11] engineering qui est créé par ce token,
+[00:44:13] il va où ?" Et donc tuas après du coup
+[00:44:15] c'est posé la question bah c'est quoi du
+[00:44:17] coup le le résultat de tout ça ? Et donc
+[00:44:20] quand ça devient voilà plusieurs fois la
+[00:44:21] masse salariale, là il y a un sujet.
+[00:44:23] Regarde Uber début d'année, ils disent
+[00:44:26] vous avez le droit de token maxé, vous
+[00:44:27] avez le droit d'utiliser des tokens à
+[00:44:28] volonté. Il
+[00:44:29] prennent la demi en 4 mois, il financ,
+[00:44:32] il dépense tout le budget IT en 4 mois
+[00:44:34] et là il 3300 annonces de suppression de
+[00:44:37] d'emploi chez Uber, tu vois. Et ils ils
+[00:44:39] disent officiellement pas que c'est l'IA
+[00:44:40] et les dépenses A. Mais
+[00:44:41] donc moi mon paris il est suivant, c'est
+[00:44:43] que en fait les modèles euh open weight
+[00:44:47] que tu peux faire tourner en local.
+[00:44:48] Alors donc là, on va pas être d'accord
+[00:44:50] tous, mais le que tu peux faire tourner
+[00:44:53] en local, ça veut dire que tu fais
+[00:44:54] tourner sur 128 Go de RAM. Le 128 Go de
+[00:44:57] RAM, c'est quelque chose qui va être de
+[00:44:59] l'ordre de prix du gérable, quoi. On va
+[00:45:01] dire allez, on va dire entre 10 et 50000
+[00:45:04] € de matériel.
+[00:45:05] Je peux Ouais, tu vois, regarde, tu as
+[00:45:06] 10 développeurs
+[00:45:07] pour l'Enterprise, c'est acceptable.
+[00:45:09] Entre entre 2 et 200000 €.
+[00:45:12] Non mais regarde, regarde très simple.
+[00:45:13] Regarde mais par que 100 50000 € c'est
+[00:45:15] une grande
+[00:45:15] Mais c'est tout petit. Non mais ce que
+[00:45:16] je dire c'est une grande fourchette. Non
+[00:45:17] mais ça te donne un ordre d'idée.
+[00:45:19] C'est comme le livreur qui dit je viens
+[00:45:20] je vais vous livrer entre 9h ou 17h. Non
+[00:45:21] mais le problème Oui mais regarde le
+[00:45:22] problème c'est que quand tu as quand tu
+[00:45:23] as une machine qui coûte 500000 € et que
+[00:45:26] tu mets que 6 personnes dessus c'est
+[00:45:28] embêtant. C'est un sujet quand même.
+[00:45:30] Mais
+[00:45:30] mais regarde là tu as une équipe de 10
+[00:45:32] personnes. Tu te dis que tu vas mettre
+[00:45:35] 5000 € de coût par eux pour pour
+[00:45:38] l'année. Tuas une machine à 50000
+[00:45:39] balles. Alors OK il y a des coûts
+[00:45:40] d'électricité et cetera, mais tu vois
+[00:45:41] c'est l'ordre de grandeur. Donc tu dis
+[00:45:44] en fonction du nombre de tokens. c'est
+[00:45:45] d'accord et cetera et puis tout le monde
+[00:45:46] travaille pas en même temps et cetera.
+[00:45:47] Mais toi tu dis, moi ce que je me dis
+[00:45:49] c'est que déployer des machines à 128 Go
+[00:45:51] de RAM, c'est dans l'ordre du faisable.
+[00:45:53] C'est des gros gros montants mais c'est
+[00:45:55] dans l'ordre du faisable. Tu vois 10000
+[00:45:57] € la machine, 15000 € la machine. Bah en
+[00:45:59] fait et qu'en même temps de l'autre côté
+[00:46:01] bah tu as des modèles à la dipsi qui
+[00:46:03] vont être des trucs assez cool en 30
+[00:46:05] milliards ou en 80 milliards de
+[00:46:07] paramètres. Bah en fait ça vaut le coup
+[00:46:10] quoi et
+[00:46:11] sauf que sauf qu'il y a pas tu sais il y
+[00:46:13] a enfin à part quen
+[00:46:17] non mais dans un an et demi je te parle
+[00:46:18] ouais mais tu vois à part quen la
+[00:46:19] tendance elle est plutôt vers les méga
+[00:46:22] modèles parce que simplement c'est ceux
+[00:46:25] qui sont faits pour être vendu au token.
+[00:46:26] Ouais mais regarde, tu parles de méga
+[00:46:27] modèle Kimika 3 là c'est pas c'est un
+[00:46:30] c'est un giga modèle c'est 2800
+[00:46:34] milliards
+[00:46:34] le problème de Kimika 3 c'est que il
+[00:46:36] rentre pas sur une machine
+[00:46:38] et donc même s'il devait rentrer sur une
+[00:46:39] machine il y a tu as plus de place pour
+[00:46:42] tu veux me mettre une personne dessus
+[00:46:43] quoi. Donc donc
+[00:46:45] le problème c'est que du coup
+[00:46:46] soudainement il faut deux machines mais
+[00:46:48] s'il faut deux machines comment elles
+[00:46:50] sont connectées ?
+[00:46:52] Du coup, elles sont sur le c'est duing
+[00:46:54] très bien. Mais si sont sur du enving,
+[00:46:55] c'est qu'il faut qu'elles soit proche.
+[00:46:57] Donc dans le même RAC a C'est quoi
+[00:46:59] l'arrivée électrique du RAC ? A
+[00:47:02] [musique]
+[00:47:03] tu vois et donc en fait c'est
+[00:47:05] contaminant
+[00:47:06] dans ton infra. Et donc c'est pour ça
+[00:47:08] que par exemple Kimi, c'est un modèle
+[00:47:09] tout le monde tu vois nous on est en
+[00:47:11] train de le faire tourner et tout mais
+[00:47:12] c'est un modèle qui qui est qui est une
+[00:47:14] tanée parce que surtout qu'après une
+[00:47:16] fois que tu l' tu l'as mis Kimi euh Kimi
+[00:47:18] par exemple c'est 30 minutes he en GLM
+[00:47:21] je crois. Okimi ou GLM, je sais plus à
+[00:47:23] démarrer pas chez nous mais en tout cas
+[00:47:25] à démarrer GLM c'était 30 minutes tu
+[00:47:27] vois de de juste pour loader les truc et
+[00:47:29] tout machin
+[00:47:30] le temps que il se lève petit déjeuner
+[00:47:32] fait en 2 minutes 46
+[00:47:33] oui bah bon ça c'est ZML voilà pas mais
+[00:47:36] je veux dire
+[00:47:37] 30 minutes ça veut dire que du coup le
+[00:47:38] truc il est jour et nuit là tu as tu as
+[00:47:42] peut-être allé 100 s 100 utilisateurs
+[00:47:44] chez toi en interne sans sans personne
+[00:47:45] en même temps ton compute il est sous
+[00:47:48] utilisé du coup de toute façon tu as pas
+[00:47:49] la place de Ouais mais ouais, je suis
+[00:47:52] d'accord. Mais c'est c'est pas le sujet,
+[00:47:54] c'est que Kimi, enfin là le Kimika 3 et
+[00:47:57] euh et ce qu'on a vu à plusieurs
+[00:47:59] milliers de milliards de paramètres qui
+[00:48:01] sont sortis par les Chinois, c'est juste
+[00:48:02] pour que les Chinois disent "On est
+[00:48:04] capable de faire aussi bien que les
+[00:48:05] Américains, c'est tout. Là maintenant
+[00:48:07] sur la prochaine demi, on va voir on va
+[00:48:09] ça y est, on arrive à au top de arcadei
+[00:48:11] au-dessus de 80 % et là ils vont
+[00:48:14] compresser, ils vont devenir des petits
+[00:48:15] plis modèles. Et moi, mon point, c'est
+[00:48:17] que dans 1 an et demi à peu près hein,
+[00:48:19] donc euh ce que j'ai fait, mon point
+[00:48:20] c'est fin 2020 euh 7, euh tu auras des
+[00:48:24] performances très correctes en local
+[00:48:26] pour plein de gens quoi. un truc alors
+[00:48:28] je sais pas si ça peut intéresser VLC
+[00:48:29] mais Kimika 3 si tu le configures
+[00:48:32] correctement il il génère 12 secondes de
+[00:48:35] vidéo en 8 secondes. Ça veut dire que tu
+[00:48:37] peux arriver à faire
+[00:48:39] bah même mieux mini max minimax H3 qu'on
+[00:48:42] a fait qu'on fait tourner maintenant là
+[00:48:44] mais bon il va plus vite que le real
+[00:48:46] mais c'est génial c'està dire que tu
+[00:48:47] prompes un film
+[00:48:49] et tu le streames et tu le regardes tu
+[00:48:51] con tu es le seul film à l'avoir vu.
+[00:48:52] connaît pas la fin. Bon, je parle pas de
+[00:48:55] moment
+[00:48:55] mais non, mais vous avez pas vu le gars
+[00:48:56] qui a fait une
+[00:48:58] une chaîne Twitch Rick and Morty en live
+[00:49:00] ? Il a fait une chaîne Twitch Rick and
+[00:49:01] Morty et donc en gros il a aonté
+[00:49:04] en live quoi
+[00:49:05] et il stream en live puisque le modèle
+[00:49:07] génère plus de vidéos enfin génère plus
+[00:49:08] de vidéos que le temps qu'il met à la
+[00:49:10] générer et donc voilà 24/ 24 tu as du
+[00:49:12] Rick and Morty généré par Ria inédit
+[00:49:15] l'humour de Rick and Morty je sais pas
+[00:49:16] s'ils arrivent à le reproduire en quand
+[00:49:17] même hein parce que je on a fait des
+[00:49:20] tests avec H3 parce que c'était
+[00:49:23] en fait tu voyais tu quand tu
+[00:49:25] implémentes un modèle vidéo c'est
+[00:49:26] marrant parce que il il va générer de la
+[00:49:28] vidéo et c'est cohérent mais par exemple
+[00:49:30] c'est parce ce que tu as demandé.
+[00:49:31] Donc tu nous on lui arrivé, on lui
+[00:49:32] disait on voulait deux chats qui
+[00:49:34] montaient sur un toit parisien, il nous
+[00:49:35] a fait un un renard qui montait sur un
+[00:49:37] toit parisien mais
+[00:49:38] et donc on était là mais ça c'est un et
+[00:49:40] donc au début sais quand tu implémentes
+[00:49:42] le modèle tu te dis ouais bon mais en
+[00:49:43] fait c'est un bug c'est pas censé
+[00:49:45] marcher comme ça tu vois et du coup
+[00:49:47] c'était bien des bugs et donc Mor en
+[00:49:49] fait on s'en servait parce que
+[00:49:50] c'est tout con les les cartoons en fait
+[00:49:53] quand l'animation en fait quand il
+[00:49:55] transitionne s'il y a des artefacts dans
+[00:49:57] la transition tu sais qu'il y a un
+[00:49:58] problème de précision
+[00:50:00] Donc tu arrives à lire en fait
+[00:50:01] potentiellement le bug que ça peut être.
+[00:50:02] Par exemple, s'il y a un problème de con
+[00:50:04] de conformité, tu lui dis que tu veux
+[00:50:06] deux voitures, il en fait qu'une seule.
+[00:50:08] Si on a des bugs qu'on a eu, des bugs
+[00:50:10] qu'on a eu.
+[00:50:12] Et ben ça ça peut être un problème soit
+[00:50:14] de tokenisation, soit de cavch, tu vois,
+[00:50:17] tu le sais. C'est voilà c'est
+[00:50:19] ça rappelle je sais pas si vous souvenez
+[00:50:20] les premiers modèles de génération
+[00:50:21] d'imagis fais des fais des saumons qui
+[00:50:23] remontent une rivière
+[00:50:24] et tu avais des pavés de saumons
+[00:50:26] rose [rires]
+[00:50:27] orange
+[00:50:28] qui remontait la rivière parce que pour
+[00:50:30] lui un pav un saumon céit un pavé de
+[00:50:32] saumon dans son dans son entraînement
+[00:50:33] plus que le reste et donc c'était assez
+[00:50:35] drôle
+[00:50:35] et comment il va Will Smith avec ses
+[00:50:37] spaghettis
+[00:50:37] Ben écoute ouais le benché c'est fini
+[00:50:41] quo
+[00:50:41] non mais c'est je crois que un concours
+[00:50:44] de spaghetti de spaghetti mangé par Will
+[00:50:46] Smith Will Le vrai Wolf se perdrait je
+[00:50:48] pense.
+[00:50:49] Ouais, c'est vrai.
+[00:50:53] Mais
+[00:50:56] est-ce que Will Smith il en a parlé ?
+[00:50:58] Oui, je crois qu'il a fait une version
+[00:51:00] qui mangeait. Ouais. Personne a cru.
+[00:51:02] [rires]
+[00:51:03] Non, mais est-ce que Ouais. Est-ce que
+[00:51:03] il s'est positionné en disant "Ouais,
+[00:51:05] c'est rigolo" et cetera. On sent que oui
+[00:51:07] justement parce qu'il avait fait une
+[00:51:07] version des alors il était en train de
+[00:51:09] pleurer parce que de toute façon il est
+[00:51:10] en dépression en permanence ce monsieur
+[00:51:11] parce que pour l'histoire Charlie
+[00:51:12] Chaplin avait participé à un concours de
+[00:51:14] Charlie Chaplin et et n'était pas été
+[00:51:16] qualifié en finale. Voilà et là
+[00:51:18] récemment récemment Timo Timothé Chalamé
+[00:51:20] là euh a participé à un concours de Sosi
+[00:51:23] Timothé Chalamé et il est voilà il est
+[00:51:25] pas il est pas arrivé premier.
+[00:51:26] Est-ce que ça c'est arrivé avec notre
+[00:51:28] Johnny national ?
+[00:51:29] Ah parle pas de Johnny.
+[00:51:30] Je sais pas si Johnny avait assez
+[00:51:31] d'humour pour aller [ __ ]
+[00:51:33] ça ne ramera pas Johnny.
+[00:51:35] Il aurait pu vivre en regard un peu de
+[00:51:37] chevier. [rires]
+[00:51:39] Bon, on avance. Alors euh moi un point
+[00:51:41] que je voulais dire c'était euh est-ce
+[00:51:43] que un truc moi que j'ai enfin j'ai
+[00:51:44] déliré sur les Jeux Olympiques des
+[00:51:47] robots.
+[00:51:47] Ouais super cool.
+[00:51:48] Fantastique. C'est quand même génial.
+[00:51:50] Alors moi je conseille de le voir avec
+[00:51:52] la de la dub step.
+[00:51:57] Franchement si tu regardes [rires]
+[00:51:59] parce que tu sais, il court de manière
+[00:52:00] un peu étrange et tout et puis il
+[00:52:02] triche, ils sortent des lignes et
+[00:52:04] cetera.
+[00:52:04] Oua, il sort des lignes et tout. C'est
+[00:52:05] ouf de faire des trucs aussi compliqués
+[00:52:07] et juste ils tiennent pas sur ligne.
+[00:52:08] Mais donc en gros, c'est quoi ? C'est
+[00:52:09] fin août, la Chine a fait un des Jeux
+[00:52:11] Olympiques robotiques. Euh c'était quand
+[00:52:14] même c'était enfin moi bizarrement je me
+[00:52:16] suis apprécié à regarder quoi pour la
+[00:52:17] performance. Tu vois
+[00:52:19] c'était drôle. Bon, tu avais des robots
+[00:52:20] qui ont explosé en vol, qui sont
+[00:52:21] massacrés. Mais c'est vous suivez à
+[00:52:22] l'époque c'était euh c'était Pita qui
+[00:52:26] faisait ça il y a je sais pas 20 25 ans
+[00:52:29] des combats de robots. Existe encore la
+[00:52:30] coupe de France de robotique les robot
+[00:52:33] et les trucs qui se rentrent dedans et
+[00:52:34] bien sûr aux US aussi ils ont un truc là
+[00:52:36] robot machin
+[00:52:38] robot war à 4h du matin quand tu arrives
+[00:52:40] pas à dormir un robot war avec les avec
+[00:52:42] la hache mais surtout en fait tu as
+[00:52:44] quasiment aucune règle
+[00:52:46] et tu as maintenant tu sais tu as des tu
+[00:52:48] as des tu sais tu as des grilles comme
+[00:52:49] le comme le catch parce que [rires]
+[00:52:51] c'est hyper violent truc et j'aime bien
+[00:52:53] ceux qui gagnent c'est souvent ceux qui
+[00:52:54] juste ont une sorte de pelle qui passe
+[00:52:55] en dessous et le retourne
+[00:52:57] et il le dégage mais sur le Il y a eu
+[00:52:59] des la volonté c'était de battre des
+[00:53:02] records du monde humain.
+[00:53:03] Ouais.
+[00:53:03] Donc je crois le 400 m a été battu. Bon,
+[00:53:05] il marche un peu sur la ligne mais mais
+[00:53:07] voilà le mais moi c'était quand même
+[00:53:09] intéressant. Le son à hauteur. Le son à
+[00:53:11] hauteur
+[00:53:11] en fusbury.
+[00:53:12] Mais Ah non, pas en Fburry. Non non non.
+[00:53:15] C'était en ciseaux
+[00:53:16] je pense.
+[00:53:16] Non non c'était pas en ciseau. Non non
+[00:53:18] c'est juste en saut comme ça. Mais en
+[00:53:19] fait [rires] tu sais que tu sais est-ce
+[00:53:21] que tu sais
+[00:53:22] est-ce que tu sais que dans les règles
+[00:53:24] de des humains en saut honteur il y a
+[00:53:26] pas de règle ?
+[00:53:27] Il y a pas de règles. Non. C'est qu'en
+[00:53:28] fait
+[00:53:28] bah le Fberry ça a été inventé alors je
+[00:53:30] crois c'est Michael Fusberry.
+[00:53:31] Ouais mais il a pas gagné. Il est arrivé
+[00:53:32] 3è mais il a inventé la technique qui
+[00:53:34] fait que
+[00:53:35] Mais tu as si tu si tu as été es assez
+[00:53:36] fort tu as le droit de sauter en fait à
+[00:53:38] pied loin quoi.
+[00:53:38] Mais avant avant on sautait sur le
+[00:53:40] ventre et surtout on faut sauter en
+[00:53:41] ciseaux en ciseau. Mais moi je je j'ai
+[00:53:44] fait une prédiction un jour mais je ne
+[00:53:45] sais pas le faire. Mais je pense qu'un
+[00:53:46] un gymnaste qui ferait d'un triple salto
+[00:53:48] comme ça avec l'élan et qui sauterait
+[00:53:50] par-dessus je pense pas bâtir battrait
+[00:53:51] le record du monde avec son centre de
+[00:53:53] gravité. Mais il y a aucun gymnaste qui
+[00:53:55] s'est intéressé à ça. [rires] Euh
+[00:53:58] complètement débile. Dommage.
+[00:54:00] Vous êtes sûr à la mais je pense qu'il y
+[00:54:02] a je pense qu'il y a un truc à faire.
+[00:54:03] Non mais en tout cas moi j'ai trouvé ça
+[00:54:04] assez intéressant l'altérophilie
+[00:54:06] l'altérophilie robot aussi le parcours
+[00:54:09] d'obstacle. Alors tu vois en 2003 je te
+[00:54:11] souviens Sony là au 2003 2004 ils
+[00:54:14] étaient montés en escalier le robot
+[00:54:15] était tombé. Ça a été un scandale.
+[00:54:18] [musique]
+[00:54:24] Et là aujourd'hui, tu as des robots qui
+[00:54:25] montent des escaliers,
+[00:54:27] qui qui sautent, qui machin qui font
+[00:54:28] tout un parcours et non non supervisé
+[00:54:30] parce que ils dris c'est cit ma
+[00:54:32] question. Qu'est-ce qui était supervisé
+[00:54:33] ? Qu'est-ce qui était
+[00:54:34] ? Alors les Je crois que les combats
+[00:54:35] étaient supervisés. Les combats avaient
+[00:54:36] le droit d'être supervisés et tu avais
+[00:54:38] un
+[00:54:39] Et la course ou pas ?
+[00:54:40] Non, la course était pas supervisée.
+[00:54:41] Donc ça c'est ça c'estz ouf. Après ce
+[00:54:43] que je trouve chouette c'est qu'ils ont
+[00:54:45] c'était quand même arrivé à faire un
+[00:54:46] truc ludique sur un truc où on sait
+[00:54:48] qu'il y a aucun tu vois sujet
+[00:54:51] le je pas les concours d'altérophilie tu
+[00:54:54] vois bah oui ok le moteur est puissant
+[00:54:56] donc oui enfin tu vois il y a pas de
+[00:55:00] oui une bagnole ça va plus vite qu'un
+[00:55:01] être humain oui pour courir donc tu vois
+[00:55:03] le robot il a des roues soudainement il
+[00:55:04] va faire le 400 m plus rapide mais il
+[00:55:06] humanoï il mais du coup ce que je veux
+[00:55:08] dire c'est que sur le truc où tu sais
+[00:55:10] que oui tu Voà c'est ludique
+[00:55:13] en tant qu'ingénieur quand tu regardes
+[00:55:14] tu dis
+[00:55:15] c'était la perf mais c'est sûr que
+[00:55:16] c'était luudique en tout cas tel que
+[00:55:17] c'était tourné ils ont fait des expa
+[00:55:20] et surtout il y avait pas mal
+[00:55:21] le foot était pas ludique le foot était
+[00:55:22] cher à mourir mais
+[00:55:23] il y avait il y avait non mais sur la
+[00:55:24] course il y avait une certaine
+[00:55:25] autodérision c'est qu'en fait
+[00:55:27] il faisait il faisait des replays sur
+[00:55:29] lui qui marche tu vois qui mort la ligne
+[00:55:31] alors que normalement tu ess de le
+[00:55:32] cacher et cetera, ils ont montré bah là
+[00:55:34] on a regardé le truc il part tout droit
+[00:55:36] et enfin il y en a parfois qui couraient
+[00:55:38] un peu en diagonale en sinusoïdale là il
+[00:55:40] y en a qui sont dit est-ce qu'ils sont
+[00:55:41] pas en train On a inventé des techniques
+[00:55:42] que les humains ont pas [rires] ont pas
+[00:55:44] maîtrisé, tu vois, comment un quoi, tu
+[00:55:45] vois, en mode en mode euh truc émergent.
+[00:55:49] Donc voilà, c'était très chouette.
+[00:55:50] C'était assez cool. Mais c'est aussi un
+[00:55:51] gros truc de soft power quoi. C'est en
+[00:55:53] mode les robots arrivent, c'est nous.
+[00:55:55] Enfin, moi je voyais un peu ça quoi, tu
+[00:55:56] vois.
+[00:55:56] Oui. Ouais. Oui. C'est de Oui, c'est
+[00:55:58] Ouais, moi je l'ai
+[00:55:59] moi je l'ai même pas vu comme ça.
+[00:56:00] Enfin, je me suis dit quelque part qui
+[00:56:01] d'autre cela dit avec le cul. Oui, oui,
+[00:56:03] tu as raison parce que jeis dire qui
+[00:56:04] d'autre que pour le faire. Euh et du
+[00:56:05] coup euh il y avait pas d'Optimus, il y
+[00:56:07] avait pas de voilà, c'était c'était euh
+[00:56:11] mais bon en tout cas c'était assez
+[00:56:12] sympa.
+[00:56:12] Non non supervisé.
+[00:56:13] Ah ben oui, voilà. [rires]
+[00:56:15] Là, vous le savez pas mais ça c'est un
+[00:56:17] missile missile sol envoyé sur sur Tesla
+[00:56:21] direct là. Euh peut-être dernier point
+[00:56:24] euh un appel aux ingénieurs parce que il
+[00:56:27] y a euh Androrovic A1 Z A1Z, un des
+[00:56:31] fonds d'investissement les plus
+[00:56:33] performants et les plus euh quoi
+[00:56:36] iconique. Le plus gros le premier c'est
+[00:56:38] le premier qui a théorisé
+[00:56:39] l'investissement de Vici. C'est pas le
+[00:56:41] premier VCI mais c'est le premier qui
+[00:56:42] l'a théorisé.
+[00:56:43] E mais quoi ?
+[00:56:45] C'est lui qui a dit c'est lui qui a
+[00:56:46] défini enfin tu vois c'était lui qui a
+[00:56:48] défini ce que c'était un vici.
+[00:56:50] Oh non, je suis pas d'accord. Bah c'est
+[00:56:51] qui a c'est tous les gens de fair child
+[00:56:55] donc et ça à l'époque ça ne s'appelait
+[00:56:57] pas des vi justement les les la vraiment
+[00:56:59] la théorisation et et cette investision
+[00:57:02] cap j'irais voir
+[00:57:04] non mais écoute il essaie de faire
+[00:57:05] passer les vicis pour des lanternes donc
+[00:57:08] voilà voilà
+[00:57:10] c'est le plus connu non je dis pas que
+[00:57:12] c'est pas le plus connu mais c'est c'est
+[00:57:13] iconique avec on est dans la French he
+[00:57:17] Non mais donc ils ont c'est eux qui sont
+[00:57:18] connus notamment en 2011 ils ont fait
+[00:57:20] sauf
+[00:57:21] le software le monde parce que en gros
+[00:57:24] ceux qui font du logiciel itè tellement
+[00:57:26] vite, apprennent tellement vite, ont
+[00:57:27] tellement de données qui feront mieux
+[00:57:28] les métiers que les les existants quoi.
+[00:57:31] C'est pour ça que tu as eu des gens qui
+[00:57:32] ont lancé des boîtes dans l'hôtellerie,
+[00:57:34] dans le transport, dans la banque, dans
+[00:57:36] la finance qui connaissaient rien tout
+[00:57:37] ça, mais parce qu'ils avaient les bonnes
+[00:57:38] interfaces et les bon logiciel, ils ont
+[00:57:39] étéré plus vite. À sortie du Covid, ils
+[00:57:42] ont sorti un grand papier qui est it's
+[00:57:43] time to build, c'est le temps de
+[00:57:44] construire, tu vois, parce qu'ils ont
+[00:57:45] dit en gros la société était pas
+[00:57:47] résiliente. On a fait du logiciel, on a
+[00:57:49] fait du SAS pendant 15 ans, super mais
+[00:57:51] bon un Covid et tout était foutu quoi.
+[00:57:54] Donc faut faire de la résilience. Et là
+[00:57:55] il vient de sortir un papier qui est de
+[00:57:57] machine age, c'est le temps des
+[00:57:59] machines, tu vois avec un appel à
+[00:58:01] l'infrastructure, au réseau, à
+[00:58:03] l'électricité, tout ce qu'on dit dans la
+[00:58:04] Frenche depuis un an, aux compétences
+[00:58:07] techniques d'ingénierie. Euh et
+[00:58:10] non, mais faut que j'aille les appel
+[00:58:11] pour on va on va l'appeler on va
+[00:58:14] l'appeler Pierre Mesmer ou comment ça va
+[00:58:15] ? [rires] Non mais attends, le mec est
+[00:58:16] aux US avec
+[00:58:18] Oui, c'est vrai que l'infrastructure
+[00:58:19] c'est compliqué.
+[00:58:19] L'infrastructure c'est compliqué tu
+[00:58:21] vois,
+[00:58:22] tu vois. Donc donc voilà et
+[00:58:24] non mais on rigole mais enfin je je
+[00:58:26] pardon je trollle mais
+[00:58:27] non mais c'est vrai
+[00:58:28] mais il y a un côté un peu enfin tu vois
+[00:58:30] reinventing common goods from first
+[00:58:33] principle quoi. Bah
+[00:58:34] c'est un vis quoi
+[00:58:35] en fait surtout c'est pas alors
+[00:58:37] tant mieux que ce soit financé parqu par
+[00:58:38] contre ce genre de
+[00:58:39] je suis très content je suis très
+[00:58:40] content qu'il disent ça moi ça va dans
+[00:58:42] ma thèse. Très bien. Les français ils
+[00:58:44] sont bons en infrastructure et cetera
+[00:58:45] c'est très cool. C'est bien pour Kyber.
+[00:58:47] C'est pas c'est pas un papier euh
+[00:58:50] révolutionnaire. Le software editing the
+[00:58:52] world, c'était un truc enfin tu l'as
+[00:58:56] dit, tu l'as redit et cetera. Euh tu
+[00:58:58] vois, c'est comme commoditize your
+[00:58:59] complément, tu vois, c'est c'est des
+[00:59:00] c'est des c'est des choses qui sont pas
+[00:59:02] hyper intuitifs. Là, c'est juste bon bah
+[00:59:04] voilà le nouveau trend quoi. Très cool.
+[00:59:06] Je suis content de ce train mais c'est
+[00:59:08] pas fondamentalement une révolution. Le
+[00:59:10] truc, c'est que traditionnellement euh
+[00:59:12] quand même le le vici malgré son
+[00:59:16] attention
+[00:59:16] son son nom, mais malgré son nom est
+[00:59:18] quand même plutôt euh averse au risque,
+[00:59:20] quoi. Euh c'est-à-dire que dans le sens
+[00:59:22] où euh
+[00:59:24] l'infrastructure
+[00:59:25] euh les gros projets, on va dire euh
+[00:59:28] machin, c'était pas l'ambiance euh mais
+[00:59:31] la son avantage c'était sa force de sa
+[00:59:34] capacité à déployer rapidement,
+[00:59:35] facilement,
+[00:59:37] sa capacité à absorber aussi le risque,
+[00:59:38] dire à crever quoi. Enfin, tu vois, tu
+[00:59:40] crèves. Bah voilà. Et ça que des sujets
+[00:59:43] d'infrastructure puissent être euh, on
+[00:59:46] va dire et accès à ce cette forme
+[00:59:47] d'investissement. Euh je parle des
+[00:59:50] échelles qui les qui sont compatibles
+[00:59:52] j'entends euh ça c'est une bonne
+[00:59:54] nouvelle et si ça part d'Andronorovit
+[00:59:56] qui impose impose enfin en tout cas
+[00:59:58] pousse un une manière de réfléchir je
+[01:00:01] trouve ça je trouve ça plutôt bien moi
+[01:00:02] et ça va entre guillemets en même temps
+[01:00:05] en corrélation avec en France plusieurs
+[01:00:07] mouvements qu'on dit on a plus assez
+[01:00:09] d'ingénieurs en France soit ils partent
+[01:00:10] soit il y en a pas assez pour tout
+[01:00:12] l'argent qui va arriver sur les data
+[01:00:13] center tout l'argent qui va arriver sur
+[01:00:15] la physique sur l'énergie tout ça c'est
+[01:00:17] un peu ce qu'on dit depuis un an quoi.
+[01:00:18] C'est le moment des ingénieurs. C'est le
+[01:00:19] moment des ingénieurs quoi.
+[01:00:21] Ah oui, complètement. Mais on en a donc
+[01:00:23] on sait les faire. Mais
+[01:00:24] est-ce qu'on en a assez ?
+[01:00:26] Mais on en a jamais assez mais on sait
+[01:00:27] les faire.
+[01:00:27] Alors non, on en a clairement pas assez
+[01:00:29] mais on sait les faire.
+[01:00:30] Bon ben écoute, faut en faire.
+[01:00:31] C'est ça. Non mais le moi ce que c'est
+[01:00:33] ce que je dis tout le temps, c'est dans
+[01:00:34] ce le game, il est toujours la même
+[01:00:38] chose. Capital, énergie, talent.
+[01:00:41] Ouais. Je
+[01:00:43] je de plus en plus stien dans mon
+[01:00:45] approche dernièrement en disant que
+[01:00:47] l'énergie c'est quand même de plus en
+[01:00:49] plus un truc qui va être important
+[01:00:52] et que finalement ton token c'est un
+[01:00:55] c'est une approximation d'un prix mais
+[01:00:56] c'est aussi une approximation d'un coup
+[01:00:58] de l'énergie en fait. Ça euh c'est
+[01:01:01] vraiment c'est vraiment clé. Euh et tu
+[01:01:04] vois, je peux te dire euh quelques
+[01:01:06] start-ups qui vont arriver euh soit sur
+[01:01:08] euh
+[01:01:09] d'autres réacteurs nucléaires, des
+[01:01:11] start-ups qui vont arriver sur euh des
+[01:01:13] nouveaux actionneurs parce que en fait
+[01:01:14] tu as dû regarder les robots maintenant
+[01:01:15] tu ton problème d'actionneur en fait, il
+[01:01:17] va commencer à coûter euh très très
+[01:01:18] cher. Euh des batteries, du stockage
+[01:01:21] d'énergie, ça c'est vraiment des
+[01:01:24] start-ups qui vont être clés. Le le truc
+[01:01:27] qui est intéressant avec dans le domaine
+[01:01:28] de l'IA, c'est la man d'ailleurs, c'est
+[01:01:31] ce que disait Arthur Men de Mistral,
+[01:01:33] c'est eux ils transforment l'IA, ça
+[01:01:35] transforme l'électricité en
+[01:01:36] intelligence.
+[01:01:38] C'était ça le on va dire le ce qui est
+[01:01:40] pas débile hein. Euh le truc intéressant
+[01:01:43] dans l'IA, c'est sa capacité à
+[01:01:46] généraliser dans le reste des domaines
+[01:01:49] et donc par conséquent d'avoir une forme
+[01:01:51] de récursivité
+[01:01:53] si tu veux parce que tu utilises je sais
+[01:01:55] pas tes agents n'importe quoi, tu vas
+[01:01:58] plus vite donc tu peux mieux faire. Et
+[01:02:00] si tu réinjectes ce que tu as fait dans
+[01:02:02] le process, par exemple, tu vas
+[01:02:03] construire un réacteur nucléaire par
+[01:02:05] exemple. Euh bah ça va plus vite,
+[01:02:08] imaginons hein, ça va, je sais pas si
+[01:02:09] c'est le cas mais imaginons, ça va plus
+[01:02:10] vite grâce à de l'IA. Bah du coup, tu
+[01:02:13] vois, tu enfin il y a une forme
+[01:02:14] d'accélérationnisme et donc bah c'est
+[01:02:16] exactement ce qu'on a besoin. Et
+[01:02:18] d'ailleurs, c'est peut-être même pour ça
+[01:02:20] que euh ça devient un vis compatible
+[01:02:23] cette forme de récursivité.
+[01:02:24] Ouais,
+[01:02:25] je suis pas sûr que tu puisses financer
+[01:02:26] une route avec un vi, tu vois. En tout
+[01:02:28] cas, ce soit son rôle, tu vois.
+[01:02:31] Non mais tu vois c'est pas forcément
+[01:02:33] Non mais tu vois c'est Ouais mais tu
+[01:02:34] vois c'est pas forcément un sujet un
+[01:02:36] sujet d'infra
+[01:02:38] euh au sens strict sensu infrastructure
+[01:02:42] euh mais c'est un sujet il y a peut-être
+[01:02:43] un petit côté en tout cas j'aime à
+[01:02:44] croire qu'il y a un petit côté un peu
+[01:02:45] récursif dans cette histoire mais
+[01:02:47] et du coup on en vient et et donc le
+[01:02:49] dernier bastion c'est les talents
+[01:02:51] et mais mais tout ça en fait je trouve
+[01:02:54] justement euh
+[01:02:57] ce qu'il dit c'est bien ça ça revient
+[01:02:58] sur ce qu'on dit depuis longtemps C'est
+[01:02:59] hard techtech quoi. Alors, on l'appelait
+[01:03:01] deeptech mais mais tu vois, j'aime
+[01:03:03] j'aime pas trop le deeptech. Euh, tu
+[01:03:04] vois, j'aime bien plutôt le mot hardte
+[01:03:06] tech euh parce que euh
+[01:03:10] tu as besoin d'ingénieur, tu vois. Tu as
+[01:03:12] pas besoin juste de chercheur, tu as
+[01:03:13] besoin d'ingénieur parce que la le mot,
+[01:03:15] il va être là-dessus et il faut faire,
+[01:03:17] il faut fabriquer et et bah c'est plus
+[01:03:20] du SASF quoi.
+[01:03:21] Mais là, il disait avec tout l'argent
+[01:03:22] qui arrive sur le data center, la France
+[01:03:24] à horizon moyen moyen terme manque
+[01:03:27] d'ingénieur électrique, électricien,
+[01:03:28] d'ingénieur en BTP, manque d'ingénieur,
+[01:03:31] on a on a le STP, ils sont hyper bons.
+[01:03:33] Il y a des centrales, il y en a super
+[01:03:34] bon. On a Schneider électrique sont
+[01:03:35] hyper bon ils sont bons.
+[01:03:38] Non mais peut-être qu'on manque strict
+[01:03:39] sensu en terme de chiffre
+[01:03:42] mais ce qui est important c'est pas
+[01:03:44] l'état. Ce qui est important c'est la
+[01:03:45] dérivée.
+[01:03:46] Ouais. et et la dérivée, elle est
+[01:03:48] fonction de deux choses parce que tu as
+[01:03:49] un retard, tu as une latence à
+[01:03:50] l'allumage. Ça, heureusement pour nous,
+[01:03:53] d'un point de vue en tout cas euh euh
+[01:03:55] cursus, il suffirait juste qu'on fasse
+[01:03:58] plus de ce qu'on fait déjà et du coup
+[01:04:01] bah on aurait plus de donc modulo cursus
+[01:04:04] de euh de sortie et deux euh tu as un
+[01:04:08] sujet à l'instanté d'attractivité. Et
+[01:04:11] donc d'un côté tu as le pipeline de
+[01:04:13] création de talent, de l'autre tu as
+[01:04:15] l'histoire qui est créée pour que ces
+[01:04:18] talents aillent dans ces filière et ou
+[01:04:20] que les talents de l'extérieur viennent
+[01:04:21] chez toi. Donc le les Américains sont
+[01:04:23] très forts sur l'histoire, ils sont pas
+[01:04:25] très forts sur la création, par contre
+[01:04:27] sont très très forts sur l'histoire et
+[01:04:29] donc bah forcément tu as une forme de
+[01:04:31] récursivité où à un moment donné ils
+[01:04:32] sont assez la venue du monde entier sur
+[01:04:34] le même sujet pour se parler entre eux
+[01:04:36] mais ça suffit pas.
+[01:04:38] il faut quand même créer ces ces ces
+[01:04:40] choses-là. Et donc quand tu as le
+[01:04:42] capital, tu as l'énergie, la dernière
+[01:04:43] chose qui te manque et c'est d'ailleurs
+[01:04:45] pour ça que les Américains le paye très
+[01:04:46] très cher, il payent ça avec beaucoup de
+[01:04:48] premium mais il contrôle le capital donc
+[01:04:49] ça va. Euh c'est le talent et donc en
+[01:04:52] tout cas nous on sait on sait on s très
+[01:04:54] très bien en cré je vais te le dire
+[01:04:55] hyper trollesque pour pour nos auditeurs
+[01:04:57] en fait il faut que les mecs d'épitec il
+[01:04:59] fassent un peu moins d'épitec et un peu
+[01:05:01] plus d'épitas et et les mecs de l'épit
+[01:05:03] il faut qu'il fassent un peu moins de
+[01:05:04] soft et qu'ils aillent plus faire de
+[01:05:05] l'électronique et de la physique et en
+[01:05:07] fait bah ça va en fait ton appel d'air
+[01:05:10] va être comme ça et
+[01:05:12] surtout ça devient sexy s'il y a de la
+[01:05:13] demande s'il y a de la demande il y a
+[01:05:14] des tunes les gens vont se les gens vont
+[01:05:17] s'adapter et puis surtout avec l'ida ça
+[01:05:19] va être beaucoup plus facile de se
+[01:05:20] reformer.
+[01:05:21] Mais ça veut dire math physique, faut
+[01:05:23] savoir ce que c'est et français.
+[01:05:25] Ouais. Voilà.
+[01:05:26] Oui.
+[01:05:27] Non mais Jensen qui est ingénieur
+[01:05:29] électrique à la base tu vois c'est
+[01:05:31] l'ingénieur et puis
+[01:05:33] bientôt.
+[01:05:33] Non mais tu vois il y a il y a aussi un
+[01:05:35] truc c'est que il y a il y a aussi un
+[01:05:36] sujet quand même qui est hyper important
+[01:05:37] c'est la notion de statut.
+[01:05:39] Euh la notion de statut de qu'est-ce que
+[01:05:41] ça veut dire ? J'ai cru qu'il voulait
+[01:05:43] raconter qu'il ait besoin qu'on
+[01:05:44] construise une statue de Steve Morin.
+[01:05:45] [rires]
+[01:05:46] Alors et là, j'ai vu récemment une
+[01:05:49] campagne de pub en Chine sur des
+[01:05:51] ingénieurs des scientifiques, des
+[01:05:52] ingénieurs ils ont mis. Oui après sinel
+[01:05:56] missor non mais remettre bon ils sont
+[01:05:58] bons en propagande hein donc voilà mais
+[01:06:00] non mais j'ai vu leur documentaire alors
+[01:06:02] bon sur Twitter bon pas toujours
+[01:06:03] d'accord mais en tout cas j'ai vu leur
+[01:06:04] documentaire c'est incroyable ce qu'ils
+[01:06:05] font mais
+[01:06:06] mais il y a des ingénieurs même pas en 4
+[01:06:08] par tr parce que c'est en 14 x 27 quoi
+[01:06:11] après si tu veux tu as une forme de tu
+[01:06:13] as une forme de le le point c'est que
+[01:06:15] évidemment tu as les icônes mais à
+[01:06:19] minima il y a le statut et donc est-ce
+[01:06:22] que tu es l'ingénieur pendant très
+[01:06:25] longtemps en France, ça a été
+[01:06:27] l'ingénieur de quelqu'un. Ça a été, on
+[01:06:29] va dire le celui qui mettait en œuvre.
+[01:06:32] Sauf que je dis pas, je te parle pas
+[01:06:33] dans le dans la réalité, je te parle
+[01:06:35] dans le statut.
+[01:06:35] Ouais. Mais si tu viens un peu plus loin
+[01:06:37] dans le passé, c'était quand même
+[01:06:38] monsieur l'ingénieur, monsieur
+[01:06:39] l'ingénieur des mines et cetera. Donc
+[01:06:41] là,
+[01:06:41] sauf que encore malheureusement
+[01:06:44] aujourd'hui, c'est pour ça que tu vois
+[01:06:46] les grandes écoles et cetera, c'est de
+[01:06:47] enfin tout ce qui est sujet de grandes
+[01:06:49] écoles, il y a une forme d'aristocratie.
+[01:06:51] Si tu vois, mais malgré qu'on a qu'on a
+[01:06:53] décapité euh les rois, on adore
+[01:06:55] l'aristocratie.
+[01:06:57] Et en France, ce que je veux dire, c'est
+[01:06:59] que tu prends l'exemple par exemple de
+[01:07:00] Central ou euh de Polytechnique ou tu
+[01:07:03] vois sont exactement qui sont des très
+[01:07:05] très grandes écoles, il y a quand même
+[01:07:07] deux personnats qui se dessinent à
+[01:07:08] chaque fois.
+[01:07:10] Tu as ceux qui sont maxing, tu vois,
+[01:07:13] costar roi royal machin chose et ceux
+[01:07:17] qui font du fat engineering parce qu'ils
+[01:07:19] ont toujours voulu. Un bon exemple ici
+[01:07:21] avec costar Steve je le prochain
+[01:07:24] prochain épisode.
+[01:07:24] Dis-moi que je vienne pas. Mais euh non
+[01:07:27] mais tu vois ce que je veux dire c'est
+[01:07:28] il y a il y a quand même on va dire une
+[01:07:30] sorte de chisme dans le en tout cas je
+[01:07:33] parle de l'extérieur hein euh donc il y
+[01:07:36] a quand même une forme un peu de de
+[01:07:39] statut mais le statut je donc finalement
+[01:07:41] il est pas vers ceux qui sont allés dans
+[01:07:42] le fat engineering on va dire le kitche
+[01:07:44] barbu tout ce que tu veux il a été dans
+[01:07:46] ceux qu'on fait les les voies royales de
+[01:07:49] perpétuation aristocratique si je puis
+[01:07:51] dire et ça malheureusement c'est
+[01:07:54] l'ingénieur
+[01:07:55] on va dire de statut, c'est pas
+[01:07:58] l'ingénieur de compétence. La question
+[01:07:59] maintenant, c'est est-ce qu'on arrive à
+[01:08:00] faire en sorte que
+[01:08:02] et donc moi je pense que oui parce que
+[01:08:03] simplement il y a la demande et
+[01:08:04] simplement c'est en train de de
+[01:08:05] basculer. Trois mini news vraiment
+[01:08:08] bullet point en bullette comme ça. On
+[01:08:11] avait reçu il y a quelques mois Placard.
+[01:08:12] Vous vous souvenez Placard là c'est le
+[01:08:14] backup open source tout ça avec Gill
+[01:08:15] avec Julien tout ça. Ils viennent de
+[01:08:17] signer un super deal avec OVH Cloud.
+[01:08:19] Ben il l'avait dit. Il avait dit
+[01:08:20] Ah ouais bravo parce que OVH il signe
+[01:08:22] pas les deal avec beaucoup de gens ce
+[01:08:23] genre [rires] de truc. Non mais c'est un
+[01:08:25] sacré achievement et
+[01:08:27] et et c'est intégré dans l'interface VH
+[01:08:29] Cloud, c'està-dire tu peux passer en
+[01:08:31] backup directement depuis l'interface.
+[01:08:33] Donc c'est assez c'est
+[01:08:34] [raclement de gorge] une vraie
+[01:08:35] intégration
+[01:08:36] le backup c'est pas soulevé et tous les
+[01:08:39] cloud te disent tu te démerdes de zich
+[01:08:41] hein. Donc
+[01:08:41] ou quand ils te vendent des solutions de
+[01:08:42] backup, c'est obligatoirement dans le
+[01:08:44] même opérateur cloud et là c'est public
+[01:08:46] dans le communiqué. OVH dit qu' avec
+[01:08:48] placard, vous avez le droit même de
+[01:08:50] backuper dans un autre opérateur cloud
+[01:08:52] parce que je veux dire c'est un je pense
+[01:08:53] que c'est un super move pour VH et aussi
+[01:08:55] placard. Bah c'est cool quoi, ils sont
+[01:08:56] venus French maxer ici là euh c'est cool
+[01:08:59] quelques mois après ça c'est euh c'est
+[01:09:02] euh le meilleur produit donc c'est un
+[01:09:04] winwin
+[01:09:05] parce que VH c'est le plus gros
+[01:09:06] opérateur cloud européen
+[01:09:08] mais c'est monstrueux VH.
+[01:09:09] Non mais ce que je veux dire c'est un
+[01:09:10] c'est un donc c'est un adulte donc
+[01:09:11] félicitations Julien Gill et toute
+[01:09:12] l'équipe de placard. Le deuxème news
+[01:09:15] vous avez vu Mini Dock ? Oui,
+[01:09:16] ce petit canard. Euh ce qui était assez
+[01:09:18] drôle, c'est que lors le rachat de Ging
+[01:09:19] Face, le jour du officiellement dans la
+[01:09:21] presse que toute la presse a annoncé,
+[01:09:23] eux ils avaient pas le droit encore de
+[01:09:24] le dire. Alors les trois fondateurs ont
+[01:09:25] dit
+[01:09:26] Oui, il tweet làdessus, ils tweet sur
+[01:09:28] Lindy, ils ont une énorme annonce
+[01:09:29] aujourd'hui. Donc tout le monde regarde
+[01:09:31] si morts quoi, voire plus. On lance Mini
+[01:09:33] Duck.
+[01:09:34] Ouais, mais il trollait. [rires] C'est
+[01:09:35] fantastique.
+[01:09:36] C'est génial. Et donc c'est quoi ? C'est
+[01:09:38] un petit robot hyper mignon.
+[01:09:40] Open en plus open source avec des des
+[01:09:42] librairies d'entraînement, tu vois, des
+[01:09:44] près préentraîné pour faire bah tout ce
+[01:09:46] qu'on veut avec quoi. Et pour la petite
+[01:09:48] blague là, il y a déjà un pote Nicolas
+[01:09:50] Grenier qui va faire un un mini duck
+[01:09:53] fight club [rires] pour faire des
+[01:09:55] combats de sumo de mini duck en mode
+[01:09:57] donc c'est génial d'abord simuler puis
+[01:09:59] peut-être en vrai.
+[01:10:00] Voilà, il m'a demandé comment on peut
+[01:10:01] faire ça en vrai. Donc Nico, si tu as
+[01:10:02] des gens, voilà, ça peut être cool.
+[01:10:04] Voilà, parce qu'ils ont pas de bras donc
+[01:10:05] ils peuvent pas. Ouais. Non,
+[01:10:07] fantastique.
+[01:10:08] Donc c'est et puis ils sont assez
+[01:10:08] mignons. On dirait un wall mais en
+[01:10:10] cadavre.
+[01:10:10] Ils ont ils arrivent bien à faire des
+[01:10:11] produits comme ça. Le produit qu'ils
+[01:10:12] avaient comment il s'appelait ?
+[01:10:14] Comment ?
+[01:10:14] Le Rich Mini.
+[01:10:16] Ouais. Super mignon. Pareil. Donc ça
+[01:10:18] c'est cool. Et c'est le premier robot à
+[01:10:20] avoir dépassé 10000 unités en moins de
+[01:10:21] 48 he quoi. Tu vois, c'est vraiment
+[01:10:23] cool.
+[01:10:25] Ils ont tellement de succès, ils disent
+[01:10:26] qu'ils livreront peut-être même pas
+[01:10:27] avant Noël. Voilà, j'en ai commandé deux
+[01:10:29] pour la Conf à la French. On verra s'ils
+[01:10:31] arriveront à temps. Euh voilà, ça peut
+[01:10:33] être sympa de faire gagner ça aux gens
+[01:10:34] si vous venez. Moi, j'ai des mot cool là
+[01:10:37] euh à l'IBC là euh avec le Richy Mini où
+[01:10:40] justement avec Kyber en fait euh on
+[01:10:42] prend le robot en tant que robot et on
+[01:10:43] fait toute l'intelligence déporté. Donc
+[01:10:45] en fait tu
+[01:10:46] Ah oui, d'accord. Donc en fait ce qui se
+[01:10:47] passe c'est que on utilise tous les
+[01:10:48] capteurs qu'on stream vers une autre
+[01:10:50] machine qui est en local, en Edge, en
+[01:10:51] cloud et cetera et qui fait euh toute la
+[01:10:54] toute l'intelligence, tous les modèles
+[01:10:55] d'IA parce que tu vas pas les faire
+[01:10:56] tourner sur Richim Mini et tu contrôles.
+[01:10:58] Donc là par exemple, ben euh tu cliques
+[01:11:00] dessus euh et ça te fait tout le
+[01:11:02] tracking de tête et de personnes et
+[01:11:03] cetera et c'est une démo et donc ce
+[01:11:05] genre de plateformme elles sont géniales
+[01:11:06] pour ça.
+[01:11:07] Donc non, ça c'est cool. Et la dernière
+[01:11:08] news alors faudrait peut-être une
+[01:11:10] émission entière mais l'IA est entrée en
+[01:11:12] vigueur. Donc aujourd'hui voilà, il y a
+[01:11:13] on va pas rentrer dans le détail mais il
+[01:11:15] y a un cadre législatif réglementaire
+[01:11:17] qui fait que les I voilà maintenant
+[01:11:19] aujourd'h donc en fait je vais pas
+[01:11:21] rentrer dans le détail parce que c'est
+[01:11:22] c'est un peu long mais ça veut juste
+[01:11:23] dire que les modèles un peu de Mistral
+[01:11:25] ou des boîtes ALF alpha en Allemagne qui
+[01:11:26] disent on va gouverner vos modèles pour
+[01:11:28] vous sur le marché européen bah voilà en
+[01:11:30] tout cas il y a des barrières qui sont
+[01:11:31] montées. Il y a des il y a des règles
+[01:11:33] maintenant de l'IAT pour que les boîtes
+[01:11:36] doivent respecter pour déployer la moil
+[01:11:37] d'IA. Euh dire par exemple
+[01:11:39] obligatoirement que quelque chose a été
+[01:11:40] généré par Ria. Euh fait rendre les les
+[01:11:44] euh les contenus générés par Ria euh
+[01:11:46] lisible par des machines. Enfin que le
+[01:11:48] tag généré par Ria soit lisible par une
+[01:11:49] machine. Tu vois aussi c'est-à-dire
+[01:11:51] qu'un contenu qui est lu d'uneia généré
+[01:11:53] par une autre IA. Non mais je suis
+[01:11:55] d'accord avec vous. Non non, je
+[01:11:56] attention, je je non dans le sens où je
+[01:11:59] dis pas que c'est des mauvaises idées,
+[01:12:00] je dis pas que ça résout pas des ça
+[01:12:01] essaie de résoudre des problèmes, des
+[01:12:03] vrais gros problèmes hein euh mais
+[01:12:07] mais trop tard, trop lourd.
+[01:12:08] Non, c'est pas trop tard, trop lourd,
+[01:12:09] c'est Non, non, non. Parce que c'est
+[01:12:10] encore une fois, c'est des problèmes
+[01:12:11] compliqués que ça essaie de résoudre
+[01:12:13] manifestement, tu vois. Enfin, le sujet
+[01:12:15] des des fakes, des machins, des trucs.
+[01:12:19] Moi, j'ai un problème, par exemple, dans
+[01:12:20] mon recrutement là, c'est
+[01:12:22] les
+[01:12:24] tu vois les ISOP.
+[01:12:26] euh comment tu fais en sorte, tu vois,
+[01:12:28] enfin il y a il y a des d'identifier à
+[01:12:30] minima, tu vois. Donc euh c'est c'est
+[01:12:33] pas mal. Euh après,
+[01:12:36] moi je vais donner un bon algo pour
+[01:12:37] savoir s' un truc qui est généré par
+[01:12:38] Ria.
+[01:12:39] 100 % des trucs sont générés par dans 3
+[01:12:41] ans. De quoi tu parles ? Je mettre tout
+[01:12:43] le monde doit mettre le tag. C'est vrai,
+[01:12:44] c'est vrai, c'est vrai.
+[01:12:47] Bon, il y aura encore d'autres trucs.
+[01:12:48] Faudrait peut-être mettre des tags
+[01:12:49] générés par un humain. 100 % humain.
+[01:12:51] Après
+[01:12:52] après par contre, je lirais bien la loi
+[01:12:53] parce que je me souviens à l'époque du
+[01:12:54] RGPD
+[01:12:55] 254 pages.
+[01:12:56] Non, mais ce qui avait été dit, est-ce
+[01:12:57] que ce qui était vraiment c'est il y
+[01:12:59] avait quand même un gros gros d'ailleurs
+[01:13:00] ce qui avait été dit et ce qu'on nous
+[01:13:01] recommandait d'implémenter versus ce
+[01:13:02] qu'on a dû implémenter vraiment c'estd 3
+[01:13:05] mois de suivre ce qu'on nous disait et
+[01:13:07] dire attendez mais là ça devient
+[01:13:08] n'importe quoi, on va regarder, on a
+[01:13:09] regardé. Bah, ça a été fait en en 2
+[01:13:11] jours par un ingénieur.
+[01:13:14] Je je regarderai bien la loi quand même
+[01:13:15] pour être sûr.
+[01:13:17] Ben
+[01:13:18] voilà, depuis le 2 août
+[01:13:20] depuis le 2 août en Europe, voilà, il y
+[01:13:21] a des règles plus strictes pour déployer
+[01:13:23] des modèles d'IA, vérifier que ce qu'ils
+[01:13:24] font c'est pas euh c'est pas dangereux,
+[01:13:27] que il y a pas d'applications militaires
+[01:13:28] auquell doivent être déclarées. Enfin
+[01:13:29] voilà, il y a un il y a un environnement
+[01:13:31] un peu réglementaire
+[01:13:33] pour beaucoup de personnes, c'est un peu
+[01:13:34] d'impact mais les grosses entreprises,
+[01:13:35] ça les fait flipper quoi. Donc donc
+[01:13:37] voilà, elles font gaffe, elles font
+[01:13:38] gaffe parce qu'on connaît pas encore le
+[01:13:39] montant des amendes qui arriveront un
+[01:13:40] jour quoi. Voilà. Bah c'était c'était en
+[01:13:42] gros sorte de gros récap à la French là.
+[01:13:45] C'est la reine tré.
+[01:13:46] Ouais, c'est c'était fou c'était
+[01:13:49] Ouais, ça va être une rentrée sport pour
+[01:13:50] moi. Il
+[01:13:51] beaucoup de points, beaucoup de
+[01:13:52] chiffres, beaucoup de lettres.
+[01:13:53] Parti le dernier trimestre là s'annonce
+[01:13:57] chargé vénère.
+[01:13:58] Vénère. Ah si
+[01:14:00] ben si.
+[01:14:01] Il y a un truc aussi qu'il faut faire et
+[01:14:03] on a sorti
+[01:14:05] LLMD nous. au début de au début de l'ité
+[01:14:08] mais les épisodes étaient déjà tournés
+[01:14:09] donc on Donc achetez LMD
+[01:14:12] mangez-en c'est sur Docker Hub c'est
+[01:14:15] gratos on vous aime
+[01:14:17] et le vrai et
+[01:14:17] ça marche sur cinq plateformes messieurs
+[01:14:19] s'il vous plaît
+[01:14:19] qui sont
+[01:14:20] qui sont AMD Nvidia Metal TPU
+[01:14:25] et Intel
+[01:14:26] OK
+[01:14:26] voilà et le vrai LLMD he pas le LMD
+[01:14:29] datat he
+[01:14:29] ZML/LMDML
+[01:14:31] ou ZMLI/LMD sur Docker puisque on ne
+[01:14:34] peut pas avoir le ZML puisque les noms
+[01:14:36] de trois lettres sont
+[01:14:37] sur le up. Donc alors j'ai pourtant j'ai
+[01:14:39] tiré toutes les cordes que je pouvais,
+[01:14:40] ils m'ont dit non.
+[01:14:42] Donc voilà donc Zmlace là chez la LMD.
+[01:14:44] Utilisez-en, mangez-en euh voilà,
+[01:14:47] faitesle partage partagez-le à vos
+[01:14:48] enfants et si vous en avez pas
+[01:14:50] faites-en. Et sur Mac, on est plus
+[01:14:51] rapide que MLX, messieurs, s'il vous
+[01:14:52] plaît. Voilà, je te tiens à vous le
+[01:14:54] dire. Et ben écoute, bah trop cool, trop
+[01:14:57] cool. Bah des belles annonces quoi.
+[01:14:58] Super
+[01:14:58] sympathique.
+[01:15:00] On se revoit quand ?
+[01:15:00] On se revoit la semaine prochaine avec
+[01:15:02] un épisode cette fois-ci sur l'open
+[01:15:04] source. On nous a demandé souvent
+[01:15:05] comment monétiser l'open source, les
+[01:15:07] business model open source à l'air de
+[01:15:08] l'IA en particulier. Ça sert rien sour
+[01:15:10] écoute, [rires]
+[01:15:12] un truc de coco euh open source is
+[01:15:15] communism.
+[01:15:16] Voilà, c'est ça.
+[01:15:16] Comme disait les Microsoft user group en
+[01:15:19] 2000 en 2002 2003 tout ça sur avec le
+[01:15:22] diable rouge derrière le mec sur son
+[01:15:24] ordinateur ça. Ils ont bien changé hein.
+[01:15:26] Ils ont bien changé. Donc donc voilà,
+[01:15:28] c'était la French. On espère que vous
+[01:15:29] avez apprécié. On est sûr que vous avez
+[01:15:30] apprécié avec Steve JB. On a parlé de ce
+[01:15:33] qui s'est passé cet été. On se revoit la
+[01:15:34] semaine prochaine. À très vite.
+[01:15:37] Tu es une tigre. Tu es une tigre. Tigre
+[01:15:39] une tigre. Tu tu laisses tes énergies
+[01:15:41] monter,
+[01:15:42] tu te remets dans le truc. C'est que ça
+[01:15:43] ça fait longtemps. Dire qu'il va faire
+[01:15:44] couper la clime ou pas ?
+[01:15:45] Tu parti. Parti.
+[01:15:47] On est parti les gars.
+[01:15:48] Allez parti.
+[01:15:48] Attends, il faut se fusion.
+[01:16:00] Alors, c'est pas marrant parce que il y
+[01:16:02] a une sorte de montée du nombre de de
+[01:16:05] sirènes entre, on va dire 16h30 et 17h.
+[01:16:07] Ah.

@@ -1,0 +1,2391 @@
+Virtualisation, Containers : On explique l'histoire du Cloud
+https://www.youtube.com/watch?v=TIGuISLc3i0
+
+[00:00:00] Bienvenue dans la French, le podcast qui a 
+une certaine idée de la tech. Et cette idée,  
+[00:00:04] on va l'exprimer sur un sujet qui fait le 
+cloud qu'on connaît aujourd'hui qui est la  
+[00:00:07] virtualisation. On va essayer de comprendre 
+d'où ça vient, les visions, les technologies,  
+[00:00:11] les projets, open source, close source, 
+où est-ce qu'on en est aujourd'hui sur le  
+[00:00:14] sujet de la virtualisation, les gros enjeux 
+politiques, géopolitiques. Et on va faire ça  
+[00:00:18] avec un entrepreneur qui a développé un leader 
+mondial du sujet. C'est parti dans la French.
+[00:00:38] À la French sera Techrox, on fera une émission en 
+live, on interviewera des top CTO de start-up et  
+[00:00:43] scaleup française et qui nous expliqueront 
+bah les anecdotes qui ont pas le droit de  
+[00:00:47] dire en public et ben qui diront dans la French. 
+Voilà. et vous pouvez vous inscrire avec ce lien  
+[00:00:52] ici pour venir nous rencontrer à Techrox et 
+en plus ils fêteront leur 10 ans dans une  
+[00:00:57] énorme soirée juste après. Donc ça va être un 
+excellent moment qu'on partagera avec eux. Vous  
+[00:01:01] êtes dans la French et on va parler du sujet 
+donc de la virtualisation et de ce que ça a  
+[00:01:05] amené le cloud et toutes les technologies 
+qu'on connait aujourd'hui avec Steve,  
+[00:01:08] avec JB et là vous êtes au bon endroit parce 
+que dans les épisodes précédents, on a changé,  
+[00:01:11] les gens nous ont dit "Remettez-les au bon 
+endroit." On a le droit de changer quoi. Je  
+[00:01:15] suis content que les gens aient vu. On a 
+fait exprès pour un peu emmerder. Ouais,  
+[00:01:18] la prochaine fois je mets un t-shirt né en noir et 
+euh et je te passe mes cheveux et franchement il  
+[00:01:23] y a moyen qu'on vo pass. Franchement ouais vendu. 
+On fera ça en postp parce que par contre l'autre  
+[00:01:29] doit utiliser VI mais l'autre doit utiliser 
+Max hein. Donc euh non il y a des limites à  
+[00:01:33] tout. Non tabu space c'est même plus un débat. 
+Ça a jamais été vraiment été un débat. C'est un  
+[00:01:37] débat des années 80 mais quand même les gens 
+qui utilisaient Max bon c'est quand même moi  
+[00:01:40] jeu pas Max hein. Moi j'utilise Z he moi j'ai moi 
+j'ai eux ils aiment les tabourets mais qui qu'on  
+[00:01:44] construit eux-même moi j'aime les fauteuils que 
+j'achète chez IKA. Il y a aucun problème tu vois.  
+[00:01:48] Et on parle donc de virtualisation avec un des 
+experts mondiaux du sujet. Il a monté sa boîte  
+[00:01:53] dessus. il a forqué des projets, il les a lancé 
+et aujourd'hui ben c'est le c'est le Tolier,  
+[00:01:58] c'est le Pionnier. Ah ben ouais quand 
+même. Et ben voilà, c'est Olivier Lambert.
+[00:02:08] Salut Olivier. Salutinitation. Et ben écoute, 
+on est très heureux de t'avoir. Tu nous viens  
+[00:02:12] en direct de Grenoble. Exactement. Voilà. 
+Tu as fait tomber la doudoune. Tu as fait  
+[00:02:17] tomber le quetchua tout ça. Le quetchua là, tu 
+sais les trucs Canadaagous là. Ouais Grenoble,  
+[00:02:24] il avait prou oui de l'autre côté du mur de 
+wall euh j'ai vu les white walkers un Grenoble.  
+[00:02:32] J'ai la télé aussi. Sais que moi j'ai passé 8 
+mois à Grenoble parce que moi j'ai bossé pour  
+[00:02:36] ST microélectronique. C'était mon fin mon stage 
+de fin d'étude. Et donc en fait quand tu pars de  
+[00:02:40] de Croll et que tu pars un peu vers l'est dans la 
+grande dans la grande vallée tuas tu as justement  
+[00:02:45] cette une des seules usines en fait de puce 
+qui a croll et il y avait NXP et surtout ST  
+[00:02:50] microélectronique. Ouais ben proche du zéro absolu 
+tu fais des perfs en silicium très très fort.  
+[00:02:54] Qu'est-ce que c'est que le zéro absolu ? Vite, 
+réponds-moi. Non non, mais justement Grenob c'est  
+[00:03:00] une région connue pour le silicium d'ailleurs 
+ST, Sytech, Minatech, tu vois. Euh voilà. Et là,  
+[00:03:06] vous faites du software quoi. Ouais, nous on fait 
+du soft mais en fait il y a le la petite histoire  
+[00:03:10] de la région Grenobloise, c'est que à l'origine 
+ce qui a vraiment déclenché un peu cet écosystème  
+[00:03:15] recherche nucléaire et qui a eu besoin de faire 
+de l'analyse de beaucoup de données et donc  
+[00:03:19] l'informatique c'est est arrivé très tôt dans 
+la vallée dans la vallée. Et finalement, ça a  
+[00:03:24] fait venir aussi bah pas que des boîtes françaises 
+européennes mais on a eu par exemple au plus haut  
+[00:03:30] de la bulle internet HP qui avait un énorme site 
+sur place, il y avait presque 4000 personnes. Donc  
+[00:03:34] ça ça a vraiment enrichi le tissu. Et quand ils 
+sont un peu partis à moitié dans d'autres sites,  
+[00:03:38] bah ils ont SM aussi localement et donc il y a 
+plein eu d'autres petites pépites qui se sont  
+[00:03:43] mis à se développer dans la vallée et et donc ça 
+a vraiment créé un écosystème soft et aussi open  
+[00:03:48] source. Il y a les deux à Grenob c'est quand 
+même très vivant là-dessus quoi. Et c'est il  
+[00:03:50] y a des pépites mais comme disait Steve c'est 
+plus des pépites c'est des lingots là. Non il  
+[00:03:53] y a commenc à avoir des plus grosses boîtes. On 
+a Calren notamment qu'on peut citer qui est dans  
+[00:03:57] le coin. Bull a une forte implantation aussi 
+à Grenoble. Ils ont un tout nouveau campus qui  
+[00:04:02] est très chouette. Donc effectivement c'est 
+c'est pas un hasard. Je pense queon est créé  
+[00:04:06] une boîte agronom et tu as quand même un gros 
+centre du CVA justement et un grand centre de  
+[00:04:10] Lineria. Il y a des conf des deux trois euh deux 
+trois villes qui sont dans le sud de Grenoble,  
+[00:04:17] qui sont dans la conurbation de Grenob mais qui 
+sont des villes séparées euh qui ont été les  
+[00:04:22] premières à passer intégralement à l'open source. 
+Donc tu as tu as quand même une euh un écosystème  
+[00:04:26] tech euh assez cool mais pas d' J'ai même envie 
+de dire de bien des manières ça même ça prédate  
+[00:04:31] même Paris hein euh d'un point de vue tech hein. 
+En tout cas moi quand j'étais plus jeune euh c'est  
+[00:04:36] un bassin d'emploi très riche qui l'université 
+l'UGA l'université Grenoble Alp Grenoble c'est  
+[00:04:40] à peu près 60000 étudiants 65000 étudiants. Donc 
+c'est quand même assez solide là-dessus et c'était  
+[00:04:45] pour répondre aux besoins des industriels 
+forcément beaucoup de filières et onouve  
+[00:04:48] aujourd'hui on retrouve même des spécialistes 
+de la virtualisation euh qui sont maintenant  
+[00:04:52] basé à Grenoble dans des labos d'université 
+de Grenoblac s'appelle Vates je crois. Alors,  
+[00:04:57] on bosse avec un un labo qui s'appelle Crackos qui 
+est dédié aux problématiques justement de cloud  
+[00:05:02] et de virtualisation qui est mené entre autres 
+par Alan Chana qui un des spécialistes de Xen  
+[00:05:06] en France et donc qui est à 15 minutes en tram de 
+nos bureaux quoi. Donc c'est aussi cet écosystème  
+[00:05:11] qui est chouette agrenable quoi. Libérer le quoi. 
+Je leur ai dit que c'était un Pokémon mais ils  
+[00:05:16] s'en sont rendus compte après avoir trouvé. J'ai 
+l'impression que ça il y a il y a Ouais. Il y a  
+[00:05:21] une sorte de moi quand j'étais plus jeune si tu 
+veux les start-up en tout cas la techni Grenob  
+[00:05:27] c'était quand même un un de Ouais bah tu as Sopia 
+tu as Paris donc tu as quand même quelques zones  
+[00:05:33] où effectiv à l'époque moi c'était vraiment Grenob 
+j'étais c'était connu en tout cas comme machin et  
+[00:05:37] là j'ai vraiment l'impression que ça en fait tu as 
+quand même tuas quand même j'entends plus en plus  
+[00:05:41] reparler de Grenoble ouais mais en fait surtout 
+ce que tu as eu quand même à Grenoble c'est que  
+[00:05:46] il y a eu des grosses industries euh du gros CA 
+des trucs qui tâchent mais il y a pas eu trop le  
+[00:05:51] virage de start-up. Il y a assez peu de start-up 
+grenobloise quand tu compares notamment au moment  
+[00:05:55] du tu sais un moment il y a eu l'explosion des 
+startup notamment à Nant tu vois autour du web  
+[00:05:59] to tu avais une nouvelle start-up à Nant tous 
+les jours à Lille tu avais quand même un gros  
+[00:06:03] truc autour de Euralil Euratech et cetera où il 
+y avait quand même pas le même genre de start-up  
+[00:06:09] pas vraiment pur web comme Nant et en fait tu te 
+rendu compte qu'à Grenoble ben tu avais quand même  
+[00:06:15] ouais on va aller chez ST, on va aller chez HP il 
+y avait quelques il y a quand même quelques boîtes  
+[00:06:20] des petites boîte qui était beaucoup à faire 
+de l'p de de plus mais tu as pas eu vraiment ce  
+[00:06:25] côté très start-up et très fond d'investissement 
+parce qu'il y a il y a peut-être pas assez d'école  
+[00:06:30] de commerce dans le coin quoi du tout pas du 
+tout alors il y a une école de commerce qui  
+[00:06:34] doit s'appeler management elle est juste à côté 
+de la gare de l'autre côté de la gare. C'est une  
+[00:06:39] des meilleurs, c'est une des top écoles. Je sais 
+pas trop pourquoi. C'est peut-être peut-être avec  
+[00:06:43] le silicone, avec le LIA et tout, la t ces sujets 
+redeviennent sur le Et là, c'est vrai que depuis  
+[00:06:49] bah post Covid, je trouve qu'il y a quand même 
+plein de trucs qui se passent à Grenoble. Ouais,  
+[00:06:51] c'est cool. C'est vraiment cool. Et on ira faire 
+un épisode à Grenoble s'il y a des gens qui nous  
+[00:06:55] invitent, ça serait cool qu'on aille sur place, 
+tu vois, faire un épisode en live à Grenoble. Je  
+[00:06:59] sais qu'il peut nous inviter hein. C'est cool. 
+Ouais. Bah non mais Grenoble et Chirol aussi tu  
+[00:07:03] sais ils sont tu vois et Chirol Grenoble Croll 
+c'est Grenoble c'est la métro métro qui sont  
+[00:07:08] passés vraiment dans complètement open source 
+sur l'aspect public mais donc justement toi tu  
+[00:07:12] viens aussi parce que donc tu es le fondateur de 
+Vates et moi il y a une citation que j'aime bien  
+[00:07:17] les gens savent que j'aime bien les citations mais 
+c'est on rencontre son destin par les chemins que  
+[00:07:21] l'on prend pour l'éviter et franchement l'histoire 
+de Vates c'est un peu ça quoi. C'est un peu ça.  
+[00:07:25] Alors, est-ce que tu peux nous dire un peu où 
+est-ce que vous en êtes sur Vates aujourd'hui  
+[00:07:28] et puis après on va refaire l'histoire un peu du 
+cloud et enfin l'histoire de la virtualisation  
+[00:07:31] et du cloud quoi. Ouais. Ouais. Aujourd'hui Vat 
+c'est environ 150 personnes euh siège à Grenoble,  
+[00:07:39] on a full remote par défaut donc on va dire qu'on 
+a à peu près 20 % des effectifs à Grenoble. Le  
+[00:07:44] reste c'est un peu éparpillé partout. On a une 
+filiale aux US sont quoi. Voilà, ils sont mais on  
+[00:07:48] aime bien cette liberté de tu viens au bureau si 
+tu as envie et puis bah voilà les bassin d'emploi,  
+[00:07:52] la région parisienne et cetera. Donc euh donc 
+il y a il y a ça et donc cette philosophie-là  
+[00:07:56] euh à open source dès le départ euh full remote 
+et en fait la raison de la création numéro 1,  
+[00:08:01] elle est pas technique, elle est managériale. 
+C'est que on est trois cfondateurs et on était  
+[00:08:05] tous les trois au même moment de notre vie 
+avec quelques années de salariat dans des  
+[00:08:08] endroits où si tu veux euh on éétait pas bien 
+en tant que salarié. On avait envie de faire un  
+[00:08:13] truc tous les trois à notre sauce, tu vois. 
+Gérer gérer comme on avait envie de gérer,  
+[00:08:17] faire un peu l'inverse de ce qu'on avait vu. Mais 
+il y avait pas d'idée à l'origine. Il y avait pas  
+[00:08:20] de concept. On dit "On va faire tel produit". 
+Voilà, la stratégie dans 15 ans à la Steve Jobs,  
+[00:08:24] tu vois, c'était pas du tout ça. C'était vraiment, 
+on est trois potes, on se connaît déjà à l'époque  
+[00:08:28] en 2012 depuis une dizaine d'années, donc on se 
+connaissait depuis très longtemps et on s'est dit,  
+[00:08:31] bah on va commencer à faire de l'intégration de 
+logiciel open source. Au tout début, on a commencé  
+[00:08:35] comme ça. D'accord. Donc c'est vraiment partie 
+de on veut sortir du salariat et on veut faire  
+[00:08:39] les choses à notre sauce. C'est comme ça que va 
+t B. Tu vois que le code du travail, il est bon,  
+[00:08:42] il pousse à l'entrepreneuriat. Voilà. Voilà. 
+Là, c'est vraiment les managers à l'ancienne,  
+[00:08:46] tu vois. C'est le côté euh on quitte, on quitte 
+pas un job, on quitte un manager. Franchement,  
+[00:08:52] je pense qu'il y a de ça cette phrase quand on 
+me l'a dit quand j'étais jeune, j'ai fait "Ouais,  
+[00:08:55] c'est ça, c'est et cetera." C'est la une des 
+phrases les plus vraies plus je plus j'avance dans  
+[00:08:59] ma carrière. Ouais. B c'est une organisation même, 
+tu vois. Moi je je suis passé par l'industrie donc  
+[00:09:02] c'était vraiment pas le plus sexy quoi. Euh je 
+en exagérant à peine pour avoir un câble RJ45,  
+[00:09:08] il fallait passer par le DG du site. Donc si tu 
+veux, donc moi j'étais 6 admin à l'origine donc  
+[00:09:12] j'étais assez frustré par la vitesse à laquelle 
+ça pouvait avancer. Après rétrospectivement,  
+[00:09:16] je comprends aussi la taille, les responsabilités 
+machin, mais c'était coûte un cou attention hein.  
+[00:09:21] N'a aucune connaissance de Tu connais le prix du 
+cuivre aujourd'hui he monsieur. Mais c'était ça la  
+[00:09:27] source de frustration qui était pas à l'origine la 
+création d'un produit mais qui était vraiment une  
+[00:09:30] frustration de gestion de au quotidien d'avoir 
+quelqu'un dans ton dos ou de sentir que tu peux  
+[00:09:35] faire beaucoup plus et qu'on te laisse pas 
+t'exprimer quoi. quelque part, c'est c'est  
+[00:09:38] euh c'est moi je trouve ça hyper inspirant parce 
+que le côté de dire "Putain, il y a une situation  
+[00:09:43] qui me qui m'emmerde quoi. Euh bah tu sais quoi 
+? Vas-y, je vais je vais faire quelque chose. Je  
+[00:09:48] vais je vais adresser le problème et donc je me 
+casse. J'en ai rien à [ __ ] Je sais pas encore  
+[00:09:52] quoi exactement mais je vais je vais vous montrer. 
+Vous êtes tous des cons. Vous êtes tous des cons.  
+[00:09:59] Moi aussi d'ailleurs. Je me casse. Il y a il y 
+a un peu de ça et tu verras que dans l'histoire  
+[00:10:03] c'est un truc qui revient un petit peu. Souvent 
+nous a dit c'est pas une bonne idée, ça marchera  
+[00:10:07] jamais. C'est c'est un classique mais il y a 
+ce côté je pense qu'il faut être un peu pas se  
+[00:10:12] poser trop de questions de manière générale parce 
+qu'en fait si vraiment tu vas au fond des choses,  
+[00:10:16] tu te dis que tu as aucune chance. Euh et en fait 
+euh non mais il y a un peu les bronzés he mais tu  
+[00:10:20] sais ce qu'on dit ? On dit on fait pas les choses 
+parce qu'elles sont faciles, on fait les choses  
+[00:10:24] parce qu'elle parce qu'on pensait qu'elles serait 
+facile. Mais je pense que c'est tout à fait vrai  
+[00:10:28] et que tu vois rétrospectivement je dis "Ah 
+ouais OK, tu as aucune chance et ben vas-y  
+[00:10:34] fonce tu vois." Ouais, ouais. Mais ça en tout 
+cas, c'est hyper inspirant parce que tu vois,  
+[00:10:37] il y a un côté un peu bah moi ce que comme je dis 
+tout le c'est tu es pilote de la voiture quoi. Tu  
+[00:10:41] vois, c'est il y a un truc qui que tu vois, tu 
+vois qu'à un moment donné tu as un plafond que  
+[00:10:46] tu peux pas enfin qui ne ressort plus de ce que 
+tu vas faire quoi. Bah plutôt que de de râer,  
+[00:10:51] bon même si tu peux râer, tu te casses et tu 
+fais ton propre truc et puis on verra bien,  
+[00:10:55] tu vois. Et et comment tu passes de une société de 
+service autour du logiciel libre et à des dizaines  
+[00:11:02] de millions ? parce que tu vois je je passe 
+de vidéo un lingot je passe de vidéo labs à à  
+[00:11:08] Kyber mais tu vois c'est un peu différent mais 
+tu vois c'est c'est pareil c'est une réponse à  
+[00:11:12] une frustration mais cette fois-ci pour moi-même 
+moi je suis 6 admin euh pour faire du service on  
+[00:11:17] commence à héberger des VM et on est un peu perdu 
+où se trouvent les VM par rapport au nombre de  
+[00:11:21] machines qu'on a et moi je suis un convaincu du 
+web depuis le départ et il y avait l'idée de se  
+[00:11:26] dire bah je veux une interface web à l'époque le 
+le système de virtu qu'on utilisait s'appelait Xen  
+[00:11:31] Server de Citrix c'est qu'il avait qu'un client 
+Windows. Et donc moi, je suis un linuxien desux  
+[00:11:36] et cetera. Euh ça me plaisait forcément pas et 
+je me suis dit bah si on faisait une plateforme  
+[00:11:40] web pour orchestrer des machines virtuelles 
+et et on n'est pas en 2000 he on est en 2012  
+[00:11:45] 2013 tu vois c'est pas de la science-fiction, 
+c'est pas un truc complètement fou, incroyable,  
+[00:11:49] mais je veux dire ben je veux le faire pour moi. 
+Et en fait je le fais et je me rends compte que  
+[00:11:52] dans la communauté des utilisateurs de Xen et de 
+Xen server en fait il y a une traction énorme. Ils  
+[00:11:57] me disent tous en fait mais vas-y ça sort quand ? 
+viens au FDE. Le community manager, il m'invite.  
+[00:12:02] Viens en parler et je me rends compte en allant 
+donc au FDE qui est une des plus grosses confes  
+[00:12:06] open source européennes que l'amphi est rempli 
+pardon mondial. Ouais mondial. Oui, c'est vrai  
+[00:12:12] qu'on peut le dire. L'ampille il est rempli de 
+gens qui sont intéressés pour savoir quand est-ce  
+[00:12:16] que ça sort notre notre et donc énorme étonnement 
+parce que moi je m'attendais, c'est pour moi,  
+[00:12:19] tu vois, c'est ma frustration à moi et en fait 
+elle est partagée par plein de gens. Et là, je me  
+[00:12:23] dis OK euh il faut qu'on soit éditeur. En vérité, 
+intégrateur c'est chiant. Euh c'est-à-dire que les  
+[00:12:30] clients changent d' vie comme de chemises. Enfin, 
+tu vois, c'est un truc ça nous allait pas, c'était  
+[00:12:33] pas notre destinée, quoi. Et là, l'idée de se dire 
+"OK, euh, on va devenir éditeur, on va prendre  
+[00:12:38] cette solution, on va rester open source parce que 
+c'est notre philosophie de base et on va trouver  
+[00:12:42] un moyen de la vendre parce queil y a aussi cette 
+question du business model. Comment tu vends une  
+[00:12:46] solution de d'orchestration par-dessus une couche 
+de virtu la tienne ? En plus, à l'époque, c'est  
+[00:12:50] celle de Citrix, quoi. Donc, le challenge c'était 
+de faire ça. Et donc, c'était notre premier pivot.  
+[00:12:55] Donc la deuxième vie de Vatesse c'était de rentrer 
+là-dessus. Et en plus, on a fait des erreurs  
+[00:12:58] classiques d'entrepreneur que j'aime bien partager 
+celle-là. Euh, on avait quand même généré un peu  
+[00:13:03] de cash pour euh quand on était intégrateur, 
+mais genre je sais pas 70000 € un truc comme ça,  
+[00:13:08] on s'est dit "Bah nickel, on va pouvoir utiliser 
+ce cach pour faire le pivot quoi." Sans aller voir  
+[00:13:12] un banquier d'abord. Donc on a mangé le cash, puis 
+après on allé voir le banquier et il nous a dit  
+[00:13:16] "Ben non, c'était avant. Fallait nous voir quand 
+vous aviez le cash." Nous on vous prête quand vous  
+[00:13:21] avez de l'argent. Pas vous avez besoin ça. Mais tu 
+vois, on est tous les trois, on est tous les trois  
+[00:13:24] des profilte tech. Julien dev web nitida ergonome 
+logiciel. Moi si çaadmine évidemment on n pas  
+[00:13:29] cette culture quoi. Et donc on a tapé nous-même 
+le truc mais l'ironie de l'histoire c'est que ça  
+[00:13:34] nous a forcé à aller chercher de l'argent via des 
+business angels et en fait ça nous a fait grandir  
+[00:13:39] de fou. C'était un tout petit seed round minuscule 
+mais on a été accompagné par des gens géniaux. Non  
+[00:13:45] le cfondateur de Bonita Soft par exemple Rodrig. 
+Il nous a dit "Bon écoutez les gars votre soft  
+[00:13:51] ça a l'air super mais c'est quoi votre MRR ? Et 
+quoi ? Qu'est-ce que c'est le MRR ? C'est quoi la  
+[00:13:56] RR ? Enfin, tu vois ma mère. Donc, on est parti 
+vraiment de très bas, tu vois. Et donc bah nous  
+[00:14:01] a forcé dès 2015. On a lancé commercialement 
+Xen Orchestra, on a trouvé un business model  
+[00:14:06] qui restait open source mais en même temps qui 
+marchait bien vis-à-vis de nos clients. C'était  
+[00:14:09] de dire "On va vendre la version packagée stable 
+dans une machine virtuelle préconfigurée avec clic  
+[00:14:15] clic pour mettre à jour." Si tu veux utiliser 
+toutes les fatures, tu peux aller sur GitHub,  
+[00:14:18] il y a pas de problème. Ça c'est gratuit. Il y a 
+pas de limitation de fature, c'est HGPLV3, donc  
+[00:14:21] vraiment ouvert de chez ouvert. Mais toi ce que 
+tu achète en tant qu'entreprise, c'est tu cliques,  
+[00:14:25] tu déploies, ça marche. Et donc c'est un mélange 
+de récurrent d'abonnement avec différents niveaux  
+[00:14:30] de fonctionnalité supporté et validé, mais le 
+code il est complètement ouvert. Et en fait,  
+[00:14:33] ça ça a très bien marché parce que les boîtes 
+vont pas se dire je vais aller sur GitHub, je  
+[00:14:36] vais guitol, je vais faire machin. Ils utilisent 
+du Citrix qui est quand même assez clé en main.  
+[00:14:40] Euh et donc il déploient du Xen Orchestra et là ça 
+marche assez vite et bien parce qu'on est rentable  
+[00:14:44] au bout d'un an seulement et on on marche là où il 
+y a du Xen serveur de Citrix, c'est-à-dire un peu  
+[00:14:49] partout dans le monde sauf en France. Combien vous 
+êtes euh on a notre premier salarié au moment où  
+[00:14:53] on lance la commercialisation on est quatre quoi. 
+Voilà. Donc euh on est encore petit et en fait on  
+[00:14:58] se retrouve à être direct à l'international. tu as 
+ton site web, tu as un marché de niche Xen server,  
+[00:15:03] ben les Américains ont fait beaucoup de donc 
+la stratégie d'Inbound, on fait du contenu,  
+[00:15:06] on est reconnu comme étant des spécialistes de 
+Xen et donc les gens nous font confiance et donc  
+[00:15:11] l'adoption se fait pas mal aux États-Unis et 
+c'est ce qui fait que encore maintenant Vess  
+[00:15:15] c'est 90 % à l'export quoi. Et donc en fait 
+notre croissance vient des États-Unis où le  
+[00:15:20] temps d'adoption d'un produit bah vous connaissez 
+hein, c'est très rapide c'est en en self service,  
+[00:15:25] les gens arrivent sur notre site, ils passent par 
+Stripe, ils achètent, terminé quoi. Et donc là,  
+[00:15:28] on commence une croissance qui est pas mal, qui 
+nous permet de commencer à recruter. Mais il y a  
+[00:15:33] un souci, c'est que la couche du dessous, c'est 
+pas nous. La couche du dessous, c'est Citrix Xen  
+[00:15:37] Server qui était open source à partir de 2012- 
+2013 mais il commence à reprendre un virage.  
+[00:15:43] Ouais, l'open source, on comprend pas. Oh, Redad, 
+ça marche super bien. Mais nous, on a peur des  
+[00:15:48] gens qui l'utilisent gratuitement. On a peur 
+des gens voilà qui sont les free riders. Donc,  
+[00:15:53] on va commencer à fermer. Et à ce moment-là euh 
+eux sont clients donnent notre solution parce que  
+[00:15:58] en fait on est devenu la solution pour administrer 
+leur stack. Donc donc Crix leur propre stack passe  
+[00:16:03] par vous pour l'administrer quoi. Ouais pour chez 
+eux en interne ils achètent notre solution. Donc  
+[00:16:07] c'est c'est très chouette quoi. Ils avaient 
+leur propre version, ils avaient leur version  
+[00:16:11] client lourd sur Windows qui était bah si tu 
+l'installes sur ton poste, tu fermes ta session,  
+[00:16:15] il y a plus rien quoi. Nous truc, un serveur qui 
+reste 20k sur 7 et qui permet d'aller plus loin,  
+[00:16:20] d'avoir des permissions, de faire du backup, 
+enfin de faire des trucs un peu cool quoi. Ils  
+[00:16:23] vous ont pas approché euh pour vous racheter. 
+J'ai refusé 400 millions. L'anecdote rigolote,  
+[00:16:30] c'est que le CEO de l'époque, Mark Tolleton, qui 
+a transformé Citrix he, il est rentré en 2000, il  
+[00:16:35] est parti en 2015, il a fait passer Citrix. Alors, 
+j'ai plus les chiffres en tête, mais les ordres de  
+[00:16:38] grandeur, c'est quelques dizaines de millions 
+à plusieurs milliards. C'est un mec ultratech,  
+[00:16:41] il a un labo dans son garage et un jour, il me 
+répond à un mail de newsletter de Xen Orchestra  
+[00:16:46] en me disant "Ah, trop bien ta nouvelle version, 
+j'adore et tout machin." Et je vois le nom du mec,  
+[00:16:49] je [ __ ] mais c'est le CEO de Citrix qui m'envoie 
+un email pour me féliciter de ma dernière release.  
+[00:16:53] Tu vois le truc complètement improbable. On 
+discute, on discute, je suis bloqué en prison  
+[00:16:58] et c'est pas le scam, c'est pas tu vois, au 
+début, je me suis vraiment posé la question,  
+[00:17:02] tu vois et euh et finalement, on a discuté et on 
+a fini par se voir. Je suis allé lui rendre visite  
+[00:17:07] dans sa dans sa villa somptueuse à l'époque, 
+il était dans la Scone Vallée. Euh, il était  
+[00:17:12] super intéressé par notre solution, mais chez 
+Citrix à ce moment-là, Big Big Corp et cetera,  
+[00:17:17] il y a eu un fond qui a repris la main et qui 
+a fait du ménage dans tout le truc. Et donc,  
+[00:17:22] il a été débarqué à ce moment-là. Il m'a 
+dit après coup que ils étaient intéressés  
+[00:17:25] pour avoir la solution chez eux. Mais une fois 
+qu'il a été débarqué, c'était un peu celui qui  
+[00:17:29] avait la vision produit quoi. Par derrière 
+euh silence radio côté Citrix. Et donc nous,  
+[00:17:34] on se retrouve invité par les product managers 
+de Xen Server à Cambridge. On verra pourquoi à  
+[00:17:40] Cambridge euh pour parler de l'avenir du produit. 
+Et nous on leur explique, écoutez les gars, enfin  
+[00:17:46] je pense que c'est dangereux ce que vous faites 
+de fermer progressivement Xen Server parce que ce  
+[00:17:50] qui fait votre force aujourd'hui c'est vous êtes 
+open source et que vous avez une solution plutôt  
+[00:17:53] bien pensée à ces clés en main quoi. Et réponse 
+de leur côté euh non non on va faire comme ça,  
+[00:18:00] c'est déjà décidé. Je dis mais faites gaffe 
+parce que si vous fermez réellement une grosse  
+[00:18:05] partie de votre code et open source, il y a des 
+gens qui vont finir par vous forquer. Et moi je  
+[00:18:09] l'ai dit vraiment naïvement, tu vois, je pensais 
+pas à moi parce que nous on fait du web, tu vois.  
+[00:18:12] Moi je suis pas un hackur kernel machin bidule. 
+Euh je suis utilisateur moi. Donc moi je leur  
+[00:18:18] dis faites gaffe forquez. Et là ils éclatent de 
+rire et ils me disent bah vous avez qu'à forquer  
+[00:18:22] vous-même ça ne marchera jamais. Nous on est 
+Crix vous vous êtes personne. Ils me l'ont dit  
+[00:18:26] quasiment texto quoi. Ouais d'accord. Il cherche 
+sa fait un peu tu veux forquer bah va te faire.  
+[00:18:34] Non non c'est Vatess. Non mais vraiment ça a été 
+dit de cette manière là qu'on descendent quoi et  
+[00:18:38] mais en fait c'était génial parce qu'évidemment 
+je suis sorti de la réunion qu'est-ce que j'avais  
+[00:18:41] envie de faire ? Ben Cr enfin ça reste une culture 
+assez condescendante euh et pas les dev mais le  
+[00:18:48] management en un mot ou en deux mots ? en un 
+seulement, j'étais plutôt j'étais là-dessus,  
+[00:18:54] mais là moi je vois euh par exemple donc le Citrix 
+vend surtout euh du desktop à service du la VDI et  
+[00:18:59] cetera et je vois c'est un des marchés sur lequels 
+on est sur Keyber, c'est un gros marché hein,  
+[00:19:02] on parle de 15 à 20 milliards de dollars 
+par an, c'est c'est monstrueux. Citrix a  
+[00:19:07] quasiment la moitié du marché et fait vraiment et 
+en fait euh ils écoutent pas leurs utilisateurs,  
+[00:19:12] ils sont en train de augmenter euh les prix 
+des licence de tout le monde mais de façon euh  
+[00:19:18] de façon importante et euh bah ils vont ils vont 
+perdre du marché en fait euh dans le futur. Mais  
+[00:19:24] c'est pas grave, le fond d'investissement en 5 
+ans, il aura récupéré sa sa mise, tu vois. Et  
+[00:19:27] ils ont des très bons ingénieurs. Nous dans la 
+partie virtualisation, on adore leurs équipes.  
+[00:19:31] Franchement, c'est des mecs super. Mais c'est 
+vrai que au-dessus, ben c'est une grosse machine  
+[00:19:36] pilotée pour le cash, quoi. Et donc forcément 
+euh il y a ce décalage entre la culture 1G qui  
+[00:19:41] où ils sont très forts. Ils ont fait un super 
+produit et euh et ils l'avaient hein jusqu'à  
+[00:19:45] au départ de Mark Tom Petton. C'est un peu entre 
+guillemets, on peut comparer un peu à Boeing si  
+[00:19:49] tu veux où tu avais cette culture produit un G 
+et finalement quand exactement et qui a mis en  
+[00:19:54] place un management par le le fric hein désolé de 
+le dire comme ça mais ça a tué cette culture là  
+[00:19:58] et c'est ce qui fait que moi je pense que depuis 
+ce moment-là ils savent pas où ils vont quoi. Et  
+[00:20:02] mais donc nous on a on a touché ça de plein fouet 
+et donc ça nous a trigger faut dire ce qui est he  
+[00:20:07] quand on te challenge comme ça. C'est ça. Tu as 
+envie de faire un truc. Là, faut se dire cette  
+[00:20:13] discussion la fin 2017 avec les mecs de de Citrix 
+2017 début 2018. Franchement la virtu on est au  
+[00:20:19] creux de la vague du du côté sexy de la virtu quoi 
+c'est bon la RP est passé, on parle de container à  
+[00:20:24] tir la rigo, on commence à parler d'orchestration 
+de container donc franchement faut être un peu  
+[00:20:28] con pour en 2017-28 forquer une plateforme de 
+virtu. C'est là qu'on a décidé de forquer et  
+[00:20:33] d'avoir la stack complète de l'orchestrate. 2017 
+2018 officiellement on lance le fork. On lance  
+[00:20:39] avec un Kickstarter pour voir si vraiment on 
+n'est pas fou quoi. Avec un Kickstarter avec un  
+[00:20:43] Kickstarter avec un Kickstarter ça existe plus he 
+à 38000 € mec. Donc le fork du le fork de Citrix,  
+[00:20:51] il va être financé avec des mugs. Ouais. Et 
+des t-shirts. C'est ça. Non mais c'est beau.  
+[00:20:56] On avait avec des t-shirts et des mugs Citrix. 
+On craignait tellement, tu vois, que ça ça soit  
+[00:21:02] pas pertinent de le faire qu'on s'est dit on va 
+tâer le terrain. Est-ce qu'il y a vraiment de  
+[00:21:05] l'intérêt ? Et c'est là qu'on a vu le delta entre 
+l'idée qu'on se fait du marché quand tu vas dans  
+[00:21:09] les confes qu'on te parle Netflix qui utilise 
+si ça machin bidule et la réalité du terrain où  
+[00:21:13] les mecs passent juste à la virtualisation à la 
+fin des années 2010 que voilà il y a il y a une  
+[00:21:17] réalité de terrain et là on l'a vu et les gens 
+nous ont dit prends mon argent et donc on s'est  
+[00:21:22] dit ok feu ça y est on y va quoi. Prenons l'argent 
+prenons l'argent et faisons une stack en ayant  
+[00:21:27] la maîtrise complète de l'orchestration jusqu'à 
+l'hypist. Tais-toi et prends mon argent. Tu vois,  
+[00:21:31] c'est comme le futur amable parce que c'est une 
+c'est aussi une deuxième parce que tu vois tu  
+[00:21:37] dis moi j'étais cadmin, je faisais du web tu 
+vois jamais machin et les gars ils te ils te  
+[00:21:42] tapent dans l'ego et tu dis bah [ __ ] c'est plus 
+facile d'apprendre ta [ __ ] de virtu à la con euh  
+[00:21:48] trouver les gens qui ment alors [ __ ] pas facile 
+he trouver les talents. Ouais ouais mais c'est  
+[00:21:52] incroyable parce que du coup il y a un sujet tu 
+vois encore une fois plafond de verre de tu vois  
+[00:21:57] est-ce que vraiment tu vois puis eux ils jouent 
+là-dessus puis toi tu vas en mode niquez-vous  
+[00:22:03] c'est comme dans les c'est comme dans les films 
+un peu Pixar où le méchant il a son monologue et  
+[00:22:08] il prend de haut parce qu'il sait il croit qu'il a 
+gagné et en fait le héros il a il a le bouton il a  
+[00:22:14] la baguette machin il va il va le non mais tu vois 
+c'est un peu ça mais ce qui est beau c'est qu'il y  
+[00:22:17] avait un truc un petit peu tu sais on va dire mind 
+game tu vois genre le héros il savait pas que tu  
+[00:22:22] vois tu vois mais là confronté il dit bah ok je 
+vais apprendre les cataas et aujourd'hui Vates  
+[00:22:28] bah là vous annoncez un truc cool là on annonce 
+un truc cool on annonce une levée de 30 millions  
+[00:22:33] pour une série A voilà donc qui est plutôt un bon 
+niveau pour une série A même si des fois les gens  
+[00:22:38] aiment pas le terme série A machin et cetera, on 
+peut dire qu'on a fait un SID en 2015 et une série  
+[00:22:41] A aujourd'hui. Mais clairement c'est c'est pour 
+pour répondre à l'accélération du marché qu'il  
+[00:22:46] y a aujourd'hui qui a une opportunité qui est 
+quand même unique la Blace quoi. principalement  
+[00:22:50] américain le marché c'est ça. Ah aujourd'hui 50 
+% de notre CA, il se fait aux États-Unis. Ouais.  
+[00:22:55] Bah donc la vallée du silicium grenobouloise vend 
+à la silicone principalement aujourd'hui même si  
+[00:22:59] évidemment l'Europe c'est un un marché aussi très 
+grand et avec le contexte géopolitique il y a des  
+[00:23:04] choses intéressantes à faire et notre croissance 
+commence à être très sérieuse en Europe aussi.  
+[00:23:07] Mais mais la frustration c'est plus simple parce 
+que le CDI ça te fait chier tu vois. Enfin en tout  
+[00:23:10] cas la manière dont c'est géré ça te fait chier. 
+Tu pars sur l'open source. Bon Windows ça te fait  
+[00:23:13] chier. Tu as le client Windows. Donc bon allez on 
+y va. H citrix comment il gère comment il ferme  
+[00:23:19] le truc ça te fait chier tu vois voilà c'est quoi 
+le plus truc qui te fait chier parce que non mais  
+[00:23:23] c'est hyper inspirant le hardwar au bout d'un 
+moment on finira par en discuter on travaille  
+[00:23:28] sur Ris 5 enfin il y a des trucs rigolos le hard 
+risk five ah ouais d'accord donc un prototype qui  
+[00:23:33] marche sur ris ouais donc on voit à plus long 
+terme évidemment RM d'abord mais le côté open  
+[00:23:38] hardware est quand même super intéressant voilà 
+en gros faut pas le faire chier quoi. Il y a des  
+[00:23:40] mecs faut pas les inviter. Olivier faut pas le 
+faire chier quoi. Donc donc c'est cool. Et ben  
+[00:23:44] justement donc super histoire de de Vates, moi 
+j'ai la question c'est si on revient parce que  
+[00:23:48] la virtualisation c'est un sujet pas simple. Alors 
+de d'en haut c'est ça paraît simple mais en fait à  
+[00:23:54] l'intérieur c'est pas simple. Est-ce que peux tu 
+nous faire un un sorte de panorama ? Tu remontes  
+[00:23:57] où tu veux. tu as le droit de remonter jusqu'à 
+IBM années 60 si tu veux. Mais euh tu vois de  
+[00:24:01] l'enjeu de la virtualisation et puis qu'en 
+fait il y a il y a eu quand même des dramas,  
+[00:24:05] il y a eu des des airs fast. Alors comment c'est 
+quoi ta vision toi de Ma vision elle elle est un  
+[00:24:11] peu la mienne de manière générale c'est que ça 
+a réglé un problème. C'est une techno qui est  
+[00:24:15] arrivé pour régler un souci. le souci a commencé 
+à apparaître dès les mainframes où effectivement  
+[00:24:19] tu as des énormes machines, tu as des ressources à 
+foison mais tu veux justement avoir des ressources  
+[00:24:23] qui tournent en parallèle pour mieux utiliser 
+ton mainframe. Donc c'est ce qu'a fait IBM déjà  
+[00:24:27] dans les années 70. Simplement c'était un truc 
+à la IBM. Donc c'était quand même des choses le  
+[00:24:31] principe on le connaissait, la façon d'isoler, 
+on commença à le connaître bien mais c'était  
+[00:24:35] pas utilisable sur tout et n'importe quoi. La la 
+vraie révolution finalement elle arrivé à la toute  
+[00:24:39] fin des années 90 où VMware avait cette vision 
+là, cette compréhension de dire "OK, tu machines  
+[00:24:45] aujourd'hui, tu vas installer un OS, tu vas faire 
+tourner une application et tu as besoin d'une  
+[00:24:49] deuxième application." Souvent, c'est plus logique 
+de la faire tourner sur un deuxième serveur puis  
+[00:24:53] troisème sur un troisème serveur. Au final, tes 
+serveurs, tu les utilises à 10 %. Et à l'époque,  
+[00:24:57] on sizeit les data center dans l'optique d'avoir à 
+peu près 10 % d'usage moyen de tes machines. C'est  
+[00:25:03] quand même pas très efficace, quoi. Et donc l'idée 
+de répondre au besoin, c'était de se dire "Mais  
+[00:25:06] si je pouvais augmenter la densité de mes machines 
+et faire tourner plusieurs applications mais quand  
+[00:25:11] même séparées par leurs OS respectifs au sein de 
+la même machine physique au sein du même serveur  
+[00:25:15] quoi." Mais donc pour pour les moldu hein, voilà 
+mais pour pour démocratiser le sujet mais c'est  
+[00:25:20] qu'en gros on a des machines, on a du hardware. 
+qu'on a, on a de la puissance de calcul, on a du  
+[00:25:24] stockage, on a tout ça, mais qu'il faut parfois 
+partager pour mieux l'utiliser. Donc voilà, on va  
+[00:25:30] séparer par le logiciel des applications pour qu' 
+en faire tourner plusieurs pour pouvoir l'utiliser  
+[00:25:35] au maximum quoi. On va mettre des tiroirs dans 
+la commode quoi. Ouais. Ouais. En gros, c'est  
+[00:25:37] vraiment tuas tuas vraiment tu as le matériel qui 
+est tout en bas, tu as la couche de virtualisation  
+[00:25:41] qui s'installe juste auudess du matériel et qui 
+va permettre ensuite d'avoir ce qu'on appelle les  
+[00:25:45] fameuses machines virtuelles. ces tes systèmes 
+d'exploitation qui vont passer par cette couche  
+[00:25:48] là qui va rediriger en fonction de la zone mémoire 
+pour ta machine virtuelle un bout de CPU he comme  
+[00:25:54] un skeduleurer tout à fait classique dans ton 
+système d'exploitation utiliser un bout de CPU  
+[00:25:57] partagé mais c'est vraiment cette couche là 
+qui va distribuer les ressources finalement  
+[00:26:00] à tes machines et tu peux leur donner justement 
+tu peux les contraindre sur les ressources et ce  
+[00:26:05] fait de dire bah là je donne que 2 Go de RAM et 
+3 CPU ou 8 Go de RAM et 16 CPU et ben c'est ce  
+[00:26:11] qui va en fait finalement permettre l'émergence du 
+cloud quand on le connaît. En fait, cette techno,  
+[00:26:14] elle est tellement fondamentale qu'elle a 
+permis la création du cloud. C'est grâce à  
+[00:26:18] ça que le cloud est né, quoi. Et surtout, il y 
+a un truc qui arrive assez vite, c'est tu n'as  
+[00:26:22] plus à avoir à gérer les différences de des des 
+des trucs en dessous. C'estàd que tu avais du D,  
+[00:26:28] tu avais du HP et cetera. À chaque fois, il 
+faut un driver spécifique. Euh aujourd'hui,  
+[00:26:31] tu es habitué à ce que tout soit dans ton 
+cannel Linux, mais ça a pas toujours été le cas.  
+[00:26:35] Surtout pas mal des cartes réseaux, il fallait 
+loader des machins et cetera. Et toi, en fait,  
+[00:26:39] ben tu veux avoir une image de ton application de 
+de de ton OS. et vraiment c'était relou de devoir  
+[00:26:45] euh euh de devoir faire une version et recompiler 
+une version. Donc en fait, ça te permet aussi  
+[00:26:50] de de t'abstraire légèrement notamment pour des 
+applications qui sont très compute spécifiques,  
+[00:26:55] très enfin donc toutes les les serveurs web où en 
+fait tu t'enfiches un peu sur quel matos ça tourne  
+[00:26:59] et ça te permet d'abstraire ça. Ton ton ta couche 
+d'hyperviseur, elle t elle te elle te donne des  
+[00:27:06] drivers virtuels mais qui sont toujours pareils. 
+Donc pour toi en fait en tant que développeur et  
+[00:27:09] en tant que déployeur, c'est vachement plus 
+simple parce que tu as tu utilises mieux. Ça  
+[00:27:15] c'était le premier besoin mais le deuxième besoin, 
+il arrive là. Et le troisème besoin qui va arriver  
+[00:27:18] assez vite, c'est la migration. C'est qu'en fait 
+les machines en vrai ça casse. Alors je sais pas  
+[00:27:22] si vous êtes au courant, les ordinateurs ça casse. 
+Euh et pour tourner du cloud, tu te rends compte  
+[00:27:26] que vite, tu as 5 à 10 % de machines qui tournent 
+pas. Et là, en fait, ça te permet de déplacer une  
+[00:27:30] machine sans sans l'éteindre. tu déplaces une VM 
+d'un d'un ordi d'un hyperviseur à un autre et tu  
+[00:27:37] peux éteindre la machine. Non mais c'est surtout 
+qu'à l'époque enfin les gens pilotaient eux-mêmes  
+[00:27:41] leur leur data center ou le ou leur serveur, 
+tu pouvais avoir des systèmes d'exploitation  
+[00:27:45] qui pouvaient être différents sur toute une ferme 
+de data center et avant quand tu voulais déployer  
+[00:27:49] une application sur un ensemble de de de serveurs, 
+fallait s'adapter au système d'exploitation. C'est  
+[00:27:55] exactement le le la couche d'abstraction qui 
+a permis en fait finalement d'avoir un public  
+[00:27:59] qui s'occupe du hardware et de la couche de 
+virtualisation et de laisser les gens au-dessus  
+[00:28:04] finalement les développeurs, les gens qui vont 
+exploiter de plus se poser de questions et de plus  
+[00:28:07] être interrompu parce que un site admine a besoin 
+de déplacer à chaud pour faire une maintenance,  
+[00:28:11] changer un disque et donc vraiment c'est cette 
+cette couche d'abstraction et d'isolation qui  
+[00:28:16] a permis bah l'émergence de l'IT moderne et 
+c'est tellement socle en fait et c'est ce que  
+[00:28:19] tu disais c'est qu'on se rend pas forcément 
+compte à quel point c'est partout. Euh nous  
+[00:28:22] on l'a constaté quand euh effectivement le marché 
+s'est mis à changer de de leader. On a des gens  
+[00:28:27] qui sont venus nous voir dans des domaines où on 
+pensait pas qu'il y avait de la virtualisation.  
+[00:28:30] C'est à l'intérieur de de plateformes pétrolières 
+de destroyer de l'US Navy euh enfin vraiment  
+[00:28:35] absolument partout dans des barrages. Euh il y 
+a pas que dans le data center en fait c'est dans  
+[00:28:38] l'industrie. Euh c'est partout parce que ben 
+quand tu as un fournisseur qui te qui veut te  
+[00:28:42] filer son application, il va parfois souvent te la 
+donner sous forme de machine virtuelle et il est  
+[00:28:47] sûr que son environnement il est maîtrisé 
+et donc il te file la machine virtuelle,  
+[00:28:50] tu la déploies sur son site de production, tu 
+peux l'isoler dans son réseau, tu peux l'isoler  
+[00:28:53] où tu veux et c'est un modèle de déploiement qui 
+est simple et sécure en terme d'isolation. Mais  
+[00:28:58] dans les années 80 enfin dans les années 90 donc 
+VMware c'est l'un des premiers à sudier le dire  
+[00:29:03] et donc moi quand j'étais en en Californie en 2014 
+quand tu es une start-up qui cherche à lever des  
+[00:29:09] fonds et parfois les fonds d'investissement ils 
+te ils te mettent dans un pool et ils t'invitent  
+[00:29:12] à des meetup où ils te font rencontrer des gens 
+un peu un peu cool. Et un des trois cfondateurs,  
+[00:29:16] je crois que c'est Michael Rosen Bloom là, 
+je crois que le l'un des trois condateurs de,  
+[00:29:19] il était venu faire une conférence et il avait 
+expliqué que personne comprenait la virtualisation  
+[00:29:23] 99 mais genre personne comprenait l'intérêt, tu 
+vois. Les gens me disaient bah on a nos serveurs,  
+[00:29:27] on a notre Linux, ça tourne tu vois, enfin 
+voilà quoi. Et euh nos HP et voilà parce que  
+[00:29:34] quand même il sont ralistes. Ben et il disait 
+mais l'idée du cloud qu'on allait avoir des  
+[00:29:38] serveurs euh distribués avec il fallait déployer 
+des applications à n'importe où à n'importe quel  
+[00:29:42] moment et les déployer de manière simple, les gens 
+comprenaient pas. Et donc il dit pendant un an,  
+[00:29:46] il tourne dans la vallée à essayer de comprendre 
+et personne comprend. Et un jour, un jour,  
+[00:29:50] il y a un gars qui discute à un utilisateur 
+et c'est souvent l'utilisateur qui décrit ton  
+[00:29:53] produit he carrément et qui lui dit "Merde, 
+est-ce que tu es en train de me dire que je  
+[00:29:56] peux faire tourner Linux et Windows sur le même 
+ordinateur ?" [ __ ] mais c'est ça, c'est ça,  
+[00:30:01] ça sert à ça la virtualisation, tu vois. Alors, 
+c'est marrant parce que moi je l'ai vécu en live  
+[00:30:04] parce que en fait, c'était entre guillemets de mon 
+point de vue hein, c'était pas à nouveau, c'est  
+[00:30:07] parce que en fait on avait déjà les émulateurs. 
+Ouais. Et donc avant qu'on appelle ça la virtu,  
+[00:30:12] enfin moi je je parle sous euh sous réserve 
+hein, mais euh pour moi la virtu c'est quand on  
+[00:30:17] a arrêté d'émuler les ordis et qu'on a eu en fait 
+commencé à exécuter le code. En gros, je fais la  
+[00:30:22] différence entre, on va dire l'émulation au sens 
+on interprète le code machine mais il y avait  
+[00:30:27] déjà à l'époque des émulateurs d'ordinateur. Euh 
+mais alors c'était ultra lent hein. D'ailleurs,  
+[00:30:31] je crois que même les premières versions de VMware 
+c'était justement leur truc 2. même pas encore  
+[00:30:36] de la virtu au sens machin mais c'était parce 
+que ça a été rajouté de mémoire après dans les  
+[00:30:40] processeurs que tu puisses faire ça exactement 
+VTD VTV encore plus après mais il y a eu déjà  
+[00:30:46] des premiers je me souviens plus des machins mais 
+je me rappelle les premières fois justement euh  
+[00:30:52] en fait on faisait tourner moi je me souviens à 
+l'époque je on utilisait des trucs je te parle de  
+[00:30:56] ça euh même plus même plus ouais mais tu vois tu 
+faisais tourner des ordinateurs quo des émulateurs  
+[00:31:03] de console surtout d' voilà de console Mais si 
+tu veux, c'était vu comme de l'émulation et donc  
+[00:31:07] il y avait ce vernis un peu bah assez lent, tu 
+vois, parce que c'est interprété. Après bon,  
+[00:31:12] il y avait il y avait encore un peu les débuts des 
+jeit et tout, je me souviens. Euh bon, j'étais pas  
+[00:31:15] encore équipé, tu vois, cérébralement pour bien 
+comprendre le truc, mais il y avait ce côté un  
+[00:31:19] peu geek et je me rappelle du de du premier 
+VMware qui sort en disant euh ça çaà on peut  
+[00:31:26] faire exactement tourner Linux dans Windows, dans 
+dans Windows, donc deux systèmes en parallèle.  
+[00:31:32] Euh moi à l'époque j'étais un free BSD. Voilà. Euh 
+condoléance condoléance condoléance condoléance.  
+[00:31:40] La la blessure est toujours c'est toujours ça vit 
+toujours mais et ce côté voilà on le fait avec un  
+[00:31:47] impact en performance qui est alors à l'époque pas 
+négligeable mais voilà pas nul quoi tu vois enfin  
+[00:31:53] pas pourri tu vois voilà et pour moi ça marque un 
+peu le début du changement puis après voilà il y  
+[00:31:58] a eu les les processeurs qui se sont adaptés on 
+a pu euh donc là on n'est pas encore à l'époque  
+[00:32:03] du cloud on est près cloud mais 99 moi ce que ce 
+que j'ai l enfin 99 c'est l'architecture sur X86  
+[00:32:10] qui a des problèmes enfin qui pose des problèmes 
+sur la virtualisation qui pas fait pour en fait  
+[00:32:13] jamais été pensé pour et donc il faut être malin 
+d'un point de vue software pour arriver à essayer  
+[00:32:19] d'avoir un résultat potable malgré le manque 
+effectivement de de l'architecture et donc c'est  
+[00:32:25] pas grave le besoin il est là il faut commencer et 
+donc c'est des techniques où bah tu vas partager  
+[00:32:29] des pages mémoire avec quelque chose qui est 
+fait par l'hyperviseur en lui-même. Donc c'est  
+[00:32:34] le modèle de la paravirtualisation et et qui un 
+modèle qui a qui a fait ce qu'il fallait et qui  
+[00:32:38] fonctionne. Mais évidemment quand le marché s'est 
+mis à exploser, bah VMware et d'autres d'ailleurs  
+[00:32:44] sont allés voir les constructeurs de X86, donc 
+AMD Intel en leur disant "Ça serait pas mal que ça  
+[00:32:49] soit accéléré dans le matériel que cette gestion 
+des pages mémoire, on nit pas besoin de le faire  
+[00:32:53] nous dans le logiciel." Et là on est toute fin 
+des années 2000 avec les premiers processeurs qui  
+[00:32:57] vont sortir 20090 qui ont ces instructions VT et 
+cetera. Exactement. et qui vont permettre d'avoir  
+[00:33:03] cette dans la puce cette accélération. Moi, j'ai 
+moi j'ai une question. Alors, à ce moment-là, euh  
+[00:33:07] tu parles de paravirtualisation, euh il y a quand 
+même différentes techniques de virtualisation qui  
+[00:33:13] existent. À quel moment tu travailles sur ring 
+0, ring 1, ring 2, ring 3 ? Euh déjà les rings,  
+[00:33:19] peut-être expliquer les accès. Oui. Oui. Ben c'est 
+que les processeurs ont différents niveaux d'accès  
+[00:33:23] euh un peu un niveau d'accès route où tu as 
+accès un peu à tout euh des niveaux euh plus  
+[00:33:28] fermés et donc euh ou plus ouvert ou euh où tu as 
+moins de permission, ça dépend où tu te mets mais  
+[00:33:32] en général le plus bas c'est celui qui a le 
+le le plus de de permission. C'est le ring 3,  
+[00:33:35] le pardon le ring 0. Voilà c'est un ring zé. 
+Tu as tout. Donc l'yperviseur, l'idée c'est  
+[00:33:39] quand il démarre, il prend la main sur tout et 
+ensuite il délègue à des rings moins élevées,  
+[00:33:43] à des machines. Après les techniques c'était 
+surtout le gros travail qui avait été fait c'était  
+[00:33:48] surtout la gestion de la mémoire, savoir comment 
+isoler la mémoire et comment gérer les pages  
+[00:33:51] mémoires et trouver une face. Voilà. Exactement. 
+Et et ça a été un vrai challenge. Et là il y a  
+[00:33:56] eu des stratégies assez différentes en fonction 
+de de Xen de KVM par exemple. Et historiquement,  
+[00:34:02] c'est Xen qui était le premier dessus. Euh 
+la genèse et le le l'histoire de Xen est  
+[00:34:06] assez rigolote. Euh c'est euh à l'origine euh un 
+tésard et son maître de thèse qui sont dans un pub  
+[00:34:14] à Cambridge euh Cambridge Cambridge Royaume-Uni. 
+Voilà, c'est ça. L'université de Cambridge et et  
+[00:34:20] euh donc un vrai pub anglais très agréable, très 
+chaleureux et autour d'une peinte, son maître de  
+[00:34:26] test lui dit "Mais non, tu peux pas faire tourner 
+deux Linux en même temps sur la même machine,  
+[00:34:29] c'est pas possible." Et euh bah son élève lui dit 
+"Bah challenge accepted, je vais faire une thèse  
+[00:34:35] là-dessus." Ce qui a donné le papier en 2003 à Xen 
+and the Art of Virtualization qui a déclenché le  
+[00:34:40] mouvement de la virtualisation open source et mais 
+c'était pareil, c'était né sur une frustration/  
+[00:34:45] challenge. Ça c'est de la paravirtualisation. 
+Ça c'est de la paravirtualisation. C'est ça.  
+[00:34:48] L'idée c'était de se dire "OK, on veut pas juste 
+utiliser un émulateur au sens QMU ou ce genre de  
+[00:34:53] chos mais c'était vraiment de dire tu démarres la 
+machine, tu as l'hyperviseur qui prend la main sur  
+[00:34:57] tout le processeur, sur toute la mémoire." 
+Exactement. et il te il te et il expose en  
+[00:35:02] fait c'est lui qui c'est lui qui distribui qui m 
+exactement c'est lui qui m plus de main OS et et  
+[00:35:07] en fait l'OS il a des drivers paravirtualisés et 
+le cette OS il va demander à accéder à des pages  
+[00:35:12] mémoires et c'est l'hyperviseur qui va dire oui 
+ou non donc par exemple même si ta VM elle est  
+[00:35:15] compromise il va demander des choses complètement 
+débiles l'hypervis va faire non ça c'est pas tu  
+[00:35:19] es tu es pas censé pour d'ailleurs de mémoire 
+c'est le c'est avec zen c'est le la naissance  
+[00:35:24] du nom hyperviseur du mot hyperviseur de c'est 
+une bonne question à l'époque quand quand je  
+[00:35:29] me souviens quand ça sorti que ça faisait tourner 
+que Linux. Ouais. Et il disait "On peut pas faire  
+[00:35:33] tourner Windows que il faut que dans Windows 
+ilis." Tout à fait. Et euh et du coup c'était  
+[00:35:38] la première fois que le mot euh euh hyperviseur 
+existait. Mais ça sort quand ? HyperV ? Alors le  
+[00:35:43] truc de plus tard et l'anecdote d'HyperV, elle 
+est assez rigolote, c'est que Microsoft voulait  
+[00:35:47] être sur ce marché. Oui. Mais Microsoft n'avait 
+pas euh vraiment l'expertise pour le faire. Et  
+[00:35:52] comme à l'époque Citrix et Microsoft travaillaient 
+très fort main dans la main pour le VDI, en fait,  
+[00:35:56] ils ont bossé avec les équipes de Crix parce 
+qu'il faut savoir que Xen donc fait en 2003  
+[00:36:01] à Cambridge a été racheté par Crix en 2007. 
+Ils ont acheté la boîte qui avait été lancée  
+[00:36:05] par l'étudiant qui avait et le maître de test 
+qui avait écrit Xen source racheté par Citrix  
+[00:36:09] parce que bon Citrix fait du VDI, on en a parlé 
+donc du bureau virtuel et à ce moment-là la  
+[00:36:13] virtualisation commence à être partout. Bah il 
+faut pouvoir faire des machines virtuelles dans  
+[00:36:16] des bureaux virtuels. Utiliser VMware en dessous 
+bah c'est le concurrent potentiel donc non il faut  
+[00:36:20] trouver une alternative. Ils vont voir Microsoft. 
+Microsoft dit bah on a pas encore grand-chose à  
+[00:36:24] cette époque-là. Donc ils disent bah on prend 
+Xen Source, on achète l'expertise de Xen, on va  
+[00:36:28] utiliser pour créer un produit de virtualisation 
+qui va nous permettre de vendre le VDI parce que  
+[00:36:31] c'est ça le ce qui fait le le bread and butter de 
+de Citrix, c'est ça. Et donc il à ce moment-là,  
+[00:36:36] ils sont assez proches parce que Citrix quand 
+il fait du VDI, ils vendent des licences Office.  
+[00:36:39] En vérité, vous déployez et ils ont des deals 
+avec Microsoft où chaque dollar vendu par Crix  
+[00:36:44] rapporte 1 dollar ou 1,50 à Microsoft. Donc 
+ils sont très copains. Microsoft dit "Ouais,  
+[00:36:49] bon bah moi aussi j'aimerais avoir un hyperviseur 
+sauf que je je connais pas ce domaine là. C'est  
+[00:36:53] quand même un truc un peu particulier." Et 
+donc les équipes de Crix vont aider Microsoft  
+[00:36:57] à créer HyperV. Et en fait c'est rigolo parce 
+que HyperV c'est presque la V2 de Xen avec les  
+[00:37:02] leçons des premiers problèmes qu'il y a eu dans 
+Xen où finalement ils ont dû un peu rattraper  
+[00:37:05] la des techniques d' Xen mais dans HyperV ils ont 
+fait directement les bons choix parce que ils ont  
+[00:37:09] profité de l'expérience des gens. Mais à l'époque, 
+il pervait en 20067, tu as pas la maturité encore.  
+[00:37:14] Il commence à avoir de la maturité en 2010. 
+Et donc à ce momentlà, OK, tu as tu as Dxen,  
+[00:37:18] tu as HyperV, tuas tu as VMware et c'est là 
+qu' arrive dans les procs l'accélération VTD,  
+[00:37:23] VTX qui te permet de faire le bypass directement 
+et et là d'avoir un niveau de performance beaucoup  
+[00:37:28] plus proche du ber métal, genre 2 3 % de 
+performance. Ouais, c'est ça. C'est ça. Et là,  
+[00:37:31] ça change évidemment tout. Et c'est là où bah on 
+la naissance du cloud finalement de se dire "OK,  
+[00:37:36] je peux vendre des morceaux de VM, enfin des 
+morceaux de machine avec des performances quasi  
+[00:37:40] identiques au ber métal et avec la flexibilité 
+offerte par la technologie de pouvoir migrer,  
+[00:37:44] déplacer quoi." Ce qui est d'ailleurs important 
+puisque à l'époque tu comment tu démarres ton OS,  
+[00:37:50] tu lances ton paraît virtualizer, ton émulateur 
+si tu veux VMOR à l'époque beaucoup VMware,  
+[00:37:56] Virtual Box enfin tu as le modèle si tu veux comme 
+tu disais type 1, type 2, machin. C'est ça. Et euh  
+[00:38:02] le truc avec Xen et les hyperviseurs, c'est qu'en 
+fait il y a plus de main OS dans lequel tu l'ades  
+[00:38:06] un guest. Il y a que des guests. Hm. Tu vois ? Et 
+le main OS, ça devient le main entre guillemets.  
+[00:38:11] D'ailleurs, HyperV quand tu l'actives sur Windows, 
+ton Windows est virtualisé. Tu vois, euh c'est ça  
+[00:38:16] c'est fascinant. Tu vois le le changement de 
+paradigme paradig tuas vraiment un truc c'est  
+[00:38:20] important à dire mais c'est vrai que souvent toi 
+tu es habitué à Virtual Box. Enfin, c'est un bon  
+[00:38:24] exemple, c'est tu démarres ton Windows, tu douques 
+et et tu as vraiment un guess et quand tu as des  
+[00:38:29] hyperviseurs vraiment virtué. Et d'ailleurs le le 
+trick, mais encore une fois, je parle sous s truc,  
+[00:38:35] c'est le trictu qui que tu peux bricoler, c'est 
+que c'est le page fault en fait. Bien sûr, si  
+[00:38:40] tu dis au processeur de lire une page qui existe 
+pas, tu te manges un page fold et là tu peux un  
+[00:38:45] page fold, c'est Ouais. Alors pour expliquer un 
+petit peu, en fait dans un ordinateur en fait,  
+[00:38:51] tu as une certaine quantité de mémoire euh fixe. 
+Aujourd'hui, 64 Go pour les riches et euh 16 ou 8  
+[00:38:58] Go pour les moins riches. Enfin, même 8 Go, ça 
+coûte cher aujourd'hui. Euh mais grosso modo,  
+[00:39:03] tu as tu as un esp c'est ce qu'on appelle l'espace 
+mémoire. Et cet espace mémoire, quand tu écris une  
+[00:39:07] application, tu sais pas combien il y a de mémoire 
+en dessous. Donc en fait toi quand tu lances ton  
+[00:39:11] application, tu as toujours l'impression donc soit 
+en 32 bits d'avoir 4 Go de RAM, soit quand tu as  
+[00:39:17] euh euh en 64 bit plusieurs centaines de gigas, 
+voir des des milliers de gigas. Mais toi, en fait,  
+[00:39:23] c'est de la toi, tu vas en tant que programmeur, 
+tu vas aller accéder à des à des zones mémoire,  
+[00:39:27] à des adresses mémoire. Mais en fait, c'est 
+pas les vraies adresses mémoire. Il y a un  
+[00:39:32] système dans l'OS et puis dans le processeur qui 
+permet donc de remaper la mémoire avec tous les  
+[00:39:37] systèmes de MMU et qui on appelle le même MMU du 
+coup memory management unit. Et donc en fait ce  
+[00:39:42] qui se passe c'est que l'OS quand tu demandes à 
+accéder à une zone mémoire qu'on appelle page, il  
+[00:39:49] va aller vérifier que toi comme application tu as 
+le droit, c'est bien une page que l'OS a attribué  
+[00:39:55] et il va la remapper sur les pages physiques. Et 
+donc quand tu vas et c'est pour ça que quand vous  
+[00:40:01] voyez un programme craché ou sous Linux si save 
+donc un sef fault segmentation fault c'est que tu  
+[00:40:10] allé dans le mauvais segment de mémoire dont tu 
+n'as pas l'ownership et donc vraiment cette idée  
+[00:40:14] de de mapping de mémoire c'est important et donc 
+la virtualisation utilise le même concept où tu  
+[00:40:19] vas en fait avoir une application qui appelle 
+une zone de mémoire qui est de l'hyper de de  
+[00:40:24] l'hypervisé qui va aller demander à l'hyperviseur 
+qui va aller sur mais le point le point important  
+[00:40:28] c'est que au début en En fait, quand tu adresses 
+une zone mémoire que tu n'as auquelle tu n'as pas  
+[00:40:32] le droit d'accéder, tu as des hook parce que 
+du coup le sec fault, la segmentation fold,  
+[00:40:37] c'est le kernel qui le génère. Oui, parce que 
+le kernel lui, il a accès à toute la mémoire et  
+[00:40:41] donc il sait et il te dit tu as pas le droit. 
+Et d'ailleurs plein de crash, c'est justement  
+[00:40:45] d'aller récupérer des pages mémoires auxquelles 
+tu as pas le droit parce qu'une fois que tu as  
+[00:40:49] et notamment à partir du moment où tu es dans le 
+mode kernel, tu as accès à tout et tu peux aller  
+[00:40:53] faire toutes les bêtises. Donc du coup quand tu 
+as ce fameux tu accèdes cette zone de mémoire,  
+[00:40:56] le kernel peut dire une seconde peut prendre la 
+main et injecter donner accès ou non. Et ça c'est  
+[00:41:02] une technique qui est beaucoup utilisée parce que 
+du coup on peut donner accès à de la donnée mais  
+[00:41:06] à du code et donc on peut virtualiser bah le code 
+et donc l'exécution d'un programme au lieu d'être  
+[00:41:10] interprété par un programme mère enfin par an il 
+est fait inter petite aidée pour votre prochaine  
+[00:41:15] version de épisode à la French soyez gentil de 
+recoder donc un maloc hein donc c'est un exercice  
+[00:41:20] très classique. Maloc, c'est donc la memory 
+allocation. Comme quand tu as besoin d'un espace  
+[00:41:26] mémoire dans ton programme, tu appelles Malock 
+pour avoir de l'espace mémoire. Et donc en fait  
+[00:41:31] un petit idée que vous tous devraz être capable 
+de faire, c'est donc réimplémenter votre propre  
+[00:41:36] malocant des primitives kernel notamment SBRK. 
+Tous les gens qui sont passés par Épita et Épitec  
+[00:41:41] l'ont fait dans leur vie. C'est un même si vous 
+le faites pas, essayez d'aller regarder comment  
+[00:41:45] c'est. C'est pas si compliqué que ça mais c'est 
+génial et vous allez apprendre plein de choses sur  
+[00:41:48] la mémoire. Claude Claude Malo attends et les mecs 
+d'épitec le faire sans sans cela dit parce que  
+[00:41:56] peut-être pour ceux qui se posent la question de 
+comment on faisait avant qu'il y ait voilà VTX VTD  
+[00:42:00] les trucs que le processeur soit capable en fait 
+c'est comme ça qu'on peut mentir au processeur
+[00:42:09] ah bah bravo tu m Ah bah bravesseur il dit je veux 
+du code. T'inquiète, mais c'est c'est même très  
+[00:42:15] intéressant parce qu'en fait comme c'est cette 
+couche de virtualisation qui est entre ton OS  
+[00:42:18] et ton hardware, tu peux même intercepter les 
+choses. Donc par exemple en terme de sécurité,  
+[00:42:22] c'est utilisé par certaines entreprises 
+pour détecter des comportements mémoires  
+[00:42:26] qui pourraient matcher avec euh des attaques, 
+par exemple, des ransomware et cetera et donc  
+[00:42:30] d'empêcher quelque chose d'arriver de manière 
+transparente. En fait, l'OS au-dessus, il en a  
+[00:42:33] pas conscience. Il sait pas qu'on regarde tous 
+ses appels processeurs et mémoire, mais tu peux  
+[00:42:37] les intercepter en temps réel et faire des choses 
+assez cool. Donc et pirater des trucs aussi. Et  
+[00:42:41] si tu as accès à l'hyperviseur, tu es tu es c'est 
+foutu. Enfin derrière. Donc moi je me souviens,  
+[00:42:45] j'ai je suis en je suis en 2003 à Centrale quand 
+je rentre à Centrale et en 2004 il y a le mec qui  
+[00:42:51] s'appelle DVD John euh qui a donc avait ouvert le 
+chiffrement CSS des DVD et il nous fait une démo  
+[00:43:00] de comment il va euh être capable de donc faire 
+du reverse de la DRM fairplay de Apple qui était  
+[00:43:08] donc le chiffrement des musiques sur iTunes. Et 
+en fait ce qu'il fait c'est littéralement il fait  
+[00:43:13] tourner le truc dans une machine virtuelle. Et 
+là tu sais il est sur Windows, il fait "Attendez  
+[00:43:17] 2 secondes" et hop donc c'est 2004 donc tu vois 
+le début des des par virtualiseurs et cetera et  
+[00:43:22] là en fait lui il se met au niveau et il se met 
+en fait à regarder ce qui se passe en mémoire  
+[00:43:27] et va dire et dire ah regarde là il y a la clé 
+comme ça la clé est comme ça et il va observer  
+[00:43:30] la mémoire sans même que iTune sache que tu es que 
+tu es virtualisé. Et c'est d'ailleurs pour ça que  
+[00:43:36] aujourd'hui vous avez beaucoup de DRM de jeux 
+vidéos comme notamment des nuveaux qui en fait  
+[00:43:41] sont quasiment des spyware et qui se mettre dans 
+le niveau de ton kernel pour vérifier qu'en fait  
+[00:43:46] tu ne tournes pas dans une machine virtuelle, que 
+tu ne fais pas des choses. Et dans le casadre des  
+[00:43:51] nouveaux, c'est une machine virtuelle en plus. 
+Non, c'est un driver contre K qui monitore des  
+[00:43:56] choses. C'est le c'est lequel qui a qui est genre 
+qui a une sorte de machine virtuelle interpréteur  
+[00:44:00] qui décode à la volée et tout. Alors je crois 
+que c'est des nouveaux he non des nouveaux ils  
+[00:44:03] ont ça pour leur oblification de code mais 
+comment ils fonctionne c'est dedans. C'est  
+[00:44:08] en fait ils vont c'est un driver et qui va les 
+vérifier et notamment ce qu'il fait c'est que par  
+[00:44:12] exemple il va aller te faire des requêtes à ton 
+processeur pour voir si tu supportes notamment les  
+[00:44:16] instructions de randomisation et quand il va te 
+la faire en fait bah la machine virtuelle elle met  
+[00:44:21] plus de temps que si c'était véritablement un CPU. 
+Donc il sait là ça sent pas bon tu es dans une VM  
+[00:44:26] il te shoot. Donc donc si on revient, on est là 
+dans les années 2000, on ça comme ça, on a la  
+[00:44:32] technologie de virtualisation, donc l'hyperviseur 
+qui permet d'avoir un un système système  
+[00:44:36] d'exploitation haute pour héberger des systèmes 
+d'exploitation invités. Voilà en bon français.  
+[00:44:42] Et donc là, je peux l'idée du cloud apparaît où 
+je peux enfin déployer l'idée là ben justement,  
+[00:44:47] on va en parler mais où je peux enfin déployer 
+des applications sur n'importe quel hardware. Et  
+[00:44:50] c'est toi, je me rappelle en 2011 de Steve quand 
+on avait fait le camping ensemble, le cloud Non  
+[00:44:54] mais si si le cloud tu vois c'était un terme 
+qui sortait et tu m'as dit "Non non le cloud,  
+[00:44:58] arrête d'utiliser ce mot de merde." Le cloud c'est 
+du hardware virtualisé. C'est ça l'idée en fait tu  
+[00:45:02] vois. Et c'est non mais ce que je veux dire parce 
+que à l'époque tu sais le 20062 il y avait cette  
+[00:45:07] idée le cloud c'est encore enfin c'est un terme 
+c'est génie marketing et et d'ailleurs est-ce que  
+[00:45:14] vous savez d'où ça vient le terme de cloud ? Non, 
+c'est qu'en général les ingénieurs les ingénieurs  
+[00:45:19] réseau en particulier, mais les ingénieurs en 
+fait pour pour ne pour simplifier la complexité  
+[00:45:24] de ce qui se passait Ah oui, il il faisait un 
+nuage pour dire bon, il se passe des trucs quoi,  
+[00:45:28] il se passe des trucs en gros voilà, tu vois. 
+Ouais. Et ce nuage est resté par les gars du  
+[00:45:32] marketing. qui dessine un nuage pour dire enfin 
+c'est il y a plein de parce que ce côté abstrait  
+[00:45:37] il y a tout en fait c'est ce qui a fait que non 
+mais c'est vrai que tu disais le nuage notamment  
+[00:45:40] quand tu avais tu sais tu avais deux système 
+à travers internet tu tu faisais ton truc ton  
+[00:45:44] diagramme tu allais sur un nuage on dire ouais il 
+y a des trucs ici mais de toute façon nous on s'en  
+[00:45:47] fiche interm on dessin dessine un nuage dis il y 
+a plein de trucs et donc c'est resté donc c'est un  
+[00:45:52] dessin moi ce que j'aime bien c'est les anecdotes 
+tu vois c'est ces anecdotes là et notamment une  
+[00:45:55] anecdote que je trouve cool c'est en 2003 ils font 
+leur papiers de art of virtualization les de les  
+[00:45:59] chercheurs mais c'est une une référence à un livre 
+c'est the art of Motorcycle maintenance, c'est le  
+[00:46:04] mec qui adoré la moto et donc il a fait des art 
+off et de art off parce que tu vois, j'aime bien,  
+[00:46:08] il y a plein de refs et donc on arrive sur les du 
+cloud dans les années 2000 et justement ces deux  
+[00:46:14] chercheurs, ils avaient déjà pensé en 99 à Xeno 
+Network. Ouais, en fait ils avaient la vision. Je  
+[00:46:20] pense que il ils savaient ce que ça pouvait faire 
+quand ils avaient cette idée mais ils étaient  
+[00:46:25] bloqués techniquement sur effectivement comment 
+on peut le faire, comment on peut arriver à faire  
+[00:46:28] un truc comme ça sur des sur des puces qui sont 
+pas prévues pour ça du tout à l'origine. Et c'est  
+[00:46:33] vrai que je pense que ils ont lancé cette idée 
+et en plus le fait d'être dans l'open source,  
+[00:46:36] il y a eu aussi une appropriation de plein de 
+boîtes qui sont mis à l'utiliser AWS notamment. Je  
+[00:46:41] veux dire c'est c'est la brique fondamentale qui 
+a permis la la création de leur cloud, c'était de  
+[00:46:44] se dire "OK euh il y a un hyperviseur, comment 
+on peut l'exploiter à une échelle industrielle  
+[00:46:49] Mais sans ça, il y aurait ça aurait pas pu se 
+lancer comme ça. Je veux dire suffisait pas en  
+[00:46:53] fait plus que ça ces deux chercheurs en 99. Donc 
+on va parler de d'As 2006 qui est vraiment l'année  
+[00:46:59] du grand shift du grand du grand basculement 
+dis ça comme ça. Mais en 99 il pensait déjà à  
+[00:47:06] un réseau des machines réparties dans le monde 
+où chacun pourrait envoyer du code et payer  
+[00:47:09] pour des ressources partagées Xeno serveur entre 
+guillemets. Ouais. Euh enfin c'était visionnaire  
+[00:47:13] quoi. Tu vois les de toute façon je pense que et 
+c'est 4 ans après qu' font le papier. Exactement.  
+[00:47:17] Ouais, mais mais je pense que après c'est aussi 
+c'est ça vient du monde académique où ils ont le  
+[00:47:21] temps je pense aussi de de pouvoir réfléchir à 
+qu'est-ce que va donner le compute dans 10 ans  
+[00:47:26] 20 ans. Et c'est très bien parce que c'est grâce à 
+ce temps-là passer à faire de la recherche dans le  
+[00:47:31] milieu académique d'essayer de se dire ça c'est 
+l'idée générale, c'est un peu le truc le Graal,  
+[00:47:35] qu'est-ce qu'on imaginerait ? Et je pense que ça 
+les a influencé forcément techniquement pour se  
+[00:47:39] dire "OK maintenant comment on fait concrètement 
+pour passer ce cap Le milieu académique,  
+[00:47:43] moi j'aime bien. C'est ah c'est vraiment c'est 
+ils s'écrivent, tu vois. Ah c'est vraiment une  
+[00:47:46] super idée. On se reparle dans la conférence dans 
+4 ans et on avance. Moi, j'ai quand même plusieurs  
+[00:47:51] questions. Aujourd'hui, Xen, c'est est-ce que 
+c'est encore de la paravirtualisation ? Alors,  
+[00:47:56] plus vraiment. Aujourd'hui, c'est on est un 
+peu dans un mode hybride où tu utilises les  
+[00:48:02] ressources de ton parce que la paravertualisation 
+pure n'utilise pas d'accélération hardware. Ça  
+[00:48:06] veut dire c'est purement entièrement logiciel. 
+euh on en sort de plus en plus parce que ça a des  
+[00:48:11] limitations en terme de performance notamment euh 
+parce que bah quand c'est fait en dans le métal,  
+[00:48:15] ça va beaucoup plus vite. Donc aujourd'hui le 
+modèle standard, c'est un modèle un peu hybride  
+[00:48:19] où tu as une machine assistée par le hardware mais 
+avec des drivers paravirtualisés à l'intérieur.  
+[00:48:24] Donc c'est un peu un mélange des deux où tu vas 
+laisser la gestion de la mémoire à au matériel  
+[00:48:29] mais par contre les entrées sorties, je veux 
+écrire sur un disque, je veux faire du réseau,  
+[00:48:33] et ben tu vas faire ce qu'on appelle des hyper 
+call. Donc le driver de ton ta carte réseau  
+[00:48:36] virtualisé par exemple va faire des appels à 
+l'hyperviseur Xen pour pouvoir ensuite faire  
+[00:48:40] passer la page mémoire pour accéder à la carte 
+réseau physique réelle. C'est comme ça que ça  
+[00:48:44] fonctionne aujourd'hui. Et la deuxième question 
+liée, c'est c'est quoi la différence entre un  
+[00:48:49] Xen et un KVM par exemple ? Ouais. Alors c'est 
+intéressant parce que là on part sur le modèle KVM  
+[00:48:55] ça a été euh on reste sur un Linux d'ailleurs KVM. 
+Ouais. KVM si tu peux expliquer. Euh bah rien,  
+[00:49:00] c'est c'est le nom c'est le nom du subsystème de 
+sous Linux et donc c'est Carnal Virtual Machine.  
+[00:49:06] C'est ça. Et et le l'histoire c'est qu'en gros 
+c'est Citrix donc comme on disait qui a racheté  
+[00:49:10] Hugzen en 2007 et on connaît la culture de Citrix 
+qui est pas une culture d'open source pas trop qui  
+[00:49:14] a fait flipper et Citrix incapable d'expliquer 
+à la communauté que ils ont pas vocation à le  
+[00:49:19] fermer Xen en lui-même et que c'est un projet 
+collaboratif. Mais ils savent pas gérer une  
+[00:49:23] communauté. Enfin, c'est c'est pas leur c'est pas 
+leur style et donc ça fait peur. Et donc réaction  
+[00:49:27] euh de du spécialiste de Linux à ce moment-là, 
+bah Redat, c'est dire OK, si je dépends de  
+[00:49:32] Xen qui est dont la plupart des dev viennent de 
+Citrix, c'est un danger pour mon business et donc  
+[00:49:37] je mets toute ma force pour faire une solution 
+que sur quelque chose qu'on connaît euh Redat,  
+[00:49:41] ils connaissent le loyau Linux et donc ils vont 
+faire une solution basée sur Linux. Et donc là,  
+[00:49:44] on est sur un modèle un peu différent puisque tu 
+booutes ton Linux tout à fait normalement, mais tu  
+[00:49:49] as un tu as un module noyau qui va te permettre en 
+fait d'utiliser Linux à des fin de virtualisation.  
+[00:49:53] Donc euh c'est un peu une approche différente et 
+beaucoup plus euh on va dire euh dans la suite  
+[00:49:58] de l'idée de Linux. Finalement, on reste sur ce 
+monolite qui que le noyau Linux alors que Xen  
+[00:50:03] c'est un presque un micro noyau. Mais l'avantage 
+que ça a c'est que c'est effectivement bah tu  
+[00:50:07] démarre sur un Linux classique, tu es pas perdu et 
+ensuite tu peux aussi adresser la mémoire, faire  
+[00:50:12] des opérations de manière beaucoup plus simple 
+parce que tu as accès à toute la mémoire donc  
+[00:50:15] c'est plus facile d'utilisation. Donc c'est deux 
+modèles un peu différents. Zen tu as une isolation  
+[00:50:19] un peu plus forte parce que tu passes par 
+l'autorisation à l'hyperviseur un système de grand  
+[00:50:24] pour accéder à la mémoire ou où tu es capable même 
+en cas de compromission de dire non ça je veux pas  
+[00:50:28] et cetera. un modèle un peu plus open bar. Alors 
+après, tu peux le le rendre moins open bar mais  
+[00:50:32] par défaut c'est un peu plus ouvert, un peu plus 
+euh accéder à la mémoire directement. Donc ils ont  
+[00:50:36] pas exactement la même forme mais KVM est arrivé 
+effectivement à la fin des années 2000 et euh  
+[00:50:41] finalement c'était les deux grands hyperviseurs 
+open source qui sont sortis à cette mais la  
+[00:50:45] gestion de la mémoire est à peu près pareil. C'est 
+un peu différent dans la façon dont le protocole  
+[00:50:49] va utiliser. C'est-à-dire que il y a vraiment une 
+notion de protection des pages mémoires dans Xen,  
+[00:50:53] d'isolation de demande alors qu'avec KVM, c'est 
+beaucoup plus direct parce que tu es sur un Linux  
+[00:50:57] qui a accès à la mémoire de toutes les VM d'un 
+coup. Euh c'est pas le cas forcément sur Xen.  
+[00:51:01] Et donc en fait c'est ce côté un peu plus open bar 
+mais on s'en fout c'est pas grave plus facile, ça  
+[00:51:07] va vite, c'est un Linux, on connaît. Et c'était la 
+logique de Redat hein, de dire pour évangéliser,  
+[00:51:11] il faut un truc où l'adoption elle soit 
+simple et que il y a pas là vraiment dans KVM,  
+[00:51:14] ton hyperviseur c'est un Linux. C'est un Linux. Et 
+d'ailleurs tes machines virtuelles sont schedulées  
+[00:51:18] avec le scheduleur de Linux comme un sade normal 
+sur ton PC portable. Donc en fait c'est vraiment  
+[00:51:23] Linux quoi. C'est Linux mais au lieu de schéduler 
+un programme et un autre bah ça va sculer des  
+[00:51:28] VM et des autres. Il y a peut-être aussi un truc 
+qu'on a pas parlé QMU. Ouais. Alors donc KVM c'est  
+[00:51:34] fait que pour faire du Linux et donc après tu es 
+obligé d'utiliser QMU quand tu veux faire ton qui  
+[00:51:37] un émulateur et d'ailleurs QMU est toujours plus 
+ou moins utilisé alors ça dépend des modèl. C'est  
+[00:51:41] 2003. Ouais c'est vieux. Et c'est français. C'est 
+j'allais dire parce que pour c'est pour ça je me  
+[00:51:45] permettais voilà une pépite ou c'est pas une p la 
+fan du pays euh Fabrice Bellard devant l'éternel.  
+[00:51:51] Ouais le génie génie encore lui c'est encore lui 
+bien sû incroyable. Ouais bah si tu veux c'est Q  
+[00:51:58] enfin Fabrice Bellar c'est WS et euh YouTube hein 
+de rien tu vois non ben ça ça met le niveau du  
+[00:52:03] gars mais alors QMU et c'est effectivement un 
+exemple concret quand tu démarres une machine  
+[00:52:07] virtuelle aujourd'hui dans un système émulateur 
+c'est un vrai émulateur et mais l'avantage c'est  
+[00:52:11] que par exemple tu vas démarrer un Linux quand 
+tu vas arriver à Grub donc le bootloader qui  
+[00:52:14] permet de démarrer Linux lui sa pas il a pas 
+de driver paravirtualisé il sait pas parler à  
+[00:52:19] un hyperviseur donc lui il a besoin d'utiliser 
+une couche d'émulation mais que ça aille vite  
+[00:52:23] ou pas vite tu t'en fous le bootloader c'est tout 
+petit il y a pas de problème. Donc tu commences à  
+[00:52:26] démarrer sur une couche, on va dire d'émulateur 
+classique et au moment où le noyau va démarrer  
+[00:52:30] par contre il va détecter qu'il est sur de la 
+virtualisation et là il va switcher, il va charger  
+[00:52:34] les drivers par virtualisés. Et donc on a encore 
+besoin de QMU dans certains cas en tout cas sur du  
+[00:52:39] Windows par exemple. Windows quand tu démarres la 
+première fois que tu crées ta machine virtuelle,  
+[00:52:43] il aucune idé il a aucune idée. Enfin, il connaît 
+pas, il c'est pas à l'intérieur comme dans Linux.  
+[00:52:47] Il faut installer des drivers par virtualisés. 
+Donc d'abord tu commences à le booter en mode  
+[00:52:50] émulé. Donc forcément tu as des performances qui 
+sont pas géniales. C'est pas grave. Tu installes  
+[00:52:53] les drivers par virtualisés, tu redémarres. C'est 
+Windows deux fois, je crois d'ailleurs euh voilà  
+[00:52:57] normal hein, pas de souci. Tu redémarres mais 
+au final après, ça y est, il s'est parlé en  
+[00:53:01] paravirtualisé et il a plus besoin d'utiliser la 
+couche d'émulation. Mais QMU a été fondamental  
+[00:53:06] dans l'utilisation de la couche de tu le vois 
+bien en fait pour les gens quient Virtual Box,  
+[00:53:11] tu viens bien quand tu démarres la première fois 
+Virtual Box euh c'est tout lent, c'est tout nul,  
+[00:53:16] il y a rien qui fonctionne et après tu mets 
+les Virtual Box gérer dans Windows. D'accord.  
+[00:53:21] Au début, tu as les extensions et tes extensions 
+quatre comptes, il t'installle effectivement des  
+[00:53:27] drivers et avec ces drivers tu as l'accélération 
+matérielle, le passou pour le la cardique,  
+[00:53:33] la souris qui change de coopération avec 
+le le système tu vois bien la différence,  
+[00:53:39] c'est que quand tu démarres la première fois ton 
+Virtual Box, si tu fais pas grand-chose et quand  
+[00:53:42] tu actives des extensions et ben c'est exactement 
+cette idée d'avoir ces drivers par virtualisés et  
+[00:53:48] tu peux pas le faire au début parce que ton 
+Windows de base, il les a pas Et donc 2006,  
+[00:53:52] Amazon sort EC2, enfin les premières instances 
+sur Xen, c'est du Xen et c'est la révolution. On  
+[00:53:58] peut acheter enfin déployer sur des ressources 
+sur un data center qui nous appartient pas,  
+[00:54:03] le cloud, un cloud public. C'est une révolution 
+quoi. C'est c'est ça a été un un bouleversement  
+[00:54:09] énorme mais qui a eu un impact pas aussi enfin 
+fort qu'on l'espérait. Certes, une révolution,  
+[00:54:15] mais ça a créé des nouveaux usages, ça a permis 
+la flexibilité, ça a permis plein de choses mais  
+[00:54:19] ça n'a pas remplacé. Et moi j'ai dans dans ma 
+carrière entre guillemets à mon échelle, on a  
+[00:54:23] souvent annoncé tel techno, ça va tout renverser. 
+Tu vois les containers, ça va tout changer,  
+[00:54:27] il y aura plus de virtualisation, le cloud ça 
+va tout remplacer, il y aura plus d'on prem,  
+[00:54:31] il y aura plus de data center en propre, ça sera 
+tout dans le cloud. Et en fait ce qu'on se rend  
+[00:54:34] compte, c'est que ça déclenche les nouveaux usages 
+mais que ça remplace pas forcément les anciens.  
+[00:54:37] Et donc ça a permis un niveau de flexibilité, 
+ça a permis voilà quand tu es une boutique en  
+[00:54:40] ligne et que tu es un jour de solde, c'est le 
+classique, tu spawnes plein de plein de nouvelles  
+[00:54:44] machine virtuel et tu es capable de répondre à 
+la demande avec un pic et c'est ce que tu payes,  
+[00:54:48] hein, c'est le premium que tu payes dans un 
+cloud, c'est cette flexibilité. ça passé le cloud  
+[00:54:52] élastique effectivement faire tourner ton serveur 
+mail ou ton serveur d'impression dans le cloud ça  
+[00:54:59] pas forcément un intérêt monumental quoi. Donc ça 
+aussi je pense que ça a été compris par les gens  
+[00:55:03] au fur et à mesure de se dire "OK c'est super, ça 
+me permet plein d'usage, ça permet d'aller vite,  
+[00:55:07] ça permet de lancer des trucs mais c'est pas 
+forcément vocation à faire tout non plus quoi." Ou  
+[00:55:12] mais quand tu es pas un 6 admin de culture, tu es 
+content d'avoir d'avoir tu payes et tu l'as ou tu  
+[00:55:16] cliques. Exactement. Ouais, ça c'est ça a été une 
+transformation qui a permis l'émergence de boîte  
+[00:55:20] gigantesque. Donc le cloud public arrive donc euh 
+en tout cas il évolue, il évolue. L'idée du cloud,  
+[00:55:24] c'est-à-dire l'idée de je déploie, je peux 
+déployer dans des machines virtuelles et  
+[00:55:28] rapidement des applications à l'élasticité, tu 
+vois, grandit. Et on arrive dans les années 2000  
+[00:55:33] 2012 2013 avec ben un fondateur qu'on connaît 
+qui se dit bon c'est lourd c'est un peu l parce  
+[00:55:40] que si on résume, moi c'est comme ça que j'aime 
+bien le résumé la virtualisation c'est quand même  
+[00:55:44] la simulation d'un ordinateur dans un ordinateur 
+quoi. Donc en terme de de ressources c'est assez  
+[00:55:49] intensif. Je sais même pas si à l'époque il y a 
+du memory ballooning si ça existe. Ça commence  
+[00:55:53] juste c'est la capacité à agrandir réduire la 
+mémoire à chaud ou les CPU à chaud. Ça commence  
+[00:55:57] à exister euh déjà à cette époque du lémoire, 
+il y a d'ailleurs sur euh quand tu virtualises  
+[00:56:02] aujourd'hui des macOS, je crois alors peut-être 
+aujourd'hui mais en tout cas il y a 1 an existe  
+[00:56:07] il y avait toujours pas de memory ballooning. En 
+gros, tu mets 2 Go de RAM, c'est 2 Go de RAM et  
+[00:56:11] c'est voilà. Merci de prouver une fois de plus 
+euh la supériorité de Linux. Je te remercie.  
+[00:56:16] Pour ceux qui ont fait de la C sur ma ils sont 
+d'accord avec toi. J'ai les cicatrices. Et cet  
+[00:56:20] entrepreneur c'est Salomon Salomon avec Docker où 
+il arrive avec un paradigme alors à l'époque avec  
+[00:56:25] d'autres cloud d'abord déploie voilà des trucs et 
+les containeurs c'est plus adapté en partie parce  
+[00:56:32] que justement tu n'as pas de memory ballooning 
+et donc tu peux schedule les les environnements.  
+[00:56:37] Il y a pas un sujet tant d'isolation que ça par 
+quoi ? Il y a pas non mais je sais mais tu as un  
+[00:56:43] micro parce que tu as quand même le CH root qui 
+est euh c'est manière de dire en fait j'isole  
+[00:56:48] les pas les programmes d'un point de vue sécurité 
+mais d'un point de vue juste compatibilité voilà  
+[00:56:53] euh mais comme il y a pas de memory balloading et 
+qu'on se dit qu'en plus rebouter X kernel ça fait  
+[00:56:59] un peu lourd en fait il y a donc les containurs 
+qui sont inventés par Google et je crois que  
+[00:57:04] c'est 2004 c'est les copies des BSD alors oui 
+mais je parle de ces groupes à l'époque qui  
+[00:57:09] sont commités par Google dans leur fork à eux euh 
+mais je crois que c'est 2004 he les c groupes si  
+[00:57:14] je dis pas de conneries. Alors évidemment oui 
+il y a les jail euh en sur BSD mais tu sais ce  
+[00:57:19] que c'est tu vois. Oui c'est la facilité d'usage 
+qui fait que ça se répend et d'ailleurs je crois  
+[00:57:23] que les non les jail c'est même pas free 
+BSD je crois que c'est open BSD à la base.
+[00:57:28] On se fera vil pend Voilà et et du coup bah 
+quand il déploi voilà des application bah  
+[00:57:37] malheureusement les les machines virtuelles c'est 
+un peu trop lourd. Et donc ils ont ça entre deux,  
+[00:57:41] ils font ça. Donc beaucoup de gens hein, Gandy 
+le fait à l'époque euh les les containers enfin  
+[00:57:46] onapp ça les containers d'ailleurs. Euh 
+les je sais enfin non mais LXC enfin si  
+[00:57:50] je dis ça ouais containers tu vois c'est 
+ils appelent ça containur c'est le début  
+[00:57:55] des containers. Donc pour pour expliquer 
+en fait vraiment c'est que c'est le tu as  
+[00:57:58] un seul kernel cette fois-ci Linux et tu as 
+des des une sorte de d'ACL de de d'accessir
+[00:58:10] un accès à des ressources et tuespères que le 
+kernel de de process en disant bah ce process  
+[00:58:16] il a accès à cette partie et puis son pas système 
+c'est ça. Alors le file système ça date d'avant  
+[00:58:20] c'est tout ce qui était shroot et notamment avec 
+énormément de fait par Ouais. Bah notamment I am  
+[00:58:25] shrot. I am Ouais. et surtout un un forque très 
+connu de de Linux he qui s'appelle GR Security  
+[00:58:33] euh qui est donc une un patch 7 absolument immonde 
+et monstrueux du Carnel Linux géré par des gens  
+[00:58:40] vraiment caractériels. pas plus caractérique 
+que Jean du Noyau Linux si vous donne l'idée  
+[00:58:46] mais qui avait vraiment cette idée de rajouter 
+de la sécurité parfois d'ailleurs de façon très  
+[00:58:52] agressive et qui amène justement des concepts 
+où quand tu consommais plus de RAM alors que  
+[00:58:58] les carnels Linux quand tu plus de RAM et qu'il 
+reste de RAM, il te fait ça. G sec commence en  
+[00:59:01] fait à te tuer ton process et à rajouter plein 
+de choses et avec du travail autour de ça avec  
+[00:59:07] des gens un peu moins caractériel arrive justement 
+ce concept voilà continuer les shrootes donc sur  
+[00:59:12] le file système et de l'autre côté vraiment 
+sur la partie applicative des ces groupes qui  
+[00:59:16] te disent bah en fait le kernel va limiter un 
+peu tes droits mais là on est attention c'est  
+[00:59:21] c'est faut faire très très attention c'est que 
+tu as pas d'hyperviseur donc si tu as jamais  
+[00:59:25] une appli dans un des conteneurs qui part en vrai 
+qui consomme tout le CPU qui fait n'importe quoi,  
+[00:59:30] tu n'as aucune sécurité, il va prendre tes autres 
+conteneurs vont être asphyés, ça peut arriver.  
+[00:59:35] Si jamais tu arrives en espace mémoire où tu sors 
+d'un coupe, tu as accès à l'intégralité des choses  
+[00:59:41] et cetera. Donc mais bon, l'aspect packaging du 
+containur était quand même hyper hyper pratique.  
+[00:59:46] C'est ça la vraie révolution. Alors c'est des 
+librairies partagées he pour donc c'est fait que  
+[00:59:49] c'est rapide enfin voilà consomme beaucoup moins 
+et ça s'adresse en fait à un public différent.  
+[00:59:54] Ça s'adresse pas au Sadmine, ça s'adresse aux 
+développeurs qui veulent reproduire ce qu'ils  
+[00:59:58] arrivent à faire. le fameux Ça marche sur mon 
+PC euh de pouvoir le chipper directement sans  
+[01:00:02] passer par une couche intermédiaire de gens 
+qui testeraient dans un environnement validé  
+[01:00:06] et cetera. Donc ça raccourcit le temps de 
+développement jusqu'à la prode et c'est ça  
+[01:00:10] qui fait l'attrait du truc et ce qui fait que ça 
+marche aussi c'est que ça a été bien expliqué,  
+[01:00:13] utilisable marketé aussi hein. Et donc c'est ça 
+qui fait le succès notamment de Docker. Et j'ai  
+[01:00:18] assisté à une démo. Donc j'étais avec Salomon avec 
+Tibor donc coucou Tibor. Coucou Tibor. Tibor qui  
+[01:00:24] travaille chez Stumble Open donc une une startup. 
+Voilà. C'est qui son corps ? Bah non, ça existe  
+[01:00:28] plus mais parce que c'est le fondateur de Stumble 
+Open, il a été faire humer après, tu vois. Donc ça  
+[01:00:32] va ça va. Ouais, ça va. OK, ça va. Mais mais donc 
+Stumble Open et on était en démo et donc Salomon,  
+[01:00:39] on fera un épisode avec Salomon en Californie, 
+je lui demanderai l'autorisation s'il m'autorise  
+[01:00:42] à dire ça, mais donc D cloud s'arrête. En gros, 
+ils ont ils ont levé 100 millions, ils ils ont  
+[01:00:47] consommé une grande partie de leur cash. Je veux 
+pas dire le combien, il reste en petite équipe,  
+[01:00:51] il reste avec un des stagiaires et il décide de 
+publier Docker Open Source. Tu vois, je révèle  
+[01:00:55] pas tout parce qu'on fera un épisode avec lui 
+et tout ça mais et donc Docker ça va et les gens  
+[01:00:59] comprennent pas trop les containers à l'époque en 
+tout cas les développeurs et tout et il fait une  
+[01:01:03] démo au CTO de Stumble Open avec 6 se personnes 
+dans la salle c'est les petites salles meeting  
+[01:01:07] room et tout donc il lance la démo, la fameuse 
+démo où donc il il ouvre il ouvre un un terminal,  
+[01:01:13] il lance plusieurs containeurs, il va dans un 
+container, il tape RM- RF/ash et les mecs font  
+[01:01:17] comme ça, tu vois genre tu vois mais vraiment 
+les mecs f'est-ce que tu fais tu vois tu fait  
+[01:01:20] non c'est containurisé justement regarde ça pas 
+contaminé l'autre et tout et là et j'ai vu dans  
+[01:01:24] dans les yeux les les gens qui avaient pas compris 
+le packaging euh que le packaging quece qu'il  
+[01:01:29] avait créé et et ça a été une révolution. Enfin, 
+rend pas compte hein. Moi moi il m'a montré euh à  
+[01:01:34] l'époque quand il ça enfin ça existait pas enfin 
+c'était même pas je suis m pas ça dour déjà mais  
+[01:01:40] on était dans la dans la cuisine et il me lance 
+le truc et il me dit regarde et moi je suis là
+[01:01:47] regarde j'ai bâche je m'en fous tu vois j'avais 
+pas évidemment après tu vois pas pas tilté mais  
+[01:01:55] mais c'est tu vois ce ce c'est encore un 
+niveau si tu veux de pas de virtualisation  
+[01:02:00] mais en tout cas d'abstraction d'abstraction. 
+Exactement. Mais donc toi tu l'as vécu comment  
+[01:02:04] cette période là ? Parce que toi si ça ça a été 
+le creux pour nous ça a été nous perdu ça a été  
+[01:02:08] le creux de la vir que la virtu allait s'arrêter 
+mais très clairement et puis c'est le discours  
+[01:02:11] qui avait aussi de cœur au tout début enfin je 
+veux dire ils étaient agressifs là-dessus et on  
+[01:02:14] leur reveut pas. C'est c'est OK. C'est aussi de 
+dire voilà on révolutionne et on va là-dedans à  
+[01:02:18] fond. Et à ce moment-là nous on est encore sur 
+Xen Orchestra qui est la couche d'orchestration  
+[01:02:23] au-dessus de Citrix. On l'a fait 2013, on la 
+commence, on voit les conttainers arrivés. On  
+[01:02:27] fait beaucoup de gonfles de LinuxC aux États-Unis 
+en Europe. On en parle à fond. Alors à l'époque  
+[01:02:33] la trend de juste avant c'était Open Stack, 
+c'était orchestrer les machines virtuelles  
+[01:02:37] à un nouveau niveau d'abstraction, un niveau 
+d'abstraction tel que c'était compliqué hein,  
+[01:02:41] le rampop voilà mais c'était tellement la 
+hype, tout le monde parlait d'op stack,  
+[01:02:44] c'était open stack, open stack, open stack. Donc 
+moi j'ai j'ai vécu déjà une première hype de  
+[01:02:49] l'intérieur de demain c'est Opena Stack partout. 
+Voilà et ensuite je vois les containers arriver,  
+[01:02:53] demain c'est les containers partout. Déjà, 
+je suis échaudé par ce que j'ai vu avant avec  
+[01:02:56] Opentack en disant "Bon, je prends un grain de 
+sel maintenant. De ce que j'entends en conférence,  
+[01:02:58] tu vois, c'est pas forcément la réalité du 
+terrain." Mais on voit les containurs arriver  
+[01:03:02] et effectivement moi je me dis là, tu fais déjà 
+à Vat à ce moment là. Là, on est déjà à Vates,  
+[01:03:06] on a déjà l'orchestrateur de machine virtuelle 
+et moi je regarde ça d'un œil mais je pense que  
+[01:03:11] je comprends assez rapidement que ça s'adresse pas 
+à notre public maintenant, ça s'adresse au public  
+[01:03:15] des développeurs. Et c'est pas une technologie 
+qui contredit ce qu'on fait. C'est une technologie  
+[01:03:19] en fait qui s'avère être complémentaire. Et 
+euh moi j'ai cette intuition-là à ce moment,  
+[01:03:24] mais à ce moment c'est une intuition hein. Je 
+veux dire peut-être que ça va tout rafler. On me  
+[01:03:28] fait la réflexion quelquefois vous faites quoi 
+à un orchestrateur de machine virtuelle ? Non  
+[01:03:31] mais c'est c'était passé euh faut faire un 
+orchestrateur de container et cetera et tout.  
+[01:03:35] Et moi je suis dit ouais mais enfin nous on bosse 
+avec des boîtes qui aujourd'hui ont des machines  
+[01:03:38] virtuelles qui ont des besoins maintenant. 
+Ça n'empêche pas. D'ailleurs petite ironie  
+[01:03:42] d'histoire aujourd'hui j'ai une équipe de devops 
+qui on est en train de faire un produit cubernetis  
+[01:03:47] native au-dessus de notre stack. Donc tu vois, 
+il y a on comprend l'intérêt, il est évident,  
+[01:03:51] il est là, mais c'est ça remplace pas en fait. 
+C'est comme le cloud, ça s'ajoute finalement,  
+[01:03:55] c'est une brique en plus pour des besoins 
+différents. C'est pas les mêmes personnes. Les  
+[01:03:58] 6 admin, ils sont pas forcément très intéressés 
+par les containers. Eux, ils veulent livrer une  
+[01:04:02] machine où dans dedans les gens font ce qu'ils 
+veulent et ils s'avèrent que bah les containers,  
+[01:04:05] c'est devenu le de facto standard pour déployer 
+des applis aujourd'hui. C'est composable avec  
+[01:04:08] le tout est composable avec tout. Alors c'est ça 
+qui est génial. C'est pas ça va pas à l'encontre.  
+[01:04:13] Et j'ai vu ce shift d'ailleurs chez Docker en 
+les voyant régulièrement dans des conférences  
+[01:04:17] du discours qui était en mode en fait c'est bien 
+de pas dire qu'on va non plus trop disrupter et  
+[01:04:22] que vous pouvez garder votre architecture sur 
+basée sur des machines virtuelles. Vous avez  
+[01:04:25] pas besoin de tout changer parce que sinon c'est 
+même flippant quoi. Et au final le discours était  
+[01:04:29] de plus en plus bah comment on intègre ça avec 
+des couches existantes et puis il y a eu des  
+[01:04:33] boîtes qui se sont montées. Je me rappelle avoir 
+rencontré le le créateur de Rancher à l'époque  
+[01:04:38] dans des salons où là on était effectivement 
+sur cette sur cette idée de d'orchestration  
+[01:04:42] de container et c'était rigolo parce que voilà, 
+ils avaient leur vision de des containers, on a  
+[01:04:47] notre vision des machines virtuelles et finalement 
+aujourd'hui ça ça s'est beaucoup mélangé euh ou  
+[01:04:52] même on fait de la micro VM, on fait des trucs qui 
+se rapprochent de l'idée du conteneur super léger  
+[01:04:57] mais quand même avec de l'isolation. Enfin voilà 
+le le il y a il y a un flou vraiment aujourd'hui  
+[01:05:01] où les technos se s'assemblent se composent comme 
+tu disais donc c'est vraiment pas du tout l'un  
+[01:05:05] contre l'autre quoi. Aujourd'hui surtout le cloud 
+la plupart des workload worker et workload cloud  
+[01:05:11] c'est souvent des conteneurs d'ailleurs souvent 
+pas du souvent du LXC hein parce que tu as tu  
+[01:05:17] tu as une compatibilité Docker file mais c'est 
+pas forcément le runtime Docker qui tourne dans  
+[01:05:22] des VM sur du be métal. C'est pas LXC groupe. 
+C'est LXC, c'est la CLI, tu sais. Alors machin,  
+[01:05:29] tu vois donc les C groupes et tous les tout tout 
+le et tout ce que tu as dans les conteneurs Linux  
+[01:05:33] euh qui tourne sur DVM. Mais quand je là, 
+moi j'ai quand même fait 3 ans chez Scalway,  
+[01:05:37] chez Escalway en fait il y a quasiment pas de be 
+métal. En fait, tout est virtualisé et au-dessus  
+[01:05:43] en fait la plupart du déploiement c'est du cube. 
+Mais en fait ton cube est dans des VM justement  
+[01:05:48] parce qu'après un an après la sortie de Docker 
+enfin un an 2 ans après ou un peu plus les tout  
+[01:05:53] début les tout début c'est Cubernetis c'est ça 
+enfin cubernets cubernetis ça dépend comment tu  
+[01:05:57] l'appelles ou pas moi je dis KS comme ça je me 
+cis cubernetis tu vois comment tu le diras en  
+[01:06:04] français bah il y en a qui disent cubernetes 
+ça me tu vois tu dis Vates alors cubernetes
+[01:06:14] et on l'attend tu le dis comment hein toi Toi, 
+tu le dis comment d'ailleurs Vates ? Alors, moi  
+[01:06:17] je suis un semi-latiniste. D'accord. Donc, je dis 
+Vates parce que c'est ça veut dire devin ou oracle  
+[01:06:22] en latin. Donc, petite vanne vis-à-vis d'Oracle. 
+Euh voilà. Mais si tu es un vrai latiniste qui  
+[01:06:27] fait la messe en latin, ça devrait être Wes. Mais 
+moi je suis pas extrême donc Vates c'est bien. et  
+[01:06:32] aussi ça à discuter he parce que on n toujours 
+pas sûr de savoir en fonction de à quel moment  
+[01:06:38] de de la romantique si tu disais où le devait 
+en va et que normalement entre le latin utilisé  
+[01:06:45] dans l'Europe du nord à la fin on va se faire on 
+va se faire pas toujours les mec vont débarquer  
+[01:06:51] dans les commentaires un moment un moment il 
+y a les latinistes français qui t'ont dit le  
+[01:06:55] de lever ça se dit en fait c'est pas du tout 
+du tout évident tu vas avoir un mec au collège  
+[01:06:59] de France qui dit je Attends de France, c'est 
+l'école des chartes qui va venir me casser les
+[01:07:07] Dorléan usurpateur machin les bourbons. J'ai déjà 
+vu ça et alors c'est qui le vrai ? C'est d'Orléan  
+[01:07:13] ou c'est pour la petite histoire ? Je suis tombé 
+sur un il y a je sais pas des années sur un truc  
+[01:07:18] de royaliste mais généraliste si tu veux et il 
+se mettait sur il y avait une photo, je sais plus  
+[01:07:22] d'un héritier et il se mettait sur la gueule mais 
+mais genre enfin genre faut les faut leur trancher  
+[01:07:28] la tête en tu vois. etanais et les bourbons gé 
+donc on est sur cubernetis ici donc sur ce soir  
+[01:07:39] je rappelle que les gens référence litt d'accord 
+mais euh faut qu'on a faut faut qu'on parle mais  
+[01:07:45] cela dit enfin une machine virtuelle qui lance un 
+un cublette enfin qui fait qui opère un cublette  
+[01:07:53] enfin c'est un peu la recette de la gloire parce 
+que tu as tous les niveaux d'abstraction que tu  
+[01:07:57] veux avoir. ta machine comme tu dis si elle crame 
+bah tu la tu la déplaces elle est abstraite mais  
+[01:08:01] même juste comment tu mets à jour ton contrôle 
+plein cube en fait tu vois c'est tout bête mais  
+[01:08:07] à un moment tu vois dans un container Ouais et 
+donc en fait tu fais du cube on cube enfin tu  
+[01:08:10] vois et donc ouais mais tu vois en fait il y a 
+v vrai sujet c'est qu' il y a quand même en fait  
+[01:08:14] juste des cycles de vie comment tu fais comment tu 
+tu as un ordinateur qui crame qui faut faire enfin  
+[01:08:19] tu vois il faut faire des changements donc en 
+fait très souvent ben tu fais des conteneurs avec  
+[01:08:23] un cube qui tourne sur une machine virtuelle qui 
+est sur un hyperviseur C'est ça qui est génial,  
+[01:08:28] c'est que tout ça ça se compose. Ouais. 
+Et il peut parler à la pay directement,  
+[01:08:31] euh créer des machines virtuelles pour ses pods, 
+euh créer des ressources dedans. Euh donc c'est  
+[01:08:36] c'est clairement des technologies qui composent. 
+Vous l'avez apprécié dans un précédent épisode,  
+[01:08:39] c'est le moment de la chronique du Kempf contre 
+Kempf. Mais c'est génial. Bah c'est de la merde.
+[01:08:54] Non mais franchement les conteneurs, il y a que 
+ça, c'est l'avenir. Moi j'arrive, je peux coder,  
+[01:08:58] je fais un docker file. En 2 minutes, c'est 
+déployé. L'histoire avec ces VM là impossible  
+[01:09:02] avec 28 formats à gérer, franchement c'est 
+ingérable. Et en plus, il y a même pas un  
+[01:09:06] docker file pour les VM. Comment je fais moi 
+? Mais la virtualisation évidemment que c'est  
+[01:09:11] l'avenir avec tous les problèmes de sécurité qu'on 
+a en IA, c'est ingérable avec ces compteurs. Et  
+[01:09:15] puis en plus, tuas un conteneur mal codé avec une, 
+il consomme tout ton CPU, toute ta bande passante,  
+[01:09:19] tu es tu as aucune isolation. Le futur évidemment, 
+c'est de retourner au VM parce que aujourd'hui les  
+[01:09:25] VM, elles sont efficaces que les les conteneurs et 
+en vrai, c'est hyper facile à utiliser. Le futur,  
+[01:09:29] c'est le virtualisation. Et pour la petite 
+histoire dans Cubernetis, donc à l'époque,  
+[01:09:32] il y avait une discussion entre Docker et Google 
+sur qui va faire l'orchestration des containers.  
+[01:09:35] Docker avait sorti Swarm. Google apparemment 
+on dit c'était pas assez rapide et puis ils  
+[01:09:40] avaient des demandes donc ça vient d'un projet 
+ouais il y a mes faè et tout mais ça vient d'un  
+[01:09:45] projet interne de Google qui s'appelait Borg 
+est-ce que vous voyez la ref dans Borg c'est  
+[01:09:52] toujours utilisé c'est toujours la partie interne 
+chez Google mais l'idée c'est cette communauté le  
+[01:09:55] collective borg de tous les gens qui sous alien 
+qui pensent comme un tu vois qui sont capables  
+[01:10:00] c'est la c'est c'est ils ont ils ont c'est pas 
+enfin ouais c'est ils ont une ive mind quoi une  
+[01:10:04] ça été absorbé et tu deviens membre de la Russie 
+memb de la et le projet interne Jeanl Picard, il  
+[01:10:10] a été absorbé d'ailleurs, il en est revenu, c'est 
+le seul. Et justement et à la base, j'ai appris un  
+[01:10:14] googler m'a dit que le le nom officiel du projet 
+Cubernetis c'était Seven Seven of N, je crois que  
+[01:10:20] c'est ça. Oui. Non, Seven of Attends, je vais te 
+le retrouver. Non, si se of N si c'est ça. Oui,  
+[01:10:25] pardon. La la mère qui qui est revenue expliqué 
+aux humains qui est repris le côté humain. Non,  
+[01:10:33] elle elle elle pas aux humains, elle parle 
+à Jean-Luc Picard. Excuse-moi, je me permets  
+[01:10:37] dein ultime justement, il a une relation avec 
+The Seven of N qui est un peu voilà et donc et  
+[01:10:42] donc Cubernetis c'était ce projet de celui qui 
+allait rendre Borg accessible au développeur tu  
+[01:10:48] vois donc c'est un gent pas mais comme il dit JB 
+Google ça ne tourne pas sur Cubernetis ça sur Borg  
+[01:10:53] et ça c'est un vrai problème et c'est pour ça que 
+je désolé GCP c'est quand même moins bon qu'à WS  
+[01:10:58] ils sont toujours en retard c'est que grosso modo 
+AWS ça fait tourner Amazon GCP ça fait pas tourner  
+[01:11:03] Google et il y a une il y a une tension très très 
+fort dans cette dans cette boîte chez Google où en  
+[01:11:08] fait GCP maintenant c'est un truc très sérieux 
+mais ça a très longtemps été pas utilisé et  
+[01:11:15] même en interne quand on forçait les nouveaux 
+projets chez Google à utiliser JCP il y avait  
+[01:11:19] une résistance de malad fooding ouais et et donc 
+on avance un petit peu toi XCPNG pour XCP nouvelle  
+[01:11:25] génération new generation vous vous le faites le 
+Kickstarter en quelle année euh début 2018 donc en  
+[01:11:31] gros la vague containre un peu la virtualisation 
+qui va être mise à mal finalement ça tient,  
+[01:11:35] on met des containers dans DVM. Voilà. Et donc 
+là, tu sors ça et c'est l'adoption. Et en fait,  
+[01:11:41] c'est c'est là où nous-même on n'y croyait pas 
+et c'est pour ça qu'on a fait le Kickstarter,  
+[01:11:44] c'est qu'on se disait mais effectivement par 
+cette hype là du container, est-ce que ça a  
+[01:11:48] du sens de faire ça aujourd'hui ? Et j'en suis 
+pas convaincu moi-même. Et c'est pour ça que le  
+[01:11:51] Kickstarter nous a permis de de tâter le terrain 
+et de voir qu'il y avait une vraie demande,  
+[01:11:54] qu'il y avait la réalité des choses et les 
+conférences, tu vois, c'est vraiment deux  
+[01:11:57] mondes différents payé par des t-shirts et des mur 
+news computing. Ouais, mais c'est vrai je pense  
+[01:12:02] qu'il y a il y a vraiment cet écart gigantesque 
+en prod. Il y a des trucs qui tournent qui sont  
+[01:12:05] pas encore virtualisés. Alors c'est minime mais 
+ça existe encore quoi. Il y a encore des boîtes  
+[01:12:09] qui qui ont pas fait le le saut quoi. Non mais 
+il y a encore des boîtes qui font tourner des  
+[01:12:11] VM de Windows 2000 hein pour faire workload he enf 
+les gens ils se souviennent pas mais euh moi j'ai  
+[01:12:17] bossé pour des boîtes. Ils étaient bloqués sur 
+du Windows 2007 avec un MS SQL Serveur 2008 parce  
+[01:12:23] qu'ils avaient pas le choix parce que en fait ils 
+avaient fait des customisations. Personne savait  
+[01:12:27] comment finir le truc. Un produit de Microsoft 
+ne tournait plus. Bah en fait, ta seule façon,  
+[01:12:31] c'est d'avoir une VM euh que tu snapshots parce 
+qu'en fait il y a rien d'autre. Donc en fait c'est  
+[01:12:37] les gens se rendent pas compte ce que c'est le 
+terrain des des grosses boîtes euh ou des boîtes  
+[01:12:43] pas des grosses boîtes des boîtes c'est c'est ce 
+terrain qu'on a vu, on a découvert et on s'est  
+[01:12:48] rendu compte qu'effectivement dans notre niche 
+où on a décidé donc de remplacer Xen server de  
+[01:12:52] le forquer notre première C'était les gens qui 
+étaient sur Xen server leur dire bah maintenant  
+[01:12:55] vous passez chez nous parce que forcément vous 
+az for Xen server on a forkend server donc fork  
+[01:12:59] c'est on reprend le code open source qui était en 
+partie open source on le reprend chez nous donc  
+[01:13:03] on hérite de millions de lignes de code, c'est 
+pas trivial. Après, il faut trouver les experts,  
+[01:13:06] il faut packager. Enfin, c'est une distribution 
+hein, c'est courageux incroyable. Oui, il faut pas  
+[01:13:10] se poser de questions. C'est encore une fois que 
+ce sera facile. Voilà, c'est tu te poses à vrai  
+[01:13:16] dire, je j'ai je pense à ce moment-là, je je me 
+suis dit te pose pas de question, fais-le. Euh,  
+[01:13:20] fais-le, trouve les personnes et il y a un mix 
+de chance, de timing et cetera de trouver. On  
+[01:13:24] a trouvé un packager qui était chez Mageya, donc 
+il connaissait le le système des RPM et cetera.  
+[01:13:29] Donc on a réussi à assembler une petite équipe, à 
+faire notre première release et de voir qu'en fait  
+[01:13:35] en seulement 2 ans euh 95 % de nos utilisateurs 
+qui étaient sur Xen Server ont migrait sur  
+[01:13:39] XCPNG. Ah ouais quand même. Donc bah forcément Xen 
+Server les nouvelles versions devenaient payantes,  
+[01:13:44] bloquée, tu avais pas toutes les fatures. Donc 
+bah le c'est c'est simple. Par contre là où ça a  
+[01:13:49] été compliqué, c'était trouver un business model 
+pour cette plateforme. Autant que Zen Orchestra,  
+[01:13:52] on avait le modèle, tu vois packager, tu as une 
+machine virtuelle, tu la déploies. C PNG euh  
+[01:13:57] c'est beaucoup plus difficile parce que faire un 
+orchestrateur honnêtement ça demande du temps, de  
+[01:14:02] l'expérience mais c'est OK. Faire une plateforme 
+de virtu, c'est un OS complet. C'est un OS, c'est  
+[01:14:08] ça se compare. C'est une distribution he prête 
+pour la virtu quoi. Donc faut avoir un release  
+[01:14:12] manager, faut avoir des gens qui comprennent la 
+virtua enfin le code qu'on a forqué, il faut le  
+[01:14:16] comprendre, faut le digérer. Ça nous a pris quand 
+même 3 4 ans parce qu'on parle de de millions de  
+[01:14:20] lignes de code. Donc tout ça, ça prend du temps et 
+on se rend compte que on peut pas vraiment vendre  
+[01:14:25] que XCPNG tout seul. On se rend compte que les 
+gens prennent Xen Orchestra pour le côté que leur  
+[01:14:29] main mais XPNG ils téléchargent, ça marche. Puis 
+évidemment, tu as le problème de bah ça marche,  
+[01:14:32] j'ai pas de problème. Pourquoi je payerai pour du 
+support ? C'est fascinant parce que ça veut dire  
+[01:14:34] que la valeur à la base d'origine c'était la virtu 
+mais en fait dans ce que je comprends en fait elle  
+[01:14:40] pour eux elle s'est transférée dans le frontend. 
+Ce qui voyait en fait au quotidien dernière était  
+[01:14:45] un peu enfin gratuit. Oui, c'est une commodité. 
+Voilà, c'est une commodité et donc ça n'a pas de  
+[01:14:50] valeur alors que derrière pour que ça juste 
+marche, tu as des efforts immenses à faire  
+[01:14:54] qui sont bien plus élevés que l'orchestrateur. 
+Mais la valeur en fait, elle est dans la stack  
+[01:14:57] complète et c'est là qu'on a compris ce trucl et 
+qu'on a décidé de fusionner finalement notre offre  
+[01:15:01] pour avoir un package complet VATES et dedans tu 
+te poses pas la question l'orchestrateur machin  
+[01:15:05] un peu à la VMware quoi. Tu achètes pas V center 
+d'un côté, de l'autre quoi. Tu tu as un package.  
+[01:15:09] Donc on a décidé de faire ce virage et c'est 
+le moment où Broadcom a annoncé le rachat de VM  
+[01:15:14] parce qu'il y a un dernier moment dans le scénario 
+du fameux destin que qu'on essaie d'éviter puis  
+[01:15:18] finalement qui nous rattrape, c'est Broadcom qui 
+rachète VMware 60 milliards de dollars comme ça,  
+[01:15:26] à peu près 60 milliards de dollars et qui va avoir 
+comme ce qu'elle avait fait avec CA technologie à  
+[01:15:31] l'époque, c'est-à-dire qu'elle prend la base de 
+clients qui peuvent pas sortir et ils vont faire  
+[01:15:35] augmenter les licences pour rentabiliser le le 
+truc, ça va être euh ça va être saignant, nons ça  
+[01:15:41] comme ça. Il y a des ça peut faire jusqu'à x 8 x 
+15 pour certains clients. 25 x 25 sur certains des  
+[01:15:47] sous-produits de VM. Moi dans une de mes confes, 
+il y a un DSI d'un grand groupe français donc CAC  
+[01:15:52] 40 qui m'a dit que son son budget de l'année Haïti 
+était à risque dans l'augmentation de VMware,  
+[01:15:59] c'est-à-dire qu'ils ont négocié ces parties au 
+tribunal. Le budget de l'année part que dans  
+[01:16:02] l'augmentation VMware, tu imagines, tu dis ça à 
+ton déci. Donc c'est un peu le le la folie. Il y  
+[01:16:06] a eu des procès, enfin ça a été très compliqué. 
+Les gens sont pas tant sortis que ça encore.  
+[01:16:11] Alors non et moi moi c'est une petite aneocte, 
+c'est que donc moi je je vois bien parce que  
+[01:16:15] quand on était chez Scal, le la question numéro 1 
+c'est "Bonjour, on est sur VMware, vous avez des  
+[01:16:20] outils de migration à peu près hein pour tous les 
+grands groupes." On a eu notamment des gens genre  
+[01:16:24] la métropole de Toulouse, enfin tu vois des des 
+gens qui qui ont des vrais problèmes là-dessus,  
+[01:16:28] qui ont été habitués et cetera. Et euh et euh je 
+me retrouve à une conf aux États-Unis il y a à peu  
+[01:16:33] près un an et j'ai dit euh bah alors euh tu vous 
+êtes un peu des voleurs JB un peu cache quoi. Et  
+[01:16:40] il me dit tu sais quoi dit un peu c'est déjà bien 
+hein. Ouais, tu vois, il me dit "Tu sais quoi euh  
+[01:16:44] en interne, alors peut-être qu'on était au bar, 
+donc il commencé à le faire parler et il me dit  
+[01:16:49] "Mais tu sais, nous dans nos modèle en fait, 
+on allait augmenter nos prix x 8 quoi truc x  
+[01:16:53] 4 x 5 et cetera. On négociait donc en on fait 
+fait x 3 en soft et on on pensait perdre entre  
+[01:17:00] 35 % de clients sous 4 ans." Et en fait là, les 
+modèles disent qu'on est à en perte à 4 ou 5 %.  
+[01:17:07] Donc en fait les gens sont encore plus sticky 
+à VMware que nous-mêmes on pensait et donc ils  
+[01:17:11] vont réaugmenter les prix. Donc il y a bientôt 
+une nouvelle augmentation VMware qui va faire  
+[01:17:14] encore plus mal. Et justement Ves vient de lever 
+30 millions pour euh Mais pourquoi c'est dur de  
+[01:17:19] sortir euh d'un VMO ? Alors euh déjà ça dépend ce 
+qu'on utilise mais si on utilise la version euh on  
+[01:17:24] va dire complète jambon fromage œuf et cetera avec 
+100 % des fonctionnalités bah c'est un package qui  
+[01:17:29] est bien fait. La techno, elle marche bien. Ça 
+fait 20 ans que les gens l'utilisent. Donc les  
+[01:17:33] gens sont devenus des experts VMware, ils sont 
+pas des experts Linux, Windows ou quoi, ils sont  
+[01:17:37] experts VMW. Donc quand du jour au lendemain, on 
+me dit euh en fait ton savoir-faire de pendant 20  
+[01:17:41] ans, bah c'est terminé, il faut faire autre chose, 
+c'est compliqué quoi. Et c'est pour ça qu'ils ont  
+[01:17:45] fait ce choix-là de d'être agressif. C'est pour 
+ça que Broadcom a racheté, il savait que ça allait  
+[01:17:47] être dur de de d'en sortir quoi. Et surtout, il 
+y a un truc très très vicieux, c'est queen fait  
+[01:17:52] finalement le format de machine virtuelle, c'est 
+assez connu. Tu transfèmes n'importe quel type  
+[01:17:55] de format de machine virtuelle d'un à l'autre et 
+en fait tu peux automatiser beaucoup de choses,  
+[01:18:00] sauf la configuration réseau. Et d'ailleurs même 
+d'ailleurs c'est toujours le problème dans Cube,  
+[01:18:04] c'est un enfer réseau et en fait bah tu prends 
+une machine virtuelle en fait tu as tellement  
+[01:18:08] de trucs ESXI spécifiques de gestion de réseau 
+en fait que tu es obligé quasiment de refaire  
+[01:18:12] ton architecture à la main et tu as eu des 
+milliards de règles de de firewall et cetera et  
+[01:18:18] donc finalement la le quitter VMware la difficulté 
+principale c'est la configuration. Ouais, je pense  
+[01:18:25] que ça fait partie effectivement des difficultés 
+principales, mais ce qu'on a pu remarquer aussi,  
+[01:18:28] c'est le c'est pas euh le l'exode, on va dire, 
+il se fait pas au même rythme partout. Euh ce  
+[01:18:33] qui est intéressant à constater, c'est que les 
+Américains ont été les premiers à à se mettre  
+[01:18:37] en place. Alors, ça veut pas dire, ils ont pas 
+tout migré, personne migre tout d'un coup, mais  
+[01:18:40] on a eu les premiers grands comptes américains 
+qui sont venus nous voir dès 2023. En fait,  
+[01:18:44] c'est c'est ça qui a vraiment nous permis d'avoir 
+une croissance très forte, c'est que et puis eux,  
+[01:18:48] c'est direct he, ils viennent voir l'éditeur, 
+ils posent les questions en 3 mois c'est signé  
+[01:18:51] et on fait un plan de migration et cetera. pas 
+comme le C 40, ça met 18 mois, c'est plus long,  
+[01:18:56] c'est plus compliqué. Il y a aussi peut-être plus 
+de règlementaires. Après, je voilà, je jette pas  
+[01:19:00] la pierre non plus, mais effectivement la 
+prise de conscience, je pense en Europe,  
+[01:19:03] elle a été un peu plus tardive et elle, je dirais 
+qu'il y a un deuxième effet qui se coule qui est  
+[01:19:07] arrivé derrière, il y a aussi la conscience 
+que de dépendre des acteurs extraeuropéens,  
+[01:19:11] c'est aussi dangereux en fait dans un sens. Et 
+donc, j'allais dire que c'est ce qui nous permet  
+[01:19:15] d'accélérer encore plus sur le marché européen, 
+c'est ce double effet entre administration Trump  
+[01:19:19] et euh et Brcom. Dans dans le got to market de la 
+slide du deck de levée de fond, c'est en mode bah  
+[01:19:23] regardez, tout le monde veut se casser de VMware, 
+voici le marché, on va nous on a une techno open  
+[01:19:27] source cool avec une communauté, on va en prendre 
+x % au début jusqu'à 100 % dans 10 ans. Et voilà,  
+[01:19:33] shut up and shut up and give me money, tu vois. 
+Bah c'est surtout que comme tu as pu voir dans  
+[01:19:37] notre histoire, en fait, on a construit tout 
+ça pour en arriver là au bon moment finalement  
+[01:19:41] c'est le timing, hein. Voilà. Il y a il y a 
+une part de hasard, il y a une part de tout  
+[01:19:44] ça quand on était dans le creux de la vague des 
+des machines virtuelles de faire notre plateforme,  
+[01:19:47] de verticaliser, d'avoir l'expertise jusque dans 
+l'hyperviseur, ce qui est quand même pas très  
+[01:19:51] commun. Finalement, il y a assez peu d'acteurs he 
+qui ont des développeurs dans l'hyperviseur. Nous,  
+[01:19:54] on n'est pas juste utilisateur de la technoxen, 
+hein, on est le 4e contributeur upstream. Donc  
+[01:19:59] sur le projet global, on est par rapport à la 
+taille de la boîte, je pense numéro 1 en ratio  
+[01:20:04] quoi. C'est toujours un Xen, c'est toujours entre 
+guillemets une base si je puis dire. Oui. Oui.  
+[01:20:08] Alors, en fait, il y a une petite subtilité, c'est 
+que Xen Server, c'est la plateforme complète.  
+[01:20:12] C'est la distribution qui à l'intérieur utilise 
+Xen. Donc nous on a forqué la plateforme mais  
+[01:20:16] l'hyperviseur on utilise l'hyperviseur Xen du 
+projet Xen dans la fondation Linux d'ailleurs  
+[01:20:20] XCPNG dans la fondation Linux donc on est quand 
+même unour dans ouais c'est ça on alors on on  
+[01:20:26] on est on le sur certains thèmes sur lesquels on 
+veut aller plus vite que l'upstream parce que bah  
+[01:20:30] aujourd'hui par exemple on a plus de développeurs 
+chez Vates que chez Citrix donc aujourd'hui  
+[01:20:35] finalement c'est nous qui avons repris lead on 
+va dire sur il y a plus d'avocats chez VMware  
+[01:20:39] que chez Vou forcément donc la virtualisation 
+c'est vous quoi en fait sur la partie data  
+[01:20:44] center Aujourd'hui, c'est nous le lead sur Xen. 
+Ouais. Et et cette expertise qu'on a, elle est un  
+[01:20:48] peu unique parce qu'il y a beaucoup de sociétés ou 
+de produits de virtualisation qui se basent juste  
+[01:20:54] sur de l'open source mais qui vont peut-être 
+juste faire l'orchestrateur. Et c'est OK hein,  
+[01:20:58] mais nous on l'a vu la difficulté, la différence 
+entre juste faire la la couche de d'orchestration  
+[01:21:01] et vraiment aller dans l'hyperviseur. Et ce qui 
+est cool c'est quand tu maîtrises toute la stack  
+[01:21:05] de A à Z, quand tu veux ajouter quelque chose, 
+ben tu peux partir voilà d'en bas jusqu'en haut.  
+[01:21:08] Chez Vates, tu as des développeurs finalement 
+de virtualisation, tu as des développeurs kernel  
+[01:21:14] aussi Linux des gens qui ont bien sûr pour les 
+driver, pour l'hyperviseur. Tu as des gens qui  
+[01:21:19] font du frontend, tu as des gens qui font de 
+l'orchestration avec des bases données. Il y  
+[01:21:23] a de tout en fait et ça passe par le middle, la 
+couche de tout le stack qui est en haut camel.  
+[01:21:28] C'est voilà. Oui, et ils ont ils ont fait un nid à 
+Cambridge et donc oui, c'est les gens du Nicarnel.  
+[01:21:35] Ouais, ouais, ouais. C'est ça. Et donc eux ils ont 
+créé la stack la to stack qui permet de tout gérer  
+[01:21:39] la pay permet de tout gérer qui est en camel. Donc 
+aussi bah on a dû savoir faire en camel en pyon en  
+[01:21:43] c en voilà donc c'est c'est les gens juste qu'on 
+fait si pour pour les petites histoires c'est les  
+[01:21:47] gens qu'on fait aussi il sont très proches c'est 
+gens de Xen fait un truc s'appelle Mirage OS qui  
+[01:21:52] était en haut camel qui est pareil aussi et qui 
+après uni a été racheté par je vous le donne en  
+[01:21:58] 1000 docker c'est ça bah c'était pas c'était pas 
+con hein cant parce que j'étais dans une retrite  
+[01:22:03] avec eux et il y a un gars qui s'appelle Anil 
+je me souviens plus de son nom ah oui oui oui  
+[01:22:07] je vois qui c'est qui ouvre on essaie de démarrer 
+l'époque parce que j'avais fait boot to doer donc  
+[01:22:12] ce qui après est devenu coros hein. Donc Rancher 
+je l'ai toujours voilà parce qu'ils m'ont bref on  
+[01:22:18] a un bif mais c'est de leur faute euh ils ont été 
+pas très brefs et euh on avait fait démarrer Bou  
+[01:22:24] decker sur sur sous forme d'un carnel ça crachait 
+et donc je dis bon bah c'est mort et le mec il  
+[01:22:31] dit non attends on va regarder. Je sais pas qui 
+c'était hein. Moi c'était un grand gars, tu vois,  
+[01:22:35] on était en France et tout, il ouvre le si tu 
+veux, il ouvre ça crache dans un driver réseau,  
+[01:22:40] je sais pas quoi, il ouvre, il dit "Attends, on va 
+regarder." Et il ouvre le point C. Et je dis "Mais  
+[01:22:45] qu'est-ce que tu fais ?" Tu vois ? Et et en fait 
+dans le weer c'est son c'est son nom, tu vois. Je  
+[01:22:51] connais, j'étais dans la merde. D'accord. 
+L'autre chronique que vous avez apprécié,  
+[01:22:54] c'est le ripo du guerrier de Steve Morin. 
+Alors, c'est parti pour le ripo du guerrier.
+[01:23:03] Waouh ! H yeah ! Le ripon du guerrier. Donc 
+aujourd'hui, je vais vous parler d'un projet  
+[01:23:15] qui s'appelle Rea euh Reverse Anything. Et donc 
+qu'est-ce que c'est Reverse Anything ? Revering,  
+[01:23:20] c'est un ensemble de skills euh qui se qui 
+viennent en fait utiliser les serveurs MCP de  
+[01:23:26] descompilers, donc entre autres Guidra euh ou IDA 
+par exemple. Euh et l'idée c'est que vous allez  
+[01:23:31] pouvoir euh bah en fait creuser grâce euh à vos 
+agents euh très très très bas dans les couches de  
+[01:23:38] logiciel existant donc binaire quoi, clource bah 
+pour en fait bah les reverse engineer euh voir  
+[01:23:43] les recoder. Donc si vous avez vu par exemple les 
+réimplémentations de Photoshop ou de projets comme  
+[01:23:49] ça, bah l'idée c'est qu'avec ce genre d'outil, 
+on peut le faire de manière automatique et puis  
+[01:23:54] aller se coucher et puis bah le lendemain matin, 
+on a une réimplémentation entière grâce en fait à  
+[01:23:59] l'agent qui va aller utiliser le serveur MCP du 
+décompiler. Donc ça s'appelle REA. Euh on vous  
+[01:24:05] met le lien en description euh et euh on vous 
+souhaite de bien profiter et puis puis surtout  
+[01:24:10] probablement de vous faire un peu le palais sur 
+le Reverse Engineer parce que rappelez-vous qu'à  
+[01:24:13] on faisait ça à la main. Aujourd'hui dans 
+la communauté, aujourd'hui il y a trois gros  
+[01:24:17] acteurs. C'est vraiment c'est bon, il y a il y a 
+Vemware Sexy là et et tout ça. Il y a euh KVM donc  
+[01:24:26] principalement Proxmox, tu vois les communautés 
+Proxmox un peu au-dessus des produits et Vates,  
+[01:24:30] vous vous êtes un peu celui qui est un peu capable 
+de répondre à l'offre un peu plus grand groupe  
+[01:24:34] quoi. Proxem Oui. C'està-dire que en fait nous 
+on se positionne, on est open source mais on  
+[01:24:38] est de l'open source on va dire un peu moderne. 
+enterprise et c'est ce qu'on a vécu dans notre ce  
+[01:24:43] qui a fait notre succès, c'est d'être capable de 
+s'adresser aux entreprises. Donc certes, on a une  
+[01:24:46] communauté open source mais les gens qui viennent 
+vers nous, c'est des gens qui sont sur VMware et  
+[01:24:50] en fait pour qui l'open source, c'est à la rigueur 
+une garantie en plus, c'est cool mais c'est pas la  
+[01:24:53] raison numéro 1. Et donc nous, c'était d'être des 
+réalistes et d'être à la fois proche de l'utilisé  
+[01:24:59] l'utilisabilité de produits commerciaux mais en 
+ayant quand même toujours notre ADN open source.  
+[01:25:03] Donc on se place un petit peu là dans ce côté 
+un peu tout seul entre guillemets où on a la  
+[01:25:07] maîtrise, c'est de l'open source mais c'est 
+un produit commercial déployable. vous avez  
+[01:25:11] une stratégie un peu je sais pas si c'est enfin de 
+parce que tu vois il y a un petit un double emploi  
+[01:25:16] un double emploi tu vois beaucoup de gens que je 
+connais qui font de la virtu un peu pas forcément  
+[01:25:20] full patate mais tu vois il arrive par proxmox euh 
+est-ce que vous avez une réponse à un moment donné  
+[01:25:27] où vous allez dire bah en fait plutôt que de faire 
+est-ce que on peut encourager nos utilisateurs  
+[01:25:30] aujourd'hui qui ont déjà des prox parce que j'ai 
+mon as tu comprends j'ai machin et tout de dire  
+[01:25:34] bah alors essayez Vates euh parce que c'est aussi 
+c'est pas que pour le grand compte Giga truc Giga  
+[01:25:40] VM Ouais, mais aussi euh tu vois si tu veux voilà 
+lui faire faire un tour de circuit euh c'est aussi  
+[01:25:45] accessible comme ça ou est-ce que il faut déjà 
+avoir un peu de c'est très accessible. C'est juste  
+[01:25:50] une façon différente de faire et effectivement 
+c'est plus clé en main et moins bidouille dans  
+[01:25:54] le sens où tu déploies sa marche et donc c'est 
+moins une exploration on va dire pas à pas tu  
+[01:25:58] peux le faire mais c'est vrai quand tu vas partir 
+à Linux tu vas le transformer en un KVM avec une  
+[01:26:02] interface bah tu vas tu vois tu vas faire un 
+R progressif exactement nous c'est vraiment le  
+[01:26:06] produit qui est clé en main mais ça ça marche très 
+bien dans le Homelab aucun problème. Et donc si tu  
+[01:26:10] es chez VMware et que tu veux passer on va mettre 
+l'adresse sales.com pour la petite histoire.  
+[01:26:15] Donc moi je fais une confe de résilience digital 
+résilience en décembre dans lesquelles justement  
+[01:26:19] on é invité pour venir parler mais voilà ça va 
+être assez drôle ça va être assez drôle en tout  
+[01:26:23] cas ben écoute franchement c'était super cool. 
+Merci beaucoup Olivier franchement voilà tu as  
+[01:26:27] vraiment joué le jeu de vraiment nous repartir 
+du bas de reparler de tout ce qui s'est passé  
+[01:26:31] et tout euh voilà enfin je veux dire là on parle 
+quand même des taers de Xen quoi aujourd'hui là  
+[01:26:36] ça commence à faire un certain nombre d'années 
+maintenant ou ouais ouais ouais bah d'année et  
+[01:26:38] puis non enfin il y a du muscle quoi. Ça vas-y 
+c'est ça commence à être pas mal. Disons que  
+[01:26:43] la capillarité chez Vates est grande, tu vois. Et 
+puis il a fallu trouver hein les barbus, ça a été  
+[01:26:49] un challenge. Mais aujourd'hui, on a vraiment 
+des équipe super très très chouette et on est  
+[01:26:53] dans une période d'accélération super excitante 30 
+millions enfin voilà, ça va en vendre. En plus là,  
+[01:26:57] je te dis la la vague VW, ça fait 2 3 ans que les 
+gens ils essaient de sortir là, ça va tomber. Euh  
+[01:27:01] donc vous recrutez, j'imaginais. Euh oui oui oui. 
+Bah c'est on s'agrandit, on accélère partout quoi.  
+[01:27:06] Voilà. C'est ça très clairement le but c'est 
+de d'arriver à être suffisamment rapide pour  
+[01:27:10] bien exécuter parce que tu as le produit euh le 
+marché et l'argent bah maintenant faut délivrer  
+[01:27:14] quoi. Donc surtout à votre niveau, il y a vous 
+êtes assez euh vous êtes vraiment au centre de  
+[01:27:19] enfin de comme ça je le comprends tu vois. Vous 
+êtes vraiment au centre du truc et il y a pas  
+[01:27:23] je la compétition entendons-nous mais il y a 
+dans ce que je comprends il y a pas tellement  
+[01:27:27] de compétitions strictos sensus. Il y a des 
+poches mais alors vous vous êtes vraiment en  
+[01:27:33] comment dirais-je en survol du truc et vous pouvez 
+frapper où vous voulez quoi. Bah c'est c'est ce  
+[01:27:37] coût cet investissement qu'on a fait initial dans 
+la maîtrise verticale qui nous différencie parce  
+[01:27:40] qu'en fait il y a Microsoft avec HyperV, il y 
+a VMware avec ESX et d'autres qui maîtrisent  
+[01:27:46] le cœur de leur hyperviseur. Bah Redat le vend 
+plus maintenant fait open shift principalement  
+[01:27:49] donc ils sont plus trop dans l'hyperviseur et 
+finalement bah il y a plein de gens qui utilisent  
+[01:27:52] du KVM mais qui sont pas des contributeurs 
+et qui ont pas vraiment le le nez dedans. Et  
+[01:27:56] si on regarde le nombre de contributions des 
+des de tous ces acteurs qui utilisent du KVM,  
+[01:28:00] bah elles sont pas très nombreuses en fait. 
+Donc nous, on est vraiment dans l'optique  
+[01:28:03] de maîtriser et ça nous différencie un peu du 
+reste. Si vous appréciez l'épisode, bah c'est le  
+[01:28:07] moment de vous abonner. On va traiter énormément 
+d'autres sujets avec ce même niveau d'intensité,  
+[01:28:10] de pédagogie avec un expert, un entrepreneur, un 
+ingénieur qui est bah leader du sujet. Donc c'est  
+[01:28:15] le moment d'y aller. Ça serait dommage bah de le 
+rater. Et si vous appréciez, que vous êtes déjà  
+[01:28:18] abonné, bah vous likez, vous commentez et vous 
+partagez à vos amis. Et si vous voulez continuer  
+[01:28:23] la discussion avec Olivier, le 2 et 3 décembre, 
+il sera la conférence Digital Résilience Europe  
+[01:28:27] avec laquelle Ala French est partenaire qui vous 
+permet d'obtenir une place à l'événement avec ce  
+[01:28:32] code. Donc utilisez-le et venez nous rejoindre à 
+la discussion pour parler de résilience numérique,  
+[01:28:36] d'autonomie stratégique et de souveraineté du 
+numérique en France. Et ben Vates, ça ça fait  
+[01:28:42] plaisir. L'elier valet du Silicium à Grenoble 
+donc voilà avec toutes les autres boîtes qui  
+[01:28:48] sont qui font du silicium. C'était à la French sur 
+la virtualisation. On espère que vous avez compris  
+[01:28:52] les différentes couches, les différentes idées 
+et puis les moments historiques aussi hein qui  
+[01:28:56] sont passés entre les différentes annonces et les 
+références qui les références tech ou littéraires  
+[01:29:02] de cette industrie. On se retrouve la semaine 
+prochaine dans la French. À bientôt. Salut.  
+[01:29:06] Salut. Au revoir. Bienvenue dans à la French, une 
+émission spéciale de la connerie par SK. Et vous  
+[01:29:13] savez que un organisme qui n'a pour seul but 
+de la croissance, c'est la cellule cancéreuse,  
+[01:29:17] tu vois. Donc le growth, tu vois, tu sais qu'on 
+en fait les grossurs, on pourrait l'appeler les  
+[01:29:22] cancéreux quoi. Ouais les enfin les les non pas 
+les cancéreux mais les Ouais si c'est beau ce que  
+[01:29:28] tu dis mais c'est une maisy il dénonce la société. 
+Ouais je la société elle a que des problèmes.  
+[01:29:35] Plein de problèmes. Elle a mauvaise haleine. Non 
+mais non mais oui mais moi je suis des inconnus je  
+[01:29:39] suis pas le vrai. Mais c'est inconnu. La société 
+inconnu la société haine aussi. Elle a mauvaise  
+[01:29:45] haleine pour moi c'est la société la plein de 
+problèmes à la plein de bref j'étais j'étais  
+[01:29:51] en en Argentine et pas en Algérie à une confe qui 
+s'appelait son vénère pareil mais qui s'appelait  
+[01:29:56] n tuétais en Argentine ouais il y a avant il y a 
+de semaines ou mais ça c'est JB ah j'étais j'étais  
+[01:30:04] j'étais à open source buenoser donc les trucs 
+moi je disais ça s'appelait ner terla tu vois je  
+[01:30:12] pensais que c'est un truc un jeu de mot sur Nerdal 
+Et en fait pas du tout. Le nom de la confe c'est  
+[01:30:16] nerd et Arla. Ça veut dire le pays des nerds. Donc 
+la confe elle s'appelle pays des nerds. Ils me  
+[01:30:21] disent "Oh, il y a quelques milliers de personnes, 
+il y a 10000 personnes qui arrivent la conf et  
+[01:30:26] puis tu vois, ils me disent tu étais pour Kebyber 
+ou pour VLC ?" J'étais pour JB quoi et je fais la  
+[01:30:31] pub pour les deux quoi. Et le mec me dit "Bon, 
+tu veux pas faire un panel jour 2 ?" Ben je fais  
+[01:30:37] "Bah, j'ai déjà une interview, une conf, un panel 
+de plus, on s'en fout." Donc je me pose au panel  
+[01:30:41] le long du panel tranquillou. Euh j'ai pas regardé 
+qui était dans le panel. Le premier qui fait Oui.  
+[01:30:47] Bon euh bonjour. Ouais ouais oui effectivement 
+j'ai lancé SQ euh il y a 35 ans. Ah comment ça tu  
+[01:30:54] quoi ? Tu es qui toi en fait ? Ouais c'était le 
+fondateur de SQ Lite. Euh après il y a un autre  
+[01:30:59] mec euh on comprend rien ce qu'il raconte. Je me 
+dis [ __ ] et ça doit être un finlandais parce que  
+[01:31:04] vraiment c'est impossible de comprendre quel ça. 
+Et là il me dit bah en fait moi j'ai créé MySQL.  
+[01:31:10] Ah oui, tu as eu un bon panel. C'était c'était le 
+fondateur MySQL qui a fait donc MySQL AB qui l'a  
+[01:31:14] vendu à à à Son qui était ensuite revendu à RACLE. 
+J'étais euh OK et qui ensuite a relancé Maria DB  
+[01:31:21] et cetera. Ensuite 3è Oui. Donc moi je suis le 
+cfondateur du projet Thor. Je fais mais c'est  
+[01:31:26] quoi cette con est-ce que je suis tombé ? C'est la 
+c'est la réunion de l'anneau là. C'est le c'était  
+[01:31:30] un truc de ouf. Et donc voilà et après ils me 
+disent mais tu restes ce soir je dis pourquoi  
+[01:31:34] ? Mais un concert de métal. Je dis comment ça 
+il y a un concert de métal métal même. Et là,  
+[01:31:39] un groupe de métal de métal argentin mais connu 
+euh qui qui jouait depuis 30 ans sur scène mais  
+[01:31:47] avec le enfin j'ai pris des vidéos, je me suis 
+dit mais en fait je suis à un concert et c'était  
+[01:31:51] une prode en fait c'est un un groupe de alors 
+pour moi c'était du hard rock mais Natacha m'a  
+[01:31:56] dit mais non c'est c'est du métal léger je sais 
+pas quoi et cetera mais c'était l'aluminium quoi.  
+[01:32:01] Et c'était et c'était un truc de ouf quoi cette 
+conf mais c'est la communauté de l'anneau quoi.  
+[01:32:06] Sacré panel he sacré panel. J'ai je n'ai jamais 
+même dans toutes les confés américaines, je n'ai  
+[01:32:10] jamais Mais en fait ils disent bah en fait viens 
+viens en Argentine et cetera, c'est à Buenozer,  
+[01:32:16] c'est au bon moment. Il faisait beau, il faisait 
+bon. Euh c'était c'était assez rigolo. Voilà. Et  
+[01:32:23] donc la confe s'appelle le pays des nerd et d'où 
+le t-shirt Nerd. J'ai trouvé ça assez rigolo.

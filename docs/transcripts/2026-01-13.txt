@@ -1,0 +1,2471 @@
+On a testé le futur de l'IA Vocale avec Neil Zeghidour
+https://www.youtube.com/watch?v=E5c6gpNI2rY
+
+[00:00:00] Bienvenue dans la French. On est heureux
+[00:00:01] de vous retrouver avec un format
+[00:00:03] spécial. On a vraiment écouté vos
+[00:00:05] commentaires sur avoir des invités et
+[00:00:08] parler d'un sujet que nous avait
+[00:00:09] énormément demandé qui sont les IA
+[00:00:12] vocal. Dans cet épisode,
+[00:00:13] exceptionnellement Jean-Baptiste sera à
+[00:00:15] distance. Il est actuellement au CES à
+[00:00:17] Las Vegas avec sa boîte Kyber où il est
+[00:00:19] en train de faire une démo de ses techno
+[00:00:20] de streaming.
+[00:00:21] Salut à tous. Salut Steve. Salut Medy.
+[00:00:23] Désolé je suis pas avec vous sur le
+[00:00:24] podcast semaine mais j'ai une bonne
+[00:00:26] raison. Je suis au CES à Las Vegas
+[00:00:28] devant FCA Park, là où il y a les
+[00:00:30] start-ups françaises et internationales
+[00:00:32] euh font les démos des derniers
+[00:00:34] produits. Euh on est là avec Kyber fait
+[00:00:36] du streaming XR de scène 3D sur les
+[00:00:38] casques Apple euh et Quest et fait des
+[00:00:41] démos de cette technologie et puis
+[00:00:44] d'ailleurs, on s'est déplacé avec notre
+[00:00:46] robot rover dans les couloirs du CES et
+[00:00:49] le robot il est télé guidé de la France
+[00:00:51] en bas. Donc c'est assez cool de montrer
+[00:00:53] un peu ce qu'on sait faire avec Kyler.
+[00:00:55] Mais je suis aussi là pour VLC. On a la
+[00:00:57] démo, la première démoiale de décodage
+[00:00:59] AV2 avec décodeur AV2 dans VC. Euh AV2
+[00:01:02] c'est le nouveau codec de l'Aliance pour
+[00:01:03] l'openia de fait par vidé. Et on a aussi
+[00:01:06] des démos avec Google de spécialisation
+[00:01:08] de son avec un avenir technique qui
+[00:01:10] s'appelle Lipal. Donc c'est une semaine
+[00:01:12] très très visible. Donc c'est pour ça
+[00:01:13] que je par avec vous.
+[00:01:17] [musique]
+[00:01:31] On s'est dit qu'on a l'invité, le
+[00:01:32] meilleur, le pionnier, le grand patron
+[00:01:34] lit à vocal et avec Steve
+[00:01:37] le toolier.
+[00:01:38] Le toolier.
+[00:01:39] Ouais, c'est ça. On a invité le toolier,
+[00:01:40] on est d'accord hein.
+[00:01:42] Pour moi, je considère. Après bon, tu
+[00:01:44] sais les gens mais mais bon, j'ai fait
+[00:01:46] mes petites recherches. Je pense que je
+[00:01:48] pense que oui, on a on a pris le bon
+[00:01:50] poisson.
+[00:01:51] Et ben écoute, moi ce que je vous
+[00:01:52] propose, c'est de faire un petit jeu.
+[00:01:54] J'ai préparé un petit jeu. Vous souvenez
+[00:01:55] de question pour un champion ? Vous
+[00:01:56] rappelez à l'époque ?
+[00:01:56] Bien sûr, bien sûr. Julien Le Per.
+[00:01:58] Julien Le Per et il avait il avait un il
+[00:02:00] avait un petit jeu, c'était Ouais. 4
+[00:02:02] points, 3 points, 2 points, un point en
+[00:02:04] fonction de si vous étiez capable de le
+[00:02:05] retrouver avec plus ou moins d'indice.
+[00:02:06] Alors on va jouer ensemble.
+[00:02:09] Alors pour quatre points, pour quatre
+[00:02:11] points, il est le pionnier du deep
+[00:02:14] learning appliqué au signal brut. Il
+[00:02:16] commence sa carrière en remplaçant les
+[00:02:17] outils mathématiques classiques par des
+[00:02:19] solutions apprenables. Il crée Lif, un
+[00:02:21] frontend qui permet de se passer des
+[00:02:23] transformations de Fourrier
+[00:02:24] traditionnel. En 2021, il propose Wes
+[00:02:26] Split, un système capable de séparer les
+[00:02:28] voix de plusieurs personnes qui parlent
+[00:02:29] en même temps avec une précision
+[00:02:30] inégalée. Ça c'était pour quatre points.
+[00:02:32] À mon avis, il y a que les mecs qui
+[00:02:33] cherchent qui travaillent dans l'IA, le
+[00:02:35] vocal qui
+[00:02:35] s'ou Non, parce que dans l'audience, à
+[00:02:37] mon avis, on ils sont sûr représenter,
+[00:02:38] hein.
+[00:02:39] Bah écoutez, si vous êtes team 4 points,
+[00:02:40] vous le mettez en commentaire. Allez,
+[00:02:41] pour trois points. Il a fait l'âge d'or
+[00:02:42] chez Google Deepmind et l'équipe Fer
+[00:02:44] Meta à l'équipe Fer Meta. Il est recruté
+[00:02:47] au sommet de la recherche mondiale. Il
+[00:02:48] lance et dirige une équipe de recherche
+[00:02:49] sur l'audio génératif. Il crée les audio
+[00:02:51] LLM. Il est l'architecte derrière audio
+[00:02:53] LM et Musique LM. C'est modèles capables
+[00:02:55] de générer de la musique haute fidélité
+[00:02:57] à partir d'une simple description
+[00:02:58] textuelle. On lui doit aussi
+[00:03:00] Soundstream, le codec neuronal qui a
+[00:03:01] révolutionné la compression audio en
+[00:03:03] permettant une qualité studio avec un
+[00:03:04] débit dérisoire. Ça c'était trois
+[00:03:06] points. Ouais, moi je l'ai pas. Moi si
+[00:03:08] je savais pas qui c'était, je l'avais
+[00:03:09] pas. Mais attends, tu as vu le tu vas
+[00:03:11] fort quand même. Alors pour deux points,
+[00:03:13] fin 2023, il va coffonder Qai. En
+[00:03:16] juillet 2024, il stupéfie le monde avec
+[00:03:21] Moshi, le premier modèle de fondation
+[00:03:24] full duplex.
+[00:03:26] Ce modèle d'ailleurs est capable de
+[00:03:27] converser, de rire et même d'être
+[00:03:29] interrompu en temps réel avec une
+[00:03:31] latence de seulement 160 miseondes. Et
+[00:03:35] d'ailleurs, ça met fin au vieux
+[00:03:36] pipelinel du passé.
+[00:03:39] Alors deux points. Je suis je suis je
+[00:03:40] suis alors
+[00:03:41] de points. Moi moi je l'aurais eu à de
+[00:03:42] points. Moi je l'aurais eu à de points.
+[00:03:43] Ah bah tu l'aurais eu moi je pense
+[00:03:45] aussi. Ouais si quand même. Ça y est là
+[00:03:46] je
+[00:03:47] Bon allez la dernière un point. En
+[00:03:49] septembre 2025 il passe de la recherche
+[00:03:51] à l'aventure entrepreneuriale en lançant
+[00:03:53] Gradium. Une spin-off qui vient de lever
+[00:03:55] n'empêche 70 millions de dollars pour
+[00:03:58] développer la voie IA à l'échelle
+[00:04:00] industrielle. considéré comme le leader
+[00:04:02] de la voix de voice first AI comme on
+[00:04:04] dit en Europe. Je suis je suis je
+[00:04:07] suisour.
+[00:04:18] Bonjour.
+[00:04:19] Salut Nail.
+[00:04:20] Ici l'erci [rires]
+[00:04:22] la voix.
+[00:04:22] Ici la voix la voix.
+[00:04:24] Ici la ici la voix. Bon comment ça va ?
+[00:04:26] Euh ça va ça va super
+[00:04:28] ça va super. Quoi ? Ça fait tu as rentré
+[00:04:30] c quoi ? Il y a 4 ans à peu près.
+[00:04:31] Ouais, quelque chose comme ça. 3 4 ans.
+[00:04:33] Ouais. Ouais. Moi je t'ai reçu dans les
+[00:04:34] confes Génération là dans lequel tu
+[00:04:36] venait tout défoncer dans la salle avec
+[00:04:39] Ouais. J'ai même eu l'honneur de
+[00:04:40] rencontrer Alain Damasio. Grâce à toi.
+[00:04:42] Ah ouais ? Bah écoute, ravi ravi.
+[00:04:44] Dédicacé son dernier livre.
+[00:04:45] Ah oui
+[00:04:46] et et d'ailleurs lui il pense que la
+[00:04:47] voix, on va en parler ensemble mais il
+[00:04:49] pense que la voix est un futur un médium
+[00:04:51] du de l'avenir. Tu vois, il pense
+[00:04:52] bah étrangement je le crois aussi.
+[00:04:54] [rires] dans c livres de science-fiction
+[00:04:56] là, dans [raclement de gorge] les
+[00:04:57] furtifs et dans ce qu'il est en train
+[00:04:58] d'écrire en ce moment, la voix a un rôle
+[00:05:00] hyper hyper hyper important. Euh donc
+[00:05:03] bah écoute, c'était la bonne rencontre.
+[00:05:05] Euh ben moi ce que je proposais c'était
+[00:05:07] que tu nous fasses un peu un état de l'
+[00:05:09] vocal parce qu'on a dans les
+[00:05:10] commentaires, on a eu beaucoup de gens
+[00:05:11] qui nous ont demandé faites-nous un
+[00:05:13] épisode sur les I vocal, où est-ce qu'on
+[00:05:14] en est ? On s'est dit que quand le
+[00:05:16] meilleur sera disponible. Donc là, tu es
+[00:05:17] là, on est on est hyper content. Mais
+[00:05:19] là, parce que là, vous vous êtes à
+[00:05:20] l'état de l'art en fait avec Radium.
+[00:05:22] Ouais, tout à fait. Et en fait il y a
+[00:05:24] vocal donc moi ça fait euh bah bravo à
+[00:05:29] ceux qui ont eu tous les points du quiz.
+[00:05:31] Ça fait ça [rires] fait ça fait 10 ans
+[00:05:32] que que je bosse là-dessus. Et en fait
+[00:05:34] ce qui c'est intéressant c'est que un
+[00:05:35] peu comme dans tous les aspects de liag
+[00:05:36] générative, il y a eu une accélération
+[00:05:38] très significative
+[00:05:40] dans les deux trois dernières années. En
+[00:05:42] particulier en gros bah ce à quoi moi
+[00:05:45] j'ai contribué c'est avec les audio à
+[00:05:47] LM. C'était l'idée si tu veux de de la
+[00:05:49] même manière qu'en texte, on est passé
+[00:05:50] d'un univers où tu avais genre Grammarly
+[00:05:52] pour faire la correction grammaticale
+[00:05:54] qui était complètement différent des
+[00:05:55] algoritme utilisé pour faire
+[00:05:56] l'autocomplession, complètement
+[00:05:57] différent des algorithmes fait pour la
+[00:05:58] traduction et tout ça a été unifié par
+[00:06:01] l'ALLM dans une seule interface qui te
+[00:06:02] permet de résoudre toutes les tâches.
+[00:06:05] Moi ce à quoi j'ai contribué, c'était de
+[00:06:06] faire vraiment inventer la la même chose
+[00:06:08] pour l'audio. Et en fait, je suis arrivé
+[00:06:10] à Google dans un univers où les gens qui
+[00:06:12] faisaient la synthèse vocale euh
+[00:06:14] utilisaient des modèles complètement
+[00:06:15] différents de ceux qui faisaient la
+[00:06:16] transcription, qui était encore un
+[00:06:17] univers complètement différent de ceux
+[00:06:18] qui faisaient la musique. Et euh et donc
+[00:06:20] tu tout ça c'était des communautés qui
+[00:06:22] qui qui étaient disjointes avec des
+[00:06:24] modèles complètement différents. Et nous
+[00:06:25] on est arrivé, on a fait un algorithme
+[00:06:27] et euh on l'a entraîné sur du speech, ça
+[00:06:29] a fait le voice cloning, on l'a entraîné
+[00:06:31] sur du speech et du texte, ça a fait le
+[00:06:32] streaming speech to text. On l' entraîné
+[00:06:34] sur la musique, ça fait la musique
+[00:06:35] generation. Et donc ça a donné un élan
+[00:06:40] en particulier sur le côté naturel. Tu
+[00:06:42] sais, en gros, on est passé de la voix
+[00:06:43] euh la voix Maps. Prenez la rue à
+[00:06:47] droite, tu vois.
+[00:06:49] Ah ah, vous pouvez prendre la rue à
+[00:06:50] droite, tu vois. Et et ça ce bon de
+[00:06:53] naturel en fait, il vient du fait que
+[00:06:55] maintenant on a des modèles qui sont
+[00:06:56] bien meilleurs pour apprendre ce que
+[00:06:58] c'est que la distribution de la vraie
+[00:07:00] parole humaine, les respirations, les
+[00:07:02] interruptions, l'emphase et cetera et de
+[00:07:04] la prendre de manière complètement data
+[00:07:06] driven. C'est ça qui fait que
+[00:07:07] fondamentalement, et ça c'est
+[00:07:09] honnêtement le truc je pense dont je
+[00:07:10] suis le plus fier, c'est que j'ai fait
+[00:07:11] les algorithmes qui à la fois sont
+[00:07:12] utilisés aujourd'hui par Open AI Jemini
+[00:07:14] pour faire la voix mais qui sont
+[00:07:16] utilisés par Suno pour faire la musique
+[00:07:17] generation et c'est fondamentalement
+[00:07:18] exactement le même algorithme et juste
+[00:07:20] il est tellement bon à comprendre les
+[00:07:21] subtilités et à reproduire de l'audio
+[00:07:24] qui sonne comme du vrai que ça
+[00:07:26] fonctionne assez facilement sur un peu
+[00:07:28] toutes les tâches et
+[00:07:29] parce que du coup ça veut dire enfin
+[00:07:30] concrètement tout ce qu'on voit voilà
+[00:07:31] comme tu disais Suno générer de la
+[00:07:33] musique enfin en tout cas la musique
+[00:07:35] qu'il y a SUO C'est aujourd'hui un peu
+[00:07:37] le plus connu mais voilà les Advance
+[00:07:39] Voice de Open AI et cetera, tout ça
+[00:07:42] c'est basé sur tes en fait. Il y a deux
+[00:07:44] famille de méthodes pour générer
+[00:07:46] l'audio. Il y a les modèles de diffusion
+[00:07:47] qui sont assez proches de ceux qui sont
+[00:07:48] utilisés pour pour la vidéo, mais en
+[00:07:51] fait eux ils ont l'inconvénient de pas
+[00:07:52] pouvoir générer en temps réel et et il y
+[00:07:55] a les modèles autorégressifs qui sont
+[00:07:56] basés sur les LLM. Et donc on a ça c'est
+[00:07:58] c'est ce qu'on a inventé avec avec mon
+[00:08:01] équipe à Google puis à Cuta et
+[00:08:03] maintenant qu'on continue de pousser à
+[00:08:04] Gradium. Et ça c'est ce qui est utilisé
+[00:08:05] pour tous les systèmes de dialogue, pour
+[00:08:06] tous les systèmes de traduction en temps
+[00:08:08] réel et aussi pour faire de la
+[00:08:10] génération de musique qui puisse être
+[00:08:11] streamé en temps réel. Et donc Suno en
+[00:08:13] particulier ça avait été com ça avait
+[00:08:14] commencé comme un une réimplémentation
+[00:08:16] open source qui s'appelait barque de
+[00:08:18] audio LM et après ça a donné tout le
+[00:08:21] succès qu'on leur connaît enfin
+[00:08:22] évidemment tout à ça et à mettre à leur
+[00:08:23] crédit mais mais la mais la brique
+[00:08:26] technologique qui a un peu débloqué tout
+[00:08:28] ça ça a été de faire l'équivalent des
+[00:08:30] LLM pour l'audio. Et au fond, si tu
+[00:08:32] regardes même en vidéo, il y a la beauté
+[00:08:34] de ce qui est en train de se passer,
+[00:08:35] c'est qu'il y a eu une unification des
+[00:08:37] concepts où grosso modo, tout le monde
+[00:08:38] utilise l'architecture qu'on appelle les
+[00:08:39] Transformers. Tout le monde utilise soit
+[00:08:41] de la diffusion, soit des modèles
+[00:08:42] autoragressifs. Et ça permet aux gens de
+[00:08:44] sauter d'une thématique à l'autre. Ça
+[00:08:46] permet à tout le monde de grandir
+[00:08:47] ensemble. Euh et là où on est en terme
+[00:08:49] d' vocal aujourd'hui, bon bah c'est le
+[00:08:52] jour et la nuit évidemment. les gens
+[00:08:54] psychologiquement, je pense qu'on est on
+[00:08:55] est ça ressemble presque tellement à un
+[00:08:57] monde d'héroïque fantaisy en terme de
+[00:08:59] waou tous les jours que on s'habitue
+[00:09:01] vite mais il y a 2 ans c'était c'était
+[00:09:03] Alexa quoi tu vois c'était et et là
+[00:09:07] aujourd'hui les gens ils se ils sentent
+[00:09:08] qu'il commencent à avoir des vraies
+[00:09:09] conversations que tu peux prendre
+[00:09:10] plaisir en fait à la conversation c'est
+[00:09:11] pas juste utilitarist pas juste ça me
+[00:09:12] dit quelle rue je dois prendre ou ça me
+[00:09:15] valide mon panier Amazon ou je sais pas
+[00:09:16] quoi. tu tu peux en faire quelque chose
+[00:09:19] qui est engageant et où les gens ont
+[00:09:20] envie de passer du temps que ce soit
+[00:09:21] pour apprendre, pour discuter, pour
+[00:09:22] réfléchir. Et là où on est, c'est que ça
+[00:09:24] marche. Ça marche globalement bien.
+[00:09:26] Donc les gens, ils peuvent s'en servir
+[00:09:28] genre là dans les commentaires, ils vont
+[00:09:29] gradio et c'est parti.
+[00:09:31] Ouais, tout à fait. Ils peuvent
+[00:09:31] commencer à construire des voice agent,
+[00:09:32] ils peuvent utiliser le TTS s'ils
+[00:09:34] veulent juste le spech to texte.
+[00:09:35] Donc ça veut dire que là tu peux nous
+[00:09:36] faire une maintenant.
+[00:09:37] Ouais ouais. Ah,
+[00:09:38] d'ailleurs, je vous ai préparé quelques
+[00:09:39] petites voix. Euh
+[00:09:40] Ah, le gars est venu équiper, c'est
+[00:09:41] bien. Ouais. Ouais. pour vous montrer en
+[00:09:43] particulier les capacités de voice
+[00:09:44] cling. Donc faire un petit jeu.
+[00:09:45] Je voulais jouer. Vous allez essayer de
+[00:09:47] deviner euh vous allez essayer de
+[00:09:48] deviner de qui il s'agit.
+[00:09:49] Ah ok.
+[00:09:50] Je dirige la World Company et
+[00:09:53] franchement quand j'entends parler de
+[00:09:55] partage, d'égalité
+[00:09:57] ou de justice sociale, j'ai envie de
+[00:10:00] rire.
+[00:10:01] C'est incroyable.
+[00:10:02] avec les guignoles sont
+[00:10:05] de la réussite et leur obsession de tout
+[00:10:08] nivel par le bas sont le cancer de
+[00:10:11] monsieur Sylvestre.
+[00:10:11] Non non mais le l'imitateur
+[00:10:13] Yve lecove. Alors il s'appelle toujours
+[00:10:15] Yve leco d'ailleurs mort. [rires]
+[00:10:17] Mais les guignoles sont mort.
+[00:10:18] Non mais attends c'est incroyable.
+[00:10:20] Je vous en mets un petit autre.
+[00:10:21] Mes chers amis aujourd'hui je viens vous
+[00:10:24] parler de Gradium. Oui Gradium ces
+[00:10:27] jeunes gaillards qui bricolent lit à
+[00:10:29] vocal comme d'autres taillent la pierre.
+[00:10:32] C'est la salle qui qui dit des mots.
+[00:10:33] Oui, parce que moi j'ai jamais entendu
+[00:10:35] dire un mot.
+[00:10:36] Tu pourrais entraîner faire la salle
+[00:10:38] tout gens la salle [rires]
+[00:10:41] tu vois on a la salle qui arrive
+[00:10:44] chers amis
+[00:10:45] c'est Gradium qui lit le discours
+[00:10:46] [rires]
+[00:10:47] qui bouge les lèvres
+[00:10:49] il a ses AirPod il parle
+[00:10:51] il y a un paramètre qui contrôle la
+[00:10:52] fidélité de la voix tu peux le augmenter
+[00:10:54] tu vois tu peux la booster un peu. Ouais
+[00:10:55] ouais.
+[00:10:56] Mes chers amis aujourd'hui je viens vous
+[00:10:59] parler de Gradium. Oui,
+[00:11:03] [rires]
+[00:11:04] vocal comme d'autres taill
+[00:11:07] passion patience
+[00:11:10] don
+[00:11:13] tout ça c'est 10 secondes ou tout ça
+[00:11:14] c'est de gens la salle 10 secondes de
+[00:11:16] mais attends 10 secondes spécial il faut
+[00:11:18] qu'il disent une phrase machin ou 10
+[00:11:19] secondes tout coup on s'en fout
+[00:11:20] faut qu'il parle quoi mais c'est pas on
+[00:11:22] s'est pas cross valider les j'ai pris
+[00:11:24] les mais ça c'est le truc que tu avais
+[00:11:26] pas dit
+[00:11:27] ouais ça j'aurais peut-être dû le dire
+[00:11:28] ouais c'est 10 secondes ouais
+[00:11:29] ah ouais non mais là c'est un truc de
+[00:11:30] malade.
+[00:11:30] Donc vous pouvez prendre 10 secondes de
+[00:11:31] votre voix et converser avec vous-même
+[00:11:33] sur gadium.ai dès aujourd'hui. Et vous
+[00:11:35] pouvez vous écouter parler en anglais et
+[00:11:37] en portugais avec un accent français. Ça
+[00:11:38] s
+[00:11:39] c'est incroyable.
+[00:11:39] Moi je dans mes Google Meets, moi je
+[00:11:41] vais générer je vais me prendre 10
+[00:11:41] secondes de voix puis je vais dire que
+[00:11:42] je suis
+[00:11:43] moi j'y vais là on finit j'y vais. Je
+[00:11:44] vais me barrer toute l'après-midi.
+[00:11:45] C'est quand même toujours expérimental.
+[00:11:47] En particulier, si tu parles avec les
+[00:11:48] industries créatives, les gens qui font
+[00:11:50] des jeux vidéos et qui veulent faire des
+[00:11:51] NPC, même les solutions les plus premium
+[00:11:54] de voix sont pas assez naturelles. Et
+[00:11:56] pas assez naturel, c'est la latence est
+[00:11:58] trop élevée, les intonations sont pas
+[00:12:01] les mêmes que réen humain. Un énorme
+[00:12:04] sujet, je pense qu' un peu le sujet
+[00:12:05] frontière pour tout le monde, c'est euh
+[00:12:07] la la compréhension émotionnelle,
+[00:12:10] comment on appelle compréhension
+[00:12:11] émotionnelle mutuelle ? dira un mot une
+[00:12:13] marque déposée mais c'est euh
+[00:12:14] tu penses à l'ironie tout ce genre de
+[00:12:16] choses par exemple. Alors il y a un
+[00:12:17] exemple à Gradium, tu vois un de nos
+[00:12:19] plus gros US case c'est le customer
+[00:12:21] support.
+[00:12:21] Ouais. Ah oui.
+[00:12:22] Et euh et donc dans le customer support,
+[00:12:24] en fait euh les les les agents, ils sont
+[00:12:28] super bons maintenant pour euh pour euh
+[00:12:30] pour réaliser plein de tâches parce
+[00:12:31] qu'en fait ce qui s'est passé c'est que
+[00:12:33] à la fois il y a une maturation euh
+[00:12:35] parallèle de la qualité de la voie
+[00:12:36] générée mais aussi des capacités des
+[00:12:39] modèles. Donc les LM qui au début était
+[00:12:41] juste des modèles de conversation, c'est
+[00:12:42] devenu ce qu'on appelle des agents. Donc
+[00:12:44] c'est-à-dire que c'est des LM qui
+[00:12:45] peuvent qui peuvent agir et récupérer
+[00:12:48] des bases de données. Donc par exemple
+[00:12:49] pour le customer support, ça permet de
+[00:12:50] faire un agent qui tu lui dis il y a un
+[00:12:52] problème avec ma commande, il demande
+[00:12:53] ton numéro de commande, il va vérifier
+[00:12:54] dans la base de données, il vérifie le
+[00:12:55] statut, il te le dit. Si tu lui demandes
+[00:12:57] de réaliser des actions, de saisir des
+[00:12:59] infos, il le fait. Donc tu vois ça ça
+[00:13:01] fait que à la fois l'interaction, elle
+[00:13:02] est meilleure mais en plus elle est
+[00:13:03] utile parce que tu peux vraiment avoir
+[00:13:05] un LNM qui est plutôt que d'halluciner
+[00:13:06] genre oui c'est bon, votre problème est
+[00:13:08] réglé. Alors qu'il a rien fait du tout,
+[00:13:09] il a vraiment genre fait des actions
+[00:13:10] dans une base de données et dans un
+[00:13:11] système d'information.
+[00:13:12] Mais j'avoue que l'ironie ça doit être
+[00:13:13] dur à capter. Enfin, tu lui dis par
+[00:13:15] exemple, il te dit "Oui, est-ce que vous
+[00:13:16] êtes sûr que votre ordinateur est allumé
+[00:13:17] ?" Ben non. Je l'ai éteint, ça fait 4
+[00:13:19] jours, tu vois, cette ironie là, c'est
+[00:13:20] dur à capter quoi.
+[00:13:21] Il y a donc il y a une grosse en fait la
+[00:13:23] une grosse barrière actuelle dans la
+[00:13:24] communication là-dessus, elle est des
+[00:13:25] deux côtés. Du côté de la compréhension
+[00:13:27] par le par l'agent vocal, tout ce qu'il
+[00:13:30] a c'est le transcript. Donc l'ironie,
+[00:13:32] elle est complètement perdue. Euh et il
+[00:13:35] y a des cas où en fait sentir que la
+[00:13:37] personne est en train de s'empatienter,
+[00:13:38] qu'elle est euh qu'elle est ennuyée ou
+[00:13:39] au contraire qu'elle trouve quelque
+[00:13:40] chose de drôle parce que là je prends le
+[00:13:41] customer support. Mais imagine, tu veux
+[00:13:43] faire un un parmi les clients avec
+[00:13:46] lesquels on bosse, il y a des il y a des
+[00:13:47] applis de dearning. Euh savoir que la
+[00:13:50] personne elle trouve fun un exercice,
+[00:13:52] c'est important à savoir parce que dans
+[00:13:53] ce cas, tu vas plus aller dans cette
+[00:13:54] direction et cetera. Donc en fait tout
+[00:13:55] ça ça énormément de valeur et ça existe
+[00:13:56] pas du tout. Et après sur la partie
+[00:13:58] générative, avoir des expressions qui
+[00:14:00] soient plus contextualisées, ça aussi ça
+[00:14:03] a beaucoup de valeur. Moi j'ai un
+[00:14:03] exemple que j'ai entendu récemment,
+[00:14:05] c'est une start-up qui fait euh un un
+[00:14:08] peu un psychothérapeute AI quoi. Donc
+[00:14:10] pour aider les gens avec la santé
+[00:14:11] mentale et cetera.
+[00:14:12] Et euh et en fait le problème c'est la
+[00:14:15] monotonie des émotions. C'estd que si tu
+[00:14:16] as une voix qui est enjouée, elle est
+[00:14:18] tout le temps enjouée et donc tu
+[00:14:20] t'ouvres enfin à ton app, c'est pas
+[00:14:21] hyper naturel parce que c'est quand même
+[00:14:23] nia et genre il y a tout un travail de
+[00:14:25] de mettre les gens en confiance, les
+[00:14:26] habituer à un usage qui est pas commun
+[00:14:27] et cetera et après tu t'ouvres enfin au
+[00:14:29] truc et tu commences à pl oui mon chien
+[00:14:31] qui est qui qui est décédé c'est
+[00:14:32] difficile et tuas truc qui a ah je suis
+[00:14:35] vraiment navré pour toi discutons
+[00:14:37] ensemble tu vois et donc là en fait
+[00:14:39] juste ça casse complètement le la
+[00:14:40] qualité de service. Est-ce que tu veux
+[00:14:41] que je t'en rachète un nouveau [rires] ?
+[00:14:42] Tu es un peu un peu à la
+[00:14:44] Absolut.
+[00:14:46] Euh et donc ça c'est vraiment
+[00:14:48] intéressant parce que alors il y a des
+[00:14:50] il y a des il y a des industries où
+[00:14:51] c'est il y a des industries où c'est où
+[00:14:53] c'est criant genre les industries
+[00:14:55] créatives, le jeu vidéo et cetera. Mais
+[00:14:56] en fait ce qui est intéressant c'est que
+[00:14:57] même pour des pour des tâches aussi
+[00:14:59] élémentaires que et surtout
+[00:15:03] utilitaire que je prends un rendez-vous
+[00:15:04] au téléphone, si la voix est plus
+[00:15:06] naturelle et que l'interaction est plus
+[00:15:07] humaine, bah ça marche mieux en fait.
+[00:15:09] Donc les gens, ils vont plus euh les les
+[00:15:11] gens sont gênés par le par le fait de
+[00:15:13] parler avec des voix qui sont pas
+[00:15:14] naturelles. C'est désagréable. C'est
+[00:15:16] c'est
+[00:15:16] et moi, il y avait un truc qui m'avait
+[00:15:17] absolument
+[00:15:19] sié dans le travail que vous avez fait,
+[00:15:21] ben en particulier avec Lutail, avec
+[00:15:23] Moshi, c'était ce côté voilà non
+[00:15:26] transactionnel, c'est-à-dire permanent
+[00:15:28] et en particulier que le modèle entre
+[00:15:30] guillemets m'interromp enfin fasse de ce
+[00:15:31] qu'on appelle de l'overlap avec moi. Ça
+[00:15:33] m'avait absolument sié parce que j'ai
+[00:15:37] vraiment d'ailleurs quand je testais
+[00:15:39] Moshi euh il y a quelqu'un qui est
+[00:15:41] rentré dans la pièce et qui m'a dit "Ah,
+[00:15:42] désolé, tu es au téléphone avec
+[00:15:43] quelqu'un." J'ai dit "Non, je teste un
+[00:15:44] modèle." Et ça l' ça l' ça l'a buté
+[00:15:46] parce que l'interaction était tellement
+[00:15:48] fluide parce que justement il y avait
+[00:15:50] pas alors au-delà de la latence
+[00:15:52] évidemment il y a évidemment le sujet de
+[00:15:53] la latence mais surtout il y avait pas
+[00:15:55] le sujet je dis il répond il y avait un
+[00:15:58] flux contenu d'information des deux
+[00:15:59] côtés et ça c'est absolument d'ailleurs
+[00:16:02] c'est une approche qui qui était très un
+[00:16:03] peu contrariane en tout cas un peu
+[00:16:06] orthogonale donc parce que c'est c'est
+[00:16:07] ce que c'est ce que tout à l'heure on a
+[00:16:09] appelé full duplex alors pour ceux qui
+[00:16:11] qui sont pas familiers de la la
+[00:16:13] dénomination c'est vraiment l'analogie
+[00:16:15] Talkie walkie versus téléphone.
+[00:16:17] Donc toutes les I vocales actuelles à
+[00:16:19] part à part Moshi euh même quand elle
+[00:16:22] réduisent la latence, elle repose sur
+[00:16:25] une hypothèse fondamentale qui est que
+[00:16:27] le modèle soit il écoute, soit il parle.
+[00:16:29] Et euh et ça en fait c'est donc c'est
+[00:16:34] aussi limitant qu'un talkyw et donc
+[00:16:35] c'est quelque part aussi désagréable que
+[00:16:37] parler au talkyw avec un humain
+[00:16:39] ou tu veux dire walkie où on doit parler
+[00:16:41] arrêter on doit ouvrir le canal parler
+[00:16:43] arrêter et
+[00:16:44] ouais parce qu'en fait le full duplex
+[00:16:46] c'est les deux canaux sont actifs en
+[00:16:47] permanence donc c'est un terme qui vient
+[00:16:49] de la télécommunication à la base qui
+[00:16:50] vient pas de l'IA et donc c'est l'idée
+[00:16:52] que si tu prends une conversation si tu
+[00:16:54] prends une conversation au téléphone
+[00:16:55] avec un proche c'est des statistiques
+[00:16:57] qui ont été calculées sur des sur des
+[00:16:58] jeux jeu de données qui ont été
+[00:16:59] collectés ou c'est des gens qui
+[00:17:01] s'appellent. Euh, tu as genre 15 % du
+[00:17:05] temps où les deux personnes parlent en
+[00:17:06] même temps. Typiquement, c'est sur les
+[00:17:07] transitions.
+[00:17:08] Genre quand une une conversation est
+[00:17:10] dynamique, tu commences à parler un peu
+[00:17:11] en même temps que la personne finit sa
+[00:17:13] phrase, il y a ce qu'on appelle le back
+[00:17:14] channeling qui sont pour l'écoute
+[00:17:16] active, on pourrait dire "Ah ah oui, OK.
+[00:17:18] H OK, juste pour tu vois, ça fait vivre
+[00:17:20] une conversation."
+[00:17:21] En fait, le problème avec les avec les
+[00:17:22] systèmes qui sont basés sur les tours de
+[00:17:24] parole, c'est que le modèle est en train
+[00:17:25] de parler, tu fais "Ah ouais, j'avoue,
+[00:17:26] ouais, il s'interrom
+[00:17:27] et là il s'interrom
+[00:17:29] et tu es là non, j'ai dit j'avoue, c'est
+[00:17:30] genre juste pour meubler, tu vois. C'est
+[00:17:32] un truc naturel, c'est c'est un boring
+[00:17:34] dans la conversation. C'est pas vraiment
+[00:17:35] une une vraie intervention. Et en fait
+[00:17:37] ça fait que plutôt que de soumettre Lia
+[00:17:40] à la au chaos d'une conversation
+[00:17:42] humaine, enfin avec son incertitude,
+[00:17:44] c'est les gens qui doivent se
+[00:17:45] discipliner pour parler à Lia parce que
+[00:17:47] tu dois toujours faire gaffe. Genre ah
+[00:17:49] s'il y a quelqu'un d'autre qui est en
+[00:17:50] train de parler à côté, le truc il va il
+[00:17:51] va partir en sucette. Si jamais il y a
+[00:17:53] du bruit, ça va partir en sucette. Et
+[00:17:55] même toi, tu dans la manière dont tu
+[00:17:56] parles,
+[00:17:57] tu parles à Lia. Genre, tu parles à Lia,
+[00:17:59] quoi. Tu sais le fais le bon rythme,
+[00:18:00] faut faire gaffe, faut pas faire trop de
+[00:18:02] bruit pendant qu'elle me répond et
+[00:18:03] cetera.
+[00:18:04] Tu réfléchis. En plus, moi c'est un truc
+[00:18:05] qui m'a toujours saoulé avec, tu vois
+[00:18:06] les même les Alexa ou les modèles, c'est
+[00:18:08] que tu dois réfléchir à ce que tu vas
+[00:18:11] dire. Euh pour ceux qui ont eu des
+[00:18:13] Alexa, Alexa, est-ce que est-ce que tu
+[00:18:15] peux mettre Ah non, ah mince. Ah quoi ?
+[00:18:18] Je n'ai pas compris. Puis derni, tu
+[00:18:19] vois. Ouais. Et et là juste en Ouais, tu
+[00:18:21] préfères utiliser tes mains pour aller
+[00:18:22] pour aller truc. Les nouvelles IAS,
+[00:18:24] c'est un peu moins un sujet. Il y a
+[00:18:26] moins le côté je je prépare ma phrase
+[00:18:29] pristine avant, mais il y a quand même
+[00:18:31] un sujet comme tu dis, tu tousses
+[00:18:32] s'arrête et puis après il comprend plus.
+[00:18:34] Bah le full duplex c'est la c'est
+[00:18:36] vraiment c'est euh c'est la sérénité.
+[00:18:39] Alors, il il y a un c'est la sérénité,
+[00:18:40] c'est que euh c'est extrêmement
+[00:18:43] indulgent le fait que tu vas tousser, tu
+[00:18:46] as dit tu vas tu as commencé un temple
+[00:18:47] mais en fait non, tu préfères continuer
+[00:18:49] et et le modèle, tu vois, je Moshi, il a
+[00:18:51] une robustesse à ça qui est énorme. En
+[00:18:53] plus pendant qu'il pendant qu'il parle,
+[00:18:55] il t'écoute quand même. Donc en fait, si
+[00:18:56] tu parles en même temps que lui, bah
+[00:18:57] peut-être il finit sa phrase, il pourra
+[00:18:58] quand même rebondir sur ce que tu
+[00:18:59] disais. Et euh et et il y a enfin la
+[00:19:03] qualité de de la simplicité aussi à
+[00:19:07] gérer, c'est que la beauté de Moshi, la
+[00:19:10] beauté de Moshi, c'est qu'on lui a on a
+[00:19:12] juste mis dans l'architecture. En gros,
+[00:19:13] on a pris notre audio LLM
+[00:19:15] et on lui a dit "OK, plutôt que de
+[00:19:16] modiser un flu, bah tu en as deux en
+[00:19:17] parallèle et puis les deux ils peuvent
+[00:19:18] être actifs ou ils peuvent être
+[00:19:19] inactifs." C'est d'une simplicité
+[00:19:21] architecturale
+[00:19:23] que je trouve moi sublime. C'est un des
+[00:19:24] trucs en plus faire dans ma vie parce
+[00:19:25] que c'est simple et ça résout un
+[00:19:26] problème qui est hyper complexe en fait
+[00:19:27] quand tu fais pas ça
+[00:19:28] Ouais. l'orchestration de des systèmes
+[00:19:32] de de conversation qui sont pas full
+[00:19:33] duplexe, c'est en fait d'un coup tout ce
+[00:19:37] qui aurait pu être appris juste en
+[00:19:39] écoutant des vraies conversations doit
+[00:19:41] être hardcodé à la main de genre ça
+[00:19:43] c'est une interruption, ça c'est pas une
+[00:19:44] vraie interruption, si la personne
+[00:19:46] interrompt mais que son tour de parole
+[00:19:48] dure moins de x centaines de
+[00:19:49] millisecondes, alors il faut que tu
+[00:19:51] continues de parler, il faut que tu Et
+[00:19:52] en fait ce qui est marrant c'est que
+[00:19:54] toute la beauté du deep learning et la
+[00:19:55] force du deep learning c'est le fameux
+[00:19:56] exemple qui été utilisé en émergent
+[00:19:59] chl
+[00:19:59] qui était euh si tu dois écrire les
+[00:20:01] règles pour ce qui distingue un
+[00:20:03] colibride d'un moineau bah tu es juste
+[00:20:05] mort parce que c'est tu peux pas faire
+[00:20:06] de règles sur les pixels, il y a tous
+[00:20:07] les angles toutes les luminosités
+[00:20:08] possibles la prendre à partir de de 1000
+[00:20:10] images pour chacun ça se fait
+[00:20:12] naturellement et là quelque part au fond
+[00:20:14] c'est les les modèles qui sont pas full
+[00:20:17] duplex c'est un peu ce retour en arrière
+[00:20:19] où tout ce qu'on a pas appris des
+[00:20:22] données, il faut le refaire à la main et
+[00:20:23] ça fait la la fragilité considérable de
+[00:20:26] tous les systèmes qu'on appelle cascade
+[00:20:28] Cad qui font la transcription euh en
+[00:20:31] fait ils détectent que tu as fini de
+[00:20:32] parler, ils retranscrivent après ça
+[00:20:33] passe dans la lim après ça ça
+[00:20:35] synthétise. Après c'est des modèles qui
+[00:20:36] ont des énormes avantages. J'en parlerai
+[00:20:38] parce que nous pour l'instant à Agadium
+[00:20:39] c'est ce qu'on fait. on rend ces modèles
+[00:20:40] beaucoup plus robustes et on les
+[00:20:42] rapproche de plus en plus du speech to
+[00:20:43] speech. Mais le gros avantage qu'ils
+[00:20:45] ont, c'est que par contre tu peux mettre
+[00:20:47] n'importe quel élème au milieu. Et là
+[00:20:49] une des limitations de Moshi et une des
+[00:20:51] limitations selon moi fondamental de
+[00:20:53] tous les systèmes speech to speech pour
+[00:20:55] l'instant et il y en a pas beaucoup
+[00:20:57] hein. Des modèles Food Duplex, il y a
+[00:20:58] que Moshi et des modèles speech to
+[00:20:59] speech, il y a Moshi, euh il y a une
+[00:21:01] version Gemini, il y a Open AI, il y a
+[00:21:03] Xi. Euh la limitation c'est que tu
+[00:21:06] parles à un modèle qui est complètement
+[00:21:07] intégré et donc qui lui-même a
+[00:21:10] l'intelligence qu' mê à l'avoir. Souvent
+[00:21:12] ce qu'on son s'est rendu compte c'est
+[00:21:13] que la plupart des potentiels clients,
+[00:21:16] il disaient "OK, moi j'ai déjà un LM de
+[00:21:17] texte, il a un rag, il a son function
+[00:21:19] calling, il est intégré dans des bases
+[00:21:20] de données, je veux le faire parler."
+[00:21:23] Là, si tu arrives, tu leur dis pas de
+[00:21:24] problème, donnez-moi 1 an et 2 millions
+[00:21:27] d'heures de su parce que en fait dans
+[00:21:29] son dans sa représentation interne, en
+[00:21:31] fait, il y a pas de de texte jamais.
+[00:21:35] C'est vraiment de la voix vers de la
+[00:21:36] voix. Enfin même d'ailleurs même des des
+[00:21:39] samples audio vers des samples audio.
+[00:21:41] Sample audio vers audio. Exactement. Tu
+[00:21:42] peux pas du coup lui injecter du savoir.
+[00:21:44] Si en tout cas si tu le faisais, tu
+[00:21:45] devrais le faire sous forme de sample
+[00:21:46] audio.
+[00:21:46] Bah ça c'est une des frontières
+[00:21:48] justement
+[00:21:48] et c'est un des sujets sur lequel on
+[00:21:50] bosse on continue de bosser côté Quta,
+[00:21:51] pas côté gradient parce que c'est plus
+[00:21:53] long terme.
+[00:21:53] D'accord. Mais euh mais en fait la
+[00:21:56] situation actuelle c'est des systèmes.
+[00:21:58] Donc ce qu'on appelle un système cascadé
+[00:21:59] c'est je mets euh de la synthèse vocale
+[00:22:01] et de la transcription autour d'un LM et
+[00:22:03] ça me transforme en I vocal qui certes
+[00:22:05] un peu plus de latence que Moshi. Euh tu
+[00:22:07] passes de 160 mondes à entre 0,5
+[00:22:10] secondes et une seconde et tu perds ce
+[00:22:13] côté full duplex. Mais par contre, c'est
+[00:22:16] déployable en 10 minutes sur n'importe
+[00:22:18] quel LLM et franchement, ça fait
+[00:22:19] vraiment le taf quand tu le fais bien.
+[00:22:21] Et donc ça ça a une facilité de
+[00:22:23] déploiement, une customisation et tu
+[00:22:25] décorelles en fait, tu décorelles
+[00:22:26] complètement l'avancée sur
+[00:22:27] l'intelligence des modèles et l'avancée
+[00:22:29] sur la voie et tu vois maintenant il y a
+[00:22:31] nouveau GPT qui sort, bah tu mets ton
+[00:22:33] truc de voix sur GP. Ça toi toi ce que
+[00:22:35] ce que ce que enfin de ce que je
+[00:22:37] comprends, un des gros avantages, c'est
+[00:22:38] vraiment l'aspect composabilité de la
+[00:22:40] chose.
+[00:22:40] Exactement. La modularité en fait, elle
+[00:22:41] a elle a elle a un elle a elle a un coût
+[00:22:44] que j'ai mentionné, mais elle a aussi de
+[00:22:45] gros avantages. Donc en fait comme point
+[00:22:46] d'entrée pour grad en particulier pour
+[00:22:47] nous pour maintenant pas faire des des
+[00:22:49] des innovations les plus les plus
+[00:22:53] transformatives, mais faire des choses
+[00:22:54] qui sont utiles aux gens au genour le
+[00:22:56] jour. Ce qui est utile aux gens
+[00:22:57] aujourd'hui, c'est des systèmes cascadés
+[00:22:58] qui soient rapide et qui soient fiable
+[00:23:00] et qui et qui sonne naturel. En
+[00:23:02] revanche, c'est évident que euh le bout
+[00:23:06] du chemin, c'est les deux. Ouais, c'est
+[00:23:08] genre duplex, giga naturel, comme si tu
+[00:23:10] étais hôtel avec un ami mais en même
+[00:23:11] temps tu as l'intelligence du meilleur
+[00:23:13] àm derrière et donc vu que ça quand tu
+[00:23:17] enfin pour moi la manière don dont je
+[00:23:18] réfléchis toujours à mes priorités c'est
+[00:23:19] quand si c'est une évidence qu'il y a un
+[00:23:21] truc qui va être le le point final c'est
+[00:23:23] sûr qu'on va aller dans cette direction
+[00:23:24] donc onaband pas on pas on on abandonne
+[00:23:26] pas du tout le full duplex
+[00:23:28] mais
+[00:23:28] non mais il y a une incrémentalité quand
+[00:23:29] même. c'est en fait on fait ça en
+[00:23:30] parallèle. choses u aujour'hui et il y a
+[00:23:33] la phase prochaine et donc la phase
+[00:23:35] prochaine elle elle c'est un c'est un
+[00:23:36] travail de recherche fondamental
+[00:23:38] parce que justement enfin si tu veux
+[00:23:39] pour ceux qu'on qu'on a peut-être qui
+[00:23:42] sont qui découvrent un peu les les les
+[00:23:44] vocales euh quand on reprend un Siri il
+[00:23:47] y a 15 ans ou ce genre de personne enfin
+[00:23:49] de personnes tu vois ça y est je
+[00:23:51] j'anthropomorphise lesour
+[00:23:55] quand on retrouve à un Siri il y a 15
+[00:23:56] ans qu'on reprend l'exemple d'un Siri on
+[00:23:58] était quoi c'était à l'époque les
+[00:23:59] modèles ils faisaient quoi ils faisaient
+[00:24:00] du speech to text. Donc il transformait
+[00:24:02] la voix en texte. Il l'envoyait à un
+[00:24:04] système d'intelligence artificielle. On
+[00:24:06] avait pas des à l'époque mais en tout
+[00:24:07] cas voilà on interprétait
+[00:24:09] c'était des heuristiques he même tu vois
+[00:24:10] sur Alexa, tu pouvais faire des
+[00:24:11] heuristiques s truc du NLP
+[00:24:15] en fait ça franchement ça dépend. Il y
+[00:24:16] en avait c'était même pas vraiment du
+[00:24:17] spish to text. C'estd que c'était pas de
+[00:24:18] ce qu'on appelait du sp tox donc c'est
+[00:24:21] la transcription. Je parle ça me
+[00:24:22] transforme en texte. Autrefois on
+[00:24:24] appelait ça open vocabulary. Genre c'est
+[00:24:26] n'importe quoi pouvait être dit fallait
+[00:24:27] le retranscrire. D'accord.
+[00:24:28] Il y avait même plus limité que ça. Il y
+[00:24:30] avait des des systèmes, il ne pouvai
+[00:24:31] reconnaître que quelques patterns et il
+[00:24:34] retranscrivent. Ah la personne, elle a
+[00:24:35] demandé l'heure, à la personne a demandé
+[00:24:36] la date, tu vois ? Genre c'était plus
+[00:24:38] une t de classique, ça dépend. Après, il
+[00:24:39] y a eu des modèles vraiment de
+[00:24:40] transcription. C'était ça d'ailleurs le
+[00:24:42] je crois enfin j'avais entendu à
+[00:24:43] l'époque que la limitation tu sais de
+[00:24:46] l'activation tu sais des modèles qui
+[00:24:48] enfin des petits modèles en tout cas des
+[00:24:49] horistique qui tournent tu sais on
+[00:24:50] device il fallait qu'il y ait trois
+[00:24:51] syllabes c'est pour ça qu'on disait e
+[00:24:54] Google Alexa
+[00:24:58] et d'ailleurs Alex avait été choisi si
+[00:24:59] je me souviens bien ouais si je me
+[00:25:02] souviens bien Alexa ça avait été choisi
+[00:25:03] parce que
+[00:25:04] c'était un nom rare. Enfin, il y avait
+[00:25:06] peu de chance enfin c'était à la fois
+[00:25:07] c'était familier mais en même temps, il
+[00:25:08] y avait peu de risque que les gens
+[00:25:09] appellent genre leur sœur ou leurs
+[00:25:11] femmes qui s'appellent Alexa. Alex du
+[00:25:12] monde on ont on [rires] l'ont le parce
+[00:25:14] que euh
+[00:25:15] mais ça donc ça c'est ce qu'on appelle
+[00:25:16] du keyw spoting. Donc là dans ce cas-là
+[00:25:17] en fait la manière de
+[00:25:18] donc soit on reconnaît que quelques
+[00:25:19] syllabes ou quelques mots
+[00:25:20] mais en gros pour la faire courte de
+[00:25:22] toute manière OK ou tu avais de la
+[00:25:23] transcription ça dépendait et après
+[00:25:25] surtout c'était ce qu'on appelait du
+[00:25:26] natural language understanding donc
+[00:25:28] effectivement c'était des parceurs et du
+[00:25:30] système de en fait à partir d'un texte
+[00:25:32] brut tu avais pas un modèle qui pouvait
+[00:25:34] gérer une une requête arbitraire donc
+[00:25:37] c'était parcé on regardait OK ça c'est
+[00:25:38] un nom propre ça ce verbe il veut dire
+[00:25:41] ça et puis tu avais un ensemble
+[00:25:43] d'actions hyper limité genre je sais pas
+[00:25:44] moi peut-être tu pouvais changer l'heure
+[00:25:46] et passer une commande. des et ce genre
+[00:25:47] de truc et ça te mapait vers une de ces
+[00:25:50] possibilités ou sinon juste bah ça
+[00:25:52] refusait de te servir.
+[00:25:54] Et en général et après ça te refaisait
+[00:25:55] un texte, ça te réécit un texte qui
+[00:25:57] passait en texto speech.
+[00:25:58] Exactement. Et un texte to speech avec
+[00:26:00] une voix euh
+[00:26:03] euh une voix pas naturelle du tout, une
+[00:26:07] voix qui pouvait te faire une phrase ou
+[00:26:09] deux, tu vois.
+[00:26:10] Ouais. C'était un peu les voix. C'était
+[00:26:11] un peu les voix là il est 22h24, tu
+[00:26:15] vois. C'était un peu les voix un peu
+[00:26:16] très très euh
+[00:26:17] Mais pour donner un peu euh ce qui
+[00:26:19] peut-être ce qui pourrait aider notre
+[00:26:20] audience, c'est donner un peu une idée
+[00:26:21] de ce que c'est que le marché de la voix
+[00:26:23] et les applications de voix. Donc en
+[00:26:24] fait euh historiquement même d'un point
+[00:26:27] de vue application, synthèse et euh et
+[00:26:31] le cas des assistants, il était assez
+[00:26:32] marginal en réalité par rapport au au
+[00:26:34] vrai case sur la synthèse de la
+[00:26:35] transcription. La transcription c'est
+[00:26:37] beaucoup un produit stand de loin euh
+[00:26:38] genre la transcription de tu vois il a
+[00:26:40] des boîtes comme Nabla, ils font la
+[00:26:41] transcription de de de rendez-vous
+[00:26:44] médicaux. Le fait de retranscrire un
+[00:26:45] meeting là, tu as pas d'aspect
+[00:26:46] conversationnel. C'est juste il y a il y
+[00:26:48] a il y a un flux d'audio et tu veux le
+[00:26:49] retranscrire
+[00:26:50] parce que justement tu parles de Nabla
+[00:26:51] mais Alex Lebrun en 2014 8 c'était fait
+[00:26:54] racheter par Facebook à l'époque
+[00:26:55] donc voilà enfin vous enfin c'est c'est
+[00:26:57] un tout petit monde quoi c'est un c'est
+[00:26:59] un monde et maintenant il fait NLA et
+[00:27:00] maintenant il fait
+[00:27:01] on a été ensemble à Facebook il y a un
+[00:27:02] moment mais là où je dire c'était qu'il
+[00:27:04] y a il y a c'est un monde déjà qui peut
+[00:27:06] exister si tu veux en en
+[00:27:07] rien que la transcription déjà
+[00:27:08] rien que la transcription c'est
+[00:27:09] gigantesque. La synthèse aussi ça
+[00:27:11] existe. C'est un marché gigantesque.
+[00:27:12] L'essentiel d'ailleurs du marché de la
+[00:27:14] synthèse c'est juste la synthèse. les
+[00:27:15] voice agents, on en parlera ce qui est
+[00:27:17] en train de monter mais le le le gros du
+[00:27:20] marché, il s'est créé sur la synthèse
+[00:27:22] juste offline. Et la synthèse offline,
+[00:27:23] ça veut dire j'ai un texte et génère
+[00:27:24] l'audio. Et ça, par exemple, je peux le
+[00:27:26] mettre dans une pub. Tu vois, en fait,
+[00:27:27] tu peux faire plein de contenu qui n'est
+[00:27:28] pas interactif. Tu peux faire des pubs,
+[00:27:29] tu peux faire des audiobooks, tu peux
+[00:27:31] faire des podcasts, euh tu peux dans le
+[00:27:33] jeu vidéo, il y avait déjà une première
+[00:27:35] application qui était Moi, j'avais
+[00:27:37] appris ça, il y a des blog posts
+[00:27:38] intéressants là-dessus, dans le cycle de
+[00:27:39] développement d'un jeu vidéo, tu as tes
+[00:27:41] voice actor et ils enregistrent leur
+[00:27:43] voix. Et en fait au tout dernier moment,
+[00:27:45] parfois va y avoir un changement dans le
+[00:27:46] script du jeu et c'est très dur de faire
+[00:27:48] revenir les voice actors. Et donc là, tu
+[00:27:50] avec leur accord, bien entendu, tu
+[00:27:51] leuras dit "Écoutez, j'ai besoin de 50
+[00:27:53] phrases, ces 50 phrases dans ta voix et
+[00:27:54] donc avec leur accord, tu les génères".
+[00:27:56] Tu vois, ça c'était la et donc là on
+[00:27:58] n'est pas dans un dans un contenu
+[00:27:59] interactif et donc ces deux-là ça fait
+[00:28:01] un ça fait déjà des marchés 10 joint qui
+[00:28:04] sont énormes et avec plein
+[00:28:05] d'applications. Et après si tu les mets
+[00:28:07] ensemble et que tu mets un modèle qui
+[00:28:08] est vraiment intelligent au milieu et ça
+[00:28:09] en fait ça ne pouvait pas fonctionner
+[00:28:11] avant les LLM, tu vois. Donc c'est pour
+[00:28:13] ça aussi que ça émerge au moment où les
+[00:28:14] LM arrive, bah tu crées ce qu'on appelle
+[00:28:16] les agents. Et les agents euh c'est euh
+[00:28:19] des maintenant c'est plus juste tu
+[00:28:20] enregistre quelques phrases dans ton jeu
+[00:28:22] vidéo mais tu as un vrai NPC avec lequel
+[00:28:23] tu puisses interagir. C'est l'agent au
+[00:28:26] téléphone qui va t'aider. C'est un
+[00:28:29] personnage qui t'aide à faire tes
+[00:28:30] devoirs. Euh c'est un compagnon qui va
+[00:28:33] t'aider pour différentes tâches. Euh
+[00:28:35] nous les use case qu'on reçoit, ils sont
+[00:28:37] enfin franchement à chaque fois c'est
+[00:28:39] assez euh
+[00:28:42] excitant de voir la créativité des gens.
+[00:28:44] Genre il y a des il y a il y a des
+[00:28:46] boîtes qui se spécialisent maintenant
+[00:28:48] dans le dans le automatique on call.
+[00:28:50] Donc ça c'est quand tu as une
+[00:28:51] infrastructure à gérer où il y a des
+[00:28:52] problèmes. Par exemple, quand tu es à
+[00:28:54] Facebook ou Google, si tu es en call, il
+[00:28:56] y a une escalade, tu sais, c'est un peu
+[00:28:57] les comm les de
+[00:28:59] t'envoie un mail, tu réponds pas au
+[00:29:00] mail, tu reçois un SMS, tu réponds pas
+[00:29:02] SMS, on t'appelle à 3h du mat et genre
+[00:29:04] bah mec, faut que tu a régler le
+[00:29:05] problème on vient frapper chez toi.
+[00:29:07] [rires]
+[00:29:08] Mais déjà rien que ce truc d'alerte tu
+[00:29:10] vois euh bah là en fait maintenant tu as
+[00:29:12] des agents il regardent ta code base en
+[00:29:13] permanence, ils font tourner les tests
+[00:29:14] et puis il regardent sa foire. Bah
+[00:29:16] plutôt que juste toi le truc de base
+[00:29:19] c'est je t'envoie un mail avec le log
+[00:29:20] mais ça c'est pas imagine il y a plein
+[00:29:22] de d'erreurs en cascade. Euh là en fait
+[00:29:24] il analyse les logs, il analyse la
+[00:29:25] situation, il essaie de comprendre la
+[00:29:26] source potentielle du problème et ce
+[00:29:27] qu'il peut faire et il te passe un coup
+[00:29:28] de fil et il te dit écoute là il y a un
+[00:29:30] problème sur la code base le truc ça
+[00:29:31] c'est down, ça c'est down, ça c'est up
+[00:29:33] et voilà mes recommandations, tu vois ?
+[00:29:34] Et ça, moi j'ai vu ça, ce genre de use
+[00:29:35] case et c'est et tu vois tout ça, ça se
+[00:29:38] et là ce marché là de ce qu'on appelle
+[00:29:39] les agents vocaux, lui il est en train
+[00:29:41] d'exploser et en fait et la voit comme
+[00:29:43] interface tu vois comme interface tu
+[00:29:45] vois pour interagir avec une application
+[00:29:47] tout ça que c'est en tant qu'utilisateur
+[00:29:48] la voix pour la voix comme interface
+[00:29:50] c'est le graign qui
+[00:29:52] mais c'est une évidence c'estàd que donc
+[00:29:54] déjà on on parle on parle genre tro ou
+[00:29:56] quatre fois plus vite qu'on ne qu'on ne
+[00:29:58] tape. Ça dépend des gens parce qu'il y a
+[00:30:00] des gens qui passent très longtemps
+[00:30:01] quand mme quand même
+[00:30:02] il y a des gens qui met des fois x de
+[00:30:03] sur YouTube he qu
+[00:30:04] ouais mais tu vois ouais mais imagine tu
+[00:30:05] imagine tu te foires dans ce que tu dis
+[00:30:07] et tu veux revenir en arrière juste tu
+[00:30:08] continues tu as pas besoin d'passer de
+[00:30:10] tu vois et euh et il y a et il y a et au
+[00:30:13] fond en réalité le gros avantage de la
+[00:30:15] voix c'est que tu peux réfléchir pendant
+[00:30:17] que tu le fais c'est résilient tu vois
+[00:30:18] même ça aide le processus de de
+[00:30:20] réflexion de s'exprimer de de divaguer
+[00:30:22] un peu
+[00:30:23] mais ça c'est incompatible avec la
+[00:30:25] fragilité d'un système d'IA qui va péter
+[00:30:27] un cap toutes les 2 secondes parce que
+[00:30:29] tu l'as interrompu.
+[00:30:30] Moi ce que je pas, tu vois, par exemple
+[00:30:31] dans les dans les dans les LMLM, tu vois
+[00:30:32] dans le prompting aujourd'hui,
+[00:30:34] ça me fait chier parce que je dois
+[00:30:36] écrire tout un tout un pavé. Je sais pas
+[00:30:39] exactement ce que je veux encore.
+[00:30:40] J'aimerais avoir le côté itératif pour
+[00:30:42] arriver à
+[00:30:43] exement. Donc moi quand je fais des
+[00:30:44] lives démo, donc mes lives démo comme
+[00:30:45] j'avais fait às sur scène, donc je je
+[00:30:48] j'ai créé un agent qui est en fait un
+[00:30:49] prompte et euh et je dis voilà, tu as
+[00:30:52] accès à ce catalogue de voix. Elles ont
+[00:30:53] ses caractéristiques. Donc si je te
+[00:30:54] demande une voix qui sonne comme ça, bah
+[00:30:55] tu pourras aller la chercher là-dedans.
+[00:30:56] Euh tu peux jouer sur le robot ce type
+[00:30:58] d'émotion. Euh mais tu vois, c'est pour
+[00:31:01] générer ce prompt. Je fais des tests,
+[00:31:03] c'est pas ouf. Donc je je vais aller
+[00:31:05] prendre un LNM genre Gemini et je dis
+[00:31:07] "OK, voici mon prompte qui est censé
+[00:31:08] contrôler Unia pour un robot mais voilà
+[00:31:10] les là ça a foiré ça. Donc tu me le
+[00:31:12] refais, il me refait le prom, je reteste
+[00:31:13] et en fait taper tout ça à chaque fois.
+[00:31:16] Euh moi ce en quoi je crois beaucoup,
+[00:31:18] c'est un truc qui écoute passivement qui
+[00:31:20] est juste là. Euh, il comprend qu'il
+[00:31:23] faut pas t'embêter si tu es en train de
+[00:31:25] parler à ton collègue ou si tu es en
+[00:31:26] train de faire autre chose. Mais par
+[00:31:27] contre, il est toujours là et tu es là,
+[00:31:29] tu vois, tu peux faire une tâche genre
+[00:31:32] toi tu es en train de coder, tu dis "Ah
+[00:31:33] ouais, au passage faut que tu me fixes
+[00:31:35] ce truc, va regarder et dis-moi si
+[00:31:37] machin il a fait tel truc." Et et tu
+[00:31:39] vois et donc tu es dans une tu es dans
+[00:31:41] une conversation qui est longue, qui est
+[00:31:43] pas structurée et qui juste là, je pense
+[00:31:46] te simplifie la vie énormément. Donc en
+[00:31:47] tout cas, nous la thèse qu'on a
+[00:31:49] profondément, c'est que la la barrière à
+[00:31:51] l'adoption, c'est une barrière
+[00:31:52] technique, c'est une barrière
+[00:31:53] qualitative et que au fond, dans plein
+[00:31:56] de cas, euh
+[00:31:58] l'interface naturelle c'est la voie. Il
+[00:32:00] y a des cas où c'est forcément si tu es
+[00:32:03] en train de tu demandes des tu demandes
+[00:32:04] une un oneeliner pour faire des
+[00:32:06] conversations des conversions complexes
+[00:32:08] avec FFMpeg. Oui, le truc il va pas te
+[00:32:10] il va pas t'épeler la commande mais à
+[00:32:12] part ça l'essentiel des interactions
+[00:32:13] elle serait plutôt destinée à intervenir
+[00:32:14] via la voix. Tu peux figer après une
+[00:32:16] fois que tu as atteint le
+[00:32:18] le but dire maintenant que je sais ce
+[00:32:20] que je veux parce que moi c'est toujours
+[00:32:21] mon problème tu vois c'est c'est ce côté
+[00:32:23] je sais pas encore ce que je veux au
+[00:32:24] début tu vois j'itère j'interagis
+[00:32:27] j'explore j'ai des nouvelles infos
+[00:32:28] j'intègre et tout et à la fin quand ça y
+[00:32:30] est j'ai atteint machin bah typiquement
+[00:32:32] dire ok c'est bon maintenant fais-moi
+[00:32:34] quelque chose que je peux réutiliser
+[00:32:36] peut-être soit pour une prochaine
+[00:32:37] conversation soit pour figer un peu plus
+[00:32:39] parce que voilà maintenant on a j'ai
+[00:32:40] atteint le mon 1 quoi.
+[00:32:43] Ça c'est un Warfow qui est quand même
+[00:32:45] très très intéressant
+[00:32:46] parce que toi tu es early adopteur de
+[00:32:47] toutes les Alexa, de tous les homes
+[00:32:49] assistants. Moi, j'ai la première Alexa,
+[00:32:52] je l'ai importé des États-Unis et tout.
+[00:32:53] Euh ah et moi je suis à je suis je suis
+[00:32:56] à fond à fond parce que après bon, je
+[00:32:57] suis un enfant des années 80 et début
+[00:33:00] 90. Donc moi si tu veux le côté90
+[00:33:03] ce matin, on parlait déjà Johnny F et
+[00:33:05] tout
+[00:33:05] ton expérience fait que tu as l' [rires]
+[00:33:07] Non mais tu vois ça c'est un peu pour
+[00:33:08] moi le le [raclement de gorge] le robot
+[00:33:10] qui parle c'est un peu voilà la machine
+[00:33:12] qui parle d'ailleurs mais voilà il y a
+[00:33:14] toujours eu ce côté j'ai toujours trouvé
+[00:33:15] la voix parce que quand quand je parle
+[00:33:17] on me dit tout le temps tu parlis tu vas
+[00:33:19] tu parles dans tous les sens mais c'est
+[00:33:20] comme ça que je réfléchis
+[00:33:22] et et en fait ce côté de devoir
+[00:33:24] sérialiser ma ma pensée dans mon cas est
+[00:33:27] extrêmement réducteur j'ai j'ai beaucoup
+[00:33:29] de
+[00:33:31] Euh et je et quand je dois communiquer
+[00:33:33] quelque chose, c'est pas forcément le
+[00:33:34] mieux la voix, mais quand je sais pas
+[00:33:36] exactement où je vais et justement je
+[00:33:37] veux interagir, c'est de loin pour moi
+[00:33:41] le le média le plus le plus efficace.
+[00:33:43] Donc c'est vraiment tu vois ce
+[00:33:44] et il y a un exemple je pense qui qui où
+[00:33:47] où l'évidence elle est telle que il y a
+[00:33:48] même pas de débat c'est euh donc là moi
+[00:33:52] j'ai découvert les bureaux de uma tout à
+[00:33:54] l'heure.
+[00:33:55] Uma la start-up qui fait des robots
+[00:33:56] humanoïdes françaises
+[00:33:59] qui sont juste à côté puisquon est tous
+[00:34:01] à néon noir. Et donc les robots
+[00:34:03] humanoïdes euh un jour ils seront dans
+[00:34:06] les usines, ils seront dans la société,
+[00:34:07] ils seront peut-être chez les gens. Euh
+[00:34:10] tu vas faire quoi ? tu vas taper sur ton
+[00:34:11] clavier pour communiquer avec [rires]
+[00:34:12] ton robot. Enfin, tu vois, c'est une
+[00:34:13] évidence que l'intéressence
+[00:34:18] que l'interaction sera sera vocale, tu
+[00:34:20] vois. Et euh et celui-là cet aspect en
+[00:34:23] plus
+[00:34:23] Nestor Nestor [rires]
+[00:34:25] ramène-moi un café s'il te plaît.
+[00:34:26] Oui monsieur.
+[00:34:27] Cet aspect robotique, je pense qu'il va
+[00:34:28] être très il va être très excitant parce
+[00:34:30] que il va il va mettre à l'épreuve les
+[00:34:32] gens comme moi et nos concurrents, enfin
+[00:34:36] mon équipe et nos concurrents. Parce que
+[00:34:38] là maintenant, tu as tu as un robot dans
+[00:34:40] une usine où il y a une personne qui lui
+[00:34:43] qui lui balance un ordre de 10 m pendant
+[00:34:46] que un autre est en train de lui parler
+[00:34:47] et que tu as les machines qui font du
+[00:34:48] bruit et tout et lui à comprendre cette
+[00:34:49] scène complexe et ce qui est en train de
+[00:34:50] se passer et qu'est-ce qu'il est censé
+[00:34:51] faire dans tout ce dans tout ce bordel.
+[00:34:53] Mais vous aviez fait une démo, je me
+[00:34:54] souviens avec Qutai où euh à une grosse
+[00:34:57] soirée, il y avait de la musique.
+[00:34:59] Ouais.
+[00:34:59] Euh ouais. On était devant Kavinski,
+[00:35:02] genre on était à 56 de Kavinski et on
+[00:35:04] parlait et ça nous traduisait en temps
+[00:35:05] en temps réel avec genre nous on
+[00:35:07] entendait rien du tout. Je l'ai même
+[00:35:08] fait à côté d'un marteau pickur, ça
+[00:35:09] marchait pas mal.
+[00:35:09] Le truc, on entend très bien, tu vois.
+[00:35:11] [rires] Moi, je me rappelle parce que
+[00:35:12] dans mes jeunes années, j'ai travaillé
+[00:35:13] au McDo, tu vois, et en cuisine. Et il
+[00:35:16] il s'inspirait des tech des techniques
+[00:35:18] technologies, j'allais dire des
+[00:35:19] techniques de sous-marin où tu devais
+[00:35:20] tout répéter, tu vois, pour être sûr. En
+[00:35:22] fait, il y avait tellement de bruit,
+[00:35:22] tellement d'instructions qui partaient
+[00:35:23] dans tous les sens. On disait par
+[00:35:25] exemple, ennemoi trois trois Mac, trois
+[00:35:27] Big Mac, tu dis "OK, trois Big Mac". Tu
+[00:35:29] vois ?
+[00:35:30] Et donc tu devais toujours répéter pour
+[00:35:31] être sûr que la connexion était bien
+[00:35:32] passée, que tu avais bien reçu l'ordre,
+[00:35:33] mais en même temps parce que tu avais
+[00:35:34] des informations qui faisaient dans tous
+[00:35:35] les sens. Donc si un jour on veut des
+[00:35:37] robots industriels ou qui font des
+[00:35:38] tâches
+[00:35:40] du terrorisme quoi, en tout cas, il
+[00:35:41] faudra qu'il comprennent tout le contex.
+[00:35:43] Mais en fait surtout ce qu'il faut
+[00:35:43] comprendre c'est que faut aussi voir.
+[00:35:45] Bon moi
+[00:35:48] à Quta et pareil pareil à Gadium, on a
+[00:35:51] eu beaucoup de goûts pour la prise de
+[00:35:52] risque avec les démos sur scène avec
+[00:35:53] l'acoustique d'une salle que tu connais
+[00:35:55] pas et cetera et
+[00:35:57] ça a toujours marché.
+[00:35:58] Ça a toujours marché. Ouais, ça a
+[00:36:00] toujours marché jusqu'ici et euh
+[00:36:02] mais quand même c'est un setting où je
+[00:36:05] suis le seul interlocuteur. Donc nous
+[00:36:06] déjà on est on fait des truc vraiment
+[00:36:07] dans des conditions acustiques
+[00:36:09] complexes. Toutes les démos que tu vois
+[00:36:11] des I vocal, c'est quelqu'un qui est
+[00:36:13] dans un qui est tout seul dans une
+[00:36:14] chambre ou dans un bureau et qui parle à
+[00:36:16] 10 cm de téléphone.
+[00:36:18] Euh là, imagine maintenant ton robot, il
+[00:36:20] est dans il a il a un il a une une plein
+[00:36:23] de micros qui vont vraisembablement être
+[00:36:25] localisés autour de autour de la tête.
+[00:36:28] Tous chacun capte le son dans
+[00:36:29] différentes directions. Tout ça s'émergé
+[00:36:31] et tu as des sources sonores qui
+[00:36:33] viennent de partout qui sont des
+[00:36:34] machines qui sont des personnes et
+[00:36:35] cetera et tu as une conversation de tu
+[00:36:38] as toute la journée dans l'usine où faut
+[00:36:40] te souvenir que bah la personne qui t'a
+[00:36:42] parlé à tel point dans l'espace à 8h du
+[00:36:45] matin en fait c'est ton collègue Alain
+[00:36:46] qui maintenant il est en poste mais
+[00:36:48] c'est lui et malgré le bruit faut te
+[00:36:50] souvenir parce que c'est parce que pour
+[00:36:52] que tu fasses le lien sémantique entre
+[00:36:53] le message du matin et le message de
+[00:36:54] l'aprèm faut faire mais toi ça d'un
+[00:36:56] point de vue scientifique
+[00:37:00] On est nulle part. Et quand je dis on,
+[00:37:01] c'est l'humanité est nulle part.
+[00:37:02] C'est-à-dire que tu prends toutes les
+[00:37:04] labos de speech au monde. Ce sujet, il
+[00:37:06] est pas du tout il est pas du tout
+[00:37:08] résolu. Il est pas du tout résolu parce
+[00:37:09] que collecter des données naturel, c'est
+[00:37:11] hyper chaud parce que il a la la
+[00:37:13] complexité du problème est énorme. Et
+[00:37:15] nous, on bosse on bosse aussi en
+[00:37:18] recherche sur ces sujets. Mais tu vois,
+[00:37:21] sur le long terme, là où je vais en
+[00:37:22] revenir là-dedans, c'est parce que on
+[00:37:24] sent une petite musique qui commence à à
+[00:37:25] poindre de la part de de certains de nos
+[00:37:27] compétiteurs que le chemin technologique
+[00:37:30] de la voie, il serait fini et qu'en fait
+[00:37:31] maintenant c'est ce qu'on appelle la
+[00:37:33] communisation et qu'en fait le secret de
+[00:37:36] différenciation
+[00:37:37] d'une boîte DI, c'est le produit. Euh
+[00:37:41] mais c'est pas vrai en fait. plus on se
+[00:37:43] rapproche de
+[00:37:45] vraiment quelque chose qui serait au
+[00:37:46] même niveau des humains, plus faire le
+[00:37:48] moindre le moindre centimètre de progrès
+[00:37:50] est difficile et exige une expertise. En
+[00:37:52] fait,
+[00:37:53] c'est de plus en plus difficile quand tu
+[00:37:54] te rapproches.
+[00:37:56] Mais encore je trouve dans dans les I
+[00:37:58] pour moi était vraiment alors sur la sur
+[00:38:02] la partie interaction après sur la
+[00:38:04] partie on va dire intelligence c'était
+[00:38:06] un petit modèle
+[00:38:07] voilà mais sur la partie interaction on
+[00:38:09] avait vraiment franchi la vallée du
+[00:38:11] malaise quoi. Ouais.
+[00:38:13] Euh là où aujourd'hui la les modèles
+[00:38:16] mais pour des raisons assez
+[00:38:17] fondamentales comme tu nous expliquais
+[00:38:19] sont encore alors c'est mieux, on s'en
+[00:38:22] accommode mais on n'est pas encore passé
+[00:38:25] au moment on n pas encore passé ce truc
+[00:38:27] là et en effet l'effort il va être
+[00:38:29] colossal
+[00:38:29] mais de toute façon
+[00:38:30] il y a tout à faire ça
+[00:38:32] a tout à faire et aussi mais en fait ce
+[00:38:33] qui est intéressant c'est c'est le
+[00:38:34] constat c'est du coup il y a ce dernier
+[00:38:36] ma à faire et il est extrêmement
+[00:38:39] complexe
+[00:38:40] Euh
+[00:38:42] faut toujours être optimiste en I parce
+[00:38:44] que alors s'il y en a bien qui se font
+[00:38:46] qui prennent cher, c'est quand même les
+[00:38:47] pessimistes en je pas les gens qui
+[00:38:49] disent "Non mais ça va pas marcher et
+[00:38:50] genre 6 mois après c'est résolu". C'est
+[00:38:52] les optimistes enfin ils prennent cher.
+[00:38:54] Ils prennent cher d'un point de vue
+[00:38:55] réputation bas mais les autres ils
+[00:38:56] prennent cher aussi ceux qui ont été
+[00:38:58] optimistes. Ceux qui ont été
+[00:38:59] optimistement mais en fait euh donc moi
+[00:39:01] ce que je vous présente comme des je dis
+[00:39:04] que c'est difficile mais on va le faire
+[00:39:06] et ça va être fait et ça va être fait
+[00:39:08] pas horizon 5 ans. Ça va être fait dans
+[00:39:10] les dans l'année ou dans les 2 ans que
+[00:39:12] sais-je quelque chose comme ça.
+[00:39:13] Et mais mais ce qui est intéressant
+[00:39:15] c'est que pour moi c'est là que va se
+[00:39:16] jouer la bataille où nous on veut être
+[00:39:18] principalement parce qu'au fond Gradium
+[00:39:20] ce qui s'est passé c'est que nous on a
+[00:39:21] fait QA en tant que euh laboratoire
+[00:39:24] habit non lucratif parce que pour nous
+[00:39:26] un environnement de recherche
+[00:39:27] fondamentale c'est l'environnement le
+[00:39:29] plus propice à faire des inventions qui
+[00:39:31] peuvent vraiment transformer les choses
+[00:39:33] parce que seul un chercheur peut se dire
+[00:39:34] "OK on va abandonner tout ce qu'on a
+[00:39:35] fait jusqu'ici on va tout repenser from
+[00:39:36] scratch et le meilleur exemple de ça
+[00:39:38] c'est les Transformers donc
+[00:39:39] l'architecture des LLM ça a été inventé
+[00:39:41] à Google ça a été inventé pour pour la
+[00:39:42] traduction automatique, mais ça a pas
+[00:39:44] été inventé par Google Translate, ça a
+[00:39:45] été inventé à Google Brain par des gens
+[00:39:47] qui parce que Google Translate, ils
+[00:39:49] avaient un produit qui marchait si tu
+[00:39:50] veux. Donc ils pouvaient pas se dire
+[00:39:50] "Bon les gars, on va pendant 1 an, on
+[00:39:52] arrête de faire de du progrès et on fait
+[00:39:54] un truc qui a peut-être des chances de
+[00:39:55] ne pas marcher." Les gens de Google
+[00:39:56] Brain, ils étaient on était payés pour
+[00:39:57] ça, tu vois. ont été payés pour prendre
+[00:39:59] des risques et faire des choses qui
+[00:40:00] avaient peu de chance de marcher. Mais
+[00:40:01] une fois que tu as un truc qui marche,
+[00:40:02] bah ça te fait les LM quoi. Donc euh
+[00:40:03] [rires]
+[00:40:03] Ouais. Bah c'est et donc euh et
+[00:40:06] les optimistes, ils ont raison quoi.
+[00:40:08] Euh et mais donc ce qui intéressant
+[00:40:11] c'est que moi j'ai vu cette dynamique,
+[00:40:12] je l'ai vu je l'ai vu à Facebook bien
+[00:40:13] entendu aussi avec Facebook research et
+[00:40:15] cetera et euh et donc on s'est dit "OK,
+[00:40:17] on quand on faut qu'on vraiment que il
+[00:40:19] faut que ce soit une nonre profite parce
+[00:40:19] qu'il faut pas qu'on soit distrait par
+[00:40:21] du produit, il faut pour faire de la
+[00:40:22] recherche fondamentale euh qui va nous
+[00:40:24] permettre d'avancer et euh et ça nous a
+[00:40:27] permis de prendre des risques et se
+[00:40:28] mettre sur des choses et d'être toujours
+[00:40:29] les premiers." Moi on était les premiers
+[00:40:30] à faire les conversationselles. Ibiki
+[00:40:31] c'est le modèle de de traduction de voix
+[00:40:33] qu'on a fait. On a été les premiers le
+[00:40:34] truc qui tourne sur téléphone, il est
+[00:40:35] sorti 1 an avant euh la contrepartie de
+[00:40:38] de d'Apple. Donc tu vois et tout ça
+[00:40:40] c'est fait avec des équipes de deux à
+[00:40:41] quatre personnes quoi, tu vois. Donc et
+[00:40:44] donc c'était le contexte vraiment et la
+[00:40:46] mission qu'on s'est donné. Et ce qui est
+[00:40:46] intéressant, c'est qu'on a commencé à
+[00:40:47] avoir recevoir de l'attraction de de
+[00:40:49] développeurs de jeux vidéos, de boîtes
+[00:40:51] de call center et cetera qui disaient
+[00:40:53] "Ah mais vos trucs sont super
+[00:40:54] intéressant pour nous, ils ont plus de
+[00:40:56] potentiel que les solutions commerciales
+[00:40:57] existantes."
+[00:40:58] Et là, si tu veux, on s'est retrouvé
+[00:40:59] dans la situation où euh par contre,
+[00:41:01] c'est pas la mission d'une non profit de
+[00:41:04] faire toutes les langues studio quality,
+[00:41:06] euh gérer tous les cas difficiles, genre
+[00:41:08] prononcer les adresses email et tu vois
+[00:41:11] ce il y a il y a il y a le il y a
+[00:41:13] l'innovation scientifique, c'est ça fait
+[00:41:14] partie du truc mais après il y a quand
+[00:41:16] même la robustesse d'un modèle qui doit
+[00:41:18] aller en prode et qui doit être fiable à
+[00:41:20] des échelles gigantesques. Ça c'était
+[00:41:22] une mission qui a l'au-delà. Et donc on
+[00:41:23] a créé Gradium
+[00:41:25] pour combler ce mile parce qu'en fait ce
+[00:41:27] qui s'est passé c'est que les
+[00:41:28] [raclement de gorge] modèles de rien que
+[00:41:30] le codec de Moshi, il est téléchargé 1,5
+[00:41:32] million de fois par mois.
+[00:41:35] Euh dès qu'on parle à une start-up de
+[00:41:36] voix, elle l'utilise. Euh [rires]
+[00:41:39] ouais
+[00:41:39] et euh et en même temps ce qui s'est
+[00:41:41] passé c'est qu'il y a eu des start-ups
+[00:41:42] de voix qui ont levé beaucoup d'argent,
+[00:41:45] qui ont fait énormément de buzz sur le
+[00:41:48] vocal et après qui nous contact en
+[00:41:49] disant "Ah ouais, j'utilise vos model
+[00:41:50] open source. Est-ce que vous pourriez
+[00:41:52] nous aider à améliorer ça, ça et ça et
+[00:41:53] cetera ? et tu vois la checklist et tu
+[00:41:56] te dis en fait ça fait 8 mois qu'ils
+[00:41:57] sont en train de galérer avec ça et nous
+[00:41:59] on peut le faire en une semaine et là tu
+[00:42:00] te retrouves avec une dissonance
+[00:42:01] connctive qui est ce dernier ma
+[00:42:04] c'est pas pour eux pas pour toi ouais du
+[00:42:05] coup en plus
+[00:42:06] mais c'est surtout tu dis ce dernier
+[00:42:07] maile visiblement c'est un mile
+[00:42:08] technique tu vois qui de mieux placé que
+[00:42:11] nous pour le pour le faire et donc du
+[00:42:13] coup on a décidé enfin c'était
+[00:42:15] c'était invraisemblable de de pas saisir
+[00:42:17] cette opportunité et je pense qu'on a
+[00:42:18] créé une boîte pour la probablement les
+[00:42:20] meilleures raisons qui existent de enf
+[00:42:22] moi c'est ma première boîte je crée un
+[00:42:23] labo avant Mais mais on a créé une boîte
+[00:42:25] parce qu'on a vu tellement de
+[00:42:26] sollicitations, on s'est dit "Vas-y les
+[00:42:27] gars là franchement c'est pas possible,
+[00:42:28] on peut pas laisser ça comme ça."
+[00:42:29] Et justement d'un point de vue état de
+[00:42:31] l'art technique parce que là Qai
+[00:42:33] continue he c'est Alabs qui continue,
+[00:42:34] Gradium devient le bras commercial un
+[00:42:37] peu et pour faire les features
+[00:42:39] commerciales aussi les fitures
+[00:42:40] commerciales truc d'un point de vue
+[00:42:41] technique parce que je sais que beaucoup
+[00:42:42] de gens vous posé les questions. L'état
+[00:42:43] de l'art c'est quoi les les modèles de
+[00:42:45] Qai moshi c'est quoi ? C'est combien de
+[00:42:46] paramètres ? C'est combien de langues ?
+[00:42:48] C'est combien de latence ?
+[00:42:50] Ouais. Alors, l'état de l'art, c'est
+[00:42:53] il y a il y a trois grandes familles de
+[00:42:55] modèles en gros. Il y a les modèles de
+[00:42:56] transcription, les modèles synthèse et
+[00:42:57] les modèles speech to speech. Pour la
+[00:42:59] pour la synthèse,
+[00:43:01] nous en terme de prononciation, pour
+[00:43:03] l'instant, on s'est concentré surtout
+[00:43:04] sur des langues européennes. Donc, on
+[00:43:05] fait français, anglais, allemand,
+[00:43:06] portugais, espagnol. Mais c'est assez
+[00:43:08] facile d'intégrer une nouvelle langue.
+[00:43:09] Vous voulez surtout se concentrer sur
+[00:43:11] bien faire un un ensemble limité de
+[00:43:14] langues où il y a déjà une très forte
+[00:43:15] activité. geéorgien euh tout ça. [rires]
+[00:43:18] Euh la latence, on est euh de quelques
+[00:43:21] centaines de millisecondes. Euh et donc
+[00:43:23] ça, cette partie-là, elle est déjà euh
+[00:43:26] en fait, donc on a commencé la boîte en
+[00:43:27] septembre et euh en en 3 mois, on a
+[00:43:31] réalise un modèle de transcription
+[00:43:33] streaming et un modèle de synthèse
+[00:43:34] streaming qui sont compétitifs avec la
+[00:43:37] Et quand je dis compétitif, c'est ils
+[00:43:39] sont meilleurs sur certaines métriques.
+[00:43:40] Par exemple, le voice cloning, on est
+[00:43:42] vraiment les champions du monde et ils
+[00:43:43] sont moins bons sur d'autres. Euh la
+[00:43:44] latence, on est encore en train de
+[00:43:45] l'améliorer. Il y a des points sur
+[00:43:46] lesquels on n' pas autant de une telle
+[00:43:48] couverture de langue. Mais le but
+[00:43:49] c'était de catchup techniquement, le
+[00:43:51] faire en 3 mois.
+[00:43:52] Ouais, ça met ça pose un peu le game. Ça
+[00:43:53] pose le
+[00:43:54] euh nos concurrents, ils ont mis entre 1
+[00:43:56] et 2 ans à atteindre ce point. Après, on
+[00:43:59] a compris aussi que c'est plus 2023
+[00:44:00] qu'on a créé Qutil la frénésie de prenez
+[00:44:04] l'argent et et et faites de la recherche
+[00:44:06] et et ça peut prendre du temps. Oui,
+[00:44:08] pour un laboratoire non profit.
+[00:44:11] Gradium, c'est une start-up. C'était
+[00:44:13] important pour nous de montrer que bien
+[00:44:14] qu'on soit tous des tous les fondateurs
+[00:44:16] des geeks PhD en EA avenir de métapma et
+[00:44:19] cetera, que là on a compris que notre
+[00:44:21] boulot c'était de faire du business et
+[00:44:22] qu'on le fait sérieusement et que euh et
+[00:44:25] qu'en plus il y a si tu veux il y a une
+[00:44:27] ambiance de vélocité euh globale, tu
+[00:44:30] vois, où tout le monde montre des
+[00:44:32] trajectoires exponentielles de revenus
+[00:44:33] et cetera. Nous, c'était important de
+[00:44:34] montrer que on rentrait dans cette
+[00:44:36] course et on voulait rentrer
+[00:44:38] on voulait rentrer vraiment vénère dans
+[00:44:40] la course quoi. Donc ça c'était la
+[00:44:41] synthèse tu disais
+[00:44:43] et la transcription pareil la
+[00:44:44] transcription donc là nous nos modèles
+[00:44:46] ils ont la ils ont la détection de tour
+[00:44:48] de parole genre qui donc il détecte que
+[00:44:50] tu as fini de parler et ça typiquement
+[00:44:52] c'est quelque chose qui est séparé et
+[00:44:53] donc qui rend un truc très fragile parce
+[00:44:54] que c'est un tout petit modèle et donc
+[00:44:55] dès qu'il va y avoir du bruit il va
+[00:44:56] réagir et nous en fait on l'a intégré
+[00:44:58] quand même à la partie sémantique.
+[00:45:01] C'estd que c'est le modèle de
+[00:45:03] transcription
+[00:45:04] quand il écrit ce que tu ce que tu dis,
+[00:45:06] il est entraîné à prédire que par
+[00:45:09] exemple que ce que tu es en train de
+[00:45:10] dire c'est une question et que c'est
+[00:45:12] assez facile d'anticiper que ta question
+[00:45:13] elle va finir dans deux ou trois mots en
+[00:45:15] fonction de ta pros audiodie et cetera.
+[00:45:16] Tu vois rien que par rapport à
+[00:45:17] l'intonation, c'est ce qu'on appelle la
+[00:45:19] phonotactique, c'est que tu vois toi
+[00:45:20] dans ton cerveau, quand tu poses une
+[00:45:21] question, tu as anticipé le nombre de
+[00:45:23] mots et donc tu as ton cerveau, il a
+[00:45:24] anticipé la trajectoire de prosodie et
+[00:45:26] donc toi tu la suis. Et moi en fait mon
+[00:45:27] modèle, il essaie de prédire ça parmi
+[00:45:29] d'autres choses euh pour dire "OK, dès
+[00:45:31] que tu as fini genre il est capable de
+[00:45:33] ou même un peu avant de de le prédire et
+[00:45:34] ça ça nous fait ça nous réduit la
+[00:45:35] latence de temps
+[00:45:36] faut l'entraîner sur les hommes
+[00:45:37] politiques là." Tu sais quand ils font
+[00:45:38] les effets tunnels, tu crois qu'ils ont
+[00:45:39] fini ? Hop et hop [rires] là. Ce qui est
+[00:45:41] quand même assez assez intéressant dans
+[00:45:42] ce que tu dis. Enfin, en tout cas, ce
+[00:45:43] qui ce qui m'intéresse, c'est que
+[00:45:44] clairement on voit que voilà au au
+[00:45:47] niveau de l'industrie mais de manière
+[00:45:48] générale sur les a hein, de toute façon,
+[00:45:49] il y a un sujet, on met tous les potard
+[00:45:51] à 10 et puis après on casse, on met un
+[00:45:52] 11 12 et tout donc en fait tout le monde
+[00:45:54] rajoute des chevaux. Vous vous arrivez,
+[00:45:56] on dit "Non, mais en fait c'estagit pas
+[00:45:58] de rajouter des chevaux, il s'agit de de
+[00:46:00] d'inventer la voiture quoi." Euh et
+[00:46:03] exactement et alors ça en plus
+[00:46:04] honnêtement c'est une situation euh
+[00:46:08] est-ce que c'est une bonne ou une
+[00:46:08] mauvaise situation ? C'est une
+[00:46:09] excellence [rires] situation. Une bonne
+[00:46:10] ou une mauvaise situation ? Vous savez,
+[00:46:12] moi je crois pas qu'il y ait de bonnes
+[00:46:13] ou de mauvaise situation,
+[00:46:15] mais surtout vous vous pointez pas en
+[00:46:16] disant il faut inventer la voiture, vous
+[00:46:17] vous pointez avec la bagnole en disant
+[00:46:19] au fait c'est une excellente situation
+[00:46:21] parce que parce qu'en fait nos modèles
+[00:46:22] ils sont ils sont tout petits, ils font
+[00:46:24] entre 1 et 3 milliards de paramètres
+[00:46:26] parce que ça sert à rien de faire des
+[00:46:27] gros modèles. Faut qu'il soit rapide,
+[00:46:28] faut qu'il soit léger, faut qu'il batche
+[00:46:30] et cetera et donc euh on a on a
+[00:46:34] l'opportunité d'expérimenter vraiment
+[00:46:36] des idées. Et même côté gradium, on fait
+[00:46:38] quand même de la recherche, elle est
+[00:46:39] plus focus sur de l'impact mais on a
+[00:46:41] plein d'innovations que qu'on avait pas
+[00:46:43] fait côté Qutai qui pour pousser la
+[00:46:45] latence toujours plus pour pousser la
+[00:46:47] précision et cetera et en fait c'est
+[00:46:49] beaucoup plus le cycle d'itération pour
+[00:46:50] nous sur les modèles de voie il est
+[00:46:52] beaucoup plus facile parce que les
+[00:46:52] modèles ils s'entraînent ils
+[00:46:53] s'entraînent en quelques jours.
+[00:46:54] Ouais parce que tout le monde se fait
+[00:46:55] chier avec des trucs.
+[00:46:56] Tu peux entraîner plein de modèles en
+[00:46:57] parallèle. Tu peux faire des tu peux
+[00:46:58] faire des des grid search. Tu vois les
+[00:47:00] les grid search donc grid search c'est
+[00:47:02] chercher les hyperparamètres. Euh moi
+[00:47:04] quand j'ai commencé le deep learning,
+[00:47:06] déjà je faisais du deep learning genre
+[00:47:07] il y avait d'autres il y avait plein
+[00:47:09] d'autres catégories. Euh bah tu as une
+[00:47:12] idée, tu testais 200 combinaisons de
+[00:47:14] c'était tellement léger à entraîner, tu
+[00:47:15] 200 combinaisons en parallèle de de
+[00:47:17] paramètres quand tu entraînes dans LM
+[00:47:18] aujourd'hui c'est pour ça que fo moi
+[00:47:22] c'est ce que j'utilise pour justifier un
+[00:47:24] peu le côté quelque part justifier le
+[00:47:25] côté démesuré de certaines compensations
+[00:47:27] dont on a entendu parler dans les gafam
+[00:47:29] c'est que pour moi c'est un peu genre
+[00:47:30] Pacifique rim évangéli tu as genre tu as
+[00:47:32] une machine [rires]
+[00:47:34] et il y a genre une personne qui va
+[00:47:35] cliquer sur le truc
+[00:47:36] ouais
+[00:47:37] et il faut qu'il ait genre l'inspiration
+[00:47:38] divine de des hyperparamètres parce que
+[00:47:40] tu peux pas t'entraîner. Cha chaque
+[00:47:42] training est tellement coûteux et
+[00:47:43] tellement long avant d'avoir une réponse
+[00:47:45] est-ce que ça marche ou pas.
+[00:47:46] Euh donc bien sûr les gens trouvent des
+[00:47:47] solutions, il ils essayent de faire des
+[00:47:49] scaling loss pour voir est-ce que si on
+[00:47:50] expérimente à petite échelle ça va
+[00:47:51] généraliser grosse échelle et cetera.
+[00:47:53] Mais c'est quand même beaucoup plus
+[00:47:55] compliqué de repenser. C'est pour ça
+[00:47:56] d'ailleurs si tu regardes
+[00:47:57] ch on cherche des magiciens là, on
+[00:47:58] cherche des Black Wizard. Tu vois le mec
+[00:48:00] qui arrive, on a qu'une seule tentative,
+[00:48:01] il faut qu'il
+[00:48:03] et et il touche les les paramètres. Ça
+[00:48:05] aussi une contrepartie, c'est qu'en
+[00:48:07] réalité d'un point de vue algorithmique,
+[00:48:10] les LLM ont très peu évolué depuis ont
+[00:48:13] très peu évoluer depuis 2023.
+[00:48:14] Tu penses à cause de ce côté un peu
+[00:48:16] extrêmement difficile à bricoler ?
+[00:48:18] Mais en fait, tu es obligé d'être très
+[00:48:19] conservateur sur les choix que tu fais
+[00:48:21] parce que tester quelque chose, ça va te
+[00:48:22] coûter tellement et ça va te et le coût
+[00:48:24] d'opportunité, il est énorme versus
+[00:48:27] entraîner toujours la même architecture
+[00:48:28] mais sur des meilleurs dataset. Et donc
+[00:48:30] c'est surtout beaucoup du travail de
+[00:48:31] données et de ce qu'on appelle le post
+[00:48:32] training, c'est faire du renforcement
+[00:48:33] avec des humains qui vont apprendre à
+[00:48:35] ton modèle.
+[00:48:35] Ce que tu dis c'est que du coup ça va ça
+[00:48:36] va un petit peu bah voilà à un moment
+[00:48:39] donné ça va jusqu'à un certain point
+[00:48:40] quoi. Il y a
+[00:48:41] ce que je dis c'est que le dans les dans
+[00:48:42] les modèles de texte la la le seul moyen
+[00:48:45] viable vraiment de de d'expérimenter
+[00:48:47] plein de choses, c'est d'expérimenter à
+[00:48:49] petite échelle et en espérant que ça
+[00:48:50] généralise à grande échelle.
+[00:48:51] D'accord ?
+[00:48:52] Nous on expérimente et on déploie à
+[00:48:54] petite échelle. Donc si tu veux, on
+[00:48:55] teste plein de configurations, on teste
+[00:48:56] plein d'idées et c'est ça qui nous a
+[00:48:57] permis de faire en si peu de temps euh
+[00:49:00] dialogue, transcription, synthèse,
+[00:49:02] traduction. Là, on a des trucs qui vont
+[00:49:04] sortir de de transcription de plusieurs
+[00:49:07] personnes qui parlent, de
+[00:49:08] vous arrivez à faire plusieurs personnes
+[00:49:09] qui parlent et vous allez pouvoir
+[00:49:11] séparer euh
+[00:49:13] J'avais montré une petite démo donc Mais
+[00:49:14] ouais ouais ouais. C'est et tu vois tout
+[00:49:16] ça ça tout ça c'est
+[00:49:18] euh tout ça non seulement c'est facile à
+[00:49:21] faire dans notre framework parce que
+[00:49:22] c'est les audio LLM qu'on a inventé. H
+[00:49:24] donc
+[00:49:25] toi, c'est très facile de de faire une
+[00:49:26] nouvelle tâche avec notre modèle. Euh
+[00:49:28] genre transformer ta voix en direct en
+[00:49:30] une autre voix, c'est quelque chose, on
+[00:49:31] le fait pas encore pour l'instant, mais
+[00:49:32] c'est quelque chose qui est qui est qui
+[00:49:33] est qui est trivial dans notre
+[00:49:36] et
+[00:49:37] et donc c'est ça c'est un gros avantage
+[00:49:39] parce que du coup le le coût d'entrée
+[00:49:41] qu'on les ceux qui entraînent des
+[00:49:42] modèles de texte qui sont des coûts
+[00:49:43] d'infrastructure, d'énergie, d'accès
+[00:49:46] énergie et cetera, c'est des sujets qui
+[00:49:47] nous se posent pas à nous. Nous on se on
+[00:49:49] se concentre vraiment sur avoir les
+[00:49:52] meilleurs experts du monde.
+[00:49:53] Ouais.
+[00:49:54] Euh et on a il y a pas que moi euh parmi
+[00:49:58] mes collègues, c'est que des gens qui
+[00:50:00] sont très reconnus dans le dans le
+[00:50:01] domaine et on on cherche à en attirer
+[00:50:04] d'autant plus et en fait c'est la
+[00:50:06] concentration de talent et le le sens
+[00:50:10] qu'on a de c'est quoi les bons dataset,
+[00:50:12] c'est quoi les bonnes les bons twarchure
+[00:50:14] et cetera qui font la différence. Et
+[00:50:16] c'est ce que tu nous disais la dernière
+[00:50:18] fois dans le sens où vu que c'est 1 à 3
+[00:50:20] milliards de paramètres, faut que ça
+[00:50:21] reste petit, léger, que ça puisse se
+[00:50:22] mettre sur des devic.
+[00:50:24] Quand vous avez levé vos 60 millions
+[00:50:26] d'euros dans la discussion avec les
+[00:50:27] investisseurs, quand il vous demandaient
+[00:50:29] est-ce que AI va pas le faire, est-ce
+[00:50:31] que Google va pas le faire, bah
+[00:50:33] justement là vous pouviez leur dire mais
+[00:50:34] en fait c'est tellement des petits
+[00:50:35] modèles que ça c'est sur les gens et les
+[00:50:37] meilleurs, vous savez c'est qui ? C'est
+[00:50:38] nous. C'est qui le
+[00:50:40] fait est que les boîtes qui font tout,
+[00:50:43] la voix ce sera jamais le citoyen de
+[00:50:46] première classe. Ce sera jamais la top
+[00:50:48] priorité. Donc tu transiges avec
+[00:50:51] d'autres choses. Euh nous on ne fait que
+[00:50:53] de la voix. C'est la raison pour
+[00:50:55] laquelle on se lève le matin et
+[00:50:57] c'est les toolliers enfin moment. Donc
+[00:51:00] on n pas là, tu sais même les les gros
+[00:51:02] modèles intégrés, les modèles multimodo,
+[00:51:04] euh on en fait côté Q mais en fait il y
+[00:51:06] a un tradeof avec le modèle multimodo
+[00:51:08] qui sont que tu as tu as ton datacasset
+[00:51:09] d'entraînement et il va contenir du
+[00:51:11] texte, il va contenir des images, il va
+[00:51:12] contenir de l'audio. Plus tu mets
+[00:51:14] d'audio, moins c'est bon sur le texte et
+[00:51:15] sur le sur l'image et et viceversa. Donc
+[00:51:19] la capacité à se focus, c'est hyper
+[00:51:20] important. Et d'ailleurs, je au fond le
+[00:51:23] ce qui est assez intéressant, c'est que
+[00:51:25] la voix, c'est un domaine où nous, on
+[00:51:28] joue pas à catchup avec les géants. Euh
+[00:51:32] comme je disais, la conversation en
+[00:51:33] temps réelle, on était les premiers. Euh
+[00:51:35] la
+[00:51:37] conversation traduction en temps réel,
+[00:51:38] on est on a toujours été les premiers à
+[00:51:39] chip. Là, on va sortir des nouveaux
+[00:51:41] modèles euh
+[00:51:43] qui sont jamais vu et et donc on peut
+[00:51:46] être les leaders d'un point de vue
+[00:51:49] technique tout en restant petit euh si
+[00:51:51] on a les bonnes personnes et si on a le
+[00:51:53] et si on a le bon focus. Et le fait est
+[00:51:54] que c'est déjà le cas de ce que je
+[00:51:56] comprends en plus c'est c'est même enfin
+[00:51:58] c'est c'est pas une contrainte au
+[00:52:00] contraire, c'est un avantage en fait.
+[00:52:01] C'est un sujet de vélocité de de de
+[00:52:04] d'agilité en fait. de vélocité,
+[00:52:07] d'agilité, euh
+[00:52:09] de qualité aussi de l'environnement.
+[00:52:11] Donc euh
+[00:52:13] un truc qui se passe aussi dans les
+[00:52:14] grandes boîtes, c'est que ça grossite.
+[00:52:16] Ouais. Ouais.
+[00:52:17] Et euh et ça rend la communication et
+[00:52:19] l'efficacité des équipes beaucoup plus
+[00:52:20] compliquées. Euh à Cuta et à Gradium, on
+[00:52:24] est on est très sélectif sur le
+[00:52:25] recrutement. on se permet d'être très
+[00:52:27] sélectif euh et les gens qui rejoignent,
+[00:52:31] ils sont ils sont vraiment triés sur le
+[00:52:33] volet parce que l'impact de à Gradium,
+[00:52:35] on a une personne qui entraîne le TTS,
+[00:52:36] on a une personne qui fait le spotex.
+[00:52:38] Ouais, d'accord. Donc c'est vraiment la
+[00:52:40] VO
+[00:52:40] parce que sais on croit que toujours
+[00:52:42] regarde ils ont mis 200 ingénieurs
+[00:52:45] là-dessus donc contraire en fait ils ont
+[00:52:47] mis ingénieur donc en fait ça va ça va
+[00:52:49] être extrêmement inefficient
+[00:52:50] et et il y en a dont je veux pas donner
+[00:52:52] le nom mais qui parce que sinon ils vont
+[00:52:53] se faire débaucher mais mais mais plus
+[00:52:56] junior et qui et qui très vite montrent
+[00:52:58] un potentiel
+[00:53:00] à à apprendre de nous et à maîtriser les
+[00:53:02] technos qu'on fait qui est qui est juste
+[00:53:05] démentiel et qui et qui et qui rivalise
+[00:53:09] sans aucun doute avec des ingénieurs
+[00:53:11] beaucoup plus seniors de Google et
+[00:53:13] Openir.
+[00:53:13] Moi ça me rappelle une discussion avec
+[00:53:14] Nicolas de Seigne et Julien Lemoine
+[00:53:15] d'Algolia, les fondateurs d'Algolia
+[00:53:17] quand en 2012 il lançait Algolia, enfin
+[00:53:19] vers la 2012 et un moment il disait
+[00:53:21] "Pourquoi vous pourquoi vous êtes les
+[00:53:22] meilleurs a fait "Bah c'est simple, il
+[00:53:24] il faisait la recherche chez Exalide, il
+[00:53:25] c'était directeur de recherche chez
+[00:53:26] Exalide et
+[00:53:27] et puis il a dit bah c'est simple, des
+[00:53:28] mecs qui ont autant crôé le web que
+[00:53:30] nous, autant indexer le web, il il y en
+[00:53:31] a 10 quoi dans le monde."
+[00:53:33] Donc voilà donc si on si on croit que le
+[00:53:35] search ça va être une grosse boîte, ben
+[00:53:37] faut déjà à l'époque
+[00:53:39] c'était des toolers hein. J'y étais en
+[00:53:41] tout cas moi. Donc donc voilà donc bah
+[00:53:42] là vous Ouais parce que vous vous êtes
+[00:53:44] les un quoi. Vous êtes les allez les
+[00:53:46] parmi les parce que tu parlais du
+[00:53:48] ceci dit un petit moment d'humilité
+[00:53:50] quand même le là où on
+[00:53:52] on est la raison aussi pour laquelle on
+[00:53:54] a où à laquelle on on on travaille dans
+[00:53:57] un sentiment d'urgence et de rigueur
+[00:54:00] constant, on est quand même conscient
+[00:54:02] que euh c'est un marché qui attend pas,
+[00:54:07] c'est un marché qui est très compétitif.
+[00:54:10] Il y a des il y a des boîtes qui
+[00:54:12] existent, qui ont des clients, qui ont
+[00:54:15] euh des sales, qui ont tu vois et nous
+[00:54:18] on est le challenger. Et donc ce qu'on
+[00:54:19] voulait, notre objectif pour les pour
+[00:54:21] les c'était de montrer en 3 mois
+[00:54:24] regarder ce qu'on a fait et en fait là
+[00:54:26] où on en est le stade le stade auquel on
+[00:54:28] est actuellement c'est on est un
+[00:54:30] challenger, c'est-à-dire qu'on est on
+[00:54:32] est en compétition, on est dans le même
+[00:54:34] ball que que nos compétiteurs.
+[00:54:37] Et 2026 pour nous c'est j'allais dire
+[00:54:39] l'album de la consécration. Non, c'est
+[00:54:41] l'année où
+[00:54:42] la maturité,
+[00:54:42] c'est l'année où par contre là ce ce
+[00:54:46] potentiel
+[00:54:48] qui qui est qui est incarné par cette
+[00:54:50] vélocité et le fait d'avoir catchup
+[00:54:51] aussi vite, ce potentiel, il doit se
+[00:54:53] transformer en jeux en dire suprémacie
+[00:54:55] parce que c'est peut-être un peu to much
+[00:54:56] mais il doit en en position leader.
+[00:54:59] Ouais, absolument
+[00:55:00] parce que les gens ils achètent des
+[00:55:01] produits même si c'est des EP, ils
+[00:55:02] achètent des product, ils achètent pas
+[00:55:04] des technos quoi. Donc on veut
+[00:55:05] alors ça dépend justement. Nous ce qui
+[00:55:06] est intéressant c'est que il y avait
+[00:55:07] aussi la question de trouver notre place
+[00:55:08] dans cet écosystème. Et notre place dans
+[00:55:10] cet écosystème au début on s'est dit
+[00:55:12] imaginons, je sais pas, on veut faire on
+[00:55:13] veut faire des call center pour les
+[00:55:15] banques. Bah on s'imaginait que on
+[00:55:18] devrait avoir le terme à la mode des
+[00:55:19] forward de engineer qui vont aller dans
+[00:55:21] les banques et qui vont déployer nos nos
+[00:55:23] modèles. Euh et en fait pas du tout. En
+[00:55:25] fait, on est contacté ou on contacte des
+[00:55:27] boîtes qui font des voice agents pour
+[00:55:29] les banques. Et ces boîtes, elles font
+[00:55:30] tout le travail de produit de qui est
+[00:55:32] spécifique à la verticale, de lien,
+[00:55:35] d'intégration dans les systèmes
+[00:55:36] d'information de la banque et cetera.
+[00:55:37] Donc, ils font toute la partie produit
+[00:55:38] qui est top. Et euh mais après faut
+[00:55:41] qu'il faut qu'il faut qu'ils aient un
+[00:55:42] modèle sous-jacent qui va être le moteur
+[00:55:44] qui va de la transcription de la
+[00:55:45] synthèse. Et là nous on est ceux qui qui
+[00:55:48] fournissons ces ces modèles. Et là ce
+[00:55:50] qui est ce qui ce qui est génial
+[00:55:52] là-dedans, c'est que cet écosystème de
+[00:55:54] boîtes qui font des Voice agents, il
+[00:55:56] fait que croîre. Il y a des nouvelles
+[00:55:57] levées de fond euh énormes toutes les
+[00:55:58] semaines et ils ont besoin d'une techno
+[00:56:01] et en même temps nous on on notre raison
+[00:56:03] d'être c'est de les servir et eux ils
+[00:56:05] ont besoin de notre techno donc tu vois
+[00:56:06] on marche pas sur leur plaement et et
+[00:56:08] nous on leur fournit des modèles et
+[00:56:10] c'est des gens pour le coup eux ils
+[00:56:12] achètent une techno. Et alors la beauté
+[00:56:13] du on a des cycles de vente qui durent
+[00:56:16] de meeting genre [rires] tu arrives, tu
+[00:56:18] fais une démo, les gens disent "OK,
+[00:56:20] est-ce que je peux avoir une une clé
+[00:56:22] d'EPI ?" Tu la files ? le lendemain
+[00:56:23] disent "OK, c'est bon euh on préfère, on
+[00:56:25] a fait nos tests, c'est mieux, c'est
+[00:56:26] parti, on change." Et l'intégration
+[00:56:28] c'est "Tu faisais un col à l'API deven
+[00:56:30] Labs ou de ou d'un autre et puis ça
+[00:56:32] devient nous et euh et voilà, tu vois,
+[00:56:34] ça me rappelle c'est le l'avocat qui
+[00:56:36] disait "C'est 10000 € pour trois
+[00:56:37] questions." Il fait "Ah bon ? Oui. Vous
+[00:56:39] trouvez pas ça pas trop vous trouvez pas
+[00:56:40] ça trop cher ?" Non. C'est quoi votre
+[00:56:41] troisème question ? [grognement]
+[00:56:42] D'accord. [rires]
+[00:56:44] Ça fait penser ça fait penser un peu à
+[00:56:46] ça de meeting et c'est vendu. Donc la
+[00:56:48] question qu'on va nous poser, c'est sur
+[00:56:49] l'aspect évidemment euh parce que vous
+[00:56:52] êtes un vous êtes à Paris, Qutai c'est
+[00:56:54] un labo parisien français européen.
+[00:56:56] Gradium c'est une boî c'est une boîte
+[00:56:59] française. Toi tu es born né à Paris,
+[00:57:01] grandi à Paris. Ici c'est Paris.
+[00:57:04] Euh et donc on va nous poser la question
+[00:57:05] de entre guillemets toujours de la
+[00:57:07] souveraineté de ces enjeuxl. Euh et euh
+[00:57:10] et toi tu avais un point intéressant
+[00:57:11] justement par rapport à à ton point de
+[00:57:13] vue de chercheur parce que entre
+[00:57:16] recherche publique et recherche privée
+[00:57:17] euh est-ce que la souvera la vraie
+[00:57:19] souveraineté c'est pas d'aller prendre
+[00:57:20] d'aller apprendre chez les gafas quoi.
+[00:57:21] Et de revenir ensuite pour recréer un
+[00:57:23] truc ici.
+[00:57:24] Ben en fait si on regarde euh
+[00:57:27] donc moi j'ai fait mon mon ma thèse
+[00:57:29] c'est je fais une thèse CFre à Facebook.
+[00:57:33] C'était pas du tout mon intention par
+[00:57:34] ailleurs. En fait moi je voulais faire
+[00:57:37] une thèse. Je voulais juste faire une
+[00:57:38] thèse. J'étais en stage à l' voulais
+[00:57:40] faire une test de recherche et on
+[00:57:41] chercha un financement et on a appris
+[00:57:43] que il y avait un laboratoire qui allait
+[00:57:45] qui allait qui allait ouvrir et après
+[00:57:48] tout c'était une source de de
+[00:57:50] financement potentiel. Donc
+[00:57:51] l'audio c'était un choix personnel ou
+[00:57:53] c'était enfin le
+[00:57:54] alors si mon directeur de thèse l'entend
+[00:57:55] mais révélation
+[00:57:58] non en fait moi j'ai regarder les offres
+[00:57:59] et à l'époque je voulais faire du deep
+[00:58:00] learning tout ce que je voulais je
+[00:58:01] savais je voulais faire du deep learning
+[00:58:03] et en fait
+[00:58:04] ça paraît pas évident aujourd'hui mais
+[00:58:05] en 2015 euh tu avais 10 % ou 5 % des
+[00:58:10] offres de stage qui
+[00:58:12] avaient du deep learning. Moi, je
+[00:58:13] faisais le master MVA qui est le master
+[00:58:14] un peu phare de de la discipline et j'ai
+[00:58:17] eu une offre às Deep learning et donc
+[00:58:19] j'ai postulé et donc j'ai rencontré euh
+[00:58:21] celui qui est devenu mon encadrant de
+[00:58:22] stage et mon euh mon directeur de thèse
+[00:58:25] Emmanuel Dupou qui maintenant est aussi
+[00:58:27] à Facebook euh et euh et donc il avait
+[00:58:30] un laboratoire où ils étudient
+[00:58:32] l'apprentissage du langage chez les
+[00:58:33] bébés et essayent de faire le lien avec
+[00:58:36] l'apprentissage du langage chez et les
+[00:58:37] machines et donc il m'a demandé ce qui
+[00:58:39] m'intéressait et je lu dit moi
+[00:58:40] franchement le langage c'est ma passion
+[00:58:42] cit
+[00:58:42] [rires]
+[00:58:44] Je voulais en fait je voulais tellement
+[00:58:45] faire le stage parce que le stage il
+[00:58:46] s'appelait deep learning unsupervise
+[00:58:47] [rires] deep learning tu vois moi je
+[00:58:48] vois un supervis deep learning je c'est
+[00:58:50] ça qu'il faut que je fasse. Vous
+[00:58:51] travaillez sur ce que vous venez de
+[00:58:53] dire, c'est ma passion. Subject, [rires]
+[00:58:57] je suis navré euh voilà, je suis navré.
+[00:58:59] J'ai menti à l'époque mais [rires] très
+[00:59:00] vite je me suis pris de passion pour le
+[00:59:01] sujet. B ça bien goupillé parce que tu
+[00:59:03] vois
+[00:59:04] ouais parce que après j'ai jamais fait
+[00:59:05] autre chose que de la voix et
+[00:59:06] honnêtement c'est devenu une passion
+[00:59:08] c'est devenu une passion absolue mais en
+[00:59:11] gros et donc je me suis retrouvé à faire
+[00:59:12] ma chiffre chez Facebook j'étais le
+[00:59:14] premier d'ailleurs et assez vite j'ai
+[00:59:16] été rejoint par d'autres tesards. Il y a
+[00:59:18] eu Alexisono notamment qui a après a
+[00:59:20] fait une boîte qui s'appelle Way from
+[00:59:21] the qui a essayé c'était un des leads de
+[00:59:24] Advance Voice Mode à Open AI. Il y a
+[00:59:26] deux des cfondateurs de Mistral
+[00:59:27] Guillaume Lample et Timothé Lacroix. Il
+[00:59:29] y a Alex des Fossé qui est mon
+[00:59:30] cofondateur de Cutail et de Gradium. Et
+[00:59:32] en fait, tu as eu tu as eu dans dans la
+[00:59:34] même dans la même coorte de Student,
+[00:59:38] bah il y a les fondateurs de plusieurs
+[00:59:39] start-up et de français quoi, tu vois.
+[00:59:41] Et on était assis tous dans le même
+[00:59:43] rang. 10 ans plus tard, tu as plusieurs
+[00:59:45] milliards de valot sur euh bah
+[00:59:47] l'écosystème Fair Paris, l'écosystème de
+[00:59:49] Fair Paris, de Facebook Research Paris,
+[00:59:50] l'impact qu'il a eu même qui qui va être
+[00:59:54] probablement la plus grosse levée de de
+[00:59:55] l'année en Europe, bah c'est un Alex
+[00:59:58] Lebrin, Yann et plein d'employés, bah
+[01:00:00] c'est des gens de Facebook et de
+[01:00:01] Facebook Paris. Donc effectivement, en
+[01:00:03] fait ce que ça nous a permis, c'est
+[01:00:06] le gros avantage qu'on a eu, c'est
+[01:00:07] l'accès à du compute. Et en fait,
+[01:00:09] l'accès à du comput c'est c'est
+[01:00:12] alors je sais pas si c'est un peu geek
+[01:00:13] comme moi un exemple que j'aime bien
+[01:00:15] là-dessus, c'est c'est Naruto quand il
+[01:00:17] veut apprendre le Razeng. En fait, c'est
+[01:00:18] trop long et il a pas le temps et donc
+[01:00:20] il se clone et tu as tous les clones qui
+[01:00:22] apprennent leur en même temps.
+[01:00:23] Et là, en fait quelque part, c'est
+[01:00:24] J'aime bien la métaphore. Moi c'est un
+[01:00:25] peu la chambre du temps dans Dragon Ball
+[01:00:27] Z où ils vont s'entraîner sur le parall.
+[01:00:29] Ce que j'aime bien, c'est le paraly
+[01:00:30] c'est tu paralyses toutes tes
+[01:00:31] expériences et en fait le fait de
+[01:00:32] pouvoir tester plein d'idées en
+[01:00:33] parallèle c'est c'est ce qui en fait ça
+[01:00:36] accélère ta capacité à à grandir et en
+[01:00:39] fait si tu fais après la somme du du
+[01:00:41] coût que tu as représenté pour ton
+[01:00:42] employeur en terme de compute c'est un
+[01:00:44] coût qui serait qui serait qui serait
+[01:00:46] très difficile à assumer en Europe où en
+[01:00:47] fait on n pas les fonds des gars femmes
+[01:00:49] pour pour financer de la recherche
+[01:00:51] ouverte à telle échelle et donc en fait
+[01:00:54] les gars femmes ont ont on ont formé et
+[01:00:57] continu de former lesch chercheurs
+[01:00:59] français et européens. Euh la question
+[01:01:01] après c'est comment tu fais en sorte
+[01:01:02] qu'il crée qu'il crée leur boîte et
+[01:01:04] qu'il l'a créé en Europe ? Mais
+[01:01:05] parce qu'ils ont des ponts d'or. Ils ont
+[01:01:06] des pont d'or là Facebook là les 100
+[01:01:08] millions de bonus plus les 100 millions
+[01:01:10] à un milliard sur 4 ans à certains
+[01:01:12] chercheurs, tu vois. Euh c'est dépond,
+[01:01:14] faut monter sa boîte, faut quand même
+[01:01:16] avoir du courage.
+[01:01:17] On entend quand même, c'est que pour
+[01:01:18] pour certains, c'est quand même une
+[01:01:20] prison un peu dorée. Euh il y a toujours
+[01:01:22] cet appel de
+[01:01:24] tu vois, de menotes dorées quoi. Un peu.
+[01:01:26] Et euh moi en tout cas, j'entends des
+[01:01:28] histoires. Euh bah moi ce que je peux
+[01:01:29] partager ce que je peux partager, c'est
+[01:01:31] pourquoi moi j'ai pris les décisions que
+[01:01:33] j'ai prises parce que quand j'ai quitté
+[01:01:34] Google
+[01:01:35] euh et tous les gens qu'on qu'on créé
+[01:01:38] Quta et Gradium, c'est des gens pour qui
+[01:01:39] ça se passait très bien. C'est pas des
+[01:01:40] gens qui sont partis par des piss, des
+[01:01:42] gars femmes, c'est c'est les gens pour
+[01:01:43] qui ça se passait le mieux.
+[01:01:44] Euh,
+[01:01:46] c'est peut-être là qu' faut partir
+[01:01:47] justement.
+[01:01:48] C'est tu vois, c'est au top qu'il faut
+[01:01:49] partir quoi.
+[01:01:50] Bah, en fait, c'est surtout c'est que
+[01:01:51] euh
+[01:01:53] l'IA, c'est quand même un domaine, s'il
+[01:01:55] y a bien un domaine où un individu
+[01:01:58] euh qui est tout petit en tant qu'enté
+[01:02:01] peut avoir un impact disproportionné,
+[01:02:03] c'est bien Lia. Et euh et quand on voit
+[01:02:06] que tu te dis "OK, moi en tant
+[01:02:08] qu'individu sur mon domaine, j'ai la
+[01:02:10] possibilité d'être le meilleur au monde
+[01:02:12] et de créer l'équipe qui sera la
+[01:02:13] meilleure au monde. Euh où est-ce que je
+[01:02:16] trouve l'environnement qui est le plus
+[01:02:17] propice ?" Il y a eu un moment où moi
+[01:02:18] j'ai jugé qu'il fallait que je crée cet
+[01:02:20] environnement de toute pièce euh et donc
+[01:02:22] c'était Qutilai et puis c'est devenu
+[01:02:23] Gradium et c'est maintenant l'écosystème
+[01:02:26] entre les deux. Et c'est en fait tu te
+[01:02:27] dis comment je crée les conditions pour
+[01:02:28] atteindre quelque chose qui est parce
+[01:02:30] qu'au fond quand tu fais de l'IA de
+[01:02:31] toute manière tout le monde est bien
+[01:02:32] payé. Donc après la question c'est c'est
+[01:02:34] c'est est-ce que tu as envie de de
+[01:02:37] gagner x million dans une boîte ou
+[01:02:39] est-ce que tu as envie aussi de vivre
+[01:02:41] une aventure qui est pas juste c'est pas
+[01:02:43] une question financière qui est
+[01:02:47] je me donne les conditions pour avoir
+[01:02:49] les moyens les gens avec qui j'aime
+[01:02:52] bosser et la le pouvoir de décision
+[01:02:55] ouais
+[01:02:55] pour faire ce que je dois faire et en
+[01:02:56] fait le pouvoir de décision que moi j'ai
+[01:02:58] et que on s'est offert avec mes
+[01:03:00] cofondateurs en faisant que puis gradium
+[01:03:02] C'est on a besoin d'asset, on l'achète.
+[01:03:04] On a besoin de quelque chose, on le
+[01:03:05] fait. On veut réalise un truc, on on le
+[01:03:06] release. On veut pas le release, on le
+[01:03:07] release pas. Dans une grande boîte, ces
+[01:03:09] cycles là de décision par exemple de
+[01:03:11] "Est-ce qu'on peut publier ce papier ou
+[01:03:12] est-ce qu'on peut réaliser ce modèle ?"
+[01:03:14] C'est 6 mois avec les avocats et cetera,
+[01:03:15] tu vois ? Et en fait, tu regardes ça et
+[01:03:17] tu dis "Bon, est-ce que j'ai 6 mois à
+[01:03:18] tuer avec des avocats dans un domaine
+[01:03:20] qui avance aussi vite
+[01:03:22] Euh et à vrai dire, et ça je le dis pour
+[01:03:25] les talents qui nous regardent, euh
+[01:03:28] un chercheur c'est une marque et il doit
+[01:03:31] construire sa marque toute sa vie.
+[01:03:34] Perdre de la visibilité et perdre la
+[01:03:37] lecture extérieure que c'est toi un
+[01:03:38] contributeur majeur de ce que tu fais.
+[01:03:40] Ça coûte très cher tout tuas en
+[01:03:42] parce qu'il s'agit pas de rôle, il
+[01:03:43] s'agit de personne.
+[01:03:44] C'est des personnes. C'est c'est pour ça
+[01:03:45] que les salaires maintenant on les
+[01:03:46] compare à ceux des footballeurs. Mais
+[01:03:47] c'est faut faut vraiment penser quand tu
+[01:03:49] recrutes un chercheur en tu recrutes un
+[01:03:51] athlète.
+[01:03:52] Donc parfois il va être chiant, il va
+[01:03:54] avoir des des tu vois. Mais bon, tu es
+[01:03:56] obligé de le gérer. Il a il sait faire
+[01:03:57] des choses que personne ne sait faire
+[01:03:59] Ronaldo, man.
+[01:04:02] [rires] Tout le monde a des spécificités
+[01:04:03] où c'est très rare de trouver deux
+[01:04:05] personnes équivalentes et donc faut
+[01:04:06] vraiment bah faut faut
+[01:04:09] bichonner ces personnes, faut leur
+[01:04:10] donner vraiment envie de bosser. Qu' a
+[01:04:12] pas mal changé aussi, c'est que
+[01:04:13] maintenant il y a quand même aussi un
+[01:04:15] accès au moyen que il y avait pas il y a
+[01:04:17] 10 ans euh tu vois quelque chose comme
+[01:04:19] Qai. Ouais, dans l'absolu possible même
+[01:04:22] enfin même déjà mais même Gradium tu
+[01:04:26] vois un chercheur aussi brillant soit-il
+[01:04:29] arrive bonjour 60 millions d'euros en s
+[01:04:31] enfin tu vois c'est des trucs même qu' a
+[01:04:33] 3 ans on voyait même pas déjà tu vois
+[01:04:35] donc ça bouge
+[01:04:36] formidablement et donc les opportunités
+[01:04:38] sont incroyables.
+[01:04:39] Elles sont incroyables. Et justement
+[01:04:40] pour les pour les pour les chercheurs
+[01:04:42] qui rejoignent euh
+[01:04:45] la visibilité que tu acqué en en
+[01:04:47] Oui. Enfin, tu quittes un gars femme
+[01:04:49] pour rejoindre Cutai ou ou Gradium.
+[01:04:51] Historiquement, ce qui se passe après,
+[01:04:52] c'est que euh 3 mois après, tu es inondé
+[01:04:54] d'offre d'offre, quoi. Enfin, c'est
+[01:04:57] c'est
+[01:04:59] il y a déjà des des gens qui se
+[01:05:01] demandent quand est-ce qu'il y aura la
+[01:05:02] prochaine spinoff de Qutil et cetera.
+[01:05:04] Enfin, tu vois, c'est donc c'est
+[01:05:06] mais il y a quand même quelque chose,
+[01:05:08] c'est que qui est et c'est là que c'est
+[01:05:10] le recrutement est difficile, c'est
+[01:05:12] qu'au fond, quand les compensations dans
+[01:05:14] les gars femmes sont si élevées,
+[01:05:15] Ouais.
+[01:05:16] il faut quand même une fibre. une flamme
+[01:05:19] pour aller dans une start-up et ça c'est
+[01:05:21] assez facile de voir qu'il l'a et qu'il
+[01:05:22] l'a pas et il y a des gens là ça
+[01:05:24] binarise un peu la situation des gens
+[01:05:25] ils sont assez appelés à le à le faire
+[01:05:27] et d'ailleurs ce qui est intéressant
+[01:05:28] c'est que moi ce que j'ai toujours
+[01:05:29] remarqué c'est que les gens qui sont les
+[01:05:32] plus faciles à recruter c'est c'est soit
+[01:05:34] les gens très juniors parce qu'en fait
+[01:05:36] ils sont juste excités et ils veulent
+[01:05:37] aller à l'endroit cool où ils vont faire
+[01:05:39] où ils vont apprendre et les gens qui
+[01:05:42] sont tellement forts et tellement bable
+[01:05:45] qui voient aucun risque associé à leur
+[01:05:47] le décision parce qu'ils se disent "Je
+[01:05:49] peux prendre des risques parce que il y
+[01:05:50] a pas de risque en fait euh dans un an
+[01:05:53] si je veux retourner chez Google ou chez
+[01:05:55] Open ou ailleurs, on m'envoie mon offre
+[01:05:58] instantanément, j'ai mon badge le
+[01:05:59] lendemain et je recommence à bosser, tu
+[01:06:01] vois et tout le monde sera super content
+[01:06:02] que je sois revenu." C'est au milieu que
+[01:06:04] c'est plus dur parce qu'il y a des gens
+[01:06:06] qui sont jeunes et d'un coup leur
+[01:06:07] salaire augmente énormément et ils se
+[01:06:09] posent des questions. "Est-ce que je
+[01:06:09] vais prendre le risque d'aller faire une
+[01:06:10] start-up et cetera Moi ce que je dis à
+[01:06:12] ces gens, c'est il y a pas de risque euh
+[01:06:14] et un risque est souvent sous-estimé par
+[01:06:16] les par les gens, c'est euh euh c'est
+[01:06:19] c'est le c'est le risque de ce que tu ne
+[01:06:20] fais pas et des risques que tu prends
+[01:06:22] pasportunité
+[01:06:23] euh parce que c'est quand même un
+[01:06:24] domaine
+[01:06:26] où tous les gens qui ont pris des
+[01:06:27] risques ont quand même pas mal été
+[01:06:28] récompensés et euh
+[01:06:32] et nous tu vois la la crédibilité et la
+[01:06:33] visibilité qu'on a d'avoir créé Kuta et
+[01:06:35] Moshi. Certes, nos caraient bien dans
+[01:06:36] les gars femmes mais maintenant c'est un
+[01:06:38] c'est un autre niveau de prise de
+[01:06:39] décision et de rôle qu'on joue. Et après
+[01:06:41] pour parler de l'Europe et de la
+[01:06:42] souveraineté, nous ce qui est hyper
+[01:06:44] important pour nous
+[01:06:45] parce qu'on va nous poser la question
+[01:06:46] pourquoi tu as pas fait ça euh
+[01:06:47] bah dans la à San Francisco ou pourquoi
+[01:06:49] tu as pas fait ça Palo Alto
+[01:06:51] ou ou ailleurs mais tu vois
+[01:06:53] ou moi j'ai pu faire une carrière dans
+[01:06:55] les G femmes en restant à Paris le
+[01:06:57] talent à Paris il est exceptionnel il
+[01:06:59] est
+[01:07:01] complètement au niveau pour qu'on pite
+[01:07:03] avec le reste du monde. Il y a pas de
+[01:07:04] doute. D'ailleurs, c'est pour ça que tu
+[01:07:05] as des bureaux de Il y a des bureaux
+[01:07:06] maintenant, il y a Entropie qui ouvert
+[01:07:06] un bureau à Paris, il y a Open un bureau
+[01:07:08] à Paris. Tout le monde a un bureau à
+[01:07:10] Paris et c'est pas pour rien, c'est
+[01:07:11] parce que le talent est exceptionnel.
+[01:07:13] Nous le talent en plus, on sait le
+[01:07:14] former. Euh on on a des liens très forts
+[01:07:18] avec les masters, les écoles
+[01:07:19] d'ingénieur, les universités et cetera.
+[01:07:21] Et en fait
+[01:07:26] nous notre positionnement c'est que euh
+[01:07:30] on on on est le le mot souveraineté,
+[01:07:33] c'est un peu c'est pas un gros mot
+[01:07:34] gradium, mais c'est un mot avec lequel
+[01:07:36] on est prudent parce que nous ce qui
+[01:07:38] nous inspire c'est des boîtes comme
+[01:07:39] Spotify qui euh qui qui en étant ou
+[01:07:42] Supercell, tu vois, Supercell, ils sont
+[01:07:44] ils sont euh euh et et Spotify, tu vois,
+[01:07:48] c'est les pays nordiques et Supercell,
+[01:07:51] ils sont Helsinki et en fait ils vendent
+[01:07:53] Clash of Clans au monde entier et
+[01:07:54] Spotify c'est pareil et en fait c'est
+[01:07:58] les gens savent même pas que c'est que
+[01:08:00] c'est Nordique mais ils sont implantés
+[01:08:02] localement et c'est une force économique
+[01:08:04] pour leur pays respectif qui est
+[01:08:06] considérable et nous c'est un peu ce
+[01:08:07] qu'on veut pour Gardum en fait. On veut
+[01:08:08] que les gens nous utilisent simplement
+[01:08:10] pour la qualité de ce qu'on fait mais
+[01:08:12] que ce soit une force économique et pour
+[01:08:14] l'écosystème français euh pareil qui
+[01:08:17] soit très positif. Et ça c'est quelque
+[01:08:18] chose dont on est dont on sera très
+[01:08:20] fier. qu'on aura vraiment réussi à à
+[01:08:22] faire grossir aussi l'écosystème
+[01:08:25] grâce à nous parce que un écosystème qui
+[01:08:29] repose sur une ou deux start-up des
+[01:08:31] c'est pas un écosystème.
+[01:08:33] Euh la compétition c'est ça
+[01:08:35] c'est ça pour tout le monde
+[01:08:36] tu fais grossir le gâteau. Enfin c'est
+[01:08:38] c'est et c'est de la résilience euh
+[01:08:41] parce que qu'est-ce qui se passe
+[01:08:42] maintenant si si tu te retournes à une
+[01:08:44] situation où tu as une boîte di et
+[01:08:45] qu'elle se fait tu en as qu'une et elle
+[01:08:47] se fait racheter. Enfin, tu vois, enfin
+[01:08:48] eux, ils peuvent pas se faire acheter
+[01:08:49] dans ce cas-là parce que parce que c'est
+[01:08:51] la seule continent, enfin, tu vois. Et
+[01:08:54] là, je pense à personne en particulier.
+[01:08:55] Le mistral souffle aujourd'hui, il
+[01:08:57] souffle fort.
+[01:08:58] C'est l'idée que c'est un écosystème,
+[01:08:59] c'est un écosystème et donc c'est plein
+[01:09:00] de boîtes qui coexistent, c'est des
+[01:09:02] boîtes qui qui compitent. Nous, on est
+[01:09:04] très à l'aise avec le fait qu'il y ait
+[01:09:05] des boîtes de voix. Enfin, tu regardes,
+[01:09:07] il y a un TTS par semaine qui sort en
+[01:09:08] open source. Ça nous, tu vois, ça nous
+[01:09:10] empêche pas de dormir. On l'a toujours
+[01:09:12] fait. C'est c'est enfin ça devient de ce
+[01:09:15] que je comprends parce que moi dans mon
+[01:09:17] domaine c'est un c'est un sujet mais
+[01:09:19] aussi dans le dans dans le tien
+[01:09:22] devient euh de ce que je comprends c'est
+[01:09:24] que Paris ça devient un avantage
+[01:09:27] compétitif quasiment parce que tu as
+[01:09:28] l'accès à du talent euh il est local
+[01:09:31] enfin il est local il est je veux dire
+[01:09:33] au-delà de l'aspect si tu veux voilà un
+[01:09:35] peu cocoric fierté et cetera, tu as
+[01:09:37] quand même un sujet aussi simplement de
+[01:09:39] unfair advantage de bah en fait quand je
+[01:09:42] t'écoute toute la mafia que vous avez
+[01:09:44] bah et tous ils sont à à la maintenant à
+[01:09:47] l'origine de trucs absolument
+[01:09:48] incroyables. Et donc là maintenant ça
+[01:09:50] devient voilà un petit peu le le
+[01:09:52] l'aimment euh gravitationnel quoi aussi.
+[01:09:54] Ouais. Et je pense que ce qui ce qui ce
+[01:09:56] qu'on espère aussi, c'est avoir
+[01:09:59] le que le comment dire les pouvoirs
+[01:10:02] publics, l'Europe et cetera respecte
+[01:10:04] l'opportunité qu'il y a face à eux quoi.
+[01:10:06] Genre il y a des belles boîtes qui sont
+[01:10:07] en train de se créer en Europe. Un, faut
+[01:10:09] pas leur mettre bon idéalement faut les
+[01:10:10] aider à minimum, faut pas leur mettre
+[01:10:12] des bâtons dans les roues. Et
+[01:10:13] tu deviens successful et après c'est
+[01:10:15] bon. [rires]
+[01:10:17] Mais euh mais mais moi je suis hyper
+[01:10:20] bouliste sur euh sur tu l'as fait, tu
+[01:10:25] l'as fait enfin vous l'avez fait
+[01:10:26] et honnêtement je sais qu'on a on a pas
+[01:10:29] le droit de dire pareil, il faut dire
+[01:10:30] l'Europe, l'Europe et cetera euh Paris
+[01:10:33] voilà, moi je suis parisien Paris c'est
+[01:10:35] une place exceptionnelle. C'est une
+[01:10:37] place de l' c'est c'est pareil quoi. En
+[01:10:40] tout cas, moi
+[01:10:42] personnellement bon, je suis première
+[01:10:44] personne du truc parce que je suis aussi
+[01:10:45] à Paris, ma boîte est à Paris, tuis on
+[01:10:47] est à Paris et tout mais de ce que
+[01:10:48] j'entends [grognement]
+[01:10:49] moi j'ai entendu des trucs. J'ai entendu
+[01:10:51] des vic londoniens qui me dit de toute
+[01:10:53] façon maintenant je passe plus de temps
+[01:10:54] à Paris qu'à Londres. Euh j'ai plein de
+[01:10:56] gens, on va dire extérieurs, je prends
+[01:10:58] l'exemple des financeurs parce que c'est
+[01:10:59] voilà eux c'est leur métier, me disent
+[01:11:01] que non mais en fait c'est Paris d'IT
+[01:11:03] quoi. Euh
+[01:11:04] et il y a l'Allemagne aussi qui euh mais
+[01:11:06] tu vois je pense qu'un un pôle euh
+[01:11:08] Allemagne France euh et les Nordic bien
+[01:11:10] entendu, c'est en terme de de talent et
+[01:11:14] d'écosystème de start-up et cetera, tout
+[01:11:16] ça c'est amené à grossir, c'est amené à
+[01:11:17] grandir.
+[01:11:18] Bah écoute, merci Nail d'être venu.
+[01:11:19] Franchement, écoute, je pense que ça
+[01:11:22] monde. Bravo. Incroyable.
+[01:11:23] Bravo euh franchement force à vous.
+[01:11:25] déchire tout, on compte sur vous. C'est
+[01:11:28] quoi ? C'est l'avenir ne dépend que de
+[01:11:30] vous.
+[01:11:33] Écoutez, c'était à la French. On espère
+[01:11:34] que cet épisode vous a plu. Vous pouvez
+[01:11:36] vous abonner. N'hésitez pas à envoyer
+[01:11:38] autant de commentaires que dans les
+[01:11:39] épisodes précédents parce que là, il y a
+[01:11:41] énormément de choses à nous dire si vous
+[01:11:42] avez été team 4 points, 3 points, de
+[01:11:44] points ou un point si vous aviez reconnu
+[01:11:45] Nel au début. Voilà, on se retrouve la
+[01:11:47] semaine prochaine avec Steve, avec JB et
+[01:11:51] puis à la semaine prochaine.
+[01:11:52] Salut.
+[01:11:53] Bah, on peut en parler du nom.
+[01:11:54] L'histoire du nom égalerie un peu. Ben
+[01:11:55] en fait, on s'appelait Sphère à la base
+[01:11:56] parce que là où on s'est on a discuté du
+[01:11:58] projet avec mes cfondateurs, c'é un
+[01:12:00] resto qui s'appelle Sphère
+[01:12:01] à Vegas dans la grande boule.
+[01:12:03] Gentiment, on nous [musique] a fait
+[01:12:03] expliquer qu'on était des ouf de croire
+[01:12:05] qu'on pourrait déposer le nom sphère.
+[01:12:07] Donc euh on a étudié plein de noms et
+[01:12:08] cetera, mais en fait [musique] on il y
+[01:12:10] avait rien qui nous convenait. Et à un
+[01:12:11] moment, il y a juste Laurent euh un
+[01:12:13] cfondateur, il a il a demander à chat
+[01:12:15] GPT euh "Vas-y, sors-moi sphère dans 20
+[01:12:17] langues." Et en fait, tuistral Mistral
+[01:12:19] et euh et
+[01:12:20] pardon, le chat, le chat, on a demandé
+[01:12:23] au chat.
+[01:12:23] On a demandé au chat
+[01:12:25] et Cuta, il y avait Et Cuta, il y avait
+[01:12:26] Ea dedans et donc voilà.
+[01:12:28] Ah d'accord. OK. En fait, ce qui est pas
+[01:12:29] mal avec les noms japonais, c'est que
+[01:12:30] comme c'est des syllabes simples, c'est
+[01:12:32] facile à prononcer pour tout le monde.
+[01:12:33] un nos plus gros soutien Xavel à la
+[01:12:37] première interview qui don France et
+[01:12:38] donc QTI est-ce que c'est parce que
+[01:12:40] c'est minignan et en fait il a un peu
+[01:12:41] validé que le gen donc OK là là c'est là
+[01:12:44] c'est plié Yeah.

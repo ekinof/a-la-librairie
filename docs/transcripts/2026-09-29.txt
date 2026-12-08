@@ -1,0 +1,2695 @@
+Comment fait-on de l’argent avec de l’open source ?
+https://www.youtube.com/watch?v=acabHm6pi2s
+
+[00:00:00] Bienvenue dans la French. Dans cet
+[00:00:01] épisode, on va parler des modèles
+[00:00:03] d'affaires et des business de l'open
+[00:00:04] source. Si vous êtes un entrepreneur ou
+[00:00:06] si vous vous intéressez à comment
+[00:00:07] financer l'open source ou des projets
+[00:00:09] open source, cet épisode est fait pour
+[00:00:10] vous. Avec Steve JB, on va parler de
+[00:00:11] différents modèles qui permettent de
+[00:00:13] vivre de l'open source, de le financer,
+[00:00:15] de le maintenir, de créer sa société, de
+[00:00:17] lever des fonds. On va parler de tout ça
+[00:00:19] avec deux entrepreneurs qui sont en
+[00:00:20] train de le faire. C'est parti dans la
+[00:00:21] French. [musique]
+[00:00:38] Trois annonces importantes pour ce
+[00:00:40] deuxième épisode. Trois annonces, c'est
+[00:00:41] que tout d'abord le Discord d'Al French,
+[00:00:43] on a lancé un Discord en betta privé. On
+[00:00:45] ajoute des gens au fur et à mesure par
+[00:00:46] batch. Donc voilà, n'hésitez pas, il y a
+[00:00:47] une liste d'attente pour pouvoir accéder
+[00:00:49] au Discord. Il y a déjà plusieurs
+[00:00:50] centaines de personnes dessus. Donc
+[00:00:51] n'hésitez pas à vous inscrire afin qu'on
+[00:00:53] puisse vous whelister, vous autoriser
+[00:00:55] sur sur le Discord où vous pouvez
+[00:00:57] rejoindre la communauté, une communauté
+[00:00:59] de partage d'infos mais surtout une
+[00:01:00] communauté d'entraide. Et ça c'est grâce
+[00:01:02] à Guillem qu'on verra plus tard dans
+[00:01:03] l'émission qui a proposé de nous aider
+[00:01:05] là-dessus. La deuxième annonce c'est la
+[00:01:06] conférence à la French qui aura lieu le
+[00:01:08] 3 décembre. Le 3 décembre on sera 1200
+[00:01:10] pour une journée entière d'épisodes,
+[00:01:12] d'invités, de surprises, de jeux
+[00:01:14] interactifs, de cadeaux offerts à la
+[00:01:16] communauté. Vous pouvez vous inscrire
+[00:01:17] sur alafrench.org org et obtenir votre
+[00:01:20] place afin de nous rejoindre pour passer
+[00:01:21] une journée à la French ensemble et
+[00:01:23] célébrer une certaine idée de la tech.
+[00:01:25] La troisième annonce, c'est le tour à la
+[00:01:26] French avec JB, Steve ou moi-même,
+[00:01:29] parfois tous les trois, parfois chacun
+[00:01:30] de nous, mais on va aller représenter à
+[00:01:32] la French dans différentes conférences
+[00:01:33] tech qui nous ont invité, que ce soit à
+[00:01:35] Lyon, à Lille, à Marseille, à Paris, à
+[00:01:37] Saint-Malot ou ailleurs. Par exemple, le
+[00:01:39] 1er octobre, on sera à station F, le 13
+[00:01:42] octobre, on sera au AI Puls à station F
+[00:01:44] également. On sera à Techrox. N'hésitez
+[00:01:46] pas à nous rejoindre sur nos stands ou
+[00:01:48] aller nous voir en live. Voilà, ça nous
+[00:01:49] fera plaisir de vous rencontrer.
+[00:01:52] C'est parti pour un épisode dédié au
+[00:01:54] modèle d'affaires et au business model
+[00:01:55] de l'open source avec JB, le grand
+[00:01:58] Manitou, le grand gourou de l'open
+[00:02:00] source.
+[00:02:00] Peut-être pas quand même.
+[00:02:01] Non, mais en tout cas, voilà, 25 ans de
+[00:02:02] VLC et 7 milliardi de téléchargement.
+[00:02:06] Ouais, c'étaitchement
+[00:02:07] c'était on a dépassé les 7 milliards de
+[00:02:08] téléchargement dans VLC.
+[00:02:12] des milliards
+[00:02:14] des milliards charmant vous voyez ce que
+[00:02:16] ça fait déjà 1 milliard l'armina donc
+[00:02:18] c'est un bon exemple VC comment ne pas
+[00:02:20] faire d'argent dans l'open source voilà
+[00:02:22] je vous ai résumé l'épisode n'écoutez
+[00:02:24] pas cet épisode faites pas comme VLC
+[00:02:26] justement comment faire de l'argent avec
+[00:02:27] VLC non avec l'open source faites pas
+[00:02:29] comme VLC c'est cet épisode
+[00:02:31] JBom qui a refusé plus d'argent qu'il en
+[00:02:32] a fait beaucoup beaucoup plus mais il a
+[00:02:35] il a on tu vas nous parler d'ailleurs de
+[00:02:36] comment tu monétises Kyber et pour
+[00:02:38] rattraper tout ça hein he parce qu'on a
+[00:02:40] besoin d'ingénieurs qui font de
+[00:02:40] l'argent.
+[00:02:41] D'accord. Parce que tu as tu as un truc
+[00:02:42] à vendre à des ingénieurs qui font de
+[00:02:43] l'argent toi. Tu as
+[00:02:44] Ouais. Bah ouais. Ouais. Tuas un nouveau
+[00:02:45] projet.
+[00:02:46] J'ai un nouveau projet à financer. J'ai
+[00:02:47] un nouveau modèle pour l'open source
+[00:02:48] mais on en parle dans l'épisode. Et
+[00:02:50] Steve
+[00:02:52] grandour
+[00:02:53] grand contributeur grand utilisateur de
+[00:02:55] l'open source.
+[00:02:56] Oui, moi je suis une censu un
+[00:02:58] contributeur un [rires] utilisateur.
+[00:03:02] Oui. Ah bah oui moi j'ai ça fait
+[00:03:05] longtemps mais bien sûr. Mais
+[00:03:07] aujourd'hui qui ne l'est pas
+[00:03:08] ? C'est ce qu'on c'est justement ce dont
+[00:03:10] on va discuter parce que ZDML tu as une
+[00:03:11] partie importante de la stratégie et de
+[00:03:14] l'enjeu de ZML qui est open source
+[00:03:16] qui est du logiciel libre. D'ailleurs,
+[00:03:17] faudra faire la distinction. On a
+[00:03:19] souvent dans les commentaires des gens
+[00:03:20] qui disent "Eh vous dites open source,
+[00:03:21] c'est un c'est un terme commercial
+[00:03:23] inventé par Microsoft, faites gaffe,
+[00:03:25] c'est du logiciel libre, tu vois pour
+[00:03:27] pour le truc". Comment tuexpliqueras la
+[00:03:28] différence toi JB entre l'open source et
+[00:03:30] logiciel libre
+[00:03:30] ? En fait pour le grand public c'est la
+[00:03:33] même chose. Donc c'est ça fait un peu du
+[00:03:34] mal aux spécialistes comme nous mais
+[00:03:36] pour le grand public open source
+[00:03:37] logiciel libre les gens voit pas la
+[00:03:39] différence et d'ailleurs on utilise le
+[00:03:40] mot open source. En vrai effectivement
+[00:03:42] il y a des différences et c'est des
+[00:03:44] différences de philosophie. Le le
+[00:03:46] d'ailleurs à l'origine c'est donc le
+[00:03:48] logiciel libre free software qui arrive
+[00:03:50] avant ce qu'on va appeler l'open source
+[00:03:52] et l'idée c'est la liberté aux
+[00:03:54] utilisateurs et ça c'est très très
+[00:03:56] important. Richard Stalman puis Eric
+[00:03:58] Raymond qui qui théorise tout ça dans
+[00:04:00] les années 80, début des années 90,
+[00:04:03] c'est on va tout faire sur des
+[00:04:05] ordinateurs et ils ont raison 40 ans
+[00:04:07] plus tard. Mais si jamais tu maîtrises
+[00:04:09] pas ton ordinateur, en tant que citoyen,
+[00:04:12] en tant qu'humain, tu vas être esclave
+[00:04:14] euh des gens qui vont contrôler
+[00:04:15] l'ordinateur, qui vont être des
+[00:04:16] entreprises, qui vont être des gens pas
+[00:04:17] forcément gentils ou des gens qui qui
+[00:04:19] euh pour plein de raisons ne vont pas
+[00:04:21] être alignés avec ton bien. Donc si tu
+[00:04:23] veux être libre au sens euh au sens
+[00:04:26] humanisme, au sens philosophie des
+[00:04:28] lumières et cetera, il faut que tu
+[00:04:31] puisses reprendre le contrôle sur ton
+[00:04:32] ordinateur. Et donc c'est va ça va
+[00:04:35] arriver avec donc tout ce qu'on appelle
+[00:04:36] le logiciel libre qui est donc une
+[00:04:39] philosophie très très forte de droit et
+[00:04:41] de liberté utilisateur avec notamment le
+[00:04:43] droit d'utiliser comme tu veux comme tu
+[00:04:46] veux pas ah oui tu as pas le droit
+[00:04:47] d'utiliser si tu fais ça ou si tu fais
+[00:04:49] ça. Droit total de d'utiliser droit
+[00:04:53] d'étudier tu as le droit de regarder ce
+[00:04:55] qui se passe. Donc tu droit tu peux
+[00:04:56] regarder tout le code source et tu as le
+[00:04:58] droit de modifier et ensuite de
+[00:05:01] redistribuer la version modifiée. Donc
+[00:05:03] c'est très très fort et ça c'est
+[00:05:05] vraiment ce qu'on a appelé le logiciel
+[00:05:06] libre. L'open source,
+[00:05:09] c'est une version un peu plus faible de
+[00:05:12] ça qui est en fait plus des droits aux
+[00:05:16] développeurs. C'est-à-dire les
+[00:05:17] développeurs se mettent tous ensemble et
+[00:05:19] en fait on va se repartager du code
+[00:05:21] ensemble et tu vas avoir un peu d'autres
+[00:05:26] d'autres licences qui sont peut-être
+[00:05:28] moins fortes mais plus faciles à
+[00:05:29] partager en se prenant un petit peu
+[00:05:31] moins la tête sur la partie légale.
+[00:05:34] Et l'idée c'est vraiment bah tu donnes
+[00:05:36] le code source globalement en fait en
+[00:05:39] vrai c'est l'idée de l'open source c'est
+[00:05:42] qu'on donne le code source et on te
+[00:05:45] donne le droit d'en faire un peu ce que
+[00:05:47] tu veux avec quelques règles. Voilà mais
+[00:05:50] globalement c'est la même direction
+[00:05:51] c'estàd que pour c'est sûr que quand tu
+[00:05:54] rentres en tant que spécialiste, tu tu
+[00:05:55] fais la différence mais pour les autres
+[00:05:56] gens tu fais pas la différence. Ce qui
+[00:05:58] est important quand même, c'est que
+[00:06:00] c'est permettre aux gens de faire plus
+[00:06:02] de choses sur l'ordinateur, de partager
+[00:06:04] plus de codes et de faire émerger des
+[00:06:07] choses qu'on ferait pas tout seul. Tu as
+[00:06:08] pas assez de temps, tuas pas assez
+[00:06:10] normalement.
+[00:06:10] Et justement donc c'est Richard Stalman,
+[00:06:12] les quatre libertés fondamentales du
+[00:06:13] logiciel libre et d'ailleurs il dit
+[00:06:15] qu'il s'était inspiré de liberté,
+[00:06:16] égalité, fraternité. On avait parlé
+[00:06:18] d'ailleurs dans un épisode
+[00:06:19] avec l'épisode avec Sam euh voilà, on
+[00:06:21] pourra mettre l'extrait de YouTube où il
+[00:06:23] explique que liberté, égalité,
+[00:06:24] fraternité, c'est ce qu'il a motivé.
+[00:06:26] Oui. Inspiré quoi.
+[00:06:28] Je peux expliquer le logiciel libre en
+[00:06:30] trois mots ? Liberté, égalité,
+[00:06:34] fraternité. Alors, c'est pas juste la
+[00:06:37] partie
+[00:06:39] philosophie française et et mais mais
+[00:06:41] oui, il y a vraiment cette idée de de
+[00:06:43] liberté et puis en fait lui, il voit
+[00:06:46] l'égalité et la fraternité comme des
+[00:06:48] conséquences de la première.
+[00:06:49] C'est-à-dire qu'en fait euh il considère
+[00:06:51] que ça va créer des communautés où un
+[00:06:52] peu euh tout le monde est égal et
+[00:06:55] surtout où euh en fait c'est la licence
+[00:06:58] et c'est ce que je dis souvent dans mes
+[00:07:00] conférences, c'est utiliser la licence
+[00:07:02] open source comme contrat social au sens
+[00:07:04] rousseau. Et ça c'est assez important
+[00:07:06] parce que euh dans les communautés open
+[00:07:09] source, les gens se connaissent pas.
+[00:07:11] Alors maintenant un peu plus mais
+[00:07:12] pendant très longtemps quand tu parles
+[00:07:13] dans les communautés c'est parcé c'est
+[00:07:15] les gens tu sais pas qui c'est tu tu
+[00:07:17] leur as pas demandé tu leuras pas fait
+[00:07:18] signer le contrat donc c'est c'est des
+[00:07:20] communautés qui qui un peu organiques
+[00:07:23] quoi, qui grossissent et donc en fait tu
+[00:07:25] as vraiment cette partie on ne juge pas
+[00:07:27] les gens sur qui ils sont mais sur ce
+[00:07:30] qu'ils produisent. Donc tu vois, c'est
+[00:07:31] la partie plutôt égalité, limite
+[00:07:33] méritocratie qui arrive. Et ensuite, il
+[00:07:35] dit et en fait et c'est quelque chose
+[00:07:36] qui arrive un peu plus tard, c'est que
+[00:07:38] pour gérer ces communautés euh arrivent
+[00:07:40] tous les concepts de fraternité. Euh
+[00:07:43] mais il a il a enfin tu vois, c'est
+[00:07:46] vraiment la liberté plus forte que les
+[00:07:48] autres. Euh et euh c'est vrai qu'il va
+[00:07:50] théoriser ça et avec un un mec euh après
+[00:07:54] qui va retéoriser ça dans une autre
+[00:07:55] façon qui s'appelle Eric Raymond qui est
+[00:07:57] un mec pas très agréable aujourd'hui
+[00:07:59] mais qui va plus modéliser le la façon
+[00:08:02] de développer en open source avec euh
+[00:08:04] l'essai important qui s'appelle la
+[00:08:06] cathédrale VS le bazar et qui va donc un
+[00:08:08] peu expliquer comment comment se créer
+[00:08:10] tous ces forques et que pourquoi le fork
+[00:08:11] ça fait partie du logiciel libre et et
+[00:08:13] de l'open source et pourquoi ça rend
+[00:08:15] l'écosystème plus fort. Si tu veux,
+[00:08:17] c'est un peu une façon c'est peut-être
+[00:08:18] une théorie un peu darwinienne du code
+[00:08:21] source quoi.
+[00:08:21] Et il y a un livre la cathédrale et le
+[00:08:22] bazar.
+[00:08:23] Ouais, sauf que lisez pas ce livre quoi.
+[00:08:25] Enfin, je te fais le résumé en une page.
+[00:08:26] C'est tous ces bouquins un peu
+[00:08:27] américains où tu lis le premier
+[00:08:30] chapitre, il te racontent la théorie,
+[00:08:31] après ils vont faire 12 chapitres où ils
+[00:08:33] donnent des exemples pour montrer que
+[00:08:34] leur théorie, elle est bonne. Voilà,
+[00:08:36] c'est très simple mais en tout cas c'est
+[00:08:37] vraiment c'est vraiment clé. Euh
+[00:08:40] alors alors les licences, c'est
+[00:08:41] extrêmement important parce que euh ça
+[00:08:43] dans l'open source vu que le logiciel
+[00:08:45] est libre, on est d'accord que c'est pas
+[00:08:47] simple. C'est pas simple mais euh mais
+[00:08:49] ce que je veux dire, les licences c'est
+[00:08:50] extrêmement important.
+[00:08:51] Donc on je veux juste avancer un tout
+[00:08:53] petit peu sur les licences pour donner
+[00:08:54] je pense un point qui est qui est
+[00:08:55] important, c'est après euh donc après
+[00:08:58] les quatre libertés fondamentales de
+[00:08:59] Stalman, il y a eu plein de licences, ce
+[00:09:01] qu'on appelle la prolifération des
+[00:09:03] licences. Il y a des gens qui ont
+[00:09:03] commencé à faire des licences.
+[00:09:05] J'interdis les on était en guerre froide
+[00:09:06] he fin des années 80. J'interdis à
+[00:09:08] l'Union soviétique d'utiliser ce
+[00:09:09] logiciel ou j'interdis aux États-Unis
+[00:09:10] d'utiliser ce logiciel. Il y a eu des
+[00:09:12] des logiques territoriales, des logiques
+[00:09:13] d'usage. J'interdis aux usages
+[00:09:14] militaires, j'interdis aux usages
+[00:09:16] nucléaires. Donc il y a eu énormément de
+[00:09:18] prolifération de licence jusqu'en 98 où
+[00:09:22] l'OSI donc l'Open source initiative en
+[00:09:24] février a dit "Bon, on va arrêter parce
+[00:09:25] que on est en train de perdre, on perd
+[00:09:27] la clarité, on perd la clarté, il y a
+[00:09:29] besoin de clarification pour que le
+[00:09:31] notamment le monde de l'entreprise en
+[00:09:32] particulier mais même tout le monde
+[00:09:33] puisse comprendre qu'est-ce qu'on a le
+[00:09:34] droit d'utiliser quand quoi et ils ont
+[00:09:36] redéfini un peu sous 10 points clés.
+[00:09:38] Voilà. Donc donc il y a une définition
+[00:09:40] donc qui est donc plutôt de l'open
+[00:09:41] source initiative qui est plutôt sur la
+[00:09:43] liberté développeur euh et qui va
+[00:09:46] définir des licences qu' va être
+[00:09:49] qualifié d'open source. Mais
+[00:09:52] ce dont on parle pas très bien et qui a
+[00:09:54] une autre force très très importante,
+[00:09:56] c'est c'est ce que c'est c'est Debian
+[00:09:58] qui a écrit un truc qui s'appelle les
+[00:10:00] Debian free software guidelines qui va
+[00:10:02] aussi faire une autre définition qui est
+[00:10:04] beaucoup plus pragmatique et qui est
+[00:10:05] quasiment aussi importante que celle de
+[00:10:07] l'OSI en tout cas dans les années 90 et
+[00:10:09] les années 2000. Et donc en fait tu as
+[00:10:10] trois définitions qui te dit bah cette
+[00:10:12] licence elle est bien open source elle
+[00:10:13] est bien free software ou elle est bien
+[00:10:14] débian compatible et tu vas on va se
+[00:10:17] standardiser en fait autour de quelques
+[00:10:18] licences qui sont ce qu'on appelle plus
+[00:10:21] ou moins virales c'estàd que il y a des
+[00:10:22] licences c'est quasiment je te donne le
+[00:10:24] code et surtout tu'en fais ce que tu
+[00:10:26] veux mais surtout ne me parle jamais MIT
+[00:10:29] BSD et puis il y a des licences GPL ou
+[00:10:32] AGPL qui te disent en fait si tu
+[00:10:34] utilises ce code bah en fait toi tu dois
+[00:10:36] utiliser ce code et ce code et ce code
+[00:10:38] et de façon rétributive ou c'est ou
+[00:10:41] virale ou virale.
+[00:10:43] Alors contaminante, c'est le terme dans
+[00:10:44] l'entreprise souvent on dit le terme
+[00:10:45] contaminant. C'est-à-dire que si tu
+[00:10:47] utilises cette licence, tu dois souvent
+[00:10:49] republier tout le logiciel dans la même
+[00:10:50] licence. C'est en sens qu'on dit viral
+[00:10:51] dans le côté positif contaminant le côté
+[00:10:54] un peu parce que les entreprises avaient
+[00:10:55] très peur de ces licences
+[00:10:57] parce que si tu avais quelques lignes de
+[00:10:58] ce code là, tu devais tout réouvrir dans
+[00:11:00] la même licence. Tu vois
+[00:11:01] euh c'est le Share like dans Creative
+[00:11:02] Command, ce genre de truc où on dit
+[00:11:04] rétributif, c'est un terme un peu plus
+[00:11:05] classique et c'est un peu ce qu'on dit
+[00:11:07] le il y a le copyright, c'est vraiment
+[00:11:09] le logiciel fermé, il y a le copy left,
+[00:11:11] c'est le logiciel rétributif et des fois
+[00:11:13] ils ont trouvé le terme de copy center
+[00:11:14] pour le MIT et pour
+[00:11:16] alors et ça c'est très important, c'est
+[00:11:17] que
+[00:11:19] les licences open source, donc c'est le
+[00:11:21] truc le plus important sur un projet
+[00:11:23] parce que c'est la seule chose sur
+[00:11:24] lequelle tu te mets d'accord ne
+[00:11:25] fonctionne que par copyright et droits
+[00:11:27] d'auteur. Donc en fait c'est
+[00:11:29] littéralement ça n'est pas contre le
+[00:11:31] droit d'auteur et ça c'est beaucoup de
+[00:11:32] gens font l'erreur c'est que ça utilise
+[00:11:35] les mécanismes du droit d'auteur et et
+[00:11:38] son application dans les les pays
+[00:11:39] anglosax qui est le copyright. C'est pas
+[00:11:41] la même chose, pas exactement la même
+[00:11:43] chose. Et grâce grâce vraiment aux
+[00:11:46] traités internationaux, hein, de sur la
+[00:11:48] propriété intellectuelle, ça va pig
+[00:11:51] back, ça va se greffer à ce système pour
+[00:11:53] faire du copyright, mais quelque chose
+[00:11:55] qui te donne des droits plutôt que de te
+[00:11:57] retirer des droits. Et donc en fait en
+[00:11:58] fait une licence contrairement, ça te
+[00:12:00] dit tu as le droit de faire ça, tu as le
+[00:12:01] droit de faire ça, tu as le droit de
+[00:12:02] faire ça. Et donc le copy left, c'est
+[00:12:04] l'utilisation du copyright pour
+[00:12:06] fabriquer de l'open source. Et
+[00:12:08] justement, il y a peut-être le dernier
+[00:12:09] point pour comprendre, c'est que un
+[00:12:10] enjeu dans toutes ces licences là de
+[00:12:13] quand on définit une licence libre ou
+[00:12:14] open source de non discrimination très
+[00:12:16] souvent. Alors, on a vu qu'on va voir
+[00:12:18] qu'il y a certaines boîtes qui ont
+[00:12:19] décidé justement d'arrêter ce contratl
+[00:12:21] mais cet énorme contrat qui à peu près
+[00:12:22] commun toutes ces licences c'est non
+[00:12:23] discrimination. Tu peux pas discriminer
+[00:12:25] à l'utilisateur est-ce que c'est un
+[00:12:26] usage commercial ou un usage non
+[00:12:28] commercial de telle région, de telle
+[00:12:30] origine, de telle parti politique, de
+[00:12:32] telle application aussi de dire vous
+[00:12:34] avez le droit de l'utiliser que dans cet
+[00:12:34] environnement, que dans cet appli. Et
+[00:12:36] ben ça ça c'est dérivé donc de la
+[00:12:38] liberté qu'on appelle la liberté zéro
+[00:12:41] qui est freedom of use. Tu peux utiliser
+[00:12:44] comme tu veux mais vient en général
+[00:12:47] virgule aucune garantie. comme comme tu
+[00:12:50] vas en faire littéralement n'importe
+[00:12:52] quoi, je moi en tant que fabricant, en
+[00:12:54] tant que développeur, je te donne aucun
+[00:12:56] droit parce que la raison pour laquelle
+[00:12:57] par exemple souvent tu avais des
+[00:12:58] licences qui te permettaient pas de
+[00:13:00] l'utiliser dans du nucléaire ou dans
+[00:13:02] dans des hôpitaux par exemple, c'était
+[00:13:04] parce que si jamais il y a une
+[00:13:06] catastrophe, tu veux pas être grosso
+[00:13:08] modo, tu veux pas te faire attaquer quoi
+[00:13:10] en disant moi je suis pas responsable.
+[00:13:12] Donc voilà, donc est arrivé ce système
+[00:13:14] qui est OK, vous utilisez comme vous
+[00:13:15] voulez mais moi je suis jamais
+[00:13:17] responsable. Mais alors parce que l'open
+[00:13:19] source ou le logiciel libre, ça fait
+[00:13:21] beaucoup d'argent. Le logiciel est
+[00:13:23] gratuit entre guillemets mais il y a il
+[00:13:25] y a des boîtes qui font énormément
+[00:13:26] d'argent grâce à grâce alors [rires]
+[00:13:27] alors ça c'est très très important parce
+[00:13:28] que pendant très longtemps les gens
+[00:13:30] pensent que open source ça veut dire
+[00:13:31] gratuit et gratuit à l'utage
+[00:13:33] comme dans free software comme dans free
+[00:13:35] beer bière gratuite ou boisson gratuite.
+[00:13:37] Mais ça c'est juste parce que l'anglais
+[00:13:38] c'est de la merde. Tu vois si tout le
+[00:13:40] monde parlait français free as in
+[00:13:41] freedom free as en français gratuit et
+[00:13:44] liberté c'est pas les mêmes mots quoi.
+[00:13:46] C'est juste que l'anglais c'est nul. Euh
+[00:13:48] non, c'est pas vrai, mais sur c sur
+[00:13:49] cette partie-là, c'est vraiment gênant.
+[00:13:51] Euh et donc il y a il y a une confusion
+[00:13:52] assez forte. Euh et en fait petit à
+[00:13:56] petit, on va voir notamment parce que
+[00:14:01] un logiciel dans les années 90, tu
+[00:14:03] acheté Word et tu le déployais et puis
+[00:14:05] petit à petit tu es passé avec du
+[00:14:07] support, de l'intégration, des coûts
+[00:14:08] d'intégration voir finalement des
+[00:14:10] aujourd'hui des SAS et même même Office,
+[00:14:12] c'est un SAS, tu payes des abonnements
+[00:14:14] et donc en fait finalement le coût de la
+[00:14:15] licence et vraiment du logiciel en fait
+[00:14:17] est devenu relativement petit par
+[00:14:20] rapport à l'ensemble du C d'un logiciel,
+[00:14:22] ce qu'on appelé le total cost of
+[00:14:24] ownership, c'est que aujourd'hui bah en
+[00:14:26] fait ta licence elle coûte pas très très
+[00:14:27] cher et donc qui aide pas très très cher
+[00:14:29] autant qu'elle soit gratuite. Et alors
+[00:14:31] maintenant quand tu as Lia, c'est c'est
+[00:14:32] c'est enfin le le changement il est clé
+[00:14:34] là-dessus quoi. Bah d'ailleurs c'est bon
+[00:14:36] Peter Steinberger là, il a dit
+[00:14:38] aujourd'hui avec Li tout est open source
+[00:14:40] quoi. Entre guillemets, je peux tout
+[00:14:42] refaire, je peux tout refaire. Voilà,
+[00:14:44] tout est tout est open source, tout est
+[00:14:45] libre mais c'est pas le cas. Euh non
+[00:14:47] mais justement toi tu regardes les
+[00:14:49] licences quand avant utilisé un logiciel
+[00:14:50] tu vois c'est avec ZDML c'est un truc
+[00:14:52] important la licence ou
+[00:14:54] Oui oui oui. Après
+[00:14:56] les investisseurs regardent he donc
+[00:14:58] [rires]
+[00:14:59] Oui. Après enfin la licence c'est
+[00:15:04] quelque chose qui intervient dans un
+[00:15:04] second temps quoi. C'està-dire, c'est
+[00:15:07] rare que en tout cas dans ma carrière,
+[00:15:09] c'est rare que je qu'on ait pas utilisé
+[00:15:12] un logiciel à cause de la licence. Euh
+[00:15:16] déjà parce que quand on fait ce genre de
+[00:15:18] on se pose ce genre de question, on n
+[00:15:20] même pas sûr de ce qu'on est en train de
+[00:15:21] faire, on est en train d'expérimenter et
+[00:15:25] et donc en fait au moment où on le sait,
+[00:15:28] globalement, tu fais marcher quoi. Tu
+[00:15:30] fais marcher et s'il faut licencier,
+[00:15:32] s'il faut réimplémenter, c'est pas
+[00:15:34] grave. tu as vu ce que tu étais venu
+[00:15:35] chercher à la base et donc tu vois tu as
+[00:15:37] changé un peu le le de regard quoi.
+[00:15:39] C'est
+[00:15:39] le bénéfice le code est disponible, je
+[00:15:41] peux l'utiliser, je peux le tester quoi.
+[00:15:42] Et puis du coup tu dis bah je voulais
+[00:15:43] tester quelque chose, je voulais tester
+[00:15:44] je sais pas une implè, je voulais
+[00:15:46] améliorer un truc. Et puis ça dépend
+[00:15:49] aussi bien sûr des écosystèmes dans
+[00:15:51] lesquels tu évolues. Tu as des
+[00:15:52] écosystèmes qui sont extrêmement basés
+[00:15:55] sur la contribution. Tu en as d'autres
+[00:15:57] qui sont beaucoup plus basés sur la
+[00:15:58] réimplémentation. Euh donc les exemples,
+[00:16:01] on va dire un peu extrêmes, c'est euh
+[00:16:03] Node et enfin en tout cas tout ce qui
+[00:16:05] est JS et Rust qui sont du coup enfin
+[00:16:08] pour troller un peu, on dit que Rust en
+[00:16:10] fait c'est RPM, c'est-à-dire euh c'est
+[00:16:14] dire ouais en gros c'est une c'est un
+[00:16:16] c'est un
+[00:16:17] comme NPM mais pour
+[00:16:18] c'est un troll vis-à-vis de NPM. C'estd
+[00:16:19] qu'en gros tu as des des librairies qui
+[00:16:23] sont extrêmement fines et minimales.
+[00:16:26] Donc en fait tu en as tu en as vu des
+[00:16:27] dizaines voir des centaines. Donc là tu
+[00:16:30] as tu as des sujets comme ça. Et puis tu
+[00:16:31] as l'autre on va dire côté du spectre ça
+[00:16:33] va être c euh où où il y a pas
+[00:16:37] finalement c'est pas intégré. C'est
+[00:16:38] possible évidemment tout le monde le
+[00:16:39] fait mais je veux dire c'est pas intégré
+[00:16:41] dans le langage que tu es ce côté
+[00:16:43] contributif. Donc tu as moins ces sujets
+[00:16:46] là quoi.
+[00:16:47] Et donc quand ça devient un sujet, bah
+[00:16:49] oui, on tu regardes mais globalement tu
+[00:16:52] essaie de faire en sorte que ce soit pas
+[00:16:53] que ce soit dans les clous. Il y a des
+[00:16:55] licences que tu sais qui sont chiantes,
+[00:16:57] sauf que bon bah elles sont de moins en
+[00:16:59] moins. La GPL c'était le cas typique
+[00:17:01] mais les GP
+[00:17:03] la catastrophe à GPL
+[00:17:05] euh non la vraie GPL
+[00:17:06] GPL. D'accord.
+[00:17:07] À l'heure du SAS, ça avait moins de sens
+[00:17:09] mais après il y avait la AGPL. Donc
+[00:17:11] bref, il y avait des
+[00:17:14] moi en tout cas mon expérience, c'est
+[00:17:15] que c'était ces sujets-là, c'était des
+[00:17:17] sujets qui venaient de de plutôt de
+[00:17:18] second ordre que de premier ordre. Euh
+[00:17:21] ce qui va faire à mon avis sauter pas
+[00:17:22] mal de gens, mais parce que globalement
+[00:17:24] en fait, on s'intéresse à la
+[00:17:25] fonctionnalité avant de s'intéresser au
+[00:17:26] terme. Ben
+[00:17:27] ben justement, une des boîtes les plus
+[00:17:28] connues dans l'open source, c'est qui
+[00:17:30] monétise qui a monétisé l'open source à
+[00:17:31] grande échelle qui d'ailleurs s'est fait
+[00:17:32] racheter 33 milliards de dollars, c'est
+[00:17:34] Redat.
+[00:17:35] Redat.
+[00:17:35] Redat qui monétise son sa distribution
+[00:17:38] Linux quoi.
+[00:17:39] Ouais. et son expertise parce qu'en fait
+[00:17:40] c'est ça c'est qu'en fait très très vite
+[00:17:43] en fait tu as eu
+[00:17:44] tu as eu des business modèles autour de
+[00:17:45] l'open source avec plusieurs grands
+[00:17:47] grands grands modèles mais le premier
+[00:17:50] modèle ça a été du support et de
+[00:17:51] l'intégration et notamment Redat est
+[00:17:54] capable de faire un truc qui est Redat
+[00:17:56] te garantit la stabilité du noyau des
+[00:17:59] API et de tout et te dit bah donc moi je
+[00:18:02] te garantis que faire tourner ce binaire
+[00:18:04] notamment faire tourner un oracle sous
+[00:18:07] Linux enfin tu vois une base de oracle
+[00:18:09] bah je sais que ça va marcher. Et ils
+[00:18:10] arrivent et ils vont te faire des
+[00:18:12] upgrades de noyaux pour avoir les
+[00:18:13] dernières versions de noyaux, mais ils
+[00:18:15] vont faire tous les patchs dans l'autre
+[00:18:16] sens pour que ce soit sûr que la PI soit
+[00:18:19] totalement
+[00:18:21] stable et cetera, ce que Linux ne te
+[00:18:23] garantit pas quoi. Et puis surtout bah
+[00:18:25] tu as un problème, tuappelles, t'envoies
+[00:18:27] un mail et cetera. Enfin, tu as vraiment
+[00:18:28] des euh Linux
+[00:18:31] Oracle, enfin Redat, tu vois, et puis
+[00:18:33] ensuite Oracle, Linux et plein de choses
+[00:18:35] te te garantissent en fait une une
+[00:18:36] qualité qu'on peut discuter de est-ce
+[00:18:38] que ça vaut le prix ? Mais en tout cas,
+[00:18:39] plein d'entreprises ont dit bah ouais,
+[00:18:41] moi ça me va. Et en fait, c'est c'est ça
+[00:18:42] a été surtout tout le business model de
+[00:18:44] de tous les trucs que aucun d'entre vous
+[00:18:46] ne souvient, mais je vous pendant très
+[00:18:47] longtemps, on avait plein d'Unix, ça
+[00:18:49] s'appelait AI, euh HPUX euh tous les
+[00:18:52] Solaris, tous ces trucs-là, c'est des
+[00:18:54] trucs qui sont morts. À part à part là
+[00:18:56] derrière moi, bah pour faire plaisir à
+[00:18:57] Steve qui garde des qui garde des des
+[00:18:59] machines des années 90, quoi.
+[00:19:01] Il y a un petit voilà, il y a une petite
+[00:19:02] nostalgie quoi. Ouais,
+[00:19:05] tous ces Unix
+[00:19:06] sont passés à Linux et là en fait Linux
+[00:19:08] bah c'est cool mais Debian te dit "Tu as
+[00:19:10] un bug, bah ouvre un ticket, peut-être
+[00:19:11] que tu as un problème." Redat te dit
+[00:19:13] "OK, tu ouvres un bug, tu as tu as un
+[00:19:15] support gold en 24 heures en 48 he ?"
+[00:19:18] Donc
+[00:19:19] donc tu payes tout sauf le logiciel en
+[00:19:20] fait.
+[00:19:21] Tu c'est ça,
+[00:19:21] tu payes tout ce qui est autour.
+[00:19:22] Exactement.
+[00:19:23] Tu payes les fonctionnalités entreprise,
+[00:19:24] le support, la CQ, le SLE euh tu peux
+[00:19:27] tout sauf sauf le code qui lui est libre
+[00:19:29] potentiellement. Oui et donc ça c'est ça
+[00:19:30] c'est
+[00:19:30] alors dans Redat il est pas
+[00:19:31] officiellement libre le code he parce
+[00:19:32] qu'il le protège avec le le copyright le
+[00:19:36] ouais c'est ça après ça va bouger un
+[00:19:37] petit peu mais l'origine de Redat c'est
+[00:19:38] ça après ils vont te racheter d'autres
+[00:19:40] boîtes qui faisaient de l'open source et
+[00:19:41] dans lequelle tu as une licence un peu
+[00:19:42] différente et quand tu achètes la
+[00:19:43] licence Redat tu y accès
+[00:19:46] entre Redat Fedora tu vois il joue sur
+[00:19:49] le sur le copyright sur le trademark il
+[00:19:51] joue sur le fait d'avoir utilisé l'un ou
+[00:19:53] l'autre mais globalement c'est de gros
+[00:19:55] open source managé quoi.
+[00:19:56] C'est de l'open source managé du support
+[00:19:58] et de la qualité. la formation aussi
+[00:20:00] et l'orement de formation. Euh euh une
+[00:20:02] autre boîte euh cette fois-ci européenne
+[00:20:04] qui a fait ça beaucoup hein, c'est Open
+[00:20:06] SUZ qui fait donc cette cette euh qui s
+[00:20:08] fait fait SU Linux euh qui est une boîte
+[00:20:11] je crois je sais pas si le siège est en
+[00:20:12] Allemagne mais mon souvenir c'est que
+[00:20:14] c'était très très allemand. Le
+[00:20:15] CTO est français
+[00:20:16] euh et qui est une une distribu qui
+[00:20:20] marche assez bien aussi et tu vois c'est
+[00:20:23] beaucoup beaucoup de formation
+[00:20:25] d'intégration et cetera. Donc je savais
+[00:20:27] pas que c'était son sponsor mais
+[00:20:28] un des sponsors de la
+[00:20:29] mais très très cool. Donc voilà. Donc ça
+[00:20:32] c'est un c'est un business model assez
+[00:20:33] classique mais qui est vraiment
+[00:20:36] qui est vraiment je vais je vais le
+[00:20:37] qualifier de support parce que tu vas
+[00:20:39] voir qu'il y a un deuxième business
+[00:20:40] model qui est arrivé qui a un business
+[00:20:43] model pas de méchanceté hein mais de SN
+[00:20:46] quoi. C'està dire que je modifie le code
+[00:20:49] pour le client et j'intègre quel que
+[00:20:52] soit le niveau, tu vois que ça soit euh
+[00:20:55] très très compliqué, très très bas à des
+[00:20:57] grosses architectures. Et donc là, tu as
+[00:20:59] beaucoup de de de boîtes qui sont des
+[00:21:02] des moyens éditeurs, quoi. Euh qui vont
+[00:21:04] en fait se vivre par euh des
+[00:21:07] modifications du logiciel euh pour des
+[00:21:09] besoins corporates. Et c'est un c'est un
+[00:21:11] business model assez captif parce que
+[00:21:12] moi je me rappelle d'une boîte qui
+[00:21:13] faisait un IPA manager qui s'appelait
+[00:21:15] Kong qui avait une logique une logique
+[00:21:17] open source
+[00:21:19] et en fait les ESN se mettaient à le
+[00:21:21] développer pour les clients beaucoup
+[00:21:23] plus que même parce queils ils avaient
+[00:21:25] pas le nombre de gens dans tous les pays
+[00:21:27] et il modifient le logiciel suffisamment
+[00:21:29] pour que le client reste captif. Il il
+[00:21:31] s'éloignait un peu de la branche
+[00:21:33] principale et c'était une bâche allée
+[00:21:35] après quoi.
+[00:21:35] Ouais. Et ça c'est un business model
+[00:21:39] pas mal européen, pas mal en Asie he où
+[00:21:41] en fait les finalement les éditeurs
+[00:21:43] logiciels sont assez faibles par rapport
+[00:21:44] aux Américains et c'est beaucoup les
+[00:21:46] intégrateurs en fait et et les ESN qui
+[00:21:48] vendent du logiciel. Je je parle
+[00:21:50] vraiment au sens très large, j'en ai pas
+[00:21:52] du dans l'infra et cetera. En France, on
+[00:21:54] en France, on a aussi des ESN qui font
+[00:21:56] que de l'open source, que de licier.
+[00:21:57] Ah, évidemment euh et il y a euh alors
+[00:22:00] Smile par exemple par exemple plus connu
+[00:22:03] avec une belle mentalité d'ailleurs
+[00:22:04] euh très connue et surtout Ouais. pas
+[00:22:06] mal à faire à très forte à à faire de
+[00:22:09] l'écosystème autour d'elle, euh
+[00:22:11] l'inagora euh et puis euh pas mal de
+[00:22:15] d'autres sociétés euh des gens autour de
+[00:22:17] W2, euh l'État français en fait. Par
+[00:22:20] exemple, il y avait un truc, vous en
+[00:22:22] souvenez peut-être pas, mais ça
+[00:22:23] s'appelait SPIP qui était un CMS open
+[00:22:25] source. Euh t tous les tous les tous les
+[00:22:27] sites de l'État, tu l'avais. Pour tous
+[00:22:28] les Parisiens, il y avait ce logiciel
+[00:22:30] open source qui faisait quasiment tout
+[00:22:32] Paris, tous les services de Paris qui
+[00:22:33] étaient lutesses. Donc c'était toujours
+[00:22:35] un peu cette idée en fait vraiment c'est
+[00:22:37] quasiment en fait c'est c'est du c'est
+[00:22:38] du c'est de l'open source build euh
+[00:22:40] build to make quoi. Il y a un besoin et
+[00:22:42] je construis autour de ça et je monétise
+[00:22:44] en fait quasiment les journées hommes
+[00:22:46] d'intégration et et de développement qui
+[00:22:48] est donc un peu différent que le modèle
+[00:22:50] Redat.
+[00:22:52] Là c'est vraiment je construis un truc
+[00:22:54] custom que Rat c'est vraiment une
+[00:22:55] logique produit. C'est open source que
+[00:22:57] je rends en produit. J'ai une marque,
+[00:22:59] j'ai une communauté, enfin tout ça. J'ai
+[00:23:00] différents produits. D'ailleurs, tu as
+[00:23:02] les ESN qui font qui vendent du jour
+[00:23:04] dédié au projet. Donc ça c'est un peu
+[00:23:06] deux business models qui sont très assez
+[00:23:08] très globaux. Mais en ce moment le
+[00:23:11] business model qui est le plus en
+[00:23:13] adéquation un peu avec les start-up.
+[00:23:15] Attends, avant tu avant tu en as plein
+[00:23:17] d'autres
+[00:23:18] avant d'arriver là
+[00:23:18] de ce côté-là. OK, vas-y. Vas-y.
+[00:23:19] Avant d'arriver là, tu as un business
+[00:23:21] model qui va s'appeler qui est le
+[00:23:23] business model de DUI license qui
+[00:23:25] arrive. Moi je le voyais après le dual
+[00:23:26] licence.
+[00:23:27] Non, en fait c'est ça arrive bien avant
+[00:23:28] les modèles. Ça c'est hébergé puisque
+[00:23:30] c'est quelque chose qui commence en fait
+[00:23:31] par cute qui qui bootstrap ça à la fin
+[00:23:34] des années 90 et qui te donne une
+[00:23:37] licence open source et une licence
+[00:23:39] commerciale avec tout le débat avec KDE
+[00:23:42] et cetera. Donc le le c'est c'est un
+[00:23:44] c'est un et là tu as raison en fait de
+[00:23:46] dire que c'est quelque chose qui arrive
+[00:23:48] après mais c'est qu'en fait
+[00:23:49] historiquement c'est quelque chose qui
+[00:23:50] arrive bien avant. Donc tu as tu as ce
+[00:23:53] modèle euh là et après du lyson c'est de
+[00:23:55] dire euh en gros euh je ne respecte pas
+[00:23:59] les logiques de non discrimination
+[00:24:01] d'usage et je dis que
+[00:24:03] vous le code il est libre vous en faites
+[00:24:05] ce que vous voulez sauf le vendre
+[00:24:07] potentiellement ou l'utiliser pour ça
+[00:24:08] qui me revient.
+[00:24:09] Exactement. C'est ce que l'idée c'est je
+[00:24:10] vais te mettre une licence qui est assez
+[00:24:12] virale, assez contraignante et si jamais
+[00:24:14] tu veux pas les contraintes, tu me payes
+[00:24:16] et je te donne pas les contraintes. Donc
+[00:24:17] c'est un peu cette idée que ça aide la
+[00:24:19] communauté. La communauté peut aider à
+[00:24:20] builder.
+[00:24:22] Mais si tu veux pas, tu payes.
+[00:24:24] Et ça respecte les définitions de l'OSI
+[00:24:25] ça de d'open source ou
+[00:24:27] alors ? Oui, parce que ce qui est
+[00:24:28] important, c'est que c'est qu'il y a une
+[00:24:30] licence open source et une licence
+[00:24:32] commerciale. Mais ce que ça veut dire,
+[00:24:34] et là tu fais bien d'arriver là, c'est
+[00:24:37] que ça oblige à avoir une entité qui a
+[00:24:42] le contrôle sur le droit d'auteur pour
+[00:24:44] être capable de vendre les deux puisquen
+[00:24:46] fait, il faut avoir le droit d'auteur de
+[00:24:47] tous les contributeurs. Mais ça, on en
+[00:24:49] reparlera juste après.
+[00:24:50] Et ben on en reparle juste après. Mais
+[00:24:51] là en ce moment, enfin moi depuis quoi
+[00:24:54] alors ça date mais 10 15 ans c'est le
+[00:24:56] modèle alors il y en a qui l'appelle COS
+[00:24:59] pour commercial open source il y en a
+[00:25:01] qui l'appellent alors ça c'était le
+[00:25:03] modèle un peu ce que tu disais là-dessus
+[00:25:05] mais le principal pour moi c'est le
+[00:25:06] modèle open core quoi. Et
+[00:25:09] ouais, ça c'est donc ça c'est le modèle
+[00:25:12] relativement classique
+[00:25:14] qui est avec le le dernier modèle qu'on
+[00:25:16] verra après qui est le plus gros, c'est
+[00:25:18] tu as un corps qui est ouvert avec une
+[00:25:22] licence très très permissive. tu fais à
+[00:25:23] peu près ce que tu veux mais tu as des
+[00:25:25] extensions très très utiles pour des
+[00:25:27] enterprise qui sont payantes. Par
+[00:25:28] exemple
+[00:25:29] le Heldap,
+[00:25:29] le Heldap, l'active directory,
+[00:25:31] l'intégration Exchange à peu près,
+[00:25:33] l'authentification, la
+[00:25:34] l'authentification et puis ouais ben
+[00:25:35] toutes les certifications.
+[00:25:37] Oui oui, c'est ISO 9001 mais que si tu
+[00:25:40] payes la licence commerciale. OK. Bon
+[00:25:42] ben je paye tu vois. Euh et donc ouais
+[00:25:44] c'est donc ça c'est
+[00:25:46] avec les deux premières c'est les c'est
+[00:25:48] la troisème et il y a une dernière qui
+[00:25:49] qui arrive.
+[00:25:49] Est-ce qu'on dit est-ce qu'on pourrait
+[00:25:50] dire que vos boîtes elles ont ce modèle
+[00:25:52] un peu open corp ? Alors h pas trop
+[00:25:55] enfin j'essaie un petit
+[00:25:58] C'est un modèle compliqué parce qu'en
+[00:26:00] fait quand tu parle d'open core tu as
+[00:26:01] tellement de
+[00:26:02] Ouais c'est de de 50 nuances d'open core
+[00:26:05] quoi.
+[00:26:05] Voilà notamment tu as par exemple des
+[00:26:07] open core euh très intéressant c'est
+[00:26:10] Eclipse. Tu te souviens de ce truc cette
+[00:26:12] IDE horrible en Java ? Je déteste hein,
+[00:26:13] désolé pour Mais tu vois, Eclipse, c'est
+[00:26:16] un open core fait par une fondation où
+[00:26:18] il y a plein de gens IBM et cetera qui
+[00:26:19] ont mis le truc et chacun a mis son
+[00:26:23] extension. Tu vas voir des trucs comme
+[00:26:25] plutôt plus classiques qui sont des
+[00:26:27] petits éditeurs. Ils ont c'est eux qui
+[00:26:29] font toutes les extensions et un des
+[00:26:30] exemples, ça a été Oudou par exemple, tu
+[00:26:32] vois où le corps est open source ODO
+[00:26:35] community OCA association et puis
+[00:26:38] ensuite tu as plein d'extensions. Euh
+[00:26:42] mais après tu as plein de choses, tu
+[00:26:43] vois. C'est dire que où est-ce que tu
+[00:26:44] fais la limite ?
+[00:26:47] Et et il y a un vrai problème
+[00:26:48] aujourd'hui c'est qui est dans l'IA,
+[00:26:49] c'est que bah je prends un truc open
+[00:26:51] core et je te dis ouais bah il faut
+[00:26:53] payer pour la licence d'AP. Tu fais
+[00:26:55] [rires]
+[00:26:56] et tu demandes à Claude e Claude tu me
+[00:26:57] fais l'intégration Eldaap de à peu près
+[00:26:59] n'importe quel logiciel et il va te le
+[00:27:01] faire. Donc le il y a un vrai problème,
+[00:27:04] il y a une vraie évolution à faire sur
+[00:27:05] le le modèles open core à cause de ça.
+[00:27:08] Oui. Bah non, je je souscris euh euh
+[00:27:12] nous je sais pas si on est open core
+[00:27:14] parce que euh il y a c'est aussi un
+[00:27:16] terme chargé pas mal sur la manière dont
+[00:27:18] c'est fait avec des plugins et machin.
+[00:27:21] Enfin en gros parce que dans le modèle
+[00:27:22] Open Core, tu as un sujet où finalement
+[00:27:24] euh c'est une version, on va dire
+[00:27:26] améliorée où on a rajouté des
+[00:27:27] fonctionnalités mais qui est quand même
+[00:27:30] basé sur le même truc. C'est pas c'est
+[00:27:31] pas un autre produit quoi. Euh nous on a
+[00:27:34] une approche qui est que la techno est
+[00:27:37] open source euh et que parce qu'en fait
+[00:27:41] on voyait pas l'intérêt de modiser enfin
+[00:27:43] de monétiser de la technologie. Ça
+[00:27:45] aujourd'hui en tout cas ça a pas ça a
+[00:27:46] pas vraiment de sens. Euh donc la techno
+[00:27:48] était open source et open source
+[00:27:50] d'ailleurs. Les produits non mais la
+[00:27:52] techno oui. Et donc nous c'est là où on
+[00:27:54] met la limite en fait. Alors après
+[00:27:55] évidemment si on peut ouvrir de plus en
+[00:27:56] plus, on aimerait euh donc c'est pas des
+[00:27:59] extensions, vous vendez pas des
+[00:28:01] extensions de la techno, vous vendez des
+[00:28:03] produits audessus de la techno.
+[00:28:04] C'est ça qu'on a fait avec la techno.
+[00:28:06] Ouais. Et ça c'est ça c'est attention,
+[00:28:07] c'est très important ce modèle là. Ce
+[00:28:09] n'est pas le modèle open core he
+[00:28:11] c'est-à-dire vraiment c'est que
+[00:28:14] quasiment tout le monde pourrait être
+[00:28:15] compétiteur de ton produit. C'est le
+[00:28:17] fait que tu
+[00:28:18] sois en maîtrise technique de la stack
+[00:28:20] fait que tu vas être beaucoup plus
+[00:28:23] même. Ouais. et et donc tu vas tes
+[00:28:25] produits que tu vas faire sur cette
+[00:28:26] stack sont bien meilleurs. Et ça c'est
+[00:28:28] par exemple c'est un peu ce qu'on fait
+[00:28:29] aussi sur Kyber, tu vois. Euh c'est que
+[00:28:31] bah en fait comme tu sais bien ce que tu
+[00:28:33] fais, comme tu sais bien euh le type de
+[00:28:35] protocole, tu vas pouvoir améliorer les
+[00:28:37] performances et dans des endroits où les
+[00:28:39] performances sont clés. Euh et donc ça
+[00:28:44] c'est pas de l'open core parce que
+[00:28:45] vraiment
+[00:28:47] tu as pas gate keep quoi.
+[00:28:48] C'est ça. Il y a un modèle tous les
+[00:28:50] modèles un peu community edition,
+[00:28:52] enterprise edition, tu vois que tu
+[00:28:53] prends par exemple Talend à l'époque,
+[00:28:55] ils avaient un ils avaient donc c'est un
+[00:28:57] nœud ETL Talend et en gros ils avaient
+[00:29:00] une version qui avait 6 mois d'avance,
+[00:29:01] c'était la version entreprise et la
+[00:29:03] version qui avait 6 mois de retard enfin
+[00:29:04] en tout cas voilà
+[00:29:05] la version community et donc tu si tu
+[00:29:07] voulais être à l'état de l'art des
+[00:29:09] dernières fonctionnalités, tu payes la
+[00:29:10] version entreprise avec le support et
+[00:29:11] tout ou voilà où il y a d'autres
+[00:29:13] entreprises comme ça qui une version
+[00:29:14] community ou pareil où il manque des
+[00:29:15] fonctionnalités par rapport à c'est
+[00:29:17] vraiment plus l'open cor en fait ça va
+[00:29:18] arriver
+[00:29:20] Bah je suis désolé un peu de de tuer le
+[00:29:22] game derrière mais ça va arriver avec le
+[00:29:24] SAS qui est donc le dernier modèle en
+[00:29:26] fait et donc dont tu parlais dont j'ai
+[00:29:29] parlé doudou c'est qu'en fait ils vont
+[00:29:31] arriver avec une un double mix qui est
+[00:29:34] open core hosting c'est-à-dire que tu as
+[00:29:37] la community edition dont tu as le code
+[00:29:39] source et tu peux faire ce que tu veux
+[00:29:41] et tu peux le gérer toi-même et tu as la
+[00:29:44] version dans lequelle tu as toutes les
+[00:29:46] extensions mais en plus elle est elle
+[00:29:48] est managée en SAS. Et ça en fait c'est
+[00:29:51] ce c'est un peu l'idée de corps et de
+[00:29:53] frum et c'est un peu d'ailleurs plein de
+[00:29:56] sas en fait. Bah c'est gratuit pour cinq
+[00:29:58] utilisateurs et après tu augmentes. Et
+[00:30:00] c'est aussi dû au fait que bah le
+[00:30:02] déploiement aujourd'hui c'est un enfer.
+[00:30:04] Euh tu prends n'importe quel soft, tu
+[00:30:06] tires euh 100 milliards de dépendance et
+[00:30:09] ben en fait packager tout ça qui est un
+[00:30:11] peu corps, un peu extension euh avec du
+[00:30:13] manager fait que en fait il y a
+[00:30:15] énormément de boîtes euh qui sont des s
+[00:30:17] qui sont en fait des s open source et
+[00:30:19] dont la plupart des gens n'ont aucune
+[00:30:21] idée de que c'est open source
+[00:30:21] et qui ont aussi d'ailleurs les
+[00:30:22] économies d'échelle euh qui font des
+[00:30:25] optimisations en terme de de coût parce
+[00:30:27] que eux ils opèrent par exemple sur la
+[00:30:30] même instance sur le même on va dire
+[00:30:32] unité
+[00:30:34] plus de charges que toi tu le ferais,
+[00:30:36] charge 1 disons. Et donc ça permet de
+[00:30:39] faire des règles de TR qui font que bah
+[00:30:41] si tu dois payer, ça coûte moins cher de
+[00:30:43] leur payer à eux que de le faire
+[00:30:44] toi-même.
+[00:30:45] Et ça c'est hyper intéressant, c'est que
+[00:30:47] tu vois par exemple, j'ai eu beaucoup de
+[00:30:48] gens qui ont discuté il y a quelques
+[00:30:50] années sur Data Dog en disant "Ouais là,
+[00:30:52] c'est trop facile, c'est juste de
+[00:30:53] l'observabilité et cetera, c'est juste
+[00:30:54] de la télémétrie." Moi je je parie à
+[00:30:57] beaucoup de gens que si demain Data Dog
+[00:30:59] te donne toute sa stack en open source,
+[00:31:01] jamais tu es capable de faire un
+[00:31:02] business comme eux parce qu'en fait tu
+[00:31:03] as une question de connaissance, de
+[00:31:05] compétence, de déploiement mais surtout
+[00:31:07] d'effet d'échelle euh surtout par
+[00:31:10] exemple dans du stockage et ta
+[00:31:11] redondance et cetera qui font qu'en fait
+[00:31:13] bah c'est la taille en fait que le coût
+[00:31:17] descend. Puis c'est jamais facile de
+[00:31:19] faire une boîte à 50 milliards si c'est
+[00:31:20] facile.
+[00:31:21] Les gens seraient surpris de de savoir
+[00:31:23] des fois quel quels sont les clients de
+[00:31:25] Data Dog. On parle de gens qui ont
+[00:31:27] largement les moyens de refaire Data Dog
+[00:31:29] itself et qui sont quand même clients
+[00:31:31] et donc c'est bien que en fait il y a
+[00:31:32] une bonne raison pour le faire. C'est
+[00:31:34] une question de compétence, c'est une
+[00:31:35] question de droit et c'est une question
+[00:31:38] d'échelle. parce que les 10 dernières
+[00:31:39] années, le modèle SAS où euh j'ai un
+[00:31:41] logiciel open source et au fond je le
+[00:31:43] manage pour vous dans une version SAS
+[00:31:45] qui a des fonctionnalités avancées de
+[00:31:46] user et tout, il a été hyper challengé.
+[00:31:49] Le premier, je crois que c'était Redis.
+[00:31:51] Hm
+[00:31:51] hm.
+[00:31:51] Ensuite, il y a eu Mongo DB élastique
+[00:31:53] euh
+[00:31:54] WordPress.
+[00:31:54] WordPress. Mais moi, je me rappelle,
+[00:31:56] c'est le grand combat qu'il y a eu de
+[00:31:59] Redis, Mongo, Élastique contre AWS parce
+[00:32:02] qu'en gros le logiciel était open
+[00:32:03] source. Alors
+[00:32:04] et AWS s'est dit "Bah écoutez, moi je
+[00:32:06] vais le distribuer moi aussi et vu que
+[00:32:07] je maîtrise l'infra
+[00:32:08] Ouais. Sauf que alors c'est vrai mais
+[00:32:10] sauf que AWS a rajouté un mode de
+[00:32:14] foutage de gueule euh quand même assez
+[00:32:17] élevé. C'est-à-dire que grosso modo
+[00:32:19] arriver à dire "En fait tu sais quoi ?
+[00:32:21] Je vais garder ton truc mais en fait je
+[00:32:22] vais juste rajouter un layer au-dessus
+[00:32:24] et en fait au lieu de distribuer ton
+[00:32:26] logiciel en fait je vais pas le
+[00:32:27] distribuer, je le garde pour toi mais en
+[00:32:28] fait je te permet je te licencie juste
+[00:32:30] la partie API et surtout et surtout en
+[00:32:34] policie interne je refuse que tu de
+[00:32:38] rendre n'importe quel code au projet
+[00:32:40] open source et là franchement c'est
+[00:32:42] inadmissible et c'est même immoral quoi.
+[00:32:44] Et donc là évidemment il y a eu un un
+[00:32:46] alors que même Microsoft contribue bac
+[00:32:50] quoi. Il faut vraiment
+[00:32:52] parce que un des cas connus alors j'ai
+[00:32:53] oublié le nom de la licence qu'ils
+[00:32:54] avaient utilisé mais c'était Redis qui a
+[00:32:55] dit j'en ai marre et ils avaient fait
+[00:32:57] une première et c'est l'un des derniers
+[00:32:58] modèle pour moi qui suit le modèle SAS
+[00:33:01] c'est ce que tu disais le modèle dual
+[00:33:02] license parce qu'ils ont commencé à
+[00:33:04] sortir des licences libres
+[00:33:05] alors voilà c'était tout ce qui est ce
+[00:33:06] qu'on appelait business software license
+[00:33:08] eu qui sont euh notamment élastique hein
+[00:33:12] et Mongo
+[00:33:13] Mongo qui a fait la SSPL la server side
+[00:33:15] public license tu vois
+[00:33:16] ouais c'est les mêmes pas c'est le même
+[00:33:17] sujet he
+[00:33:18] ouais c'est la même chose c'est de dire
+[00:33:19] si tu l'héberges toi-même et tu
+[00:33:21] monétises, tu me dois de l'argent, tu as
+[00:33:22] pas le droit de le faire en fait.
+[00:33:23] J'ai que moi qui a le droit de
+[00:33:24] l'héberger quoi donc c'est une
+[00:33:25] restriction d'usage. D'accord. Et donc
+[00:33:27] ce ne sont pas des licences open source
+[00:33:29] puisqu
+[00:33:31] parce qu'elles violent la première
+[00:33:32] liberté qui est la liberté d'usage mais
+[00:33:34] non discrimination ou d'usage.
+[00:33:35] Voilà. Et donc euh c'est un peu le gros
+[00:33:39] sujet. Mongo s'en est sorti bien mieux
+[00:33:41] en en en faisant comme ZML ou Kyber en
+[00:33:45] arrivant avec un produit supplémentaire.
+[00:33:46] Mon gobé ça s'appelle Astra non Altra.
+[00:33:50] Atlas, Mongo DB Atlas qui te permet de
+[00:33:53] gérer des énormes fermes et cetera et
+[00:33:55] qui te rajoute des fonctionnalités de
+[00:33:56] management qui ont du sens pour plein de
+[00:33:58] gens quoi. Et arrive un petit peu ce que
+[00:34:01] tu ce que tu revois et ce que moi je
+[00:34:03] fais sur Kyber qui est bah le retour à
+[00:34:05] la double licence. C'est-à-dire grosso
+[00:34:07] modo, bah en fait, tu prends une licence
+[00:34:09] beaucoup plus virale qui interdit le
+[00:34:12] mode AWS qui est je mets juste une API
+[00:34:14] au-dessus donc souvent basé sur la GPL
+[00:34:16] et de l'autre côté qui te donne une
+[00:34:18] licence commerciale qui te permet de
+[00:34:19] faire ce que tu veux parce que je me
+[00:34:20] rappelle l'idée c'est que ces boîtes là
+[00:34:22] élastique ou Mongo elles avaient levé
+[00:34:24] énormément d'argent elles étaient
+[00:34:25] financées par des investisseurs et quand
+[00:34:27] leur stratégie c'était on a des millions
+[00:34:29] et des millions d'utilisateur des
+[00:34:30] centaines de milliers de boîtes on va
+[00:34:32] distribuer à ces boîtes là le service
+[00:34:33] manager ou en sas et que AWS et les
+[00:34:37] autres ont dit bah nous on le met, c'est
+[00:34:38] la même distribution, c'est la même
+[00:34:40] chose et c'est déjà hébergé. Vu que
+[00:34:41] c'est les hébergeurs, ils ont toute la
+[00:34:42] puissance, ils ont tout le la
+[00:34:44] distribution, le support, l'écosystème,
+[00:34:46] ils ont commencé à à changer les
+[00:34:47] licences quoi. Et je me rappelle Mongo,
+[00:34:49] ils avaient fait Mongo 3.1 je crois, ils
+[00:34:51] ont dit "Bon, on change la licence et
+[00:34:54] euh et donc Amazon avait forqué, avait
+[00:34:56] fait document de DB en disant bah c'est
+[00:34:58] same same but different, tu vois. Même
+[00:35:00] chose mais différent et c'était une
+[00:35:02] manière de protection. Et je me souviens
+[00:35:03] que le le fondateur de Mongo, j'ai
+[00:35:05] oublié son nom, mais le fondateur de
+[00:35:06] Mongo parce qu'elle est dans l'open
+[00:35:08] source, il y a beaucoup de militants
+[00:35:09] aussi he, il y a des activistes, il y a
+[00:35:10] des libristes et ils avaient dit et donc
+[00:35:12] il y a des gens qui croient que c'est
+[00:35:13] une bonne manière et moi je le pense
+[00:35:15] personnellement mais c'est une bonne
+[00:35:17] manière de se créer un commun pour
+[00:35:18] l'amélioration de l'humanité, de la
+[00:35:20] connaissance. Mais lui, il a dit non
+[00:35:21] non, moi c'est juste une logique de
+[00:35:22] distribution. Si je distribue en open en
+[00:35:24] libre ou en open source, je vais avoir
+[00:35:26] beaucoup beaucoup plus d'utilisateurs et
+[00:35:28] puis je refermerai plus tard quoi. Le
+[00:35:29] business model de l'ouverture, c'est la
+[00:35:30] fermeture quoi.
+[00:35:31] Donc il y a des vrais enjeux mais mais
+[00:35:32] vraiment c'était le premier 10, je
+[00:35:34] retrouverai le nom de nom de cette
+[00:35:35] licence cheloue là qui avait fait un buz
+[00:35:36] sur news.
+[00:35:37] Ouais. Donc après
+[00:35:38] c'est une licence de 15 lignes mais des
+[00:35:39] gens chez pour qui ça a marché plus
+[00:35:41] mieux que d'autres. qu'en fait le
+[00:35:43] problème c'est que Redis, je suis désolé
+[00:35:44] mais moi je prends une version de Redis
+[00:35:46] il y a 5 ans, ça marche très bien. J'ai
+[00:35:47] qu'à besoin, j'ai rien besoin de nouveau
+[00:35:49] quoi. Enfin, tu vois la complexité de
+[00:35:52] Radis, elle est quand même relativement
+[00:35:54] faible par rapport à par exemple un
+[00:35:58] Mongo DB Atlas. Mongo DB Atlas, tu vois,
+[00:36:01] je suis sûr que si je demande à Claude
+[00:36:03] de me pondre un redislike, j'ai aucun
+[00:36:05] problème que ou un Astra, il va me le
+[00:36:07] faire. un mongo DB Atlas euh
+[00:36:09] mais ça contredit ce que tu disais sur
+[00:36:10] le redis manager ou c'est compliqué ?
+[00:36:13] C'est bah justement
+[00:36:14] le refaire c'est simple mais c'est qu'en
+[00:36:15] fait dans son cas ce qu'il parle c'est
+[00:36:17] que la fonctionnalité de Redis euh qu'av
+[00:36:20] store quoi c'est quand même une
+[00:36:22] primitive relativement simple value
+[00:36:24] store enfin ouais
+[00:36:25] pardon ouais relativement simple après
+[00:36:27] j'irais pas
+[00:36:28] relativement je dis je dis c'est c'estd
+[00:36:29] que
+[00:36:30] tu regardes sur la complexité donc plus
+[00:36:32] ton logiciel est complexe plus justement
+[00:36:34] arriver sur des licences comme ça fait
+[00:36:36] que bah tu as une stickiness très forte
+[00:36:38] par tes tes tes tes utilisateurs et
+[00:36:41] d'autres moins. tu as eu tout le cas
+[00:36:42] autour de Open Bao, Open Tofu et cetera
+[00:36:47] qui qui sont arrivés en fait autour de
+[00:36:51] du rachat d'ashicorp par IBM euh qui est
+[00:36:55] donc aussi une très belle très belle
+[00:36:56] story hein mais ouais tu vois ça dépend
+[00:36:59] de la complexité de ton logiciel et
+[00:37:01] c'est sûr que là on est dans des cas qui
+[00:37:03] sont un peu plus un peu plus bizarres.
+[00:37:07] Moi ce qui me pose problème c'est que le
+[00:37:08] modèle qu'ils ont pris est un modèle de
+[00:37:10] licence qui n'est pas libre et donc que
+[00:37:14] si jamais la boîte meurt, tu n'as plus
+[00:37:17] rien. Personne ne peut continuer. Alors
+[00:37:19] que le modèle que moi j'ai pris sur
+[00:37:20] Kyber, c'est un modèle de double
+[00:37:21] licence. Si jamais dans le futur Kyberm
+[00:37:23] ne fonctionne pas, ce que j'espère pas
+[00:37:25] mais ça peut arriver, tu as toujours la
+[00:37:27] licence AGPL Vitam et Eternam quoi.
+[00:37:30] En gros, c'est une sorte de garantie
+[00:37:31] aussi pour les boîtes de dire vous
+[00:37:33] inquiétez pas, vous le logiciel sera
+[00:37:35] tiendra, vous pourrez continuer quoi.
+[00:37:36] C'est aussi ça. Il y a il y a un autre
+[00:37:38] modèle, bah c'est le le don, le support.
+[00:37:41] Non mais le tu vois le combien de boîtes
+[00:37:44] finance des salariés pour contribuer ?
+[00:37:46] C'est un modèle aussi de financement
+[00:37:47] quoi. Alors il y a deux là il y a deux
+[00:37:49] choses. Il y a le don en tune. Donc ça
+[00:37:53] c'est le modèle vidéolan. Donc on
+[00:37:55] récupère après on demande pas beaucoup
+[00:37:57] on récupère de
+[00:37:58] tout ça. [rires]
+[00:37:59] Tu imagines tu aurais tu aurais un
+[00:38:01] dollar par téléchargement.
+[00:38:02] Mais attends on aurait le droit le
+[00:38:04] nombre de tweets avec lui en noir et
+[00:38:06] blanc qu'on verrait. Je veux pas je veux
+[00:38:08] pas 1 dollar, je veux 1 centime.
+[00:38:10] Ah ça suffirait hein.
+[00:38:11] Et en fait le problème par exemple de
+[00:38:12] VLC, c'est que c'est que il n'existe pas
+[00:38:14] de micropaiement sur internet. On peut
+[00:38:16] le discuter mais tu vois à 1 centime les
+[00:38:18] gens donneraient tout le monde. 98 % des
+[00:38:21] gens
+[00:38:21] VLC ça vaut 1 centime.
+[00:38:22] Non
+[00:38:24] 6 secondes 6 secondes pour démarrer. Moi
+[00:38:26] je je lui demande [rires] je lui demande
+[00:38:28] 20 balles.
+[00:38:29] Mais mais tu as surtout mon temps mon
+[00:38:31] temps pour démarrer plus cher. Tu tu me
+[00:38:33] dois 15 €. Voilà. [rires]
+[00:38:35] Non non,
+[00:38:36] le don en temps et ça c'est Linux, le
+[00:38:39] kernel Linux c'est que des gens payé par
+[00:38:43] plein de boîtes qui contribuent au
+[00:38:46] logiciel. Donc c'est que tout le monde
+[00:38:47] est payé mais en fait personne ne donne
+[00:38:48] de l'argent à Linux et à Linux.
+[00:38:52] [rires]
+[00:38:53] C'est
+[00:38:54] il a Linu et à Linux.
+[00:38:56] C'est que des gens qui contribuent du
+[00:38:57] temps et de la compétence très distribué
+[00:39:00] mais la 90 % des gens qui bossent sur le
+[00:39:02] carnel Linux sont payés pour le faire.
+[00:39:04] Voilà. Donc en fait, il y a un business
+[00:39:05] model qui est je sais pas comment enfin
+[00:39:07] c'est pas un business model mais c'est
+[00:39:08] un c'est un mode de financement. On n
+[00:39:09] plus dans le business model, on est dans
+[00:39:11] le mode de financement qui un mode de
+[00:39:12] financement où tu ce que tu donnes c'est
+[00:39:14] du temps et le temps c'est de l'argent.
+[00:39:16] Et d'ailleurs certaines boîtes euh je
+[00:39:17] crois que c'était à double Amazon euh
+[00:39:19] Microsoft avait comptabilisé le temps de
+[00:39:21] leurs salariés dans le travail sur
+[00:39:23] l'open source et avait dit "On est les
+[00:39:24] plus gros contributeurs en open source
+[00:39:26] parce qu'ils avent en valeur parce
+[00:39:27] qu'ils avaient mis le temps de leur
+[00:39:28] salariés bien payé dessus mais pas
+[00:39:30] forcément nombre de contribution c'est
+[00:39:32] tu vois
+[00:39:33] juste il pay les gens trop chers donc tu
+[00:39:34] vois c'est un peu facile. Non, en tout
+[00:39:36] cas voilà, c'est c'était le
+[00:39:37] Non, parce que sinon ce que je peux
+[00:39:37] faire, regarde, moi je me je me je
+[00:39:40] m'autoverse un salaire de 1 milliard de
+[00:39:42] dollars. Je contribue 1 heure à
+[00:39:45] n'importe quel logiciel open source, je
+[00:39:46] suis le plus gros contributeur, tu vois.
+[00:39:47] C'est foutage de gueule.
+[00:39:48] Ouais. Ouais, mais tu as des charges
+[00:39:49] sociales et tout, tu as plus ton
+[00:39:50] milliard après. Donc [rires] fais gaffe,
+[00:39:52] fais gaffe, fais gaffe à ton milliard.
+[00:39:54] Euh non, mais donc le don c'est il y a
+[00:39:56] plein de projets qui fonctionnent comme
+[00:39:57] ça, les fondations
+[00:39:58] et alors ouais et ça c'est important. Il
+[00:39:59] y a beaucoup de fondations. Il y a
+[00:40:01] beaucoup alors on parle de Wikipédia
+[00:40:04] même si Wikipédia survivrait sans les
+[00:40:06] dons, mais des gens comme intéressant
+[00:40:08] comme Open Street Map, tu vois, c'est
+[00:40:09] quasiment que des dons. Il y a plein de
+[00:40:12] petits projets en fait qui fonctionnent
+[00:40:14] par des dons qui sont soit des dons
+[00:40:16] particuliers très très faibles, soit des
+[00:40:17] dons de d'entreprise qui utilisent le
+[00:40:19] projet qui donnent 1000, 2000 et cetera.
+[00:40:21] Et donc tu as tout ce qui est sponsors,
+[00:40:22] tu vois, platinium, gold et cetera et
+[00:40:25] tout qui sont un peu du sponsorship. Et
+[00:40:28] il y a pas mal de projets en fait, ils
+[00:40:30] arrivent comme ça à récupérer entre
+[00:40:32] 500000 et 1 ou 2 millions, hein. C'est
+[00:40:35] vraiment la taille intéressante. Et là,
+[00:40:37] en fait, tu as 5 à 10 personnes qui
+[00:40:38] bossent, 15 personnes et ça permet de
+[00:40:39] soutenir le logiciel parce que
+[00:40:41] justement, il y a une des manières de
+[00:40:42] financer aussi, c'est euh si tu as donc
+[00:40:44] là les gens dans l'auditoire, mais si
+[00:40:46] vous avez un projet open source qui a
+[00:40:47] pris qui a une grosse communauté, il y a
+[00:40:49] ceux qui vont les mettre dans une
+[00:40:50] fondation qui va gérer tout le
+[00:40:52] trademark, qui va gérer les relations
+[00:40:54] avec les sponsors et la gouvernance. Ah,
+[00:40:55] j'aime bien que tu utilises ce mot
+[00:40:56] trademark parce que c'est aussi une
+[00:40:57] façon de faire.
+[00:40:58] C'est aussi une façon de faire. marque
+[00:41:00] la le logiciel est gratuit mais
+[00:41:04] l'utilisation de la marque est limitée.
+[00:41:07] Donc ça veut dire que par exemple alors
+[00:41:11] un des exemples ça a été pas mal sur des
+[00:41:13] c'est des logiciels qui sont très
+[00:41:14] spécialisés mais en fait par exemple OBS
+[00:41:18] le truc de broadcasting s'est fait
+[00:41:19] sponsoriser parce que une boîte qui
+[00:41:22] genre Twitch bah ils ont quand même
+[00:41:23] globalement intérêt à être bien intégré
+[00:41:24] dans OBS tu vois. Euh
+[00:41:26] mais c'est le le fondateur de Twitch
+[00:41:27] c'est le créateur d'OBS.
+[00:41:30] Je
+[00:41:30] réponds pas à cette question.
+[00:41:32] Je suis tombé sur un truc là. Si tu
+[00:41:34] réponds à cette question, c'est le C
+[00:41:35] contre C ça. Tiens,
+[00:41:36] non, c'est trop compliqué. OBS.
+[00:41:37] D'accord. OK. D'accord. Ça marche.
+[00:41:39] En fait, eux ne sont pas d'accord sur
+[00:41:40] leur propre histoire.
+[00:41:41] Ouais, d'accord. Ça nous empêche pas
+[00:41:43] d'être d'accord sur le sur leur
+[00:41:44] histoire.
+[00:41:45] Ah non, parce qu'en fait c'est les les
+[00:41:47] débats en interne, tu rentres pas
+[00:41:48] dedans. Enfin, c'est il y a il existe
+[00:41:50] une émission qui dit que c'est que c'est
+[00:41:52] lui, mais voilà, c'est une source
+[00:41:55] réelle, c'est pas le cas.
+[00:41:57] En fait, tu as tu as sur des niches en
+[00:41:58] fait justement, tu vas avoir du
+[00:42:00] sponsoring parce qu'en fait bah tu vois,
+[00:42:01] par exemple, si tu fais un logiciel
+[00:42:02] d'édition musicale, tu as tu vas voir
+[00:42:05] Yama avec ses claviers qui va te qui va
+[00:42:07] te sponsoring parce qu'en fait eux c'est
+[00:42:09] intéressant parce que ça ils ont intérêt
+[00:42:10] que ça ça marche. Euh tu vois un
+[00:42:13] logiciel pour des gamers, bah en fait
+[00:42:15] tous les fabricants de manettes, ils
+[00:42:16] vont aller aider parce qu'en fait euh ou
+[00:42:18] ou TeamSpeak pour des casques du joueur,
+[00:42:20] tu vois, parce que ça a du sens pour
+[00:42:22] eux. Donc ça marche beaucoup mieux sur
+[00:42:24] des logiciels qui sont spécialisés. Et
+[00:42:28] alors moi j'ai une question, c'est le V
+[00:42:30] des fonds sur un projet sur une com
+[00:42:31] boîte basée sur une stratégie open
+[00:42:33] source claire. H
+[00:42:34] h
+[00:42:35] euh aujourd'hui comment ça a été pour
+[00:42:38] vous ? C'était c'était compliqué,
+[00:42:39] c'était simple, vous avez des vic en
+[00:42:40] face qui ont compris compris
+[00:42:42] parce que pendant longtemps pendant
+[00:42:43] longtemps c'était pas le cas.
+[00:42:44] Ouais, c'est parce qu'en fait toi tu
+[00:42:45] jumpes encore vachement dans le futur
+[00:42:47] aujourd'hui. Et et ça les gens ne s'en
+[00:42:49] rendent pas compte, c'est que 90 % du
+[00:42:52] logiciel d'infrastructure d'Internet est
+[00:42:54] open source. Quand tu déploies, quand tu
+[00:42:56] regardes les serveurs chez Meta ou chez
+[00:42:58] Google, je te paraît que 90 % du code
+[00:43:01] source qui est déployé est open source,
+[00:43:02] c'est que il est considéré comme normal
+[00:43:06] que toutes les couches basses en fait
+[00:43:08] sont open source. enf ton ton Python,
+[00:43:11] ton tuner flow, ton P torch et cetera.
+[00:43:14] Donc en fait quand tu t'inscris en tant
+[00:43:15] que logiciel pour l'infrastructure
+[00:43:16] d'Internet, ce qui est en tout cas mon
+[00:43:18] cas et aussi je pense le cas de Steve,
+[00:43:21] l'open source est évident mais parce que
+[00:43:23] en fait tu as un intérêt tu as un
+[00:43:25] intérêt à créer un écosystème et donc en
+[00:43:27] fait les VC euh ils comprennent ça.
+[00:43:29] Ouais parce que oui.
+[00:43:31] Enfin toi je sais que tu es financé en
+[00:43:32] partie par des fonds qui sont même
+[00:43:34] dédiés à ça.
+[00:43:34] Oui.
+[00:43:35] particulièrement commit euh dont le on
+[00:43:39] va dire la la thèse la thèse c'est
+[00:43:41] justement euh l'open source et donc
+[00:43:45] financer alors c'est mercantile he
+[00:43:47] attention
+[00:43:48] financer des des boîtes dont l'open
+[00:43:51] source c'est une stratégie
+[00:43:53] une une stratégie on va dire importante
+[00:43:55] et moi-même mais est-ce qu'il a
+[00:43:57] pilier quoi
+[00:43:57] est-ce qu'il y a pas une contradiction à
+[00:43:59] moyen terme ou long terme sur le fait
+[00:44:02] d'avoir une bonne stratégie de libre
+[00:44:04] mais de se faire financer par des gens
+[00:44:06] qui voudront capter de la valeur à un
+[00:44:08] moment ou un autre. Il y a plein de
+[00:44:10] il y a il y a pas mal de success
+[00:44:12] stories, il y a pas mal de de de bonnes
+[00:44:16] de bonnes histoires. L'open source, ça
+[00:44:18] reste quand même un canal de
+[00:44:19] distribution. Un des premiers problèmes
+[00:44:21] euh de toute boîte, c'est sa
+[00:44:22] distribution.
+[00:44:24] Euh
+[00:44:25] encore plus encore plus maintenant
+[00:44:26] d'ailleurs.
+[00:44:26] Oui. Voilà. Et donc le le l'open source
+[00:44:28] est un formidable mécanisme de
+[00:44:29] distribution euh un formidable mécanisme
+[00:44:32] aussi de compétences.
+[00:44:34] Même si bon, on peut discuter dans des
+[00:44:36] projets open source à grande échelle où
+[00:44:38] finalement tu as le ratio entre, on va
+[00:44:40] dire ceux qui contribuent vraiment et
+[00:44:41] ceux qui passe, il fixe un bug et il se
+[00:44:43] barre, on les revoit jamais. Euh c'est
+[00:44:46] quand même un un un énorme levier. Et
+[00:44:48] aussi il y a des projets qui existent en
+[00:44:50] tout cas qui ne peuvent exister ou et
+[00:44:52] qui n'auront du succès qu'uniquement
+[00:44:54] parce qu'ils sont open source parce qu'à
+[00:44:55] un moment donné sinon tu es pas crédible
+[00:44:57] tu es pas crédible sur le sujet. Donc
+[00:44:59] comme tout le monde du financement s'est
+[00:45:01] adapté et globalement par contre c'est
+[00:45:04] quand même ça reste enfin financer
+[00:45:06] l'open source gagner de l'argent avec
+[00:45:08] l'open source ça reste quand même un une
+[00:45:11] bataille on va dire je une francisation
+[00:45:13] mais en haut de la colline quoi. Euh
+[00:45:16] c'est quoi le terme anglais en haut de
+[00:45:17] la colline ? Uphill battle. OK, on
+[00:45:20] parce que ben parce que simplement les
+[00:45:24] options de monétisation globalement sont
+[00:45:27] plutôt connu euh et que souvent ça se
+[00:45:30] passe pas bien quoi. Par exemple, il y a
+[00:45:32] pas mal de projets qui sont qui ont
+[00:45:34] beaucoup de succès en open source
+[00:45:36] simplement parce que les gens veulent
+[00:45:37] pas veulent pas les payer. Bah je me
+[00:45:38] rappelle à l'époque un sublime texte ou
+[00:45:41] un winrar, tu connais ce dessin, tu as
+[00:45:43] le fameux dessin du winRAR gratuit en
+[00:45:45] mode euh tu sais tout est plat et puis
+[00:45:47] tu as un truc un user vient de payer le
+[00:45:49] CEO est complètement. Oua mais si tu
+[00:45:50] regardes par exemple Win Rare, tu
+[00:45:52] regardes les tunes qu'ils ont fait,
+[00:45:54] c'est absolument hallucinant qu'en fait
+[00:45:56] malgré tout ils ont réussi à faire ça.
+[00:45:58] Mais le le point il est assez
+[00:46:00] intéressant, c'est que tu as plein de
+[00:46:03] business model dans l'open source. La
+[00:46:04] seule chose que ça fait, c'est que
+[00:46:07] l'open source t'interdit certains
+[00:46:08] business models. Et donc et donc
+[00:46:11] quand tu vas pivoter, parce que c'est le
+[00:46:13] sujet, quand tu vas devoir pivoter,
+[00:46:15] c'est ça qui est parfois un peu
+[00:46:16] difficile parce que tu peux pas, tu t'es
+[00:46:18] fermé quelques portes mais tu vois, tu
+[00:46:21] peux pas tu peux pas faire du Microsoft.
+[00:46:23] Il y a aussi un deuxième problème. Par
+[00:46:24] contre, ça c'est quand même un problème
+[00:46:25] important, c'est que une fois que tu es
+[00:46:28] open source,
+[00:46:31] changer d'avis, c'est compliqué, pas
+[00:46:32] impossible évidemment mais on voilà,
+[00:46:35] tu es public au sens américain de public
+[00:46:37] au sens de tu es tu es
+[00:46:38] tu prends l'exemple par exemple de Redis
+[00:46:40] ou de Élastique à l'époque quand ils se
+[00:46:42] sont relicenciés voilà justement pour
+[00:46:44] pas pour se protéger
+[00:46:46] machin, ils se sont pris une tu vois une
+[00:46:49] sacrée chasse. Donc quand tu es, on va
+[00:46:52] dire open source, alors je dis open
+[00:46:54] source exprès, pas forcément libre, tu
+[00:46:56] vois. Donc au sens large,
+[00:46:58] changer d'avis dans ce sens-là, c'est
+[00:47:00] très très coûteux.
+[00:47:00] Alors que et et c'est ça qui est
+[00:47:02] important, c'est que la licence c'est le
+[00:47:06] contrat social.
+[00:47:07] H
+[00:47:08] reliser Rousseau, je suis désolé quoi.
+[00:47:10] Si dès le début tu dis en fait moi j'ai
+[00:47:12] une stratégie, je suis une boîte
+[00:47:14] derrière, c'est un truc open source,
+[00:47:16] j'ai un programme, j'ai des extensions
+[00:47:18] et cetera propriétaire, c'est comme ça
+[00:47:19] que je finance mon logiciel. C'est
+[00:47:21] vachement plus clean que dire je suis
+[00:47:22] full open source et un jour tu dis au
+[00:47:24] fait maintenant c'est plus open source
+[00:47:27] tu vois il y en a qui le font
+[00:47:28] mino la dernière fois là ça a été enf tu
+[00:47:29] vois c'est parce que pour beaucoup c'est
+[00:47:32] un c'est un c'est un hack en fait ils
+[00:47:35] disent comme ça on a la croissance
+[00:47:36] exponentielle et puis à un moment donné
+[00:47:37] bon faut convertir ça en parce que aussi
+[00:47:40] parce que pendant 10 ans dans le cas par
+[00:47:41] exemple du SAS le la métrique de succès
+[00:47:44] c'était quand même l'utilisation
+[00:47:46] l'adoption ouais
+[00:47:47] la croissance l'utilisation parce que il
+[00:47:49] y a eu du mal. Il y a eu beaucoup de
+[00:47:51] boîtes qui ont eu du mal à retourner ça
+[00:47:52] en argent qui à la base c'est quand même
+[00:47:54] la fin de l'histoire. C'est quand même
+[00:47:56] refaire de faire faire de l'argent.
+[00:47:57] Quand tu es financé, tu à un moment tu
+[00:47:59] es encore plus obligé, tu es plus
+[00:48:00] pressurisé pour ça quoi.
+[00:48:02] Voilà. Euh bah du coup, il y a une vague
+[00:48:04] de creux où euh bah c'était très
+[00:48:05] difficile de financer l'open source que
+[00:48:07] simplement on disait "Oui, mais euh là
+[00:48:09] euh il y a il y a un cimetière de
+[00:48:11] projets extrêmement euh euh populaires
+[00:48:14] et qui ont extrêmement de enfin qui ont
+[00:48:16] beaucoup de succès mais qui ont pas
+[00:48:18] généré un COPEC ou qui
+[00:48:21] enfin on va dire anecdotiquement quoi on
+[00:48:23] générait en tout cas pas l'argent pas un
+[00:48:26] argent compatible avec du capital risque
+[00:48:28] pour moi il y a deux autres vas-y je
+[00:48:29] t'en prie
+[00:48:30] non vas-y parce que c'est quasiment ma
+[00:48:31] conclusion Pour moi, il y a deux autres
+[00:48:32] modèles d'ailleurs. Il y a les modèles
+[00:48:34] dérivés, c'est-à-dire qu'en gros, je
+[00:48:36] fais un projet qui a une énorme base
+[00:48:37] d'utilisation, puis je vais vendre des
+[00:48:39] choses à côté. Pour exemple, un Arduino,
+[00:48:41] tu vois, Arduino, au fond, tout est
+[00:48:42] ouvert, mais je vais vendre
+[00:48:42] l'assemblage, tu vois. Je vais vendre
+[00:48:43] l'assemblage, livraison, je vends le
+[00:48:45] service quoi,
+[00:48:45] tu vois.
+[00:48:46] Il y a des robots aussi comme ça qui
+[00:48:48] sont complètement ouverts mais au fond,
+[00:48:49] je crois, il y a un truc open farmer là
+[00:48:51] où tu t'achètes un robot pour jardiner
+[00:48:53] mais il est complètement toutes les
+[00:48:54] pièces sont libres, tout ça, tous les
+[00:48:56] plans sont libres mais tuachètes
+[00:48:57] l'installation ce que tu vends, c'est
+[00:48:59] l'intégrateur. Voilà, tu vois. Et par
+[00:49:00] exemple, ce qui est intéressant dans
+[00:49:02] l'open source, d'ailleurs, c'est le cas
+[00:49:03] de Redat ou c'est finalement ce que tu
+[00:49:07] pourrais croire avec Redat que tu
+[00:49:08] achètes le support. Euh mais finalement
+[00:49:11] pour moi c'est un peu plus profond que
+[00:49:13] ça en fait. C'est tu achètes la promesse
+[00:49:16] du support,
+[00:49:17] la promesse d'une expérience
+[00:49:19] et donc à la fin ça devient même si tu
+[00:49:22] veux entre guillemets un sujet de marque
+[00:49:25] euh c'est-à-dire
+[00:49:26] et la marque Redat, c'est très important
+[00:49:28] dans leur stratégie. Mais absolument
+[00:49:29] mais mais c'est normal parce que tu
+[00:49:31] c'est comme à l'époque oracle personne
+[00:49:32] se fait virer
+[00:49:33] tu peux pas réutiliser leur logiciel
+[00:49:34] bien sûr
+[00:49:35] et c'est sur une base de trademark pas
+[00:49:37] une base de copyright mais sur le jel
+[00:49:38] mais parce que mais parce que à la base
+[00:49:39] si tu vas sur Redad c'est parce que tu
+[00:49:42] es dans comment dans le dans l'attente
+[00:49:45] en tout cas dans le dans l'attente que
+[00:49:47] ça fonctionne. C'est l'exemple que je
+[00:49:48] cite souvent c'est quand on parle des
+[00:49:50] visoconférences. Quand vous faites une
+[00:49:51] visoconférence le premier truc que vous
+[00:49:53] dites c'est quoi ? C'est est-ce que tu
+[00:49:54] m'entends ?
+[00:49:54] Est-ce que tu m'entends ? Ça allôent
+[00:49:56] bien ça marche ? Vous m'entendez
+[00:49:57] ? Tu as dit moi quand j'étais au
+[00:49:59] téléphone, alors maintenant un peu plus
+[00:50:01] mais à l'époque quand j'étais au
+[00:50:02] téléphone je disais allô
+[00:50:04] et la je le dis en anglais mais
+[00:50:07] l'expectation que ça marche ou que ça
+[00:50:10] marche pas en tout cas dans quel sens on
+[00:50:12] va dire penche sur 51 % ça vaut
+[00:50:15] probablement c'est ce qui vaut le plus
+[00:50:17] dans l'histoire
+[00:50:17] et et
+[00:50:18] et donc si tu vois c'est et donc j'ai
+[00:50:19] juste tu vois c'est c'est le le le passé
+[00:50:22] l'état actuel mais la promesse c'est le
+[00:50:25] futur et quand tu es dans côté tu es une
+[00:50:27] boîte si tu mets met du du poids sur la
+[00:50:29] jambe. Le savoir que la jambe va tenir,
+[00:50:32] c'est ce qui fait que ce qui au début
+[00:50:33] était un raccourci,
+[00:50:35] on va dire, et que quand tu dis "OK, ça
+[00:50:37] marche bien, on y va, bah soudainement,
+[00:50:39] ça devient une contrainte, ça devient un
+[00:50:41] problème parce si tu as pas tout ce
+[00:50:42] qu'il y a autour."
+[00:50:43] Alors que c'est quand même un problème
+[00:50:44] du X hein. C'est c'est c'est plein de
+[00:50:47] choses bien sûr parce que parce que tu
+[00:50:48] te connecterais et ça commence au début
+[00:50:51] 20 secondes et te dit le SFU c'estàd le
+[00:50:53] central a bien a bien entendu que tu as
+[00:50:56] parlé et nous venons et écrit ensuite
+[00:50:59] nous venons de jouer un son tu saurais
+[00:51:01] déjà si c'est ton micro qui marche pas
+[00:51:02] ou ton haut-parleur
+[00:51:04] ou mais un mini truc qui dépouché un
+[00:51:07] sujet qui met qui va très vite à se
+[00:51:09] faire qui met très longtemps à se
+[00:51:10] défaire. J'ai un copain, il a un exemple
+[00:51:12] tout le temps, il dit il parce que la la
+[00:51:15] douleur tu t'en rappelles longtemps. Et
+[00:51:17] donc il a un exemple avec un pome de
+[00:51:19] douche qui s'est pris une fois euh dans
+[00:51:21] sa famille, il s'est pris le tu sais le
+[00:51:23] truc du pomois pas et donc ça s'est
+[00:51:25] cassé la gueule sur lui. Il m'a dit "Tu
+[00:51:26] peux être sûr ? Ça fait genre je sais
+[00:51:27] pas 15 ans"
+[00:51:28] chaque douche il m'a dit à chaque douche
+[00:51:30] il regarde et il dit une fois que tu as
+[00:51:32] et c'est très dur à défaire tu vois. Et
+[00:51:35] donc
+[00:51:36] la promesse que ça fonctionne euh c'est
+[00:51:39] un c'est un sujet en sois en passant sur
+[00:51:42] l'IA, c'est exactement ça en ce moment.
+[00:51:44] Il y a les performances des modèles mais
+[00:51:46] il y a surtout les marques et surtout
+[00:51:49] l'attente, la promesse finalement de
+[00:51:50] l'expérience.
+[00:51:51] Mais moi je le vois en faisant des
+[00:51:52] confes Enterprise software depuis 15 ans
+[00:51:54] bientôt. Le fait que ça marche ou que la
+[00:51:57] promesse que ça marche, elle soit quasi
+[00:51:59] réalisée, les gens payent beaucoup plus
+[00:52:02] cher, sont prêts à mettre beaucoup
+[00:52:03] d'argent. C'est normal parce que les
+[00:52:04] coûts cachés, les coûts après il
+[00:52:05] mais moi je me rappelle haut.Oo, on
+[00:52:07] vendait une licence 99 € par mois ou
+[00:52:10] 2000 € par an et on avait des gens qui
+[00:52:12] utilisaient haut zéro qui disaient
+[00:52:13] "Bonjour, nos équipes préfèrent votre
+[00:52:15] design mais voilà, on paye 15000 par
+[00:52:18] mois tu vois et il nous appelait en
+[00:52:20] disant mais pourquoi vous êtes si peu
+[00:52:21] cher ?" Et les mecs disaient posait les
+[00:52:23] questions. Est-ce qu'on est ISO ISO
+[00:52:24] 27001 ? Non. "Est-ce qu'on est soc
+[00:52:26] certifié ?" Non. "Est-ce qu'on a 24
+[00:52:28] support dans trois régions ?" Non.
+[00:52:29] Est-ce qu'on est déployé ? Non. Ah bah
+[00:52:30] ah bah OK. Ben on va pas vous prendre.
+[00:52:31] Donc en fait, il payait 14000 € de
+[00:52:33] logiciel pour tout le reste qui était de
+[00:52:35] la sécurité, que ça marche, que ça que
+[00:52:37] Mais c'est comme si je te disais tu as
+[00:52:39] une Est-ce que tu te verrais prendre
+[00:52:41] l'avion, un avion qui une fois sur 1000
+[00:52:44] s'écrase,
+[00:52:45] tu vois.
+[00:52:46] Il est combien moins cher ? Non mais non
+[00:52:48] mais tu vois ce que je veux dire ?
+[00:52:49] Est-ce que est-ce que il est gratuit le
+[00:52:50] et puis alors si c'est pas une fois sur
+[00:52:51] une fois sur 10000 tu vois et ainsi de
+[00:52:52] suite. Et donc
+[00:52:54] ça va aussi avec le point c'est que si
+[00:52:56] tu mets du poids sur la jambe que la
+[00:52:59] jambe tienne c'est une chose mais ce qui
+[00:53:01] a ce qui vaut pour moi encore plus c'est
+[00:53:03] que tu t'attendes à ce qu'elle tienne.
+[00:53:05] Et donc là on est vraiment on a dépassé
+[00:53:07] le on a dépassé le
+[00:53:10] le domaine de la réalité. On est
+[00:53:11] vraiment dans le domaine de la
+[00:53:12] perception euh des expériences passées
+[00:53:15] aussi de la réputation.
+[00:53:17] euh qui est un sujet probablement dans
+[00:53:20] l'open source qui est un sujet un sujet
+[00:53:21] pour moi très fort
+[00:53:22] parce que je prends l'exemple d'un casu
+[00:53:24] tu vois Docker donc il ils font
+[00:53:26] l'orchestration alors il y a Docker tu
+[00:53:27] vois NPM il monétise aussi parce qu'il y
+[00:53:29] a le package manager
+[00:53:29] ah parce qu'il il monétise cette merde
+[00:53:32] NPM d' NPM ou de
+[00:53:34] NPM ouais non mais il est mon mais tu
+[00:53:35] attends comment tu vas savoir que
+[00:53:37] leftpad est contaminé tu es marrant toi
+[00:53:38] [rires]
+[00:53:39] et
+[00:53:40] gérer correctement la sécurité dès le
+[00:53:42] début non c'est pas c'est pas un concept
+[00:53:43] ça pour quoi faire
+[00:53:45] Ah d'accord [rires]
+[00:53:46] mais tu vois Docker, ils ont fait le
+[00:53:47] Docker Hub, ils ont essayé de donner
+[00:53:48] Enterprise, au final, ils monétisent les
+[00:53:50] applications Mac et Windows entre autres
+[00:53:52] en disant et je crois je crois il ne
+[00:53:54] force même pas, ils disent juste s'il
+[00:53:55] vous plaît payez-nous 8 dollars par mois
+[00:53:57] et au fond ça marche. C'est dans
+[00:53:59] l'écosystème, c'est pas c'est une c'est
+[00:54:00] un truc au-dessus, tu es pas obligé de
+[00:54:01] l'utiliser.
+[00:54:02] C'est un produit
+[00:54:03] mais tu vois Ouais. Puis surtout, je
+[00:54:04] pense que n'importe qui qui a géré une
+[00:54:05] boîte un peu ou en tout cas une prode ou
+[00:54:07] un sujet à un moment donné, tu veux pas
+[00:54:09] être, tu vois, enfin c'est une grande
+[00:54:12] tartine et vraiment c'est une à moment
+[00:54:14] donné c'est c'est une fine couche de
+[00:54:15] beurre quoi. quand tu dois gérer euh euh
+[00:54:18] tu vois, on prend l'exemple de Data Dog
+[00:54:19] euh je dire grafana c'est super, ça
+[00:54:21] marche très bien mais à un moment donné
+[00:54:23] peut-être que c'est pas le truc tu vois
+[00:54:25] et que à l'époque c'était euh dit le
+[00:54:28] sujet revient mais il y a 10 ans c'était
+[00:54:29] GitHub,
+[00:54:31] les gens qui déployaient euh leur à
+[00:54:33] l'époque déjà Gitlab H
+[00:54:35] et combien [raclement de gorge] de fois
+[00:54:36] moi j'ai vu des boîtes qui étaient très
+[00:54:37] fiers de montrer leur Gitlab et je
+[00:54:38] pouche et le truc est down et quand je
+[00:54:40] dis bah c'est down, le mec me dit "Oui
+[00:54:41] non mais attends parce que en fait il
+[00:54:43] faut
+[00:54:43] ou c'est normal moi en fait ça toujours
+[00:54:45] ça me fait rire parce qu'en fait il faut
+[00:54:46] que je déboute le carnel parce qu'en
+[00:54:47] fait il y a eu une update qui parce
+[00:54:48] qu'en fait la gé la gestion la gestion
+[00:54:51] de gitlab et des upgrades gitlab par
+[00:54:53] exemple mais c'est et du coup on en
+[00:54:55] revient au truc indépendamment de des
+[00:54:57] des des on va dire des des avantages et
+[00:55:00] des inconvénients d'un guit hosté ou
+[00:55:02] d'un guitab ou d'un guit ce que tu veux
+[00:55:04] que ça marche.
+[00:55:04] Tuachètes voilà, tuachètes une
+[00:55:06] expérience et à la fin c'est ça
+[00:55:08] ouais tu tu t'attends à ce que ça
+[00:55:10] fonctionne bien. Enfin, tu t'attends, tu
+[00:55:12] payes en disant "Bon, ça c'est un
+[00:55:14] problème dont je vais pas m'occuper
+[00:55:15] parce que bah là je je peux pas euh"
+[00:55:17] Petite aparté sur les bugs, quand il y a
+[00:55:19] un bug, on appelle au support et qu'on
+[00:55:21] dit "Écoutez, ça marche pas" et que la
+[00:55:22] gâte répond "Oui, c'est normal." Non,
+[00:55:24] c'est pas normal. Euh on sait pourquoi
+[00:55:26] ça bug. Voilà, c'est c'est la bonne
+[00:55:28] réponse. Mais c'est pas normal parce que
+[00:55:30] les gens ils savent pourquoi ça bug.
+[00:55:31] Mais non, c'est c'est pas normal.
+[00:55:32] Le dernier modèle, moi que je trouve
+[00:55:33] intéressant, bah c'est le modèle GitHub.
+[00:55:36] Gitlabging Face, c'est-à-dire faire des
+[00:55:37] outils qui permettent de manager source.
+[00:55:40] C'est du SAS, c'est pas l'open source.
+[00:55:42] Mais c'est Non, mais c'est ce que je
+[00:55:43] dis.
+[00:55:43] Ah oui, d'accord. OK.
+[00:55:44] C'est ce que je dis. C'est tu fais des
+[00:55:45] outil que tu veux dire. Des outils
+[00:55:47] autour de l'open source qui hugging
+[00:55:49] face, tu vois, c'est pas open source,
+[00:55:50] openup, c'est pas open source,
+[00:55:53] mais tu fais des outils qui permettent
+[00:55:54] d'orchestrer, de gérer.
+[00:55:56] Ouais, mais il y a des boîtes quand même
+[00:55:57] gitub 7 milliard 5, ging face 13. En
+[00:56:00] fait, en fait en fait là ce que tu fais
+[00:56:01] c'est pas du logiciel, c'est tu
+[00:56:03] développes la en tu travailles autour de
+[00:56:04] la développeur expérience quoi. Et la
+[00:56:06] développeur expérience ouais mais en
+[00:56:08] fait aujourd'hui développer expérience
+[00:56:09] elle est forcément open source et
+[00:56:10] surtout c'est une c'est une forme de
+[00:56:12] délégation de la complexité
+[00:56:14] opérationnelle. Tu vois uging face
+[00:56:16] manager des des dizaines de terraby tu
+[00:56:19] vois ou de petite tu vois. Gitub par
+[00:56:21] exemple n'est pas open source.
+[00:56:22] Non Gitub est pas open source mais Redat
+[00:56:24] qui a quand même racheté a beaucoup aidé
+[00:56:26] pour l'open source.
+[00:56:27] Ah ouais.
+[00:56:27] Oh je non tu es dur.
+[00:56:30] Non non mais pas au début ça tu rigoles
+[00:56:32] ou quoi franchement pour moi ils ont
+[00:56:33] changé source est devenue ce que c'est
+[00:56:34] grâce à guit
+[00:56:37] c'est vraiment des parasitesour
+[00:56:40] toujours été par allez sur ta maing
+[00:56:45] tu vas nous faire un contre
+[00:56:47] donne-moi donne-moi des trucs où
+[00:56:49] vraiment a lâché son portefeuille pour
+[00:56:51] aider les projets c'est pas ça moi je te
+[00:56:53] dis juste que a changé gitub vraiment
+[00:56:56] ce que a changé c'est qu'ils ont passe
+[00:56:59] changer l'idée du contribuer à la
+[00:57:01] branche principale de source forge à
+[00:57:03] forqu c'est pas grave tu vois pour moi
+[00:57:05] principalement c'est ça qu'ils ont amené
+[00:57:07] forqu c'est cool for surtout mais
+[00:57:08] surtout en plus dans le cas dans le cas
+[00:57:11] si tu mesures si tu mesures la
+[00:57:13] contribution nette
+[00:57:14] à la cause je vais faire mercantile de
+[00:57:16] base ils ont beau faire payer pas être
+[00:57:19] open source même pas pas s'appliquer
+[00:57:21] d'ailleurs à eux les presets machin au
+[00:57:23] net global ils ont quand même tu vois il
+[00:57:26] y a quand même un un avant un après.
+[00:57:28] Alors en ce moment, c'est la merde mais
+[00:57:29] bon pour avoir vu des graphes internes
+[00:57:31] chez eux ça peutêre difficilement être
+[00:57:33] autre chose que la merde parce que il y
+[00:57:35] a enfin il y a une explosion de de de la
+[00:57:37] de la scale mais mais toujours est-il
+[00:57:39] que en ce sens si à la cause open source
+[00:57:42] ils ont quand même contribué énormément.
+[00:57:44] Tu me feras pas changer l'avis sur
+[00:57:45] Guitub. GitHub c'est vraiment pas une
+[00:57:46] boîte bien. C'est pas c'est une boîte
+[00:57:50] c'est une boîte qui a fait un truc ou
+[00:57:51] qui a pris le momentum de l'open source
+[00:57:53] qui se développait la l'a fermé.
+[00:57:59] rien fait pour que tu puisses exporter
+[00:58:01] les données n'a rien fait sur les
+[00:58:02] métadonnées tu peux avoir et c'est
+[00:58:05] vraiment et n'a jamais jamais donné de
+[00:58:08] tune au projet
+[00:58:11] sera jamais d'accord c'est pas grave
+[00:58:13] sponsor attends c'est du foutage de
+[00:58:15] gueule c'est il permettent aux [rires]
+[00:58:16] gens soit c'est dire que ils sont
+[00:58:18] arrivés ils auraient pu dire ok bah
+[00:58:19] voilà voilà comment on donne au projet
+[00:58:21] open source tu un micro truc sponsor à
+[00:58:23] la limite les features elles ont pas
+[00:58:24] fonctionné Et ben, tu veux que je te
+[00:58:26] dise Ouais, mais tu veux que je te dise
+[00:58:28] dans ce cas-là, dans ce cas-là, dans ce
+[00:58:29] cas-là, moi je blâme, je blâme parce que
+[00:58:31] moi le premier hein, Guitub, moi je m'en
+[00:58:33] suis servi allègrement pour hoster tous
+[00:58:35] mes trucs open source, tous mes trucs.
+[00:58:38] Moi, j'ai litché comme un malade sur
+[00:58:39] Gehtub. Donc, quand il a quand il a
+[00:58:40] fallu de faire des projets privés, j'ai
+[00:58:41] dit "Bon, OK, ouais, bon là, je m'en
+[00:58:43] suis bien je me suis bien gavé sur la
+[00:58:44] bête." Mais à la base quand même, on
+[00:58:47] s'est quand même tous bien gavé bien
+[00:58:49] bien gavé dessus de héberger
+[00:58:51] gratuitement notre truc. Alors oui, on
+[00:58:53] aurait pu faire nos instances git, on
+[00:58:54] aurait pu faire notre bug tracker avec
+[00:58:56] je sais plus guit tracker le truc de
+[00:58:58] machin. Donc la vérité c'est que
+[00:58:59] personne le fait.
+[00:59:00] Si c'est ce que je fais moi.
+[00:59:01] Oui.
+[00:59:02] Non mais en tout cas voilà un des
+[00:59:03] modèles c'est de faire des outils qui
+[00:59:05] permettent aux gens qui veulent
+[00:59:06] contribuer à l'open source de le faire
+[00:59:08] un peu mieux que ce soit Anaconda par
+[00:59:10] exemple Anaconda tout ce qui est Python
+[00:59:12] management. Clair, ça va avec la cause
+[00:59:14] mais c'est orthogonaly
+[00:59:16] fa c'est comme si tu fais des routes
+[00:59:17] pour améliorer je suis désolé pour moi
+[00:59:20] c'est pas un truc qui aide l'open source
+[00:59:22] c'est un truc qui aide la développeur
+[00:59:23] expérience et ça va être maven ça va
+[00:59:25] être ditubs et cetera mais c'est la
+[00:59:27] développeur expérience que tu sois open
+[00:59:28] source ou pas open sour met dans modèle
+[00:59:30] de l'open source de faire des outils
+[00:59:32] pour open sourceing face ça aide la
+[00:59:35] cause
+[00:59:36] qui soit open source ou pas c'est un
+[00:59:37] autre tellement la cause ils sont fait
+[00:59:38] racheter par
+[00:59:38] un business model open source
+[00:59:40] ah non mod autour de l'open source si tu
+[00:59:43] veux, mais tu vois et il
+[00:59:44] Non mais c'est un Gub, enfin c'est pas
+[00:59:46] tout à fait ça mais bon euh le point
+[00:59:49] c'est que il faut juste différencier ce
+[00:59:51] qui relève enfin est-ce est-ce que tu
+[00:59:53] fais un projet open source ou est-ce que
+[00:59:55] tu fais un projet qui aide la cause de
+[00:59:57] l'open source et quand tu aides la cause
+[00:59:58] de l'open source c'est pas forcément
+[01:00:00] quelque chose de
+[01:00:00] moi ce que je voulais je voulais les
+[01:00:01] mettre parce que quand même c'est des
+[01:00:02] rachats énormes un GUP 7 milliards 5 tu
+[01:00:05] vois ou Huging Face 13 milliards quand
+[01:00:07] tu sais que Rad c'est 33 milliards
+[01:00:09] c'est quand même enfin pour les gens qui
+[01:00:10] veulent faire la cause et puis et puis
+[01:00:13] qui veulent quand même ne pas avoir à
+[01:00:14] discuter avec les investisseurs sur
+[01:00:16] l'open source, le close source machin.
+[01:00:17] Voilà, c'est juste de dire que c'est une
+[01:00:18] des manières de faire une grosse boîte.
+[01:00:20] Non, mais l'open source, pour être
+[01:00:22] clair, l'open source est euh finançable,
+[01:00:25] en tout cas par le VCI euh toujours
+[01:00:28] aujourd'hui hein, euh moins qu'il y a 10
+[01:00:30] ans parce que il y a 10 ans on savait
+[01:00:32] pas trop comment ça allait tourner cette
+[01:00:33] histoire mais euh parce que du coup en
+[01:00:36] plus il y avait l'histoire des SAS et
+[01:00:37] cetera, des fremium et tous les modèles
+[01:00:39] machin mais l'open source est carrément
+[01:00:41] finançable. Il nous reste une dernière
+[01:00:42] partie sur Lia, mais là on a un invité
+[01:00:44] spécial.
+[01:00:48] [musique]
+[01:00:50] Guilem alors Guillem tu vas venir nous
+[01:00:52] raconter vite fait enfin tu vas venir
+[01:00:54] nous raconter ton histoire [rires] parce
+[01:00:55] que on l'a dit plutôt dans l'épisode on
+[01:00:57] sort le Discord officiel à la French et
+[01:00:59] bah Guillem tu es où Guillem ? Tu es là,
+[01:01:01] tu es là. Comment ça va Guilem ?
+[01:01:03] Ça va bien et vous tous ?
+[01:01:04] Ça va bien, ça va bien. En plus très
+[01:01:06] sapé en mode en mode élégance.
+[01:01:08] Nous, on est tous engan
+[01:01:10] et
+[01:01:11] il me porte bien hein. Moi je le
+[01:01:12] porterai pas comme lui hein.
+[01:01:14] Franchement, il y a
+[01:01:15] Quand est-ce que tu as mis une cravate
+[01:01:16] toi ?
+[01:01:17] Euh,
+[01:01:18] en 1942. [musique]
+[01:01:19] C'était encore les années à trois
+[01:01:21] chiffres. [rires]
+[01:01:23] Non,
+[01:01:23] parce que parce que justement pendant un
+[01:01:25] an, il y a plein de gens qui nous disent
+[01:01:26] "Mais pourquoi vous avez pas une
+[01:01:27] communauté WhatsApp, Discord, Slack,
+[01:01:29] machin ?" Et moi j'ai bien aimé Guillem
+[01:01:30] parce que tu as dit "Écoutez les gars,
+[01:01:32] il vous en faut un. Ben moi, vous savez
+[01:01:33] quoi je vais vous aider à le monter et à
+[01:01:34] le maintenir et tout ça."
+[01:01:35] Alors pour info, on a toujours on a
+[01:01:36] toujours dit non parce qu'on était
+[01:01:38] qui va le faire ?
+[01:01:39] J'ai pas le [rires] temps.
+[01:01:39] Non mais ce que je veux dire voilà et tu
+[01:01:41] t'es proposé en mode communauté et nous
+[01:01:43] on veut être euh tu vois on veut on veut
+[01:01:46] dire oui aux initiatives. Donc si vous
+[01:01:47] avez une initiative dites-le nous. Donc
+[01:01:49] euh franchement merci beaucoup. Et alors
+[01:01:51] tout pourquoi pourquoi tu pourquoi
+[01:01:53] Discord déjà ?
+[01:01:54] Et puis pourquoi la French et pourquoi
+[01:01:56] pourquoi d'ailleurs ?
+[01:01:57] Pourquoi pourquoi [rires] la vie ?
+[01:01:59] Qu'est-ce que à l'origine ? C'est quand
+[01:02:00] je regardais le dernier épisode le 32e
+[01:02:03] qui faisait tout le récap de la saison
+[01:02:06] et là je me suis dit donc là c'est la
+[01:02:07] fin et pendant l'été on va s'ennuyer il
+[01:02:10] y aura plus le petit podcast à la French
+[01:02:12] et je me suis dit bah pourquoi pourquoi
+[01:02:13] il y a pas de Discord ? On est quand
+[01:02:14] même dans un milieu très tech. Discord
+[01:02:16] c'est tex ça sort du jeu vidéo et je me
+[01:02:19] suis dit où est le discord ? Je commence
+[01:02:21] à chercher il y en a pas et je fais bon
+[01:02:23] on envoie un petit mail. Euh je vais
+[01:02:25] envoyer un mail donc euh donc à Médier
+[01:02:27] et à la prod d'A French
+[01:02:28] et on a répondu
+[01:02:29] évidemment.
+[01:02:30] On répond au mail.
+[01:02:30] Tu réponds au mail toi.
+[01:02:31] On répond au mail. Ouais. On répond.
+[01:02:33] [rires]
+[01:02:34] Bah Claude répond au mail. Ouais.
+[01:02:36] Non non répond Non, on répond vraiment
+[01:02:37] au mail en mode humain et tout ça.
+[01:02:39] Et donc il m'a dit "Ouais go, je vais en
+[01:02:40] savoir plus." Et donc euh j'ai préparé
+[01:02:42] un petit Discord, j'ai préparé un petit
+[01:02:44] une petite présentation en diapositive
+[01:02:47] et c'est là que je me suis dit fallait
+[01:02:48] que je le présente et Medy voulait me
+[01:02:51] rencontrer. Il a dit oui. Et
+[01:02:53] ben et je t'ai dit de venir passer. Donc
+[01:02:55] quand
+[01:02:55] alors bah donc ça a ouvert
+[01:02:58] pardon donc ça a ouvert depuis une
+[01:03:00] semaine.
+[01:03:00] Ouais mais tu sais on a dit qu'on était
+[01:03:02] bon bref avec JB
+[01:03:04] donc ça ouvert depuis une semaine et en
+[01:03:06] fait puisque bon ton temps est limité
+[01:03:08] notre temps aussi est limité on a on
+[01:03:10] accueille les gens 100 par c'est ça on
+[01:03:13] accepte 100 par salve par batch par
+[01:03:17] vague. Et donc pour pouvoir modérer,
+[01:03:20] comprendre les habitudes de la
+[01:03:21] communauté, quels sont les canaux que
+[01:03:22] les gens veulent, tout ça.
+[01:03:23] 7 jours, on est déjà quand même à la 33e
+[01:03:25] valve.
+[01:03:26] On est la 33e valve tout ça. Non mais
+[01:03:29] donc on verra, je dirais 1000, 2000,
+[01:03:31] 3000 puis on verra où est-ce qu'on en
+[01:03:32] est à ce stade là. Non mais en tout cas,
+[01:03:33] on y va progressivement pour pouvoir
+[01:03:35] gérer ça et donc tu nous aides, tu nous
+[01:03:37] aides pour ça. Donc merci de t'avoir
+[01:03:38] proposé quoi.
+[01:03:39] Ouais, merci he et tu as déjà fait ça
+[01:03:41] plein de fois d'être modérateur de
+[01:03:43] Discord, ça te fait pas peur ? Non
+[01:03:45] [rires]
+[01:03:46] mais j'aime bien l'approche de dire
+[01:03:47]  j'aurais bien aimé il y a pas je
+[01:03:48] vais le faire. Ouais parce que
+[01:03:50] honnêtement exactement il y a pas un
+[01:03:52] projet open source contribu contribuons
+[01:03:54] donc c'est pour ça c'est cool que du
+[01:03:55] coup sur Discord discord c'est un peu
+[01:03:56] comme guitub et ah mais je je suis
+[01:04:00] d'accord mais en fait tu remarqueras
+[01:04:03] [rires]
+[01:04:03] l'U discord elle est trop bien et c'est
+[01:04:07] hyper embêtant il y a pas de concurrence
+[01:04:09] open source à Discord tu sais pourquoi
+[01:04:11] nous on était sur Discord à la base
+[01:04:12] avant d'être sur Slack ZML inter
+[01:04:15] tu sais pourquoi on a quitté Discord
+[01:04:16] parce qu'ils savent pas faire les
+[01:04:18]  de notification
+[01:04:19] C'est vrai.
+[01:04:19] Et combien de fois j'ai pingué un gars
+[01:04:21] de de l'équipe, il me répond genre 6h
+[01:04:23] après et je suis là, tu te fous de ma
+[01:04:25] gueule. Et en fait, ça m'est déjà arrivé
+[01:04:26] de voir les notifs de messages que j'ai
+[01:04:28] envoyé genre je sais pas 4 5 heur avant
+[01:04:30] arrivver sur le téléphone et les gars
+[01:04:31] dit bah ouais mais je je sais pas que tu
+[01:04:33] me parles.
+[01:04:33] C'est pas le même usage mais en tout cas
+[01:04:35] il y a pas de compétiteur ils écrit
+[01:04:38] Slack.
+[01:04:38] Il y a pas de compétiteur open source à
+[01:04:40] Slack qui marche bien pour le moment
+[01:04:41] mais ça va arriver. Et et je te remercie
+[01:04:43] Guillem juste parce que on a plein de
+[01:04:44] gens allez je pense dans l'année une
+[01:04:45] cinquantaine de messages ou d'email et
+[01:04:47] pourquoi vous avez pas de communauté
+[01:04:48] pourquoi vous avez pas de communauté ?
+[01:04:49] parce que parce que tu l'as fait pas.
+[01:04:51] Voilà [rires]
+[01:04:52] et voilà, tu as été voilà tué on a quand
+[01:04:55] même voilà et on voulait aussi que tu
+[01:04:57] passes à l'écran parce qu'on veut te
+[01:04:58] remercier d'abord de t'en occuper et
+[01:05:00] tout ça avec nous. Donc nous aussi on va
+[01:05:02] être dessus. Euh enfin nous aussi on est
+[01:05:03] dessus et tout ça mais et puis aussi
+[01:05:05] c'est pour qu'on voit ta tête comme ça
+[01:05:06] si tu t'en vas tout le monde sait le mec
+[01:05:09] qui a déserté [rires] le mec qui a
+[01:05:11] déserté euh voilà pression surtout
+[01:05:14] jamais il y a un souci il y a un souci
+[01:05:16] vous pouvez le retrouver quoi. C'est
+[01:05:17] franchement franchement merci. En plus
+[01:05:18] tu viens de Supelc là tu es à Supéc en
+[01:05:20] ce moment
+[01:05:21] central superc ou plus Supéec depuis 10
+[01:05:23] ans. Tu sais ça central à l'époque des
+[01:05:25] concours, c'était Supé. Donc
+[01:05:27] c'est au même endroit d'ailleurs au même
+[01:05:28] endroit.
+[01:05:29] C'est au même endroit. C'est c'est là où
+[01:05:31] il y avait Supéec là à Gif sur Ivette
+[01:05:33] sur le plateau de Saclet mais pas à
+[01:05:35] l'université un peu à côté. Et en fait à
+[01:05:36] cet endroit-là maintenant en fait il y a
+[01:05:38] centrale qui a fusionné avec Supé qui a
+[01:05:40] fait un énorme campus mais surtout tu as
+[01:05:42] l'en s'appelait Cachant qui maintenant
+[01:05:44] s'appelle Saclet et tout cet endroit sur
+[01:05:46] le plateau du moulon il y a énormément
+[01:05:48] d'université saclé maintenant sûr
+[01:05:51] ouais par sa
+[01:05:52] il voulait même il voulait même
+[01:05:52] l'appeler silicone saclé à une époque
+[01:05:55] et tu as bientôt le métro tu as le métro
+[01:05:57] 18 qui s'arrête là alors que tous les
+[01:06:00] gens qui ont connu pour aller à Supéc là
+[01:06:01] avec tu allais prendre le RER et [rires]
+[01:06:03] puis ensuite tu attendais le le bus Là
+[01:06:06] sinon tu marchais 45 minutes. Là tu as
+[01:06:07] le métro 18 qui va s'arrêter.
+[01:06:08] D'ailleurs, vous avez vu la la ligne
+[01:06:10] enfin c'est incroyable.
+[01:06:12] Elle est belle là quand tu la prends là
+[01:06:14] pour aller jusqu'à 51.
+[01:06:15] Vive la fraise parce que là c'est du
+[01:06:18] grand ouvrage bien commencé. Elle elle
+[01:06:20] passe aussi après ça elle continue elle
+[01:06:22] s'arrête devant le CEA sa clé. Non c'est
+[01:06:23] bon alors c'est pour dans 2 ans je sais
+[01:06:25] en plus en plus double diplôme donc
+[01:06:28] central superlec et puissec pour pour la
+[01:06:29] cravate quoi.
+[01:06:30] Pour la cravate
+[01:06:31] à la French [rires] à la French et tout.
+[01:06:33] Ah oui, d'accord. C'est
+[01:06:35] le
+[01:06:35] l'élégance. L'élégance. Et ben écoute,
+[01:06:36] donc on se retrouve et puis tu viendras
+[01:06:38] le 3 décembre he c'est ça ?
+[01:06:40] Oui.
+[01:06:40] Oui. [rires]
+[01:06:41] Voilà.
+[01:06:42] Euh non mais on au pire on appelle ton
+[01:06:44] directeur de de si tuas un partiel mais
+[01:06:47] on va négocier
+[01:06:49] on fera bouger le partiel, c'est pas
+[01:06:50] grave.
+[01:06:50] On fera bouger le partiel. Ouais.
+[01:06:52] [rires] Tu as un partiel. On va bouger
+[01:06:54] le partiel. Voilà tuappelle directeur.
+[01:06:56] Franchement merci merci d'être passé,
+[01:06:58] merci pour tout et puis je crois il y a
+[01:07:00] des notifes donc on y va et puis on va
+[01:07:02] répondre à tout ça quoi. On va
+[01:07:03] et c'est maintenant.
+[01:07:03] Et c'est maintenant. Salut sur le
+[01:07:06] Discord.
+[01:07:07] Dans la saison 2, on a des nouveautés
+[01:07:09] sur le format et une des nouveautés
+[01:07:10] c'est les chroniques de nos compères et
+[01:07:12] on commence par une chronique de Steve
+[01:07:13] sur le ripo du guerrier.
+[01:07:18] Waouh
+[01:07:18] !
+[01:07:22] [musique]
+[01:07:23] Yeah !
+[01:07:25] Le ripo du guerrier.
+[01:07:28] Dans cette chronique, Steve nous
+[01:07:29] explique un ripo qu'il a découvert et il
+[01:07:31] nous dit bah qu'est-ce qui lui a plu,
+[01:07:33] qu'est-ce qui lui a pas plu et pourquoi
+[01:07:34] il faut aller voir ce Ripo.
+[01:07:36] Et bien cette semaine, mes chers amis,
+[01:07:38] je vais vous parler d'un petit produit
+[01:07:41] du terroir. [rires]
+[01:07:43] Non, je vais vous parler de un projet
+[01:07:45] qui s'appelle XLS. Euh donc rien à voir
+[01:07:47] avec Excel. Excel.
+[01:07:49] Voilà.
+[01:07:50] Euh donc gitub.com/google/xls.
+[01:07:53] Gitup.com/google, il y a toujours des
+[01:07:54] trucs incroyables. Maintenant en
+[01:07:56] l'occurrence ça s'appelle XLS.
+[01:07:58] Et XLS qu'est-ce que c'est ? Je vais
+[01:08:00] essayer de faire ça en en une minute.
+[01:08:02] C'est donc c'est un DSL en Rust. Donc
+[01:08:04] qu'est-ce qu'on appelle un DSL ? un
+[01:08:05] domain specific language qui permet en
+[01:08:08] fait d'écrire des chips donc ce qu'on
+[01:08:10] appelle écrire du RTL qui sont des
+[01:08:12] langages par exemple comme very log qui
+[01:08:14] permettent d'écrire des chips et c'est
+[01:08:15] comme ça qu'on conçoit en fait des
+[01:08:18] chips, des asic. Euh alors qu'est-ce que
+[01:08:21] est intéressant avec Excels ? deux
+[01:08:22] choses. La première, c'est que euh c'est
+[01:08:25] le DSL qui a permis d'écrire le nouveau
+[01:08:26] chip d'opai, c'est-à-dire donc Jalapeno,
+[01:08:29] Yalapeno, je sais pas comment
+[01:08:30] Jalapeno
+[01:08:31] Jalapeno.
+[01:08:33] Euh et en plus, il se trouve que un des
+[01:08:35] membres de la team est un très bon
+[01:08:36] copain puis qu'il s'appelle Johann.
+[01:08:38] Salut Johann, Johann Frosine euh qui ça
+[01:08:41] fait des années me parle de avec
+[01:08:43] beaucoup de passions de ça. Et donc
+[01:08:45] voilà, je voulais parler de ça parce que
+[01:08:47] avec l'actualité du chip d'open c'est
+[01:08:49] revenu sur le sur le tapis et donc c'est
+[01:08:51] un projet dans lequel je crois beaucoup
+[01:08:52] qu'un langage pour écrire des chips.
+[01:08:54] Exactement.
+[01:08:55] Et ben et ben écoute c'est cool, on a
+[01:08:56] besoin de chip en France, en Europe et
+[01:08:57] partout. Donc voilà, il y a un langage
+[01:08:59] pour ça.
+[01:08:59] Alors lui, il vit au Japon mais
+[01:09:01] bah oui bah en tout cas, il y en a
+[01:09:03] besoin quand même. Voilà, [rires]
+[01:09:05] il besoin quand même. Et ben merci le
+[01:09:06] repos du guerrier. B j'espère que ça
+[01:09:07] vous plaît hein. Un rio par semaine à
+[01:09:09] chaque sur chaque épisode thématique, un
+[01:09:11] rio qui correspond au sujet. Une
+[01:09:12] deuxième chronique cette fois-ci avec JB
+[01:09:14] qui s'appelle le Kempf contre Kempf.
+[01:09:19] Mais c'est génial. Bah c'est [musique]
+[01:09:21] de la merde.
+[01:09:27] Voilà, JB va nous exposer un avis sur
+[01:09:29] lequel il pense puis surtout l'avis
+[01:09:30] contraire. C'est parti pour le Kemp
+[01:09:32] contre Kempf. Donc le sujet du jour,
+[01:09:34] c'est à cause de Steve et le sujet c'est
+[01:09:36] est-ce que Guitub a aidé l'open source
+[01:09:37] ou pas ? Bon, c'est quand même de la
+[01:09:39] merde. Avant on était tous, on
+[01:09:41] travaillait tous dans nos coins. C'est
+[01:09:42] on avait chacun de nos projets. Certes,
+[01:09:44] on utilisait source forge track et des
+[01:09:46] choses absolument horribles, mais au
+[01:09:48] moins, on pouvait tous vivre
+[01:09:49] aujourd'hui. Tout s'est centralisé
+[01:09:51] autour de GitHub qui est une grosse
+[01:09:52] boîte qui a fait beaucoup d'argent, qui
+[01:09:53] a peut-être vendu à une boîte Microsoft
+[01:09:55] qui est pas une boîte qui a beaucoup
+[01:09:57] contribué à l'open source mais surtout
+[01:09:59] toutes les métadonnées, tout ce qui
+[01:10:00] était autour du projet en fait est resté
+[01:10:02] dans un endroit un écosystème
+[01:10:04] complètement fermé avec des gens qui
+[01:10:06] sont mis à croire que si tu étais pas
+[01:10:07] sur GitHub, tu faisais pas de l'open
+[01:10:08] source. Il y a plein de classements et
+[01:10:10] cetera. Donc c'est devenu une
+[01:10:11] centralisation de l'open source
+[01:10:12] absolument catastrophique qui n'aide
+[01:10:14] personne. Mais Gitub c'est absolument
+[01:10:16] génial. C'est la [rires] seule endroit
+[01:10:18] au monde où on a pu enfin trouver tous
+[01:10:20] ces projets open source. On utilisait un
+[01:10:22] truc qui s'appelait source forge. Ça
+[01:10:23] marchait jamais. Personne était capable
+[01:10:25] de forquer. Quand tu te mettais à
+[01:10:26] forquer, quasiment tu avais la
+[01:10:27] communauté qui venait te tuer alors que
+[01:10:28] le fork, ça fait partie du logiciel
+[01:10:30] libre. C'est parce que on forque qu'on
+[01:10:32] arrive à faire des trucs. Et Gitup,
+[01:10:33] c'était une tellement simple et ça
+[01:10:35] fonctionnait certes pas toujours tout le
+[01:10:36] temps mais en tout cas plus souvent que
+[01:10:38] Twitter et ça t'a permis de le faire
+[01:10:39] sans avoir à déployer ta propre
+[01:10:41] infrastructure. Gitub c'est génial. Ça a
+[01:10:43] permis à n'importe qui de démocratiser
+[01:10:45] l'open source. On a eu les meilleurs
+[01:10:47] produits ever et les piresup, c'est
+[01:10:49] génial.
+[01:10:51] Et on finit l'épisode sur la partie IA
+[01:10:53] parce que les business model à l'air de
+[01:10:54] l'IA, l'open source, il a c'est un peu
+[01:10:55] changé quand même ou pas du tout. Bah
+[01:10:57] l'idée de maintenant euh la question
+[01:11:00] avec Lia, c'est même open source tout
+[01:11:02] court hein.
+[01:11:03] Ouais. Donc il y a deux deux questions
+[01:11:05] très compliquées, c'est que un
+[01:11:06] aujourd'hui bah avec Li en fait il y a
+[01:11:08] plein de cas où tu avais un logiciel
+[01:11:10] open source que tu vas pouvoir
+[01:11:11] réimplémenter. Tu vas dire bah je veux
+[01:11:13] un clone de ça et tu vas voir ce qu'il
+[01:11:16] va être capable de faire. Pour le moment
+[01:11:18] pour des logiciels assez simples, ça va.
+[01:11:19] Pour des trucs complexes, ça va pas.
+[01:11:22] La réponse évidente, c'est que bah en
+[01:11:23] fait les gens qui font ça depuis très
+[01:11:24] longtemps, ils ont une compétence
+[01:11:26] technique, ils ont une compétence et
+[01:11:28] c'est ce qu'on disait tout à l'heure en
+[01:11:29] fait finalement c'est tout ce qu'il y a
+[01:11:31] avant, c'est tout ce qu'il y a après. Le
+[01:11:33] support, l'ISO 27001, l'ISO 9001, la
+[01:11:36] conception qui fait que bah tu vas avoir
+[01:11:39] l'architecture optimisée, la meilleure
+[01:11:41] et cetera. Mais c'est vrai qu'il y a un
+[01:11:42] sujet pour des logiciels un peu plus
+[01:11:44] faciles parce que tu vas pouvoir faire
+[01:11:45] beaucoup plus de de de logiciels
+[01:11:47] qu'avant et des clones aussi en fait
+[01:11:50] propri open source de plein de trucs
+[01:11:52] propriétaires que tu pouvais pas faire
+[01:11:53] quoi. Donc, il y a un vrai changement
+[01:11:54] pour le moment
+[01:11:55] même sur les sujets comme on dit tout à
+[01:11:56] l'heure, open cor et tout cl genre clone
+[01:11:58] work, clone design, clone code, clone.
+[01:12:01] Non mais non mais pour de vrai les là on
+[01:12:03] parle pour la déconne les harness euh il
+[01:12:06] va y avoir des enfin tu vois c'est sans
+[01:12:08] fin en fait à partir de là tout est
+[01:12:10] avec l'a tout est facile à faire. Alors
+[01:12:13] tout est open source mais tout ça
+[01:12:15] l'humain
+[01:12:16] exactement au centre. Et ça c'est
+[01:12:18] exactement c'est exactement le point
+[01:12:20] c'est que moi je te fais le pari là sur
+[01:12:23] les prochaines trois prochaines années.
+[01:12:24] Tu vas en avoir dans tous les sens et
+[01:12:27] dans 2 ans, tu vas voir dans tous les
+[01:12:30] sens plein de projets morts parce qu'en
+[01:12:31] fait à la fin c'est l'humain, c'est la
+[01:12:33] communauté parce que l'open source et
+[01:12:34] les vrais logiciels libres juste du
+[01:12:37] code, c'est des gens qui maintiennent.
+[01:12:39] Et en fait bah ces gens qui maintiennent
+[01:12:40] c'est eux qui vont répondre le bug.
+[01:12:42] C'est eux qui vont avoir le temps à être
+[01:12:43] capable de reprendre tous les euh tous
+[01:12:45] les bugs de tout le monde. Certes,
+[01:12:46] d'utiliser de l'IA pour le faire et donc
+[01:12:48] en fait les je pense que les projets
+[01:12:50] forts vont devenir encore plus forts et
+[01:12:53] c'est juste en fait les projets moyens
+[01:12:55] qui vont un peu se faire écracher.
+[01:12:56] Non mais tu vois tu remarques à l'époque
+[01:12:57] il y avait enfin c'est pas un sujet
+[01:12:59] entre guillemets nouveau dans l'esprit
+[01:13:00] parce que combien il y a eu enfin pour
+[01:13:02] si tu as été un peu dans la durée quoi.
+[01:13:04] Tu en as vu un com des des forques tu
+[01:13:06] sais de gens pas contents, tuenvoies un
+[01:13:09] machin relicance ou il change une
+[01:13:10] feiture machin, il s'aime pas, il forque
+[01:13:13] et donc ça fait il y a énormément
+[01:13:14] d'effets d'annonces qui se font, ils
+[01:13:16] font un rythmi. Alors je sais plus
+[01:13:18] c'était quoi le dernier que j'avais vu
+[01:13:19] mais qui qui est mort comme tous il y a
+[01:13:21] trois commits pour dire qu'il fort
+[01:13:23] qu'ils annoncent qu'ils ont une
+[01:13:24] philosophie complètement différente
+[01:13:26] et puis il se passe rien quoi. Parce que
+[01:13:28] l'effort il est il est pas dans les cr
+[01:13:30] de l'école. L'effort comme on dit
+[01:13:31] toujours créer c'est facile, maintenir
+[01:13:33] c'est dur. Exactement.
+[01:13:35] Et donc bah dans la durée à
+[01:13:37] créer c'est encore plus facile.
+[01:13:38] Créer c'est encore plus facile et
+[01:13:39] maintenir c'est peut-être encore plus
+[01:13:40] dur.
+[01:13:40] Non si ça bah justement il y a il y a ce
+[01:13:43] paris que du coup on va pouvoir en fait
+[01:13:44] demander à Lia de déléguer ça. Pour
+[01:13:46] l'instant il y a difficilement le seul
+[01:13:48] contrexemple qui était c'était Open Clow
+[01:13:50] mais bon on peine quoi c'est fini.
+[01:13:53] Donc il y a quand même ces ces sujets là
+[01:13:56] et ça remet l'humain au centre parce que
+[01:13:57] réimplémenter un réis c'est une chose.
+[01:14:00] Réimplémenter quelque chose dont les
+[01:14:01] sémantiques sont archi connus c'est une
+[01:14:03] chose. Mais à un moment donné la li elle
+[01:14:06] invente pas pour toi. Elle est un peu
+[01:14:08] elle a un côté un peu mécanique dans
+[01:14:09] l'affaire aussi brillante soit-elle. Et
+[01:14:11] donc quand elle te posera des questions
+[01:14:13] pour te dire mais là on fait comment si
+[01:14:14] tu as pas de quoi tu parles et ben ça va
+[01:14:16] finir par se voir et et donc voilà pour
+[01:14:18] moi c'est la compétence métier et
+[01:14:21] l'humain dans la communauté qui va être
+[01:14:23] fort. Ça c'est pour moi c'est c'est un
+[01:14:25] des gros grosses conclusions un peu de c
+[01:14:27] épisode. La la deuxième
+[01:14:29] la deuxième partie c'est que il y a il
+[01:14:32] va avoir encore plus de projets open
+[01:14:33] source sur tout ce qui s'appelle
+[01:14:35] infrastructure fore high. On va avoir
+[01:14:37] des quantités de robots, on va avoir des
+[01:14:39] quantités de modèles et cetera. Et là en
+[01:14:41] fait, il y a un monde ouvert où l'open
+[01:14:43] source va être clé pour faire vraiment
+[01:14:45] tout ce qui est puisqu'on avait dit de
+[01:14:46] l'infra et donc je pense qu'il y a
+[01:14:47] beaucoup de belles boîtes euh et pas que
+[01:14:50] ZML et Kyber qui vont se faire autour de
+[01:14:53] mais surtout ZML et surtout mais mais
+[01:14:56] qui mais vraiment sur tout ce qui est
+[01:14:59] euh bah l'infra c'est open source mais
+[01:15:02] en fait l'IA et tu le regardes tu vois
+[01:15:03] GitHub maintenant ils ont 10 fois plus
+[01:15:04] de commit LIA fait que il y a besoin de
+[01:15:07] beaucoup plus d'infrastructure hardware
+[01:15:09] logiciel et cetera. Et là en fait, il y
+[01:15:12] a beaucoup de choses à faire et beaucoup
+[01:15:14] de beaux business models et de belles
+[01:15:15] boîtes. et encore plus en Europe en ce
+[01:15:17] moment avec tout l'argent public entre
+[01:15:19] autres qui va être déversé pour faire
+[01:15:22] une stack européenne, une open stack
+[01:15:24] européenne enfin une une stack
+[01:15:26] européenne open source pasout
+[01:15:30] mais surtout non mais surtout les
+[01:15:32] entreprises qui ensuite adopteront le
+[01:15:34] logiciel open source au nom de ces
+[01:15:35] sujets mais tu vois une opportunité il y
+[01:15:38] a une opportunité mais dans ce caslà il
+[01:15:41] faut qu'elle soit
+[01:15:43] développer une stack open source c'est
+[01:15:44] chouette
+[01:15:45] c'est le côté
+[01:15:46] européenne qui m'emmerde. Non non mais
+[01:15:47] je dis non mais je dis j'ai juste que
+[01:15:49] mais tu l'as dit voilà je l'ai dit en
+[01:15:51] plus il y a il y a de l'argent public
+[01:15:53] qui va déverser on verra si c'était
+[01:15:55] bénéfou pour le coup il y a aucun souci
+[01:15:58] de financement mouvement
+[01:15:59] aujourd'hui même je prends l'exemple
+[01:16:01] même du venture il y a pas de problème
+[01:16:03] euh de de financement de l'open source
+[01:16:06] encore une fois c'est toujours un c'est
+[01:16:07] la dose qui fait le poison et c'est pas
+[01:16:09] quoi, c'est comment et voilà. Et ben
+[01:16:11] écoute, donc voilà, si on a des
+[01:16:13] entrepreneurs qui veulent des qui
+[01:16:14] veulent lancer une boîte euh pour l'open
+[01:16:16] source ou avec un modèle open source, si
+[01:16:18] on a des gens qui sont des maintenur de
+[01:16:19] projet open source, des leads
+[01:16:21] mainteneurs des lad et qui se disent
+[01:16:22] "Bah tiens, peut-être qu'ils aimeraient
+[01:16:23] en faire une boîte parce que il y a
+[01:16:24] différents projets ou euh enfin beaucoup
+[01:16:26] d'utilisateurs, beaucoup d'entreprises
+[01:16:27] ou tout ça, voilà, il y a on a essayé
+[01:16:29] d'exposer un peu tous les différents
+[01:16:30] modèles. Euh évidemment euh tous les
+[01:16:33] modèles, comment on dit ? Tous les
+[01:16:34] modèles sont faux mais de temps en temps
+[01:16:36] ils fonctionnent. Euh voilà, on espère
+[01:16:38] que ben cet écosystème de modèle vous a
+[01:16:40] fait comprendre un peu comment les
+[01:16:41] différentes stratégies possibles. Par
+[01:16:43] contre, après ce sera à vous de
+[01:16:44] l'appliquer parce qu'avec les guerres du
+[01:16:45] passé, on ne gagne que non parce qu'avec
+[01:16:47] les armes du passé, on ne gagne que les
+[01:16:48] guerres du passé. Voilà.
+[01:16:49] Oh c'est bon.
+[01:16:51] Et ouais, c'est ça. Donc les stratégies
+[01:16:52] du passé ne s'appliquent pas forcément.
+[01:16:54] Euh bah écoute, comment on en sait un
+[01:16:56] peu plus sur la partie open source sur
+[01:16:58] Kyber ? Bah.com/kber,
+[01:17:00] gitlab.com/kber, j'ai les deux euh
+[01:17:03] [rires]
+[01:17:04] évidemment euh et puis Kyber.tech.
+[01:17:07] et gitup.com/zml/zml.
+[01:17:11] Nous venons de dépasser les 20000
+[01:17:12] abonnés. Alors si vous appréciez la
+[01:17:14] chaîne, n'hésitez pas à faire comme les
+[01:17:15] 20000 qui vous ont précédé, à vous
+[01:17:17] abonner, à liker, à commenter ou à
+[01:17:19] repartager à vos amis, à vos parents, à
+[01:17:21] vos enfants et si vous en avez pas,
+[01:17:23] faites-en. Voilà. Et ben écoutez,
+[01:17:25] c'était top. Voilà, bah l'open source,
+[01:17:27] c'est une vraie stratégie à condition de
+[01:17:29] l'appliquer comme il faut et puis on
+[01:17:31] verra on verra on verra où ça va.
+[01:17:33] Ben, on se revoit dans 6 mois. On fait
+[01:17:33] le même épisode.
+[01:17:35] On fait le même épisode à l'air de bilan
+[01:17:36] calmement
+[01:17:37] se remant chaque instant de ce qu'on dit
+[01:17:40] histoire d'entendre comme si on
+[01:17:41] 50 ans.
+[01:17:42] C'était à la fren sur les modèles
+[01:17:44] d'affaires, les business models de
+[01:17:45] l'open source. On a vu tout un panorama.
+[01:17:47] On se retrouve la semaine prochaine pour
+[01:17:48] un autre épisode à la semaine prochaine.
+[01:17:50] Salut.
+[01:17:50] Ciao.
+[01:17:52] Ça veut dire quoi un CHPT ?
+[01:17:53] En fait VLC, il y a tellement de modules
+[01:17:55] qu'on charge pas tout en RAM. Donc en
+[01:17:56] fait, tu charges que la volée en
+[01:17:57] fonction de quand tu en as besoin. Et
+[01:17:58] pour faire ça, en fait, la première
+[01:17:59] fois, on a téléchargé et on lit le
+[01:18:01] cache. Et donc si ça prend plus de 0 3
+[01:18:03] msees, c'est qu'il doit reconstruire le
+[01:18:05] cache parce que ton cash est corrompu.
+[01:18:07] Non, non, on a rajouté là sin dont je te
+[01:18:08] parlais les radios dans la version iOS
+[01:18:11] et on va rajouter les podcasts comme ça
+[01:18:13] je même pouvoir favoriser les podcasts.
+[01:18:15] Bien, je mets à côté de MP3 que j'ai
+[01:18:17] téléchargé. Comme ça, les gens vont
+[01:18:18] mettre vont faire quoi ? Ils vont
+[01:18:20] écouter à la French. Tu lances VLC, hop,
+[01:18:21] ça te lance à la French.
+[01:18:22] Voilà.
+[01:18:24] Les gars, vous avez des centaines de
+[01:18:25] millions de vues. Je sais
+[01:18:28] que lui il fait des patchs. Non, tu le
+[01:18:29] fais encore ou pas ?
+[01:18:30] Quasiment plus.
+[01:18:31] Mais ça m'arrive.
+[01:18:32] Ça y est, tu fais plus.
+[01:18:32] Non, ça m'arrive. Il y a pas si
+[01:18:34] longtemps, il faisait des patch genre à
+[01:18:36] la Linux quoi, tu vois, des points
+[01:18:37] patch, guit format patch machin sur les
+[01:18:39] listes. Non, mais je dis pas que ça
+[01:18:40] marche pas
+[01:18:41] mais je dis que il y a quand même c'est
+[01:18:43] comme c'est LXC versus Docker si tu
+[01:18:45] veux. Pour moi,
+[01:18:46] c'est pas ça, c'est que par exemple des
+[01:18:47] workflow, tu peux pas faire autrement.
+[01:18:49] Regarde l'exemple, il est très très
+[01:18:50] simple. Tu as quelqu'un qui t'envoie un
+[01:18:52] patch ou merge request et il disparaît,
+[01:18:56] il ne répond pas.
+[01:18:57] Ouais.
+[01:18:58] Là toi, tu dois aller modifier notamment
+[01:19:00] son autorship parce qu'il a il s'est
+[01:19:02] planté dans son guit son ses
+[01:19:04] métadonnées, son texte, ça rentre pas
+[01:19:06] dans le truc. Mais le patch, il est
+[01:19:07] utile. Tu fais comment ? Vas-y. Bah
+[01:19:10] vas-y. [rires] Vas-y, tu vas voir.
+[01:19:11] Bah tu le fais.
+[01:19:12] Mais non, tu peux pas le faire dans tu
+[01:19:13] peux pas le faire dans Gitub, dans les
+[01:19:15] trucs comme ça. Tu peux pas le faire.
+[01:19:16] Tu es obligé de repasser en ligne de
+[01:19:16] commande pour aller éditer.
+[01:19:18] Ah, tu parles dans le dans l'U.
+[01:19:20] Ah attends, tu peux
+[01:19:23] mesdames et messieurs, c'est un épisode
+[01:19:24] sur les business mod ça finit sur
+[01:19:28] pas faire l'argument que le que le que
+[01:19:30] la command line c'est meilleure et dire
+[01:19:32] mais regarde en face on on peut pas
+[01:19:33] faire autant rien que t'empêche de faire
+[01:19:35] ça sur tu vois de d'amène de la la pool
+[01:19:39] request c'est pas une mais tu peux pas
+[01:19:41] amène la pool request puisque
+[01:19:42] normalement c'est sur son fork
+[01:19:45] tu peux carrément amène une pool request
+[01:19:47] pas du tout quand il faut changer le nom
+[01:19:48] et l'auteur Je peux pas faire ça.
+[01:19:51] Ah, tu veux dire dans les métadonnées
+[01:19:52] Gitub ?
+[01:19:53] Dans les métadonnées de guit format
+[01:19:54] patch qui ne sont pas le patch.
+[01:19:55] Sinon, tu fais enfin je veux dire sinon
+[01:19:57] tu prends le tu Merci merci merci
+[01:20:00] [rires] Steve.
+[01:20:01] Il a dit il a dit regarder il est en
+[01:20:02] train de dire je vais changer l'auteur
+[01:20:04] et tu violes le copyright.
+[01:20:08] Ah corrig
+[01:20:10] changé peut-être que l'auteur voulait
+[01:20:11] s'appeler
+[01:20:13] Jean-Baptiste
+[01:20:16] sans le
+[01:20:16] même chose. Tu veux modifier un patch
+[01:20:18] comment tu fais ?
+[01:20:20] On va envoyer tout ça au c'est guit
+[01:20:23] enfin
+[01:20:23] le mec t'envoie un patch le patch est
+[01:20:25] faux tu veux corriger le patch tu fais
+[01:20:27] comment
+[01:20:27] non close
+[01:20:31] non mais tu veux corriger le patch
+[01:20:33] comment tu vas faire explique-moi
+[01:20:34] comment tu fais intéressant tiens
+[01:20:37] non mais tu Ouais donc qu'est-ce que tu
+[01:20:38] vas faire tu fais quoi explique-moi
+[01:20:41] comment je fais
+[01:20:41] tu veux corriger tu veux corriger patch
+[01:20:42] faire quoi le patch on s'loigne un peu
+[01:20:44] mais
+[01:20:46] corrige le patch et ensuite tu fais
+[01:20:47] encore une fois tu amènes Et et tu mets
+[01:20:49] quoi comme
+[01:20:49] Ah toi ce qu' va ce qu'il est en train
+[01:20:50] de me dire c'est que tu peux pas amè une
+[01:20:52] request qui vient d' fort. C'est ça que
+[01:20:53] tu es en train de me dire ?
+[01:20:54] Et on s'en fout. Non parce que tu vas
+[01:20:56] changer l'autorship.
+[01:20:58] Comment ça tu vas changer l'autorship ?
+[01:20:59] Si tu fais ta modification toi tu vas
+[01:21:00] faire le le commit pourri et tu vas
+[01:21:02] faire ton propre commit. Qu'est-ce que
+[01:21:03] tu gardes comme droit d'auteur ?
+[01:21:06] Dans l'absolu qu'est-ce que tu gardes
+[01:21:07] comme droit d'auteur ?
+[01:21:07] Et ben voilà. Et donc là il y a plein de
+[01:21:09] cas où en fait quand tu dois modifier et
+[01:21:11] que c'est une erreur par exemple c'est
+[01:21:12] une erreur dans son truc qui compile pas
+[01:21:14] sur un OS. Le truc moral c'est de garder
+[01:21:17] tout le copyright. Donc si tu forces ça
+[01:21:19] per ça pou request
+[01:21:20] mais l'autorship tu l'as toujours
+[01:21:21] puisque c'est un patch
+[01:21:22] et donc tu retournes bien au patch parce
+[01:21:24] que tu ne peux pas faire avec lui avec
+[01:21:26] non c'estfin tu tu as les commits quoi.
+[01:21:28] Et donc tu dois récupérer en local pour
+[01:21:30] tout modifier et repouscher.
+[01:21:33] Voilà donc ensuite une fois que tu as
+[01:21:34] fait ça
+[01:21:35] pourquoi cela dit maintenant tu peux
+[01:21:35] faire edit click mais bon
+[01:21:37] alors maintenant tu peux faire edit pour
+[01:21:38] ça que je fais plus ça
+[01:21:39] mais je trouve ça c'est nul je trouve
+[01:21:40] moi quand je dis du code c'est pas sur
+[01:21:41] edit click. Bon, allez, on s'en fout.
+[01:21:43] Personne
+[01:21:43] après a [rires]
+[01:21:44] Non, mais on va regarder on va regarder
+[01:21:45] pour un autre moment. Après, s'il y en a
+[01:21:47] kamp qui font editti, c'est normal. On
+[01:21:49] va mettre on va le mettre, on va le
+[01:21:50] mettre à la fin.

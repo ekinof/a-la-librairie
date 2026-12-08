@@ -1,0 +1,1552 @@
+Épisode BONUS : recap saison 1 et annonces
+https://www.youtube.com/watch?v=W8l9L3CTmD4
+
+[00:00:11] Bienvenue dans la French. C'est déjà le
+[00:00:14] dernier épisode de la première saison.
+[00:00:16] Ah mais c'est pas grave. Avec Steve et
+[00:00:18] JB, on vous a préparé un épisode
+[00:00:20] récapitulatif. On va parler des épisodes
+[00:00:22] qui ont le mieux marché, de ce qui vous
+[00:00:23] a plu. On va parler de qu'est-ce qu'on
+[00:00:25] prépare pour la saison 2, nos coups de
+[00:00:27] gueule, ce qu'on a apprécié et puis on
+[00:00:29] commente aussi quelques actualités euh
+[00:00:31] des dernières semaines parce que ah on
+[00:00:33] est à la French quoi, on fait ce qu'on
+[00:00:34] veut. Allez, c'est parti pour l'épisode.
+[00:00:59] Annonce importante. Quand on a annoncé
+[00:01:00] la soirée à la fin du 12 juin en moins
+[00:01:02] de 24 heures, les 250 places ont été
+[00:01:04] vendues. Alors, on a passé une super
+[00:01:05] soirée mais des centaines de personnes
+[00:01:07] n'ont pas pu venir et sont restées sur
+[00:01:08] liste d'attente. Et nous, on n'aime pas
+[00:01:09] la frustration. Alors, on a décidé de
+[00:01:11] remettre ça en plus grand pour la
+[00:01:12] conférence à la French. Le 3 décembre,
+[00:01:14] on vous donne rendez-vous où seront 1200
+[00:01:16] venus de toute la France à célébrer la
+[00:01:19] tech à la French et une certaine idée de
+[00:01:21] la tech. On est une nation d'ingénieur.
+[00:01:22] On a inventé le Minitel avant Internet,
+[00:01:24] le TGB avant les Hyperloop, Divx, X264,
+[00:01:27] VLC avant le streaming sur Netflix. On
+[00:01:29] va pas se laisser dire comment on fait
+[00:01:30] de la tech. Non. Allez, la conférence
+[00:01:32] qui a une certaine idée de la tech, ça
+[00:01:33] sera le 3 décembre. Une journée pour la
+[00:01:35] communauté du show YouTube. Annonce
+[00:01:37] avant-première, inviter rare, des
+[00:01:38] cadeaux, des jeux et attention, ça va
+[00:01:40] French maxer. Ça va être la conférence
+[00:01:42] tech la plus incroyable à laquelle vous
+[00:01:43] avez jamais assisté et on va célébrer
+[00:01:45] ensemble une certaine idée de la tech.
+[00:01:46] Vous pouvez aller sur alfrench.org dès
+[00:01:48] maintenant pour réserver vos places avec
+[00:01:49] des tarifs réduits pour ceux qui ont pas
+[00:01:50] les moyens et des tarifs soutien pour
+[00:01:52] ceux qui peuvent. On se retrouve donc le
+[00:01:54] 3 décembre en live et en attendant on
+[00:01:56] retourne sur l'épisode
+[00:02:03] et rebienvenue dans la French. Et ben
+[00:02:05] voilà, on est avec Steve, on Et ben re
+[00:02:07] bienvenue dans la [rires]
+[00:02:08] Mais tu es au courant ? Je m'appelle JB,
+[00:02:09] ça fait que 32 épisodes. Moi c'est JB,
+[00:02:12] lui c'est Steve.
+[00:02:12] Ouais mais la droite la gauche, je suis
+[00:02:14] content parce que les gens ils voient un
+[00:02:15] peu l'envers du décor. On va le garder
+[00:02:16] ça. On va le garder. Mais la droite la
+[00:02:18] gauche, qu'est-ce que c'est aujourd'hui
+[00:02:18] en 2027 ? Franchement, ça c'est c'est la
+[00:02:21] c'est la trè vo
+[00:02:22] 2026 en 2026.
+[00:02:24] Oh là là est fatigué. [rires]
+[00:02:25] Et c'est la fin de la saison. C'est pas
+[00:02:27] c'est pas ça
+[00:02:28] déjà
+[00:02:28] déjà aïe. Déjà ça va vite
+[00:02:30] aïe ae a
+[00:02:31] c'est allé très très vite quoi. C'est 32
+[00:02:33] 32 épisodes en tout.
+[00:02:34] 32 Ouais moi j'ai j'avais compé 93 mais
+[00:02:37] non ressenti 93. Ouais j'avoue que on a
+[00:02:38] pris cher. On a pris cher mais c'était
+[00:02:40] cool. Non
+[00:02:41] en plus on en a fait des des moins un
+[00:02:43] des zé et des moins un. On a fait des
+[00:02:44] essais donc c'est plus que les essais
+[00:02:46] c'est clair.
+[00:02:46] Ouais mais tu sais les MVP ça crame
+[00:02:48] beaucoup d'énergie mais tu vois c'est
+[00:02:50] exaltant quoi. Il faut développer le
+[00:02:51] lore tu vois de des fameux épisodes
+[00:02:55] perdus d'allen dans 10 ans. Ce sera
+[00:02:56] cultissime tu vois.
+[00:02:57] Ouais. Ben mais on a reçu dans les
+[00:02:59] commentaires quelqu'un qui disait "Vous
+[00:03:00] vous rendez pas compte on aura été ceux
+[00:03:02] qui ont connu qui ont grandi ou qui ont
+[00:03:05] évolué dans l'époque à la French ?"
+[00:03:06] Vraiment je remettrai le commentaire si
+[00:03:07] ça arrive
+[00:03:08] c'est un peu comme le le Dragon Ball Z.
+[00:03:09] Ouais. Pas connu. Tu
+[00:03:11] te compares à qui dans Dragon Ball Z toi
+[00:03:13] ? J'étais trop vieux. Moin
+[00:03:15] moi j'ai un œil en plus, je vois plus de
+[00:03:17] trucs tu vois les jeux de mots, les
+[00:03:18] blagues mais je suis pas de moto.
+[00:03:20] Krillin non du dragon dans Chevalier du
+[00:03:22] Zodiaque.
+[00:03:23] Ah non mais Chériu Chériux. Voilà.
+[00:03:24] Merci. Ah [ __ ]
+[00:03:25] Est-ce que tu les as revu ?
+[00:03:27] Euh en partie. En partie. Euh
+[00:03:30] moi j'ai tout refait il y a il y a 10
+[00:03:31] ans.
+[00:03:32] Moi tu m'as pas demandé mais j'ai
+[00:03:33] racheté tous les mangas et j'ai refait
+[00:03:35] les mangas parce que je les avais vu en
+[00:03:36] dessin animé. Je me suis dit tiens, je
+[00:03:38] vais rien d'acc dans les dessins animés,
+[00:03:40] ils ont il y a des trucs qui ont été
+[00:03:41] coupés à la serppe hein. Euh ouais parce
+[00:03:43] que ça coupe à la serpe dans le dans le
+[00:03:45] manga. Il y a du sang partout, tout le
+[00:03:47] monde explose. C'est c'est horrible. Ah
+[00:03:50] c'est archior comparé au dessin animé
+[00:03:52] hein. Archi archi gor. Ah oui mais c'est
+[00:03:54] c'est moins père que Kempf le survivant
+[00:03:55] de l'enfer.
+[00:03:56] Kempf le survivant de l'enfer.
+[00:03:57] Ça tout
+[00:03:58] c'est vrai.
+[00:03:59] Bah oui forcément.
+[00:03:59] Ah fantastique. Tu ne le sais pas déjà
+[00:04:01] mais
+[00:04:01] tu ne le sais pas encore mais tu es déjà
+[00:04:03] mort quoi. Qu'est-ce que tu dis ? Eh, je
+[00:04:06] suis un spécialiste en jeu de mot.
+[00:04:07] Celui-là, c'est euh
+[00:04:08] c'est nul.
+[00:04:09] Bah voilà, tu vois, regarde toute son
+[00:04:10] enfance, le trauma. Tu vois, tu sais
+[00:04:13] qu'en plus, je l'ai pas ramené, mais euh
+[00:04:14] chez moi, j'ai la réédition spéciale de
+[00:04:17] Samouraï Pizza Cats.
+[00:04:19] Samouraï Pizza.
+[00:04:22] À eux trois, ils sont plus forts que
+[00:04:23] tous les robots mécaniques. [rires]
+[00:04:25] Merci. C'était à la French. Euh, épisode
+[00:04:28] spécial manga. Et ben, tout ça, ça nous
+[00:04:30] ramènera pas Johnny, hein.
+[00:04:31] Tu aurais pu vivre en cas un peu Johnny.
+[00:04:34] Ah [ __ ] qu'est-ce que moi j'ai une
+[00:04:36] question sur les épisodes qui vous ont
+[00:04:38] le plus marqué. S'il y a un épisode qui
+[00:04:40] vous a plus marqué, c'est lequel ?
+[00:04:41] Ah bah si quand même. Si si si.
+[00:04:45] Bah oui, c'est sûr. Ah bah oui,
+[00:04:46] le live. Ah
+[00:04:47] le live. Ah le live. Le live c'est
+[00:04:49] quelque chose.
+[00:04:50] Or hors live.
+[00:04:52] Euh si tu enlèves le live, si tu enlèves
+[00:04:54] le Yan
+[00:04:56] euh parce que c'est les plus les plus
+[00:04:58] évidents. Ouais, je pense que celui avec
+[00:05:00] Gael Duval sur Murena iOS, c'était quand
+[00:05:04] même assez cool.
+[00:05:06] Euh était assez marquant. Ouais, on a
+[00:05:09] quand même un petit biais sur les
+[00:05:10] derniers parce que il faut se rappeler
+[00:05:12] ceux d'
+[00:05:14] y a longtemps
+[00:05:15] au début on avait fait un code rouge
+[00:05:16] rappelle code rouge bien on avait fait
+[00:05:18] les avions, les voitures, les bugs.
+[00:05:20] Ensuite, on avait Nils et Guidour qui
+[00:05:21] était venu.
+[00:05:22] Ouais, ouais, ouais. Bah en fait, moi
+[00:05:23] j'ai c'est vrai que
+[00:05:26] moi j'ai beaucoup aimé celui avec Nel,
+[00:05:27] avec Anastasia aussi. J'ai trouvé ça
+[00:05:28] super
+[00:05:30] Samuel sur la suite numérique.
+[00:05:31] Ouais. Ouais. Ah, tu veux que je te dise
+[00:05:33] et bah si on enlève les Obviews, tu vois
+[00:05:34] donc le live qui était pour moi
+[00:05:36] incroyable, [grognement] euh bah celui
+[00:05:38] avec Yann qui était incroyable aussi
+[00:05:40] parce que tu vois, on a pu aller
+[00:05:41] vraiment dans les dans les détails, dans
+[00:05:42] le euh peut-être celui avec Samuel.
+[00:05:45] Ouais, je j'ai une affection pour les
+[00:05:47] commentaires.
+[00:05:47] Ouais,
+[00:05:48] j'étais très content des commentaires.
+[00:05:50] Franchement, ils ont quand même en Je
+[00:05:52] suis assez content de toute la qualité.
+[00:05:53] Il y en a qui, je m'attendais pas à ça
+[00:05:54] quoi. Euh si sur data center dans
+[00:05:57] l'espace
+[00:05:57] euh tu sais tu tu regardes Data Center
+[00:06:00] dans l'espace si tu rigole un peu, c'est
+[00:06:01] un peu la blague honnête et puis en fait
+[00:06:03] on est arrivé directement sur des
+[00:06:05] chiffres sur des problématiques mais
+[00:06:08] très très physiquement tu fais, comment
+[00:06:11] tu sors l'énergie. Euh ça c'était assez
+[00:06:13] rigolo. Biwix avec tous les histoires de
+[00:06:15] bah e
+[00:06:16] ouais [raclement de gorge] bi c'était
+[00:06:17] génial
+[00:06:17] là. Alors bon, OK, on s'en fiche là, on
+[00:06:20] oublie tout, on multiplie l'énergie par
+[00:06:21] deux et par deux et par deux et là en
+[00:06:23] fait tu te rends compte que en fait tu
+[00:06:25] es en 2300 et tu as plus d'énergie du
+[00:06:27] tout donc et c'est dans l'univers ou
+[00:06:29] [rires]
+[00:06:29] et c'est pas loin, tu vois. Donc et en
+[00:06:31] plus ça faisait pas mal penser à tu sais
+[00:06:33] l'article de Azimov, je sais pas si vous
+[00:06:35] connaissez là où il raconte comment les
+[00:06:36] humains vont coloniser l'univers à la
+[00:06:39] fin avec la fin de l'entropie. C'est
+[00:06:40] très très rigolo. Euh moi c'est pas
+[00:06:42] vraiment, tu vois, un épisode, c'est
+[00:06:44] globalement des épisodes que je préfère,
+[00:06:46] c'est ceux euh qui partent pas du tout
+[00:06:49] dans le sens où on l'avait prévu.
+[00:06:51] Ouais.
+[00:06:51] En tout cas, tu t'es dit "Ah ouais, OK,
+[00:06:53] on va parler de ça". plus moi en tant
+[00:06:55] que animateur, c'est ceux que je
+[00:06:56] déteste.
+[00:06:56] Non mais en [rires] plus parce que il y
+[00:06:57] a ceux qu'on C'est vrai que c'est pas
+[00:06:59] long sens ce qu'on avait prévu déjà au
+[00:07:00] tournage
+[00:07:02] et quand je les vois après donc tu vois,
+[00:07:04] j'ai un j'ai un ressenti quand on sort
+[00:07:06] du tournage quoi.
+[00:07:07] Parce que tu regardes les épisodes après
+[00:07:08] toi ?
+[00:07:08] Ah moi le mardi soir c'est moment à moi.
+[00:07:11] Je prends mes chips.
+[00:07:12] Mardi c'est ta cause et c'est à la fin
+[00:07:13] du
+[00:07:14] c'est voilà. Et euh et il y a encore un
+[00:07:17] effet qui se coule au visionnage où à
+[00:07:20] chaque fois, tu vois, même ceux où
+[00:07:21] j'étais là en mode "Ah ouais, je sais
+[00:07:22] pas trop comment ça va sortir et tout."
+[00:07:24] Et d'ailleurs salon le talent de de de
+[00:07:27] toute la prode en fait parce qu'à chaque
+[00:07:30] fois ça rend bien
+[00:07:31] mais ça veut dire qu'il y a des fois ils
+[00:07:32] ont dû bien tout remonter après caché
+[00:07:35] toutes nos bêtises.
+[00:07:36] Une fois que vous démontez tout, il faut
+[00:07:38] qu'il remonte tout. Je suis d'accord
+[00:07:39] hein. Non puis c'est bien exécuté. Donc
+[00:07:40] à chaque fois, je trouve ça euh très
+[00:07:42] agréable à regarder et du coup, j'ai
+[00:07:45] encore un autre effet qui se coule en
+[00:07:46] mode "Ah [ __ ] c'était vraiment cool".
+[00:07:48] Le montage fait tout hein. Vous dites
+[00:07:49] juste bla bla bla puis ensuite après
+[00:07:52] y a-t-il ? Ouais voilà, c'est Lia qui
+[00:07:54] sais comme David GTA, il fait tu t après
+[00:07:57] c'est bon, [rires] on a toute la suite
+[00:07:59] go. Génial, ça va cartonner ça.
+[00:08:01] Fais une bonne chanson. Mec, no mistake.
+[00:08:05] [rires]
+[00:08:05] Non, moi moi ce qui m'avait vraiment plu
+[00:08:06] parce que vous me demandez euh euh Oh le
+[00:08:10] pauvre me dit
+[00:08:11] non mais t'inquiète pas, on te demande
+[00:08:12] pas mais non mais sur la su la
+[00:08:14] souveraineté, je trouvais assez global
+[00:08:15] et il y a plein de gens qui sont venus
+[00:08:17] qui sont venus pour nous dire euh
+[00:08:19] vraiment vous avez donné une bonne
+[00:08:20] overview, vous avez manqué ça mais
+[00:08:22] globalement les gens plutôt cool. Moi,
+[00:08:23] un que j'ai particulièrement apprécié
+[00:08:24] mais alors c'était celui avec Laurent
+[00:08:26] Fressinet sur les échecs déjà un parce
+[00:08:27] que JB était pas là donc déjà
+[00:08:29] déjà on pouvait en placer une et
+[00:08:32] maintenant que tu le dis ou
+[00:08:34] cétait étonnemment détendu he c'était
+[00:08:36] c'était détendu
+[00:08:37] c'était je ne sais quoi, je ne sais où
+[00:08:38] aucune incertitude sur le truc non puis
+[00:08:40] voilà ça nous amenait ailleurs tu vois
+[00:08:42] l'application de l'IA aux échecs tu vois
+[00:08:44] ça nous amenait ailleurs que parfois on
+[00:08:46] a eu des épisodes qui sont super le vibe
+[00:08:47] coding tu vois il est super
+[00:08:48] surtout que moi en plus je suis je suis
+[00:08:49] un complet noob aux échecs Et bah je te
+[00:08:53] trouvais ça super en fait.
+[00:08:56] Il y a toujours des croisés. Il y a
+[00:08:58] toujours des tu vois des manières de
+[00:08:59] réfléchir tout. J'ai trouvé ça
+[00:09:00] incroyable. Ouais c'est vrai.
+[00:09:01] Les croisés c'est la première croisade
+[00:09:03] he pardon. En plus
+[00:09:06] ce qui empêche
+[00:09:06] les mots croisés. Moi tu sais moi je
+[00:09:08] suis pas Non mais en plus c'est pas
+[00:09:10] n'importe qui tu vois.
+[00:09:11] Ah bah oui non mais vraiment on invité
+[00:09:13] des gens de pointe sur leur sujet.
+[00:09:14] C'était vraiment cool sur SLM, sur les
+[00:09:16] échecs, sur la saison 2. Là, on nous on
+[00:09:18] nous envoyé plein de propositions. Il y
+[00:09:20] a dans les commentaires des gens qui
+[00:09:21] disent "Ah, vous devriez y avoir un tel,
+[00:09:22] un tel, un tel un tel".
+[00:09:25] On a déjà une première on a déjà une
+[00:09:26] liste là de gens potentiellement dedans.
+[00:09:28] Alors, on peut pas tout dire mais il y a
+[00:09:29] du lourd déjà hein.
+[00:09:31] Il y a du lourd et puis moi j'attends
+[00:09:32] l'épisode avec par contre, j'ai vu que
+[00:09:35] ton liste, tu t'es étais mis toi comme
+[00:09:36] invité. D'accord. C'est ça. Tu t'es tu
+[00:09:38] t'es dit euh
+[00:09:39] il faut qu'on deux épisodes trois
+[00:09:41] épisodes avec Medy quand même. Euh
+[00:09:43] d'ailleurs, ouais.
+[00:09:45] [rires]
+[00:09:46] C'est ça. Avec un sais un bureau et un
+[00:09:48] canap.
+[00:09:49] Non, c'est une blague. C'est une blague
+[00:09:50] [rires] de
+[00:09:52] Moi, j'aimerais bien faire des trucs un
+[00:09:53] peu un peu moins I, un peu moins code
+[00:09:55] quoi.
+[00:09:56] Et ben justement parce que
+[00:09:56] un peu tu vois, on a discuté un peu
+[00:09:58] peut-être des gens dans le nucléaire, ça
+[00:10:00] serait rigolo, peut-être des gens,
+[00:10:01] on va inviter des ingénieurs mais qui
+[00:10:03] sont pas qui font de la tech qui alors
+[00:10:05] maintenant tout est un peu lié à
+[00:10:06] l'informatique d'une manière ou d'une
+[00:10:08] autre.
+[00:10:08] Tout est lié à li
+[00:10:09] tout est lié à l'informatique [rires]
+[00:10:10] là. C'est ça.
+[00:10:11] Mais non, mais le nucléaire, le réseau
+[00:10:14] électrique, il y a des ingénieurs
+[00:10:15] biochimie aussi. Bon alors biogénétique
+[00:10:17] tu vois qui font de l'IA ou de ou de
+[00:10:19] l'informatique mais qui qui allent à la
+[00:10:20] génétique. Donc il y aura de
+[00:10:21] l'ingénierie mais pas que l'ingénierie
+[00:10:23] l'ingénierie médicale. Oui bien sûr. Tu
+[00:10:27] vois donc ça va pas être que du du barbu
+[00:10:30] ou de la chevelue qui qui envoie du
+[00:10:32] modèle ça que du top modèle quoi. Ouais,
+[00:10:35] tu vois, j'aime bien parce que
+[00:10:38] bah à chaque fois, tu vois,
+[00:10:41] ça fait plaisir de voir le niveau de
+[00:10:44] d'attention de C'est c'est tu vois c'est
+[00:10:47] des gens c'est des domaines que je
+[00:10:48] connais pas forcément. En tout cas, a
+[00:10:49] priori, tu vois, je suis profan quoi.
+[00:10:52] Euh et je repars toujours enchanté
+[00:10:55] des conversations. Ça c'est vraiment un
+[00:10:57] truc, tu vois, j'ai tellement hâte, il y
+[00:10:58] a tellement de domaines dont je dont je
+[00:11:00] j'ai même pas je soupçonne même pas le
+[00:11:03] le la profondeur. Donc, j'ai tellement
+[00:11:05] hâte de découvrir ça en saison 2
+[00:11:08] peut-être.
+[00:11:09] On verra.
+[00:11:09] Ouais. Ouais. Je pense que quand même,
+[00:11:11] enfin pour moi le sujet infra global
+[00:11:14] hein, de toute façon qui commence à à
+[00:11:15] s'outendre pas mal. Donc ça veut dire
+[00:11:18] bah énergie, réseau électrique, réseau
+[00:11:20] réseau physique, tout ce qui est autour
+[00:11:23] des puces. Là, pendant le live, on avait
+[00:11:25] quand même vu que quand on parle
+[00:11:26] hardware, c'est assez rigolo. Euh ouais,
+[00:11:29] c'est et puis ce qui Moi, j'aurais bien
+[00:11:30] aimé, c'est avoir des gens un peu plus
+[00:11:32] sur la Et ça c'est très dur à trouver un
+[00:11:33] peu de la géopolitique parce que là, tu
+[00:11:35] sens bien que la géopolitique des puces,
+[00:11:37] c'est ça a l'air d'être un et la
+[00:11:38] géopolitique finalement financière
+[00:11:40] autour des investissements dans les
+[00:11:42] puces, c'est un sujet qui va être un peu
+[00:11:44] clé et un peu compliqué à comprendre
+[00:11:46] quoi. Bah, je sais que la géo la
+[00:11:47] productrice a contacté quelques
+[00:11:49] personnes à la géopolitique, mais
+[00:11:50] souvent ils ont des ou ils ont des
+[00:11:51] casseroles ou tu vois, [rires] ils ont
+[00:11:53] Non, mais ce que je veux dire, la
+[00:11:54] géopolitique c'est très compliqué parce
+[00:11:55] que soit on va dire que tu es d'un côté
+[00:11:56] ou de l'autre, si tu essayes d'être
+[00:11:58] multipolaire, c'est que tu as choisi ton
+[00:11:59] camp, tu vois. Donc c'est pas simple
+[00:12:01] mais bon bah il y a des pistes, il a des
+[00:12:03] pistes.
+[00:12:03] Façon la marque d' la French c'est que
+[00:12:05] quand on ramène quelqu'un,
+[00:12:08] c'est plutôt voilà. Ouais, exactement.
+[00:12:10] Point. Il y a il y a rien à dire. Et
+[00:12:11] d'ailleurs, quelle chance en eu quand
+[00:12:13] même de des intervenants et tout à
+[00:12:16] chaque fois c'était fou quoi.
+[00:12:17] On a pris aussi des risques dans le sens
+[00:12:18] où les sujets, on s'est dit tiens,
+[00:12:19] est-ce que c'est des sujets qui vont
+[00:12:20] intéresser ? On n' jamais été déçu. La
+[00:12:23] majorité des gens dans les commentaires
+[00:12:24] disent "Ah trop bien, ça m'a amené
+[00:12:25] ailleurs et tout." Donc on a essayé de
+[00:12:26] montrer cet état d'esprit. Euh voilà.
+[00:12:28] Mais je pense que ça va aller crchendo
+[00:12:30] là. Je pense que ça va être difficile
+[00:12:31] faire mieux qu'il y a lequin sur Lia.
+[00:12:34] Ah peut-être qu'on va arrêter de faire
+[00:12:35] de l'a quoi on vaêtre [rires] tu vois
+[00:12:37] en fait voilà c'était une de dire bon e
+[00:12:38] maintenant nous emmerder. Voilà,
+[00:12:40] maintenant on arrête on arrête le sujet.
+[00:12:42] Moi j'ai une question. Vous se rappelez,
+[00:12:43] on avait fait un épisode sur les
+[00:12:43] prédictions.
+[00:12:45] Oui.
+[00:12:45] Non non c'est pas vrai.
+[00:12:46] On avit fait un épisode sur les
+[00:12:47] préction. Est-ce que vous vous souvenez
+[00:12:48] de vos prédictions globalement ? On
+[00:12:50] avait dit que la RAM ça allait pas
+[00:12:51] baisser.
+[00:12:52] Ah ouais. Ben ça c
+[00:12:52] On avait dit qu'il allait avoir des
+[00:12:53] enjeux géopolitiques là comme que
+[00:12:54] l'énergie ça allait être un enjeu que
+[00:12:56] les modèles open source allaient allit
+[00:12:58] allit être en vraie compétition avec les
+[00:13:00] modèles close source. Et dans un domaine
+[00:13:01] comme ça, je peux vous dire faire un
+[00:13:03] truc qui tient déjà 3 mois un discours
+[00:13:05] qui tient déjà 3 mois et ben il y en a
+[00:13:07] pas beaucoup.
+[00:13:08] Ouais. Alors mais le truc c'est qu'en
+[00:13:09] fait nous jette des fleurs les gars.
+[00:13:11] Ouais mais le truc c'est que notre
+[00:13:12] discours il tient puis il tient pas puis
+[00:13:14] il tient puis il tient pas. Il faut
+[00:13:15] juste tomber le bon la bonne semaine
+[00:13:18] ça va je trouve non
+[00:13:20] qu'est-ce qu'on a dit qui s'est pas
+[00:13:21] passé ?
+[00:13:21] Il y a un épisode où on a dit que ça
+[00:13:22] allait prendre un peu plus de temps pour
+[00:13:23] sortir des modèles et je crois que
+[00:13:25] [rires] il a mis 3 semaines à être sorti
+[00:13:27] et le moment où il est sorti il y a qu
+[00:13:29] ou c modèles qui sont sortis. On le
+[00:13:30] tourne le mardi. On tourne le mardi
+[00:13:32] et on a le GMA 4 jours plus tard. Ouais,
+[00:13:34] il y a Google avec G, on sait pas qu'
+[00:13:35] vont le sortir. Bon, c'est peut-être pas
+[00:13:36] tout de suite [rires]
+[00:13:38] pendant le montage le lendemain.
+[00:13:41] Ça c'était
+[00:13:42] Oui, mais peut-être que j'ai d'info, je
+[00:13:43] pouvais pas vous dire.
+[00:13:47] Je crois qu'il est là. Il est là en
+[00:13:48] fait.
+[00:13:49] Exactement. Ça joue à 18 bandes. Non,
+[00:13:51] c'est quoi la news qui vous a le plus
+[00:13:52] choqué ces dernières ces derniers mois
+[00:13:54] de depuis la news pour vous la news
+[00:13:57] Godzilla quoi qui change tous
+[00:13:58] l'écosystème sur la tech. Sur la tech.
+[00:14:02] Ouais. Ah oui, c'est Fable. Ça reste
+[00:14:03] faible.
+[00:14:03] Non, on l'attendait venir mais là c'est
+[00:14:06] le c'est le c'est le on va dire c'est
+[00:14:09] c'est le caillou enfin c'est le le clou
+[00:14:10] dans le cercueil quoi.
+[00:14:11] Oui. C'estàdire tout le monde le savait,
+[00:14:12] tout le monde savait. C'était pas
+[00:14:13] tout le monde s' doutait c'était dans
+[00:14:15] l'air machin. Exactement. Et là le coup
+[00:14:18] prêt est tombé.
+[00:14:19] Donc fa rappelle he c'est mythéphable
+[00:14:20] anthropique qui a eu sur ordre des
+[00:14:22] États-Unis
+[00:14:23] de couper. C'était d'ailleurs en même
+[00:14:25] temps que notre épisode live.
+[00:14:26] Oui en live.
+[00:14:28] En live. Donc je me demande s'il y a pas
+[00:14:29] corrélation.
+[00:14:30] Coïcidence ça m'étonnerait. C'est
+[00:14:32] certain modé il a dit il a dit la French
+[00:14:35] les gars
+[00:14:36] vendredi un vendredi une fois de plus
+[00:14:38] avant juste avant la fermeture des
+[00:14:39] marchés
+[00:14:40] c'est une coïncidence
+[00:14:42] ou mais il l'a fait pour nous il a dit
+[00:14:43] de toute façon il est hors de question
+[00:14:44] que à la French live tire la couette ou
+[00:14:47] moi il y a pas de
+[00:14:48] je vais lancer une news
+[00:14:49] non mais en [raclement de gorge] fait ce
+[00:14:49] qui est intéressant dans cette dans
+[00:14:50] cette news pour moi c'est le côté un peu
+[00:14:52] absurde au regard du fait que enfin
+[00:14:54] absurde entre guillemets, c'est-à-dire
+[00:14:55] que même les ingénieurs de chezant qui
+[00:14:59] ne sont pas citoyens américains n'ont
+[00:15:00] pas théoriquement Oui, pas accès et euh
+[00:15:03] et du coup c'est
+[00:15:04] je comprends même pas comment c'est
+[00:15:05] légal d'ailleurs. Écoute, je la loi de
+[00:15:08] toute façon d'en haut. Mais non, mais
+[00:15:10] mais si tu veux, ce qui ce qui me moi je
+[00:15:11] trouve intéressant, c'est que bah ça
+[00:15:13] cristallise un truc que tout le monde
+[00:15:15] voilà sentait venir ou tu vois ça se
+[00:15:17] regardait un peu dans le coin de l'œil,
+[00:15:18] c'était tu sais le Mexican standoff là
+[00:15:20] et là ça matérialise un genre bon bah
+[00:15:22] c'est quoi l'étape d'après le côté
+[00:15:24] immédiat le côté entre guillemets
+[00:15:26] arbitraire parce que ce serait lié à un
+[00:15:27] leak de des ingénieurs d'Amazon jack bon
+[00:15:32] si vous suivez Plini the Liberator sur
+[00:15:34] Twitter vous vous rendez bien compte que
+[00:15:36] le jailbreak voilà ça fonctionne et donc
+[00:15:38] ça je pense que Ça va créer une nouvelle
+[00:15:40] en tout cas c'est moi j'ai déjà eu des
+[00:15:41] conversations
+[00:15:42] le weekend qui a suivi cette annonce où
+[00:15:45] tout le monde est en mode bon bah là on
+[00:15:46] met la on met pas la seconde on met la
+[00:15:48] troisème sur on va dire les les aller
+[00:15:53] sur les côtés quoi.
+[00:15:54] Donc moi j'organise une confe de
+[00:15:54] résilience numérique en fin d'année euh
+[00:15:57] et là le je sais pas toi sûrement ton
+[00:15:58] tweet ton LinkedIn ou ton tes réseaux
+[00:16:01] c'est le feu entier sur la souveraineté
+[00:16:04] sur la résidence numérique. Moi ça me
+[00:16:06] fait rigoler. Ce qui me fait rigoler
+[00:16:08] c'est
+[00:16:08] ou toi tu dis ça depuis 20 ans, tu es
+[00:16:10] même venu à une de mes confes pour dire
+[00:16:11] ça 3 4 jours avant.
+[00:16:13] Ouais, c'est ça. Et surtout enfin même
+[00:16:14] je je me suis un peu frité avec des
+[00:16:16] politiques il y a il y a quand même
+[00:16:17] quasiment 10 ans quoi en disant que
+[00:16:19] c'était inadmissible que des hommes
+[00:16:21] politiques utilisent encore Gmail et
+[00:16:22] cetera français. Donc en fait moi la les
+[00:16:25] questions de souveraineté numérique moi
+[00:16:28] ça fait 10 ans que j'en parle. Donc il y
+[00:16:31] a une accélération parce que tout
+[00:16:32] s'accélère avec l' mais quand même quand
+[00:16:34] même beaucoup plus forte.
+[00:16:36] Et ouais, moi tout le monde m'en parle
+[00:16:38] et d'ailleurs tout le monde me fait
+[00:16:39] enfin je fais je fais deux confes par
+[00:16:41] semaine où je parle de souveraineté
+[00:16:42] quasiment.
+[00:16:42] Mais en plus il y a le sujet que un ce
+[00:16:44] que ça dit ça s'est passé et surtout bah
+[00:16:48] toi dans le temps tu as survécu. Donc
+[00:16:50] toi tu es toujours là pour le dire tu
+[00:16:52] avais raison.
+[00:16:54] les investissements que tu as fait,
+[00:16:56] enfin en tout cas tu as certaines idées.
+[00:16:59] Bah si tu veux, ça donne des petits
+[00:17:01] quoi, que ce soit en discours, que ce
+[00:17:03] soit en technologie, que ce soit dans
+[00:17:05] les approches, j'inclus VLC évidemment
+[00:17:07] là-dedans. Même David, je je tu vois
+[00:17:10] pour prendre l'exemple de David, je me
+[00:17:12] souviens très bien quand tu m'as parlé
+[00:17:13] de David le premier truc, je me suis dit
+[00:17:14] "Vous êtes charbé, c'est génial et mais
+[00:17:16] à l'époque tout le monde s'en foutait."
+[00:17:18] Les résultats maintenant, tu vois, c'est
+[00:17:20] genre
+[00:17:20] en fait moi je vais te répondre
+[00:17:22] différemment à la question.
+[00:17:23] Moi ce qui m'a choqué c'est qu'il y a
+[00:17:25] rien qui m'est choqué. [rires]
+[00:17:27] C'est-à-dire qu'en fait Non mais
+[00:17:29] c'est-à-dire c'estàd que on a parlé de
+[00:17:32] faire ce podcast, on a parlé, on est
+[00:17:33] allé chez toi à la Défense en décembre
+[00:17:35] dernier, tu vois, on avait quasiment
+[00:17:37] rien tourné, c'était le début du sujet.
+[00:17:40] On a eu ces discussions sur euh sur tout
+[00:17:42] ça et tout ce qu'on avait dit euh
+[00:17:45] attention franchement là ça va
+[00:17:46] s'accélérer, ça va continuer être
+[00:17:48] n'importe quoi, ça va se tirer tirer la
+[00:17:50] bour, on va voir quasiment plus de
+[00:17:52] personnes en Europe qui vont être
+[00:17:53] capables de faire des modèles et cetera.
+[00:17:55] Bah en fait petit à c'est arrivé et et
+[00:17:57] là les gens sont font Alors oui, c'est
+[00:17:58] choquant l'histoire de Fable et Mythos.
+[00:18:00] Enfin, tu vois, ça fait ça fait 2 ans
+[00:18:02] qu'on sait que ça va arriver. un moment
+[00:18:04] le découplage euh le découplage
+[00:18:07] américain du reste du monde est et est
+[00:18:09] et est est quand même fort.
+[00:18:11] Je vais dire un truc. Ce qui m'aurait la
+[00:18:14] la seule news où vraiment pour moi il y
+[00:18:15] aurait une accélération encore plus
+[00:18:17] forte que ce qui est arrivé, c'est ce
+[00:18:18] qui fail y arriver hein, c'est si les
+[00:18:20] Américains avaient attaqué le Groenland.
+[00:18:22] Parce que là, hold my avocado,
+[00:18:27] là ça aurait été une accélération
+[00:18:28] géopolitique parce que ça explosait
+[00:18:30] l'OTAN, ça explosait toute l'industrie
+[00:18:32] de la défense.
+[00:18:33] Une chose à la fois. Une chose à la
+[00:18:35] fois. Attends, je sais pas si j'ai
+[00:18:37] attaqué le Groenland avec Mythos.
+[00:18:39] [ __ ] c'est [ __ ] tu vois, pareil
+[00:18:41] même tout le monde là sur Mythos s'est
+[00:18:42] dit "Oh là là, la sécurité c'est
+[00:18:44] catastrophique et cetera". Ah, tu vois,
+[00:18:47] pour les gens qui ont suivi les atalyses
+[00:18:49] statiques, dynamiques, les fusings et
+[00:18:51] cetera euh et puis depuis 2 3 ans tu
+[00:18:54] savais que tu allais avoir du fusing
+[00:18:55] assister paria. Donc les gens, ils
+[00:18:57] arrivent, ils te font attention mythos,
+[00:18:59] moment, on a eu la banque centrale
+[00:19:00] européenne est en train de flipper.
+[00:19:01] C'était pas très choquant. Il y a pas
+[00:19:02] vraiment de de trucs qui m'ont choqué au
+[00:19:04] niveau news. Par contre, le fait que la
+[00:19:07] vitesse reste constante, c'est que quand
+[00:19:09] même, moi je m'attend quand même un un
+[00:19:12] petit ralentissement.
+[00:19:13] L'accélération reste constante ou la
+[00:19:14] vitesse reste constante ?
+[00:19:15] L'accélération reste constante quand
+[00:19:17] même
+[00:19:17] en fait ça continue à accélérer quand
+[00:19:19] même. Tu vois par exemple ce qu'on là
+[00:19:22] Fable le Mythos, tu vois, c'est arrivé
+[00:19:24] mars
+[00:19:26] en mars, tu vois, je m'attendais quand
+[00:19:27] même, ça arrive un peu à l'été, tu vois.
+[00:19:29] Je m'attendais quand même un petit un
+[00:19:30] léger ralentissement. Le ralentissement,
+[00:19:32] il est pas du tout là. Ça continue à
+[00:19:34] accélérer. En plus, Mythos fable, le
+[00:19:38] prochain, ça va être quoi ? Lies fake le
+[00:19:41] il va s'appeler bullshit. Non mais ce
+[00:19:42] que je veux dire, même les noms [rires]
+[00:19:43] même les noms sont de plus en plus
+[00:19:45] ésotériques. Et Yan Lequin, il a fait un
+[00:19:46] tweet Laria Modus nous a vendu que
+[00:19:48] c'était le modèle le plus dangereux de
+[00:19:49] l'histoire de l'humanité. Il a pas
+[00:19:50] arrêté de le vendre.
+[00:19:51] Enfin, jusqu'au prochain
+[00:19:52] jusqu'au prochain bien sûr.
+[00:19:53] On nous l'a fait avec GPT.
+[00:19:55] Je sais, je sais. et il disait bah en
+[00:19:56] même temps qu'on t'interdise dès qu'il y
+[00:19:58] a une potentielle faille ou un potentiel
+[00:20:00] jail break, c'est on récolte ce qu'on a
+[00:20:01] semé tu vois c'est ce qu'il a mettait
+[00:20:03] dans son
+[00:20:04] bah après oui c'est quand tu crées cette
+[00:20:06] culture de la de c'est une arme euh bah
+[00:20:10] oui l'arme se fait réguler et là du coup
+[00:20:12] c'est
+[00:20:13] c'est un je pense après je pense aussi
+[00:20:15] qu'il y a il y a aussi un peu de de frit
+[00:20:17] frit avec l'administration américaineut
+[00:20:19] c'est sûr donc voilà donc toi moi c'est
+[00:20:21] plus ça et tu vois par exemple
+[00:20:24] l'accélération de de en général de
+[00:20:26] cloud, pas mythos mais cloud avec le
+[00:20:28] cloud design et cetera euh où tu es
+[00:20:31] vraiment c'est arrivé en monté en
+[00:20:32] qualité quand même très très vite. Tu as
+[00:20:34] eu les premières versions, c'était un
+[00:20:35] peu une blague et c'est arrivé très très
+[00:20:37] vite en qualité. Donc c'est un peu ça
+[00:20:39] moi qui m'a me le plus étonné et moi je
+[00:20:41] m'attends quand même à un moment à qu'il
+[00:20:43] y ait une [grognement] un plateau ou un
+[00:20:45] good enough pour et pour le moment on si
+[00:20:48] on le voit là. Si si sont gentil qui
+[00:20:50] commence à y avoir du goodinof. Ouais.
+[00:20:51] Oui. Bah c'est sûr que pour faire ton
+[00:20:52] home assistant, tu as plus besoin d'un
+[00:20:53] truc à 50 [rires] à 100. Est-ce que tu
+[00:20:56] ouvres ou tu fermes les fenêtres ?
+[00:20:57] Ouais, ça devu au contraire. Non, ça par
+[00:20:58] contre, je garde un contrôle absolu.
+[00:21:00] Non, mais faut au sens que alors
+[00:21:02] évidemment, c'est toujours à balancer
+[00:21:04] avec autre chose mais good au sens que
+[00:21:07] bah versus tu vois les tokens, versus
+[00:21:09] les abonnements.
+[00:21:11] Moi en tout cas, je vois
+[00:21:13] de plus en plus de gens qui disent "Non
+[00:21:15] mais ça pour faire 90 % des tâches, ce
+[00:21:20] modèle là suffit". Ce qui m' par contre
+[00:21:22] ce qui m'intéresse euh c'est enfin ce
+[00:21:24] qui m'intéresse ce qui m'interpelle
+[00:21:25] c'est le delta entre les modèles qui
+[00:21:27] suffisent et les moment où tu as besoin
+[00:21:29] de modèle frontière pour le cas de l'IA.
+[00:21:31] Moi, j'avais dit il y a 2 ans optimisé
+[00:21:34] pour le 30 milliards. Euh et j'avais dit
+[00:21:37] ça euh tu vois il y a 2 ans. Et en fait
+[00:21:40] perçoit, c'est que euh là le modèle euh
+[00:21:43] le fameux qui suffit c'est le Quen 27
+[00:21:45] enfin 3.6 27 milliards bientôt 3.7
+[00:21:48] le
+[00:21:48] euh ense
+[00:21:51] les MOE les MOE à chaque fois les
+[00:21:52] activations c'est autour entre 20 et 30.
+[00:21:55] Moi j'ai l'impression que en MOE c'est
+[00:21:56] 31 avec quatre actifs. Non. Ouais mais
+[00:21:58] ça c'est pour du local machin. Là moi je
+[00:22:00] te parle pour des trucs un peu plus un
+[00:22:02] peu plus qure actif. C'est un peu les
+[00:22:04] 150 et 27 actif pour du local. Non même
+[00:22:06] tu as des Ouais c'est ça tu as des en
+[00:22:07] fait toujours les activations quand tu
+[00:22:09] es en mode tu vois pour patater un peu
+[00:22:12] quoi. Tu tu tournes tu montes rarement
+[00:22:14] au-dessus je crois que c'est je sais
+[00:22:15] plus quel modèle qui a 50 millions mais
+[00:22:17] 50 milliards
+[00:22:17] 50 oui milliards bien sûr.
+[00:22:19] J'ai fait une erreur dans les chiffres
+[00:22:20] c'est pas la première fois. 50 millions
+[00:22:24] révolutionn il a un modèle frontière à
+[00:22:27] 50 million prédit prédit messieurs
+[00:22:30] messieurs faut penser en milliard moi je
+[00:22:31] pense en million euh non mais ouais
+[00:22:33] voilà et et du coup j'avais dit
+[00:22:35] optimiser pour le 30B
+[00:22:37] et ben
+[00:22:39] je me félicite que je te dise 2 ans
+[00:22:42] avant j'avais dit
+[00:22:43] bah écoute non mais il y a a y il y a un
+[00:22:44] truc
+[00:22:45] la crise de la rame ça finit quand ? Oh,
+[00:22:46] c'est pas prêt, hein ? [ __ ] c'est pas
+[00:22:48] prêt.
+[00:22:49] Ouais, ben non, non, c'est pas euh Non,
+[00:22:51] ça dépend. Quand l'IA sera en crise, la
+[00:22:53] RAM sera vraiment Tu veux que je te
+[00:22:54] dise, le problème, c'est que la la crise
+[00:22:56] de la RAM, elle elle est venue parce que
+[00:22:58] tous les moyens ont été redirigés vers
+[00:22:59] la HBM. Hm
+[00:23:00] hm.
+[00:23:01] Mais là, si j'en crois, on va dire euh
+[00:23:05] ce qu'il y avait dans l'air à Taïwan,
+[00:23:06] les gens essayent de plus trop en faire
+[00:23:09] parce que ça crée plein de problèmes à
+[00:23:10] la con. Euh enfin ça ça patate hein, ça
+[00:23:13] marche bien mais ça crée plein de
+[00:23:14] problèmes. Et là tu vois tous les GPU
+[00:23:16] qui sortent euh ils sont ils essayent de
+[00:23:19] pas faire de HBM s'ils peuvent. Euh
+[00:23:21] ils font quoi alors ?
+[00:23:22] Euh de la LPDDR beaucoup
+[00:23:24] 5 ou 6
+[00:23:24] euh six et euh et d'ailleurs tu le
+[00:23:27] regardes dans les dans les offres de GPU
+[00:23:29] qui sortent. Je vais prendre les
+[00:23:29] derniers que j'ai en tête, c'est le B70
+[00:23:31] de chez Intel. Je crois que c'est 600
+[00:23:34] gabit par seconde giga octa pardon par
+[00:23:36] seconde.
+[00:23:37] Ah ouais mec il confond million milliard
+[00:23:39] bit. C'est la fin du
+[00:23:41] croyez-moi quand même. Croyez-moi quand
+[00:23:42] même hein. Bien sûr, je me plante de
+[00:23:44] deux mais croyez-moi quand même et
+[00:23:46] fatigué.
+[00:23:46] Ouais. Tu été belle. Et non mais tu vois
+[00:23:49] 600 milliards là où une [ __ ] tu vois
+[00:23:52] 600 milliards 600 Go je vais faire
+[00:23:57] [rires]
+[00:23:58] bien la French on on la mettra en live
+[00:24:03] 600 Go gooct par seconde là où une 5090
+[00:24:06] c'est 1,7 taocté par seconde. Donc c'est
+[00:24:09] de la GDDR 7X dans le cas de la 5090.
+[00:24:12] Alors on parlait de la base dans GPU de
+[00:24:14] gaming.
+[00:24:14] Ça me paraît évident. Bon, tu vois, il y
+[00:24:17] a un donc les gens essayent de divest et
+[00:24:19] donc s'il y a moins d'HBM, soit par
+[00:24:21] pression, soit parce que c'est jant en
+[00:24:24] fait, ça consomme de l'énergie, tu vois.
+[00:24:26] Euh aujourd'hui, le facteur limitant, ça
+[00:24:28] devient quand même l'énergie. Euh bah du
+[00:24:30] coup, peut-être que
+[00:24:33] ça va reramener de la bah de la CAPA de
+[00:24:36] fabrication sur autre chose. Ce qui
+[00:24:38] était le cas il y a cette l'année
+[00:24:40] dernière et cette année, c'était HBM.
+[00:24:41] HBM HBM. Non, en fait qui moi j'ai vu
+[00:24:43] des gens qui qui étaient un peu dans le
+[00:24:45] milieu et il disaient en fait on a tout
+[00:24:46] le monde a peur de réinvestir dans des
+[00:24:48] dans des usines parce que si tout le
+[00:24:50] monde le temps de fabriquer une usine
+[00:24:51] c'est dans 2 ans 3 ans et si tout le
+[00:24:53] monde a fait le même calcul en fait tu
+[00:24:55] vas jamais rentabiliser ton usine parce
+[00:24:57] que les prix vont
+[00:24:57] Le truc en plus qui a changé là c'est
+[00:24:59] que on s'aperçoit que le seul moyen de
+[00:25:02] de
+[00:25:03] on va dire régler le problème du moment
+[00:25:05] le problème du moment en ce moment c'est
+[00:25:06] le nombre de tokens par seconde par
+[00:25:08] utilisateur pour l'agentique c'est le
+[00:25:10] voilà c'est le le truc Pourtant et le
+[00:25:12] meilleur le seul moyen de régler ce
+[00:25:13] trucl, on va dire toute chose égale par
+[00:25:15] ailleurs, c'est de monter la vitesse de
+[00:25:16] la mémoire et ça c'est pas possible. Euh
+[00:25:19] enfin, tu vois, c'est possible avec
+[00:25:20] l'HBM4, la HBM machin et même là, tu
+[00:25:23] vois, sur des gros modèles, les
+[00:25:24] résultats sont pas fif fous, quoi.
+[00:25:27] Enfin, tu fais le calcul, tu vois, la
+[00:25:28] HBM 3E, c'est 8 Go par seconde. Tu fais
+[00:25:33] le calcul sur un modèle 70B, tu es de
+[00:25:35] l'ordre de 100 token, 90 100 token, tu
+[00:25:37] vois. Donc c'est pas 5000 token, tu
+[00:25:40] vois. Donc il faut trouver des des îles
+[00:25:42] alternatives
+[00:25:44] et ces îles alternatives, elles peuvent
+[00:25:45] être soit dans l'interconnexion. Euh
+[00:25:47] donc c'est pour ça que là le truc en ce
+[00:25:48] moment c'est memory bandwid, donc
+[00:25:50] vitesse de la mémoire et interconnexion.
+[00:25:52] Euh et donc quand tu interconnectes, bah
+[00:25:53] soudainement tu peux avoir horizontalisé
+[00:25:56] plutôt que par opposition à verticalisé.
+[00:25:58] Euh et ça bon ou alors des trucs un peu
+[00:26:01] genre MTP ou euh des flash c'est-à-dire
+[00:26:05] euh réinvestir un peu de budget euh dans
+[00:26:07] la computation plutôt que de lire la
+[00:26:08] mémoire pour essayer de récupérer ce
+[00:26:10] truclà. Mais ça c'est poussé par
+[00:26:11] l'agentique. Et là si tu veux les autres
+[00:26:14] se disent bah à part faire de la HBM 13
+[00:26:17] tu vois il y a pas vraiment de de on est
+[00:26:20] un peu tu vois en aval de ça donc tout
+[00:26:25] le monde cherche un petit peu autre
+[00:26:26] chose.
+[00:26:26] Mais donc en fait c'est pas encore de
+[00:26:28] demain que la rame va descendre sauf si
+[00:26:30] évidemment on fait les modèles à la
+[00:26:31] Steve à 50 millions de paramètres et pas
+[00:26:35] aussi donc
+[00:26:36] avec l'innovation stien. Mon conseil si
+[00:26:38] tu veux qui un conseil d'investissement
+[00:26:40] investissez ou n'investissez pas dit
+[00:26:43] alors
+[00:26:43] ou toi dit c'est quoi ce qui t'a le plus
+[00:26:45] marqué ou qui t'a fait le plus rigoler
+[00:26:47] moi vous allez voir bizarrement moi ce
+[00:26:48] qui m'a marqué c'est la levée de fond de
+[00:26:49] musque sur SpaceX et je vais vous dire
+[00:26:51] pourquoi. Euh moi en début d'année j'ai
+[00:26:53] dit que les boîtes elles allaient
+[00:26:55] freiner sur l'IA. En début d'année, il y
+[00:26:57] a l'épisode, il est live, j'ai dit que
+[00:26:58] ça allait freiner sur l'IA parce que les
+[00:27:00] use cas sont pas encore là, les cas
+[00:27:01] d'usage sont pas encore là, les retours
+[00:27:02] sur investissement sont pas là, tous les
+[00:27:04] modèles sont quasiment gratuits ou
+[00:27:06] valent beaucoup moins que le vrai prix.
+[00:27:08] Donc dès qu'il rationne, tout tombe.
+[00:27:11] Donc les boîtes vont avoir peur et tant
+[00:27:12] qu'il y a pas le retour sur
+[00:27:13] investissement, elles y vont pas. Le
+[00:27:14] problème c'est que les clients sont
+[00:27:15] devenus absolument pas loyaux et pas
+[00:27:17] fidèles parce que dès qu'il y a un
+[00:27:19] modèle qui est token maxé en 2h alors
+[00:27:20] que tu as cramé quand même 20 fois plus
+[00:27:22] que la réalité de ce que tu payes, tu
+[00:27:23] vas vers un autre absolument pas fidèle
+[00:27:25] tout ça. Donc donc si tu veux voilà,
+[00:27:27] j'ai dit que les entreprises allaient
+[00:27:28] faire ça et donc moi je pensais que
+[00:27:30] alors l'année est pas finie mais que il
+[00:27:31] y allait avoir un désinvestissement dans
+[00:27:34] l'IA malgré tout tu vois que et je
+[00:27:36] pensais aussi qu'il allait plus avoir
+[00:27:37] assez d'argent. Donc là, ce qui s'est
+[00:27:39] passé il y a 3 semaines, il y a la
+[00:27:41] l'entrée en bourse d'op d'Openea et en
+[00:27:43] Tropique. H
+[00:27:44] Et donc Google, qu'est-ce qu'ils ont
+[00:27:45] fait ? Donc ça c'est un Google qui m'a
+[00:27:47] dit ça. Il m'a dit "Bah, vous savez
+[00:27:48] Google va vendre pour 80 milliards de
+[00:27:49] capital à lever 80 milliards pour
+[00:27:51] soi-disant avoir 80 milliards de cash.
+[00:27:53] Mais c'est surtout pour assécher le cash
+[00:27:55] dans l'IA en disant bon, on le fait 3
+[00:27:57] mois avant, on est Google, ça les gens
+[00:28:00] vont investir chez nous, les
+[00:28:00] investisseurs ont confiance en Google.
+[00:28:02] Donc tiens entre et open AI, on va voir
+[00:28:04] si vous allez avoir le cash en en la
+[00:28:07] rentrée, tu vois, on voit qu'il monte la
+[00:28:08] mou. Et donc je me suis dit SpaceX, je
+[00:28:10] me suis dit tiens, est-ce qu'ils vont
+[00:28:12] avoir parce qu'ils sont vraiment
+[00:28:12] positionnés comme une boîte, ils ont
+[00:28:14] acheté Cursor.
+[00:28:15] Ouais. Ouais, mais
+[00:28:16] et ils ont vendu euh ils ont vendu tout.
+[00:28:19] Ça dépend si on est lundi ou mardi quoi,
+[00:28:21] tu vois. Mais bon,
+[00:28:22] mais je pensais qu'ils allaient pas être
+[00:28:23] aussi vite subscribe et tout, tu vois.
+[00:28:25] Ils ont quand même eu leurs 75
+[00:28:26] milliards. Donc, tu as Google qui va
+[00:28:27] lever 80 milliards genre qui a eu de 10
+[00:28:29] jours avant. tu as SpaceX qui lève 75
+[00:28:31] milliards sur ce souscrit. Euh il enfin
+[00:28:36] je pensais que l'argent il y en aurait
+[00:28:37] pas autant tu vois sur l'IA les gens il
+[00:28:39] y croient encore quoi.
+[00:28:41] Non parce que dans dans le cas de dans
+[00:28:42] le cas de d'une IPO,
+[00:28:45] enfin toute la discussion sur Spic
+[00:28:46] c'était qu'en fait ils allaient dumper
+[00:28:47] sur le retail, le retail qui n'a jamais
+[00:28:49] eu accès à à ce genre de de ce genre de
+[00:28:52] d'actionnariat. Et donc euh toute la
+[00:28:55] discussion c'était est-ce que ils sont
+[00:28:56] pas en train de scammer tout le monde ?
+[00:28:58] Mais non parce que justement en fait on
+[00:28:59] a eu juste avant on a eu ils
+[00:29:01] investissent ils lèvent des fonds, ils
+[00:29:03] vont voir Sauf Bank, ils vont voir le
+[00:29:05] Moyen-Orient, ils vont voir tous les
+[00:29:07] derniers tu vois l'argent où est-ce
+[00:29:08] qu'il est parfois avec pas les gens les
+[00:29:10] plus fréquentables et ensuite après ils
+[00:29:12] se sont autoinvestis dans eux-mêmis ils
+[00:29:13] ont acheté 100 milliards d' Nvidia mais
+[00:29:15] tu me la rachètes en plus tu mets 30
+[00:29:16] milliards de Amazon
+[00:29:18] ou oracle tu m'achètes je investis donc
+[00:29:20] tu vois il y a eu un peu cette auto
+[00:29:22] autoagie là tu vois entre les gens je me
+[00:29:23] suis b c'est qu'il y a plus d'argent et
+[00:29:24] donc je me suis dit il y aura plus
+[00:29:25] d'argent sur les marchés et ben si il y
+[00:29:26] en a encore tu
+[00:29:29] C'est c'est le retail. Il y en a
+[00:29:30] toujours dans le retail. En fait, moi je
+[00:29:32] suis pas trop étonné sur la partie Space
+[00:29:34] X parce qu'en fait pour le grand public
+[00:29:37] ce qui te vend c'est la conquête
+[00:29:38] spatiale. Tu vois c'est l'idée de Elon
+[00:29:41] Musk visionnaire, on va aller faire des
+[00:29:42] data center, on va faire des stations
+[00:29:44] spatiales au-dessus de la Terre puis sur
+[00:29:47] la Lune puis sur Mars. Donc pour moi en
+[00:29:48] fait c'est pas du tout le même genre
+[00:29:49] d'investisseur. Peut-être que je me
+[00:29:50] trompe hein, mais ça appelle pas du tout
+[00:29:52] la même légende tu vois. Euh mais je
+[00:29:54] suis d'accord que moi
+[00:29:55] absorbe XA, il absorbé curseur.
+[00:29:56] Ouais mais ça tout le monde s'en fiche
+[00:29:57] parce qu'en vrai
+[00:29:59] pour le grand public ils savent même pas
+[00:30:00] ce que c'est XCA.
+[00:30:00] Tu comprends pas JB tu comprends pas.
+[00:30:03] C'est une c'est une boîte
+[00:30:05] ça fait pas du Attends on est quel jour
+[00:30:07] ? Ça fait pas du space ça fait du de
+[00:30:09] l'IA aujourd'hui. Lia le mercredi. Merci
+[00:30:12] c'est tu vois demain c'est data center
+[00:30:15] dans l'IA. Il faut tu le pour moi pour
+[00:30:18] moi c'est un c'est un c'est un tu peux
+[00:30:21] pas parler du marché par rapport à Elon
+[00:30:24] et et Space XCI Tesla whatever ça
+[00:30:28] s'appelle aujourd'hui. C'est parce que
+[00:30:30] tu vois c'est une vision qui est qui est
+[00:30:31] qu' auquel on souscrit on souscrit pas
+[00:30:34] et puis le mec est désagréable ou pas.
+[00:30:36] Enfin tu vois c'est pour moi le vrai
+[00:30:37] test qui va être en septembre quand il
+[00:30:40] anthropique et open vont faire leurs
+[00:30:42] IPO. Euh ceci étant dit, moi je
+[00:30:44] m'attends à ce qu'il y a encore plus
+[00:30:45] d'argent parce que euh
+[00:30:48] c'est un peu malheureusement les les les
+[00:30:51] financiers en fait comme tout le monde
+[00:30:52] est dedans, tu sais, tu es dans un
+[00:30:54] cerché
+[00:30:56] c'est qu'en fait tu vois c'est comme les
+[00:30:57] mecs dans la Silicone Vallée, ils ont
+[00:30:58] l'impression que les gens dans le monde,
+[00:31:00] ils sont dans la Silicone Vallée quoi.
+[00:31:01] Comme que les mecs de The Family, ils
+[00:31:02] ont l'impression qu'il y avait que The
+[00:31:03] Family à Paris, tu sais, tu es dans un
+[00:31:06] cercle et en fait c'est très difficile
+[00:31:07] de sortir du cercle. Les mecs de l'open
+[00:31:09] source, ils croient qu'il y a rien à
+[00:31:10] côté de l'open source. C'est toujours ce
+[00:31:12] problème et les les financiers notamment
+[00:31:13] dans ces montants en fait, tu te rends
+[00:31:14] compte que les gens qui investissent
+[00:31:16] c'est toujours les mêmes quatre gars
+[00:31:17] quoi. Euh sauf banque, pif euh euh et
+[00:31:20] cetera. Donc là, je pense qu'en fait
+[00:31:25] tout le monde a peur de casser le
+[00:31:26] cercle. Celui qui casse le cercle, il va
+[00:31:28] faire péter le R.
+[00:31:28] Si tu es pas un bver, tout s'écroule
+[00:31:30] quoi.
+[00:31:30] Ouais, mais du coup le problème, c'est
+[00:31:31] que la Martinale, elle tu fais que
+[00:31:33] monter monter monter. un moment donné à
+[00:31:35] la fin il faut bien dumper et qui peut
+[00:31:37] sur qui tu dumpes sur sur tout le monde
+[00:31:40] sur retail quoi. Alors ouais mais je
+[00:31:42] suis pas
+[00:31:42] enfin je veux dire tu vois il y a il y a
+[00:31:43] un argumentaire qui s'est développé
+[00:31:44] comme ça.
+[00:31:44] Ouais mais il y a raison mais en fait tu
+[00:31:46] peux avoir une bulle qui éclate mais en
+[00:31:48] fait on a vu et dans plein de plein de
+[00:31:51] crises macroéconomiques en fait une
+[00:31:53] bulle qui se dégonfle sans éclater. Ah
+[00:31:57] oui oui. Non je parle même par moi moi
+[00:31:58] je parle même pas de bullle hein. Tu
+[00:31:59] vois je parle juste par tout le temps de
+[00:32:01] bull.
+[00:32:01] Non non je parle oui de [rires] Oh non
+[00:32:04] mais tu vois de de besoins
+[00:32:05] capitalistiques qui à la fin devient
+[00:32:07] tellement décorrélé et là tu te prends
+[00:32:09] les contraintes physiques il y a plus
+[00:32:11] d'argent là à mettre dedans là. Donc
+[00:32:12] mais l'argent tu en as toujours c'est en
+[00:32:13] fait l'argent c'est de la dette. Donc en
+[00:32:15] fait tu en as plus tu as de la dette
+[00:32:16] plus tu as d'argent sur les marchés.
+[00:32:17] Quand pif peut plus mettre ou veut plus
+[00:32:19] mettre ça
+[00:32:19] veut plus mettre. Mais t'inquiète pas
+[00:32:20] hein, là sur l'industrie de défense, ça
+[00:32:22] va aller très très bien. Ah oui ouiou
+[00:32:23] oui ouvissement l'argent quand donc pour
+[00:32:26] moi en fait ce ce qui est possible c'est
+[00:32:27] qu'en fait tuas tuas une je vais te le
+[00:32:29] dire un un fago une fagocitation un
+[00:32:32] fagocitement je sais pas comment dire
+[00:32:33] fagocitagement
+[00:32:34] un fagoitagement ça de du du marché avec
+[00:32:38] l'IA qui prend de plus en plus de place
+[00:32:39] sur les marchés financiers et donc
+[00:32:40] finalement en fait c'est un peu une
+[00:32:41] perte globale sur le reste des marchés
+[00:32:44] mais je suis je rappelle que que quand
+[00:32:46] tu regardes juste la dette américaine du
+[00:32:49] du du du du gouvernement américain bah
+[00:32:52] l'investissement L'investissement
+[00:32:54] intégral de tout l'IA est plus petite
+[00:32:56] que la dette la dette américaine. Donc
+[00:32:58] tu vois
+[00:32:58] c'est 30000 milliards c'est un truc
+[00:32:59] comme ça.
+[00:33:00] Ça doit être 300 milliards. 30
+[00:33:02] trilliards. Donc tu vois
+[00:33:03] [soupir][souffle coupé]
+[00:33:03] une paille.
+[00:33:05] Ouais une grosse paille quand même. Une
+[00:33:06] petite poutre mais tu vois je suis pas
+[00:33:09] Attends j'ai combien dans la poche ?
+[00:33:10] [rires]
+[00:33:11] Ouais, mais en fait c'est à un moment
+[00:33:12] c'est des ordres de grandeur sont
+[00:33:13] tellement euh tellement énormes et comme
+[00:33:15] tu l'as dit en fait, il se il tu vois
+[00:33:18] c'est tu sais même pas tu sais même pas
+[00:33:20] calculer ton combien d'argent il y a
+[00:33:22] exactement parce qu'en fait c'est
+[00:33:22] l'argent tu le prends tu le renvoies sur
+[00:33:24] ton sur ton carousel quoi. Tu sais c'est
+[00:33:26] la fameuse blague du mec qui met un du
+[00:33:29] mec qui va chez le boucher doit 100 €
+[00:33:30] boucher. Alors tu sais il lui met 100 €
+[00:33:33] mais si c'est une blague d'économiste
+[00:33:34] mais il doit 100 € boucher. Bon il lui
+[00:33:36] me pose sur le comptoir tu vois le
+[00:33:37] boucher il dit bah attends je pas
+[00:33:39] chercher la viande dans dans 30 minutes.
+[00:33:40] Le boucher devait 100 € au boulanger
+[00:33:42] alors il va donner 100 € au boulanger la
+[00:33:44] B GDP
+[00:33:45] ou non sur GDP voilà et boulanger
+[00:33:47] deavait 100 € je sais pas au au marchand
+[00:33:50] de jouets qui devait donc il va lui
+[00:33:51] donner puis lui qui devait 100 € qui
+[00:33:53] devait 100 € au bouché alors il revient
+[00:33:55] il remet les 100 € sur le bouchet tout
+[00:33:56] le monde a été payé tu vois tout le
+[00:33:58] monde a été payé et voilà et c'est les
+[00:33:59] mêmes 100 € et ça a fait 1000 € de Payb
+[00:34:02] quoi. C'est un peu ça l'aspect. Ouais,
+[00:34:04] tu vois. Ouais. Donc donc euh je suis
+[00:34:06] pas je suis pas je suis pas étonné.
+[00:34:07] Attendez, moi j'ai je m'attends pas ce
+[00:34:09] qui est un je m'attendais pas ce qui est
+[00:34:11] un éclatement de bulle jusque-l. La
+[00:34:13] vraie question effectivement c'est
+[00:34:14] combien et à quelles conditions on va
+[00:34:16] réussir à à lever s'il y a à la fois
+[00:34:18] open et antropique qui lève en même
+[00:34:21] temps en septembre.
+[00:34:22] Et peut-être qu'il y a un risque
+[00:34:23] d'ailleurs si ça se passe pas très bien
+[00:34:26] le les IPO.
+[00:34:28] Ouais parce que là d'un coup il y a
+[00:34:29] quand même un sujet de confiance. Tu
+[00:34:31] vois, si les épent pas bien, d'un coup,
+[00:34:32] il va y avoir
+[00:34:33] ça fait penser au ce prime en 2000 en
+[00:34:34] 2000 2008 là, quand il y a un mec qui a
+[00:34:36] dit tiens tu on a acheté une maison il y
+[00:34:38] a 3 ans, elle valait 200, elle vaut 180.
+[00:34:40] Tu vois, c'est bizarre quand même, tu
+[00:34:41] vois, un petit signal comme ça et un
+[00:34:43] banquier qui a fait c'est bizarre, tu
+[00:34:45] fais voir dans le portefeuille. Moi en
+[00:34:47] plus tu vois le petit le petit truc qui
+[00:34:49] moi ce qui m'inquiète plus d'ailleurs
+[00:34:50] c'est plus c'est pas trop l'po de de de
+[00:34:53] d'open c'est vraiment l'appo
+[00:34:54] d'entropique euh parce que c'est pas le
+[00:34:57] même produit c'est pas la même
+[00:34:59] population que qui target il y a pas une
+[00:35:02] enfin chat GPT n'importe qui dans la rue
+[00:35:05] connaît Claude il faut être déjà tuas
+[00:35:07] déjà ça change mais tu es déjà un subset
+[00:35:10] moi j'ai autour de moi là sur les
+[00:35:11] derniers mois j'ai vu un changement de
+[00:35:13] c'est pas pour rien qu'il mettent autant
+[00:35:14] d'énergie dedans les entropiques ont été
+[00:35:16] magist D'ailleurs, d'ailleurs il
+[00:35:17] recrutent un bureau de développeurs ici
+[00:35:19] à Paris, un bureau tech.
+[00:35:20] Oui. Bah alors même leur leur patron
+[00:35:22] Europe est un français.
+[00:35:24] D'ailleurs, il d'ailleurs et d'ailleurs
+[00:35:26] à la soirée des noirs, il y avait leur
+[00:35:28] futur leur futur invait leur futur in
+[00:35:32] euh enfin un futur VIP in qui était là
+[00:35:34] la soirée quoi. M'a dit m'a dit de pas
+[00:35:36] le dire mais voilà quoi. Pas de pas dire
+[00:35:38] son nom mais
+[00:35:38] on a la liste. On a la liste. Bravo
+[00:35:40] Jérôme mais [rires] je sais pas qui
+[00:35:42] c'est mais
+[00:35:45] pas loin en plus.
+[00:35:46] [rires]
+[00:35:47] Tu es pas loin en plus. Mais mais c'est
+[00:35:48] pas ça. Non mais et puis en France là,
+[00:35:50] il y a des trucs cool là qui vont qui
+[00:35:51] vont sortir. Il y a il y a la rumeur des
+[00:35:53] 3 milliards de mistral là. Peut-être que
+[00:35:55] d'ici l'enregistrement.
+[00:35:56] Ah non non, c'est pas la rumeur, ça a
+[00:35:57] été annoncé. Enfin, ça
+[00:35:58] je crois pas que c'était annoncé.
+[00:36:00] Toi, tu es dans les petits cercles. Non,
+[00:36:02] non, non. Oui. Alors oui, mais euh
+[00:36:05] mais je l'ai vu lu comme je l'ai vu sur
+[00:36:08] les dans des dans des articles comme ils
+[00:36:09] l'ont fait.
+[00:36:10] Oui, mais sauf que ils l'ont pas
+[00:36:11] confirmé. Il y a des articles qui disent
+[00:36:12] ça et moi j'ai lu qu'ils avaient
+[00:36:14] commencé les discussions à hauteur de
+[00:36:16] alors peut-être on sait pas 20 milliard
+[00:36:17] alors je sais pas
+[00:36:18] alors peut-être
+[00:36:19] alors peut-être
+[00:36:20] la britannique est en train de trquer
+[00:36:21] une boîte ne fait pas ne fait pas un
+[00:36:23] écosystème tu vois ça c'est
+[00:36:24] et surtout qu'il joue pas trop au jeu
+[00:36:25] écosystème en tout cas jou pas trop
+[00:36:27] écosystème ils ont plein de qualité mais
+[00:36:29] ça on peut pas dire qu' Non mais donc
+[00:36:30] voilà Mistral 3 milliards il y a il y a
+[00:36:31] plein de nouvelles annonces il y a de
+[00:36:32] nouvelles boîtes là
+[00:36:33] ouais enfin tu vois pour moi moi ce qui
+[00:36:35] est important c'est c'est l'écosystème
+[00:36:37] et c'est l'énergie qu'on essaie
+[00:36:39] d'affaire de montrer qu'il y a plein de
+[00:36:40] trucs cool en France
+[00:36:42] Et c'est pas une seule boîte, tu vois.
+[00:36:43] Je pense que tu es comme je dis tout le
+[00:36:45] temps, c'est est-ce que tu préfères
+[00:36:46] avoir une villa à 100 millions au milieu
+[00:36:48] du désert ou une villa à 100 millions
+[00:36:50] milieu d'autres villas à 10 millions ?
+[00:36:51] Voilà, chacun se pose. Je sais pas, je
+[00:36:53] je n'invite pas de réponse, c'est la
+[00:36:55] question qui m'intéresse.
+[00:36:56] Et bien moi, je veux incarner la villa
+[00:36:58] avec Steve
+[00:36:59] de manière orthogonale avec des
+[00:37:02] externalités.
+[00:37:04] Allez, moi c'est des petites questions
+[00:37:05] pour toi. Amie. Combien de fois euh
+[00:37:09] Steve a dit euh on a fait tourner 74 sur
+[00:37:12] l'ensemble des 32 épisodes.
+[00:37:14] Donc tu vois, ça fait à peu près de Ah
+[00:37:15] merde, ils ont compté. [rires]
+[00:37:17] On a demandé un he On a demandé unem
+[00:37:19] hein et à peu près 85 fois je crois
+[00:37:20] orthogonal. Ouais quand même.
+[00:37:22] Othogonal. Ouais mais ça dépend si tu
+[00:37:23] compes incarné et incarnation
+[00:37:25] les deux c'est pareil.
+[00:37:26] Non ça marche ça marche. Je veux le dire
+[00:37:27] dans le même sens. Tu peux y aller.
+[00:37:28] Ça fait quand même deux fois par épisode
+[00:37:29] en moyenne.
+[00:37:30] Ça fait à peu près deux fois par
+[00:37:30] seulement
+[00:37:32] seulement. Bon ben je je m'engage pour
+[00:37:33] la saison 2 à y aller deux fois plus.
+[00:37:36] OK. Quelle est la meilleure citation que
+[00:37:38] tu as fait pendant cette pendant cette
+[00:37:40] saison ?
+[00:37:41] Moi je l'ai la tienne. C'est toi qui l'a
+[00:37:43] inventé et j'adore.
+[00:37:44] Ah ben merde. Vas-yas
+[00:37:46] question
+[00:37:47] fier c'est le slogan vive la République
+[00:37:50] vive l'inférence.
+[00:37:51] Moi je suis au top là-dessus.
+[00:37:52] Ah non moi j'ai le mieux
+[00:37:53] j'ai mieux. Bah on est d'accord puisque
+[00:37:55] tu machin c'est à la fin de à la fin de
+[00:37:57] l'envoi je pouche
+[00:37:58] Ah à la fin de l'envoi je pouche ou ça
+[00:38:00] c'est
+[00:38:00] ça je l'ai vu ça a fait à la soirée dans
+[00:38:03] les conditions du live qu'on a fait on
+[00:38:04] avait fait des posters qui reprenaient
+[00:38:06] des citations d'hommes de français ou de
+[00:38:08] culture française connu des voilà
+[00:38:11] et des femmes aussi de d'hommes et des
+[00:38:12] femmes. Euh il y avait
+[00:38:16] il y avait Simon de Beauvoir. Voilà. Et
+[00:38:17] on les détournait à la sauche.
+[00:38:19] Voilà. Et donc il y avait à la fin de
+[00:38:20] l'envoi je pouche et alors pour info,
+[00:38:22] pour ceux qui ont le website, le site
+[00:38:24] web de ZML machin, on a une référence
+[00:38:28] non merci. C'est une référence à la
+[00:38:30] tirade du non merci de Sirano en bouffon
+[00:38:34] dans l'espoir de voir aux lèvres d'un
+[00:38:36] ministre naître un sourire enfin qui ne
+[00:38:38] soit pas sinistre. Non merci. Non merci.
+[00:38:41] Non merci. Non merci. Non merci.
+[00:38:44] Ouais. Non. Voilà. Il y a des histoires.
+[00:38:45] Voilà. Donc du coup moi ça m'a
+[00:38:47] Il y a des histoires et il y a des
+[00:38:48] autres packs. [rires] Il y a des autres
+[00:38:50] packs.
+[00:38:51] Et quelle est la pire blague que tu as
+[00:38:53] fait ?
+[00:38:54] La pire blague que j'ai faite, je l'ai
+[00:38:55] et ben c'est la prochaine.
+[00:38:57] [rires] C'est la prochaine qui sera qui
+[00:38:59] sera bien pourrie. Qui sera bien pourri.
+[00:39:01] Bah moi justement JB peut-être une
+[00:39:03] question toi. C'est ton coup de gueule
+[00:39:05] c'était quoi ton coup de gueule sur la
+[00:39:07] saison ? Est-ce que tu es connu pour tes
+[00:39:09] tes enthousiasmes exagerbés ?
+[00:39:10] JB JB c'est on l'appelle monsieur
+[00:39:12] Porcret.
+[00:39:14] Moi je me souviens de trois coups de
+[00:39:15] gueules quand même.
+[00:39:15] Ah oui ouais.
+[00:39:16] Trois coups de gueules sur les les
+[00:39:18] grands projets informatiques inutiles de
+[00:39:20] l'État.
+[00:39:21] Ah ouais. Les moments où j'ai plus
+[00:39:22] gueulé.
+[00:39:22] Ah ouais, c'est sûr. Euh Ah ouais. sur
+[00:39:25] les politiques là quand eh c'est leur
+[00:39:27] boulot hein tout ça.
+[00:39:29] Ouais, c'est sûr qu'en fait le problème
+[00:39:30] et notamment pour des des pays où le
+[00:39:33] politique est très fort comme l'Europe,
+[00:39:35] on a quand même des hommes politiques
+[00:39:36] globalement assez mauvais quoi.
+[00:39:37] Et des femmes aussi.
+[00:39:38] Oui. Oui. Alors ça c'est bien, c'est que
+[00:39:39] on a aussi des femmes politiques très
+[00:39:41] nules. Tu en politique on a eu on a eu
+[00:39:43] m parité sur la médiocrité. C'est ça.
+[00:39:44] Ouais. C'est c'est pas mal hein. Et
+[00:39:47] surtout enfin c'est vrai que la dépense
+[00:39:49] de l'État. Donc euh j'avais parlé de
+[00:39:51] Sirène hein, le fameux sirène pour
+[00:39:53] l'éducation nationale. J'avais parlé de
+[00:39:55] évidemment Louvois le fameux qui était
+[00:39:57] le premier la première cata. Mais il y
+[00:39:59] en a une autre euh que l'actualité nous
+[00:40:00] a rappelé le CIOP, le logiciel qui ne
+[00:40:03] fonctionne pas euh pour le ministère de
+[00:40:05] la justice pour gérer et qui est une un
+[00:40:07] des responsables de l'affaire Liana
+[00:40:08] qu'on a eu dernièrement. Et ça en fait
+[00:40:10] franchement la seule chose que ça me
+[00:40:11] donne envie c'est de dire il faut
+[00:40:12] absolument ainsi tirer l'état et
+[00:40:14] franchement ça fait c'est d'ailleurs je
+[00:40:15] crois Tar Crime qui me l'a dit la
+[00:40:16] première fois et je pense que vraiment
+[00:40:19] il y a un vrai sujet quoi. À un moment
+[00:40:20] euh quand quand tu as 50 % de la dépense
+[00:40:23] euh que de du PIB qui est redistribué
+[00:40:27] par la dépense publique ou en tout cas
+[00:40:28] parlique
+[00:40:30] et qu'on et que l'informatique en fait
+[00:40:32] Software Exiting the World donc il y a
+[00:40:33] beaucoup d'argent et qu'ils en font
+[00:40:34] n'importe quoi. Puis on a eu le hack de
+[00:40:37] la NTS, on a eu le hack de chap, la
+[00:40:40] messagerie, un compte admin usurpé, on a
+[00:40:43] eu deux trois truc voilà. Non mais ils
+[00:40:46] arri
+[00:40:50] d'incompétence et il y a le ha de tu
+[00:40:52] peux pas empêcher, tu vois.
+[00:40:53] Euh ouais mais d'un autre côté, si tu
+[00:40:54] peux empêcher les trucs, arrête de
+[00:40:55] stocker des gens.
+[00:40:56] Non, c'est pas Ouais. Non, mais c'est
+[00:40:57] pas forcément dans le sens où il y a des
+[00:40:59] il y a des choses qui font
+[00:41:01] qui sont Non, non, mais je suis
+[00:41:01] d'accord. C'est pas mal sur arrête de
+[00:41:02] stocker. Ça rappelle le mec, il avait
+[00:41:04] mis sur sa vitre c'était il y a
+[00:41:06] longtemps. Il avait dit "Pas la peine de
+[00:41:07] casser la voiture, il y a pas
+[00:41:08] d'autoradio."
+[00:41:10] Mais ouais mais attends attends attends.
+[00:41:11] Ils avaient volé la voiture et ils
+[00:41:12] avaient écrit "T'inquiète, on va en
+[00:41:13] mettre un". [rires]
+[00:41:18] Donc même quand il y a rien à voler les
+[00:41:20] mecs qui sont
+[00:41:21] Mais ouais coup de gueule. Ouais, il y
+[00:41:22] avait quand même un peu ça les les coups
+[00:41:23] de gueule. Euh
+[00:41:24] bah il y avait le fameux coup de gueule
+[00:41:25] avec ministre ministre de la justice.
+[00:41:28] Ouais. Alors ça c'est mon coup de gueule
+[00:41:29] personnel. Bon, c'est pas trop le sujet
+[00:41:31] à la French mais c'est personnel. Je me
+[00:41:34] suis un petit peu agacé à un moment par
+[00:41:35] un peu toutes les annonces de Lia là où
+[00:41:37] à chaque fois c'était le meilleur truc,
+[00:41:39] ça allait tout révolutionner et puis
+[00:41:41] finalement ça révolutionnait pas où nous
+[00:41:43] expliquait que tout était toujours
+[00:41:44] génial et cetera. Et en fait bah on a
+[00:41:47] parlé souvent, c'était quand j'ai parlé
+[00:41:49] de de de du sujet de la dette technique,
+[00:41:52] c'est un des trucs où on m'a qui est
+[00:41:54] peut-être un un épisode dont on qui a
+[00:41:56] moins bien marché mais dont on me parle
+[00:41:58] plus souvent. Même pas même pas
+[00:42:00] mais en fait on se rend pas compte, on
+[00:42:00] fait entre 10000 et 60000 vues par
+[00:42:02] épisode mais c'est les bonnes personnes,
+[00:42:04] c'est extrêmement dense. C'est dans
+[00:42:05] l'écosystème de gens qui prennent les
+[00:42:07] décisions qui sont aux manettes, qui
+[00:42:08] font les boîtes ou qui font les le
+[00:42:09] software en fait. Enfin, on se fait
+[00:42:12] reconnaître dans le train, dans les
+[00:42:13] confs, enfin tu vois c'est on n pas
+[00:42:16] 300000 vues de gens qui qui savent pas
+[00:42:18] qui on est, quoi. Et et lié à ça en
+[00:42:20] fait, c'était euh
+[00:42:23] de dire bah en fait Lia accélère tes
+[00:42:25] processus ça les tous les sites grand
+[00:42:27] groupes m'ont ressortis. J'ai dû le dire
+[00:42:28] ça, je sais pas une connerie de plus ce
+[00:42:30] que j'ai dit. et sur il a buzzé ce truc
+[00:42:32] et c'est super d'accélérer tes processus
+[00:42:33] mais si en fait ils sont ils sont
+[00:42:35] séissionnés avec des humains à chaque
+[00:42:36] fois en fait tu accélères le rien. Donc
+[00:42:38] il faut penser il faut penser
+[00:42:40] l'entreprise à l'air de l'IA et il y a
+[00:42:42] quand même beaucoup de gens et je pense
+[00:42:43] que c'est ça qui va limiter le plus la
+[00:42:45] productivité. Je trouve quand même que
+[00:42:47] j'ai été hyper sage avec vous pendant
+[00:42:49] tout le podcast. C'est vrai, je
+[00:42:51] tu sais tenir je sais me tenir.
+[00:42:53] Albert Camu, un homme ça s'empêche.
+[00:42:55] Voilà. Et ben J s'empêche. Moi j' dire
+[00:42:57] il y a un épisode dans lequel je suis je
+[00:42:58] suis assez content, c'est d'épisode sur
+[00:43:00] les CTO de New CEO. Et tu sais pourquoi
+[00:43:03] ? Parce que j'ai des fonds
+[00:43:05] d'investissement dont je ter le nom euh
+[00:43:07] qui m'ont plusieurs qui m'ont dit que il
+[00:43:09] y a plusieurs personnes euh qu'ils ont
+[00:43:12] eu dans leur dans leur deal flow quoi,
+[00:43:15] qui en gros se sont dit que ils allaient
+[00:43:19] être CEO. suite à cet épisode et pas 1 2
+[00:43:22] 3 machins, on est à on est entre 5 et 10
+[00:43:24] quand même. D'accord. Moi j'ai eu des
+[00:43:26] gens qui ça dit "Écoute euh je lance ma
+[00:43:29] boîte euh est-ce que euh parce que vous
+[00:43:32] m'avez dit euh en fait en tant que co,
+[00:43:34] tu peux être CEO et tu peux monter une
+[00:43:35] vraie boîte tech et ça ça fait plaisir."
+[00:43:37] Ah mais ça c'est vraiment cool. Si vous
+[00:43:38] aviez trois mots pour la saison 2, ça
+[00:43:40] serait quoi trois mots qui pourra
+[00:43:41] inspirer un peu ces saison 2 ?
+[00:43:43] Incarnation, orthogonalité.
+[00:43:45] [rires]
+[00:43:46] Je vous aime et vous pouvez le faire
+[00:43:48] plus que tr mais j'ai pas compté.
+[00:43:49] [rires] C'est
+[00:43:50] t'inquiète pas si tu changes d'espace
+[00:43:51] vectoriel en topologie, ça fait 3 mois.
+[00:43:52] Moi franchement, j'aimerais bien que tu
+[00:43:54] vois grandeur tu vois qu'on pense tu
+[00:43:56] vois qu'on pense bah si on parle de
+[00:43:58] d'infrastructure tu sais on a on a une
+[00:44:00] tribune qui est qui est sortie là
+[00:44:01] quelques semaines sur les
+[00:44:03] infrastructures de la civilisation quoi.
+[00:44:04] Bâtir des infrastructures de
+[00:44:05] civilisation. Donc tu vois qu'on pense
+[00:44:07] qu'on pense grandeur, qu'on pense qu'on
+[00:44:09] pense partage parce que ça fait partie
+[00:44:12] quand même de beaucoup de valeurs de
+[00:44:14] gens qui nous qui nous entourent. Et je
+[00:44:16] dirais euh je dirais euh ah [ __ ] j'ai
+[00:44:19] pas préparé. Qu'est-ce que je dirais ?
+[00:44:21] Un troisème mot ? Le trème mot. Voilà,
+[00:44:22] c'était le trè mot.
+[00:44:23] La réponse D.
+[00:44:24] Non mais efficacité, tu sais, je
+[00:44:25] voudrais trouver un mot qui soit un peu,
+[00:44:26] tu vois euh top quoi. Ouais. Et voilà.
+[00:44:30] Élégance. Voilà. Élégance, tu vois,
+[00:44:31] raffinement. Voilà. Raffinement.
+[00:44:32] Rafinement. Le troisème mot, ça sera
+[00:44:34] raffinement parce qu'on on le fait à la
+[00:44:35] French quoi. Et ben moi, j'ai trois
+[00:44:37] mots, figure-toi. Le mon premier, c'est
+[00:44:41] confiance.
+[00:44:43] Le deuxième c'est fierté.
+[00:44:45] Et le troisème c'est un peu la
+[00:44:46] résultante en tout cas la cause pour moi
+[00:44:47] des deux c'est accomplissement. Voilà.
+[00:44:50] Oh [ __ ] il est bon. Sinon tu peux
+[00:44:51] faire trois mots.
+[00:44:52] Steve Medy et JB.
+[00:44:54] Et ben
+[00:44:55] et ben voilà saison de Steve Med JB.
+[00:44:58] Je pense que c'est un super truc pour
+[00:44:59] finir. On est d'accord.
+[00:45:00] Je crois que c'est merveilleux.
+[00:45:00] Je crois que c'est merveilleux. On peut
+[00:45:01] pas faire mieux pour finir. C'est drôle
+[00:45:03] parce que j'étais connu pour être le mec
+[00:45:04] qui avait le bon mot et là tu as sorti
+[00:45:06] trois mots. Je j'ai pas pu faire mieux
+[00:45:07] et là tu finis avec
+[00:45:08] Ouais. Medy tu sais avec JB on se parle
+[00:45:10] beaucoup. On essaie d'être à la hauteur.
+[00:45:11] C'est ça.
+[00:45:12] Tu vas à la hauteur.
+[00:45:13] Ben je vais aller recoder un assembleur
+[00:45:14] là. Tu vois comme ça. Voilà, on change
+[00:45:16] un
+[00:45:16] codec. [rires] Non FMPeg. Allez petit
+[00:45:17] codec.
+[00:45:18] Si vous appréciez l'épisode, n'hésitez
+[00:45:19] pas à le commenter, à le liker et
+[00:45:21] surtout à vous abonner qui permet de
+[00:45:23] faire monter la vidéo et la chaîne dans
+[00:45:24] l'algorithme. C'était à la French à la
+[00:45:26] French. [rires]
+[00:45:28] Attends, on veut pas le faire en tr
+[00:45:29] c'était à la French saison 1. On se
+[00:45:31] retrouve pour la saison 2.
+[00:45:33] Fusion.
+[00:45:35] [rires]
+[00:45:36] Merci.
+[00:45:38] C'est un maman. Tu décroches s'il te
+[00:45:40] plaît.
+[00:45:40] Ah ouais ? En plus
+[00:45:41] elle habite où ta maron ?
+[00:45:42] Moi au Havre
+[00:45:43] hein.
+[00:45:44] Elle habite au Havre.
+[00:45:45] Au H Avre ?
+[00:45:45] Au H Avre.
+[00:45:46] Au H A Havre ?
+[00:45:47] Au H Avre.

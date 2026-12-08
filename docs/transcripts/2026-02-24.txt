@@ -1,0 +1,2916 @@
+Les techs de l'Etat développent la Suite Numérique avec Samuel Paccoud
+https://www.youtube.com/watch?v=aWCk_zhNeQ0
+
+[00:00:00] Dans cet épisode, on va parler d'une
+[00:00:01] révolution silencieuse au cœur de l'État
+[00:00:04] avec le développement de la suite
+[00:00:06] numérique. On en a parlé dans différents
+[00:00:08] épisodes avec Doc il y a quelques
+[00:00:10] semaines, mais l'enjeu est colossal.
+[00:00:12] Dans un monde où les données sont le
+[00:00:13] nerf de la guerre, l'administration
+[00:00:14] française a décidé de ne plus être
+[00:00:15] spectatrice mais actrice. Avec cet
+[00:00:17] épisode, on va comprendre comment les
+[00:00:18] outils comme Chaps, Docs ou comme Visio
+[00:00:21] permettent d'avoir un écosystème complet
+[00:00:22] qui fait oublier les standards actuels
+[00:00:24] du marché. Pourquoi cet épisode
+[00:00:25] maintenant ? Parce que bah la suite
+[00:00:27] c'est plus un prototype, la suite c'est
+[00:00:28] en prod. la suite, ça marche, c'est
+[00:00:30] beau. Et on va voir comment de
+[00:00:32] l'intérieur les tech de l'État sont en
+[00:00:34] train de transformer le ministères avec
+[00:00:37] leur méthode de travail tout en
+[00:00:38] garantissant une autonomie stratégique
+[00:00:40] aux milliers et aux millions d'agents
+[00:00:42] qui composent l'État.
+[00:01:00] Bienvenue dans la French. Là, on va
+[00:01:02] avoir un épisode assez particulier
+[00:01:03] puisqu'il y a à peu près 4 c épisodes,
+[00:01:06] on a parlé de différents projets open
+[00:01:07] source avec un épisode qui a vraiment
+[00:01:08] buzzé, mais il y avait un projet open
+[00:01:10] source en particulier à l'intérieur qui
+[00:01:12] a particulièrement buzzé. Suite au
+[00:01:14] succès cet épisode, on s'est dit qu'on
+[00:01:15] allait inviter bah le tolier du projet.
+[00:01:18] Et bah ce tolier, c'est Sam. New
+[00:01:21] challenger.
+[00:01:25] Bah écoute, on était hyper content parce
+[00:01:27] que vraiment le quand on avait cité Doc
+[00:01:28] qui est un des projets de la suite dont
+[00:01:30] on va parler pendant cet épisode
+[00:01:31] vraiment il y a eu plein de
+[00:01:32] commentaires, plein de gens savaient pas
+[00:01:33] que l'État s'intéressait au logiciel, au
+[00:01:35] logiciel open source, enfin voilà
+[00:01:36] vraiment on va parler de ça. Et ce qui
+[00:01:38] est intéressant aussi c'est que toi tu
+[00:01:39] as un passé de CTO, toi tu étais CTO de
+[00:01:41] fun.
+[00:01:42] Ouais. Franceuniversité numérique,
+[00:01:44] c'était dans l'enseignement supérieur,
+[00:01:46] c'était euh l'équivalent de de ce que je
+[00:01:49] fais sur la suite, mais dans
+[00:01:50] l'enseignement supérieur où tu es les
+[00:01:52] universités sur des sur le numérique.
+[00:01:55] D'accord. Donc vraiment, il y a eu cet
+[00:01:56] aspect là. Et puis euh moi ce que
+[00:01:57] j'avais bien aimé dans l'histoire que tu
+[00:01:59] m'avais raconté parce qu'on en a reparlé
+[00:02:00] au FDE là il y a il y a quelques temps
+[00:02:02] euh mais c'est d' c'est venu cette idée
+[00:02:05] d'une suite collaborative open source
+[00:02:08] directement opérée par par l'État et
+[00:02:09] produite par l'État quoi ? Ouais,
+[00:02:11] l'idée, elle vient pas de moi, hein.
+[00:02:12] L'idée, elle date de d'Henry Verdier, du
+[00:02:15] de l'ancêtre de Laadin qu'il a qu'il
+[00:02:17] avait créé et qu'il dirigeait. Euh et on
+[00:02:19] il y a une vidéo sur YouTube où on le
+[00:02:21] voit en train de parler et de dire il
+[00:02:23] faudrait qu'il y ait un jour une suite
+[00:02:24] de l'État, enfin une suite européenne
+[00:02:27] open source, faudrait faire ça, c'est
+[00:02:29] important. Euh donc je pense que l'idée
+[00:02:31] a dû faire son chemin euh à la dum
+[00:02:35] avec euh aussi euh les start-ups d'État,
+[00:02:37] Pierre Pierdi, euh tout tout ce
+[00:02:40] courant-là qui qui qui s'est développé
+[00:02:44] de depuis 10 ans. Et l'arrivée de
+[00:02:47] Stéphanie Cher, il y a a donné un coup
+[00:02:49] d'envoi à ça avec l'envie de
+[00:02:53] d'internaliser des compétences fortes
+[00:02:56] numériques dans l'État et de faire ce
+[00:02:59] projet de la suite en open source. Donc
+[00:03:02] c'est là où ils sont venus me chercher.
+[00:03:04] Il y avait depuis le Covid déjà des
+[00:03:06] outils
+[00:03:08] open source pour le travail des agents
+[00:03:10] mais il y avait cette prise de
+[00:03:11] conscience qu'il fallait une suite
+[00:03:13] complète. Sinon, tout le monde allait
+[00:03:15] basculer sur des solutions privées
+[00:03:18] hégémoniques. On peut pas ne pas
+[00:03:21] outiller les agents. On on pouvait avoir
+[00:03:25] pris du retard certes, mais à un moment
+[00:03:27] il allait falloir passer au
+[00:03:28] collaboratif. Fall passer allait falloir
+[00:03:31] passer au aux suites intégrées du les
+[00:03:34] meilleures pratiques qui se qui se font
+[00:03:36] dans le privé. Il fallait aussi les
+[00:03:37] avoir dans le public. C'est un enjeu de
+[00:03:39] d'employabilité pour l'État. euh on peut
+[00:03:41] pas euh garder euh des agents motivés
+[00:03:44] s'ils ont pas les bons outils pour
+[00:03:46] travailler. Aujourd'hui, on passe notre
+[00:03:47] temps en ligne. que euh et dans ces
+[00:03:49] outils,
+[00:03:50] il y a des gens dans l'État qui pensent
+[00:03:51] à l'open source depuis très très
+[00:03:52] longtemps et ça
+[00:03:54] et et bizarrement euh moi je me souviens
+[00:03:56] mais quand j'étais tout petit tout
+[00:03:57] genenau fin des années 90 début des
+[00:04:00] années 2000, c'est la KNAM, l'assurance
+[00:04:02] maladie qui avait dit que elle faisait
+[00:04:04] une grosse migration vers du Java euh et
+[00:04:08] parce que justement il y avait une
+[00:04:09] maîtrise et que ce qui était important
+[00:04:11] c'était leurs données parce que eux ils
+[00:04:13] voulaient un format ouvert de données
+[00:04:15] parce que les données de l'assurance
+[00:04:16] maladie C'est sur 30 ans ou 50 ans. Donc
+[00:04:19] déjà, tu as eu des gens très très tôt
+[00:04:20] qui ont pensé
+[00:04:22] et et c'était bien avant la grande
+[00:04:24] époque où il y a eu l'explosion
+[00:04:25] d'Atalab, Henriver Verdier,
+[00:04:28] Étatalab, start-up d'État ou Open Data
+[00:04:32] Noget et cetera qui qui sont qui sont
+[00:04:34] mis sur le sujet. Donc il y a toujours
+[00:04:36] eu des streams très très tôt et puis à
+[00:04:39] un moment il y a eu le le registre
+[00:04:40] général deopérabilité,
+[00:04:42] il y a eu quand même des circulaire
+[00:04:43] ministériel la gendarmerie
+[00:04:45] et la gendarmerie qui était les premiers
+[00:04:48] surtout à donner des tunes. La
+[00:04:50] gendarmerie, ils ont fait des grosses
+[00:04:52] donations notamment sur Thunderbird
+[00:04:56] c'était vraiment les premiers à dire
+[00:04:57] "OK, nous on fait de l'open source, on
+[00:04:59] ils ont fait une distribution." Donc il
+[00:05:01] y a quand même eu des bastions dans
+[00:05:02] l'état qui ont été précurseurs et et
+[00:05:05] franchement c'était très cool. La
+[00:05:06] gendarmerie il y a quoi ? G je d'es
+[00:05:09] G Bun même
+[00:05:11] mais je connais mal mais mais
+[00:05:12] l'enseignement supérieur au-delà de ça
+[00:05:14] moi comme France université numérique on
+[00:05:16] était au cœur de de l'enseignement
+[00:05:19] supérieur les chercheurs, les
+[00:05:22] professeurs d'université et cetera, il y
+[00:05:24] a il y aurait pas d'open source enfin il
+[00:05:26] y aurait pas de de logiciel libre pour
+[00:05:28] moi sans le SR français quoi, sans
+[00:05:30] l'enseignement supérieur. Et la France
+[00:05:32] est quand même un pays de du libre
+[00:05:34] parce que c'est quand même une vibe, tu
+[00:05:36] vois. C'est quand même porté par des
+[00:05:37] gens, c'est quand même une volonté à la
+[00:05:38] base.
+[00:05:39] Moi, je suis rentré dans l'informatique
+[00:05:40] euh par l'université. Mon mon père mon
+[00:05:43] père, il est professeur de macroéconomie
+[00:05:44] théorique, un truc euh vraiment très
+[00:05:46] théorique. Euh mais résultat, lui, il
+[00:05:49] était sur internet sur euh enfin euh
+[00:05:51] avant le web. Moi, je suis allé sur
+[00:05:52] internet avant le web où il faisait du
+[00:05:53] Telnet pour aller faire du du pine sur
+[00:05:55] les serveurs et c'est vrai qu'il a
+[00:05:57] toujours eu une habitude de
+[00:05:58] collaboration avec des des du latech et
+[00:06:02] que des softs ouverts
+[00:06:04] très très tôt quoi. Et c'est vrai que
+[00:06:05] dans le on en parle pas trop mais les
+[00:06:07] chercheurs en fait ils sont vraiment
+[00:06:08] très très early dans dans l'internet
+[00:06:10] avant que ce soit commercial. Et mais
+[00:06:12] dans liberté, égalité, fraternité, il y
+[00:06:14] a liberté libre. C'est le numéro 1 quoi.
+[00:06:16] C'est le c'est le c'est le début du mot
+[00:06:17] quoi. Sais Richard Stalman dans il y a
+[00:06:20] un film euh où où il dit euh quand j'ai
+[00:06:24] inventé euh GNU, quand j'ai inventé la
+[00:06:26] licence GPL, je me suis inspiré de la
+[00:06:29] France. Liberté, égalité, fraternité. Et
+[00:06:32] c'est ce que j'ai voulu faire en faisant
+[00:06:33] le GPL.
+[00:06:34] Je peux expliquer le logiciel libre en
+[00:06:37] trois mots : liberté, égalité,
+[00:06:40] fraternité. liberté parce que ce sont
+[00:06:44] les logiciels qui respectent la liberté
+[00:06:47] de leurs utilisateurs. Égalité
+[00:06:50] parce que dans la communauté du logiciel
+[00:06:54] libre, tous les utilisateurs sont égaux.
+[00:06:58] personne n'a du pouvoir sur personne
+[00:07:03] et fraternité parce que nous
+[00:07:05] encourageons la coopération entre les
+[00:07:08] utilisateurs.
+[00:07:09] Donc on est vraiment même on peut dire
+[00:07:11] on est quelque part une inspiration pour
+[00:07:13] le logiciel libre. Mais d'ailleurs
+[00:07:14] aujourd'hui il y a même un un terme tu
+[00:07:16] sais il y a eu le free software machin
+[00:07:18] maintenant il y a le libre software.
+[00:07:20] C'est encore un truc encore plus euh
+[00:07:22] mais en fait aussi surtout que c'est que
+[00:07:24] tuas maintenant tuas tuas c'est c'est ce
+[00:07:25] qu'on appelait l'open washing. C'estàd
+[00:07:26] qu'en fait quand quand des gens comme
+[00:07:28] Google te disent qu'ils se font Android
+[00:07:30] et qu'Android c'est c'est open source
+[00:07:31] c'est une blague. Tu peux pas
+[00:07:33] contribuer. Et c'est pour ça que c'est
+[00:07:34] marrant que tu reparlé de de ce truc de
+[00:07:35] Stalman, c'est qu'il y a la notion de
+[00:07:37] fraternité. C'est-à-dire que tout le
+[00:07:39] monde est
+[00:07:40] est frère. C'estàd qu'on est tous euh
+[00:07:42] dans un destin commun et on travaille en
+[00:07:45] paire. Il y a pas quelqu'un qui est plus
+[00:07:46] important et on va dans le même le même
+[00:07:48] endroit parce que ben la vie nous a mis
+[00:07:50] dans ce même et c'est vraiment cette
+[00:07:52] idée de fraternité très originelle qu'on
+[00:07:55] dont on ne parle quasiment plus
+[00:07:56] aujourd'hui hein. Tu parles de
+[00:07:56] solidarité, tu as oublié la fraternité
+[00:07:58] ce qui ce qui est un vrai un vrai
+[00:07:59] problème. Mais en tout cas, il y a
+[00:08:00] vraiment cette idée que tout le monde
+[00:08:02] est au même niveau. Il y a pas quelqu'un
+[00:08:04] qui est meilleur. Et d'ailleurs dans
+[00:08:05] dans dans le vrai logiciel libre, tu es
+[00:08:09] pas honneur de ton logiciel. tu es pas
+[00:08:10] propriétaire, tu es un mainteneur. Et ça
+[00:08:13] c'est important parce que c'estd que bah
+[00:08:14] en fait je vais maintenir un logiciel
+[00:08:15] puis demain ce sera peut-être toi puis
+[00:08:17] quelqu'un d'autre et ça c'est vraiment
+[00:08:18] très important. C'est un peu l'idée du
+[00:08:19] libre forever là tu vois c'est un peu
+[00:08:21] cette idée.
+[00:08:22] Ouais d'ù d'où la place de la France
+[00:08:24] dans ces imaginaires là. C'est vraiment
+[00:08:26] c'est très politique le logiciel et on a
+[00:08:30] la chance d'être dans un pays qui porte
+[00:08:31] ça et dans les temps qui court c'est
+[00:08:34] important. Donc il y a 12 ans à peu
+[00:08:35] près, voilà, l'idée renaît ou naî
+[00:08:38] Henriver puis toute la toute la suite
+[00:08:39] des gens qui l'ont précédé euh bah pour
+[00:08:41] sortir euh pour sortir la suite. Et toi
+[00:08:43] tu rejoins quand ? Quand est-ce que tu
+[00:08:45] rejoins ? C'est quoi le déclic qui a
+[00:08:46] fait que
+[00:08:48] déjà il y a eu le Covid qui a fait que
+[00:08:50] les agents ont dû tout à coup travailler
+[00:08:52] à la maison donc il y a eu un peu Brand
+[00:08:54] B combat et grâce au libre grâce au
+[00:08:56] libre déjà avant que j'arrive grâce au
+[00:08:57] libre ils ont réussi à avoir des des
+[00:08:59] outils
+[00:09:00] JSI
+[00:09:00] il y avait du JSI qu'est-ce qu'il y
+[00:09:02] avait il y avait de chap du Matrix donc
+[00:09:04] la la messagerie instantanée ça c'est
+[00:09:06] c'est juste après le Covid ou même juste
+[00:09:08] avant
+[00:09:09] ou G6 pour la vidéo
+[00:09:10] G6 pour la vidéo la visconférence
+[00:09:12] Netflix donc il y avait quelques outils
+[00:09:14] comme ça et euh ils ont pris conscience
+[00:09:16] du fait que bah ils avaient pas une
+[00:09:17] suite euh ils avaient pas euh une
+[00:09:20] interopérabilité entre tout ça, une
+[00:09:22] fluidité du travail des agents et là ils
+[00:09:24] sont venus me chercher euh en me
+[00:09:25] demandant de de prendre ce projet euh
+[00:09:28] globalement et d'en faire euh un
+[00:09:30] environnement pour les agents efficaces
+[00:09:33] du quotidien dans lequel ils puissent
+[00:09:35] vraiment
+[00:09:36] rester travailler. Quand je suis arrivé
+[00:09:39] à la DINUM, on en était au point où la
+[00:09:42] la plupart des ministères quand j'ai
+[00:09:44] fait mon tour des ministères m'ont dit
+[00:09:46] "Bon bah nous on va sûrement passer sur
+[00:09:47] Microsoft parce que on a besoin de
+[00:09:49] pouvoir travailler." Euh donc j'avais un
+[00:09:51] peu la pression euh il fallait réussir.
+[00:09:54] Donc c'était pas on passe à Microsoft,
+[00:09:55] c'était bah là aujourd'hui on arrive au
+[00:09:57] bout de la logique du logiciel libre.
+[00:10:00] nos agents, ils s'y retrouvent pas, il
+[00:10:02] nous faut des vrais outils. OK, bon, on
+[00:10:04] va prendre le challenge, on va essayer
+[00:10:06] de vous faire ça.
+[00:10:07] C'est quand même pas rien parce que
+[00:10:08] enfin Teams,
+[00:10:11] c'est quand même une sacrée tanée, quoi.
+[00:10:13] C'est le jeu chauffage. Moi pour moi,
+[00:10:14] c'est mon chauffage. Je vous
+[00:10:15] rendais pas compte, c'est le pire
+[00:10:17] logiciel.
+[00:10:18] Non, mais c'est hallucinant.
+[00:10:19] C'est absolument catastrophique. Moi
+[00:10:20] quand je reçois un lien Teams, il y a
+[00:10:22] des fois je vais pas en colou où je leur
+[00:10:23] donne, vous avez pas autre chose ? C'est
+[00:10:25] tellement un enfer ce truc. De mon point
+[00:10:26] de vue si tu veux là on a on était sur
+[00:10:29] un truc Teams. Si je clique sur l'orgre,
+[00:10:33] ça me dit une erreur s'est produite. Je
+[00:10:35] dois dire je dois cliquer sur le bouton
+[00:10:36] annuler pour me faire join l'org. Donc
+[00:10:39] c'est on est vraiment à un niveau, tu
+[00:10:40] vois, c'est pas j'aime pas le produit
+[00:10:41] là, c'est juste que ça ne marche pas.
+[00:10:42] Moi Teams, je le mets et j'ouvre mon PC,
+[00:10:44] ça chauffe la pièce, tu vois. Ça chauffe
+[00:10:46] la pièce
+[00:10:47] quand tu fais une viso, tu sais, tu sais
+[00:10:49] c'est le tu sais dans tu as le truc,
+[00:10:50] c'est réunion Teams, tu cliques ça touv
+[00:10:52] Google Maps. [rires]
+[00:10:54] Tu vois,
+[00:10:55] je n'ai jamais détesté un logiciel plus
+[00:10:57] que Microsoft Teams. [rires] Je crois
+[00:10:59] que enfin c'est c'est viscéral
+[00:11:03] zoom c'est quand même.
+[00:11:03] Ah non non non mais moi un zoom quand tu
+[00:11:05] veux par rapport à un teams. Teams c'est
+[00:11:06] le truc qui ne marche pas. C'est
+[00:11:09] infernal. la tasque était quand même
+[00:11:12] était quand même grande parce qu'il y
+[00:11:13] avait aussi un sujet quand même de dire
+[00:11:15] les gens ils allaient vers Microsoft un
+[00:11:16] peu par défaut aussi quoi.
+[00:11:18] Alors pour être sincère dans l'État
+[00:11:20] c'est pas tout le monde qui avait qui
+[00:11:22] qui avait des outils collaboratifs donc
+[00:11:24] en fait ils étai ils étaient pas sur
+[00:11:26] Office 365. Il y a pas forcément les
+[00:11:28] moyens de de de payer une licence pour
+[00:11:31] les 2,5 agents de l'État. Donc ça veut
+[00:11:34] dire que il y a il y avait des un
+[00:11:38] numérique à plusieurs vitesses et il y
+[00:11:41] avait cette question de comment on fait,
+[00:11:43] est-ce que en fait on va devoir
+[00:11:44] l'acheter parce que c'est maintenant un
+[00:11:46] must d'avoir ces outils et donc où
+[00:11:48] est-ce qu'on va prendre les budgets pour
+[00:11:49] faire ça et et donc ça devient le numé
+[00:11:51] et c'est et c'est encore plus vrai dans
+[00:11:52] les collectivités aujourd'hui où on
+[00:11:54] entend des trucs choquants sur les
+[00:11:56] pourcentages qui sont dédiés au
+[00:11:58] numérique dans des collectivités et ça
+[00:11:59] c'est ça se prend sur les services
+[00:12:01] publics sur les autres services publics.
+[00:12:02] Ça veut dire qu'en plus c'est des prod
+[00:12:03] c'est des produits qui coûtent cher.
+[00:12:05] C'est ça. Et de plus en plus cher
+[00:12:06] partout quoi, tu vois. Enfin moi payer
+[00:12:07] pour Team ça me ferait chier, je vous le
+[00:12:08] dis tout de suite.
+[00:12:10] Euh parce que ça marche pas bien quoi,
+[00:12:11] tu vois. Donc c'est quand même un peu la
+[00:12:13] double peine quoi.
+[00:12:14] Et si tu en as besoin, tu en as besoin.
+[00:12:15] Mais donc il y a une culture une culture
+[00:12:17] libre dans dans l'État voilà à
+[00:12:19] l'intérieur qui qui a gardé qui qui qui
+[00:12:22] combat. Il y a bah des licences qui sont
+[00:12:24] chères. Il y a un niveau qui est pas
+[00:12:26] égal dans toutes les administrations,
+[00:12:27] dans toutes les collectivités, dans tous
+[00:12:28] les services publics.
+[00:12:30] On va revenir un peu sur le contexte
+[00:12:31] après et de l'impact que ça a eu à
+[00:12:33] l'époque et de comment tu l'as fait.
+[00:12:34] Mais aujourd'hui, la suite c'est quoi ?
+[00:12:38] Aujourd'hui, la suite bah c'est devenu
+[00:12:39] un ensemble d'applications. On couvre à
+[00:12:42] peu près toutes les applications socle
+[00:12:45] du quotidien, on va dire. Donc ça va de
+[00:12:46] la messagerie mail à la messagerie
+[00:12:48] instantanée pour chatter, euh l'édition
+[00:12:51] collaborative, faire du texte, euh les
+[00:12:54] tableurs, donc faire tout ce qui est
+[00:12:56] chiffres, euh et puis la visio donc la
+[00:12:59] visoconférence pouvoir euh discuter avec
+[00:13:01] les gens. On a un assistant IA qui est
+[00:13:03] arrivé dans la suite récemment et on
+[00:13:06] essaie d'être bah, il y a la gestion de
+[00:13:08] fichiers aussi, pardon. Et on essaie
+[00:13:09] d'être aussi d'être innovant. on on
+[00:13:11] prend ce projet-là, non pas en se disant
+[00:13:14] on va remplacer Microsoft.
+[00:13:17] Euh les habitudes en fait, c'est quelque
+[00:13:18] chose qui est qui est dur à à attaquer
+[00:13:21] et on prend ce projet comme un projet de
+[00:13:23] transformation de l'État. Euh on en fait
+[00:13:25] pour nous Microsoft c'est Legacy, on va
+[00:13:27] on va se dire les choses. Enfin Office
+[00:13:29] c'est du Legacy. Euh ça fait 2 ans et
+[00:13:31] demi que je suis la Dim. J'ai pas encore
+[00:13:32] installer les imprimantes. Je pense que
+[00:13:34] je les installerai jamais parce que
+[00:13:35] j'imprime jamais en fait. C'est pas mon
+[00:13:36] métier. [rires]
+[00:13:38] Bah enfin faut pas se mentir, 99 % du
+[00:13:41] texte qu'on qu'on crée aujourd'hui, il
+[00:13:43] est destiné à être lu sur un écran. Donc
+[00:13:46] pourquoi essayer de remplacer un truc
+[00:13:47] qui est complètement lesbine qui qui est
+[00:13:49] souvent en fait même des antipaternes.
+[00:13:51] En fait, on a nos agents travaillent
+[00:13:54] d'une façon qui est qui est pas
+[00:13:56] souhaitable dans ces outilslà. On on ils
+[00:13:58] arrivent pas à passer au collaboratif
+[00:14:00] tant qu'ils seront tant qu'ils pensent
+[00:14:01] qu'il faut travailler dans des fichiers.
+[00:14:03] Donc en fait, on a cet enjeu de
+[00:14:04] transformation euh et ça facilite aussi
+[00:14:07] le le choses puisqu'on est sur de
+[00:14:09] l'innovation et on est sur sur le
+[00:14:12] fichier V3.14-2. 14-202602
+[00:14:16] entre parenthèses B finaligné
+[00:14:19] et tu le vois dans le PDF à la fin c'est
+[00:14:21] ça et tout le monde se l' passé ça a été
+[00:14:22] dans sur des
+[00:14:24] Ouais mais l'autre jour j'étais dans je
+[00:14:26] répondais à un journaliste en interview
+[00:14:27] il y avait la directrice de la
+[00:14:28] communication qui était à côté et on
+[00:14:31] parle de ça et elle est elle a jump dans
+[00:14:34] la dans l'interview en disant ouais
+[00:14:35] ouais moi je suis d'accord j'en peux
+[00:14:37] plus avec [rires] mon équipe on faisait
+[00:14:38] des 24 version final sur docs C'est
+[00:14:43] notre vie là. Waouh, on peut plus
+[00:14:44] revenir en arrière. C'est trop bien. On
+[00:14:46] fait les revues de président doc. Mais
+[00:14:48] c'est la phrase de Martial McLuan là.
+[00:14:50] Nous façons-nous nos outils puis ensuite
+[00:14:52] nos outils nous façonnent quoi. C'est un
+[00:14:53] peu cette logique. Et donc là dans
+[00:14:54] l'État, il se passe un truc. Est-ce que
+[00:14:56] ça te va si on les prend un par un, tu
+[00:14:58] vois, on les descend et tu nous
+[00:15:00] expliques un peu derrière qu'est-ce qui
+[00:15:01] s'est passé, comment vous l'avez
+[00:15:02] construit, sur quoi vous êtes basé.
+[00:15:04] Peut-être qu'on pourrait démarrer par
+[00:15:05] celui qui a été le plus emblématique ces
+[00:15:07] dernières semaines, c'est Viso.
+[00:15:09] Visio c'est le buzz ça.
+[00:15:11] Incroyable. New York.
+[00:15:13] Tu as eu un article dans le New York
+[00:15:14] Times ? Non.
+[00:15:14] On a entendu parler.
+[00:15:15] On a eu des articles un peu partout. Euh
+[00:15:18] on les compte plus mais euh on a
+[00:15:22] on là maintenant il faut qu'on se qu'on
+[00:15:25] se recente sur ce qu'on fait maintenant
+[00:15:28] qu'on a tout nos produits.
+[00:15:29] On va se remettre à bosser quoi.
+[00:15:30] Ouais, c'est aller trop loin je pense.
+[00:15:31] C'est allé au-delà de ce qu'on pensait
+[00:15:33] ce qu'on voulait. On m'a invité sur un
+[00:15:34] call visio
+[00:15:36] et j'y étais parce qu'en fait euh j'y
+[00:15:38] étais un peu tiens bah curiosité quoi.
+[00:15:40] Mais mais en fait souvent tu sais quand
+[00:15:41] tu invité dans un truc qui est pas soit
+[00:15:44] enfin tu sais un soit my soit machin les
+[00:15:46] gens qui ont des GT self fosté et tout
+[00:15:48] souvent c'est pas ça se passe pas très
+[00:15:50] bien même si j'ai beaucoup de respect
+[00:15:51] pour GT hein mais là écoute j'ai join le
+[00:15:54] call ça ça a marché
+[00:15:57] fauteuil ah mais écoute c'était trop
+[00:15:59] bien quoi et je suis sorti en disant
+[00:16:00] tu as même posté sur LinkedIn
+[00:16:01] j'en ai non sur sur Twitter
+[00:16:03] sur Twitter yes
+[00:16:04] mais parce qu'en fait je suis sorti en
+[00:16:06] me disant que bah je vais dégager Google
+[00:16:08] Meet en fait pour moi Google Meet
+[00:16:09] c'était un peu la le j'ai plein de trucs
+[00:16:12] à lui reprocher mais versus les autres.
+[00:16:14] Euh et là je me suis dit bah en gros
+[00:16:16] tout le long du col, j'étais en mode OK,
+[00:16:19] je regardais en fait voilà, j'ai join,
+[00:16:21] ça a marché, on a fait le col, je me
+[00:16:24] suis tiré, il s'est rien passé de enfin
+[00:16:27] c'était trop bien quoi et j'étais là
+[00:16:28] vas-y comme et donc rien pass tu
+[00:16:32] te rends compte que ce que tu dis en
+[00:16:34] sous-jacant c'est
+[00:16:36] la première fois que tu as une solution
+[00:16:38] de visio où tu as pas eu de friction
+[00:16:40] parce qu'en fait ce dont tu parles c'est
+[00:16:41] la friction parce que évidemment tous
+[00:16:42] ces outils En fait, il y a plein de
+[00:16:44] trucs frustrants avec des
+[00:16:46] fonctionnalités. Comment il y a un truc
+[00:16:47] que je disais tout le temps, c'est quand
+[00:16:48] quand tu comment tu mesures pour moi la
+[00:16:50] une bonne solution de visio ? c'est que
+[00:16:52] les premiers mots qui disent si si les
+[00:16:54] gens disent salut ça va ou s'ils disent
+[00:16:55] vous m'entendez tu [rires] vois et s'ils
+[00:16:57] disent vous m'entendez tu sais que ça va
+[00:16:58] être tu vois et là on était quatre et
+[00:17:00] tout c'était simless ça marchait en fait
+[00:17:03] et surtout c'était sans fioriture tu
+[00:17:06] vois il y avait pas le popup énorme qui
+[00:17:08] te dit essaye la fonctionnalité IA ou là
+[00:17:10] je m'en bat les couill moi je veux juste
+[00:17:12] trava zoom un moment tu pouvais pas
+[00:17:14] lancer sans tu avais un énorme carré dit
+[00:17:16] ça oux là à chaque fois welcome to webx
+[00:17:19] ah mais tais-toi je [rires] sais
+[00:17:21] j'appelle Je sais que sur we pourquoi tu
+[00:17:23] me parles et un moment même sur la
+[00:17:24] version desktop tu avais çaoupri
+[00:17:28] [rires]
+[00:17:29] on avait beaucoup de vitriol machin mais
+[00:17:31] là écoute je join ça a marché tout le
+[00:17:34] long je me suis dit et donc quand le col
+[00:17:35] a fini
+[00:17:36] prier truc que j'ai fait c'est vas-y je
+[00:17:37] mets ZML dessus parce que en fait c'est
+[00:17:40] en fait il y a pas de je peux pas
+[00:17:42] [rires]
+[00:17:42] mais j'ai découvert c'était trop bien et
+[00:17:45] quel kiff
+[00:17:46] franchement quel kiff
+[00:17:47] il y avait quelques autres solutions
+[00:17:48] visio dans l'état en fait
+[00:17:50] hein
+[00:17:50] il y avait quelques autres truc truc qui
+[00:17:51] marchaient pas bien quand même he
+[00:17:52] qui sont toujours là. Alors là, il y a
+[00:17:54] une circulaire qui vise à dire "OK,
+[00:17:56] passons sur Viso, passons tous sur
+[00:17:58] Viso." Euh alors il y a la il y a la
+[00:18:00] question du produit. L'équipe a fait un
+[00:18:03] produit qui est voilà qui est stylé. Ils
+[00:18:04] ont pas cherché à réinventer les choses.
+[00:18:06] Une des raisons pour lesquelles je pense
+[00:18:07] tu t'es tu t'es retrouvé, c'est que
+[00:18:09] c'est juste une viso s'y attend quoi. Tu
+[00:18:12] es sur Google Meet, tu vas sur Viso, tu
+[00:18:13] es pas dépayé.
+[00:18:14] Exactement. Je suis arrivé, il y a pas
+[00:18:16] eu de vous m'entendez ? [grognement] Il
+[00:18:17] y a eu Salut, ça va ? Ça va ? Mais il y
+[00:18:19] a un autre truc, il y a un autre truc
+[00:18:20] qu'on voit pas. Forcément, c'est que la
+[00:18:22] visio c'est un travail énorme
+[00:18:24] d'ouverture de port de d'appeler tous
+[00:18:26] les servic
+[00:18:27] dans l'état. Tu imagines les mecs qui
+[00:18:29] verrouillent tout, les firewall, la
+[00:18:30] sécurité pour faire marcher une visio
+[00:18:33] de partout. Il y a un gros gros gros
+[00:18:36] travail qui a été fait de tu sais que je
+[00:18:37] me suis posé la question, c'est c'est ça
+[00:18:38] me fait plaisir que tu en parles parce
+[00:18:39] que je me suis posé la question pour une
+[00:18:41] raison toute simple,
+[00:18:42] c'est que la qualité de la vidéo était
+[00:18:44] bonne donc je me suis dit du coup le NA
+[00:18:47] traversal il marche pas trop mal ou ils
+[00:18:49] ont mis des serveurs de relais en tout
+[00:18:51] cas parce que souvent le problème c'est
+[00:18:52] tu vois tu prends myth euh bon même si
+[00:18:55] tu captes bien et tout
+[00:18:57] la qualité elle est pas folle tu vois
+[00:18:58] moi j'ai beau mettre tu sais je mets
+[00:18:59] tout à fond
+[00:19:00] ah moi je suis déjà passé de my je suis
+[00:19:02] déjà passé de myth à visio parce que ça
+[00:19:03] marchait pas assez On a dit viens on
+[00:19:04] passe sur viso.
+[00:19:05] Ouais mais alors du coup la question que
+[00:19:06] je me pose c'est est-ce que vous faites
+[00:19:08] vraiment du full traversal pire tout
+[00:19:09] pire ? Est-ce que vous avez des serveurs
+[00:19:11] de relais ? Est-ce que parce que on
+[00:19:12] pourrait très bien dire que les ils sont
+[00:19:14] victimes de leur succès, tu vois. Non,
+[00:19:16] il y a il y a du turn, du stun et cetera
+[00:19:18] mais si tu t'en
+[00:19:19] opérer par vous du coup.
+[00:19:20] Ouais.
+[00:19:21] OK.
+[00:19:21] Par contre, si tu fais que ça, ça va
+[00:19:23] être pourri parce que tout le monde va
+[00:19:25] être en TCP,
+[00:19:26] ça va être la merde. Donc
+[00:19:27] parce que le NA traversal, il marche
+[00:19:28] dans ce cas-là, il marche
+[00:19:29] Ouais. Mais dans mais mais nous dans
+[00:19:31] l'état, alors ça tu l'aurais peut-être
+[00:19:32] pas eu en faisant ton col mais dans
+[00:19:33] l'état il y a des endroits où c'est
+[00:19:35] vraiment tout est fermé et tu as beau
+[00:19:37] avoir tout ça va être verrouillé quand
+[00:19:39] même. Juste la patterne de trafic
+[00:19:41] bloquée, tu vois. Donc tu es quand même
+[00:19:42] obligé d'aller montrer pattees blanche
+[00:19:44] d'appeler les RSI un par un faire ouvrir
+[00:19:46] les ports. Et ça c'est un boulot qu'on a
+[00:19:48] fait qui qui était colossal. Ça fait un
+[00:19:50] an qu'on travaille là-dessus. C'est
+[00:19:52] voilà. Donc tu as un cercle des RSS de
+[00:19:54] l'État ou tu vois genre une mailing list
+[00:19:56] ou un endroit tu peux dire allô à tous
+[00:19:58] les RSSI de l'État veuillez vous
+[00:20:00] connecter pour le 1337 on en a déjà
+[00:20:03] parlé sais quoi je pense je pense
+[00:20:04] qu'aujourd'hui on est peut-être nous les
+[00:20:06] mieux placés pour faire ça
+[00:20:08] parce que parce que pour vision on a dû
+[00:20:09] ouvrir tous les ports donc on a toutes
+[00:20:10] les adresses mais il y a pas ça il est
+[00:20:12] est-ce que est-ce que lainum c'est
+[00:20:13] vraiment le cito de l'état est-ce que tu
+[00:20:15] as le droit de dire je suis le cito des
+[00:20:16] citoy quoi
+[00:20:18] il y a est-ce qu'on est le cito de
+[00:20:19] l'état bah dans une certaine mesure oui
+[00:20:23] et dans une autre non. euh on l'est pas
+[00:20:25] et l'État sera peut-être enfin c'est
+[00:20:27] peut-être pas souhaitable que l'État euh
+[00:20:28] ait un sito. Je veux dire pourquoi ?
+[00:20:31] Parce que dans l'État tu as par exemple
+[00:20:32] tu as l'intérieur, tu as la justice, tu
+[00:20:34] as l'enseignement supérieur, tu as
+[00:20:35] l'éducation.
+[00:20:37] Est-ce que tu voudrais que tout ça soit
+[00:20:38] mieux carré euh derrière une pyramide ?
+[00:20:40] Non, c'est l'État, il doit rester
+[00:20:41] complexe et il y a et il faut qu'il y
+[00:20:43] ait une certaine indépendance de de des
+[00:20:45] certains ministères par rapport à
+[00:20:46] d'autres. Donc ce qu'on veut c'est
+[00:20:49] ce qu'on veut c'est partager. Ce qu'on
+[00:20:51] veut c'est dans dans l'open source.
+[00:20:52] C'est pas parce que
+[00:20:53] c'est les guidelines, c'est regard. Tu
+[00:20:56] contrôles pas tout,
+[00:20:57] OK ?
+[00:20:57] Mais tu dois montrer l'exemple, tu dois
+[00:21:00] tu dois sans doute partager du code et
+[00:21:02] le faire qu'une fois pour l'État et mais
+[00:21:04] que les gens puissent aussi le
+[00:21:05] réutiliser dans leur contexte
+[00:21:07] indépendamment de ce que tu as fait.
+[00:21:09] C'est ça qui est important. L'État doit
+[00:21:10] rester complexe et l'État doit rester
+[00:21:12] l'État. Ça sera jamais une entreprise.
+[00:21:14] C'est c'est voilà, c'est un monde qui
+[00:21:16] est qui est différent. C'est ce que
+[00:21:17] certains grands groupes ils appellent le
+[00:21:18] COE, le center of enablement. Tu vois
+[00:21:21] l'entité qui est là pour permettre à
+[00:21:23] toutes les entités.
+[00:21:24] Je connais pas mais
+[00:21:25] c'est peut-être ça. Ouais.
+[00:21:26] Ouais. B en fait c'est groupe tu vois
+[00:21:28] par exemple dans les de grosses boîtes
+[00:21:29] du K40 en fait tuas un sito groupe qui
+[00:21:31] donne des solutions qui donne des
+[00:21:33] guidelines.
+[00:21:33] Tu vois là ce que j'aime bien dans qui
+[00:21:35] décrit c'est qu'il y a quand même un
+[00:21:36] sujet
+[00:21:38] de rassemblement par opposition à de on
+[00:21:41] va dire je vais pas dire dicté mais en
+[00:21:42] tout cas par opposition à de manière de
+[00:21:45] plus que de prescription. C'est en fait
+[00:21:46] voilà, nous on a fait un truc, c'est
+[00:21:47] super cool et en fait c'est vraiment les
+[00:21:49] gens qui se enfin de ce que je comprends
+[00:21:51] hein euh ça ça rassemble des gens et
+[00:21:54] donc c'est pas la même dynamique que de
+[00:21:55] dire en fait on va disséminer euh on va
+[00:21:58] le faire une fois et le disséminer. Là
+[00:22:00] c'est on l'a fait une fois, ça plaît.
+[00:22:02] Bah tu vois, il y a pas besoin. Même moi
+[00:22:03] qui suis pas du de l'État, j'ai envie
+[00:22:05] d'utiliser viso.
+[00:22:06] En fait, il y a un truc il y a un truc à
+[00:22:07] comprendre dans l'État qui qui est
+[00:22:09] souvent pas compris par les gens qui
+[00:22:10] sont dans le privé et qui est hyper
+[00:22:12] intéressant. Et il faut lire Michel
+[00:22:13] Crosier, l'acteur et le système ou
+[00:22:16] Herard Friedberg, le le pouvoir et la
+[00:22:18] règle pour comprendre ça et tant qu'on a
+[00:22:20] pas compris ça, on devrait pas pouvoir
+[00:22:21] s'exprimer sur l'État ou critiquer
+[00:22:23] l'État.
+[00:22:24] À la French, c'est une mission de
+[00:22:25] culture. Vous avez vu ? Alors, on fait
+[00:22:27] on fait de la critique littéraire
+[00:22:29] maintenant hein. Il est 22h30, on est
+[00:22:30] sur France 3 région. C'est pas du tout
+[00:22:32] littéraire. C'est pas du tout
+[00:22:33] littéraire, c'est organisationnel. C'est
+[00:22:34] de c'est que l'État en fait c'est des
+[00:22:36] c'est des couches, on le dit souvent le
+[00:22:37] 1000 feuille administratif mais c'est la
+[00:22:39] vérité. C'estàd c'est un 1000 feuilles
+[00:22:41] et ce 1000 feuilles il est il est fait à
+[00:22:42] dessin. Il est fait pour que l'État soit
+[00:22:45] une organisation stable. Et donc ça ça
+[00:22:48] veut dire que tu as tu as cette
+[00:22:49] structure là qui est très différente et
+[00:22:51] qui fait que tu peux tu as un levier mou
+[00:22:55] d'une strate à l'autre, tu peux
+[00:22:57] proposer, tu peux faire tu as tu as par
+[00:22:59] exemple ce qui s'appelle le sinum que la
+[00:23:01] dinum organise avec tous les directeurs
+[00:23:04] de numérique de tous les ministères.
+[00:23:06] Donc il y a une certaine coordination
+[00:23:08] qui est faite sur ce sur ce cette
+[00:23:10] tranche du mil feuille. Mais et donc ça
+[00:23:13] c'est pas à mon niveau, c'est euh c'est
+[00:23:15] la directrice de laadinum qui fait ça.
+[00:23:16] Et à mon niveau, je fais pareil, je vais
+[00:23:18] je vais avoir ma couche de 1000 feuilles
+[00:23:20] où je vais pouvoir me coordonner avec
+[00:23:23] mes équivalents dans les ministères et
+[00:23:25] il y a un levier mou d'une couche à
+[00:23:26] l'autre. Tu dois convaincre, tu dois
+[00:23:28] faire bien et tu peux pas imposer.
+[00:23:30] Enfin, tu c'est pas l'idée qu'on s'en
+[00:23:32] fait. Sinon, c'est bon, on serait dans
+[00:23:35] un autre régime.
+[00:23:35] Donc l'État, c'est un 1000 feuilles et
+[00:23:36] ils ont recruté la crème quoi. C'est un
+[00:23:38] peu ça.
+[00:23:41] Mais
+[00:23:41] c'est beau, c'est beau.
+[00:23:43] Mais donc viso, viso, si on revient sur
+[00:23:44] visio euh donc techniquement c'est quoi
+[00:23:46] ?
+[00:23:47] Techniquement il y a ça tomb sur
+[00:23:49] techniquement ça tombe sur quoi ? Alors
+[00:23:52] à quel point tu veux être take ? C'est
+[00:23:53] une solution de visonférence tout en
+[00:23:55] [rires] bas.
+[00:23:56] Combien de serveurs en bas ? Tu as un
+[00:23:58] truc qui s'appelle Web RTC et là je vais
+[00:24:00] laisser je en parler s'il faut mais tu
+[00:24:02] as le Web RTC. Ensuite tu as un gars qui
+[00:24:04] sort qui s'appelle Shun Dubois que tu
+[00:24:06] dois connaître
+[00:24:08] qui un américain qui avait bien bossé le
+[00:24:10] Web RTC et qui sort une libre qui
+[00:24:12] s'appelle Pion et ça ça change le game.
+[00:24:15] Et donc là tu as une nouvelle génération
+[00:24:16] de de solutions de web RTC qui va
+[00:24:19] pouvoir arriver pardessus la libe Pion.
+[00:24:22] Euh
+[00:24:22] Pion ça fait quoi du N travers ? C'est
+[00:24:23] ce qui fait tout le N travers c'est un
+[00:24:24] serveur serveur TC. Il le fait vraiment
+[00:24:28] bien, vraiment mieux que les générations
+[00:24:29] avant où je pense c'était un peu les
+[00:24:31] premières versions
+[00:24:33] je précise parce que c'est en fait ce
+[00:24:35] qui va être intéressant c'est de
+[00:24:36] comprendre la stack open source tu vois
+[00:24:37] et qu'en fait beaucoup de gens s'appuent
+[00:24:38] sur d'autres quoi tu vois. En fait ce
+[00:24:40] qui est compliqué c'est tous les modes
+[00:24:42] de communication
+[00:24:43] et et de réencodage vidéo et de il y a
+[00:24:46] beaucoup de signalisations entre paires.
+[00:24:47] Est-ce que tu es à deux personnes ?
+[00:24:49] Est-ce que tu es à trois personnes ?
+[00:24:50] Est-ce que tout le monde a des derrière
+[00:24:51] des nates ? Est-ce que tu repasses au
+[00:24:53] centre ? Est-ce que tu réencodes toutes
+[00:24:54] les vidéos ? parce qu'en fait il y a
+[00:24:55] vraiment des problématiques de de de
+[00:24:58] topologie de réseau qui sont complexes
+[00:25:00] et et
+[00:25:01] moi j'avais vu un exemple, il montrait
+[00:25:02] je sais plus quelle boîte la vidéo qui
+[00:25:04] montrait par exemple imagine deux
+[00:25:06] bureaux en Australie qui parlent avec
+[00:25:07] deux bureaux aux États-Unis et bah du
+[00:25:09] coup c'est pas les mêmes liens les
+[00:25:11] latences et cetera. Il faut savoir que
+[00:25:12] Web RTC Web RTC c'est une erreur hein
+[00:25:15] globalement. Il faut quand même le il
+[00:25:17] faut quand même le rappeler. Il est il
+[00:25:18] on va écouter sur ce couplà hein.
+[00:25:20] En fait l'histoire originelle en fait
+[00:25:22] c'est euh c'est un des gars chez Google
+[00:25:25] qui fait ça sur ses 20% donc les les 20
+[00:25:28] % où tu avais le droit de faire ce que
+[00:25:29] tu voulais
+[00:25:30] et il lance ça euh un peu pour montrer
+[00:25:33] ce qu'on peut faire autour de de
+[00:25:34] Chromium quoi. Et donc et à l'époque le
+[00:25:36] c'était Skype Killer et en fait il fait
+[00:25:39] une démonstration mais c'était juste un
+[00:25:40] poc. Donc il a pris euh c'est pour ça
+[00:25:42] que tu as du SIP, tu vois les trucs de
+[00:25:43] de standard téléphonique dedans. Euh il
+[00:25:46] avait besoin d'une couche, c'est pour ça
+[00:25:47] qu'il fait du DTLS. Euh et tu vois et en
+[00:25:50] fait quand tu regardes la stack euh web
+[00:25:52] RTC, c'est un monstre. Tu as besoin du
+[00:25:54] SDP, du SIP, du DTLS, euh du turn, du
+[00:25:58] turn, du ice, de la vidéo, plein de
+[00:26:00] collect. Mais c'est parce qu'en fait
+[00:26:01] c'est le truc le plus rapide. et il
+[00:26:03] montre ça un VP off euh machin pour euh
+[00:26:06] pour faire ben sa perf preview qui dit
+[00:26:08] génial, on track ça et on accélère.
+[00:26:11] Résultat en 8 ou 10 mois c'est partout
+[00:26:14] et et en fait ça aurait pas ça aurait dû
+[00:26:16] être beaucoup plus pensé. Donc c'est ce
+[00:26:17] résultat très vite c'est très compliqué
+[00:26:19] euh c'est une sac très compliquée et
+[00:26:21] personne n'est capable de la
+[00:26:21] réimplémenter et tu as vraiment le
+[00:26:23] problème puisque il y a qu'une seule lib
+[00:26:24] qui s'appelle la lib qui le fait et même
+[00:26:26] Firefox va mettre quasiment 8 à 10 ans
+[00:26:28] pour devenir compatible web RTC.
+[00:26:30] Il y a beaucoup qui prenaient la [rires]
+[00:26:35] on est au moins qu du parking on [rires]
+[00:26:37] justement il y a des gens qui ont dit
+[00:26:39] mais attends c'est mal pensé et cetera
+[00:26:40] il y a eu des évolutions et notamment un
+[00:26:42] des sujets c'était de refaire un serveur
+[00:26:44] et de refaire une libe.
+[00:26:47] Bon, la libre on n pas trop pas trop
+[00:26:49] elle a finalement pas trop évolué. C'est
+[00:26:50] un des vrais problèmes de Web RTC, mais
+[00:26:52] en tout cas il y a des vrais serveurs
+[00:26:53] qui ont été fait autour de SH et Pion et
+[00:26:55] qui ont donné un nouvel élan autour de
+[00:26:57] Pion Life Kit et d'autres choses comme
+[00:26:59] ça. Live kit Pion
+[00:27:01] ensuite Live Kit. Donc Live Kit, ils
+[00:27:03] sortent ils sortent le SFU, ce qui
+[00:27:05] s'appelle le SFU. Donc c'est la façon
+[00:27:07] d'utiliser le web RTC pour faire des
+[00:27:08] conférences à plusieurs euh et en fait
+[00:27:11] c'est faire suivre des flux vidéos, des
+[00:27:13] flux audio euh et sans sans faire de CPU
+[00:27:16] quoi. Sans
+[00:27:18] ça coûterait vraiment cher si tu devais
+[00:27:19] faire du de la vidéo sur les serveurs.
+[00:27:22] Donc donc et c'est ça la technologie,
+[00:27:24] c'est que chaque laptop envoie ses flux
+[00:27:26] et le SFU il dispatch. Alors il peut le
+[00:27:29] faire plus ou moins intelligemment.
+[00:27:31] C'est là où Live Kids, ils ont été smart
+[00:27:32] par rapport aux générations d'avant qui
+[00:27:34] étaient GTI, qui était tout ça. Donc ils
+[00:27:36] ont fait ça beaucoup mieux. Ça marche.
+[00:27:39] Et ensuite pardessus Live Kit, en fait
+[00:27:41] Live Kit, tu avais une démo, tu arrives
+[00:27:42] sur Live Kit. Donc moi ça là j'arrive,
+[00:27:44] moi je regarde la démo de Live Kit, je
+[00:27:45] fais waouh, ça claque. Sauf que c'est
+[00:27:48] pas un client, c'est pas du tout, il y a
+[00:27:50] pas toutes les fonctionnalités que tu
+[00:27:51] attends pour faire de la visio. Je
+[00:27:53] regarde ce qui existe. Non, ça va pas.
+[00:27:56] Euh et comme tu dis, il y avait déjà
+[00:27:57] plein de solutions dans l'État. Il y
+[00:27:58] avait plein de solutions aussi dans le
+[00:27:59] privé mais en fait l'open source il
+[00:28:01] plafonnait et on y était pas les gens et
+[00:28:02] quand ils avaient sur JSI nous nous on
+[00:28:04] était passionné de GTS en fait au moment
+[00:28:05] du Covid quand il y a eu le confinement
+[00:28:08] nous en de jours on avait déployé du GCI
+[00:28:09] partout on était super content
+[00:28:11] bah en de jours ouais on on avait on
+[00:28:14] avait des bons chez Fun on avait déjà
+[00:28:15] des bon
+[00:28:17] donc les les gars constat Ouais
+[00:28:19] un gars qui s'appelle Mathieu Hug qui a
+[00:28:20] un épitech vraiment super fort donc il
+[00:28:22] avait déployé tout ça je b plus avec lui
+[00:28:24] aujourd'hui donc je lui fais coucou et
+[00:28:27] il avait Et en fait, je dis plafonnait
+[00:28:31] les les gens qui étaient pas geek, qui
+[00:28:32] étaient pas des librises comme nous, ils
+[00:28:33] disaient "Ouais, c'est gentil votre
+[00:28:34] truc." Mais en fait, moi en fait, on
+[00:28:36] s'est rendu compte dans la boîte,
+[00:28:36] c'était rigolo, c'est que il faisait
+[00:28:39] quand on était là, il faisait du G et
+[00:28:41] quand tu te retrouvais invité dans une
+[00:28:43] confe où tu étais pas prévu, ils étaient
+[00:28:45] sur Teams. Donc je demandais mais
+[00:28:47] pourquoi vous êtes sur Teams en fait ?
+[00:28:49] On fait du JD dans cette boîte.
+[00:28:51] m'expliquer que ouais non quand tu es
+[00:28:52] pas là en fait
+[00:28:52] moi j'en ai pas dit pas moi combien de
+[00:28:54] fois j'ai eu des des pas beaucoup de
+[00:28:57] fois mais les fois où j'avais des
+[00:28:58] invites GT j'étais là en fait le
+[00:29:00] problème de
+[00:29:01] après attention mais je soutiens le je
+[00:29:02] soutiens le but attends était bien mais
+[00:29:04] c'est juste que c'est une nouvelle
+[00:29:05] génération faut dire les choses c'est
+[00:29:07] vraiment une nouvelle génération de
+[00:29:08] choses c'est que Life Kit c'est un SDK
+[00:29:10] c'estàd que vraiment leur objectif c'est
+[00:29:11] pas de faire un produit et donc résultat
+[00:29:13] ils s'occupent de la tech tu vois c'est
+[00:29:15] la même génération que Mux tu vois c'est
+[00:29:17] des gens qui sont tout le port
+[00:29:19] développeur pour faire pour faire
+[00:29:22] justement ce genre de solution. Alors
+[00:29:23] qu'en fait Jitsy, il y a une partie
+[00:29:25] aussi un des freins pour moi j'utilise
+[00:29:27] tous les jours mais un des freins c'est
+[00:29:29] franchement l'UI et l'onbarding hyper
+[00:29:32] compliqué c'est il y a plein de
+[00:29:34] changements de nous elle nous allait
+[00:29:36] elle était bien franchement la lu de GC
+[00:29:38] elle est quand même good enough enfin le
+[00:29:40] problème c'est mais nous le problème
+[00:29:41] c'est c'est quoi c'est pas ça c'est que
+[00:29:43] elle est pas bon moi je considère
+[00:29:45] qu'elle était goodinf peut-être que les
+[00:29:46] utilisateurs te diraient non mais
+[00:29:47] surtout surtout elle est monolitique
+[00:29:50] c'està dire que pour intégrer gitsi dans
+[00:29:52] une autre app
+[00:29:52] Ah oui d'accord tu as le droit à frame
+[00:29:54] et puis c'est tout.
+[00:29:55] Tu peux mettre deux trois options et
+[00:29:57] nous en fait on arrive avec un truc où
+[00:29:59] il faut qu'on puisse itérer, il faut que
+[00:30:00] les gens on fasse l'outil dont ils ont
+[00:30:02] besoin. Il faut qu'on puisse mettre de
+[00:30:03] l'IA, faut qu'on puisse être innovant et
+[00:30:05] cetera.
+[00:30:06] Du coup, c'est tu lèves un point
+[00:30:07] intéressant, c'est que enfin il y a
+[00:30:09] quand même un sujet de niveau
+[00:30:10] d'abstraction dans l'intégration.
+[00:30:12] C'est-à-dire que là, l'ancien monde, si
+[00:30:14] je puis dire, ça aurait été un
+[00:30:16] déploiement de GS fait par la DINUM
+[00:30:19] alors que là, ça n'a rien à voir. Là,
+[00:30:21] c'est un logiciel fait par la Dinum avec
+[00:30:23] des briques euh open source, mais en
+[00:30:25] fait, vous avez fait votre propre salade
+[00:30:27] adaptée à vos besoins par opposition. On
+[00:30:30] a pris une salade qui existait déjà et
+[00:30:32] puis on a essayé un peu de tordre le
+[00:30:34] truc comme on peut et c'est pas le bon
+[00:30:35] outil quoi.
+[00:30:36] H
+[00:30:36] ce que ce que je comprends de ce que de
+[00:30:38] ce que tu dis, c'est que finalement en
+[00:30:40] tout cas manifestement la la une
+[00:30:41] meilleure recette peut-être pas pas dire
+[00:30:43] la bonne mais en tout cas une meilleure
+[00:30:44] recette
+[00:30:45] c'est de descendre à un niveau en
+[00:30:46] dessous. dire en fait cette partie- làà
+[00:30:48] est tellement spécifique à nous qu'on a
+[00:30:51] mieux fait de notre salade, les
+[00:30:52] ingrédients sont de meilleure qualité
+[00:30:55] mais c'est quand même notre salade et du
+[00:30:57] coup on a on a plus de vélocité, plus de
+[00:30:59] contrôle, plus d'intégration.
+[00:31:01] En tout cas, le résultat il donne parce
+[00:31:02] que ça ça fonctionne.
+[00:31:03] Non, quand tu publies un projet open
+[00:31:04] source ou un SDK ou une librairie, ce
+[00:31:06] qui est audessus tu le sais pas. Et
+[00:31:07] quand tu es une organisation tellement
+[00:31:09] spécifique comme un état que tu disais
+[00:31:10] avec les enjeux de sécurité, peut-être
+[00:31:12] que le dernier kilomètre, tu dis
+[00:31:13] "Attendsends, on va revenir le dernier
+[00:31:14] kilomètre, le dernier kilomètre, c'est
+[00:31:15] moi qui vais le faire, tu vois. En fait,
+[00:31:17] en fait, tu as ton en fait,
+[00:31:19] on a pris conscience en fait que la
+[00:31:21] suite pour qu'elle fonctionne, il
+[00:31:24] fallait qu'elle soit socle du SI de
+[00:31:26] l'État. C'estàd qu'elle elle doit être
+[00:31:28] comme une presque un environnement, une
+[00:31:31] brique de du SI de l'État. Et c'est ça
+[00:31:34] qui est rigolo, c'est le première chose
+[00:31:37] qu'on a fait à la suite, c'est qu'on
+[00:31:39] s'est payé un SSO complet avec un bouton
+[00:31:43] pour mettre tous les utilisateurs à un
+[00:31:45] clic de nos outils. Donc première chose,
+[00:31:47] c'est dire bah en fait on a aucune
+[00:31:49] chance si on n'est pas très intégré dans
+[00:31:52] le l'État et qu'on a on n'est pas au
+[00:31:54] meilleur meilleur pratique de de
+[00:31:57] d'accès. Donc première chose, on a fait
+[00:31:59] Proconnect. Donc on a sorti Proconnect,
+[00:32:02] tu vois, je suis arrivé fin 2023 et on
+[00:32:04] l'a sorti en février 2024. On avait
+[00:32:07] 15000 utilisateurs sur le l'ancêtre de
+[00:32:10] Proconnect qui était agent connect.
+[00:32:13] En juin, on avait tout le monde de
+[00:32:14] connecté tout l'état tout l'état était
+[00:32:16] connecté 2,5 million
+[00:32:18] la vache. Ah oui,
+[00:32:19] parce que le nombre de fonctionnaires de
+[00:32:20] l'état c'est 2,5 million. Là, tu fais un
+[00:32:23] tout y va.
+[00:32:23] Tu vois
+[00:32:24] en 4 mois, il passe de 15000 à 2,5 à 100
+[00:32:27] % utilisateur.
+[00:32:29] Ouais. tu avais déjà plus de tu avais
+[00:32:32] déjà un certain nombre de ministères
+[00:32:33] connectés mais quand même les gros qui
+[00:32:35] étaient pas là. Il y avait pas
+[00:32:36] l'enseignement supérieur et le
+[00:32:38] l'éducation nationale qui sont plus d'un
+[00:32:39] million d'agents. Donc on les a mis
+[00:32:40] assez vite. Tout en fait ce qui était
+[00:32:43] mais tout le monde avait envie hein. Ça
+[00:32:44] j'ai aucun aucun crédit c'est que tous
+[00:32:46] les directeurs du numérique de des
+[00:32:48] ministères coordonnés par cet organnect
+[00:32:51] c'est quoi c'est quoi derrière
+[00:32:52] Proconnect ? Le IDC, c'est une
+[00:32:54] fédération IDC, c'est la même chose que
+[00:32:55] Facebook connecté
+[00:33:00] là là c'est
+[00:33:01] ça été fait il y a 10 ans par ça a été
+[00:33:03] fait pour France Connect.
+[00:33:05] D'accord. Et il y a des librairies qui
+[00:33:06] font le heavy lifting du l'ID hein. Il
+[00:33:09] il y a des librairies JS et par-dessus
+[00:33:11] il y a le même il y a le petit wrappeur
+[00:33:14] qui fait qu'on est dans ce qu'on
+[00:33:16] Ouais. D'ici open connect c'est un
+[00:33:17] standard ouvert
+[00:33:20] foundation pour
+[00:33:20] que le standard du moment pour faire du
+[00:33:21] SSO pour faire Ouais. gestion
+[00:33:23] d'authentification et du coup on a on a
+[00:33:26] pris France Connect, on en a fait
+[00:33:28] Proconnect, on a connecté tous les
+[00:33:31] ministères dessus et ensuite ce qui est
+[00:33:32] rigolo, c'est qu'on a embrayé à
+[00:33:34] connecter toutes les collectivités. Donc
+[00:33:36] là, on est c'est encore en cours, mais
+[00:33:38] on est en train d'ajouter et le but
+[00:33:40] c'est de que ce soit le service
+[00:33:42] d'authentification du service public et
+[00:33:44] que tous les agents du service public,
+[00:33:46] pas seulement ceux de l'État, soit à un
+[00:33:48] clic de leurs outils.
+[00:33:50] Et et ça marche comme France Connect ou
+[00:33:52] c'est parce que France Connect, c'est
+[00:33:53] quand même un petit peu difficile, c'est
+[00:33:54] que tu te cliques sur France Connect, ça
+[00:33:56] t'envoie sur soit des impôts, soit la
+[00:33:58] Poste, soit France identité. tu fais un
+[00:34:00] deuxième clic qui te donne tu veux
+[00:34:01] savoir moi c'est ce que j'aime bien
+[00:34:03] parce que la dernière fois que
+[00:34:04] j'utilisais France connect j'avais pas
+[00:34:05] le truc ça marchait pas et là j'ai
+[00:34:07] réussi il y a pas très longtemps pour
+[00:34:08] faire mon passeport et ben ça m'a
+[00:34:10] demandé et sur le sur le panel que
+[00:34:11] j'avais il y avait bien un de ceux-là où
+[00:34:14] j'avais le compte et le mot de passe et
+[00:34:15] c'était pas genre je vais chercher dans
+[00:34:17] Ouais mais ça fait un clic de plus.
+[00:34:19] Ouais.
+[00:34:19] Oui. Bien sûr. Mais en tout cas moi en
+[00:34:21] tant que citoyen
+[00:34:22] reconnect ça marche pas comme enfin ça
+[00:34:24] marche pareil parce que c'est la même
+[00:34:25] code base mais tu remplaces l'assurance
+[00:34:27] maladie les impôts sur lesquels tu te
+[00:34:29] logues, tu les remplaces par ton
+[00:34:30] ministère.
+[00:34:31] Donc ça veut dire que quand je prends
+[00:34:33] Proconnect, je clique sur Proconnect,
+[00:34:35] ça me renvoie sur le Realm SSO de mon
+[00:34:39] ministère.
+[00:34:39] Ouais. Tu te logues et tu reviens. Et
+[00:34:41] tu te loges, ça revient et ça revient.
+[00:34:43] Ouais. Et si tu es logué euh déjà logué,
+[00:34:45] quand tu cliques sur Proconnect, ça te
+[00:34:47] connecte automatiquement avec le bon
+[00:34:48] cookie qui va bien, qui respecte RP. Si
+[00:34:49] on fait bien notre boulot, tu as même
+[00:34:50] pas besoin de cliquer sur Proconnect. On
+[00:34:52] a du silent login. Donc tu as une SPC
+[00:34:54] dans IDC qui dit euh silent login, on
+[00:34:56] arrive
+[00:34:56] avec un cookie,
+[00:34:57] on a on arrive à à voir que tu es logué
+[00:34:59] sans que tu cliques et on tout de suite
+[00:35:01] tu es dans l'outil quoi.
+[00:35:01] Faut pas qu'en 2027 un mec arrive et
+[00:35:03] dise on va changer tous les ministères.
+[00:35:05] Voilà, on va passer à 280 ministères.
+[00:35:06] Pour le coup, tu es sur un vrai
+[00:35:07] standard.
+[00:35:09] Ce qui est intéressant, c'est que parce
+[00:35:10] que plus facile à dire qu'à faire. H
+[00:35:12] et donc ça m'étonne pas que tout le
+[00:35:13] monde avait envie mais vous êtes pas les
+[00:35:15] premiers à le à le niveau l'idée ni à le
+[00:35:18] tenter. Par contre ce que je constate
+[00:35:21] euh vous êtes pas dire les premiers mais
+[00:35:23] en tout cas un très beau succès de
+[00:35:25] l'avoir réussi d'avoir exécuté parce que
+[00:35:28] c'est pas c'est une chose de le dire. On
+[00:35:29] va on va fédérer les connexions, les
+[00:35:30] machins, les trucs. Moi depuis je sais
+[00:35:32] pas ouais peut-être 13 15 ans que je
+[00:35:34] fréquente un peu les milieux étatiques
+[00:35:36] machin, c'est un truc c'est un vœux
+[00:35:37] pieux, c'est l'arlésienne, tu vois. Là
+[00:35:39] vous l'avez fait.
+[00:35:41] C'est très rigolo. Ouais, c'est très
+[00:35:42] rigolo. L'histoire c'est qu'en gros,
+[00:35:44] Agent Connect, l'ancêtre de Proconnect
+[00:35:46] est là depuis longtemps. Il a depuis 10
+[00:35:48] ans et 15000 utilisateurs. Il était dans
+[00:35:50] l'équipe France Connect et donc il a
+[00:35:52] toujours été à l'ombre de France
+[00:35:54] Connect. L'enjeu c'était de connecter
+[00:35:56] des particuliers. Il y a toujours eu
+[00:35:57] plein de sujets. Euh les projets dans
+[00:36:00] l'État sont souvent pas, on va dire, on
+[00:36:02] coule pas sous l'argent. Donc voilà, ça
+[00:36:04] reconnecte avait été peut-être un petit
+[00:36:06] peu mis comme un projet secondaire. Donc
+[00:36:09] on lui a il on lui ait pas vraiment
+[00:36:10] donné sa chance et ce qui est très très
+[00:36:13] intelligent de la part de l'équipe de
+[00:36:15] lainum de l'équipe de direction de la
+[00:36:17] dum c'est de dire on va faire venir
+[00:36:18] Samuel pour faire la suite on va lui
+[00:36:21] donner proconnect moi quand je pourquoi
+[00:36:23] vous filer ce truc là et juste après je
+[00:36:25] me suis dit on va faire un bouton mais
+[00:36:27] comment fait critique c'est c'est hyper
+[00:36:29] critique c'est le
+[00:36:30] c'est c'est c'est ctait enfin moi je
+[00:36:32] suis assez je découvre là avec toi je
+[00:36:34] trouve ça du génie de dire on va
+[00:36:35] commencer par ça
+[00:36:36] parce que c'était très facile de
+[00:36:37] commencer par tout ce qu' avait autour
+[00:36:38] mais en fait enfin toi ça va pas te pas
+[00:36:40] du g [rires] tu sais bien combien de
+[00:36:43] fois je je te saoule avec ça enfin tu
+[00:36:44] vois en fait le le attends l'incarnation
+[00:36:49] de l'identité voilà en fait le sujet de
+[00:36:52] l'identité c'est un vrai sujet et il y a
+[00:36:54] des endroits dans les et et et et tu
+[00:36:56] vois la carte d'identité les titres
+[00:36:58] numériques en fait c'est quelque chose
+[00:37:00] qui est assez compliqué à à bien faire
+[00:37:02] mais tu vois c'était quand même un un un
+[00:37:04] je vais pas dire un piège mais en tout
+[00:37:05] cas une tu vois le premier truc truc
+[00:37:08] quand tu me dis voilà on va faire une
+[00:37:09] suite machin je je toi je sais parce que
+[00:37:12] ça fait des années qu'il me fait chier
+[00:37:13] avec ça mais je redescendrai pas jusqu'à
+[00:37:16] voilà laam le SSO mais en fait de ce que
+[00:37:19] je comprends de de ce que tu nous
+[00:37:20] racontes c'est finalement la pierre
+[00:37:21] angulaire qui fait que les gens du coup
+[00:37:23] c'est la clé c'est l'accès on ditoriste
+[00:37:25] c'est évident
+[00:37:26] on dit toujours c'est la distribution
+[00:37:27] absolument
+[00:37:28] voilà ta distribution moi moi je suis
+[00:37:29] arrivé en fait c'est pas du génie c'est
+[00:37:30] que je suis arrivé je suis dit merde ils
+[00:37:31] sont mes utilisateurs quand j'ai les
+[00:37:32] cherché et attends il y a un truc rigolo
+[00:37:34] c'est que tu avais tu avais proc sur
+[00:37:36] certains outils qui cartonnaient
+[00:37:38] Et quand je te dis 15000 utilisateurs,
+[00:37:40] c'est que tu avais Proconnect mais tu
+[00:37:41] avais le truc en dessous pour se loguer.
+[00:37:43] Connect,
+[00:37:44] non, tu avais login de mot de passe, tu
+[00:37:45] avais le compte log passe et tu proc et
+[00:37:48] et non, je l'ai pas enlevé sur ces trucs
+[00:37:49] là parce qu'on on m'a dit non mais si tu
+[00:37:51] l'enlèves, tu tu vas tout péter. Donc
+[00:37:52] j'ai pas pu l'enlever sur les trucs qu'
+[00:37:53] avaient déjà beaucoup d'utilisateurs.
+[00:37:55] Par contre, je me suis dit "OK, moi les
+[00:37:57] produits que je lance, je pars de zéro
+[00:37:59] parce que tu as la poule et lèf tu vois
+[00:38:00] tuas tuas la poule [rires] fallait
+[00:38:01] mettre il fallait qu'il y ait des
+[00:38:03] produits en tuas enlevé le champ
+[00:38:05] de login."
+[00:38:06] Ouais. Moi j'ai dis en fait tous les
+[00:38:07] produits que je vais lancer tu viendras
+[00:38:09] [rires] avec protendras pas.
+[00:38:11] OK. Quel étit qui a fait que ça lancé
+[00:38:15] Proconnex ? C'est pas des produits de la
+[00:38:16] suite, tu as des bah c'est l'intérieur,
+[00:38:18] tous les équipements pour l'intérieur,
+[00:38:19] ils ont ils ont ils ont un site où tu
+[00:38:21] commandes tout ça et ils font un trafic
+[00:38:23] énorme parce qu'ils nous ont mis
+[00:38:24] proonnect.
+[00:38:25] Ils font un trafic énorme, ils ont levé
+[00:38:28] et ils ont pas mis le login mot de
+[00:38:29] passe,
+[00:38:30] j'en sais rien mais ils font des trafics
+[00:38:32] énormes par
+[00:38:33] et donc passé de 15000 à tout d'un coup
+[00:38:35] 50000 100000 avec l'intérieur.
+[00:38:37] Mais non, ça c'est notre plus grosateur
+[00:38:38] mais derrière après c'est la poule et
+[00:38:40] l'œuf, tu vois petit à petit une poule
+[00:38:41] un œuf, une poule un uf. Non mais il y
+[00:38:42] avait Apple qui avait dit qu'ils avaient
+[00:38:43] été courageux en terme de design
+[00:38:45] d'enlever la prise jack et que c'était
+[00:38:47] un geste de courage tu vois et d'audace
+[00:38:49] technique.
+[00:38:49] Ah moi je suis pas fan. Non mais enlever
+[00:38:51] le login mot de passe ça c'est un
+[00:38:53] geste courageux.
+[00:39:01] Ouais mais c'est pas juste courageux
+[00:39:02] c'est que il remplace enfin mais il a
+[00:39:05] encore une fois c'est l'exécution he
+[00:39:06] parce que le pieux il y en a on a
+[00:39:08] entendu 50 fois.
+[00:39:09] OK. Donc là tuas tu as fait ton SSO donc
+[00:39:11] tu as ton ayam. Ouais,
+[00:39:12] tu as aussi j'imagine avec ton Audi DC
+[00:39:14] ton autorization mais les droits le airb
+[00:39:18] c'est dans les produits de la suite.
+[00:39:19] Comment ça marche ? Ouais, ça c'est
+[00:39:21] alors ça c'est
+[00:39:21] tu vois parce que OK enfin tu vois les
+[00:39:23] gens voient bien ce que c'est
+[00:39:25] authentification autorisation
+[00:39:26] avec RLE base access
+[00:39:31] faire pas faire
+[00:39:31] et I am c'est Identity and Access
+[00:39:33] Management c'est pas le groupe de rap
+[00:39:34] marseillais
+[00:39:36] alors [rires] ça existe plus Iam ça fait
+[00:39:38] longtemps
+[00:39:40] attention attention c'est éternelam
+[00:39:44] c'est le qui parle c'est éternel [rires]
+[00:39:46] laam c'est très important ça veut dire
+[00:39:48] je suis et en fait c'est pour ça été
+[00:39:50] utilisé, c'est que c'est
+[00:39:52] ce qu'on appelle l'authentification,
+[00:39:53] c'est qui je suis juste bah voilà, je
+[00:39:56] peux prouver avec France identité par
+[00:39:58] exemple l'exemple je suis bien ma
+[00:39:59] personne qui est différent de
+[00:40:01] l'autorisation, c'est-à-dire que est-ce
+[00:40:03] que Jean-Baptiste Kemp il a le droit
+[00:40:04] d'accéder à ce logiciel ou pas et qui
+[00:40:07] est encore différent du Airbag qui est
+[00:40:09] dans ce logiciel. Tu vois, par exemple,
+[00:40:10] si je me jamais j'arrivais à me loguer
+[00:40:12] dans le dans le SI du ministère de
+[00:40:14] l'intérieur, ce qui ce qui serait mal,
+[00:40:16] euh c'est pas bien pas bien,
+[00:40:18] mais j'ai pas tous les droits dans ce
+[00:40:21] logiciel. C'est vraiment ce qu'on
+[00:40:22] appelle RLE base access control.
+[00:40:24] C'est ça. Et du coup là aussi accès
+[00:40:27] contrôle,
+[00:40:27] ça va plaire à Steve, c'est qu'on a on a
+[00:40:29] été innovant là-dessus, c'est qu'on
+[00:40:30] s'est dit on s'est dit en fait pour que
+[00:40:32] ça marche, on l'avait déjà avec Chap. On
+[00:40:34] l'avait dans Chap dans le le
+[00:40:37] Chap, c'est la la messagerie instantanée
+[00:40:38] de l'État. On l'avait déjà.
+[00:40:39] Ah non, parce qu'il y a
+[00:40:40] c'est d'être user centric. C'est d'être
+[00:40:42] user centric. C'est de dire en fait et
+[00:40:44] c'est un peu
+[00:40:45] contreintuitif dans l'état, c'est de
+[00:40:46] dire en fait on va on doit faire
+[00:40:48] confiance aux agents et de prendre le
+[00:40:50] parad c'est prendre le paradigme
+[00:40:53] très moi j'appelle ça très lo. C'est le
+[00:40:55] c'est en fait ils viennent ils mettent
+[00:40:56] un produit tu es dessus tu es tout seul
+[00:41:01] mais tu peux inviter tes amis avec un
+[00:41:03] mail. Tu mets un mail amis ils
+[00:41:05] débarquent. On est deux, un trisè, on
+[00:41:08] est trois. Quelqu'un crée un tableau, il
+[00:41:10] te le partage et en fait. Oui.
+[00:41:12] C'est-à-dire que si tu essayes de dire
+[00:41:14] il faut qu'il y ait des admins qui
+[00:41:15] maîtrisent tout en fait, tu es tu es sur
+[00:41:17] des tu es tu es sur des obligé de
+[00:41:19] viralité,
+[00:41:21] j'imagine, ça a dû leur changer la life.
+[00:41:22] En fait, il faut être dans la viralité
+[00:41:24] mais il faut être dans le contrôle. Et
+[00:41:25] donc c'est de dire le c'est de faire
+[00:41:27] confiance et de dire le meilleur
+[00:41:29] contrôle il est au niveau de
+[00:41:30] l'utilisateur. Parce que typiquement moi
+[00:41:32] je crée un doc je pense je suis la
+[00:41:33] meilleure personne pour savoir à qui je
+[00:41:35] veux le partager
+[00:41:36] et je suis la meilleure personne pour
+[00:41:37] faire vivre ça et quand je vais si un
+[00:41:40] jour je m'en vais de dire tiens mes
+[00:41:42] documents à qui je les transfère. Donc
+[00:41:44] donc tes contrôles ils sont par document
+[00:41:46] mais est-ce que c'est
+[00:41:46] tes documents, ils sont par app. Ils
+[00:41:47] sont au niveau des app tes contrôles.
+[00:41:49] Mais ensuite tu peux l'idée c'est que tu
+[00:41:51] puisses ensuite créer des groupes. Donc
+[00:41:53] RLE base c'est que tu puisses avoir des
+[00:41:55] groupes et de mettre des rôles des
+[00:41:56] groupes. Mais en fait tes rôles sont
+[00:41:58] gérés dans tes app parce que le rôle il
+[00:42:00] est propre à l'a
+[00:42:01] pour revenir sur Viso c'est donc on a
+[00:42:03] dit Web RTC Pion Life Kit
+[00:42:05] et ensuite vous avez fait l'UI audessus
+[00:42:07] un peu hyper simple joli collaboratif
+[00:42:09] quoi. Mais c'est combien de personnes ?
+[00:42:11] C'est c'est quoi le budget d'un visio ?
+[00:42:13] Ah, le budget de visio euh Visio ça a
+[00:42:15] été fait comme un projet étudiant avec
+[00:42:17] les étudiants centrales superlec euh et
+[00:42:19] euh un programme qu'ils ont de digital
+[00:42:22] techier. Donc en fait, ils ont ils ont
+[00:42:23] une saisure d'un an où ils peuvent
+[00:42:25] travailler sur des projets. Moi, je
+[00:42:26] j'aime beaucoup faire ça. Donc, on avait
+[00:42:28] trois étudiants qui ont travaillé
+[00:42:30] pendant 7 jours 7 semaines sur ce
+[00:42:33] projet-là. Et pour la petite histoire,
+[00:42:36] on a j'étais très fier de ce que tu
+[00:42:37] avais fait. J'étais trop content de Life
+[00:42:39] Kit. On avait enfin un client live kit
+[00:42:40] qui était qui était bien et j'ai j'aime
+[00:42:43] bien à la fin des digital, j'aime bien
+[00:42:45] emmener les étudiants soit faire de la
+[00:42:47] presse, soit dans une confe je les
+[00:42:50] emmène à Vivatech ou et là la confe qui
+[00:42:52] tombait c'était les les JDLL, les
+[00:42:54] journées du logiciel libre à Lyon. Donc
+[00:42:56] je les avais on s'était inscrit au JDLL,
+[00:42:58] ils allaient présenter Visio au JDLL et
+[00:43:01] on a fait un flop. On était je crois
+[00:43:04] qu'on était deux, il y avait mon frère
+[00:43:05] qui est lyonnais. Il y avait [rires]
+[00:43:07] loin il devait y avoir un autre gars, je
+[00:43:09] sais pas comment il est arrivé là et les
+[00:43:11] trois étudiants, il en gros ils ont
+[00:43:12] présenté Viso. Donc c'est marrant parce
+[00:43:15] qu'aujourd'hui c'est le truc fait le New
+[00:43:16] York Times, le Financial Time. Mais en
+[00:43:18] fait il est né au Jidl avec un flop
+[00:43:21] monumental. Bon il nous l'avait mis le
+[00:43:23] dimanche à 5h mais quand même ça c'est
+[00:43:25] marrant. Ah
+[00:43:25] ou voilà
+[00:43:27] là-dessus là donc là jusque là rien
+[00:43:29] coûté on va dire. Et ensuite en
+[00:43:31] rentrant, on met je mets un dev sur sur
+[00:43:33] le sujet et il se trouve que ce dev est
+[00:43:36] un tennex pour pas dire plus et il a
+[00:43:40] plié le game en en 6 mois, il a il a
+[00:43:42] sorti le truc
+[00:43:43] un dev 6 mois un projet.
+[00:43:45] Non là ça fait un an et demi qu' qu'il a
+[00:43:46] commencé mais en 6 mois on était en prod
+[00:43:48] même moins
+[00:43:49] je dirais 3 4 mois on était en prode
+[00:43:51] avec une V1 et on a tous été surpris. Il
+[00:43:54] il a tué le game. Tu
+[00:43:55] as l'action Zoom là qui vient de perdre
+[00:43:57] 40 %. Euh si
+[00:43:59] on après on a fait que le client et un
+[00:44:01] peu du tu vois des rooms et de de Et
+[00:44:03] pourquoi on va vite ? Pourquoi vous
+[00:44:05] allez
+[00:44:06] pourquoi on va vite ? Parce qu'en fait
+[00:44:07] on va vite parce qu'on a des framework.
+[00:44:09] On a des framework et on Non c'est qu'on
+[00:44:11] a on a des framework. On est une équipe
+[00:44:13] qui se connaît depuis la plupart de
+[00:44:15] l'équipe elle a dit mais elle était déjà
+[00:44:16] chez Fun.
+[00:44:17] On se connaît depuis 8 ans, 7 8 ans. On
+[00:44:21] a nos framework
+[00:44:23] Django React, on connaît ça. On fait de
+[00:44:25] l'open source, donc on réutilise
+[00:44:26] énormément entre nos projets, tout ce
+[00:44:28] qu'on fait. Euh et en fait bah c'est pas
+[00:44:32] des choses, c'est pas rocket science
+[00:44:34] hein, c'est pas du tout rocket science
+[00:44:36] de je vais dire enfin vous avez enfin il
+[00:44:39] y a il y a tu on peut parler de ce qu'il
+[00:44:41] faudrait faire pas faire les bonnes
+[00:44:45] machins à la fin il y a quand même une
+[00:44:47] enfin de ce que je entends il y a quand
+[00:44:49] même vous avez quand même une une
+[00:44:50] culture hyper développée vous avez fait
+[00:44:52] les bons choix parce que tu vois tu
+[00:44:53] disais on fait la Ouais mais tu vois
+[00:44:56] on a fait la V1 il y avait une roue
+[00:44:58] machin
+[00:44:59] Mais moi utilisateur, tu vois, pour
+[00:45:01] prendre l'exemple de viso, c'est c'est
+[00:45:04] 99,9 % des besoins que j'ai. Oui mais 80
+[00:45:08] 90 % Oui oui mais 90 % de ce qui est dur
+[00:45:11] dans Visio
+[00:45:12] c'est Live Kit qui le fait et nous on a
+[00:45:14] quelque part euh
+[00:45:15] mais du coup il y avait quand même un
+[00:45:15] sujet de culture de dire ça ça marche
+[00:45:17] bien on va l'intégrer parce que tu vois
+[00:45:20] souvent la discussion
+[00:45:21] parce que souvent les trucs qu'on
+[00:45:22] entendait c'était soit ça repart de zéro
+[00:45:24] parce que moi j'ai tu vois j'ai fait 5
+[00:45:25] ans en lig donc les sujets tu vois des
+[00:45:28] des projets de recherche
+[00:45:30] où ça repart ouais mais voilà où ça
+[00:45:31] repart de zéro ce qui pas forcément une
+[00:45:33] bonne chose tu vois je dire c'est ça
+[00:45:34] quand même c'est enfin une mauvaise
+[00:45:36] chose je dire c'est des problèmes des
+[00:45:37] projets de recherche ou alors on achète
+[00:45:39] du readymade giga monolitique
+[00:45:42] incustomisable et donc du coup c'est
+[00:45:44] l'incarnation étatique si je puis dire
+[00:45:46] de d'un produit qui existe déjà mais
+[00:45:49] finalement ce ce côté un peu de
+[00:45:50] composabilité de composition
+[00:45:52] ça c'est clé dans notre stratégie
+[00:45:53] industrielle
+[00:45:54] mais oui mais il y a aussi quand même un
+[00:45:54] sujet un du coup de de la culture de la
+[00:45:56] voie
+[00:45:57] ouais
+[00:45:58] parce que l'idée c'est pas de de faire
+[00:45:59] ou pas le faire c'est de savoir quand le
+[00:46:01] faire et savoir quand pas le faire
+[00:46:02] exactement
+[00:46:04] et de après bien sûr bah d'avoir la
+[00:46:06] capacité de le faire tout court.
+[00:46:09] Donc c'est une chose de dire j'aimerais
+[00:46:10] intégrer machin Life Kit encore
+[00:46:12] fallait-il le faire. Euh et puis et puis
+[00:46:15] la crédibilité aussi parce que il y a
+[00:46:17] des gouvernements, il y a des ministres
+[00:46:18] qui passent et la crédibilité pour dire
+[00:46:20] "Les gars faites-nous confiance, les
+[00:46:21] gouvernements passent vision." C'est
+[00:46:23] hyper intéressant pour moi le côté
+[00:46:24] crédibilité et le côté un peu tu vois
+[00:46:26] goinum
+[00:46:28] et tout. C'est que moi dans mon cas,
+[00:46:30] c'est venu après. C'est-à-dire j'ai
+[00:46:32] utilisé le produit, j'étais là
+[00:46:34] c'est une tuerie.
+[00:46:36] Ah ben go les gars, tu vois genre
+[00:46:38] j'ai on a quand même vachement
+[00:46:39] de chance, il roule pour la team du
+[00:46:42] coin, tu vois. Mais c'était pas du tout
+[00:46:44] c'était vraiment une belle conséquence
+[00:46:46] en tout cas.
+[00:46:46] Non, mais il y a un peu côté, il y a un
+[00:46:48] peu un côté agence touriste, tu vois. Il
+[00:46:49] y a un peu côté c'est des bons qui sont
+[00:46:51] du coup après ça donne un poids encore
+[00:46:53] plus fort, tu vois.
+[00:46:54] Et moi je dis moi je dis pas agence
+[00:46:55] touriste, je dis équipe de volleyball.
+[00:46:57] C'est vraiment ma culture. C'est ça de
+[00:46:59] foudre. Moi je [musique] volle
+[00:47:01] on vient du moi je viens du volleyball.
+[00:47:03] Et en fait le truc c'est de dire on a
+[00:47:05] ces équipes où on a comme ça fait
+[00:47:07] longtemps qu'on travaille ensemble on on
+[00:47:09] a le designer, on a le de front, on a le
+[00:47:13] death back, on a on n pas ces on n pas
+[00:47:15] cette culture de e on va prendre un de
+[00:47:17] full stack en fait c'est tout faire. On
+[00:47:18] a compris nous que c'est pas comme ça
+[00:47:20] que ça marche la bonne tech. Et un de
+[00:47:23] front, il aime les pixels, il aime le
+[00:47:25] l'UX efficace. Un def bike, il aime la
+[00:47:28] data, il aime structurer les choses. Et
+[00:47:32] en fait, on a tous on a travaillé cette
+[00:47:34] culture euh profondément. Je pense que
+[00:47:38] dans l'équipe, on la comprend, on
+[00:47:40] comprend ça profondément. On connaît nos
+[00:47:42] limites, on sait que on sait pas faire
+[00:47:44] Life Kit. Euh on peut ensuite aller
+[00:47:46] chercher euh des prestats qui vont faire
+[00:47:50] on est allé débugger la live kit qu'on
+[00:47:51] soit clair là on est on a fait des PR
+[00:47:53] dans l' kit pour débugger des trucs. On
+[00:47:55] a le niveau de le comprendre mais on on
+[00:47:57] n pas le temps ni les budgets de de
+[00:47:59] faire ces trucs. Donc il faut qu'on soit
+[00:48:01] sur les les épaules des géants, tu sais
+[00:48:02] comme on dit. et et ensuite d'avoir
+[00:48:06] l'excellence de de dans chaque domaine
+[00:48:09] et de se faire confiance et d'être une
+[00:48:10] vraie équipe où tu as tu as le gars qui
+[00:48:12] fait la récepte, tu as le gars qui fait
+[00:48:13] la passe, tu as le mec qui attaque.
+[00:48:15] C'est pas les c'est pas la même chose et
+[00:48:17] on sait être une équipe et se faire
+[00:48:20] confiance et savoir faire un bon produit
+[00:48:23] au volle tu dis celui qui sent que c'est
+[00:48:26] la bonne personne, il va l'avoir et avec
+[00:48:27] ça ça vous permet de faire d'autres
+[00:48:28] produits. Hein, ça nous permet une fois
+[00:48:31] qu'on a clairement en fait ce qui est
+[00:48:32] rigolo c'est que le premier qu'on a on a
+[00:48:33] fait Doc Visio pendant que Antoine qui a
+[00:48:36] fait visio. Moi moi je faisais doc avec
+[00:48:38] un gars qui s'appelle Anthony qui est en
+[00:48:40] Bretagne et donc on était une équipe de
+[00:48:44] deux, une équipe de 1 qui vision ça et
+[00:48:45] Docs aujourd'hui il y a une blague à la
+[00:48:48] suite qui est de dire everything is a
+[00:48:50] fork of docs c'est fichier c'est un fork
+[00:48:52] de doc l'assistant il a c'est un fork de
+[00:48:55] doc et en fait on on repart on réutilise
+[00:48:58] les choses qu'on fait les copains. Et ce
+[00:49:01] qui est sympa aussi, c'est de se dire là
+[00:49:03] ce bout de code, je sais que c'est pas
+[00:49:06] moi l'expert de enfin je sais que ça
+[00:49:08] c'est Julien le meilleur, ça c'est Manu
+[00:49:11] le meilleur et en fait d'aller chercher
+[00:49:14] de de vraiment pouvoir travailler en
+[00:49:16] équipe et de réutiliser parce que nous
+[00:49:17] on n'est pas là pour faire de la tech,
+[00:49:19] on est là pour faire des produits en
+[00:49:20] fait. Donc il faut qu'on réutilise et
+[00:49:22] avec l'open source. Ça c'est une phrase
+[00:49:23] puissante. Enfin d'un point de vue dans
+[00:49:24] l'état dire on n pas là pour faire la
+[00:49:25] tech, on est là pour faire des produits.
+[00:49:27] C'est c'est enfin c'est c'est beau quoi.
+[00:49:28] En fait c'est pas que c'est beau, c'est
+[00:49:30] que si tu as pas d'utilisateur actif, tu
+[00:49:32] es débranché assez vite dans la logique
+[00:49:33] de Bagouvre. Donc en fait tu cours
+[00:49:36] devant pour faire pour avoir de
+[00:49:38] l'utilisateur actif et d'utilisateur
+[00:49:39] actif heureux. C'estàd que nos nos
+[00:49:42] canaux de support, il faut qu'il y ait
+[00:49:43] plus de cœur que que de gens qui se
+[00:49:45] plaignent ou de haters. Et ça c'est un
+[00:49:47] truc ça qu'on a érigé à un point. On a
+[00:49:50] un mur du love dans le bureau et
+[00:49:53] clairement on va vraiment traquer la
+[00:49:56] satisfaction des utilisateurs et tant
+[00:49:58] qu'on a pas ce petit touch de et les
+[00:50:00] gars c'est fou ce que vous avez fait et
+[00:50:02] ben faut qu'on it pour ça qu'on peut pas
+[00:50:04] prendre un produit sur l'étagère parce
+[00:50:06] que tu peux pas atteindre ce niveau de
+[00:50:08] craftmanship si si tu as pas si tu peux
+[00:50:10] pas itérer
+[00:50:10] et l'autre gros buz c'est Doc donc on
+[00:50:12] avait parlé pendant l'épisode l'autre
+[00:50:13] gros buzz un peu de la suite avec les
+[00:50:14] autres produits, c'est Doc que tu dis
+[00:50:15] que vous avez
+[00:50:16] le buzz de Doc il nous sauve he je pense
+[00:50:18] qu'on on aurait été débranché Si on
+[00:50:20] avait pas fait le Buzz de Doc, hein.
+[00:50:21] Ouais.
+[00:50:21] Pourquoi ? Pourquoi tu aurais été
+[00:50:22] débranché ?
+[00:50:24] Parce que le Buzz de Docs, il nous donne
+[00:50:26] la la vision, il il fait comprendre au
+[00:50:28] aux gens qui qui regardent le projet que
+[00:50:32] Ah ouais, il y a un truc là, il y a
+[00:50:34] 12000 étoiles, il y a un top 1 à Cur
+[00:50:36] News.
+[00:50:37] 1952 votes à Cur News. Non mais enfin
+[00:50:39] pour ceux qui connaissent news, 1952
+[00:50:41] votes quoi.
+[00:50:42] Ouais, c'est genre ST c'est la mort de
+[00:50:43] Steve Jobs, tu vois. Nous on était on
+[00:50:45] s'y attendait pas et euh limite Doc, tu
+[00:50:48] vois, c'était bon les gars, vous avez
+[00:50:49] fait un truc, vous êtes des hipsters,
+[00:50:51] vous êtes des Parisiens, vous avez pas
+[00:50:53] compris et donc là ça redonne un peu de
+[00:50:55] crède au projet de dire "OK, on va on va
+[00:50:57] le laisser encore 3 mois pour voir ce
+[00:50:58] qu'ils font." Et puis en partant de là,
+[00:51:00] tu vois, petit à petit Doc c'est
+[00:51:02] transformateur. C'est pour ça que ça
+[00:51:03] monte doucement. C'est aussi que Doc,
+[00:51:05] c'est l'ambition de venir transformer la
+[00:51:07] façon dont travailler les gens. On vient
+[00:51:08] pas dire "Ah, vous aviez Word,
+[00:51:10] maintenant vous avez ça." On va on déjà
+[00:51:13] on joue pas à ça. On joue pas à
+[00:51:15] remplacer Word. Word, c'est quelque
+[00:51:16] chose qui est obsolète. C'est des
+[00:51:18] antipatterns, c'est une façon de bosser
+[00:51:19] que qu'on veut plus dans la dans l'état.
+[00:51:21] On veut que les gens ils travaillent en
+[00:51:22] ligne, on veut qu'ils collaborent, on
+[00:51:24] veut que ce soit ouvert. Et donc, il y a
+[00:51:27] ce pari de dire pourquoi aujourd'hui les
+[00:51:30] start-ups, ils font tout dans nos
+[00:51:32] chaînes et pourquoi nous dans l'État, on
+[00:51:33] vient essayer de remplacer Word. Non
+[00:51:34] non, on va essayer de se s'offrir à un
+[00:51:37] Ocean souverain pour voir ce queon
+[00:51:39] arrive à transformer.
+[00:51:40] Il y a une phrase de Denton que j'aime
+[00:51:41] bien qui me fait penser à ça, c'est
+[00:51:43] alors elle est technique he de Denton le
+[00:51:45] révolutionnaire mais c'est
+[00:51:47] on on remplace on ne remplace pas ce que
+[00:51:49] l'on détruit, on détruit ce que l'on
+[00:51:52] remplace. Elle est technique hein. Moi
+[00:51:53] j'ai tu vois et en fait c'est on cherche
+[00:51:55] pas détruire on fait pas du tout une
+[00:51:56] émission littéaire sur François puit.
+[00:52:00] Non mais en fait tu vois on on on
+[00:52:02] remplace on remplace ce que non
+[00:52:04] justement on détruit ce que l'on
+[00:52:05] remplace tu vois parce que c'est
+[00:52:06] tellement beau c'est tellement fait en
+[00:52:07] fait ça ça tue l'ancien et c'est le
+[00:52:09] nouveau qui prend quoi tu vois et ça me
+[00:52:11] fait penser un peu à ça ce que tu
+[00:52:12] moi je l'ai avec les copains de
+[00:52:13] l'hygiène tu vois où tu où tu te dis à
+[00:52:16] moi je me rappelle du moment où quand tu
+[00:52:18] tournais dans Paris tu avais tu avais la
+[00:52:19] carte sur les genoux et tuas enfin je
+[00:52:21] suis ass je suis assez vieux pour avoir
+[00:52:22] la carte comme ça sur les genoux et je
+[00:52:24] racontais aux enfants ce weekend c'est
+[00:52:25] marrant
+[00:52:25] toujours regarder la route quand on
+[00:52:26] conduit
+[00:52:27] il croyait pas tu vois mais à quel
+[00:52:29] moment Google Maps sont venus en disant
+[00:52:30] faut arrêter le papier, tu vois, ils ont
+[00:52:32] ils sont il faut arrêter la carte. Ils
+[00:52:34] ont juste fait un truc qui est OK,
+[00:52:36] maintenant si tu veux te guider, tu
+[00:52:37] comprends que Google Map c'est mieux et
+[00:52:39] un jour tu as arrêté d'ouvrir la carte.
+[00:52:41] Nous, en fait, on a fait un truc de
+[00:52:42] téléphone sur les genoux avec la carte.
+[00:52:43] Attends, au début Google Maps, c'est pas
+[00:52:44] pour donner des directions, hein.
+[00:52:46] Attention.
+[00:52:46] OK. C'était quoi alors ? Bah Google Maps
+[00:52:48] c'était à l'époque le moto de Google
+[00:52:50] c'était être organisé l'information du
+[00:52:53] monde.
+[00:52:54] Et donc il y a il y a des projets qui
+[00:52:56] sont un projet géospatial et donc
+[00:52:58] justement de remaper la direction pas eu
+[00:53:00] ça a été racheté puisque puisque nous
+[00:53:02] allons
+[00:53:03] mais si tu reviens à Word si tu reviens
+[00:53:05] à Word c'est pareil c'est que Word en
+[00:53:06] fait nous tu as tout tout l'état qui
+[00:53:08] organise la connaissance de l'État dans
+[00:53:10] des Word et qui le met dans des
+[00:53:11] dossiers. Nous, on arrive, on dit "Oui,
+[00:53:13] c'est ça que vous voulez faire. Vous
+[00:53:14] voulez organiser le l'information. Bon,
+[00:53:16] voilà, on vous propose un truc, il y a
+[00:53:17] de la recherche, c'est collaboratif,
+[00:53:20] c'est en ligne, il y a des vers il y a
+[00:53:21] du version, il y a tout ça.
+[00:53:22] Est-ce que les points doc c'est
+[00:53:24] le format de fichier le plus créé par
+[00:53:26] l'État ?
+[00:53:27] Bien sûr, mais de loin.
+[00:53:29] Même pas PDF ?
+[00:53:30] Même pas les SERFA.
+[00:53:32] Bah, pour faire un PDF, d'abord, ils
+[00:53:33] font un Word.
+[00:53:33] Ouais. [rires]
+[00:53:34] Et tes SERFA, tu le fais où ? Tu as un
+[00:53:35] designer de SERFA ? Les SERFA, je pense
+[00:53:37] qu'on en est en sorti grâce à un autre
+[00:53:39] projet euh les copains Philippe Brignhot
+[00:53:41] démarche simplifiée. Un projet qui est
+[00:53:43] incroyable qui a déjà 10 ans. Quand
+[00:53:44] quand tu quand tu remplis ton tes impôts
+[00:53:46] encore
+[00:53:48] moi, c'est encore un truc de
+[00:53:50] J'arrive Philippe et tout, ils arrivent.
+[00:53:51] Moi des CERFA, j'en remplis pas tous les
+[00:53:52] quatre matins
+[00:53:54] plus beaucoup des démarches simpfié,
+[00:53:56] j'en fais. OK.
+[00:53:58] Donc je pense que c'est un truc
+[00:53:59] justement où on s'en est saisiti. On dit
+[00:54:00] souvent l'État il arrive pas.
+[00:54:01] Franchement là-dessus, on a fait des
+[00:54:03] progrès énormes et les démarches
+[00:54:06] implifiées, moi à chaque fois que j'ai à
+[00:54:08] faire une démarche implifiée, je je me
+[00:54:10] dis c'est vraiment pas mal ce qu'ils ont
+[00:54:12] fait. Tu si tu t'arrêtes avant de la
+[00:54:15] soumettre, tu reçois un mail, ah vous en
+[00:54:17] étiez là, vous pouvez reprendre votre
+[00:54:19] démarche et cetera.
+[00:54:20] Le but c'est de faire pareil avec la
+[00:54:21] suite, c'est de c'est de se dire on va
+[00:54:23] pas on on s'en fiche de Word en fait, on
+[00:54:26] veut comment on structure au mieux
+[00:54:28] l'information dans l'État et qu'est-ce
+[00:54:30] que qu'est-ce qu'il faut faire comme
+[00:54:31] outil en 2026 pour faire ça comme il
+[00:54:33] faut ?
+[00:54:33] Et ben justement donc la Doc ça
+[00:54:34] ressemble un peu à un OS
+[00:54:37] bien fait puré qui fonctionne. Moi je me
+[00:54:38] souviens en FD c'était assez beau à voir
+[00:54:41] parce que il y avait pas trop de wifi.
+[00:54:42] Alors il y a une démo de Doc et puis il
+[00:54:45] a dit "Attends, comment on peut montrer
+[00:54:46] la collaboration ?" Hop, il envoie
+[00:54:47] quelques agents là via chap la
+[00:54:49] messagerie un truc, il dit "Vas-y,
+[00:54:51] voleici le lien, rejoins-moi." Il
+[00:54:52] rejoignent, tu vois, il y avait on
+[00:54:53] voyait que tout qui collaborer ensemble
+[00:54:55] et et ça a marché. Donc pour une démo,
+[00:54:57] c'est c'est c'est cool quoi. Finalement,
+[00:54:59] comment enf il y a des problématiques
+[00:55:00] qui sont compliquées, hein. Il y a toute
+[00:55:01] la partie vraiment autorisation. Donc
+[00:55:04] là, on a vu avec le SSO, il y a tout ce
+[00:55:06] qui est vraiment la partie airb les
+[00:55:07] access contrôle et tout ce qui est CRDT,
+[00:55:10] c'était vraiment la partie
+[00:55:11] collaborative. Donc là en fait quand
+[00:55:13] quand vous réutilisez quand tu dis que
+[00:55:14] c'est un fork de doc, vous avez fait des
+[00:55:16] frameworks
+[00:55:17] des packages TypeScript Python que vous
+[00:55:20] pouvez réutiliser. Comment vous
+[00:55:22] fonctionnez pour vraiment les briques
+[00:55:24] autres que après la Yam quoi pour
+[00:55:26] fabriquer tous tes produits ?
+[00:55:27] Alors sur le front, on a carrément fait
+[00:55:29] un design système et ensuite un UI kit.
+[00:55:31] Donc on a carrément des composants et
+[00:55:32] aujourd'hui on a plusieurs centaines et
+[00:55:34] on sort des sites en en quelques heures,
+[00:55:36] en quelques jours qui sont voilà déjà.
+[00:55:39] Ce design système, il est basé sur un
+[00:55:41] design système existant que vous avez
+[00:55:42] modifié genre matériel c'est design
+[00:55:44] l'État V2.
+[00:55:45] OK. Mais vous voulez starter from
+[00:55:46] scratch, c'est pas un truc genre j'ai
+[00:55:47] pris un React design system que tu as
+[00:55:49] customisé ?
+[00:55:51] Ah, il y a un truc à la base. Il y a une
+[00:55:53] lib à la base mais je pas pouvoir te la
+[00:55:54] citer là.
+[00:55:55] Non, mais genre tu vois tu es parti un
+[00:55:56] truc, on est quand même parti assez bas.
+[00:55:58] OK. Et donc là, vous avez refait un
+[00:55:59] design système.
+[00:56:00] On a fait un design système et ensuite
+[00:56:02] on a fait un UI kit et toute la suite,
+[00:56:04] elle est construite avec le même UI kit.
+[00:56:06] Donc ça c'est assez efficace et demain
+[00:56:07] ça veut dire que n'importe quel app dans
+[00:56:09] l'état qui veut être au DSFR V2 et faire
+[00:56:11] des outils pour des agents, ils ont
+[00:56:13] vraiment une un nu kit qui est hyper
+[00:56:15] large et assez haut niveau pour faire
+[00:56:17] des sites très efficacement.
+[00:56:18] Et il y a un mode où on peut avoir le
+[00:56:19] drapeau français en un petit peu plus
+[00:56:21] petit. [rires]
+[00:56:22] Il est où le drapeau français ? Ah la
+[00:56:23] Marianne. Ah non ça tu peux pas. Mais ça
+[00:56:25] c'est mais ça c'est spécifié [rires] ça.
+[00:56:27] Ça c'est spécifié par le Siger.
+[00:56:29] Par exemple,
+[00:56:29] comment ça je peux pas toucher ? C'est
+[00:56:31] énorme. Touche pas à Marian Mariane. Il
+[00:56:34] faut qu'elle ait le regard libre. Voilà,
+[00:56:36] tu touches pas chqu touch
+[00:56:38] sans son consentement tu touches pas.
+[00:56:39] Mais par contre, il y a quand même un
+[00:56:40] truc qui est quand même moi je trouve je
+[00:56:42] constate he du coup en en parlant, c'est
+[00:56:44] que je sais pas depuis com peut-être
+[00:56:47] allez moins de 10 ans, je je vais pas
+[00:56:49] dire de quand ça date, mais euh le côté
+[00:56:52] euh
+[00:56:53] maintenant un style de l'État, je le
+[00:56:55] reconnais enfin je reconnais tu vois les
+[00:56:57] couleurs,
+[00:56:59] le style je indépendamment de la suite
+[00:57:00] évidemment. Du coup, quand la suite sort
+[00:57:01] avec ce style-là, je vois bien que c'est
+[00:57:03] un site et c'est pas derrière une
+[00:57:05] question de couleur euh c'est plutôt une
+[00:57:06] question de style. C'est quand même
+[00:57:07] assez subtil
+[00:57:09] et moi je trouve ça absolument génial
+[00:57:10] que euh ce soit en
+[00:57:12] C'est pas un style subtil hein.
+[00:57:13] Non parce que tu vois j'ai été sur je
+[00:57:14] sais plus bah le site pour le pour les
+[00:57:16] pour trouver les rendez-vous là des des
+[00:57:17] passeports
+[00:57:19] tu vois. Il est pas blanc je crois le
+[00:57:20] fond c'était violet je sais plus quelle
+[00:57:21] couleur et tout mais c'était pas les
+[00:57:23] couleurs tu vois habituelles d'un d'un
+[00:57:26] site de l'État. Mais pourtant ça avait,
+[00:57:28] j'ai reconnu que c'était un site de
+[00:57:29] l'État juste à son à son style. C'est le
+[00:57:32] but hein, mais je trouve ça super que
+[00:57:33] voilà, on se soit emparé de ça euh et
+[00:57:36] qu'on tu l'avais à l'époque pas mal pour
+[00:57:39] le ministère des affaires étrangères euh
+[00:57:41] parce que le ministère des affaires
+[00:57:42] étrangères a énormément de sites web
+[00:57:44] parce qu'il y a énormément de sites web
+[00:57:45] pour chacune des ambassades dans tous
+[00:57:47] les pays et dans tous les consulats et
+[00:57:49] en fait ils utilisaient un un framework
+[00:57:50] que je sais même pas s'il existe encore
+[00:57:51] qui s'appelle Spuc en PHP qui est une
+[00:57:53] sorte de CMS
+[00:57:55] il y a encore évidemment du SPIP
+[00:57:56] j'imagine. et ils avaient une CSS qui
+[00:57:58] customisait pour tout le monde. Mais
+[00:58:00] résultat quasiment tous ces sites qui
+[00:58:01] étaient des instances totalement
+[00:58:03] différentes avaient le même.
+[00:58:04] Mais ce qui est marrant c'est que ça ça
+[00:58:05] enfin ce que j'aime bien en tout cas
+[00:58:06] c'est que ça démarre à la base d'une
+[00:58:07] contrainte technique. On va pas faire 50
+[00:58:09] trucs
+[00:58:10] mais à la fin ça devient finalement un
+[00:58:12] argument hyper fort puisque tu reconnais
+[00:58:15] la provenance sans même avant de lire
+[00:58:17] tu reconnais et la reconnaissance c'est
+[00:58:19] quand même tu as des enjeux
+[00:58:20] d'accessibilité d'efficacité. Donc là,
+[00:58:22] tu as une kit pour le front, mais sur le
+[00:58:24] backend, est-ce que tu as aussi sur le
+[00:58:25] backend ? Alors, sur le backend, on on a
+[00:58:28] un truc qui s'appelle Django la suite
+[00:58:29] qu'on qu'on remet dans chacune de nos
+[00:58:31] app, mais euh on est plus à l'heure de
+[00:58:36] l'IA si tu veux. on s'emmerde moins à
+[00:58:37] packager parce que tu vois quand tu
+[00:58:39] packages après tu as un autre truc qui
+[00:58:40] arrive derrière c'est "Ah ouais mais là
+[00:58:42] c'est presque pareil mais c'est pas
+[00:58:43] pareil" et cetera. Donc en fait ce qui
+[00:58:45] compte c'est qu'on chipe très rapidement
+[00:58:49] nos briques et c'est pas de la requête,
+[00:58:51] c'est vraiment c'est de la pay donc tu
+[00:58:52] as des calizers, des vues, des modèles
+[00:58:55] et c'est faut chipper ça hyper vite.
+[00:58:58] En fait, on en a tellement fait que on
+[00:59:01] reprend les patterns, on recopie le code
+[00:59:02] et on on mais pour moi je pense
+[00:59:05] principalement les briques de sécurité,
+[00:59:06] genre ton airback, enfin ton tc là,
+[00:59:08] c'est quelque chose où si tu as des
+[00:59:09] failles de sécurité, c'est compliqué.
+[00:59:11] Donc si tu copies, tuas tu as pas vous
+[00:59:12] avez pas un système de quelques briques
+[00:59:15] un peu communes.
+[00:59:16] Le airback, le truc c'est qu'en fait le
+[00:59:19] rôle qui dit rle base dit c'est propre à
+[00:59:22] l'a en fait quand tu as un rôle dans
+[00:59:24] viso, c'est pas la même chose qu'un rôle
+[00:59:25] dans Doc ou dans Doc tu es éditeur, tu
+[00:59:27] es lecteur, tu es commentateur, c'est
+[00:59:30] pas les mêmes rôles. Donc en fait les
+[00:59:31] rôles, ils existent forcément au niveau
+[00:59:32] de l'app. Par contre, toute la façon de
+[00:59:35] gérer les rôles et les groupes,
+[00:59:36] les groupes, tout ça, on on le réutilise
+[00:59:39] et on fait la même chose partout. Euh le
+[00:59:42] fait qu'on soit comme disait Steve tout
+[00:59:44] à l'heure que le fait qu'on soit
+[00:59:45] redescendu d'un cran et pris des
+[00:59:47] librairies, ça nous permet nous de faire
+[00:59:49] nos vrappeur. On gère nos utilisateurs,
+[00:59:51] on gère nos permissions, on on gère tout
+[00:59:54] de la même manière à travers toute la
+[00:59:56] suite, ce qui fait que tu as une
+[00:59:57] cohérence pour l'utilisateur et tu as
+[00:59:59] une simplicité au niveau de la
+[01:00:01] conception et de l'ingéniering. Et et
+[01:00:03] quand on fait de l'ingénierie, on le
+[01:00:04] fait pour toute la suite euh si tu veux.
+[01:00:06] Et donc ça c'est intéressant. Après sur
+[01:00:08] la mutualisation du code, c'est clair
+[01:00:10] qu'à l'heure de Lia, le truc il te
+[01:00:11] crache 1500 lignes en 2 secondes chrono.
+[01:00:15] Qu'est-ce que qu'est-ce que tu t'embêtes
+[01:00:16] à pas
+[01:00:16] ? Non, mais tu vois par exle justement
+[01:00:17] ce système enfin tu vois par exle quand
+[01:00:19] tu donnes accès à un document à
+[01:00:21] quelqu'un tu le donnes pas enfin tu le
+[01:00:22] donnes à un groupe tu mets la personne
+[01:00:23] dans le groupe tu vois toutes ces
+[01:00:24] système un peu
+[01:00:25] ouais tout ça tout ça c'est mutualisé le
+[01:00:27] groupe va être mutualisé au niveau de de
+[01:00:29] l'app et on est même au niveau de la
+[01:00:30] suite pardon
+[01:00:31] et on va même aller conceptualiser le le
+[01:00:34] fait que un groupe en fait pour nous
+[01:00:36] c'est un canal de chat quelque part dans
+[01:00:40] quand tu fais un canal en fait c'est toi
+[01:00:41] un groupe humain
+[01:00:44] quand tu es dans ça veut dire que toi
+[01:00:46] Vous avez quand même conceptualisé des
+[01:00:47] briques communes de sécurité euh pour
+[01:00:50] tout le monde.
+[01:00:50] Ouais. Oui. Et là surtout la sécurité
+[01:00:53] euh c'est ça va très très loin dans ce
+[01:00:56] qu'on fait, c'est queon va avoir des bug
+[01:00:58] bounties qui tournent en permanence sur
+[01:00:59] tous nos outils. On va on a des audits
+[01:01:01] de codes, on a pas mal pas mal de choses
+[01:01:04] qui se rajoutent au niveau de la
+[01:01:05] sécurité. Euh moi j'aurais pas envie de
+[01:01:09] me dire juste parce que j'ai partagé le
+[01:01:10] code, je suis safe, tu vois. Je me parce
+[01:01:12] que en fait tu as le détail en fait une
+[01:01:14] ligne de code était par terre. Donc une
+[01:01:16] dépendance par terre donc en fait c'est
+[01:01:17] vraiment bug bounty qui les finance
+[01:01:19] c'est la dignume.
+[01:01:20] Bah c'est nous c'est mon budget. Ouais.
+[01:01:21] Ouais ça fait partie de ton budget.
+[01:01:22] Ah ouais ça fait pas
+[01:01:23] et et qui te donne enfin tu vois là les
+[01:01:25] autres ministères là l'éducation
+[01:01:26] nationale tu leur donnes des trucs il te
+[01:01:28] donnent le budget ton budget il vient
+[01:01:30] d'où ? Il vient il vient du ministère du
+[01:01:32] premier ministre.
+[01:01:32] Nous on est rattaché au premier ministre
+[01:01:34] donc on est un service du premier
+[01:01:35] ministre et on a vocation à faire de
+[01:01:37] l'interministériel. Donc les budgets de
+[01:01:39] la dinum les budgets qui sont alloués à
+[01:01:40] la suite ils sont faits pour faire
+[01:01:41] l'interministériel. Donc
+[01:01:42] d'accord. Donc tu tu factures pas au
+[01:01:44] ministère. Alors, on a ce budget qui
+[01:01:46] nous permet de de faire la suite et
+[01:01:49] ensuite depuis cette année, depuis le
+[01:01:50] 1er janvier, là on a euh embarqué les
+[01:01:54] ministères dans un effort euh de en fait
+[01:01:57] dans une mutualisation qui est que ils
+[01:01:59] veulent pouvoir peser sur la road map,
+[01:02:02] ils veulent pouvoir être partie prenante
+[01:02:04] de ce qu'on construit et donc être plus
+[01:02:06] proche de de ce qu'on fait. Et donc là,
+[01:02:08] ils ont leur a proposé de financer
+[01:02:12] leur participation à ce qu'on appelle le
+[01:02:13] club de la suite. Donc on va on se
+[01:02:15] réunit et on discute de des
+[01:02:16] fonctionnalités, de ce qu'on va
+[01:02:18] rajouter. Donc il y a ce club là, il
+[01:02:20] donne de l'argent et ça ça représente
+[01:02:21] aujourd'hui peut-être un tiers de notre
+[01:02:23] budget.
+[01:02:23] Là budget que tu demandes à d'autres
+[01:02:25] ministères, il sert à te faire ton ton
+[01:02:27] build ou à faire ton run et est-ce que
+[01:02:29] c'est toi qui fait les instances pour
+[01:02:31] tous les ministères ? Alors oui, c'est
+[01:02:33] moi qui fait les instances pour tous les
+[01:02:34] ministères, mais c'est on on c'est le
+[01:02:37] build. L'idée c'est qu'ils participent à
+[01:02:39] la road map et qu'ils participent de ce
+[01:02:40] qu'ils veulent voir dans la suite. Le
+[01:02:42] run, il est tenu par les budgets de la
+[01:02:44] dinum. Euh et euh ensuite euh l'idée
+[01:02:48] l'idée c'est d'avoir une pérennité euh
+[01:02:50] du des outils, tu vois.
+[01:02:52] Mais ce que moi justement dans un
+[01:02:52] article, il y a aussi une logique de
+[01:02:54] budget parce que ça coûte de l'argent
+[01:02:55] les licences Microsoft ou Google
+[01:02:57] Workspace ou autre, c'est un budget. Et
+[01:02:59] de l'article, il disait 100000 agents,
+[01:03:02] c'est euh si tu comptes 10 € par mois,
+[01:03:04] par licence à peu près, ça fait 1
+[01:03:05] million d'euros d'économisés par mois
+[01:03:06] quoi, pour 100000 agents quoi. Donc ce
+[01:03:07] que je veux dire, il y a des il y a des
+[01:03:08] ban financiers. Oua,
+[01:03:10] ça fait des ban financiers.
+[01:03:10] Attends, parce que ça c'est que Visio
+[01:03:11] hein.
+[01:03:12] Oui, que Visio
+[01:03:13] que Visio non que visio c'est un million
+[01:03:15] d'euros par mois pour 100000 agents. Euh
+[01:03:17] si tu comptes 2 millions d'agents qui tu
+[01:03:19] vois qui devrai payer, tu vois, bah tu
+[01:03:21] es tu es à 20 fois plus, tu as 20
+[01:03:23] millions par an, 240 millions par an. Ça
+[01:03:24] c'est que des fois on nous dit on nous
+[01:03:26] reproche de "Ouais, vous construisez ça
+[01:03:28] avec l'argent de l'État." Non, parce que
+[01:03:31] en fait si on admet le fait que les
+[01:03:33] agents de l'État, ils ont besoin d'outil
+[01:03:34] informatique pour travailler, on on fait
+[01:03:37] ça avec l'économie qu'on fait faire à
+[01:03:39] l'État sur des licences. Pas l'argent de
+[01:03:42] l'État, c'est
+[01:03:43] vous achetez vous achetez des stabilos
+[01:03:44] avec l'argent de l'État. Mais
+[01:03:45] [raclement de gorge] vous avez pas
+[01:03:46] honte, monsieur ?
+[01:03:47] Non mais on fait gagner de l'argent à
+[01:03:48] l'État en éliminant des licences et on
+[01:03:50] réinvestit une part de ce qu'on a fait
+[01:03:52] gagner. Donc en fait, on fait pas ça
+[01:03:54] avec l'argent de l'État. On fait ça pour
+[01:03:56] pour optimiser l'argent de l'État. Avec
+[01:03:58] l'argent de l'État, bien joué. Enfin,
+[01:04:00] tant mieux, c'est super.
+[01:04:02] Ouais.
+[01:04:04] Je veux pas être trop désagréable, mais
+[01:04:05] quand on voit l'argent qu'on a mis dans
+[01:04:07] sirène euh de l'éducation nationale,
+[01:04:09] dans l'ouvois de l'armée et qui sont
+[01:04:11] allés principalement pour financer des
+[01:04:13] trucs pas open source autour de SA et
+[01:04:16] cetera qui ont été des échecs et qui a
+[01:04:17] juste donné de l'argent à des à des
+[01:04:19] cabinets de conseil, c'est quand même
+[01:04:21] assez cool d'utiliser de l'argent pour
+[01:04:22] un truc qui est productif et qui est ce
+[01:04:24] que j'adore ce que dans ce que tu dis
+[01:04:25] c'est orienter utilisateur. On pourrait
+[01:04:26] discuter sur plein de sujets mais tuas
+[01:04:28] tu as un besoin utilisateur et ça
+[01:04:30] franchement c'est de l'argent pour moi
+[01:04:31] c'est vachement bien utilisé efficace
+[01:04:33] enfin
+[01:04:34] après c'est pas la la garantie c'est
+[01:04:36] c'est tous les jours il faut s'assurer
+[01:04:38] qu'on utilise l'argent comme il faut
+[01:04:40] s'assurer de l'impact qu'on a c'est
+[01:04:41] c'est un des trucs qu'il y a à la dum
+[01:04:42] c'est toujours c'est quoi l'impact qu'on
+[01:04:44] a parce que des tu peux tu vois tu peux
+[01:04:46] faire des produits super et tu tu vasir
+[01:04:49] l'impression de réussir en fait c'est
+[01:04:51] utilisé par qui pour faire quoi c'est
+[01:04:53] vraiment l'impact et et peut-être tu es
+[01:04:56] aussi peut-être en train de faire
+[01:04:58] quelque chose que que les utilisateurs
+[01:05:00] veulent pas et donc ton impact plus la
+[01:05:02] satisfaction, tuas tu commences à avoir
+[01:05:03] quelque chose d'intéressant quoi.
+[01:05:04] Et il y a une culture à cœur qui est
+[01:05:05] cool parce que je crois que chaque année
+[01:05:06] vous faites un caton un peu sur tout ce
+[01:05:08] qui est les CRDT, les technologies de
+[01:05:09] collaboration. Donc il y a une culture à
+[01:05:11] cœur un peu dans le que que vous
+[01:05:13] développez en terme de communauté. Non,
+[01:05:15] on est des gros écos on va pas se
+[01:05:16] mentir. Donc ça c'est la circulaire de
+[01:05:18] mais on l'oublie he c'est que la
+[01:05:20] circulaire d'Élisabeth Born de février
+[01:05:22] 2023 c'était on va réinternaliser des
+[01:05:25] compétences de de du numérique d'un
+[01:05:28] numérique à un niveau qui nous permet de
+[01:05:32] prend reprendre le contrôle de l'avenir
+[01:05:34] numérique de ce pays de de l'État en
+[01:05:36] fait. Et donc il y avait cette volonté
+[01:05:38] qui était politique d'une circulaire et
+[01:05:40] ensuite tu as l'exécution de Stéphanie
+[01:05:42] Cher qui vient lancer les projets,
+[01:05:46] recruter les personnes et aujourd'hui
+[01:05:49] dans la suite, j'ai appris tout à
+[01:05:50] l'heure qu'on était 78 en fait. Donc il
+[01:05:52] y a il y a quand même ce truc de dire on
+[01:05:54] est arrivé à internaliser des
+[01:05:56] compétences pointues et des gens qui en
+[01:05:59] fait ont envie d'être là. Ils ont envie
+[01:06:02] d'être là parce que c'est de l'intérêt
+[01:06:03] général et qu'ils ont l'impression
+[01:06:05] d'avoir de l'impact.
+[01:06:06] C'est des barbus euh des chevelus pour
+[01:06:08] les femmes hein. Des chevelus pas que
+[01:06:10] des chevelus
+[01:06:11] et là et là on a un pas barbu pas
+[01:06:14] chevelu. merde. Non mais c'est
+[01:06:15] quand même très fort c'est que
+[01:06:17] en plus enfin je veux dire c'est
+[01:06:18] séduisant je veux dire c'est des super
+[01:06:21] produits. Euh
+[01:06:22] Doc c'est combien d'utilisateur
+[01:06:23] aujourd'hui Doc ? Doc, ben je sais pas
+[01:06:25] le dire parce que je je l'ai ça va trop
+[01:06:27] vite. Je sais pas
+[01:06:28] je pense qu'on a passé les 100000 mais
+[01:06:30] je sais pas te le dire précisément
+[01:06:33] sur Visio euh 200000 euh participants à
+[01:06:36] des confes en janvier
+[01:06:38] et c'est x 2 ou x 3 par rapport à
+[01:06:41] décembre.
+[01:06:42] Je pense que février ça va être ouf.
+[01:06:45] Si on fait tu as 1 million
+[01:06:46] d'utilisateurs avant la fin de 2026
+[01:06:48] c'est un vrai
+[01:06:50] qu'on
+[01:06:51] a
+[01:06:52] million le million
+[01:06:53] le million. [cri]
+[01:06:55] Si on fait ce qui est écrit dans la
+[01:06:56] circulaire, je pense qu'on va éclater
+[01:06:57] les millions
+[01:06:59] et on sait le faire. Donc tu vas moi
+[01:07:01] j'ai essayé de m'inscrire, je suis même
+[01:07:02] pas dans le dans est-ce que tu vas avoir
+[01:07:03] des problèmes opérationnels en fait si
+[01:07:05] tu fais un million d'utilisateurs dans
+[01:07:06] l'année, est-ce que tu vas avoir des
+[01:07:07] problèmes opérationnels de de scaling et
+[01:07:10] non vous êtes vous avez ce qu'il faut.
+[01:07:13] On sait le faire. Après euh ce qui est
+[01:07:15] compliqué dans l'état, c'est le niveau
+[01:07:17] que tu mets de sécurité de le secum
+[01:07:19] cloud. Tu es bien passé pour savoir.
+[01:07:21] Donc en fait on s'en remet vachement à
+[01:07:22] vous quoi. C'est qu'il faut qu'on ait
+[01:07:24] des mais c'est pas c'est pas toi qui a
+[01:07:25] ch les disques durs et les cartes
+[01:07:26] graphiques et la RAM. Bon [rires] ben ça
+[01:07:28] va
+[01:07:29] non le Secn Clad est vraiment un enjeu
+[01:07:31] d'avoir des des data centers cloud qui
+[01:07:34] passent qui passent à l'échelle qui sont
+[01:07:36] de qualité. L'up time vraiment le le
+[01:07:39] succès de visio ça va être son up time.
+[01:07:42] Il faut qu'on soit on a fait un produit
+[01:07:43] top. Il faut qu'on il faut qu'on ait de
+[01:07:45] du run au top du 247 du support. Euh
+[01:07:49] vraiment c'est ça notre enjeu. Mais le
+[01:07:51] faire à une échelle d'un million
+[01:07:52] d'utilisateurs, c'est rien un million en
+[01:07:54] vrai. Si tu as fait si tu es dans le
+[01:07:55] monde des start-up et que tu as fait des
+[01:07:58] produits massifs pour du B2C, enfin nous
+[01:08:01] les dev qui sont là, ils ont fait bien
+[01:08:02] plus gros que ça et ça leur fait pas
+[01:08:04] peur. Tu as même les OPS me disent "Bon,
+[01:08:05] tu nous as fait venir quand même, il est
+[01:08:07] où le trafic
+[01:08:08] [rires]
+[01:08:08] Vraiment, ils disent "Moi, je suis nu
+[01:08:09] pour en découdre, tu vois 1 million
+[01:08:12] c'est vraiment le minimum qu'on peut
+[01:08:13] leur donner quoi." Donc faut vite qu'on
+[01:08:16] y aille.
+[01:08:17] Ouais. Ben écoute, vraiment c'est juste
+[01:08:19] pour comprendre chap la messagerie c'est
+[01:08:21] sur Matrix, c'est ça ? Vous êtes basé
+[01:08:23] dessus et vous avez refait l'UI. Enfin,
+[01:08:25] c'est Matrix, donc c'est c'est du la
+[01:08:26] messagerie instantanée basée sur Matrix.
+[01:08:28] On fait pas vraiment de dev, on
+[01:08:30] participe à la à la communauté.
+[01:08:32] Ça c'est une question qu'on nous avait
+[01:08:33] posé avant, c'est "Est-ce que vous
+[01:08:34] recontriuez au projet ?"
+[01:08:35] Oui, on contribue à Matrix. On est on
+[01:08:37] est dans on est pas mal. On est on
+[01:08:39] Live kit, vous avez contribué, tu disais
+[01:08:41] vous contribuez au fait des PR.
+[01:08:42] Live kit, c'est vraiment dubug hein.
+[01:08:43] C'est vraiment parce qu'on était dans
+[01:08:44] des conditions réseau qui étaient euh
+[01:08:46] plus pessimistes que que enfin plus
+[01:08:48] moins bonnes que ce qu'ils avaient prévu
+[01:08:50] et du coup on a dû aller fixer quelques
+[01:08:51] timeout et c
+[01:08:52] Mais tu vois, c'est l'enjeu finalement
+[01:08:53] de
+[01:08:55] redescendre d'un niveau d'abstraction,
+[01:08:57] c'est que du coup vu que tu adaptes le
+[01:08:58] produit à ton besoin, bah tu es
+[01:09:00] structurellement dans une mécanique en
+[01:09:01] fait bah d'adapter. Et si la brique elle
+[01:09:03] convient pas ou il y a un bug ou quoi
+[01:09:04] que ce soit, bah tu vas recontriuer.
+[01:09:06] Donc c'est presqueou
+[01:09:08] c'est c'est hyper vertueux et puis c'est
+[01:09:09] quasi structurel finalement la
+[01:09:10] contribution dans l'autre sens puisque
+[01:09:11] bah il y a et puis surtout tu es en
+[01:09:13] contrôle et quand on contribue si tu on
+[01:09:17] contribue à une libe en fait on impacte
+[01:09:20] des centaines des milliers de projets
+[01:09:22] qui avaient fait le choix de cette
+[01:09:23] libre. On leur ramène des du débug, on
+[01:09:25] leur ramène des fonctionnalités. C'est
+[01:09:27] ce qu'on a sur le sur le CRDT notamment
+[01:09:29] la brique. On est en train avec le CRDT,
+[01:09:31] on s'est rendu compte qu'on était en
+[01:09:32] train de pousser l'état de l'art, que on
+[01:09:35] est en communication maintenant avec des
+[01:09:36] chercheurs, les les chercheurs du Lauria
+[01:09:39] en Laoren qui ont inventé ces technol
+[01:09:41] là, qui ont inventé le CRDT, qui
+[01:09:43] prennent contact avec nous en disant
+[01:09:45] "Waouh, on est fan de ce que vous
+[01:09:46] faites, venez travailler avec nous,
+[01:09:48] regardez l'état de l'art a évolué et on
+[01:09:50] voudrait mettre des tésards. Dites-nous
+[01:09:52] sur quoi on met les tésards." Donc on se
+[01:09:54] dit "Waouh, ça va au-delà de ce qu'on
+[01:09:55] avait pensé." Donc mettre ensemble un un
+[01:09:58] chercheur, un développeur dans son
+[01:10:01] garage YJS, la librairie qu'on utilise,
+[01:10:04] un développeur qui a fait ça qui est
+[01:10:06] utilisé partout dans le monde, il est
+[01:10:07] utilisé par Google, il utilisé, c'est un
+[01:10:08] peu comme le cas de VLC.
+[01:10:10] tuas tu as cette libre donc les
+[01:10:11] chercheurs, les libres, les produits,
+[01:10:15] les utilisateurs et être capable de de
+[01:10:17] faire ça en open source du chercheur
+[01:10:20] jusqu'à l'utilisateur.
+[01:10:22] Nous on se dit c'est dans nos rêves,
+[01:10:23] c'est ça l'innovation européenne, c'est
+[01:10:25] ça le c'est ça qu'on veut.
+[01:10:27] Grist, donc c'est Grist, c'est le
+[01:10:29] spreadsheet, disons ça comme ça. Gr vous
+[01:10:31] avez fait quoi ? Vous avez C'est juste
+[01:10:32] vous avez fort quel projet ? C'est
+[01:10:33] non gris, c'est un projet d'une start-up
+[01:10:35] américaine. Ils sont un ou deux
+[01:10:38] développeurs à temps plein là-dessus.
+[01:10:40] C'est un vieux projet, projet qui a plus
+[01:10:42] de 10 ans et qui a été récupéré par
+[01:10:45] l'État français pour ces cas d'usage.
+[01:10:48] Aujourd'hui, on a on a autant de
+[01:10:49] développeurs que la start-up. Donc on
+[01:10:51] est dans du moite moite 50 %, on
+[01:10:53] contribue pas mal et surtout on est le
+[01:10:56] premier marché pour Grist en France
+[01:10:58] parce que on a on a poussé le truc et
+[01:10:59] que ça ça vraiment ça plaît. C'est très
+[01:11:02] utilisé. C'est c'est un outil pour faire
+[01:11:04] des outils. C'est c'est du low code et
+[01:11:05] tu redonnes de la puissance au métier,
+[01:11:08] au aux gens qui doivent faire des choses
+[01:11:10] qui avant ét obligé de passer par
+[01:11:13] d'aller commander des applications très
+[01:11:15] chères, d'attendre longtemps qu'elles
+[01:11:17] soit développée et comme disait JV tout
+[01:11:18] à l'heure, des fois ça sortait jamais.
+[01:11:19] Donc là avec Grist,
+[01:11:20] est-ce que ça te choque si on compare
+[01:11:21] Grist à Access ? C'est le truc que plus
+[01:11:23] personne connaît.
+[01:11:26] Ce qui me choque, c'est non, ça me
+[01:11:27] choque pas en terme de en terme si tu
+[01:11:29] parles comme un death backend, ça me
+[01:11:30] choque pas. Après pour un utilisateur,
+[01:11:32] on est sur une génération qui est
+[01:11:34] collaborative. Oui, oui, bien sûr. Mais
+[01:11:35] mais il y avait cette idée vraiment de
+[01:11:37] de multitable euh qui était le premier à
+[01:11:39] faire ça et puis après Microsoft et et
+[01:11:42] souvent tu utilisais pour avoir des
+[01:11:43] formulaires pour faire des mini
+[01:11:44] applications. Bon, ça existe plus
+[01:11:46] quasiment mais
+[01:11:47] Ouais, c'est c'est ça. Mais c'est
+[01:11:49] beaucoup beaucoup plus moderne. Euh, les
+[01:11:50] droits d'accès sont très avancés, c'est
+[01:11:53] collaboratif et puis ce qui est très
+[01:11:55] très bien fait dans Gris, c'est que tu
+[01:11:57] as des graphiques, des formulaires, des
+[01:12:00] widgets. Tu as tu as vraiment tout ça
+[01:12:02] autour de ta donnée et qui est faisable.
+[01:12:04] juste en cliquant pour des gens qui sont
+[01:12:06] pas des dev.
+[01:12:07] Après, il y a quand même l'éléphant au
+[01:12:08] milieu de la pièce, c'est l'impact que
+[01:12:11] la suite a dans l'écosystème
+[01:12:13] aussi bien potentiellement qu'est-ce que
+[01:12:15] les Gfames en disent et puis qu'est-ce
+[01:12:16] que les gens qui faisaient des suites
+[01:12:17] collaboratives le disent. Et moi, on a
+[01:12:18] eu cette discussion sur les c'est quoi
+[01:12:21] cette énergie première que tu as eu en
+[01:12:23] disant il faut refaire une suite, tu
+[01:12:25] vois, il faut en refaire une, tu vois,
+[01:12:26] par rapport à Nextcloud, collaborat, à
+[01:12:28] genre de gens, à genre de de personnes.
+[01:12:30] C'était quoi le le l'idée de départ ?
+[01:12:33] Enfin, tu vois le sentiment que tu as eu
+[01:12:35] de pas partir sur ces choses-là.
+[01:12:37] Bah, le premier truc, c'est qu'on s'est
+[01:12:38] dit euh on peut pas
+[01:12:41] arriver en disant voilà, j'ai une suite
+[01:12:43] déjà on on nous donne pas des moyens
+[01:12:45] énormes et ce serait une très mauvaise
+[01:12:46] façon de le faire. Donc en fait, on est
+[01:12:49] parti sur ce qu'on a appelé nous des
+[01:12:51] tapasses. Notre première intuition,
+[01:12:52] c'était de dire il faut qu'on il faut
+[01:12:54] qu'on fasse des tapasses. Donc je disais
+[01:12:56] tout à l'heure, on va on fait un trélo,
+[01:12:59] donc on fait une application verticale
+[01:13:01] qui fait très très bien quelque chose.
+[01:13:02] Donc on a fait Visio, on a fait Doc et
+[01:13:04] on voulait réussir ça. On s'est pas dit
+[01:13:07] on va sortir les gens de Microsoft. Ça
+[01:13:09] c'est une stratégie perdante parce que
+[01:13:11] les gens ils vont dire "Non non, moi
+[01:13:12] j'ai Word, Excel, PowerPoint". Non. On a
+[01:13:15] dit "C'est quoi vos usages ?" Euh et et
+[01:13:18] comment on vient amener un outil qui est
+[01:13:20] meilleur pour vos usages, comment on va
+[01:13:21] vous démontrer que votre usage il est
+[01:13:23] mieux servi par cet outil. Et donc euh
+[01:13:26] on partait de ça mais nous on savait
+[01:13:27] déjà qu'on allait vers une suite. Mais
+[01:13:28] on on l'idée c'était c'était donc quand
+[01:13:31] tu cherches à faire le meilleur outil
+[01:13:33] euh si tu veux c'est un peu la
+[01:13:34] philosophie Google. Google il te il te
+[01:13:36] donne Google Doc, il te donne Gmail, il
+[01:13:39] te donne Google Calendar mais il te les
+[01:13:41] donne indépendamment et sur chacun de
+[01:13:43] ces outils, il cherche à faire le le
+[01:13:44] meilleur truc. Donc c'était cette
+[01:13:46] philosophie là mais ça parti du fait
+[01:13:48] qu'on a on pensait qu'on avait pas les
+[01:13:49] moyens de faire une suite. Quand on a vu
+[01:13:51] ce qu' donné doc vision, on s'est dit
+[01:13:53] ouais en fait non seulement on sait le
+[01:13:54] faire mais c'est pas très dur. Donc en
+[01:13:56] fait là on a commencé à se dire "OK, on
+[01:13:58] va on va on doit mettre les bons
+[01:14:01] outils". Et donc on si tu les autres
+[01:14:04] projet dont tu parles
+[01:14:06] c'est si on repart de ça en fait on
+[01:14:08] n'est pas dans une logique de
+[01:14:09] construction on n'est pas dans une
+[01:14:11] logique où on s'est itéré sur ce que
+[01:14:13] font nos utilisateurs. Un truc déjà très
+[01:14:16] pardant. Tu pars perdant parce que
+[01:14:18] ensuite enfin c'est une logique
+[01:14:19] industrielle. Si je prends un outil fini
+[01:14:22] que je le mets, je vais passer du temps
+[01:14:25] à le tordre, à l'adapter, ce qu'on
+[01:14:26] disait. Donc je je vais passer beaucoup
+[01:14:28] de temps et c'est pas le bon paradigme.
+[01:14:30] Moi, je veux un paradigme user centric.
+[01:14:33] Donc en fait, comment je tors le
+[01:14:34] paradigme ? Comment je tors les choses
+[01:14:37] qui vont pas, comment je l'intègre à mon
+[01:14:38] rit, tu peux mettre bien plus de gens
+[01:14:40] que ce que je disais tout à l'heure.
+[01:14:41] Viso, un dev et demi, je te fais le
+[01:14:44] produit. En fait, on a le le monde, il
+[01:14:46] avance et quand un produit dit "Ben moi,
+[01:14:48] j'ai 20 ans d'expérience."
+[01:14:49] Ouais, mais c'est du numérique. Donc bah
+[01:14:52] moi je viens d'arriver, j'ai dernière
+[01:14:53] techno, il y a LIA donc j'ai tout codé
+[01:14:55] en 2 jours et là maintenant c'est les
+[01:14:57] utilisateurs qui m'intéressent et donc
+[01:14:58] je veux pouvoir itérer et quand j'itère
+[01:15:00] je veux pas être sur un fork, je veux
+[01:15:02] pas courir après toi parce que tu fais
+[01:15:04] des releases et que moi c'est pas là que
+[01:15:06] je veux aller. Donc je passe mon temps à
+[01:15:08] masquer des trucs que tu as mis et c'est
+[01:15:09] pas ce que je voulais. Enfin c'est pas
+[01:15:11] le bon paradigme. Nous on pense que la
+[01:15:12] meilleure façon de faire l'open source
+[01:15:13] c'est le faire au niveau des libes de
+[01:15:15] dev à dev. Chacun fait son produit et
+[01:15:18] chacun partage ce qu'il peut partager.
+[01:15:20] Et là c'est intéressant et et là tu as
+[01:15:22] les synergies et là tu crées de la
+[01:15:24] valeur
+[01:15:25] parce que parce que tu mets l'enjeu de
+[01:15:26] l'utilisateur au centre parce que c'est
+[01:15:28] vrai que utiliser un projet open source
+[01:15:29] parce qu'il est ouvert parce qu'il
+[01:15:30] existe déjà alors qu'il a pas gagné la
+[01:15:32] bat tête des utilisateurs c'est un c'est
+[01:15:33] un enjeu et moi je prends l'exemple avec
+[01:15:35] un invité qu'on aura bientôt mais qui
+[01:15:37] est un champion d'échec qui me racontait
+[01:15:39] que et vous allez voir d'où ça vient
+[01:15:42] mais en gros on est en 1971
+[01:15:45] championnat du monde d'échec on a Bobby
+[01:15:47] Fisher l'américain qui pour la première
+[01:15:48] fois bat les russes c'est pas qui tu
+[01:15:50] vois dans 72 je crois mais il c'est la
+[01:15:52] première fois qu'il bat les Russes en
+[01:15:53] Islande et mais ça fait plusieurs années
+[01:15:55] qu' il massacre tout Bobby Fisher tu
+[01:15:57] vois et donc il a il est le meilleur de
+[01:15:59] sa génération personne l'a battu
+[01:16:00] personne le battra et donc ils perdent
+[01:16:03] et à un moment au Kremelin c'est c'est
+[01:16:05] un sujet très très grave les échecs et
+[01:16:07] ils arrivent ils disent bon il faut
+[01:16:07] mettre énormément de ressources sur
+[01:16:09] parce qu'il faut l'entraîner pour qu'il
+[01:16:10] rebatte Bobby Fisher qui a tout gagné tu
+[01:16:11] vois c'est le Microsoft un peu ou le
+[01:16:13] Google Workspace tu vois
+[01:16:14] et en fait ils disent non il a gagné son
+[01:16:17] époque c'est pas quelqu'un de sa
+[01:16:19] génération qui le battra. Il faut
+[01:16:20] investir sur une nouvelle génération. Et
+[01:16:22] là, il y a un petit jeune de 22 23 ans
+[01:16:23] qui s'appelle Anatolie Carpof qui est le
+[01:16:25] jeune et sur lequel ils vont investir.
+[01:16:27] Mais
+[01:16:27] et si tu veux, moi c'est un peu parce
+[01:16:28] qu'il y a eu ce débat franchement D
+[01:16:30] quand vous êtes sortis, il y a eu la
+[01:16:31] Casse par la gén non c'est la génération
+[01:16:34] Carpof et il y a eu cette génération de
+[01:16:35] gens qui ont dit mais pourquoi vous êtes
+[01:16:36] pas partis sur les trucs existants, il y
+[01:16:38] avait déjà des bri open source parce
+[01:16:39] qu'elles ont pas gagné. Parce qu'elles
+[01:16:41] allaient pas gagner la bataille. Enfin
+[01:16:42] moi pour en avoir utilisé et je les
+[01:16:43] utilise dans certains domaines, c'est
+[01:16:45] pas ça qui c'est pas ça qui a gagné la
+[01:16:46] bataille. C'est pas ça Microsoft il a
+[01:16:47] pas peur tu vois. Google Workspace, il a
+[01:16:49] pas peur de ça et je dis pas qu'il faut
+[01:16:51] avoir peur de Doc, mais je dis juste que
+[01:16:52] cette énergie de dire c'est ça aussi
+[01:16:54] l'open source, on a le droit de forquer,
+[01:16:55] on a le droit de refaire, tu vois, c'est
+[01:16:57] ça fait partie des règles, tu vois.
+[01:16:59] Ouais, je crois. Nous, c'est la façon
+[01:17:00] dont on le voit. Euh et de toute façon,
+[01:17:02] si on voulait faire un truc homogène et
+[01:17:03] sur lequel on s'esté, de toute façon, il
+[01:17:05] y avait pas 36 solutions. Donc
+[01:17:07] aujourd'hui, comme tu dis, ce qui
+[01:17:09] compte, enfin, nous, on est des
+[01:17:10] librises. Donc les les librises, c'est
+[01:17:12] une culture où chacun travaille pour
+[01:17:15] soi, chacun fait ce qu'il a à faire et
+[01:17:17] moi on me donnerait pas des budgets si
+[01:17:19] je faisais pas ce pourquoi on me donne
+[01:17:20] l'argent. qui est d'outil mes agents. Je
+[01:17:22] suis pas là pour faire l'open source ou
+[01:17:24] pour je suis là pour faire des outils
+[01:17:26] pour les agents. Il se trouve que je
+[01:17:27] suis un libriste et que c'est de
+[01:17:29] l'argent public. Donc on pense que ça
+[01:17:31] doit être fait comme du code libre. Mais
+[01:17:34] euh c'est c'est pas très important ça.
+[01:17:37] Et et ce qui est important c'est qu'on
+[01:17:39] partage ce qu'on fait et si on le fait
+[01:17:42] bien en fait ça aide aussi l'écosystème
+[01:17:44] les briques qu'on fait. On parle le
+[01:17:46] CRDT, on est en train de pousser l'état
+[01:17:47] de l'art. Bah tous les gens qui font du
+[01:17:50] CRDT euh ils vont bénéficier du fait que
+[01:17:52] l'état de l'art avance dans l'open
+[01:17:53] source parce que le vrai problème c'est
+[01:17:55] ceux qui capturent la valeur en faisant
+[01:17:57] du code non libre et qui ont mis un
+[01:17:59] écart entre le monde des communs et ce
+[01:18:02] que eux ils ont réussi à verrouiller. Et
+[01:18:04] donc aujourd'hui sur les suites
+[01:18:06] collaboratives, tu as un écart qui fait
+[01:18:08] que il y a pas un acteur qui peut aller
+[01:18:10] concurrencer les les grandes suites sur
+[01:18:13] la totalité. Tu peux les concurrencer
+[01:18:15] comme le Trélo sur un Camban et donc tu
+[01:18:17] as tes acteurs français qui peuvent
+[01:18:18] aller sur une visio et nous il y a des
+[01:18:20] gens qui nous disent "Mais visio mais
+[01:18:21] moi j'avais fait une visio mais c'était
+[01:18:22] trop bien et pourquoi vous me
+[01:18:24] concurrencez ?"
+[01:18:25] Sauf que sauf que quand je discute avec
+[01:18:27] Ouais voilà. Bah lui par moi j'ai moi
+[01:18:28] moi j'ai développé exactement
+[01:18:31] non mais exactement
+[01:18:33] exactement en même temps une solution de
+[01:18:35] visio au-dessus de Life Kit qui est un
+[01:18:38] produit qu'on a fait et ça c'est
+[01:18:40] exactement les mêmes les mêmes bases
+[01:18:42] mais mais oui mais du coup quand quand
+[01:18:43] tu quand tu fais ça et et que tu parles
+[01:18:46] au clients de de ces visos, les clients
+[01:18:49] te disent "Ouais, c'est vachement bien
+[01:18:50] mais moi il me faut une suite. Comment
+[01:18:52] je fais une suite là ? J'ai que la
+[01:18:53] vision." Et donc nous là où c'est
+[01:18:55] intéressant ce qu'on fait, c'est que bah
+[01:18:57] si on a tout fait en open source euh tu
+[01:19:00] peux euh déjà on a fait remonter le
+[01:19:02] niveau de la mer, on a fait remonter le
+[01:19:04] niveau de ce que c'est les communs pour
+[01:19:05] le rapprocher de là où était les les le
+[01:19:07] code propriétaire. Ce qui fait que
+[01:19:09] maintenant le gap pour aller
+[01:19:10] concurrencer une suite, il est possible
+[01:19:12] pour des acteurs du privé. C'est pas
+[01:19:14] nous qui allons le faire. Nous on fait
+[01:19:15] les agents de l'État. Mais à ceux qui
+[01:19:16] attaquent aussi sur le fait que vous
+[01:19:17] ayez pas contribué ou mis les projets
+[01:19:18] existants, il y a aussi la tyrannie de
+[01:19:21] la branche principale, tu sais, c'est il
+[01:19:23] y a 25 ans les sources forge et tout ça.
+[01:19:24] On est sorti de ça aussi, tu vois. On a
+[01:19:26] enfin le on a le droit de faire autre
+[01:19:27] chose, tu Ce que tu constates en plus,
+[01:19:28] c'est que au final c'est même un peu
+[01:19:31] c'est même un peu plus profond que ça.
+[01:19:32] C'est que le bon niveau d'abstraction
+[01:19:34] pour exécuter, en tout cas je constate
+[01:19:35] encore une fois, moi c'est ça que je
+[01:19:37] suis enfin, je le dis, je le redis, je
+[01:19:39] suis absolument fan de ce que vous
+[01:19:41] faites, mais que le bon niveau
+[01:19:43] d'abstraction, [raclement de gorge]
+[01:19:44] c'est pas la salade toute prête. Il
+[01:19:46] s'agit pas de rajouter de la sauce à la
+[01:19:48] salade. Le bon d'abstraction, c'est les
+[01:19:49] bons ingrédients. Et avec les bons
+[01:19:51] ingrédients, ils font la salade qui leur
+[01:19:53] correspond. manifestement, bah du coup
+[01:19:56] c'est le meilleur en tout cas c'est le
+[01:19:58] plus efficace. Euh vous pouvez mettre
+[01:20:01] comme disait, vous pouvez mettre
+[01:20:02] l'utilisateur au centre. Donc il y a un
+[01:20:04] cycle littératif qui se passe avec vos
+[01:20:06] utilisateurs qui est un besoin qui est
+[01:20:09] qui paraîtrait un petit peu commun mais
+[01:20:10] finalement qui est quand même très
+[01:20:11] spécifique non pas dans le dans le dans
+[01:20:14] le gros mais dans les détails. Et pour
+[01:20:16] attraper les détails, le bon niveau
+[01:20:17] d'abstraction c'est les ingrédients,
+[01:20:19] c'est pas la salade. Don s'agit pas de
+[01:20:20] dire est-ce qu'on met du balsamique ou
+[01:20:22] ou de la moutarde c'est non. c'est je
+[01:20:24] veux le fromage et puis nous dans la
+[01:20:26] fonction publique, on a le riz et les
+[01:20:28] pâtes en même temps, tu vois ? Et du
+[01:20:31] coup, on arrive à adapter ça et c'est le
+[01:20:33] bon et ça c'est quand même extrêmement
+[01:20:35] puissant
+[01:20:37] mais du coup c'est structurel. Il s'agit
+[01:20:39] pas de dire on va aller prendre une
+[01:20:40] salade déjà toute prête. Non non non
+[01:20:42] non, on travaille au bon d'attraction,
+[01:20:44] on a les bonnes personnes pour le faire
+[01:20:46] et du coup on a des cyclit littératifs
+[01:20:47] qui sont extrêmement courts et avec
+[01:20:49] beaucoup d'impact. La suite de la suite,
+[01:20:52] c'est quoi
+[01:20:53] la suite de la suite ? Bah dans l'état,
+[01:20:55] c'est de c'est de continuer à avoir plus
+[01:20:58] d'utilisateurs actifs et plus d'impact,
+[01:21:00] plus d'utilisateurs contents d'utiliser
+[01:21:02] nos outils au quotidien parce que il
+[01:21:04] faut qu' on faut il faut rendre leur
+[01:21:06] travail plus efficace. Donc ça c'est
+[01:21:07] pour ce qui est de l'État.
+[01:21:09] Mais la suite, elle aura pas réussie si
+[01:21:11] elle a pas d'impact sur le marché des
+[01:21:14] digital workspace tel qu'il était et
+[01:21:16] qu'il permet de le déverrouiller et dans
+[01:21:18] de qu'il soit moins contrôlé par un
+[01:21:21] acteur hégimonique. Donc la suite de la
+[01:21:23] suite, c'est d'être repris et qu' a
+[01:21:26] plein de types de salades qui se
+[01:21:28] fassent. Je pense que moi je j'aime bien
+[01:21:30] prendre faire le parallèle avec le monde
+[01:21:32] de Linux parce que dans Linux tu as tu
+[01:21:34] as le cœur euh qui est qui est ouvert et
+[01:21:37] et et que que tout le monde sur lequel
+[01:21:39] tout le monde construit mais ensuite tu
+[01:21:40] as de plus en plus de distributions.
+[01:21:43] Tu as des distributions qui qui sont
+[01:21:44] aujourd'hui spécialisées sur
+[01:21:45] l'éducation, des distributions qui sont
+[01:21:47] spécialisées pour la musique parce que
+[01:21:49] le temps réel et cetera, il faut il faut
+[01:21:52] avoir une certaine façon de faire ta
+[01:21:53] distribu. Et donc euh aujourd'hui, nous
+[01:21:56] euh si on fait des communs euh pour la
+[01:21:58] visio, si on fait des communs pour
+[01:22:00] l'édition collaborative, c'est des
+[01:22:02] application qui sont socle. Euh
+[01:22:04] aujourd'hui, c'était déjà le cas avant
+[01:22:06] qu'on arrive. C'était déjà dur de faire
+[01:22:07] un business juste en disant je fais de
+[01:22:09] la visio. Par contre, faire de la viso
+[01:22:11] pour la télémédecine, faire de la visio
+[01:22:13] dans un contexte précis, euh ça c'est
+[01:22:16] possible. Et donc les communs qu'on a
+[01:22:18] fait, ils doivent aider, ils doivent
+[01:22:19] permettre de réduire le gap qu'il y
+[01:22:21] avait technologique pour permettre à
+[01:22:23] plus de monde de le faire et qu'on soit
+[01:22:24] nous ce qu'on veut, c'est un numérique
+[01:22:26] ouvert, divers et qui soit riche et pas
+[01:22:30] tenu par des acteurs. En parlant de
+[01:22:32] diversité euh là bon en France il y a il
+[01:22:34] y a Mistral un peu avec Lia et puis il y
+[01:22:35] a plein de start-up IA. Mais euh c'est
+[01:22:39] un des enjeux que tu disais mais s'il y
+[01:22:40] a pas une suite collaborative ouverte
+[01:22:42] dans laquelle on peut mettre l'IA placer
+[01:22:44] pour euh interagir sur les documents,
+[01:22:46] ben en fait euh le marché il est bloqué
+[01:22:48] quoi. Parce que les Microsoft ils te
+[01:22:49] mettent les copilotes, les Google et
+[01:22:51] exement. Tu si tu as pas l'utilisateur,
+[01:22:52] tu choisis pas euh où où vont être
+[01:22:55] utilisés les modèles.
+[01:22:56] Donc ceux qui disent que vous coupez le
+[01:22:57] marché en fait vous l'ouvrez quoi.
+[01:22:58] On l'ouvre en tout cas au niveau de nous
+[01:23:00] des agents de l'État. C'est sûr qu'on on
+[01:23:03] donne une plateforme qui fait que il y a
+[01:23:04] les données, il y a les usages qui sont
+[01:23:07] là et ça nous permet ensuite de
+[01:23:11] de travailler avec les acteurs privés
+[01:23:13] qui font des Moi, je dis souvent
+[01:23:16] le make by, ça suffit pas de dire juste
+[01:23:19] make or bu et en fait make by, tu as
+[01:23:22] rien dit. Euh tu fais que buil bon bah
+[01:23:26] tu vas souvent pas savoir quoi acheter
+[01:23:27] dans le numérique. Et si tu fais que
+[01:23:29] make bah tu vas pas pouvoir tout faire.
+[01:23:31] Donc moi ce que je pense c'est qu'en
+[01:23:33] fait une vraie stratégie c'est de faire
+[01:23:35] à la fois du make et du buy et dans le
+[01:23:38] numérique ce qu'on voit et dans le
+[01:23:39] numérique d'état et c'est peut-être
+[01:23:40] contreintuitif pour du privé pour les
+[01:23:42] entreprises et pour les gens qui
+[01:23:43] regardent ça depuis le privé c'est que
+[01:23:45] dans l'état le game c'est la continuité
+[01:23:48] de l'État c'estàd que quoi qui se passe
+[01:23:49] dans ce pays
+[01:23:51] tout un chacun va vouloir va s'attendre
+[01:23:53] à ce que l'État tourne. On s'en est
+[01:23:54] rendu compte avec le Covid et là on est
+[01:23:57] dans des contextes actuels où c'est
+[01:23:59] vraiment un sujet de se dire est-ce que
+[01:24:00] en fait est-ce que les gars vous savez
+[01:24:02] tenir la baraque quoi qui se passe au
+[01:24:04] niveau du numérique et donc ça ça veut
+[01:24:06] dire que tu tu dois faire et tu dois
+[01:24:08] avoir les compétences de tenir ton
+[01:24:10] numérique sur le socle et sur les choses
+[01:24:13] structurelles. Donc c'est c'est make de
+[01:24:15] spine, tu vois et buy the magic, moi je
+[01:24:18] dis mais c'est buy, tu vois les choses
+[01:24:21] que tu sais pas faire, qui sont trop dur
+[01:24:22] à faire, les choses où il y a de
+[01:24:23] l'innovation où le privé de toute
+[01:24:26] évidence sait mieux faire. Donc mistral,
+[01:24:28] tu vois les modèles, on va pas s'amuser
+[01:24:30] nous à réentraîner un modèle, ça
+[01:24:31] n'aurait aucun sens et ça coûterait bien
+[01:24:33] trop cher. Donc on est content d'acheter
+[01:24:36] des choses comme ça. Mais euh si tu
+[01:24:38] achètes une boîte noire et que tu bases
+[01:24:42] tout l'informatique de l'État, tout le
+[01:24:44] de l'État sur une boîte noire que tu
+[01:24:45] comprends pas, que tu maîtrises pas et
+[01:24:47] que tu sais pas opérer s'il se passe un
+[01:24:48] truc et puis tu vois le privé se fait
+[01:24:51] aussi racheter des fois. Donc tu il faut
+[01:24:53] pas confondre créer de l'activité dans
+[01:24:55] ce pays et créer de la souveraineté. Et
+[01:24:58] quelque part nous ce qu'on fait c'est un
+[01:25:00] peu les deux, c'est que un on a de la
+[01:25:01] souveraineté, il faut qu'on tienne la
+[01:25:02] baraque. Mais en faisant ce qu'on fait
+[01:25:04] pas ce qu'on fait avec des briques
+[01:25:05] libres, on libère un marché, le marché
+[01:25:08] du privé, l'hospitalière, les
+[01:25:09] collectivités, tout ça c'est pour le
+[01:25:10] privé ce marché. Mais aussi on donne une
+[01:25:13] dynamique de de d'ouverture.
+[01:25:17] Donc on peut prendre la suite et faire
+[01:25:18] la suite de la suite et faire des trucs
+[01:25:19] cool, quoi. Enfin,
+[01:25:20] ouais, je pense que c'est hyper
+[01:25:21] important.
+[01:25:22] Euh moi ce qui m'intéresse enfin il y a
+[01:25:24] pas mal de sujets pour les petites
+[01:25:25] boîtes en fait notamment tu te rends
+[01:25:26] compte que tu es très mal adressé en
+[01:25:28] fait c'estd que des Google des Microsoft
+[01:25:32] ils adressent pas mal les grosses
+[01:25:33] sociétés he au-delà de 1000 1000 1000
+[01:25:35] employés quand tu es tout petit euh tu
+[01:25:37] vois quand tu es tout petit ça va tu te
+[01:25:39] débrouilles mais la difficulté c'est
+[01:25:40] entre 20 et 100 et 1000 personnes où là
+[01:25:42] il y a un vrai il y a un vrai un vide
+[01:25:44] quoi. et et c'est le tissu industriel
+[01:25:46] par exemple que tu es en Allemagne, il y
+[01:25:47] a énormément de de moyennes entreprises
+[01:25:50] et là il y a un vrai besoin et pour moi
+[01:25:52] et l'autre vrai besoin c'est les
+[01:25:54] entreprises d'État ce que j'appelle les
+[01:25:56] hôpitaux. Quand tu regardes
+[01:25:57] l'informatique hospitalière, c'est une
+[01:25:59] catastrophe. Et en fait, tu regardes,
+[01:26:01] c'est c'est finalement c'est des
+[01:26:02] administrations où en fait ils sont sur
+[01:26:04] cette taille entre 50 personnes dans
+[01:26:05] l'administration et 1000. Et en fait, tu
+[01:26:07] te rends compte qu'ils sont très mal
+[01:26:08] outillés et je pense que vu la dépense
+[01:26:11] sociale en France, c'est important
+[01:26:13] qu'ils arrêtent de mettre tout euh chez
+[01:26:14] Microsoft, chez Google, chez Macesson ou
+[01:26:18] ou le cas du HDH quoi, tu vois. vraiment
+[01:26:20] il faut que la partie santé sociale,
+[01:26:23] elle est hyper importante et aujourd'hui
+[01:26:25] elle est très très mal adressée et ça
+[01:26:27] coûte une fortune. Donc en gros la suite
+[01:26:28] ça a ouvert bah s'il y a des
+[01:26:29] entrepreneurs qui veulent faire des
+[01:26:30] suites collaboratives pour les hôpitaux
+[01:26:32] pour les voilà vous vous allez vous
+[01:26:33] arrêter au service de l'État mais les
+[01:26:35] gens peuvent le reprendre pour rebattre
+[01:26:37] les cartes dans le marché quoi. C'est
+[01:26:38] l'idée il y en a pour la rente la rente
+[01:26:40] office elle a repartager quoi.
+[01:26:43] Bah c'est c'est ce qu'il faudrait. Il
+[01:26:44] faudrait que ce soit un peu plus un peu
+[01:26:46] plus divers. Donc c'est déjà en train de
+[01:26:48] de d'arriver. On a une on a je pense
+[01:26:51] qu'on a un suffit, une dynamique qui
+[01:26:53] déjà se voit et je pense que si on
+[01:26:55] revient dans 2 ans, nous ce qu'on se dit
+[01:26:56] c'est est-ce que dans 2 ans le marché
+[01:26:58] sera sera plus ouvert, plus souverain et
+[01:27:01] et sera ça notre réussite.
+[01:27:03] Et le PDG de Microsoft France, il
+[01:27:04] appelle il appelle la Dénu ou [rires] le
+[01:27:07] PDG de Google. Moi, j'attends le produit
+[01:27:10] au-delà de ton salaire, quoi. Si c'est
+[01:27:11] ça te regarde,
+[01:27:12] moi j'attends le produit euh j'attends
+[01:27:14] de pouvoir m'inscrire à un produit qui
+[01:27:16] utilise Viso. En tout cas, je le ferai
+[01:27:19] avec plaisir parce que ça dans le cas de
+[01:27:20] Visio même pourquoi pas même un un Ocean
+[01:27:22] like mais ça marche vraiment bien. Donc
+[01:27:25] moi, j'ai hâte hâte de voir ce qui va se
+[01:27:27] créer dessus.
+[01:27:29] On va disons pour ceux qui aiment le
+[01:27:30] poker que après la suite tu veux
+[01:27:32] maintenant tu vas voir la couleur quoi.
+[01:27:34] Oh c'est beau ça. C'est pour ça que
+[01:27:36] c'est lui
+[01:27:36] cette fois-ci à la French Medy il a été
+[01:27:38] chaud sur les blagues. Revenez
+[01:27:40] inscrivez-vous
+[01:27:43] une manière de lui. C'est une manière
+[01:27:44] pour lui de nous étaler sa culture.
+[01:27:46] Non c'est c'est une manière vous êtes
+[01:27:48] trotte les mecs. Voilà moi je reste au
+[01:27:49] niveau de l'utilisateur. Je suis au
+[01:27:51] niveau de l'utilisateur.
+[01:27:53] Moi moi je pense on fait une nouvelle
+[01:27:55] émission à la French littérature par
+[01:27:59] et ben franchement Samuel c'était cool.
+[01:28:01] Voilà
+[01:28:05] franchement on a été obligé parce qu'en
+[01:28:06] fait on vous a cité et on a eu tellement
+[01:28:07] de commentaires on obligé de rien c'est
+[01:28:09] juste cool franchement l'état fait un
+[01:28:11] truc trop bien on en parle
+[01:28:12] notre succès nous oblige. ça dans ce
+[01:28:14] sens on est obligé tu [rires] vois
+[01:28:16] en toute modestie
+[01:28:17] en toute modestie les gens voulaient
+[01:28:18] voir en temps parler suite à Doc les
+[01:28:20] gens voulaient parler de la suite.
+[01:28:21] Bravo à tout le monde surtout bravo à
+[01:28:22] toute l'équipe
+[01:28:24] euh et enfin qui ont font et qui ont
+[01:28:27] qu'un début. On vous regarde hein. On
+[01:28:28] vous regarde hein.
+[01:28:29] Ouais c'est génial.
+[01:28:30] Mais mais il faut que le privé s'y mette
+[01:28:31] aussi.
+[01:28:31] Faut que le privé s'y mette. Bah écoute
+[01:28:33] le privé la suite c'est aussi pour vous.
+[01:28:35] Allez on prend la suite et on et on va
+[01:28:37] faire les solutions pour pour le marché
+[01:28:39] que que l'État ne ne fera pas quoi.
+[01:28:41] C'était à la French. On a parlé de la
+[01:28:43] suite pendant un bon bout de temps.
+[01:28:45] J'espère que ça vous a plu. Voilà, vous
+[01:28:47] pouvez aller
+[01:28:48] c'était passionnant. Vous pouvez aller
+[01:28:49] voir ce que ben l'État fait en terme de
+[01:28:51] de logiciel collaboratif et puis suivre
+[01:28:53] les évolutions, forquer. Vous pouvez
+[01:28:55] aller contribuer, vous pouvez aller les
+[01:28:56] aider. Puis il y a des événements la
+[01:28:57] Dinum dans plein d'événements tech en
+[01:28:59] France. Donc n'hésitez pas à aller les
+[01:29:00] voir et à leur dire coucou et à demander
+[01:29:02] vos vos fatures pour le pour les
+[01:29:04] prochains les prochaines évolutions. Au
+[01:29:06] boulot,
+[01:29:07] au boulot,
+[01:29:08] au boulot.
+[01:29:08] Et New York Times, ça fait ça fait un
+[01:29:10] impact.
+[01:29:10] Pas vraiment. C'est ce n'est que le New
+[01:29:11] York.
+[01:29:12] Non, c'est de c'est du Shine mais c'est
+[01:29:13] pas c'est pas ça qui fait
+[01:29:15] Ouais, c'est des emmerdes. W les
+[01:29:16] Américains ils ont Merde, ils ont vu. Si
+[01:29:18] moi je mesure mon succès au nombre
+[01:29:19] d'utilisateurs actif dans l'État,
+[01:29:21] tu mesures ton succès au nombre de gens
+[01:29:23] qui sont pas contentss. [rires]
+[01:29:24] Alors
+[01:29:24] là, je suis bien. Non
+[01:29:26] non mais non, c'est trop bien. Moi je
+[01:29:29] kiffe Visio parce que c'est bien. Mais
+[01:29:31] c'est bien V
+[01:29:31] parce que c'est visio.

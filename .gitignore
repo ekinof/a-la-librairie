@@ -17,3 +17,6 @@
 /phpunit.xml
 /.phpunit.cache/
 ###< phpunit/phpunit ###
+
+# YouTube cookies for .claude/scripts/fetch_transcripts.py: they give access to the account.
+*cookies*.txt

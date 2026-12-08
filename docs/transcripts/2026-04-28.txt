@@ -1,0 +1,2609 @@
+🛠️ La résilience tech avec le pionnier Tariq Krim
+https://www.youtube.com/watch?v=gEkFdXmiRJs
+
+[00:00:00] Bienvenue dans la French. Aujourd'hui,
+[00:00:02] on ne va pas vous parler de lever de
+[00:00:03] fond ou de licorne éphémère. On va
+[00:00:05] parler d'une idée bien plus grande, une
+[00:00:07] certaine idée de la tech en France.
+[00:00:09] Celle qui refuse d'être une simple
+[00:00:10] colonie numérique. Bah oui, la
+[00:00:11] souveraineté, la résilience technique,
+[00:00:13] ce n'est pas juste construire des murs,
+[00:00:15] ce n'est pas juste reprendre les
+[00:00:16] commandes de nos outils, de nos données,
+[00:00:18] c'est surtout reprendre contrôle de
+[00:00:19] notre imaginaire. C'est comprendre que
+[00:00:21] derrière chaque ligne de code source se
+[00:00:22] cache un enjeu de puissance, de liberté,
+[00:00:25] d'égalité et de fraternité. Pour en
+[00:00:26] débattre, je reçois l'un des rares
+[00:00:28] visionnaires qui avait prédit les
+[00:00:29] batailles d'aujourd'hui il y a déjà 15
+[00:00:31] ans. Un homme pour qui la technologie
+[00:00:32] est d'abord une question de vision et de
+[00:00:34] résilience. Entrepreneur et visionnaire,
+[00:00:36] c'est parti pour une discussion avec un
+[00:00:38] pionnier de la tech française. C'est
+[00:00:40] parti dans la French.
+[00:00:57] C'est parti pour cet épisode. On va
+[00:00:59] parler de souveraineté, de résilience
+[00:01:00] numérique avec un expert du sujet, un
+[00:01:02] invité de marque, quelqu'un qui est
+[00:01:03] assez connu sur le sujet. Mais on va
+[00:01:04] quand même faire le petit jeu pour
+[00:01:05] essayer de de le retrouver hein. On se
+[00:01:07] rappelle du petit jeu.
+[00:01:08] Oui. Julien. Je le per 4 à la suite. Ah
+[00:01:10] c'est pas les qu à la suite, c'est le je
+[00:01:12] sais plus comment ils appellent ça.
+[00:01:13] C'est la finale. C'est la finale 4
+[00:01:14] points 3 points 2 points
+[00:01:15] 4 points. Et ça et si tu te trompes ça
+[00:01:17] ça chang et tu te trompes. Et on va le
+[00:01:19] dire au monteur de de mettre à jour.
+[00:01:21] Allez c'est parti pour quatre points.
+[00:01:22] Vous souvenez du jeu ? Si vous trouvez
+[00:01:24] au premier paragraphe vous avez qu
+[00:01:25] points. Deuxème paragraphe 3 points. De
+[00:01:26] points un point et n'hésitez pas à
+[00:01:27] mettre un commentaire où est-ce que vous
+[00:01:29] en êtes. Allez c'est parti. Jeun
+[00:01:30] bidouilleur est à cœur des débuts
+[00:01:31] d'internet et avant le web. Il est un
+[00:01:33] visionnaire qui met en lumière les
+[00:01:34] talents. Il est l'auteur d'un rapport
+[00:01:36] célèbre remis au gouvernement sur la
+[00:01:39] liste d'une centaine de développeurs
+[00:01:40] marquants. Un document qui a redonné ses
+[00:01:42] lettes de noblesse à tout l'écosystème
+[00:01:45] du code et des développeurs au niveau
+[00:01:47] national. Il a d'ailleurs été
+[00:01:48] vice-président de conseil national du
+[00:01:50] numérique pour quatre points.
+[00:01:52] Moi j'aurais eu Moi, j'aurais eu
+[00:01:54] Ouais. Le rapport mais bon, on en
+[00:01:56] parlera après. On en parlera après.
+[00:01:57] Oui. Bah parce que tu es dedans et JB
+[00:01:58] est dedans. Voilà.
+[00:02:00] Visionnaire sur les enjeux de défense et
+[00:02:02] d'autonomie stratégique et des
+[00:02:03] politiques numériques ambitieuses, il
+[00:02:05] crée le Conseil national de la
+[00:02:08] résilience. Aujourd'hui, il enseigne à
+[00:02:10] l'IHEDN l'Institut des Hautes études de
+[00:02:12] défense nationale et publie ses
+[00:02:14] réflexions via sa propre édition
+[00:02:17] Cybernetica. Il murmure à l'oreille des
+[00:02:19] États et des dirigeants pour les
+[00:02:20] conseiller sur la cybersécurité et
+[00:02:23] l'intelligence
+[00:02:24] artificielle.
+[00:02:26] Là, on a du monde là. On commence un peu
+[00:02:29] je pense qu'on a du monde à points allez
+[00:02:31] on descend pour les les moldu pour ceux
+[00:02:34] du fond qui suivent pas.
+[00:02:35] S'il est souvent décrit comme celui qui
+[00:02:37] avait tout compris, c'est parce qu'il a
+[00:02:38] cofond des joli cloud cette os
+[00:02:40] applicatif enterrement tourné vers le
+[00:02:41] web. Pour faire simple, il a inventé le
+[00:02:43] concept de Chrome OS bien avant Google.
+[00:02:45] D'ailleurs, la sortie récente du MacBook
+[00:02:47] Néo par Apple vient 12 ans après valider
+[00:02:49] une fois de plus cette vision de
+[00:02:50] l'informatique légère et connectée.
+[00:02:52] Ah là ce que tu as dit Jolie Cloud avec
+[00:02:54] Romain U tout ça là, je pense qu'elle
+[00:02:55] est tout le monde quasi tout le monde
+[00:02:56] là.
+[00:02:58] Allez, c'est l'un des premiers français
+[00:02:59] à avoir véritablement conquis la
+[00:03:01] Silicone Vallé. Il a lancé l'un des tout
+[00:03:03] premiers modèles SAS à succès mondial.
+[00:03:05] Vous vous souvenez une page d'accueil
+[00:03:06] personnalisable qui a côtoyé les géants
+[00:03:09] en Europe aux USA quand il tutoyait Marc
+[00:03:11] Zuckerberg, Mélissa Meyer, boîte qui a
+[00:03:13] été revendue avec succès. Ce service
+[00:03:15] s'appelait Net Vibes et cet entrepreneur
+[00:03:17] fondateur visionnaire c'est Tar Crim.
+[00:03:25] Ah ! Salut Tar.
+[00:03:27] Salut Tar. Salut. Bonjour à tous. Bah
+[00:03:29] écoutez super.
+[00:03:30] Ben écoute, hyper heureux de t'avoir. Ça
+[00:03:32] fait quoi ? Ça fait on te connaît depuis
+[00:03:34] voz 12 ans quelque chose comme ça. Plus
+[00:03:37] non plus. Ouais
+[00:03:38] plus. On est vieux hein.
+[00:03:39] Ouais on est vieux. On [rires] poil
+[00:03:41] blanc là on a tous la barb blanche là.
+[00:03:43] C'est
+[00:03:44] et notamment l'un des premiers endroits
+[00:03:47] où on s'est enfin moments où on s'est
+[00:03:48] connu, c'est la publication de ce
+[00:03:49] rapport des 100 développeurs qui
+[00:03:51] marquent la tech. J'ai bien aimé. C'est
+[00:03:54] tu l'appelais juste liste d'une liste de
+[00:03:56] développeurs marquants. C'est ça.
+[00:03:57] C'est marrant parce que tu dis ça parce
+[00:03:58] que en fait ça c'était l'annexe du
+[00:03:59] rapport. Le rapport en fait c'était
+[00:04:02] euh je le je traduis aujourd'hui par une
+[00:04:05] idée de souveraineté numérique par le
+[00:04:07] code. J'ai toujours pensé que le monde
+[00:04:10] politique comprenait pas le monde de la
+[00:04:11] tech et il y avait beaucoup de tu vois
+[00:04:14] de de façon de penser la tech qui était
+[00:04:17] en fait inspirée de la vision US où tu
+[00:04:20] quand tu es en France en fait quand tu
+[00:04:22] es politique tu vois le produit fini tu
+[00:04:23] vois des boîtes gigantesques qui font
+[00:04:26] beaucoup de lobbying qui sont très
+[00:04:27] fortes alors qu'en fait toutes ces
+[00:04:29] boîtes nous on le sait parce qu'on et
+[00:04:30] tous les gens qui cent le savent elles
+[00:04:32] ont des mar dans des garages avec deux
+[00:04:33] personnes, une vision et plein de
+[00:04:36] problèmes technique d'abord à résoudre
+[00:04:38] et puis après des des problèmes
+[00:04:40] financiers. Et donc ce que j'avais envie
+[00:04:42] de faire c'était d'expliquer ça,
+[00:04:44] d'expliquer qu'il y avait pas forcément
+[00:04:45] besoin de mettre beaucoup d'argent
+[00:04:47] surtout casser la vision
+[00:04:50] la technure française en fait est très
+[00:04:52] très bonne pour tout ce qui est
+[00:04:54] industrie. Tu veux faire du Airbus, tu
+[00:04:55] veux faire tu veux faire des grosses
+[00:04:57] boîtes avec beaucoup d'industrie et
+[00:04:59] beaucoup de gens. Ça ils savent faire.
+[00:05:02] Le problème de l'informatique, c'est
+[00:05:03] qu'ils ne comprennent pas que tu as
+[00:05:06] besoin de deux tables avec deux
+[00:05:07] ordinateurs, une prise et des gens
+[00:05:09] brillants et tu peux construire des de
+[00:05:11] la valeur. Ce qui ce qui était
+[00:05:12] intéressant donc dans dans ce dans ce
+[00:05:14] rapport, c'est de leur expliquer
+[00:05:15] effectivement comment la technologie
+[00:05:17] fonctionne,
+[00:05:18] comment et puis surtout rappeler une
+[00:05:20] chose qui me semblait essentielle, c'est
+[00:05:22] que on a eu des développeurs
+[00:05:24] extraordinaires. Je rappelle toujours
+[00:05:25] que l'iPhone a été créé à Paris hein par
+[00:05:27] Jean-Marie Hullot que le premier
+[00:05:30] micro-ordinateur a été inventé par
+[00:05:31] François Jernel bien avant les autres
+[00:05:34] versions, les Altaï, les choses comme ça
+[00:05:36] et qu'on a toujours eu un vrai talent.
+[00:05:38] Mais pour une raison qui m'a toujours
+[00:05:39] échappé, on a toujours vu les
+[00:05:42] développeurs et l'informatique comme un
+[00:05:44] truc de colle bleu. En gros, tu as des
+[00:05:46] gens qui codent pas, qui qui dirigent.
+[00:05:48] D'ailleurs, quand tu es un développeur
+[00:05:49] et ça on pour en reparler parce que vous
+[00:05:50] avez tous connu ça et que tu es bon et
+[00:05:52] que tu as de la bouteille, on te dit si
+[00:05:53] tu es pas manager euh tu as raté ta vie.
+[00:05:56] Alors qu'en fait première chose que j'ai
+[00:05:58] fait quand je suis arrivé dans la
+[00:05:59] Silicone Vallée, c'est découvrir des
+[00:06:00] gens qui des seniors développeurs, des
+[00:06:02] gens qui on je pense à Ghostlin, des
+[00:06:03] gens comme ça qui ont fait des bases de
+[00:06:04] données toute leur vie. Ils avaient à
+[00:06:06] l'époque 50 60 ans sont toujours
+[00:06:08] intellectuellement charp continuent à
+[00:06:09] faire des bases de données et leur rôle
+[00:06:10] a changé c'est de mentorer les jeunes
+[00:06:12] développeurs. Et ça c'est un concept
+[00:06:14] qu'on a qu'on a du mal à alors je j'ai
+[00:06:18] j'ai du toujours un peu de mal à à
+[00:06:19] savoir pourquoi et comme à chaque fois
+[00:06:21] on me disait ouais mais des
+[00:06:23] développeurs, on en connaît un deux j'en
+[00:06:25] connais au moins 100 et donc je me suis
+[00:06:26] dit je vais faire cette qui t'avait
+[00:06:28] commandé ce rapport c'était le premier
+[00:06:31] ministre effer perdrin et en fait
+[00:06:32] c'était le rapport préalable à ce qui
+[00:06:34] est devenu la Frenchtech. D'accord. OK.
+[00:06:36] Et
+[00:06:36] pourquoi eux s'étaient posé cette
+[00:06:37] question ? Pourquoi Fleur Pèlerin est-ce
+[00:06:39] que pourquoi le premier ministre et
+[00:06:40] Fleur Pèlerin s'étaaiit posé cette
+[00:06:41] question justement ?
+[00:06:42] Alors en fait, il s'était pas du tout
+[00:06:43] posé cette question. J'ai hqu le
+[00:06:44] rapport. [rires]
+[00:06:46] Ils sont bien avec leurs questions. Tu
+[00:06:47] es bien avec tes réponses quoi.
+[00:06:48] Voilà, c'est au départ l'idée c'est
+[00:06:50] qu'il y avait un truc à Paris, je sais
+[00:06:50] pas si vous rappelez un truc qui
+[00:06:51] s'appelait la cantine sûr
+[00:06:54] bien sûr.
+[00:06:54] Et donc l'idée c'était pour eux de se
+[00:06:56] dire l'innovation, on va faire des
+[00:06:57] cantines partout en France. Et donc
+[00:06:59] c'était euh quand le gouvernement
+[00:07:01] Hollande venait l'arriver euh il avait
+[00:07:03] Fleur Pèlerin qui débutait qui
+[00:07:04] connaissait pas vraiment la la tech
+[00:07:06] puisquelle était plutôt des affaires
+[00:07:07] sociale. Donc ils sont dit "On fait un
+[00:07:09] truc et on m'a proposé. Alors au début
+[00:07:11] j'étais pas sûr parce que j'étais pas
+[00:07:13] certain de et puis finalement j'ai dit
+[00:07:16] pourquoi on fait pas un mapping des
+[00:07:17] talents ?" Et on m'a dit super ce qu'on
+[00:07:19] va faire. Et donc dans cette mission en
+[00:07:20] fait, il y avait deux choses euh qui
+[00:07:22] étaient cachées euh que j'ai appris au
+[00:07:24] fur et à mesure parce que c'est le monde
+[00:07:25] de la politique, hein. Tu as
+[00:07:27] tu as le plan et tu as le plan derrière
+[00:07:28] le plan. La première c'était euh
+[00:07:31] permettre à Xavier de créer station F et
+[00:07:34] la deuxième c'était comment on va
+[00:07:35] définir la politique d'investissement
+[00:07:37] dans le monde numérique. À l'époque, on
+[00:07:39] avait pas encore la BPI. Quand j'ai vu
+[00:07:40] le truc de station F, j'ai dit "Bah moi,
+[00:07:43] je veux absolument pas m'occuper de ça
+[00:07:44] parce que tu avais des histoires entre
+[00:07:46] la région, la ville de Paris, Xavier
+[00:07:48] Niel et tout. Je savais là d'être un
+[00:07:50] panier de crâ j'ai dit bah moi je je
+[00:07:52] suis très content que ça se fasse mais
+[00:07:54] on va laisser la caisse des dépôts.
+[00:07:55] Caisse des dépôts qui s'en est occupé.
+[00:07:57] Et sur la partie euh investissement, moi
+[00:08:00] ce que j'espérais parce que j'avais
+[00:08:02] comme tu l'as dit avec Net Vibes, on a
+[00:08:03] un peu essuyé les plâtres parce qu'on
+[00:08:04] est toute une génération de gens qui
+[00:08:06] avont levé des fonds qui voulions faire
+[00:08:08] du produit consumer, donc pas juste du
+[00:08:11] SAS, du B2B, des places de marché et que
+[00:08:14] personne en France et je pourrais même
+[00:08:16] dire en Europe ne comprenait comment
+[00:08:18] aider ces ces start-ups. essayer de de
+[00:08:21] faire changer un peu le la façon de
+[00:08:22] réfléchir avec des choses un peu idiotes
+[00:08:25] mais qui sont que dans des lieux
+[00:08:27] communs, tu n'as pas besoin de beaucoup
+[00:08:29] d'argent pour démarrer une boîte de
+[00:08:31] tech.
+[00:08:31] D'accord. Donc ça venait de là quoi.
+[00:08:33] Des choses toutes bêtes. Et à l'époque,
+[00:08:34] j'avais deux choses qui se sont
+[00:08:36] formalisées dont je suis assez
+[00:08:38] finalement assez content avec le recul.
+[00:08:39] La première c'est que j'ai poussé pour
+[00:08:41] un visa talent qui est devenu le visa
+[00:08:43] Ouais.
+[00:08:44] talent d'ailleurs et il y a le pass
+[00:08:45] Frenchtech. Mais en fait c'est c'est
+[00:08:47] j'avais essayé avec Sarkozy mais ça
+[00:08:48] avait pas fonctionné.
+[00:08:50] Tu as pas payé assez ?
+[00:08:52] Non mais mais en fait ce qu'il
+[00:08:53] comprenait pas c'est que quand tu as une
+[00:08:54] boîte et que tu as levé, tu as 9 mois de
+[00:08:55] cash. S'il faut 6 mois pour faire venir
+[00:08:57] le développeur que tu aimes bien, ça
+[00:08:59] sert à rien. Donc il fallait des ce
+[00:09:01] qu'on appelle du fast track. C'est ce
+[00:09:02] que les États-Unis savaient avec le
+[00:09:04] haut, c'est avant que Trump change tout,
+[00:09:06] tu pouvais avoir un visa en en 15 jours
+[00:09:08] aux US.
+[00:09:09] Donc c'était cette idée et la deuxième
+[00:09:12] qui n'a jamais vraiment été mise en
+[00:09:13] place et pour laquelle j'ai maintenant
+[00:09:16] je
+[00:09:18] je réfléchis à ce que c'était une bonne
+[00:09:20] idée c'était l'idée d'un CTO. Moi, j'ai
+[00:09:21] toujours cru que tu as le président un
+[00:09:24] chef d'état majeur personnel puisque a
+[00:09:26] priori il ne connaît rien à aux affaires
+[00:09:29] militaires et surtout ce n'est pas à lui
+[00:09:31] d'appeler directement les généraux.
+[00:09:34] il passe par quelqu'un qui dit traduit
+[00:09:35] en fait le langage militaire et dans le
+[00:09:37] dans le monde de la tech,
+[00:09:41] il n'y connaissent rien et je me suis
+[00:09:42] dit que ça serait pas mal d'avoir
+[00:09:44] quelqu'un qui est euh qui soit à peu
+[00:09:46] près un niveau similaire qui traduisent
+[00:09:49] les questions de tech à la fois pour les
+[00:09:51] questions géopolitiques.
+[00:09:52] Donc quand tu rencontres Google, quand
+[00:09:54] tu rencontres des acteurs comme ça, que
+[00:09:56] tu saches quels sont les intérêts et pas
+[00:10:01] ce qui est malheureusement le le cas de
+[00:10:03] tous les ministres qu'on a aujourd'hui,
+[00:10:04] quand ils quand ils reçoivent des gens
+[00:10:06] de du monde de la tech, en fait euh la
+[00:10:09] seule chose qu'ils peuvent faire c'est
+[00:10:10] choisir le plus joli des deux PowerPoint
+[00:10:12] qu'on l'a représenté. N'ont aucune
+[00:10:14] capacité à traduire ce qu'on fait
+[00:10:16] naturellement.
+[00:10:18] C'est quels sont les enjeux et les
+[00:10:19] choses quand on dit on ne va pas faire
+[00:10:21] ça, on va l'acheter. Qu'est-ce que ça
+[00:10:23] sous-entend ? Enfin, il y a plein de
+[00:10:24] choses évidemment dans la tech qui sont
+[00:10:26] qui sont qui vont au-delà de la simple
+[00:10:28] compréhension. Et alors parce qu'à
+[00:10:30] l'époque j'avais ben une copine Megan
+[00:10:33] Smith qui était qui était City d'Obama
+[00:10:36] qui était une ancienne de General Magic
+[00:10:37] de Google enfin qui était une femme
+[00:10:40] assez extraordinaire et la possibilité
+[00:10:43] de d'avoir une vision technologique
+[00:10:44] ambitieuse par je me disais qu'à un
+[00:10:46] moment donné si le politique n'a pas de
+[00:10:48] vision politique ambitieuse derrière on
+[00:10:52] construit avec ce qu'on a et maintenant
+[00:10:55] avec le recul je me rends compte que le
+[00:10:59] Le le problème c'est qu'on a construit
+[00:11:00] on a construit ce qu'on appelle un CIO,
+[00:11:02] un chief information officer avec les
+[00:11:04] gens qui s'occupent de la donnée, de la
+[00:11:05] data mais qu'on a jamais vraiment
+[00:11:07] réfléchi et quelle va être
+[00:11:08] l'infrastructure
+[00:11:10] tech de la France, quelles sont les
+[00:11:12] briques comme ce qui est un CTO parce
+[00:11:14] qu'on l'oublie mais un CTO, un VP
+[00:11:15] engineering, c'est pas du tout la même
+[00:11:17] chose. et tous les cito que j'ai
+[00:11:18] rencontré euh notamment quand j'étais
+[00:11:21] dans la séque vallée parce que je
+[00:11:22] travaillais chez Sun une
+[00:11:25] euh jonction entre Sun et Thomson,
+[00:11:27] c'était des gens qui parlaient rarement
+[00:11:29] de technique mais qui avaient une vision
+[00:11:31] qui disaient l'architecture, on va faire
+[00:11:33] ça, ça va se passer comme ça. Et je
+[00:11:35] pensais que cette personne aurait
+[00:11:37] énormément de valeur de la même manière
+[00:11:38] que tu as quelqu'un.
+[00:11:39] Mais mais c'est pas un peu ce que tu as
+[00:11:40] ? Il y a Lisé, il y a des conseillers
+[00:11:42] numériques, il y a des gens à la CDC, il
+[00:11:44] y a des gens à la DGE quand même pour
+[00:11:45] faire ça. Tu penses qu'ils sont pas
+[00:11:47] assez hauts, ils sont pas assez
+[00:11:49] identifier ?
+[00:11:50] Je pense que c'est pas le même rôle. Euh
+[00:11:52] je pense en plus que le maintenant que
+[00:11:55] j'ai une meilleure compréhension de la
+[00:11:56] manière dont l'État fonctionne.
+[00:11:59] C'est que avant 2004, au moment où on a
+[00:12:02] un peu hijacké la loi sur la
+[00:12:04] plusieurs lois sur le numérique,
+[00:12:06] notamment la loi d'Afsie qui était juste
+[00:12:07] avant la DOPI sur parce qu'on était
+[00:12:09] opposé à la criminalisation du
+[00:12:11] téléchargement. Donc on a appris à
+[00:12:13] apprendre la loi. Je me suis rendu
+[00:12:15] compte que l'État est organisé dans des
+[00:12:16] silos très différents. Ber c'est un état
+[00:12:20] dans l'état.
+[00:12:22] le la présidence de la République, c'est
+[00:12:24] un autre état dans l'État. Tu as le
+[00:12:26] premier ministre et tout ce qui est
+[00:12:28] interministériel qui est encore une
+[00:12:29] autre une autre chose. Ces gens ne
+[00:12:31] communiquent pas toujours, se tirent
+[00:12:33] parfois dans les pattes. Et ce qui me
+[00:12:36] semblait essentiel, c'est qu'il n'y
+[00:12:38] avait pas euh une vision technologique.
+[00:12:41] Après, tu peux être d'accord ou pas avec
+[00:12:43] la vision, mais te dire mais comment
+[00:12:44] faire en industrie, par exemple,
+[00:12:46] c'est un problème numérique ou comment ?
+[00:12:50] Pourquoi c'est pas un un problème qu'il
+[00:12:51] y a sur d'autres domaines que le
+[00:12:52] numérique ?
+[00:12:53] Parce qu'on sait je pense bien faire
+[00:12:55] dans l'industrie. On a toujours su
+[00:12:57] planifier. Alors ça c'était avant la
+[00:12:59] désindustrialisation parce que
+[00:13:00] maintenant je pense qu'on est un peu euh
+[00:13:02] on est dans un espèce de flou où euh où
+[00:13:04] on sait pas trop. Euh on te dit qu'on
+[00:13:06] construit des usines mais on sont ce que
+[00:13:08] c'est la l'industrie, c'est plein de
+[00:13:10] choses. C'est évidemment les gens mais
+[00:13:11] c'est aussi l'architecture électrique.
+[00:13:13] C'est comme pour les data centers. C'est
+[00:13:14] que le le problème c'est qu'on annonce
+[00:13:15] des data center et tu as le patron de
+[00:13:17] RTE qui te dit mais euh [rires] avant de
+[00:13:20] savoir où le câble
+[00:13:21] s'il vous plaît je voulais juste dire un
+[00:13:23] petit truc avant l'annonce.
+[00:13:25] Il Non il a dit un truc très pratique.
+[00:13:26] Il a dit avant de
+[00:13:26] x [raclement de gorge] 2 x 2 tous les
+[00:13:27] temps x 2. Voilà
+[00:13:29] il a dit avant de dévier ligne à 250000
+[00:13:31] V, je veux être certain que le produit
+[00:13:33] sera fait enfin que le projet va se
+[00:13:34] faire ce qui est une question légitime.
+[00:13:37] Mais pour donner un exemple d'un ce que
+[00:13:38] pourrait être un CTO c'est quelle est
+[00:13:39] l'architecture technique ? Elles sont
+[00:13:42] comme vous le savez chez Google dans
+[00:13:43] plein de boîtes, enfin j'imagine dans
+[00:13:44] toutes les boîtes qu'on a eu, on a des
+[00:13:45] langages spécifiques qu'on a utilisé, on
+[00:13:48] a on a une architecture, on se dit euh
+[00:13:50] si on a des milliers de gens qui vont
+[00:13:52] travailler dans pour l'État, quels sont
+[00:13:54] les logiciels ? Quels sont les langages
+[00:13:56] ? Quelles sont les architectures que la
+[00:13:58] Dinum qui est censé faire ça pour l'État
+[00:13:59] ? Déjà, la Dinume a beaucoup changé de
+[00:14:01] rôle et elle était dans une vision
+[00:14:02] différente. Je pense que la la vision de
+[00:14:05] la DIN, moi j'ai pas euh très fan avec
+[00:14:07] cette vision et je vais vous expliquer
+[00:14:08] pourquoi. Pour des raisons plus
+[00:14:09] politiques que techniques, c'est de dire
+[00:14:11] "On va concentrer le savoir-faire
+[00:14:13] technologique au cœur de l'État, y
+[00:14:15] compris le logiciel. Or euh la politique
+[00:14:18] si tu veux si demain on change de
+[00:14:20] gouvernement
+[00:14:21] tu as changé ça.
+[00:14:22] On a pouvoir énorme. Moi, j'ai toujours
+[00:14:24] cru alors c'est peut-être ce qui me fait
+[00:14:27] que j'ai eu parfois des des défis des
+[00:14:28] petits atomes crochus avec certaines
+[00:14:30] personnes, c'est que je suis à la fois
+[00:14:32] de l'internet libertaire des années 90.
+[00:14:36] C'estàd je ne crois pas à la au monopole
+[00:14:38] des grosses entreprises et je ne crois
+[00:14:40] pas au monopole de l'État dans la
+[00:14:41] technologie. Je crois beaucoup plus à la
+[00:14:43] décentralisation qui était la vision
+[00:14:45] initiale où chacun d'entre nous utilise
+[00:14:46] ces outils. Mais mais si tu veux le
+[00:14:48] manque de de vision d'architecture déjà,
+[00:14:52] on aurait dû se poser la question par
+[00:14:54] rapport à est-ce qu'on est-ce qu'on
+[00:14:55] développe en interne ou est-ce qu'on
+[00:14:57] fait on outsource à des SS2 ou à du
+[00:15:01] cloud ? Parce que à un moment donné ce
+[00:15:02] qu'on a fait c'est qu'on a outsourcé à
+[00:15:04] des clouder américains en passant par
+[00:15:07] des SS2 pour faire la transition pour
+[00:15:10] faire le euh ça c'est une question qui
+[00:15:13] est une question intéressante parce que
+[00:15:14] quand tu penses à ça, tu te dis moi je
+[00:15:16] me suis toujours dit il y a deux types
+[00:15:18] de personnes. Il y a une troisème un
+[00:15:19] troisème profil qui est le profil de
+[00:15:21] communication. Tu as des gens quand
+[00:15:23] quand ils ont une idée, ils se disent
+[00:15:26] c'est le modèle consultant, c'est euh
+[00:15:29] quels sont les produits qui vont
+[00:15:31] répondre à ma demande
+[00:15:33] et tu as des gens qui sont très bons
+[00:15:34] pour ça. Et puis tu as des gens dont je
+[00:15:37] pense qu'on est plutôt dans ses profils
+[00:15:38] qui même s'ils vont utiliser les
+[00:15:40] produits extérieurs se disent comment je
+[00:15:43] ferai le truc ? Ils sont capables de de
+[00:15:45] mentaliser d'une certaine manière la
+[00:15:46] façon dont on va le faire. Et à partir
+[00:15:48] de là, tu as des décisions. Tu peux te
+[00:15:49] dire ça on peut le faire ou ça on peut
+[00:15:51] pas le faire.
+[00:15:52] et et j'ai l'impression qu'en fait
+[00:15:55] euh les capacités que l'on a de faire
+[00:15:58] des choses ont été d'une certaine
+[00:16:00] manière retiré. On a dit par défaut, on
+[00:16:03] va toujours travailler avec et ça c'est
+[00:16:06] pas une vision qu'on a eu dans les
+[00:16:07] années 70 80 mais je rappelle toujours
+[00:16:09] que le Militel et Transpact. Transpack,
+[00:16:12] c'était le réseau X25, le Militel,
+[00:16:14] c'était le terminal et puis ensuite il y
+[00:16:15] avait toutes les grosses machines à part
+[00:16:17] des contrôles data, des IBM 36, enfin
+[00:16:20] des vieux des super ordinateurs
+[00:16:21] américains. tout les routeurs, les
+[00:16:25] câbles, le la le device avait été
+[00:16:27] fabriqué en France entre la entre
+[00:16:30] Grenoble, la Bretagne et et l'Alsace que
+[00:16:33] Steve Job la première fois qu'il a vu un
+[00:16:34] Militel, il a été tellement halluciné
+[00:16:36] parce qu'il a vu la poignée qui s'est il
+[00:16:38] a rendu hommage de Militel en fabriquant
+[00:16:40] son premier Mcintos avec une poignée
+[00:16:41] pour montrer d'ailleurs la blague c'est
+[00:16:43] quand il a fait vous rappeler le Mac
+[00:16:45] translucide
+[00:16:46] qui pesait une tonne, il a mis une
+[00:16:47] poignée qui ne marche pas parce que en
+[00:16:49] fait tu peux pas le lever mais il a il a
+[00:16:52] fait pour rendre hommage au premier Mac.
+[00:16:53] Donc c'était il a été vraiment fasciné
+[00:16:55] par ça. Et on avait cette compétence et
+[00:16:57] cette compétence en fait on a décidé à
+[00:16:59] un moment donné et je pense que c'est
+[00:17:02] vers les années 90 on a on a viré des
+[00:17:05] développeurs. Moi je me rappelle quand
+[00:17:06] j'étais à l'école et plein de gens que
+[00:17:07] je connaissais qui étaient dans des
+[00:17:09] écoles d'ingénieur, on leur disait mais
+[00:17:11] il faut surtout pas faire informaticien.
+[00:17:13] Tu viens d'apprendre l'informatique qui
+[00:17:14] est quand même un truc extraordinaire.
+[00:17:16] C'estàd que tu as appris l'informatique
+[00:17:17] par toi-même et ensuite tu vas à l'école
+[00:17:19] pour apprendre l'informatique.
+[00:17:20] Et pourquoi on leur a dit ça ? Qu'est-ce
+[00:17:21] qui s'est passé ?
+[00:17:22] C'est fou quand même. Enfin,
+[00:17:23] ben il s'est passé il s'est
+[00:17:24] [raclement de gorge] passé que des
+[00:17:26] grandes boîtes ont décidé d' out
+[00:17:27] hautsourcer. On a viré les
+[00:17:28] informaticiens. Je parle toujours de
+[00:17:30] désindustrialisation. Ça c'est c'est des
+[00:17:32] trucs à la Truque où on dit on va
+[00:17:34] outsourcer. Alors la raison officieuse
+[00:17:37] c'est que les grands patrons ne
+[00:17:38] voulaient plus parler avec les
+[00:17:39] syndicats. Quand tu es en quand tu as
+[00:17:41] haute source en Chine, tu as plus de bah
+[00:17:42] de plus de problème dans les syndicats
+[00:17:43] et la deuxième chose c'est qu'on a viré
+[00:17:45] les informaticiens. Ça c'est la
+[00:17:46] dénumérisation et les meilleurs sont
+[00:17:48] tous partis dans la Silicon Valallé.
+[00:17:49] C'est pour ça qu' une grande partie des
+[00:17:50] gens que je citais dans mon rapport
+[00:17:52] quand je suis arrivé à S la première
+[00:17:53] chose que j'ai découvert
+[00:17:54] les français français partout des
+[00:17:56] français des Allemands et les gens mais
+[00:17:58] tu vois je dis toujours en rigolant je
+[00:18:00] suis parti en qu alors la première fois
+[00:18:02] je suis parti pour le lancement de je
+[00:18:04] fais mon Burning Man j'étais jadé à
+[00:18:05] l'époque j'étais radio Nova donc j'étais
+[00:18:06] dans un truc complètement underground
+[00:18:07] [rires]
+[00:18:08] la deuxième fois je suis parti pour
+[00:18:09] faire
+[00:18:10] les cheveux longs bouclés non c'était
+[00:18:11] quoi le
+[00:18:13] euh la deuxième fois je suis parti comme
+[00:18:15] j'étais pris en c'est mon un stage qui
+[00:18:19] est devenu mon mon premier job là-bas et
+[00:18:20] je partais en disant je suis un des
+[00:18:22] meilleurs, j'ai monté tout la toute
+[00:18:24] l'infrastructure d'alphonie, je sur mes
+[00:18:26] strises et tout, je pensais dans le top,
+[00:18:28] tu vois top 10 15, j'arrive là-bas et je
+[00:18:31] me dis je suis le dernier des nuls. J'ai
+[00:18:33] découvert des claudes codes humains.
+[00:18:34] C'estàd que que tu fais
+[00:18:36] des cl en fait
+[00:18:39] tu fais un truc toi toi tu le fais en 2
+[00:18:42] jours ou de semaines et les gens j'avais
+[00:18:45] un boc qui était mon Gill qui était mon
+[00:18:47] qui m'avait hosté il était en train de
+[00:18:49] résoudre un problème en train de faire
+[00:18:50] les meilleures quiches Lorenes que
+[00:18:51] j'avais jamais mangé en faisait 10 parce
+[00:18:53] qu'on faisait un dîner et en même temps
+[00:18:55] il me disait on peut faire ça et je me
+[00:18:56] dis en fait non seulement les
+[00:18:57] multitâches code parce que ça Claude
+[00:18:59] Code il sait pas faire les quich loren
+[00:19:01] encore et et c'est là que j'ai découvert
+[00:19:04] quand tu avais un monde d'une
+[00:19:06] compétence. En fait, j'ai on était des
+[00:19:07] artisans et là-bas c'était des
+[00:19:09] industriels. Et le truc qui moi m'a qui
+[00:19:12] a changé ma vie, c'est que un jour
+[00:19:14] j'étais dans une de réunion et les gens
+[00:19:17] alors tous sont mê brillantissime. C'est
+[00:19:19] vraiment les les développeurs comme tu
+[00:19:20] as, ils ont ensuite fait Google, c'est
+[00:19:23] les gens qui avaient fait le Thomson The
+[00:19:24] Je sais pas si vous rappelez ordinateur.
+[00:19:25] Hm hm.
+[00:19:26] Euh Alain de Pulche notamment qui avait
+[00:19:28] réécrit le basique qui était tellement
+[00:19:30] mieux écrit, il a réécrit le basique de
+[00:19:31] Microsoft que Bill Gates a été obligé
+[00:19:33] d'embaucher un traducteur en français
+[00:19:35] pour lire le code. C'était en fait
+[00:19:37] c'était ce niveau de brillance. Oui, il
+[00:19:39] avait mis des commentaires en français.
+[00:19:40] Oui. Et euh et parce qu'il trouvait que
+[00:19:43] il était pas assez élégant. Enfin,
+[00:19:44] c'était c'est le il faut relire. Il y a
+[00:19:46] un bouquin qui est sorti sur l'histoire
+[00:19:47] de Th. C'est extraordinaire parce que le
+[00:19:50] type qui en parle, je crois que c'est
+[00:19:51] Michel Leduc, reparle de comment la
+[00:19:54] France a perdu le vidéodisque. On avait
+[00:19:57] le la meilleure technologie parce que
+[00:19:59] les lobbistes qui partaient dans les
+[00:20:01] réunions internationales ne parlaient
+[00:20:02] pas français, ne parlait pas anglais. Ça
+[00:20:04] ça les faisait chier. Et
+[00:20:05] bah de de vidéo disque needs the no to
+[00:20:08] win.
+[00:20:09] [rires]
+[00:20:10] Ouais.
+[00:20:13] Yes.
+[00:20:18] Le laser disque pardon c'était même pas
+[00:20:19] oui c'était
+[00:20:21] qui a gagné le truc. Mais donc tu
+[00:20:23] arrives là-bas et moi la cette réunion
+[00:20:24] qui a changé ma vie c'est qu'un jour je
+[00:20:26] parle avec des gens qui sont mais
+[00:20:27] extrêmement brillants et je sais plus
+[00:20:30] pourquoi on parle d'un problème product
+[00:20:32] et je dis mais pourquoi on fait pas
+[00:20:33] comme ça ? Et tout le monde me regarde,
+[00:20:37] elle me dit "Ah génial !" Et et ce qui
+[00:20:39] m'a m'a choqué, c'est la semaine d'après
+[00:20:41] euh tous les gens qui était mais je
+[00:20:44] vraiment un niveau au-dessus euh dans
+[00:20:46] dans le code venez me voir pour me
+[00:20:47] montrer ce qu'ils avaient fait et me
+[00:20:49] demander ce que j'en pense. Et soudain,
+[00:20:50] je me suis dit waouh ! Et en fait, euh
+[00:20:53] déjà, j'ai appris j'ai appris deux
+[00:20:54] choses à ce moment-là. La première,
+[00:20:55] c'est que euh j'ai toujours adoré le
+[00:20:59] product,
+[00:21:00] j'aimais le code, mais j'adorais le
+[00:21:01] product, la mise en œuvre. Et la
+[00:21:02] deuxième, c'est que et ça je l'ai appris
+[00:21:06] après pour mes start-up et on l'a tous
+[00:21:07] appris, c'est qu'on peut travailler,
+[00:21:09] c'est même un honneur de travailler, tu
+[00:21:10] vois, avec des gens bien brillants, mais
+[00:21:14] la seule chose que tu dois faire en en
+[00:21:16] contrepartie,
+[00:21:17] c'est d'avoir une vision claire et
+[00:21:19] d'amener le talent,
+[00:21:21] c'est brillant à son tour, quoi.
+[00:21:22] [grognement]
+[00:21:22] Ça c'est
+[00:21:24] Non, parce que justement, c'est un peu
+[00:21:25] le la blague de que Steve, tu fais
+[00:21:27] souvent, mais tu disais parfois, on va
+[00:21:28] dire il y a une dizaine d'années quand
+[00:21:29] tu étais tech et que tu allais voir des
+[00:21:30] investisseurs ou des machins c'est la
+[00:21:31] blague ? Oui oui, c'est tu es
+[00:21:33] l'ingénieur de qui ? Tu vois ?
+[00:21:34] Vous êtes l'ingénieur de qui monsieur ?
+[00:21:36] Voilà, c'est un peu ça. Et voilà. Et
+[00:21:38] maintenant 12 ans après, l'écosystème 13
+[00:21:40] ans après l'écosystème a changé. Tu
+[00:21:41] sais, il y a eu ce chiffre un peu de
+[00:21:42] l'Europe dépense 280 milliards vers le
+[00:21:47] logiciel extraterritorial,
+[00:21:48] principalement US.
+[00:21:49] Mais tu vois aujourd'hui et toi tu as
+[00:21:50] une thèse dans ton un tes derniers
+[00:21:52] articles là, il y a trois scénarios
+[00:21:54] quoi. Trois scénarios possibles. Tu
+[00:21:56] c'est quoi déjà ? C'est le grand
+[00:21:58] découplage.
+[00:21:59] Ah oui, pour la raison. enchérissement,
+[00:22:01] c'est ça
+[00:22:02] en fait. La la question souvent qu'on
+[00:22:03] pose alors la souveraineté numérique
+[00:22:04] alors ça euh moi j'avais une vision
+[00:22:06] beaucoup plus euh moi je dis déjà quand
+[00:22:08] on parle souverain c'est ce qu'on aurait
+[00:22:09] dû faire il y a 15 ans 20 ans. On a dû
+[00:22:11] écouter euh voilà on était souverain
+[00:22:13] dans plein de trucs euh il nous manquait
+[00:22:15] un browser et puis on est et et un et
+[00:22:17] des OS on en a eu parce qu'il y a eu
+[00:22:18] Mandrag joli cla enfin plein de plein de
+[00:22:20] trucs mais on avait les moyens
+[00:22:21] mais tu sais comment on dit le le
+[00:22:22] meilleur le premier meilleur moment
+[00:22:24] c'était il y a 15 ans. Le second
+[00:22:25] meilleur moment c'est maintenant quoi.
+[00:22:26] Plant arbre le meilleur moment pour
+[00:22:28] planter un arbre c'était il y a 15 ans.
+[00:22:29] Le deuxième meilleur moment c'est
+[00:22:30] maintenant.
+[00:22:30] Et ben la souveraineté aussi. la
+[00:22:32] résience aussi. Attends, faire
+[00:22:34] mais Coluch disait en fait le le
+[00:22:36] meilleur moment où tu vois le mur c'est
+[00:22:37] quand tu es juste devant [rires]
+[00:22:39] big aussi. C'est c'est au pied du mur
+[00:22:41] qu'on voit le mur que tu vois le mieux
+[00:22:42] le mur.
+[00:22:43] Ouais mais vaut mieux si tu es col
+[00:22:44] bigar.
+[00:22:45] Ouais. Oui.
+[00:22:46] Chacun il a eu sa grande époque c'est
+[00:22:48] Big il a eu il a il a eu sa grand époque
+[00:22:51] il a eu sa grande époque Big
+[00:22:52] c'est au pied du mur qu'on voit le mieux
+[00:22:55] le mur hein
+[00:22:56] et et donc en fait le la question
+[00:22:58] pourquoi la souveraineté tu as trois
+[00:22:59] sujets en fait qui sont le le premier
+[00:23:02] effectivement c'est le la possibilité de
+[00:23:06] découplage. Moi j'y ai jamais cru. Là,
+[00:23:08] il y avait une interview de Bill Gates
+[00:23:11] pour la télé suédoise qui disait "Avec
+[00:23:13] cette administration, on peut peut tout
+[00:23:15] imaginer." Découpelage. Ça veut dire
+[00:23:17] quoi ? C'està dire que on coupe un peu
+[00:23:18] comme ce s'est passé en Russie, on coupe
+[00:23:19] les services quoi.
+[00:23:20] Ce qui s'est passé en Iran puisque vous
+[00:23:21] rappelez il y a quelques années, ils ont
+[00:23:23] coupé GitHub, ils ont coupé tous les
+[00:23:25] services clés, GitLab, tous les services
+[00:23:26] de développement.
+[00:23:29] Tu me coupes Swift, Visa, Mastercard, tu
+[00:23:32] coupes tu coupes pas Gitab et Git
+[00:23:33] là-bas. Attention hein.
+[00:23:34] Mais c'est ce qu' fait en Iran. Nous
+[00:23:35] nous je souviens sur VLC, on a reçu des
+[00:23:36] mails de d'Iraniens nous demandant
+[00:23:38] est-ce que vous allez couper ?
+[00:23:40] Ouais. Voilà. Je connais des Iraniens
+[00:23:42] qui commitent sur GitHub. VPN Oui mais
+[00:23:44] avec VPN truc comme ça. Ou
+[00:23:46] oui bien sûr mais ce que je veux dire
+[00:23:47] c'est que et là ils ont fait une
+[00:23:49] expérimentation beaucoup plus large
+[00:23:51] semble-t-il mais pas documenté. Donc je
+[00:23:53] préfère j'aime bien parler de ce que je
+[00:23:54] connais. Pour l'instant j'avoue que j'ai
+[00:23:56] il y a il y a beaucoup d'informations
+[00:23:57] contradictoires et puis en plus tu as
+[00:23:58] une administration à la différence des
+[00:24:00] précédentes où tu peux absolument pas
+[00:24:01] croire un mot de ce qu'il dit. Donc
+[00:24:03] c'est très compliqué. Donc tu as cette
+[00:24:05] idée de découplage
+[00:24:06] euh le kill switch. Euh moi je pense que
+[00:24:08] c'est il y a beaucoup de fantasmes
+[00:24:09] là-dessus parce que couper l'internet
+[00:24:11] c'est compliqué mais en même temps euh
+[00:24:13] tu peux très bien imaginer des sujets en
+[00:24:15] plus comme vous le savez si euh tous les
+[00:24:18] systèmes de login sont en fait hébergés
+[00:24:20] aux US même si les données sont en
+[00:24:22] Europe. Donc donc il y a a un vrai un
+[00:24:24] vrai sujet.
+[00:24:25] Mais mais ce que je veux dire c'est on
+[00:24:26] serait résilient sur un truc comme ça ?
+[00:24:27] prendre enfin tu vois s'il coupe Google
+[00:24:29] Cloud Microsoft Office
+[00:24:31] ça dépend combien de temps si c'est du
+[00:24:32] jour au lendemain ou si s'il te dit
+[00:24:33] c'est au 1er janvier hein
+[00:24:35] ouais puis ça dépend aussi enfin il y a
+[00:24:37] aussi le côté pour eux hein
+[00:24:38] oui là ouais
+[00:24:40] qu' coupe les virement ça fait mal à
+[00:24:41] tout le monde hein dans l'histoire
+[00:24:43] j'y crois pas parce que c'est une
+[00:24:44] machine à imprimer les billets gratos
+[00:24:46] qui rapporte du cas je pense que
+[00:24:47] l'Europe c'est c'est majeur pour la pour
+[00:24:49] les la consolidation des revenus quand
+[00:24:51] tu regardes toutes les tous les chiffres
+[00:24:52] de revenus des différents bigtech tu dis
+[00:24:55] c'est c'est une casche machine pourquoi
+[00:24:56] la fermer
+[00:24:58] Ce que je crois plus, c'est à la ce que
+[00:24:59] j'appelle la techo. Enfin, c'est un
+[00:25:00] terme qui est qui existe aux US. Euh
+[00:25:03] c'est l'idée en fait que les prix vont
+[00:25:04] vont monter. On l'avait VMware, je me
+[00:25:06] rappelle qu'on en parlait à certains
+[00:25:07] d'entre nous. Enfin, nous on a
+[00:25:08] l'habitude de Broadcom
+[00:25:11] [rires] Broadcom
+[00:25:12] donc tu sais, on avait à l'époque de
+[00:25:14] Jolic, on avait discuté avec Broadc, on
+[00:25:16] avait d'ailleurs une puce avec qu'on
+[00:25:18] avait sur le jolly book et et
+[00:25:20] franchement à l'époque d'ailleurs les
+[00:25:22] pièces c'était pas Broadcom entre
+[00:25:23] parenthèses, c'était Nvidia qui avait
+[00:25:24] une politique avec l'open source qui
+[00:25:25] était très voilà, c'est intéressant de
+[00:25:27] les voir maintenant parler d'open source
+[00:25:28] first mais bon euh et donc si tu
+[00:25:31] broadcom ils sont connus chaque contrat
+[00:25:33] le prompte c'est plus cher. Ouais
+[00:25:35] ouais plus cher.
+[00:25:36] Non mais mais
+[00:25:37] plus cher c'est ça fait très mal.
+[00:25:38] Ouais Vware
+[00:25:39] parce que Vmware V si on raconte un peu
+[00:25:41] RotC a racheté VMware 65 milliards ce
+[00:25:44] qui était assez cher pour VMware à
+[00:25:46] l'époque même si VMW c'est une belle
+[00:25:47] boîte mais c'est un une technologie qui
+[00:25:49] est tellement cœur que ils ont faut les
+[00:25:51] rentabiliser les 65 milliards. Donc ils
+[00:25:53] ont multiplié les contrats par de par 4
+[00:25:55] par 8 parfois c'est enfin il y avait les
+[00:25:58] il y a des des DSI en France qui ont
+[00:26:00] attaqué en justice VMware pour position
+[00:26:02] abusive de contrat. Enfin ce que je veux
+[00:26:04] dire, ça a été un gros sujet. Il y a des
+[00:26:06] DSI qui ont mis l'argent de l'année dans
+[00:26:09] la l'augmentation de la [rires] licence
+[00:26:10] VMW. Euh mais c'est pas fin il le font.
+[00:26:13] Moi moi la question moi la question
+[00:26:15] c'est que
+[00:26:16] enfin je veux dire aujourd'hui il y a
+[00:26:17] enfin il y a KVM donc euh
+[00:26:19] Proxbox
+[00:26:20] tu rêves.
+[00:26:21] Ouais non enfin c'est quoi du coup le
+[00:26:23] parce que il y a Vess Prox
+[00:26:25] mais quand il en va de tout quand il en
+[00:26:27] va de crever
+[00:26:28] pour en avoir fait plein pour en avoir
+[00:26:30] fait plein en fait VMware la partie qui
+[00:26:32] est vraiment pure hyperviseur
+[00:26:34] c'est quoi ESX tu parles ? En fait,
+[00:26:36] c'est assez petit, c'est que tu as
+[00:26:37] l'hyperviseur mais en fait après, tu as
+[00:26:39] tout ce qu'on tu vas appeler
+[00:26:40] l'orchestrateur qui va pouvoir
+[00:26:41] orchestrer toutes tes VM, faire la
+[00:26:43] migration d'une VM à l'autre. Quand tu
+[00:26:45] fais une migration, tu es sûr que tu
+[00:26:47] perds aucun paquet réseau. Donc tout tu
+[00:26:49] as toute la gestion réseau, tu as euh
+[00:26:50] toute la partie du backup de TVM qui est
+[00:26:52] lié. Tu as toute la partie et en fait
+[00:26:54] c'est
+[00:26:54] toute la constellation en fait.
+[00:26:55] En fait, c'est la constellation. faire
+[00:26:57] une migration pure de de du VM VMware en
+[00:27:01] un truc qui va être compatible Virtual
+[00:27:03] Box ou euh QMU, KVM ou euh ou Xen.
+[00:27:09] C'est un peu différent mais c'est assez
+[00:27:10] simple mais après il faut tout
+[00:27:11] rebrancher et donc en fait tuas en fait
+[00:27:13] c'est quasiment c'est quasiment il faut
+[00:27:15] vous dire que VMOR c'est toute
+[00:27:17] l'infrastructure du Yas c'est pas juste
+[00:27:20] l'hyperviseur et pour parler de de ça
+[00:27:22] moi j'en ai parlé pas mal avec des gens
+[00:27:24] que je connais bien chez VMare. Alors
+[00:27:25] pour plein de raisons, moi c'est une
+[00:27:26] boîte que j'ai toujours détesté donc ça
+[00:27:28] me fait hyper ça me fait hyper plaisir.
+[00:27:30] C'est le oracle virtu. Non, c'est pas
+[00:27:32] ça. Ouais, c'est pas ça. C'est qu'en
+[00:27:33] fait je trouve qu'ils ont ils ont violé
+[00:27:35] la GPL sur le noyau Linux avec des avec
+[00:27:38] des éléments de mauvaise foi que seul
+[00:27:42] comment s'appelait cette boîte TCO là
+[00:27:44] dans tu sais
+[00:27:45] Oui. Ben c'est qu' avait avec SC Linux
+[00:27:47] là.
+[00:27:47] Voilà exactement.
+[00:27:51] VM ils ont toujours été pour moi d'une
+[00:27:53] très [rires] très très mauvaise
+[00:27:56] foi vraiment en violant beaucoup de
+[00:27:59] trucs en open source. Donc ça fait
+[00:28:00] longtemps que moi j'aime pas trop cette
+[00:28:01] boîte. Euh et euh là ça me fait plaisir
+[00:28:03] un peu de le voir. Euh mais j'ai quand
+[00:28:05] même des contacts chez eux et ils m'ont
+[00:28:06] expliqué que là l'augmentation elle est
+[00:28:08] pas finie parce qu'en fait ils avaient
+[00:28:09] des ils avaient des euh des modèles un
+[00:28:12] petit peu de combien ils allaient perdre
+[00:28:13] de clients parce que tu sais tu tu fais
+[00:28:16] deux fois x 2 en prix en moyenne et que
+[00:28:17] je perds 20 % de clients. Bah
+[00:28:19] franchement en fait c'est pas mal hein.
+[00:28:21] Je me suis fait pas plus 100 % mais plus
+[00:28:23] 70 % plus 80 %. Et en fait le ce qu'ils
+[00:28:26] ont remarqué c'est qu'en Europe euh le
+[00:28:28] découplage il est beaucoup plus faible
+[00:28:30] que ce qu'ils avaient. Et donc en fait
+[00:28:31] ils ont perdu que 5 à 8 % de contrats au
+[00:28:34] lieu des vin qu'ils avaient qu'ils
+[00:28:35] avaient euh euh et donc ils vont encore
+[00:28:37] augmenter plus cher. C'est que en fait
+[00:28:39] il même eux sous-estimai euh que la
+[00:28:43] façon dont les gens étaient habitués à
+[00:28:45] utiliser du VM. Donc ça va à nouveau
+[00:28:46] augmenter
+[00:28:47] et et moi il y avait un j'ai discuté
+[00:28:48] avec quelqu'un qui parle de ces sujets
+[00:28:50] de résilience et il faisait un pari un
+[00:28:52] peu fou mais il disait le prochain IBM
+[00:28:55] avec les mainfame est-ce qu'on va pas
+[00:28:57] avoir un deuxième VMware avec un rachat
+[00:28:59] potentiellement de des la partie BM qui
+[00:29:01] va faire exposer le truc les prix des
+[00:29:04] des mainframes avec bah des licences
+[00:29:07] enfin même si c'est en local he mais tu
+[00:29:08] sais ils sont quand même maintenus par
+[00:29:09] IBM tout ça sur Crédit Agricol sur
+[00:29:13] société générale enfin sur tout le
+[00:29:15] système bancaire enfin Voilà, il y avait
+[00:29:16] un il y avait une OPA potentiellement
+[00:29:18] sur sur IBM quoi. Le problème c'est que
+[00:29:19] même si tu veux pas le faire, quand tu
+[00:29:22] vois le prix de la rame, quand tu vois
+[00:29:24] le prix de de l'énergie,
+[00:29:27] alors on a de la chance nous en Europe
+[00:29:28] et les États-Unis aussi enfin sont même
+[00:29:30] si c'est un marché connecté
+[00:29:31] mondialement, ils ont ils ont
+[00:29:34] quand tu vois le le le risque même de la
+[00:29:38] de l'export, enfin tu tu te rends compte
+[00:29:40] qu'en fait ce qui se passe avec le D3
+[00:29:42] d'Ormous et les différents D3, c'est
+[00:29:43] qu'en fait le commerce international
+[00:29:46] n'est plus assurable au sens propre.
+[00:29:48] C'est une des raisons d'ailleurs pour
+[00:29:49] lesquelles les bateaux ne partent pas
+[00:29:51] parce qu'ils ne sont pas assurés ce que
+[00:29:53] les assurances disent. Nous, on vous
+[00:29:54] assure contre un risque un sur temps si
+[00:29:56] c'est pas un missile.
+[00:29:58] On vous assure contre une vague
+[00:29:59] [grognement] célérate mais pas contre un
+[00:30:00] C'est quoi la ligne là ? Là
+[00:30:03] c'est sur la tranche quand tu refermes
+[00:30:04] le contrat, il y a marqué les guerres
+[00:30:06] pas assurées, tu vois. Non mais tu
+[00:30:07] rigoles mais il y a des gens qui ont dit
+[00:30:09] euh que pour certains d'Atlast Center
+[00:30:10] dans les assurances cette notion n'était
+[00:30:14] jamais envisagé qu'aujourd'hui elle
+[00:30:16] c'est ce qui se passait là sur les data
+[00:30:18] centers qui ont été détruits. Euh c'est
+[00:30:21] àoub
+[00:30:21] c'est foutu parce que bah
+[00:30:23] le backup est pas c'est pas partie de
+[00:30:24] l'assurance quoi.
+[00:30:25] Bah le backup c'est genre bonjour la
+[00:30:27] ligne du missile comment ça [rires]
+[00:30:29] missile enfin est-ce queil y a un modèle
+[00:30:30] d'assurance qui tient compte d'un
+[00:30:31] missile tu vois ? Non.
+[00:30:32] Et tu sais qu'ils ont tapé les trois
+[00:30:34] zones. Ils ont tapé les trois zones tr
+[00:30:37] sais. Non mais euh et ce qui pose une
+[00:30:39] question que je peux dans parler dans
+[00:30:41] une de de mes newsletters, c'est que
+[00:30:43] effectivement tu as euh tu as la dualité
+[00:30:47] des data center où maintenant tu as les
+[00:30:49] possiblement des choses militaires,
+[00:30:50] possiblement des choses civiles. Donc ça
+[00:30:52] veut dire que si tuas un data center
+[00:30:54] dans une ville, il devient une
+[00:30:55] potentiellement une cible d'attaque
+[00:30:57] terrorise. Donc en fait tu on rentre
+[00:30:59] dans un monde où on n pas prévu ces ces
+[00:31:01] chosesl et c'est pour revenir à la à la
+[00:31:04] cette deuxième partie, moi je pense que
+[00:31:06] pour plein de raisons le prix va monter
+[00:31:08] même si les gens ne voulaient pas le
+[00:31:09] monter, il montent tout seul. Et tu as
+[00:31:11] les licences copilote Gini enfin
+[00:31:13] workspace enfin tu vois qui t'impose
+[00:31:15] maintenant dans les c'est le truc tu
+[00:31:16] payais 5 dollars maintenant tu payes 30
+[00:31:18] dollars ou 60 dollars
+[00:31:20] et et 100 dollars Claude et tu as donc
+[00:31:22] ça c'est le deuxième scénario et le et
+[00:31:23] le troisième qu'on connaît tous c'est la
+[00:31:25] question de l'extratoralité
+[00:31:27] extra territorialité du droit la loi
+[00:31:31] plus difficile à dire qu'à faireas tuas
+[00:31:33] de
+[00:31:33] c'est un mot horrible extrême
+[00:31:35] franchement
+[00:31:36] mais qui marche bien qui est c'est tu as
+[00:31:38] tu as en gros tu as deux lois tu as la
+[00:31:40] tu as le cloud C'est pour tout ce qui
+[00:31:41] est civil là, c'est le département de la
+[00:31:42] justice qui est désormais désormais dans
+[00:31:45] les mains de Trump. C'est son avocat
+[00:31:47] personnel qui qui est incharge pour
+[00:31:49] l'instant. On verra ce que ça va donner.
+[00:31:51] Et tu as la FISA. FISA, on oublie, c'est
+[00:31:53] une loi qui date de la guerre froide qui
+[00:31:54] est qui est née après le le scandale du
+[00:31:57] Watergate à l'époque où la CIA faisait
+[00:31:59] n'importe quoi et on leur a dit
+[00:32:00] maintenant vous pouvez continuer de
+[00:32:02] faire d'espionner les Russes mais il
+[00:32:03] faut un il faut un une cour un cadre
+[00:32:07] légal. Et ce cadre légal qui est
+[00:32:10] quasiment à service, c'est que tu peux a
+[00:32:13] été transféré en fait quand l'internet
+[00:32:15] est arrivé. C'est le système légal extra
+[00:32:19] extraterritorial des États-Unis
+[00:32:20] s'appliqué à l'internet. Donc accéder
+[00:32:22] aux données. Alors là c'est plus de
+[00:32:24] l'espionnage ou des trucs de
+[00:32:26] surveillance.
+[00:32:27] Mais ça veut donc dire qu'aujourd'hui si
+[00:32:28] tes données clients, ce que j'aime quand
+[00:32:31] tu dis entreprise, tu as les données de
+[00:32:33] tes clients sont potentiellement
+[00:32:35] accessibles d'une façon ou d'une autre.
+[00:32:38] C'est un risque que tu que tu ne peux
+[00:32:41] plus te permettre. Et donc pour ces
+[00:32:42] trois raisons, il faudrait la
+[00:32:43] souveraineté. Maintenant, la question
+[00:32:44] qu'on se pose tous ici et c'est est-ce
+[00:32:47] qu'on est capable ? Moi, je voyais les
+[00:32:48] gens de de de Vates, tout le monde après
+[00:32:52] VMware, tout le monde fonce. Euh
+[00:32:54] certains des gens qui ont été ignorés
+[00:32:56] aujourd'hui depuis des années, même les
+[00:32:58] opérateurs de soit Skyway, au VH, à
+[00:33:00] moment donné, tu vois, c'était euh
+[00:33:02] c'était pas c'était peut-être moins
+[00:33:04] moins bien vu. Et maintenant tout le
+[00:33:07] monde veut se précipiter. Donc tu as un
+[00:33:08] autre problème maintenant, c'est comment
+[00:33:10] tu vas gérer le flux de gens qui euh
+[00:33:13] parce qu'en plus il faut embaucher, il
+[00:33:14] faut il faut gérer enfin il faut
+[00:33:16] délivrer ce que tu vends. Donc tu as tu
+[00:33:18] as un double problème.
+[00:33:19] Ouais. Mais [raclement de gorge] ce que
+[00:33:20] tu disais, c'est que au VH ou Scaleway
+[00:33:21] peuvent amener 30 % du PIB enfin en tout
+[00:33:25] cas tu vois en terme de absorber sur
+[00:33:28] l'infra ou même tu sais on parlait de
+[00:33:30] Proton ça dépendra du prix de la RAM.
+[00:33:33] Ouais
+[00:33:33] ouais, c'est un autre ça c'est un vrai
+[00:33:34] sujet. C'est là où je trouve que
+[00:33:36] et du lead time
+[00:33:37] Ouais que si tu as 20 millions de
+[00:33:39] français qui partent de Gmail pour aller
+[00:33:40] sur un mail un peu plus souverain, enfin
+[00:33:42] ils sont pas est-ce qu'ils sont près de
+[00:33:43] l'autre côté, tu vois. C'est c'est
+[00:33:46] compliqué. Enfin, non ce que je veux
+[00:33:47] dire. Mais c'est pour ça que la question
+[00:33:48] que je te posais, c'était est-ce que
+[00:33:49] c'est le découpage, il est en une
+[00:33:50] semaine et en ou en 6 mois ? Parce qu'en
+[00:33:52] fait gérer gérer 20 millions de mail si
+[00:33:54] tu as 20 millions de français qui si tu
+[00:33:56] me dis au 1er janvier 2027 il y a 20
+[00:33:58] millions de mail
+[00:34:00] le gérer 2 3 mois tu vois tu vas
+[00:34:03] accélérer tu sais le business case et
+[00:34:05] cetera donc ça va ça va ça va être
+[00:34:07] faisable c'est pour ça qu'il y a un
+[00:34:08] problème toujours de business case c'est
+[00:34:10] qu'en fait les investissements on a la
+[00:34:12] compétence technique mais il faut il
+[00:34:13] faut y aller quo
+[00:34:14] j'ai une question pour vous là-dessus je
+[00:34:15] sais pas pour vous mais il fut un temps
+[00:34:17] où la poste tous les opérateurs
+[00:34:19] téléphoniqu tous les opérateurs internet
+[00:34:21] qu'on a des des clubs internet machin
+[00:34:24] les PTT
+[00:34:24] avaient tous un email. Donc
+[00:34:26] techniquement en théorie on a tous un
+[00:34:28] email
+[00:34:30] chez un de ces acteurs. Pourquoi les
+[00:34:31] gens les utilisent pas ? Parce que les
+[00:34:34] euh parce qu'en plus moi je Alors ça
+[00:34:35] c'est un des de mes euh
+[00:34:37] parce que c'était adresse poubelle en
+[00:34:38] fait.
+[00:34:41] On a reçu des on a reçu des commentaires
+[00:34:42] de des des auditeurs qui nous ont envoyé
+[00:34:44] des caramil tu vois pour montrer qu'ils
+[00:34:45] avent gardé des 25 ans.
+[00:34:46] Change plus d'opérateur que de que
+[00:34:48] d'email. Ton email c'est ton identité.
+[00:34:51] perdure.
+[00:34:52] Et toi, tu penses pas que les gens
+[00:34:53] utilisent Gmail parce qu'ils ont
+[00:34:54] l'impression que c'était souple pour la
+[00:34:55] recherche pour
+[00:34:56] Non, attends. Ah, je te rappelle, je me
+[00:34:58] souviens pourquoi tout le monde shift
+[00:34:59] sur Gmail, c'était unlimited space alors
+[00:35:02] que tu étais à 5 m ou 100 M de l'autre
+[00:35:04] côté et tu avais avais et tu avais ton
+[00:35:07] oncle là, l'oncle qui t'envoyait des
+[00:35:09] chaînes de PowerPoint pour faire des
+[00:35:10] blagues et qui envoyait à tout le monde
+[00:35:12] et tout le monde se faisait pourrir ses
+[00:35:13] emails et de l'autre côté, il te dit "Ah
+[00:35:15] bah, c'était infini quasiment." C'était
+[00:35:16] Ouais longtemps parce que
+[00:35:18] non mais surtout euh euh Gmail c'était
+[00:35:22] enfin c'est 2004 he tu vois moi en tout
+[00:35:23] cas j'étais j'étais invité c'était la
+[00:35:25] betta privée machin
+[00:35:26] euh tu
+[00:35:29] il y avait quand même la killer feature
+[00:35:31] de Gmail toujours aujourd'hui c'était la
+[00:35:33] vue en conversation le Shad view c'était
+[00:35:35] les seuls à faire ça au début
+[00:35:36] ouais
+[00:35:37] après il y a eu toute la partie
+[00:35:38] recherche et donc du coup
+[00:35:39] désorganisation et cetera mais à la base
+[00:35:42] le la vue se tu noteras c'est que
+[00:35:45] aujourd'h aujourd'h l'Ule était pas mal
+[00:35:49] aujourd'hui il y a quand même et même en
+[00:35:51] open source tu n'as rien qui s'en
+[00:35:53] rapproche mais genre rien rien rien qui
+[00:35:56] se rapproche de de du du client mail web
+[00:36:00] Gmail quoi.
+[00:36:00] D'accord. Mais si je fais si je faisais
+[00:36:01] l'avocat du diable euh j'ai commencé à
+[00:36:03] utiliser
+[00:36:04] Don Beville Don Beille en parlant de
+[00:36:05] Google. J'ai commencé à utiliser Claude
+[00:36:08] pour les emails et donc je me dis est-ce
+[00:36:11] que quelqu'un va nous faire un post fixe
+[00:36:14] ? Ouais.
+[00:36:15] Alors le le backend par contre le
+[00:36:16] backend
+[00:36:17] en MCP tu le connectes à Claude et en
+[00:36:19] fait il te prépare tes mails, il te lit
+[00:36:21] tes trucs parce que c'est ça la nouvelle
+[00:36:23] interface non ? Ouais ben ça tu faisais
+[00:36:25] avec ton MacBook Néo tu enfin en tout
+[00:36:26] cas c'est ce que tu dis dans ton poste
+[00:36:27] tuas MacBook Néo Cloud code enfin cloud
+[00:36:30] cloud coworkevient
+[00:36:32] le tu as connu tu sais c'est le client
+[00:36:34] lourd
+[00:36:35] ou le cent léger le cent lourd le client
+[00:36:38] léger tu vois
+[00:36:39] le backend le [raclement de gorge]
+[00:36:40] backend mail c'est le truc qui est bien
+[00:36:42] réglé et on sait faire tu as des gens
+[00:36:45] qui gèrent des millions des millions de
+[00:36:46] mails et en open source
+[00:36:49] et là où les les Américains et c'est
+[00:36:51] pour ça que c'est toi toi qui a cette
+[00:36:52] fibre là et et tu es un des seuls à nous
+[00:36:54] parler produit. En fait, c'est le
+[00:36:56] problème, c'est une question produit,
+[00:36:57] c'est une question d'interface, c'est
+[00:36:59] une question d'avoir un email qui gère.
+[00:37:01] Et aujourd'hui,
+[00:37:02] bah en Europe, il y a quand même pas
+[00:37:03] beaucoup d'alternatives. Tu
+[00:37:04] vois, ça c'est un peu mon truc que je
+[00:37:06] trouve un peu dommage sur ces sujets-là,
+[00:37:09] c'est que Proton par exemple,
+[00:37:11] ouais,
+[00:37:11] tu vas pas sur Proton parce que c'est
+[00:37:13] bien, tu vas sur Proton parce que c'est
+[00:37:15] privé. enfin qui va pour des raisons euh
+[00:37:17] qui n'ont pas lié au produit, qui sont
+[00:37:19] liés à son implémentation
+[00:37:20] euh ce qui est très valable hein, mais
+[00:37:23] si tu veux euh ma mère va pas aller sur
+[00:37:27] euh Proton Mail euh euh pour des raisons
+[00:37:30] de privacy si tu veux, c'est un sujet
+[00:37:32] mais ça mais ce que non mais mon point
+[00:37:34] c'est euh
+[00:37:36] ça aurait pas besoin, ça pourrait être
+[00:37:38] super et en plus euh ce sera
+[00:37:41] faut gagner en étant le meilleur. Mais
+[00:37:43] exactement enfin tu vois c'est le truc
+[00:37:44] que j'ai très longtemps dit sur VLC
+[00:37:46] 99,99
+[00:37:49] % des gens qui VLC n'ont aucune idée de
+[00:37:51] ce que c'est open source. Il ils savent
+[00:37:52] même pas ce que c'est l'open source et
+[00:37:54] c'est pas grave, ça a marché, ça a gagné
+[00:37:55] parce que c'était bon.
+[00:37:56] Mais tu as quand même connu une époque
+[00:37:57] toi. Toi
+[00:37:59] to c'est les codec pack le seul où il y
+[00:38:01] a pas besoin fight. Je me suis fight
+[00:38:04] avec énormément de gens dans l'open
+[00:38:05] source en leur disant le fait d'être
+[00:38:07] open source c'est cherry on the cake.
+[00:38:10] C'est pas le truc killer. Quand tu veux
+[00:38:12] que les gens switchent d'un solution A à
+[00:38:14] une solution B, il faut que tu leur
+[00:38:15] donnes quasiment le même niveau pour
+[00:38:18] qu'ensuite tu as euh euh le petit truc
+[00:38:21] moral où tu dis "Ouais mais en fait
+[00:38:23] regarde ça marche". Et par exemple, moi
+[00:38:24] je le vois, moi j'utilise signal
+[00:38:26] aujourd'hui dans signal tu as quasiment
+[00:38:28] toutes les fonctionnalités que tu as
+[00:38:29] dans WhatsApp à part quand c'était
+[00:38:30] vraiment très limité c'était mobile elle
+[00:38:32] est pourrie des stop elle est OK mais
+[00:38:34] c'est pas vrai mais pas grave c'est que
+[00:38:36] tu vois j'ai vu avec ma mère ma mère
+[00:38:38] elle n'utilise que signal c'est sa
+[00:38:41] messagerie et et elle et elle diffuse
+[00:38:44] signal partout mais en fait toutes les
+[00:38:46] besoins qu'elle a c'est-à-dire les
+[00:38:47] groupes chat parler aux gens avoir les
+[00:38:49] photos avoir la location tout ça c'est
+[00:38:51] dans signal et donc quand le moment où
+[00:38:53] où signal est arrivé au niveau WhatsApp,
+[00:38:56] hop, elle est partie et là tu peux dire
+[00:38:58] "Ouais, OK, il y a quelques
+[00:38:59] fonctionnalités qu'il y a pas mais c'est
+[00:39:00] full privé" et donc en fait ça te permet
+[00:39:01] de switcher et ça c'est important.
+[00:39:02] Ouais, mais la différence de de l'email
+[00:39:05] signale tu as un tu as un sujet de
+[00:39:07] réseau. L'email est décentralisé, tu
+[00:39:10] as pas tu peux switcher sans tout ce que
+[00:39:12] tu as vu quoi. Toi tar dans un de tes
+[00:39:13] articles, tu disais la vraie
+[00:39:15] souveraineté ou la vraie résilience, le
+[00:39:16] vrai tissu industriel numérique en
+[00:39:19] Europeou en France en Europe viendra
+[00:39:21] quand on aura des hyper des hyper app
+[00:39:24] des super app des centaines de milli
+[00:39:25] d'utilisateurs, des milliards
+[00:39:26] d'utilisateurs ici et si tu veux par
+[00:39:30] effet de de trickle down là comment ils
+[00:39:32] disent là par effet de
+[00:39:33] par effet de ruissellement entre
+[00:39:35] guillemets. par effet de russe allemand.
+[00:39:36] Tu auras les infrastructures ici, tu
+[00:39:37] auras les backup ici, tu auras donc
+[00:39:39] c'est quoi c'est quoi la prochaine super
+[00:39:40] appar-t
+[00:39:43] [rires]
+[00:39:46] non mais dans l' il y a des trucs tu
+[00:39:48] vois. Non mais j'ai un peu changé la vie
+[00:39:49] en fait parce que ça c'était avant la
+[00:39:51] guerre. C'est que j'ai une nouvelle
+[00:39:52] théorie
+[00:39:54] je l'aimais bien dommage très smelle
+[00:39:56] théorie c'est que je pense que
+[00:39:58] l'innovation a besoin aussi de stabilité
+[00:40:01] et que le dernier ro de stabilité dont
+[00:40:03] on dispose c'est euh l'environnement
+[00:40:07] personnel ton ordinateur ton espace
+[00:40:09] d'entreprise.
+[00:40:10] Ah ouais
+[00:40:11] et que aujourd'hui le dès que tu sors de
+[00:40:14] ton entreprise de ton ordinateur c'est
+[00:40:15] la guerre. était en fait dans un système
+[00:40:17] où tu sais plus euh tu ne peux plus
+[00:40:19] croire. Dernière fois je fais une
+[00:40:21] recherche, j'ai pas j'ai pas vu, j'étais
+[00:40:23] sur Grockpédia sans me rendre compte,
+[00:40:24] c'était pas sur Wikipédia. Donc aïe aïe
+[00:40:27] a donc voyez et et donc je sais pas si
+[00:40:29] vous avez
+[00:40:30] avec le pied gauche ça porte bonheur
+[00:40:31] mais le
+[00:40:32] le problème à tr corps [rires] euh vous
+[00:40:34] vous connaissez la théorie du du
+[00:40:35] problème à de la la forêt noire dans le
+[00:40:38] problème à trois corps qui est une
+[00:40:40] variation du théorème de Fermi sur si
+[00:40:42] nous sommes seuls si nous ne sommes pas
+[00:40:44] seuls dans l'univers. En fait, l'univers
+[00:40:46] est une forêt noire et imaginez cette
+[00:40:48] forêt sombre dans laquelle il y a des
+[00:40:51] prédateurs partout. Mais c'est c'est
+[00:40:52] vrai puisque dans le monde du numérique,
+[00:40:54] ça c'était le fondateur de de euh euh
+[00:40:59] Kickstarter qui a écrit un article sur
+[00:41:00] la la floret noire de l'internet en
+[00:41:02] disant "Tout le monde revient, se replie
+[00:41:05] sur les WhatsApp, les trucs privés parce
+[00:41:07] que si tu es sur public, tu vas te faire
+[00:41:09] harceler, on va piquer ton identité. Si
+[00:41:12] tu mets une vidéo YouTube, on va on va
+[00:41:13] prendre ta ta voix, ta ton visage et
+[00:41:17] cetera. Enfin, tu es dans dans un monde
+[00:41:19] hostile et comme dans une forêt noire,
+[00:41:20] vous savez euh les animaux qui crôlent
+[00:41:23] sous les feuilles, ils essayent de pas
+[00:41:24] faire trop de bruit parce que si tu
+[00:41:25] t'exposes, tu as un prédateur qui vient
+[00:41:27] et qui et ben j'ai le sentiment que pour
+[00:41:30] l'innovation, je je suis en train
+[00:41:31] d'écrire un article sur ce que j'appelle
+[00:41:32] la Dark Forest Innovation, c'est qu'en
+[00:41:34] fait l'innovation ne va pouvoir exister
+[00:41:36] vraiment maintenant que dans des îloss
+[00:41:37] de stabilité et que l'internet est
+[00:41:40] devenu trop instable. Euh ça c'est une
+[00:41:43] pour imaginer des global companies multi
+[00:41:46] avant tu te disais je
+[00:41:47] quand tu parles l'innet tu parlesinnet
+[00:41:48] comme médium pas internet comme
+[00:41:50] infrastructure.
+[00:41:51] Oui
+[00:41:51] les deux un peu les deux parce que je
+[00:41:53] pense que tous les vi que je connais
+[00:41:55] j'en ai vu quelques-uns là qui m'ont dit
+[00:41:57] j'ai un portefeuille euh en gros je leur
+[00:42:00] dis ton portefeuille tu as deux risques.
+[00:42:02] tu as une partie de ton portefeuille,
+[00:42:03] c'est du SAS, ils vont se faire bouffer
+[00:42:06] par
+[00:42:06] euh par Lia et tu as une autre partie de
+[00:42:08] ton portefeuille, tu es sur une idée que
+[00:42:11] la relation transatlantique est une
+[00:42:12] relation bonne et maintenant tu sais
+[00:42:14] plus c'est que tu sais même plus si tu
+[00:42:16] peux avoir un visa pour aller aux US ou
+[00:42:19] pour et donc tu as un vrai sujet donc
+[00:42:21] tuas et et donc la question c'est quels
+[00:42:23] sont les environnements dans lesquels
+[00:42:25] euh tu te développes ? Et j'ai un un
+[00:42:27] gros faible pour l'IA à local. Alors, je
+[00:42:29] sais que pour l'instant on n'y est pas
+[00:42:30] encore arrive,
+[00:42:32] je suis pas d'accord vaste sujet qu' il
+[00:42:35] y a le M5 qui arrive avec. Bon, après,
+[00:42:37] il a apparemment il y a plus de mémoire,
+[00:42:38] donc ils ont retiré la version à 512 il
+[00:42:41] y a quelques semaines. Mais je crois
+[00:42:42] qu'à un moment donné, quelqu'un va
+[00:42:43] productiser ça et tu auras, je crois
+[00:42:46] beaucoup à un environnement où tu auras
+[00:42:47] un une capacité de calcul local pour du
+[00:42:51] day today operational et quand tu as
+[00:42:54] besoin, tu vas aller tu vas puiser
+[00:42:56] d'autres oracles, ça peut être du cloud,
+[00:42:58] du machin qui sont eux des des super
+[00:43:01] intellig enfin j'aime pas ce terme mais
+[00:43:02] des des
+[00:43:05] des modèles beaucoup plus avancés et on
+[00:43:07] va arriver à à trouver la meilleure mais
+[00:43:10] je suis pas sûr que ce modèle fonctionne
+[00:43:11] de la manière même dans les LLM
+[00:43:13] fonctionnent parce que les LM n'ont même
+[00:43:14] pas conscience de leur limitation. Donc
+[00:43:16] souvent ils ont [rires]
+[00:43:18] tout est possible.
+[00:43:19] Mais donc justement c'est peut-être pas
+[00:43:20] la prochaine app qui sera un milliard
+[00:43:22] d'utilisateurs pour une app mais
+[00:43:23] peut-être 1 milliard d'app avec un
+[00:43:25] utilisateur.
+[00:43:26] Ça, je crois ça.
+[00:43:27] Mais est-ce que tu as pas tu as pas le
+[00:43:28] sentiment ? Moi euh j'ai un peu le
+[00:43:31] sentiment que tu sais on avait que tu as
+[00:43:33] connu, tu sais les la période pour faire
+[00:43:35] simple ceux qui ont connu l'esprit un
+[00:43:37] peu démocè l'époque à l'époque de la
+[00:43:39] democène, tu vois. Euh c'est-à-dire
+[00:43:41] quand je parle de democen, je parle pas
+[00:43:43] forcément de de l'output, mais euh le
+[00:43:45] personnat, le nickname, les forums,
+[00:43:48] communauté euh on va dire pas fermé mais
+[00:43:51] euh euh on va dire euh centré vers
+[00:43:54] eux-mêmes. Donc les forums pour faire
+[00:43:56] simple avec des personnages, chacun a
+[00:43:59] son personnal, après c'est le si le
+[00:44:00] propre moi mon cas ma jeunesse,
+[00:44:04] a finalement un shift vers l'identité au
+[00:44:07] sens propre, c'est-à-dire je poste enfin
+[00:44:10] je suis du coup en mon nom, je sais plus
+[00:44:13] mon personnage, je suis en mon nom vers
+[00:44:15] l'extérieur. Donc là c'est concrètement
+[00:44:17] c'est la période Facebook quoi. Euh
+[00:44:19] voilà puis Twitter jusqu'à il y a peu de
+[00:44:22] temps puis un retour. Donc là, dans le
+[00:44:25] cas de Twitter, c'est au personnat vers
+[00:44:27] l'extérieur, mais finalement ce qu'on
+[00:44:29] voit c'est que c'est plus trop vers
+[00:44:31] l'extérieur quoi. C'est dans une éco
+[00:44:34] mais un retour vers des quand tu parlais
+[00:44:36] des communautés fermées, ça m'a ça m'a
+[00:44:38] fait penser à ça. C'est dire pas fermé
+[00:44:40] mais en tout cas vers l'intérieur, vers
+[00:44:43] le in group du coup via même des
+[00:44:45] nicknames ou pas. Ça c'est un ça c'est
+[00:44:47] un autre sujet. Et moi ce trucl je les
+[00:44:48] vois toujours vivre et et grossir, tu
+[00:44:50] vois. Telégram et Discord pour les gens
+[00:44:53] qui ne connaissent pas
+[00:44:55] Telegram. C'est vraiment la super app
+[00:44:57] excellente. C'est qu'en fait tu te rends
+[00:44:59] compte au début tu regardes ça ressemble
+[00:45:01] à une app de chat
+[00:45:02] et tu fais Ouais, c'est une app de chat.
+[00:45:04] Et en fait, tu te rends compte que quand
+[00:45:05] tu lances la recherche, en fait, tu as
+[00:45:07] des apps dans Telegram.
+[00:45:09] Et ensuite ces app, elles sont énormes
+[00:45:11] avec des dizaines, des centaines de
+[00:45:12] millions d'utilisateurs et puis qu'en
+[00:45:14] fait, tu as des tu as des chats, en fait
+[00:45:16] c'est pas des chats en fait, c'est des
+[00:45:17] feeds RSS de news et c'est énormément
+[00:45:19] utilisé autour de la autour de toute la
+[00:45:22] partie Europe de l'Est finalement et
+[00:45:25] Asie où en fait finalement c'est un
+[00:45:26] c'est c'est l'équivalent d'un voilà. Et
+[00:45:30] et ensuite dessus, tu as aussi une
+[00:45:32] partie programmatique euh où tu peux et
+[00:45:35] c'est très facile par exemple, on a on
+[00:45:37] avait discuté quand on avait parlé
+[00:45:38] d'Open Clow, c'est plus facile de faire
+[00:45:41] un bot Telegram que de faire un bot de
+[00:45:43] tous les autres toutes les autres.
+[00:45:44] Exactement. Ouais, c'est pour ça c'est
+[00:45:45] pour ça qu' ça a démarré son Telegram en
+[00:45:47] fait.
+[00:45:48] Voilà. Et en plus et tu as aussi le
+[00:45:49] sujet où tu peux avoir toi ta chaîne et
+[00:45:53] une chaîne où tu as pas ton nom. C'estàd
+[00:45:54] qu'en fait tu as décliné ton identité
+[00:45:56] sur une personne comme tu l'as dans
+[00:45:58] Discord. en fait dans Discord en
+[00:45:59] fonction du serveur Discord du chat tuas
+[00:46:00] pas la même absolument
+[00:46:01] et et ça ça te permet en fonction de ton
+[00:46:03] groupe d'utilisateur ou de ton groupe
+[00:46:05] social d'avoir une personn différent. Tu
+[00:46:07] vois, tu passes du coup du broadcast.
+[00:46:10] Alors après l'entitesse de ça c'est
+[00:46:12] c'est Instagram pour le coup, mais tu
+[00:46:15] passes du broadcast vers le monde en nom
+[00:46:17] propre à au broadcast.
+[00:46:19] Ouais, au broadcast. Mais
+[00:46:22] c'est
+[00:46:23] Non, mais c'est c'est émergent, c'est
+[00:46:25] magnifique mais ex voilà. Bah, j'ai rien
+[00:46:27] à dire de plus. Non mais
+[00:46:28] et mais tu vois mais un retour
+[00:46:30] finalement mais c'est un tu vois on le
+[00:46:32] voit sur qu'on parlait tout à l'heure tu
+[00:46:33] vois euh client léger client lourd
+[00:46:36] client léger client lourd finalement
+[00:46:37] c'est un un recyclage
+[00:46:40] juste parce que tu dis un truc hyper
+[00:46:42] important en fait tu as qui connu ben on
+[00:46:44] a connu les BBS les trucs où tu étais en
+[00:46:46] fait en pseudonymatou
+[00:46:47] c'est que tu as accepté d'être moi j'ai
+[00:46:49] toujours été pour le pseudonymat
+[00:46:51] euh je pense que
+[00:46:54] euh euh en fait on il y a il y a plein
+[00:46:56] de débats sur l'identité
+[00:46:58] Et en fait ce qui a changé alors c'est
+[00:47:00] pas Facebook, c'est CW qui a en parce
+[00:47:02] que Facebook est une repompe totale de
+[00:47:04] CW euh de Yon qui a été le premier
+[00:47:07] service où les gens utilisaient leur
+[00:47:08] identité réelle. Et donc pendant un
+[00:47:09] moment, on a pensé que vivre avec son
+[00:47:11] identité réelle, alors l'épitome de ça
+[00:47:13] c'est LinkedIn ou tu vois, tu existes
+[00:47:17] parce que tu es donc c'est moi. Donc
+[00:47:18] c'est aussi une période aussi où le de
+[00:47:20] narcissisme où tu j'ai fait ça, je suis
+[00:47:24] diplômé de ça.
+[00:47:25] Bravo !
+[00:47:26] fait,
+[00:47:27] je suis le premier à avoir été là.
+[00:47:28] J'étais là et pas vous. Enfin, c'est ça,
+[00:47:30] c'est Instagram en gros et LinkedIn et
+[00:47:32] toute cette période où je sais ça parce
+[00:47:34] que c'est en ce moment c'est beaucoup de
+[00:47:36] ça depuis que ta Claude en plus. Et donc
+[00:47:39] c'était parce qu'on pensait que sa
+[00:47:40] réelle identité était safe mais
+[00:47:43] aujourd'hui euh beaucoup de gens sont en
+[00:47:46] train de revenir vers le pseudonymat,
+[00:47:47] voir
+[00:47:48] l'anonymat pur. Euh moi je vois des
+[00:47:50] communautés maintenant hyper sécurisées.
+[00:47:52] Euh
+[00:47:52] j'ai des potes qui sont sur des
+[00:47:54] applications où personne ne sait qui est
+[00:47:55] en fait là. Il y a juste des photos
+[00:47:57] euh pour s'échanger les données, les
+[00:47:59] choses comme ça. Tu reviens des des
+[00:48:00] serveurs chiffrés, des et parce que euh
+[00:48:04] ton il y a eu en et c'est là où il y a
+[00:48:07] c'est ça va être pour moi un problème
+[00:48:08] énorme pour Instagram parce que le
+[00:48:11] principal problème pour eux c'est
+[00:48:12] l'arrivée du slop. C'est tu as du
+[00:48:13] contenu bullshit. Après l'autre problème
+[00:48:15] c'est que plus personne veut dire quoi
+[00:48:17] que ce soit sur Instagram parce que tu
+[00:48:18] arrives à la douane aux US et gens
+[00:48:19] regardent tes tes feeds et en fait ça
+[00:48:21] c'est un killer c'est ça c'est un killer
+[00:48:23] pour le tourisme mais c'est aussi un
+[00:48:24] killer pour les réseaux sociaux sociaux
+[00:48:25] où tu te rends compte que si la liberté
+[00:48:28] de penser que tu avais sous ton vrai nom
+[00:48:30] qui a été la vraie avancée des 15
+[00:48:32] dernières années et désormais joue
+[00:48:34] contre toi euh tu as des gens tu as vu
+[00:48:37] des gens qui parlent une fille qui parle
+[00:48:39] avec sa mère pour un avortement
+[00:48:42] l'état a récupéré les emails. les
+[00:48:44] messages qui est des privés pour ensuite
+[00:48:46] attaquer la fille. Euh donc tu te
+[00:48:49] demandes quels sont les outils que
+[00:48:50] j'utilise et en fait il y a une
+[00:48:52] perversion euh même Gmail même le mail
+[00:48:55] qu'on pensait politiquement neutre. Tu
+[00:48:57] as des républicains qui ont attaqué euh
+[00:49:00] euh qui envoient du spam et Gmail les
+[00:49:03] met automatiquement dans le 4e truc là
+[00:49:05] over ou je Et donc ils ont attaqué pour
+[00:49:08] demander à en disant que c'était un un
+[00:49:10] une attaque à la vie à la liberté de
+[00:49:12] free speech et cetera. Donc en fait, tu
+[00:49:14] te rends compte qu'on a qu'on a
+[00:49:15] radicalisé la stag de base est devenue
+[00:49:17] elle-même radicalisée. Donc la question
+[00:49:19] c'est comment tu fais pour en est-ce
+[00:49:21] qu'il y a un point de repli ? Et moi je
+[00:49:23] pense que les gens qui vont construire
+[00:49:24] ces points de repli, il y a 15 ans, je
+[00:49:26] taurais dit c'est n'importe quoi, c'est
+[00:49:27] du c'est aujourd'hui je crois qu'il y a
+[00:49:29] il va y avoir un vrai les gens vont
+[00:49:32] vouloir payer pour avoir un
+[00:49:33] environnement safe, pas pour être
+[00:49:35] anonyme ou parce qu'ils sont dans
+[00:49:36] l'underground et cetera, juste pour se
+[00:49:38] dire j'ai accès à des source of truth
+[00:49:40] qui sont des sources of truth et j'ai
+[00:49:42] accès à un software qui fait ce qu'il
+[00:49:44] dit et qui m'annonce ce qu'il va faire
+[00:49:46] et et parce qu'on est maintenant dans un
+[00:49:48] on rentre dans une ère où on n'est même
+[00:49:50] pas sûr que le software va être pour ça
+[00:49:51] que tu fais le retour sur la partie aux
+[00:49:54] forme de j'ai besoin de un minimum
+[00:49:57] contrôler,
+[00:49:58] on le décrit comme on veut mais et il y
+[00:50:00] a Kevin Eschragi qui a un un sing tank
+[00:50:02] qui s'appelle hérétique. C'est à la fois
+[00:50:03] un cabinet mais il a aussi un sing tank
+[00:50:05] hérétique dans le sens la techre
+[00:50:08] les mécanismes et lui j'aime bien, il
+[00:50:10] dit à un moment il dit il y a 15 ans,
+[00:50:11] vous voulez faire des app pour un
+[00:50:12] milliard de personnes et il dit
+[00:50:13] maintenant moi je promeux les app pour
+[00:50:15] 10 personnes.
+[00:50:16] Tu vois c'est de faire une app pour sa
+[00:50:17] famille, écrire un livre pour ses
+[00:50:19] enfants, tu vois. Et c'est bon, c'est
+[00:50:20] fini le enfin en tout cas il y a il y a
+[00:50:22] un contreemouvement et c'est un peu ce
+[00:50:24] que tu dis. On revient au small
+[00:50:28] de réplique, vous voyez qu'il y a un
+[00:50:29] espèce de logique avec vibe codic, il
+[00:50:31] disait un truc génial. lui disait, "Moi,
+[00:50:33] on a tous enfin, je sais pas si vous
+[00:50:34] avez connu les l'époque où on a acheté
+[00:50:36] logiciel et on tapait à la main parce
+[00:50:37] que [rires]
+[00:50:38] tu tapis à la main ton programme euh et
+[00:50:40] puis ensuite tu le changeais parce que
+[00:50:41] tu avais vu un bug enfin et tu faisais
+[00:50:44] un logiciel pour une personne et tu
+[00:50:46] avais passé la journée." Et je pense que
+[00:50:47] le vibe coding remet cette idée à un
+[00:50:49] moment donné de customiser et en plus il
+[00:50:52] donne aux gens le pouvoir d'instancier
+[00:50:54] leur truc par leurs pensées. Euh
+[00:50:57] effectivement euh tu vas tu peux même te
+[00:51:00] demander à un moment donné si
+[00:51:01] l'operating system tu as deux OS 5
+[00:51:04] milliards d'utilisateurs. Si on peut pas
+[00:51:06] avoir 5 milliards de de d'OS différents
+[00:51:10] avec des applications que tu as conçu
+[00:51:13] qui sont même des applications jetables.
+[00:51:14] Tu dis je veux prendre un Uber, tu as un
+[00:51:16] espèce de truc qui se connecte qui va à
+[00:51:18] l'API d'Uber. En fait ton téléphone
+[00:51:20] n'est connecté qu'à des API. Enfin ça
+[00:51:22] tout on a connu ça et tu génères un truc
+[00:51:25] custom pendant le moment où tu as besoin
+[00:51:26] de ton ta course et puis le le truc
+[00:51:28] disparaît et tu passes à la suite. Et
+[00:51:30] j'avais vu le fondateur de Nothing qui
+[00:51:32] est un l'ancien créateur de OnePlus et
+[00:51:34] disait nous on réfléchit un peu à ça de
+[00:51:35] dire qu'on
+[00:51:36] que pour du casual software tu décris ce
+[00:51:38] que tu veux et l'application apparaît.
+[00:51:40] Mais ça pose la question pour moi
+[00:51:41] fondamentale de si je tire le trait
+[00:51:44] parce que moi je suis très fan, tu vois,
+[00:51:44] de des formes de communication, en tout
+[00:51:46] cas d'interaction avec la machine qui ne
+[00:51:48] sont pas du coup le texte euh ou le
+[00:51:51] visuel.
+[00:51:51] Ouais. Euh de simplement de de transf de
+[00:51:55] l'information, qu'est-ce que je cherche
+[00:51:56] vraiment ? Et est-ce que même la machine
+[00:51:58] peut préempter mon besoin ? Du coup,
+[00:52:00] j'ai même pas besoin de lui demander.
+[00:52:01] Elle me dit "Non, c'est le moi dans mon
+[00:52:03] cas à l'époque, c'était pour le train.
+[00:52:05] J'arrivais à la gare et seulement arrivé
+[00:52:07] à la gare, je voyais si mon train était
+[00:52:08] en retard ou pas." Donc évidemment, il
+[00:52:09] fallait que je cours 500 m, j'étais tu
+[00:52:11] vois mais ah mais il a 10 minutes de
+[00:52:13] retard, tu vois. Et si on m'avait dit eh
+[00:52:14] il a 10 minutes de retard, c'est bon.
+[00:52:16] Mais il y a eu les applis mais les
+[00:52:18] applis ça m'allait pas parce que jeétais
+[00:52:19] en train de courir dans le doute et en
+[00:52:21] même temps il faut que je déverrouille,
+[00:52:22] il faut que j'aille sur le truc et donc
+[00:52:24] il y a un côté un peu de distillation de
+[00:52:26] de concentration de l'information. Ce
+[00:52:28] qui est beau, c'est que tu vois, tu
+[00:52:30] parlais au début de ton rapport avec les
+[00:52:31] politiques pour en pensant que la
+[00:52:33] souveraineté elle vient que d'en haut et
+[00:52:34] tout ça. Puis en fait, peut-être qu'en
+[00:52:36] est en train d'émerger une souveraineté,
+[00:52:38] résilience, décentralisation qui vient
+[00:52:40] du bas sur ces ces apps uniques ou ses
+[00:52:44] serveurs contrôlés, ces tu vois, c'est
+[00:52:46] le slow web que tu disais en 2019, je
+[00:52:48] t'avais invité en kinote à à Payd. C'est
+[00:52:50] peut-être the safe web, tu vois. C'est
+[00:52:51] peut-être le petit
+[00:52:52] Mais moi je pense que c'est l'avenir
+[00:52:53] économique de la tech. Voilà, c'est que
+[00:52:55] on a on a tous des devices maintenant on
+[00:52:58] s'en fiche des on a des OS qui ont la
+[00:53:01] formalisation des OS, ça n'a pas bougé
+[00:53:02] depuis 20 ans. Euh maintenant, en fait,
+[00:53:05] ce n'est plus la technologie elle-même
+[00:53:07] qui te pose un souci, c'est que cette
+[00:53:09] technologie existait parce qu'on se
+[00:53:11] sentait safe et à un moment donné les
+[00:53:14] cette technologie maintenant n'est ne
+[00:53:15] semble plus safe pour les parents qui te
+[00:53:17] disent "Est-ce que est-ce que tu ba tes
+[00:53:19] enfants seuls devant YouTube ou devant
+[00:53:21] Disney ?"
+[00:53:23] Disney, tu sais que tu es sûr que voilà
+[00:53:25] euh et qu'en fait maintenant on la les
+[00:53:28] gens vont migrer vers autre chose mais
+[00:53:30] ne migreront non pas en fonction des
+[00:53:32] capacités techniques puisque tout existe
+[00:53:35] et tout est possible. Moi mon MacBook
+[00:53:37] Neo c'est la c'est un iPhone 16. Il m'a
+[00:53:40] fallu du temps pour comprendre que je
+[00:53:41] pouvais charger mon iPhone mon Apple Néo
+[00:53:43] avec mon chargeur de d'iPhone. C'est il
+[00:53:46] a besoin que de ça. Donc la technologie
+[00:53:48] on est arrivé à une sorte de saturation.
+[00:53:50] par contre, qui construit les
+[00:53:52] environnements dans lesquels on va être
+[00:53:53] safe ? Et et c'est pour ça que je pense
+[00:53:56] que le succès aussi de VLC sur le temps,
+[00:53:58] c'est que vous avez pas vous avez pas
+[00:54:00] essayé de marketer le truc, d'enlever
+[00:54:01] les fatures, de les rendre payant. c'est
+[00:54:03] le même produit, c'est que les gens
+[00:54:05] savent ce qu'ils ont euh et ça et je
+[00:54:08] pense que dans le monde de la tech, des
+[00:54:09] gens qui vont construire des produits
+[00:54:11] qui qui sont clairs en terme de vision
+[00:54:15] de valeur et de valeur ajoutée, mais
+[00:54:16] aussi en terme de sentiment de sécurité
+[00:54:19] qu'il te donne dans un monde qui est
+[00:54:20] totalement instable, au moins ça devenir
+[00:54:22] la chose la plus importante. C'est pour
+[00:54:23] ça que Apple fait beaucoup de travail
+[00:54:25] sur la sécurité mais eux-mêmes sont ne
+[00:54:29] sont pas encore reste tu vois le c'est
+[00:54:32] la porte d'entrée vers plein
+[00:54:33] d'applications qui étaient cool mais qui
+[00:54:35] maintenant me pose des questions. Moi je
+[00:54:36] vais plus sur X pour les plein de
+[00:54:37] raisons mais je me pose des questions.
+[00:54:39] Est-ce que je est-ce que je retweet tel
+[00:54:40] truc ? Est-ce que j'envoie telle vidéo à
+[00:54:42] tel copain ? Est-ce que ça va être perçu
+[00:54:44] comme
+[00:54:44] ça pourrait être et
+[00:54:45] le pire c'est si tu as pas de réseaux
+[00:54:46] sociaux, tu es vraiment un déviant là.
+[00:54:48] [rires] Mais du coup, tu le vois aussi
+[00:54:49] même comme tu dis, tu prends l'exemple
+[00:54:50] d'Apple, le soundboxing, les modèles
+[00:54:52] d'exécution, mais tu es aussi connu,
+[00:54:54] donc il y a eu joli cloud après où
+[00:54:56] vraiment tu as fait l'OS du web avant le
+[00:54:58] avant Chrome OS, enfin l'OS tu vois
+[00:55:00] léger mais mais si tu veux et au fur et
+[00:55:02] à mesure ta vision elle s'est elle s'est
+[00:55:05] exprimée et là aujourd'hui tu t'es ça
+[00:55:07] fait quoi ? Ça fait quelques années ? Tu
+[00:55:08] t'es vraiment concentré sur l'aspect
+[00:55:10] souveraineté puis résilience numérique.
+[00:55:11] Tu as fait un article dans le point là
+[00:55:12] que j'ai bien aimé. fini la souveraineté
+[00:55:14] si tente parler de la résilience
+[00:55:15] numérique.
+[00:55:16] Alors, il y a eu plusieurs étapes. Moi,
+[00:55:17] j'étais un ultra optimiste de la tech,
+[00:55:19] tu vois. J'étais à l'époque wir le FF à
+[00:55:23] fond dans le dans le truc. Quand je
+[00:55:24] faisais mes start-ups, la vision c'était
+[00:55:26] Silicone Valallé Product 13 aussi quels
+[00:55:30] sont les super pouvoirs que tu donnes à
+[00:55:31] l'utilisateur et puis bah il y a eu bah
+[00:55:33] comme tu le sais le le 13 novembre où je
+[00:55:35] devais être à à la belle équipe pour
+[00:55:38] l'anniversaire d'une copine. Ma mère
+[00:55:39] m'appelle donc je suis en retard et
+[00:55:41] malheureusement tous les gens sur place
+[00:55:43] ont été tués sauf une personne un
+[00:55:45] copain. Son dernier acte, la dernière
+[00:55:48] chose qu'il a fait dans sa vie
+[00:55:48] littéralement c'est de la pousser pour
+[00:55:50] se faire tuer à sa place. Et donc ça m'a
+[00:55:53] ça m'a beaucoup évidemment ça a été un
+[00:55:56] un touché. Et puis c'est à ce moment-là
+[00:55:58] que je me suis rendu compte en fait que
+[00:55:59] la technologie euh était devenue aussi,
+[00:56:02] tu vois, il y a un côté très noir. J'ai
+[00:56:04] une période un peu difficile où c'est là
+[00:56:06] que j'ai écrit mon article sur le slow
+[00:56:08] web, sur comment repenser la technologie
+[00:56:10] et c'était le début en fait d'un d'une
+[00:56:13] d'un moment où la la
+[00:56:16] tech devenue très
+[00:56:19] très liée à la géopolitique, à la
+[00:56:21] question même politique puisque le
+[00:56:22] Brexit, moi j'ai jamais cru que
+[00:56:23] l'élection de Trump a été manipulée par
+[00:56:26] les réseaux enfin que les réseaux
+[00:56:28] sociaux est un un un
+[00:56:30] facteur déterminant, c'est plus la
+[00:56:31] presse. Il y a un excellent bouquin
+[00:56:33] Kathly Jamison, je crois s'appelle Cyber
+[00:56:35] War qui explique, elle a refait toute
+[00:56:37] l'élection. Mais [grognement] par
+[00:56:39] contre, je crois que le Brexit a été
+[00:56:40] totalement manipulé et c'est là que tu
+[00:56:41] te rends compte en fait que la
+[00:56:43] géopolitique change la tech et que la
+[00:56:45] tech change la la géopolitique. Il y a
+[00:56:47] toujours une euh une anecdote que je
+[00:56:50] donne, c'est au moment la guerre en
+[00:56:51] Afghanistan, je crois que c'est en 2012
+[00:56:53] 2013, je sais plus, tu as les forces
+[00:56:55] spéciales américaines et puis tu as les
+[00:56:57] talibans et dans les guerres, il y a
+[00:56:59] toujours des messages non officiels
+[00:57:01] entre les deux et il décident du jour au
+[00:57:03] lendemain d'utiliser Messenger. Et donc
+[00:57:06] tu as une boîte commerciale Facebook qui
+[00:57:09] devient un intermédiaire entre ça
+[00:57:11] de négoci enfin deion négociation
+[00:57:13] et donc tu te tu te rends compte à ce
+[00:57:15] moment-là que les big tech alors
+[00:57:18] Palentir a toujours été dans une vision
+[00:57:19] très américaine, c'était la seule à la
+[00:57:22] base. Toutes les autres
+[00:57:25] BigteG en fait n'ont pas de n'avait à
+[00:57:28] priori pas d'allégance pour un pays
+[00:57:29] particulier. Leur métier principal,
+[00:57:31] c'était l'optimisation fiscale. Donc, on
+[00:57:33] récupère de l'argent de plein d'endroits
+[00:57:35] et on a on a trouvé des techniques pour
+[00:57:37] le sortir des États-Unis, le sortir
+[00:57:39] d'Europe avec une pression fiscale quasi
+[00:57:42] nulle. Euh et à ce moment-là, on
+[00:57:45] commence à comprendre que ces
+[00:57:46] entreprises ont un passeport. C'est les
+[00:57:48] débuts où tu commences à voir les
+[00:57:50] premières
+[00:57:51] auditions au Sénat. Donc quand tu es le
+[00:57:53] président d'une boîte euh et que tu as
+[00:57:56] un passeport américain, tu es obligé
+[00:57:57] d'aller voilà, c'est tu es obligé
+[00:57:59] d'aller euh là-bas. Et d'ailleurs, c'est
+[00:58:03] il y a des gens qui rigolent, mais j'en
+[00:58:04] suis je suis quasiment sûr que c'est une
+[00:58:05] des raisons pour laquelle Jeff Bezo a
+[00:58:07] dit "Bon, je suis plus le patron
+[00:58:07] d'Amazon, moi je veux profiter de mon
+[00:58:09] yach et je vais envoyer". Ah, tu penses
+[00:58:11] que c'est pour ça que
+[00:58:13] écoute, hein, c'est c'est maintenant ça
+[00:58:15] le rôle de CEO, ça veut dire aussi que
+[00:58:17] tu dois passer
+[00:58:19] devant le Sénat avec des personnes dont
+[00:58:22] les enfants se sont soit à cause
+[00:58:24] d'Instagram, à cause de tel produit ou
+[00:58:26] tel truc, TikTok. Et euh
+[00:58:29] Il arrive quand ce shift ? Toi, tu le
+[00:58:30] sens ? C'est c'est quoi ce moment un peu
+[00:58:33] ?
+[00:58:35] Moi, je l'ai vu de manière
+[00:58:36] brutale,
+[00:58:37] brutale en 2015 et là, j'ai shifté mon
+[00:58:39] truc. C'est marrant parce que j'avais
+[00:58:41] fait des on avait fait des tu sais des
+[00:58:43] cagnottes et j'avais plein de potes y
+[00:58:45] compris bah les bon ça fait longtemps
+[00:58:47] les deux patrons de Facebook Zoc et un
+[00:58:49] copain qui était avec qui un gros poste
+[00:58:51] ont tous donné plein d'argent parce
+[00:58:52] qu'ils avaient et et en même temps je me
+[00:58:55] suis dit en fait les réseaux sociaux
+[00:58:56] sont
+[00:58:58] devenus des endroits toxiques et la
+[00:59:00] question à laquelle j'ai j'ai beaucoup
+[00:59:02] de mal à répondre vous avez peut-être
+[00:59:03] plus de d'insight là-dessus c'est est-ce
+[00:59:06] que j'ai jamais pensé que c'était
+[00:59:08] quelque chose de voulu par les ingénie
+[00:59:09] ingénieur. Mais j'ai compris que quand
+[00:59:11] tu faisais un produit, en gros, ce que
+[00:59:13] quelqu'un m'avait expliqué, un copain
+[00:59:14] qui était qui avait créé l'application
+[00:59:16] mobile de Facebook, qui a été brièvement
+[00:59:18] patron WhatsApp et qui maintenant fait
+[00:59:20] autre chose et dans le café. Donc dis en
+[00:59:23] fait quand tu fais une boîte, tu as tu
+[00:59:24] as trois équipes. Tu as un l'équipe
+[00:59:27] product, ton alignement et donc ton
+[00:59:30] bonus c'est il faut que tu sois le
+[00:59:31] biggest possible, donc tu dois optimiser
+[00:59:33] pour growth. Tu ensuite une deuxième
+[00:59:35] équipe qui est l'équipe business. Ton
+[00:59:37] c'est un espace qui a été créé.
+[00:59:39] Maintenant, il faut que tu le monétises
+[00:59:40] le plus possible. C'est ton incentive.
+[00:59:43] Et tu as une troisième euh entité qui
+[00:59:45] est ce qu'on appelle la trust and safety
+[00:59:47] qui est s'il y a des problèmes, tu dois
+[00:59:49] trouver des solutions. Et en fait, comme
+[00:59:51] elle est à la fin, on essaie toujours de
+[00:59:53] mettre des rustines sur voilà des sur
+[00:59:55] des choses qui vont à des vitesses parce
+[00:59:57] que les croissances de Facebook, on m'a
+[01:00:00] dit que Facebook a pris 50 % de part de
+[01:00:02] marché en Norvège en une demi-journée.
+[01:00:04] Pareil pour le Danemark.
+[01:00:07] Donc on avait des taux de croissance
+[01:00:08] hallucinants et
+[01:00:10] avec comme vous le savez à c'était où en
+[01:00:13] c'était à Miam Miamaron c'est Birmanie
+[01:00:16] Birmanie Myanmar
+[01:00:17] voilà ils avaient des outils avec des
+[01:00:19] espèces d' un peu simplifié à l'époque
+[01:00:21] qui ne parlaient pas donc qui n'avaient
+[01:00:23] personne pour la TR and safety et donc
+[01:00:25] il y a eu les exactions qu'on connaît
+[01:00:26] amplifiées par les réseaux et et c'est
+[01:00:29] là que je me suis rendu compte qu'il y
+[01:00:29] avait un problème politique et et pour
+[01:00:32] moi la la vraie rupture c'est quandil
+[01:00:35] Sberg qui à mon avis a totalement mis en
+[01:00:39] péril sa possibilité parce qu'elle
+[01:00:40] voulait être présidente, c'est pour ça
+[01:00:41] qu'elle était chez chez Facebook le jour
+[01:00:44] où elle a dit
+[01:00:46] "Bon, on met de côté les trucs russes et
+[01:00:48] les influences
+[01:00:50] les fake news et on on se on se focalise
+[01:00:54] sur la la bottom line. C'est là qu'elle
+[01:00:57] a fait une erreur, c'est que autant le
+[01:00:59] scam était entre guillemets moralement
+[01:01:01] moralement non businessement acceptable.
+[01:01:03] C'estàd que tu as un pourcentage des
+[01:01:05] pubs qui sont bidons. Enfin, de toute
+[01:01:06] façon, pour être très honnête, je sais
+[01:01:07] pas pour vous, mais j'ai jamais compris
+[01:01:08] à quoi on marche la pub, si c'est vrai
+[01:01:10] ou pas. Mais là, il y a eu des
+[01:01:12] ingérences, il y a eu en plus des des
+[01:01:15] trucs complètement fous comme est un peu
+[01:01:17] une sorte de d'escape game qui a mal
+[01:01:19] marché, qui qui fait que tu as des gens
+[01:01:20] qui sont complètement focus là-dessus.
+[01:01:22] C'est pas algorithmiquement que tu peux
+[01:01:24] régler le problème. Je pense que moi ma
+[01:01:26] théorie c'est qu'ils ont perdu le
+[01:01:27] contrôle du truc, le truc fonctionne,
+[01:01:29] rapport de l'argent, mais que le fine
+[01:01:32] tuning qu'on leur demanderait d'avoir
+[01:01:34] avec des exigences d'aujourd'hui, on ne
+[01:01:35] peut plus l'avoir. Et à ce moment-là, on
+[01:01:37] est entre 2017.
+[01:01:43] Euh on se rend compte que le truc est
+[01:01:47] un problème politique
+[01:01:48] et et donc pour toi c'est c'est donc ça
+[01:01:50] veut dire que c'est plutôt post élection
+[01:01:52] de 2016, c'est qu'on commence à
+[01:01:54] redéconstruire, qu'on ressort les
+[01:01:56] Cambridge Analica, c'est là qu'il y a ce
+[01:01:58] sentiment un peu global de de défiance
+[01:02:00] qui commence à arriver ou de ou de
+[01:02:02] remise en question. Alors comment elle
+[01:02:03] s'appelle Carole Catwaller qui avait
+[01:02:04] fait toutes les qui est journaliste au
+[01:02:06] gardien, elle avait montré un truc qui
+[01:02:09] moi m'avait fasciné, c'est que 6 mois
+[01:02:12] après ou 3 6 mois après, on a découvert
+[01:02:14] toutes les pubs pour le Brexit où en
+[01:02:16] gros les gens ont voté pour le Brexit
+[01:02:17] parce qu'ils voyaient des pubs qui leur
+[01:02:18] disaient ça va être l'invasion des Turcs
+[01:02:20] qu'on va faire rentrer la Turquie. Et et
+[01:02:23] le drame dans tout ça, c'est que le la
+[01:02:25] commission d'enquête électorale n'a eu
+[01:02:28] accès à ces documents
+[01:02:30] que 6 mois après. Pas sérieux.
+[01:02:32] Et et donc il y a une question, c'est
+[01:02:33] que tu ne vois pas ce que les gens
+[01:02:34] voient. Alors aux États-Unis, ils font
+[01:02:36] des trucs de temps en temps, c'est
+[01:02:37] qu'ils ont des expériences sur 100
+[01:02:38] personnes. Ils mettent un plugin sur
+[01:02:40] pour pour voir ce que les gens de tel ou
+[01:02:42] tel camp choisissent. Mais après, moi je
+[01:02:45] crois qu'il y a un autre un autre sujet
+[01:02:47] avec Cambridge àica. Euh c'est marrant
+[01:02:49] parce que j'en ai jamais parlé mais je
+[01:02:51] Robert Mercer qui est le financier de
+[01:02:52] l'extrême droite de Banon et Cambridge
+[01:02:54] Jetica a fait fortune dans l'IA. C'est
+[01:02:56] un type qui est brillantissime et qui a
+[01:02:58] fait fortune dans le high frequency
+[01:02:59] trading. Et ce que je crois c'est que il
+[01:03:03] a appliqué la même règle à l'information
+[01:03:05] et que le problème aujourd'hui n'est pas
+[01:03:06] tant l'information mais la vitesse à
+[01:03:08] laquelle les informations
+[01:03:09] contradictoires arrivent.
+[01:03:10] Si des gens comme nous qui avons quand
+[01:03:12] même une plasticité orale, on va dire
+[01:03:14] assez assez bonne, on est paumé. Alors
+[01:03:17] tu imagines les gens qui n'ont pas du
+[01:03:18] temps réel.
+[01:03:19] C'est le livre hypnocratie là, tu vois,
+[01:03:21] c'est un peu un livre justement qui est
+[01:03:23] qui est qui parle de bah de la vitesse à
+[01:03:26] laquelle les informations réelles et
+[01:03:27] contradictoires sont faites. C'est un
+[01:03:29] peu l'hypnotisation. Et ce qui est
+[01:03:30] encore plus drôle dans l'hypnocratie,
+[01:03:32] c'est que le chercheur qui a publié le
+[01:03:34] papier de recherche et le livre n'existe
+[01:03:36] pas. Il est en fait un pour démontrer
+[01:03:39] que l'hypnocratie est tellement forte en
+[01:03:40] fait, c'est un autre chercheur qui a
+[01:03:41] publié ce faux profil et cette fausse
+[01:03:43] histoire.
+[01:03:44] Enfin, tu vois. Mais le livre est plutôt
+[01:03:45] intéressant, tu vois. Mais c'est
+[01:03:46] vraiment on est c'est extrêmement dur de
+[01:03:48] suivre. Euh et là, je suis entièement
+[01:03:50] d'accord qu'il y a une inondation de
+[01:03:51] contenu. Tu sais, c'est un peu comme on
+[01:03:52] dit dans les données personnelles, tu as
+[01:03:54] deux manières d'être invisible. Soit tu
+[01:03:55] as aucune donnée, vraiment tu as aucune
+[01:03:57] donnée, soit tu inondes de 500 profils
+[01:04:00] LinkedIn, 500 profils Facebook comme ça
+[01:04:01] on sait jamais quel est lequel est le
+[01:04:02] bon quoi.
+[01:04:03] Bah c'est un peu ça mais maintenant dans
+[01:04:04] l'information, j'ai l'impression que on
+[01:04:06] est inondé d'info, tu sais plus laquelle
+[01:04:07] est la vraie et la fausse quoi. Tu vois,
+[01:04:08] je pense la question de la vitesse est
+[01:04:10] sous-estimée. On te parle souvent des
+[01:04:12] fake news. Aujourd'hui, quand tu vois ce
+[01:04:15] qui se passe dans le monde, quand tu
+[01:04:17] vois l'administration américaine, tu te
+[01:04:18] poses toujours la question "Est-ce que
+[01:04:19] c'était une fake news ou pas ?"
+[01:04:21] Ouais.
+[01:04:22] Mais c'est plutôt la vitesse à laquelle
+[01:04:23] les choses arrivent. Et euh je pense que
+[01:04:26] euh la stratégie qui avait été utilisée
+[01:04:28] par Trump dans la première élection et
+[01:04:30] qu'il fait aujourd'hui qu'il a étendu au
+[01:04:31] monde parce qu'il fait la même chose
+[01:04:32] avec le monde, c'est de créer une forme
+[01:04:34] de sidération. J'avais une euh très
+[01:04:37] bonne copine qui était à la à la Maison
+[01:04:39] Blanche et qui s'occupait euh de tout ce
+[01:04:41] qui était legal. Euh donc c'est elle qui
+[01:04:43] s'est occupait de la policie. celle elle
+[01:04:44] qui avait écrit la policie sur les
+[01:04:45] emails, la fameuse euh puisqueon ça a
+[01:04:48] été un sujet et
+[01:04:50] avec Clinton là le
+[01:04:51] avec et en fait ce qu'elle m'a expliqué
+[01:04:52] c'est que ce que j'ai appris aussi par
+[01:04:55] après par par d'autres gens c'est que la
+[01:04:56] raison pour laquelle Clinton utilise son
+[01:04:58] serveur personnel qui n'ont rien à voir
+[01:05:00] avec les parce que il y avait des emails
+[01:05:02] avec la Libye en fait il y a eu un
+[01:05:03] mélange il y a eu les emails qui ont été
+[01:05:04] volés par le Gru les services secrets
+[01:05:07] euh russes
+[01:05:09] euh du compte de jeunes Podestins. qu'il
+[01:05:11] y avait plusieurs choses qui ont été mis
+[01:05:13] en ça a été Trump a été extrêmement bon
+[01:05:16] là mud the water tu sais pour mettre
+[01:05:18] mais en fait ce que elle elle a ça je le
+[01:05:21] sais par en fait par son une
+[01:05:24] conversation que j'ai eu avec son mari
+[01:05:26] qu'en gros
+[01:05:28] elle disait
+[01:05:30] les les g les gens expliquent que quand
+[01:05:32] tu es ministre enfin département d'état
+[01:05:34] donc ministre d'affaires étrangères aux
+[01:05:35] États-Unis c'est le Secretary of State
+[01:05:37] tu as un rendez-vous régulier avec le
+[01:05:40] président qui s'appelle appelle National
+[01:05:42] Security Council. Enfin, c'est un truc
+[01:05:43] qui est le voilà qui est un petit truc
+[01:05:46] où tu as ça dépend de qui directeur la
+[01:05:48] CIA, patron ministre, enfin le
+[01:05:51] secrétaire à la défense, le conse les
+[01:05:53] différents conseillers défense et cetera
+[01:05:55] et donc chacun pitche sa solution.
+[01:05:57] D'ailleurs, il y avait un super une
+[01:05:58] super série avec comment elle s'appelle
+[01:06:01] ? Catherine Hel m'échappe ou qui était
+[01:06:04] focalisé là-dessus. C'est suite avec le
+[01:06:05] briefing et l'ordre des choses, des
+[01:06:07] problèmes doit être qu'est-ce que tu
+[01:06:10] mets ? qu'est-ce que tu mets pas dans
+[01:06:11] les sujets et donc si tu as tes propres
+[01:06:14] si tu as si tu as ton propre serveur
+[01:06:16] email qui avait été sécurisé apparemment
+[01:06:17] par des gens qui étaient hyper bon euh
+[01:06:21] si tu le mets sur le serveur de la
+[01:06:22] défense les vont regarder tes
+[01:06:24] présentations avant et vont te gagner
+[01:06:27] tes
+[01:06:28] donc ce que disait la la ce que disait
+[01:06:29] une personne qui avait travaillé pour
+[01:06:31] pour son mari disait en fait tous les
+[01:06:33] les secrétaires de la défense ont leur
+[01:06:34] propre serveur séparés pour justement
+[01:06:36] garder secret les n c'est comme si tu me
+[01:06:38] disais que tu mettais tes des négo euh
+[01:06:42] sur le serveur de des investisseurs,
+[01:06:43] mais les gens surtout le lisent pas
+[01:06:45] [rires]
+[01:06:46] comme une data room qui est fait pour
+[01:06:48] être lu mais
+[01:06:48] voilà et donc donc et et donc elle a
+[01:06:50] fait ça d'ailleurs elle a jamais été
+[01:06:51] hackée mais par contre ils ont mélangé
+[01:06:53] ça avec d'autres trucs et et les médias
+[01:06:54] alors moi ce que je lis dans le livre de
+[01:06:56] Jameson c'est que les médias au lieu de
+[01:06:59] dire les
+[01:07:01] emails volés par les services de
+[01:07:03] renseignement russes on dit les emails
+[01:07:07] Wikileaks donc on réduit ça à quelque
+[01:07:09] chose qui avait l'air de moins s'il f
+[01:07:13] c'était choquant euh ça aurait dû être
+[01:07:15] choquant que
+[01:07:17] elle se elle se soit fait voler. On a eu
+[01:07:18] la même chose en France avec les Macron
+[01:07:21] et c'est là que tu te rends comptes
+[01:07:22] soudain que la géopolitique et les
+[01:07:24] plateformes et et tout ça devient
+[01:07:27] entremêlé et que en fait on a changé le
+[01:07:30] monde et je crois que la plupart des
+[01:07:31] gens qui bosent dans la techque qui ont
+[01:07:33] pour plein de raisons et je les
+[01:07:34] comprends dit je veux surtout pas être
+[01:07:36] dans ce monde de la géopolitique des
+[01:07:38] questions politiques et autres. tout est
+[01:07:40] politique. Euh s'ils ne le font pas à
+[01:07:43] partir de là euh tu as tu tu
+[01:07:46] tu es rattrapé par les choses. Tu vois
+[01:07:47] tu On parlait de j'ai vu un commentaire
+[01:07:49] que tu as fait récemment sur le sur les
+[01:07:51] formats euh euh MP4 et tout ça sur le la
+[01:07:55] montée des voilà en fait expliquer à la
+[01:07:57] personne que [rires]
+[01:07:58] c'est voilà c'est il y a il y a une
+[01:08:00] partie business, il y a aussi une c'est
+[01:08:01] que même les choix des formats, les
+[01:08:04] choix des technologies sont politiques
+[01:08:06] en fait. Ouais, ça ça fait longtemps que
+[01:08:09] moi c'est une mes thèse fortes he c'est
+[01:08:10] que la technologie ne peut jamais être
+[01:08:12] vraiment purement neutre et tu peux pas
+[01:08:15] sortir du du politique. Nous, on a eu le
+[01:08:17] problème très très tôt sur VLC, c'est
+[01:08:20] que on a tellement d'utillateurs que il
+[01:08:22] y a plein de gens très méchants qui
+[01:08:23] utilisent VLC et on a dit "Ouais, faites
+[01:08:25] quelque chose et cetera." Et en fait, on
+[01:08:27] s'est retrouvé énormément sur des
+[01:08:28] débats. Donc nous, on a appris à les à
+[01:08:30] lescendre. Tu peux pas dire, tu peux pas
+[01:08:32] complètement t'affranchir. La politique
+[01:08:34] te rattrape toujours et surtout la la la
+[01:08:37] et on en a déjà parlé hein sur sur les
+[01:08:39] les réseaux et sur les protocoles, rien
+[01:08:41] n'est complètement neutre. On on sait
+[01:08:43] pas ex niilo, on fait des choses et on
+[01:08:45] bascule sur les autres. Et tu peux pas
+[01:08:47] dire "Ah non, non, mais moi j'y peux
+[01:08:49] rien, c'est pas mon problème. Moi ou
+[01:08:51] c'est une phrase que j'aime bien, c'est
+[01:08:53] nous façon nous façonnons nos outils
+[01:08:55] puis nos outils nous façonnentour quoi
+[01:08:57] et même juste pas juste politique en
+[01:08:59] fait, même juste au niveau business, tu
+[01:09:01] vois. C'est dire que il y a plein de
+[01:09:03] batailles entre un format, un autre
+[01:09:05] format,
+[01:09:07] investir là, investir là. tu peux pas
+[01:09:09] être bon partout théorie des
+[01:09:10] désavantages comparatifs mais donc ça
+[01:09:12] veut dire que tous tes choix
+[01:09:14] technologiques sont infinés euh des
+[01:09:17] choix qui vont impacter le business et
+[01:09:19] donc sont des choix business. Si me
+[01:09:20] permet juste parevenir sur le le CTO, je
+[01:09:22] pense que c'est une un des exemples
+[01:09:24] parfaits, c'est d'expliquer si le
+[01:09:26] service public utilise tel format plutôt
+[01:09:28] que tel format, voilà quels vont être
+[01:09:30] les impacts. Mais ouais, mais surtout tu
+[01:09:32] te rends compte que ça coûte des quand
+[01:09:33] tu regardes les dépenses de l'État euh
+[01:09:36] en logiciel, en fait, le fait que par
+[01:09:38] exemple euh l'État français par exemple
+[01:09:40] n'a pas de cabinet de conseil, hein, tu
+[01:09:43] vois, par exemple de cabinet de conseil
+[01:09:45] interne, bah je peux te dire ça a coûté
+[01:09:47] euh Louvoie, sirène et un autre. C'est
+[01:09:49] 1,4 milliards de dépenses qui sont mises
+[01:09:52] à la poubelle parce que on a personne ne
+[01:09:54] l'a géré.
+[01:09:55] les les choix de format, ça veut dire
+[01:09:57] que bah tu dépenses, tu as le contrat
+[01:09:58] open bar du Microsoft à la défense, tu
+[01:10:01] as le contrat Microsoft à l'éducation
+[01:10:03] nationale, bah ça en fait très vite
+[01:10:05] c'est des ch qui sont des des chiffres
+[01:10:07] en milliards quoi. même des pardon des
+[01:10:09] des excusez-moi les des formats de
+[01:10:11] fichiers les même les choix de format de
+[01:10:14] codec sont politiquement voilà c'est ça
+[01:10:16] que je voulais dire c'est que à un
+[01:10:18] moment donné si tu as personne pour te
+[01:10:19] dire là si on utilise un codac libre
+[01:10:20] voilà ce qu'on a si on a ça ça va nous
+[01:10:23] coûter temps et on va être lié mais je
+[01:10:25] contreactuellement par ça par ça et par
+[01:10:27] ça je me suis je me suis battu avec le
+[01:10:29] CSA qui maintenant existe plus avec
+[01:10:31] l'ARCOM pour les nouveaux formats de
+[01:10:33] codec de de de la TNT terrestre puis de
+[01:10:36] la TNT Ultra HD et cetera et J'aurais
+[01:10:38] dit mais à la fin vous rendez compte que
+[01:10:40] cette décision ça va coûter 2 € par télé
+[01:10:44] pour l'ensemble des Français à chaque
+[01:10:46] fois que vous allez acheter une télé et
+[01:10:47] que pour les industriels c'est et cetera
+[01:10:49] et et et la réponse a été oh mais c'est
+[01:10:52] pas grave on paye déjà cher mais
+[01:10:54] justement et nous on avait fait un
+[01:10:54] épisode CTO is the new CEO tu vois qui
+[01:10:57] exprès pour essayer de dire justement
+[01:10:58] que le rôle du CTO est important au
+[01:11:00] point où dans l'écosystème il est il est
+[01:11:01] devenu entrepreneur dans la majorité des
+[01:11:03] cas bah là tu as deux exemples deux
+[01:11:04] exemples vivant mais donc si on avance
+[01:11:06] un petit peu sur la un peu C'est tu vois
+[01:11:08] tous ces constats là, tu vois ce virage
+[01:11:10] là dont tu parles 201320
+[01:11:13] là tu ton c'est est-ce que c'est c'est
+[01:11:15] pas un blog, c'est pas une news enfin il
+[01:11:16] y a une newsletter mais c'est c'est une
+[01:11:18] plateforme Cybernetica, tu vois où on
+[01:11:20] peut te lire et et franchement c'est
+[01:11:22] hyper intéressant mais là tu t'es quand
+[01:11:23] même concentré sur sur tes sujets post
+[01:11:27] alors alors en fait il y a une histoire
+[01:11:28] derrière cyberthica qui assez marrante
+[01:11:29] c'est que il y a 6 ans, enfin juste au
+[01:11:32] moment du confinement euh j'ai été
+[01:11:34] intervenu j'étais invité par le
+[01:11:37] cybercommandement pour faire une
+[01:11:38] conférence euh commandant cyber qui est
+[01:11:41] un peu la la branche cyber de l'armée.
+[01:11:43] Donc il n'a rien avec le cyber
+[01:11:45] commandement de la gendarmerie qui est
+[01:11:46] la branche cyber civile de la police.
+[01:11:48] Voilà. Et j'ai expliqué à l'époque, j'ai
+[01:11:52] fait une slide et je parle de plein de
+[01:11:54] choses et j'ai une slide. Euh la
+[01:11:56] conférence se passe bien et puis la
+[01:11:58] guerre en Ukraine arrive et quelques
+[01:12:00] jours après, j'ai un coup de fil de de
+[01:12:03] l'Élysée d'un conseiller là que je peux
+[01:12:04] pas nommer parce que me dit "J'aimerais
+[01:12:06] bien avoir euh tes euh tes slides de
+[01:12:11] cette conférence que tu as fait." Je dis
+[01:12:13] "Mais
+[01:12:13] 3 ans avant."
+[01:12:14] Voilà. Et j'ai dis écoute oui mais un
+[01:12:16] euh parce que c'est toujours pareil
+[01:12:17] parce que tu sais en ce moment tu as tu
+[01:12:19] as des gens parce qu'ils ont lu trois
+[01:12:20] articles New York Times, c'est des
+[01:12:21] spécialistes de l'armée. Moi j'ai
+[01:12:23] toujours et c'est la première chose que
+[01:12:24] je dis quand je vais à l'HDN ou quand je
+[01:12:26] pars là, j'étais euh récemment devant
+[01:12:28] des gens, je suis pas un spécialiste du
+[01:12:30] combat. Je moi mon mon truc c'est la
+[01:12:32] tech. Euh ça je peux vous expliquer. Le
+[01:12:34] reste c'est je comprends mais j'incarne
+[01:12:36] pas, tu vois. Et donc je lui ai la
+[01:12:38] première chose que je lui ai dit c'est
+[01:12:39] euh
+[01:12:41] mais tu sais je pas un spécialiste euh
+[01:12:44] et je peux te présenter deux trois
+[01:12:45] personnes que je connais. Eux c'est des
+[01:12:46] vrais spécialistes pour l'appel. Il non
+[01:12:48] c'est bon on a juste besoin. Il a pris
+[01:12:50] la slide et je lui dis mais est-ce que
+[01:12:51] je peux te demander pourquoi ? Il me dit
+[01:12:53] c'est pour un conseil des défenses. Ah
+[01:12:54] ok. Et euh donc et quand même le truc
+[01:12:57] c'est comme le NSC mais version
+[01:12:59] française. Et donc je me suis dit bah
+[01:13:00] écoute euh alors j'avais pas compris
+[01:13:04] pourquoi et donc maintenant je peux te
+[01:13:05] dire pourquoi. qu'à l'époque, j'avais
+[01:13:06] parlé de de l'hypothèses d'un site
+[01:13:09] internet avec notamment la la Russie, la
+[01:13:12] Chine qui va qu'elle est plus étendu,
+[01:13:14] c'estàdire l'idée que l'internet se
+[01:13:15] coupe et qui et j'avais dit comme ça à
+[01:13:19] cette conférence, je ne serais pas
+[01:13:20] étonné qu'un jour euh des armées,
+[01:13:23] notamment l'armée française, protègent
+[01:13:24] la partie
+[01:13:26] euh peu profonde des câbles sous-marin,
+[01:13:28] c'est celle où tu peux attaquer. Et euh
+[01:13:31] et ce que je ne savais pas et qu'on a su
+[01:13:33] après, c'est qu'il y avait eu un une
+[01:13:35] coupure de câble sous-marin entre la
+[01:13:36] Finlande et l'Estonie. Et aujourd'hui,
+[01:13:40] l'armée française et toutes les armées
+[01:13:42] est finlandais surveillent les câbles
+[01:13:44] sous-marins avec cette idée que c'est
+[01:13:46] devenu en fait des des assettes qui sont
+[01:13:49] qui sont stratégiques. Mon sentiment
+[01:13:50] c'est qu'on a basculé en après la guerre
+[01:13:53] en Ukraine dans un truc que j'appelle
+[01:13:55] the new internet
+[01:13:58] parce que je sais pas je sais pas le
+[01:14:00] nommer autrement. L'internet est né de
+[01:14:03] de deux choses de la globalisation.
+[01:14:06] Ça a été l'instrument, la globalisation
+[01:14:07] puisque la États-Unis ont réussi un coup
+[01:14:09] de maître. Ils ont convaincu l'ensemble
+[01:14:12] des pays notamment européens de
+[01:14:14] privatiser tous leur réseaux de télécom
+[01:14:16] et toute leur infrastructure de réseau
+[01:14:18] euh pour créer de la concurrence.
+[01:14:20] C'était Clinton, ça faisait partie du
+[01:14:21] plan.
+[01:14:23] Euh et euh ils ont surtout réussi
+[01:14:26] ensuite et ça c'est ma grande théorie,
+[01:14:29] c'est qu'on a tous eu des des walkman
+[01:14:31] Sony, Thomson, Philips, j'avais j'avais
+[01:14:34] un super radio cassette Philips avec des
+[01:14:36] bases de fou
+[01:14:37] euh
+[01:14:37] avec le casque avec le truc en mousse.
+[01:14:39] Ouais. Voilà.
+[01:14:40] Voilà. Et euh [rires] voilà, c'est et
+[01:14:41] que on était leader dans l'électronique
+[01:14:43] grand public, la France était leader
+[01:14:44] dans l'électronique grand public et un
+[01:14:46] jour parce qu'on ne maîtrise pas les
+[01:14:48] operating system,
+[01:14:49] on a perdu,
+[01:14:50] on a laissé Apple, Google alors qu'on a
+[01:14:51] inventé l'opérating system ulti. Je
+[01:14:53] rappelle que le web et Linux, IRC,
+[01:14:56] mauscule, enfin plein d'autres trucs
+[01:14:58] et le Python puisquon peut considérer
+[01:15:00] qu'il était il a démarré quand il était
+[01:15:01] en en en Hollande, Guido ont été
+[01:15:05] inventés en Europe et qu'on a et que nos
+[01:15:08] industriels ont fait une connerie. et en
+[01:15:11] disant nous allons devenir des
+[01:15:12] périphériques parce que tu as un Mac, tu
+[01:15:14] deviens un périphérique. Donc ce que tu
+[01:15:16] connais par cœur c'est les tu rappelles
+[01:15:17] les négociation des câbles pour
+[01:15:19] connecter un baladeur MP3 et tout.
+[01:15:21] Souvent il faut que tu payes des
+[01:15:22] licences. Alors qu'on avait le MP3 euh
+[01:15:25] qui était inventé en Europe, Philips
+[01:15:27] Franofer et Thomson
+[01:15:29] Orange aussi. Voyez, enfin tout un
+[01:15:30] ensemble d'Européens qu'on travaille
+[01:15:31] là-dessus et euh et en fait notre toute
+[01:15:35] notre industrie c'est non seulement est
+[01:15:36] devenue périphérique mais à partir de là
+[01:15:39] euh elle a été non seulement
+[01:15:41] périphérique mais remplacée puisqueun
+[01:15:42] jour tu as Apple qui a dit "Ben je vais
+[01:15:43] faire l'iPod". C'était pas terrible à
+[01:15:45] l'époque, même en terme de qualité, mais
+[01:15:48] tu le plugis à l'iPhone et tu étais
+[01:15:49] connecté, tu avais pas de problème. Et
+[01:15:51] donc on a on a on a vraiment
+[01:15:53] voilà donc ça ça a été la première
+[01:15:55] période, ça a été la globalisation et la
+[01:15:57] et la mise en périphérie de tous les
+[01:15:59] acteurs qui n'étaient pas autour de de
+[01:16:01] là le new internet est basé sur autre
+[01:16:03] chose et qu'il est basé il grandit dans
+[01:16:05] le chaos et la déglobalisation puisque
+[01:16:07] tu as une guerre avec la Chine qui est
+[01:16:09] ton principal fournisseur. Tu as
+[01:16:11] aujourd'hui une guerre au Moyen-Orient
+[01:16:13] qui a coupé 30 % des réserves de
+[01:16:16] production d'hélium et qui a endommagé
+[01:16:18] physiquement les équipements, ce qui
+[01:16:20] fait flipper tout le monde. Tu J'ai
+[01:16:22] entendé Jensen sur un podcast quand tu
+[01:16:23] lui poses la question, il sait pas
+[01:16:25] répondre. Taiwan officiellement a 2 3
+[01:16:27] mois de réserve. La la Corée aurait
+[01:16:30] quelques mois de réserve de Lium et
+[01:16:31] après on sait pas. La Chine qui s'est
+[01:16:33] battu pendant des années pour être
+[01:16:35] indépendante des US a fait un deal
+[01:16:37] majeur avec le Qatar et là maintenant
+[01:16:38] ils sont réobligés de négocier avec les
+[01:16:41] États-Unis. Donc tu vas voir le deal
+[01:16:42] hélium contre terre rare. Donc il y a
+[01:16:44] espèce de de changement et donc
+[01:16:46] c'est colon de katane quoi. Chacun ses
+[01:16:47] ressources et tiens tu me donnes deux.
+[01:16:49] Voilà. Donc donc la première chose c'est
+[01:16:51] le new internet c'est la géopolitique
+[01:16:52] qui est complètement folle. La deuxième
+[01:16:54] c'est que le champ de la tech classique
+[01:16:56] est devenu un champ militarisé. Ça veut
+[01:16:58] dire que maintenant ben je sais pas si
+[01:17:00] il y a il y a plusieurs sites qui
+[01:17:01] annoncent les fuites sur les Je sais pas
+[01:17:04] si vous vous j'imagine vous les avez vu
+[01:17:06] mais c'est flippant. Il y a avant il y
+[01:17:07] avait un truc par semaine après il y
+[01:17:09] avait un truc par jour maintenant tu as
+[01:17:10] trois quatre trucs par jour et pas des
+[01:17:12] petits pas des petits machins. Donc donc
+[01:17:15] le monde militaire
+[01:17:16] les I se mettent à liquer du code. Donc
+[01:17:19] tu vois ça va commencer à monter hein.
+[01:17:20] Et puis tu as la troisième chose qui est
+[01:17:21] la qui à la fois un plateforme shift
+[01:17:24] c'estàdire changement de stack. Est-ce
+[01:17:25] qu'on remplace du stack des des du SAS
+[01:17:29] cloud mobile par de l'IA des modèles des
+[01:17:32] agents et des bases de données ? ça
+[01:17:34] personne ne sait ce que à quel niveau
+[01:17:37] mais tu as ces nouveaux plateformes
+[01:17:39] shift qui arrivent en plus et donc en
+[01:17:41] fait toutes les fondamentaux sur
+[01:17:42] lesquels on on a construit
+[01:17:45] l'environnement numérique qui était basé
+[01:17:47] sur la coopération l'internet existe
+[01:17:49] parce que tu envoies un paquet d'un
+[01:17:50] premier routeur vers un deuxième routeur
+[01:17:51] et tu pars du principe que le routeur
+[01:17:53] vers lequel tu l'envoies est un routeur
+[01:17:55] entre guillemets neutre. Or maintenant
+[01:17:57] tu as les tu as si tu ne peux pas faire
+[01:17:59] confiance dans les réseaux bah tu te
+[01:18:00] retrouves comme ce qui se passe
+[01:18:02] maintenant avec les avions. Tu vas aller
+[01:18:03] au si tu prends pas une compagnie
+[01:18:04] chinoise pour aller à Tokyo, il faut que
+[01:18:06] tu prennes je peux combien d'heures de
+[01:18:08] plus parce que tu es obligé tu peux plus
+[01:18:09] passer par la Russie en plus maintenant
+[01:18:10] tu peux plus passer par l'Iran. Donc
+[01:18:11] c'est ça doit être un cauchemar et et
+[01:18:13] donc on est dans un monde de l'autre
+[01:18:15] côté comme ça là. Hop là et donc ouais
+[01:18:17] donc ça c'est et donc qu'est-ce qu'on
+[01:18:19] fait là pour ce new internet ? Comment
+[01:18:21] nous on s'adapte à à cette à ce nouveau
+[01:18:23] changement technoitique ? Non non mais
+[01:18:26] non mais la question que tu poses elle
+[01:18:27] est important je un j'ai pas de réponse
+[01:18:29] mais ce que je vois c'est qu'on est face
+[01:18:30] à une révolution extraordinaire c'est
+[01:18:31] qu'on peut construire des nouvelles
+[01:18:32] choses. Moi ce qui me plaît avec Lia
+[01:18:34] c'est que comme vous le savez j'ai euh
+[01:18:36] j'ai toujours été web first et interface
+[01:18:38] first et le jour où il y a eu le
+[01:18:39] téléphone en gros ils ont privatisé la
+[01:18:42] l'interface même le tu vois le les les
+[01:18:45] settings quand tu mets ton doigt tout ça
+[01:18:47] a été formalisé tu as un UI kit enfin je
+[01:18:49] crois que s'appelle comme ça sur sur Mac
+[01:18:51] enfin sur l'iPhone. Donc tout a été
+[01:18:52] formalisé. Donc toi en tant que
+[01:18:55] développeur product person, tu ne peux
+[01:18:57] plus exprimer ton produit comme tu le
+[01:19:00] veux. Tu dois exprimer ton coup de
+[01:19:01] produit avec les règles et les normes
+[01:19:03] spécifiques d'Apple. Avec Lien, en fait,
+[01:19:06] tu bypasses tout ça. Tu peux repasser en
+[01:19:09] mode voice, en mode chat, tu peux
+[01:19:10] passer. Et donc je pense que Lia a fait
+[01:19:14] un truc extraordinaire, c'est que je dis
+[01:19:16] toujours en anglais it made the
+[01:19:17] smartphone dumb. C'estàd que soudain
+[01:19:19] toutes les appes que tu as ont l'air
+[01:19:21] moins bonnes que les trucs que tu fais
+[01:19:23] et tu te poses la question est-ce que si
+[01:19:27] toutes mes app avaient en fait une forme
+[01:19:28] de personnalité, d'interaction, de
+[01:19:30] compréhension, de langage naturel, enfin
+[01:19:32] et cetera, est-ce qu'on n'est pas dans
+[01:19:33] un nouvel univers ? Et et ça c'est
+[01:19:35] l'univers qu'on est en train de bâtir.
+[01:19:38] Mais pendant que tu as cette énorme
+[01:19:40] opportunité, tu as une partie du monde
+[01:19:42] qui est en train de se consumer avec des
+[01:19:44] des et ça c'est un c'est c'est une
+[01:19:45] espèce de de
+[01:19:49] complication.
+[01:19:51] Je parle maintenant de géopolitique
+[01:19:53] arraquérie. Avant je parlais de
+[01:19:54] géopolitique coup de poker. Des Paris ça
+[01:19:56] et là maintenant on est en train de
+[01:19:57] prendre des décisions qui carrément
+[01:19:59] heurent le
+[01:20:00] Bah écoute Tar franchement merci pour
+[01:20:01] tout ce panorama. tu as vraiment été un
+[01:20:02] témoin des allez des 40 dernières années
+[01:20:05] comme tu disais euh euh mais et des 15
+[01:20:08] dernières en particulier vraiment avec
+[01:20:09] sur ces ces aspects culture tech euh
+[01:20:13] grand chiff grand tour grand tournant on
+[01:20:15] va dire géopolitique qui he la
+[01:20:17] géopolitique domine la politique hein
+[01:20:18] c'est on l'a bien vu et là sur ces
+[01:20:20] aspects souveraineté numérique et moi
+[01:20:22] j'aime beaucoup j'aimais déjà ta thèse
+[01:20:24] de les il faut des millions de dollars
+[01:20:27] des billions user application en Europe
+[01:20:29] pour avoir la souveraineté puis j'aime
+[01:20:30] bien parce
+[01:20:32] Je t'invite entre-temps, tu trouves
+[01:20:33] l'autre côté de de la de la pièce de la
+[01:20:35] thèse qui en fait a encore plus de sens,
+[01:20:36] c'est de dire en fait ça va être petit
+[01:20:39] décentralisé, ça va être safe comme tu
+[01:20:41] dis. Enfin voilà, franchement merci
+[01:20:43] beaucoup.
+[01:20:44] Le broadcast voilà broadcast broadcast,
+[01:20:47] faut le trouver en français.
+[01:20:48] Faut le trouver en français sinon ils
+[01:20:49] vont nous démonter. Euh voilà du flux au
+[01:20:54] frères au frères
+[01:20:56] du frère frère du du frr frr
+[01:20:59] du flux à la famille. Ouais, on va
+[01:21:00] trouver on va trouver un truc.
+[01:21:01] Écoutez, j'espère que ça vous a plu.
+[01:21:03] C'était à la French sur ces aspects un
+[01:21:05] peu souveraineté, résilience et
+[01:21:07] géopolitique un peu de la tech avec
+[01:21:08] Tarik Rim. Merci Tarci reçu.
+[01:21:11] Ouais, absolument. Si vous aimez cet
+[01:21:12] épisode, la discussion, si vous aimez
+[01:21:14] comment on interagit avec Taric,
+[01:21:16] n'hésitez pas à vous abonner pour être
+[01:21:17] au courant des prochaines vidéos, à
+[01:21:19] commenter la vidéo pour rentrer en
+[01:21:20] discussion avec nous ou bien liker la
+[01:21:22] vidéo pour la faire monter dans
+[01:21:23] l'algorithme. Et ben écoutez, à la
+[01:21:25] semaine prochaine. Ciao !
+[01:21:27] Au boulot ! Salut !
+[01:21:28] Tu as vu Ax Maina [musique] ?
+[01:21:29] Bien sûr. Moi c'est un truc tu vois
+[01:21:30] souvent j'ai lu des séries, je les ai
+[01:21:32] pas suivis et ensuite je me dis tu fais
+[01:21:34] la dernière saison et en fait ce que je
+[01:21:36] fais c'est que je reprends tout et donc
+[01:21:37] là personneste. J'ai la même chose avec
+[01:21:39] Breaking Bad. J'ai tout repris. fait que
+[01:21:41] vraiment c'est une des plus belles
+[01:21:42] séries en sens jamais de temps mort, tu
+[01:21:45] as jamais de filler, même quand tu
+[01:21:47] penses que il y a un truc tu as
+[01:21:48] l'impression que c'est un filler. En
+[01:21:49] fait, c'est vachement utile pour la
+[01:21:50] suite. Say my name, say my name,
+[01:21:55] c'est dans Breaking Bad, il a quelques
+[01:21:56] scènes cultes. Le milieu de la saison 3
+[01:21:57] est un peu lent avec les problèmes avec
+[01:21:59] sa femme et tout ça. C'est un petit peu
+[01:22:00] plus lent. Ouais, mais c'est utile pour
+[01:22:01] la fin. Mais quand tu les bein watch,
+[01:22:02] ça ça fait partie des séries, tu as
+[01:22:03] envie de les voir mais tu sais que tu es
+[01:22:06] in, tu es lock pour 5 saisons.
+[01:22:08] Ouais. Ouais, c'est pour ça j'ai j'ai un
+[01:22:09] truc hyper apparemment addictif, on m'a
+[01:22:11] dit.

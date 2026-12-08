@@ -1,0 +1,3030 @@
+Élections, vote, lois, pétitions : ce que peut la tech pour la démocratie
+https://www.youtube.com/watch?v=xlhJc8R714Y
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Et cette
+[00:00:03] idée de la tech, on va l'exprimer dans
+[00:00:05] un sujet hyper important en ce moment,
+[00:00:07] la démocratie. On va regarder ensemble
+[00:00:09] quelles technologies peuvent être
+[00:00:10] utilisées pour augmenter la démocratie
+[00:00:12] que l'on connaît, système de
+[00:00:13] participation, engagement et tout ça, on
+[00:00:15] va le faire avec un expert qui travaille
+[00:00:16] sur le sujet depuis plus de 15 ans et
+[00:00:18] tout ça en open source. C'est parti.
+[00:00:36] Vous êtes dans la French dans cet
+[00:00:37] épisode sur démocratie et technologie et
+[00:00:40] on va faire un épisode ensemble sur
+[00:00:41] mieux informé, mieux mobiliser, mieux
+[00:00:43] décidé, mieux évaluer avec un
+[00:00:45] entrepreneur et un penseur qui a fait ça
+[00:00:47] depuis allez quoi 15 ans qui s'est
+[00:00:49] spécialisé, qui a monté une boîte
+[00:00:50] dessus, qui a accompagné des dirigeants,
+[00:00:52] des hommes politiques, des hommes et des
+[00:00:53] femmes politiques. et de très grands
+[00:00:55] mouvements associatifs ou des mouvements
+[00:00:57] de société. Et cet homme, c'est Valentin
+[00:01:00] Chapu.
+[00:01:07] Valentin Valentin, tu parlais de
+[00:01:10] mobiliser, hein ? On est mobilisé.
+[00:01:12] Comment
+[00:01:12] exactement ? Très très bien. Très
+[00:01:13] heureux d'être d'être là, de participer
+[00:01:15] au podcast avec vous, de vous retrouver
+[00:01:17] ici.
+[00:01:17] Podcast YouTube show, on donne le nom,
+[00:01:21] spectacle, spectacle, divertissement.
+[00:01:23] C'est parfait.
+[00:01:24] Ils peuvent venir en live le 12 juin
+[00:01:27] pour nous regarder
+[00:01:28] avec un vrai spectacle
+[00:01:29] parce que on a vendu toutes les places
+[00:01:30] en 24 heures. Bravo
+[00:01:32] spectacle vivant.
+[00:01:33] Enfin en même temps si tu mets cinq
+[00:01:34] places de les vendre tout pas les
+[00:01:36] secrets.
+[00:01:38] 240 places 240 places en 24 heurci. que
+[00:01:42] vous ne savez pas c'est qu'il n'y a de
+[00:01:44] place que pour les 180 premiers [rires]
+[00:01:46] donc les 60 derniers qui arriveront en
+[00:01:47] retard ne pourront pas rentrer. Soyez et
+[00:01:50] on compte sur nos show comme les
+[00:01:52] compagnies on y management ex même pas
+[00:01:55] ce que c'est.
+[00:01:56] Bah yield management c'est on savoir ce
+[00:01:58] que c'est. Il suffit demander à de
+[00:02:00] demander à l'emm de le faire. Et ben
+[00:02:01] écoutez donc là démocratie technologie
+[00:02:03] toi Valentin ça fait quoi 15 ans que tu
+[00:02:05] travailles sur ces sujets ? Tu l'as fait
+[00:02:06] quoi avec ? Ben, j'ai commencé à
+[00:02:08] travailler avec des hommes et femmes
+[00:02:09] politiques,
+[00:02:10] hommes politiques
+[00:02:12] à l'échelle locale, au Parlement et puis
+[00:02:14] euh j'ai vu qu'il y avait des petits
+[00:02:16] sujets, des petits problèmes et j'ai
+[00:02:17] essayé de mettre un peu plus de tech
+[00:02:18] dans la politique et puis un peu plus de
+[00:02:20] politique dans la tech aussi. C'était
+[00:02:21] une autre de mes motivations. Euh et
+[00:02:23] donc ça fait maintenant ouais une
+[00:02:25] douzaine d'années, j'avais d'ailleurs
+[00:02:27] rencontré Steve à l'époque euh
+[00:02:30] que on essaie de voir comment mettre un
+[00:02:33] peu plus de citoyens dans la décision et
+[00:02:35] donc voilà parcours entrepreneurial des
+[00:02:38] projets politiques associatif
+[00:02:39] puis le nom était quand même assez
+[00:02:40] ambitieux quoi. C'était open source
+[00:02:42] politics quoi. Tu vois c'était genre on
+[00:02:44] est on n pas là pour être ici quoi. Bah
+[00:02:46] c'est c'est partie de ça, c'est-à-dire
+[00:02:47] qu'en fait c'est l'idée que finalement
+[00:02:49] la décision publique, elle pourrait se
+[00:02:50] prendre un peu comme on gère un projet
+[00:02:52] sur GeitHub
+[00:02:53] avec l'idée que bah des amendements sur
+[00:02:56] un texte de loi finalement bah c'est des
+[00:02:57] branches qu'on ouvre et puis à un moment
+[00:02:59] donné on doit les on doit l'émerge vers
+[00:03:01] le code principal et c'est ce qui fait
+[00:03:04] le code civil, les lois et cetera qui
+[00:03:06] qui itère comme ça
+[00:03:08] et l'enjeu bah ouais c'est comme ça
+[00:03:09] qu'on s'était rencontré à l'époque. Et
+[00:03:11] et l'idée c'est que euh bah on manque
+[00:03:14] peut-être de certaines de ces mécaniques
+[00:03:15] et que euh c'est pas assez euh
+[00:03:17] transparent, participatif euh euh
+[00:03:20] lisible
+[00:03:21] lisible. Euh et c'est parti de là. Et
+[00:03:24] puis benah, j'ai rencontré euh mes
+[00:03:25] futurs associés, plein d'autres
+[00:03:26] personnes qui ont gravité autour de ces
+[00:03:28] sujets euh pendant 10 ans et on on a euh
+[00:03:31] voilà développer euh déployé des outils
+[00:03:33] participatifs pour des institutions
+[00:03:35] publiques, pour des associations, des
+[00:03:36] entreprises et cetera
+[00:03:37] parce que tu es très connu, tu es euh
+[00:03:39] très respecté notamment dans les dans
+[00:03:41] les communautés open source, open data,
+[00:03:43] des communautés civictech comme on peut
+[00:03:45] les appeler. Alors, je sais pas comment
+[00:03:46] dire en français,
+[00:03:47] technologies citoyennes.
+[00:03:48] Des technologies civiques citoyennes.
+[00:03:50] Ouais. technologie civique citoyenne
+[00:03:52] tellement qu'open source politics, bah
+[00:03:53] là vous venez de fusionner avec Gocal.
+[00:03:55] Donc il y a il y a un vrai il y a un
+[00:03:56] vrai sujet avec on va en parler des des
+[00:03:58] technologies de euh de soutien, on va
+[00:04:00] dire, à l'exercice de la démocratie
+[00:04:02] assez intéressante. Et puis en même
+[00:04:03] temps là, tu t'es dit tiens euh
+[00:04:05] qu'est-ce que je pourrais faire ? Et là
+[00:04:07] en plus tu reprends la suite. Donc on
+[00:04:10] avait fait un épisode avec
+[00:04:11] Samuel Pacou
+[00:04:12] Samuel Pacou, la suite numérique de la
+[00:04:13] dinum. Énormément de gens dans les
+[00:04:14] commentaires nous ont dit "Mais comment
+[00:04:16] j'ai la suite qui est réservée que au
+[00:04:18] aux administratifs de l'État ? Et on a
+[00:04:21] dit, "Bah, vous allez voir, Samuel le
+[00:04:23] disait, il y aura des distributions pour
+[00:04:24] le domaine privé, c'est-à-dire les
+[00:04:26] citoyens, les consommateurs et toi, tu
+[00:04:28] fais partie de ceux qu'on dit."
+[00:04:30] Ouais. Ben en fait euh c'est ça,
+[00:04:31] c'est-à-dire que après les l'enjeu de
+[00:04:34] choisir ces outils, euh la technologie
+[00:04:36] n'est pas neutre, tout est politique et
+[00:04:37] cetera. Donc l'enjeu de choisir les
+[00:04:39] outils qu'on utilise au quotidien euh
+[00:04:41] est devenu bah un enjeu démocratique. Et
+[00:04:43] donc c'est ce qui a motivé en partie la
+[00:04:46] décision de l'État français d'investir
+[00:04:48] dans la suite numérique. Donc pour
+[00:04:49] rappel hein des outils de messagerie, de
+[00:04:51] visio, d'écriture de documents
+[00:04:53] collaboratives et cetera et cera et euh
+[00:04:55] bah puisque ces outils existent et qu'en
+[00:04:57] fait on est très nombreux à avoir besoin
+[00:04:59] aussi de sortir des gafames euh avec un
+[00:05:02] certain nombre de partenaires, on a
+[00:05:03] initié ce projet qui s'appelle la
+[00:05:05] suite.coop COP qui est une variante de
+[00:05:07] cette suite numérique de l'État, mais
+[00:05:09] euh pour bah des acteurs privés, des
+[00:05:11] institutions publiques qui ne sont pas
+[00:05:13] l'État, ça existe aussi euh des
+[00:05:15] associations et puis bientôt des
+[00:05:16] particuliers. Et donc bah ce projet-là
+[00:05:19] parmi d'autres projets hein qui vont
+[00:05:20] s'attaquer au même sujet de répliquer
+[00:05:22] ces outils. Euh je crois que JB connaît
+[00:05:25] bien aussi ce sujet. Il y a l'idée de
+[00:05:27] voilà créer une communauté assez forte
+[00:05:29] et un projet coopératif. Donc bientôt,
+[00:05:33] d'ici l'été, tout le monde va pouvoir
+[00:05:34] rejoindre un sociétariat ouvert autour
+[00:05:37] de ce projet de suite. Participer à la
+[00:05:39] gouvernance de ces outils et leur
+[00:05:40] diffusion la plus massive possible. Une
+[00:05:42] extension de la politique finalement
+[00:05:45] logiciel libre
+[00:05:46] dans le les suites collaboratives cette
+[00:05:47] fois-ci parce que Sam nous disait Sam il
+[00:05:49] disait nous ce qu'on veut c'est être
+[00:05:50] comme Linux mais avoir des distributions
+[00:05:52] que des gens reprennent et fassent leur
+[00:05:53] distribution. La suite Cop sera une
+[00:05:55] distribution en fait. C'est un peu plus
+[00:05:57] compliqué que ça parce qu'en fait
+[00:05:59] d'ailleurs je sais pas si vous avez
+[00:06:00] suivi depuis depuis qu'on a vu, il y a
+[00:06:01] eu un petit peu de politique qui s'est
+[00:06:02] fait autour de la dinume
+[00:06:03] toujours toujours qui est en train de se
+[00:06:06] faire fusionner, fagociter.
+[00:06:09] Il y a eu pas mal de de au suet de
+[00:06:11] l'État avec aussi Lancy là donc ça
+[00:06:13] secoue un petit peu.
+[00:06:15] Mais en fait, quoi qu'il arrive, la
+[00:06:17] dinume ne peut pas adresser d'abord non
+[00:06:20] en théorie ne peut pas adresser les
+[00:06:22] collectivités hein puisque les
+[00:06:23] collectivités c'est un petit peu
+[00:06:25] différent mais quand même c'est quand
+[00:06:26] même un certain nombre de millions de
+[00:06:27] personnes dans l'État. Puis on oublie
+[00:06:31] une grosse corte he qui s'appelle la
+[00:06:32] fonction publique hospitalière hein. Les
+[00:06:35] gens se rendent pas compte combien de
+[00:06:36] personnes c'est mais en fait c'est
+[00:06:38] énorme euh puisque et et donc déjà même
+[00:06:42] la dume n'a pas le droit de enfin
+[00:06:44] statutairement ne peut pas adresser tous
+[00:06:46] les segments de de des fonctionnaires
+[00:06:50] quoi. Et si en plus après tu prends tous
+[00:06:52] les tous les trucs parapliqu, toutes les
+[00:06:54] assauts euh haute autorité et cetera,
+[00:06:57] c'est encore plus de trucs. Et après tu
+[00:06:58] vas dans le monde privé, tu as toutes
+[00:07:00] les assauts. Et il y a combien d'assauts
+[00:07:01] en France ? Vous avez une idée de
+[00:07:02] combien de c'est des enlions de citoyens
+[00:07:05] qui sont engagés dans des assauts. Donc
+[00:07:06] c'est desateurs potentiel aussi
+[00:07:08] monstrueux. Enfin, par exemple, il y a
+[00:07:09] pas mal de projets open source de
+[00:07:10] gestion de l'association et en fait donc
+[00:07:12] il y a toutes les assauts qui n'ont
+[00:07:13] quasiment rien en fait et puis en plus
+[00:07:16] après tu as les petites boîtes et puis
+[00:07:18] les grosses entreprises qui ont d'autres
+[00:07:19] contraintes et cetera. Donc en fait, tu
+[00:07:21] te rends vite compte et c'est on était
+[00:07:23] une discussion qu'on a eu avec Samuel et
+[00:07:24] puis avec Pierre, Pizzardi et puis les
+[00:07:28] gens de la Dinum, c'est qu'en fait c'est
+[00:07:30] très difficile pour un acteur de cibler
+[00:07:32] tous ses toutes ses cibles. Et donc
+[00:07:34] voilà, il y a un travail de créer des
+[00:07:36] communautés, partager des outils et à
+[00:07:39] nouveau essayer de gagner un peu
+[00:07:41] d'autonomie, de souveraineté. Et c'est
+[00:07:43] un enjeu voilà très démocratique en
+[00:07:44] fait. Donc ça ça rejoint euh c'est une
+[00:07:46] extension de ce qu'on a fait euh depuis
+[00:07:48] une bonne dizaine d'années, même si le
+[00:07:50] cœur de notre activité, ça a été plus
+[00:07:52] directement la participation du citoyen
+[00:07:54] aux prises de décision.
+[00:07:55] Et ben justement donc là, il y a une
+[00:07:57] campagne en cours hein, c'est ça ? Il y
+[00:07:58] a une campagne
+[00:07:58] qui va se lancer là d'ici l'été. On peut
+[00:08:00] se préinscrire,
+[00:08:01] on peut se précrire
+[00:08:01] pour rejoindre le société de ce projet
+[00:08:03] naissant.
+[00:08:05] D'accord. Et ben, ce sera collaboratif
+[00:08:06] sous tous les termes.
+[00:08:08] On t'a invité aussi pour l'aspect
+[00:08:09] vraiment démocratie. Alors la démocratie
+[00:08:12] depuis la démocratie,
+[00:08:13] [rires]
+[00:08:14] c'est quoi la démocratie monsieur ?
+[00:08:15] C'est quoi la démocratie Valentin ? Il y
+[00:08:17] a autant de il y a autant de de
+[00:08:18] définitions que de personnes qui sont
+[00:08:20] qui ont essayé de d'y réfléchir. Moi ce
+[00:08:22] que j'aime bien c'est l'idée que on
+[00:08:25] permette à chacun d'avoir un égal accès
+[00:08:28] à la décision, en tout cas une égale
+[00:08:30] part dans la prise de décision. Et il se
+[00:08:33] trouve que les systèmes qu'aujourd'hui
+[00:08:35] on présente souvent comme démocratique
+[00:08:37] et on a appris à l'école que la
+[00:08:39] démocratie c'est de voter une fois tous
+[00:08:40] les 5 ans dans un système pluraliste et
+[00:08:42] libre, ben en fait c'est même
+[00:08:44] étymologiquement c'est pas vraiment ça
+[00:08:46] la démocratie. l'élection, c'est c'est
+[00:08:48] l'élite. On parlait un peu de grand
+[00:08:50] penseur des Lumières au moment de la
+[00:08:52] Révolution française.
+[00:08:54] Il a été fait en sorte que aussi bien au
+[00:08:56] Royaume-Uni, en France et cetera, les
+[00:08:58] premiers pères fondateurs de ces régimes
+[00:09:00] représentatifs ont décidé de ne pas
+[00:09:03] faire un régime démocratique. C'estàd de
+[00:09:05] de créer cet échelon de délégation. On
+[00:09:08] élit nos représentants pour qu'il décide
+[00:09:10] en notre nom.
+[00:09:10] Pourquoi ?
+[00:09:12] Bah parce que je pense que pendant très
+[00:09:13] longtemps, alors déjà il y a eu
+[00:09:17] une évolution,
+[00:09:19] on veut pas forcément que tout le monde
+[00:09:20] prenne part à la décision et puis je
+[00:09:22] pense que foncièrement il y avait la
+[00:09:24] démocratie est confrontée à des
+[00:09:25] obstacles de temps et d'espace
+[00:09:28] si on prend tous les auditeurs de de vos
+[00:09:31] émissions et que ils ont chacun une
+[00:09:33] minute 30 pour exprimer leur avis sur
+[00:09:35] les prochains invités ou les prochains
+[00:09:36] thèmes à mettre en valeur, il faut des
+[00:09:38] des mois pour délibérer. C'est un peu
+[00:09:40] nuit debout mais euh mais là ce serait
+[00:09:42] année debout quoi. Ça serait long quoi.
+[00:09:44] C'est ça serait très long et
+[00:09:47] c'est d'ailleurs l'une des raisons pour
+[00:09:48] lesquelles on s'est dit qu'il y avait
+[00:09:50] quelque chose à faire, une mise à jour
+[00:09:51] du système démocratique avec les outils
+[00:09:53] numériques, c'est que bah aujourd'hui
+[00:09:54] euh on est capable, on a des outils qui
+[00:09:56] nous permettent de prendre des
+[00:09:57] décisions, de participer euh à grande
+[00:09:59] échelle massivement. des centaines, des
+[00:10:02] millions euh de personnes à pouvoir
+[00:10:04] participer en temps réel à ces prises de
+[00:10:07] décision et avoir voilà un exercice
+[00:10:09] beaucoup plus direct, beaucoup plus
+[00:10:11] dynamique de la démocratie que ce qu'on
+[00:10:14] est capable de faire sans outil
+[00:10:16] numérique.
+[00:10:17] Mais mais ça date bien avant les
+[00:10:18] Lumières, non ? parce que je veux dire à
+[00:10:20] part les les Athéniens qui effectivement
+[00:10:22] avaient un vote direct sur sur la Guara,
+[00:10:25] déjà les la République
+[00:10:29] romaine est déjà avec un système de
+[00:10:31] Sénat et de représentation
+[00:10:33] avec les les citoyens libres qui ont le
+[00:10:35] droit de voter et
+[00:10:37] la définition de citoyens libre. Voilà,
+[00:10:39] les femmes ne votent pas, les esclaves
+[00:10:40] les esclaves vot par le citoyen. Il faut
+[00:10:42] faut pour être libre, il faut avoir un
+[00:10:44] mais même même le modèle athénien pareil
+[00:10:46] que on nous présente comme un peu la
+[00:10:48] pogée de d'une démocratie directe et
+[00:10:50] cetera. Ben ça concernait 6000 citoyens
+[00:10:52] sur une population de quasiment 100000
+[00:10:54] personnes avec
+[00:10:54] les autres étaient quoi ? Et ben il y
+[00:10:56] avait euh donc les femmes, les enfants,
+[00:10:59] les mtec, les esclaves euh et donc en
+[00:11:01] fait c'était vraiment une condition un
+[00:11:03] peu élitiste euh certes relativement
+[00:11:05] élargie et puis même au sein euh de ces
+[00:11:07] 6000 citoyens euh il y avait euh des
+[00:11:09] fonctions électives, un certain nombre
+[00:11:11] de représentations qui euh bah
+[00:11:14] convergaaient en fait avec ce qu'on ce
+[00:11:15] qu'on observe dans les régimes
+[00:11:17] électoraux
+[00:11:19] et alors il y avait des fonctions avec
+[00:11:20] tirage au sort et cetera. Donc ça on
+[00:11:21] pourrait y revenir parce que c'est
+[00:11:22] effectivement très intéressant. Et
+[00:11:24] ensuite, il y a eu des tentatives. Il y
+[00:11:25] a eu pendant la Renaissance, les cités
+[00:11:28] italiennes et cetera, enfin, il y a eu
+[00:11:30] plusieurs démarches qui ont essayé de de
+[00:11:33] repartager le pouvoir en fait avec des
+[00:11:35] citoyens. Mais c'est vraiment dans
+[00:11:38] l'époque moderne que on commence à avoir
+[00:11:40] ce mouvement vers une alors qui passe
+[00:11:42] beaucoup par l'élection et la
+[00:11:43] représentation, mais où progressivement
+[00:11:45] on associe le plus grand nombre. C'est
+[00:11:47] c'est quand les premières élections
+[00:11:48] modernes ? Bah en tout cas, en France,
+[00:11:50] on estime que par exemple 1848 avec la
+[00:11:53] euh il y a l'élection avec un suffrage
+[00:11:56] plus large. Alors à l'époque c'était pas
+[00:11:57] les femmes, les femmes c'est 1944 et
+[00:11:59] cetera. Mais il y a il y a du coup
+[00:12:01] progressivement on passe de régime avec
+[00:12:04] soit des monarchies ou des empires ou et
+[00:12:07] cetera avec vraiment une fonction
+[00:12:09] décisionnaire qui était réduite à une ou
+[00:12:11] deux enfin à quelques personnes si ce
+[00:12:13] n'est une seule à un système où via des
+[00:12:17] mécaniques d'élection via des mécaniques
+[00:12:19] de parlement on élargit progressivement
+[00:12:22] et puis donc effectivement d'abord c'est
+[00:12:24] du suffrage transitaire donc c'estd
+[00:12:25] qu'il faut être riche pour pouvoir
+[00:12:27] participer il faut avoir du temps et
+[00:12:29] cetera et ca et puis progressivement on
+[00:12:30] arrive à du suffrage universel.
+[00:12:32] Mais mais donc le premier moderne ça va
+[00:12:33] être des anglais qui commencent à avoir
+[00:12:35] un vrai parlement autour de Cromwell.
+[00:12:37] Est-ce que c'est les premiers modernes
+[00:12:38] ? Alors après ceux qui revendiquent un
+[00:12:42] peu parmi les premiers, c'est l'Islande
+[00:12:44] où ils avaient un parlement
+[00:12:47] ting Velir qui était je crois depuis je
+[00:12:49] sais pas 10 siècles à peu près
+[00:12:50] euh qui se réunissait. Mais en tout cas,
+[00:12:52] voilà, et d'ailleurs euh à travers le
+[00:12:54] monde, il y a différentes euh
+[00:12:55] expériences euh aussi culturelles de
+[00:12:58] participation, euh plus grand nombre de
+[00:13:00] discussions, de délibération collective,
+[00:13:02] euh même si à la fin il y a parfois il y
+[00:13:03] a qu'une seule figure qui incarne ça. En
+[00:13:05] tout cas, le sujet de l'organisation des
+[00:13:08] sociétés est effectivement un peu vieux
+[00:13:10] comme le monde.
+[00:13:11] En tout cas, si on se rapproche de de
+[00:13:14] l'époque qu'on vit, ben il y a eu cette
+[00:13:17] promesse il y a quelques années de se
+[00:13:19] dire en fait peut-être que le numérique
+[00:13:22] va nous permettre de franchir un cap et
+[00:13:26] on va avoir enfin les outils qui vont
+[00:13:28] nous permettre de sortir d'un régime de
+[00:13:29] délégation
+[00:13:30] parce que parce que il te permet de
+[00:13:32] parce que tu peux voter tout le monde.
+[00:13:34] C'est c'est l'une des l'une des
+[00:13:36] promesses. Après, il y a évidemment
+[00:13:38] quelques tentatives avec le numérique,
+[00:13:40] une personne peut en joindre 100
+[00:13:42] millions.
+[00:13:43] Ben en tout cas, effectivement, on peut
+[00:13:44] massifier les démarches d'engagement. On
+[00:13:46] peut gérer à la fois euh du simultané et
+[00:13:50] en même temps de l'asynchrone.
+[00:13:51] C'està-dire qu'on a pas besoin d'être
+[00:13:51] tous dans la même salle
+[00:13:52] [raclement de gorge] pour voter et
+[00:13:53] débattre en direct. On peut le faire
+[00:13:55] depuis différents endroits au moment qui
+[00:13:57] nous convient. Et donc, il y a cette
+[00:13:59] promesse là. Maintenant, dans les faits,
+[00:14:02] la technologie ne résout pas tout. Ah
+[00:14:04] bon ? Zut ! On est là, [rires]
+[00:14:07] c'était à la FR
+[00:14:10] et en tout cas peut-être une vision
+[00:14:12] aussi française et critique de cette de
+[00:14:14] la technologie à tout prix, c'est
+[00:14:16] justement de se dire que et nous on est
+[00:14:17] parti de là avec OSP quand on a créé
+[00:14:20] l'entreprise parce que moi je l'ai je
+[00:14:21] l'ai vécu avant même de de créer mon
+[00:14:23] entreprise, j'ai travaillé au niveau
+[00:14:25] local dans des collectivités et cetera
+[00:14:26] et je voyais bien que il y a eu un monde
+[00:14:28] entre le moment où on se dit bah on a
+[00:14:30] une super app qui va vraiment faciliter
+[00:14:33] des prises de décision et cetera et le
+[00:14:35] moment où il y a des millions de
+[00:14:36] personnes dont certaines qui sont
+[00:14:37] éloignées du numérique, qui ont pas ces
+[00:14:39] codes là qui vont vraiment se saisir de
+[00:14:41] ces outils et qui vont vraiment dégager
+[00:14:42] le temps pour participer quoi. Et donc
+[00:14:44] voilà, moi c'était un peu mon point de
+[00:14:46] départ et et puis qu'on a essayé de
+[00:14:48] faire pendant 10 ans. En gros, on a
+[00:14:50] internet dans les années 70, le web dans
+[00:14:52] les années 90, on a euh dans la
+[00:14:55] préparation, il y avait le vraiment cet
+[00:14:56] aspect la déclaration d'indépendance du
+[00:14:58] cyberespace.
+[00:14:59] Ouais. Euh tu vois 96 qui est un point
+[00:15:01] marqueur qui est un point marquant de
+[00:15:03] ben le web c'est
+[00:15:05] ne enfin est un monde plus libre est un
+[00:15:07] monde libre. Nous ne je me souviens plus
+[00:15:09] exactement des termes mais nous ne
+[00:15:11] dépendons pas de vous état gouvernement
+[00:15:13] ça enfin l'espace de liberté des
+[00:15:15] intermédiés. On est tous un membre du
+[00:15:18] réseau n'importe qui euh à on est tous
+[00:15:22] un membre du réseau potentiellement en
+[00:15:23] contact en un lien avec n'importe qui et
+[00:15:26] ça ça amené un grand espoir quand même.
+[00:15:29] Ouais.
+[00:15:29] Alors tu on voit JB qui est en mode
+[00:15:31] ouais
+[00:15:31] et ben 30 ans après
+[00:15:32] 30 ans après on a TikTok et Twitter he
+[00:15:34] [rires] enfin X pardon.
+[00:15:36] Bah tu sais, c'est la fameuse phrase le
+[00:15:38] futur. On s'attendait à avoir des
+[00:15:39] voitures volantes, on a que des réseaux
+[00:15:40] de 140 caractères quoi. Tu vois bon
+[00:15:42] c'est Peter Til qui a dit ça. C'est pas
+[00:15:43] le c'est pas le meilleur dessus mais bon
+[00:15:45] il a été sur ça, il a pas tort quoi.
+[00:15:47] Mais donc ouais, il y avait cette
+[00:15:48] idée-là en 2000 dans les années 20056,
+[00:15:50] il y a Tim Aurélie là qui qui parle du
+[00:15:52] 2.0 du web 2.0 interactif de discussion.
+[00:15:55] Tout le monde a des blogs, on peut
+[00:15:57] commenter. Enfin, il y a vraiment cet
+[00:15:58] aspect là.
+[00:15:59] Et pour toi, il y a un élément
+[00:16:00] fondateur, c'est la campagne d'Obama,
+[00:16:02] quoi.
+[00:16:03] Bah, en tout cas, faut pas oublier que
+[00:16:06] dans l'interaction politique, il y a
+[00:16:09] quand même d'un côté des institutions
+[00:16:12] qui prennent des décisions, qui les
+[00:16:13] exécutent et donc forcément il y a
+[00:16:17] beaucoup de choses qui se passent en
+[00:16:19] contreculture, contre les institutions
+[00:16:22] et cetera. Mais à un moment donné, pour
+[00:16:24] que ça ait un effet aussi réel et
+[00:16:26] concret dans la vie de tout le monde, ça
+[00:16:29] doit passer quand même par ces mécanique
+[00:16:31] là. Et c'est vrai que
+[00:16:34] ça progresse petit à petit, mais il y
+[00:16:35] avait cette citation qui était assez
+[00:16:37] forte nous, qui nous a beaucoup porté
+[00:16:39] qui était d'une politologue argentine
+[00:16:42] Pierre Manchini qui était une fondatrice
+[00:16:44] de démocratie Ouest qui a un des projets
+[00:16:45] par lequel on s'est lancé qui
+[00:16:47] d'OP collective aussi.
+[00:16:48] Voilà, d'Open collective ensuite. Tout à
+[00:16:49] fait. euh et qui euh fait une conférence
+[00:16:52] TED en 2014 et qui dit
+[00:16:59] euh on est en train d'inventer euh le
+[00:17:02] système d'information pour le 21e siècle
+[00:17:04] parce que euh aujourd'hui euh les
+[00:17:06] institutions fonctionnent avec du papier
+[00:17:09] qui est une technologie en gros
+[00:17:11] imprimerie et cetera du du 15e siècle et
+[00:17:14] selon des règles du 18e siècle des
+[00:17:17] Lumières et des révolutions françaises,
+[00:17:19] britanniques et tout ça. Et donc euh
+[00:17:21] effectivement, on a on n pas encore euh
+[00:17:23] en tout cas il y a 10 15 ans euh
+[00:17:26] vraiment changer ces règles du jeu. Et
+[00:17:28] c'est ce qu'on s'est dit. Il y a eu
+[00:17:29] beaucoup beaucoup d'espoir, il y a eu
+[00:17:30] des attentes très fortes et
+[00:17:32] effectivement toute cette phase des
+[00:17:33] années 2000 jusqu'à même 2015, 2016 au
+[00:17:37] moment où bah nous on se lance et en
+[00:17:39] fait tous les acteurs de cet écosystème
+[00:17:41] se rassemblent aussi à ce moment-là, il
+[00:17:43] y a beaucoup de changements. tu parlais
+[00:17:44] de Mid debout, tu parlais voilà, il y a
+[00:17:46] un renouvellement politique qui a lieu
+[00:17:48] et renouvellement des attentes qui est
+[00:17:50] très fort à ce moment-là qui fait suite
+[00:17:53] au mouvement des indigniers, à Occupai
+[00:17:55] Wall Street, au printemps arabe et à
+[00:17:58] certains mouvements où on se dit ça y
+[00:17:59] est, il y a un nouvel âge politique
+[00:18:01] démocratique qui arrive grâce à ces
+[00:18:02] outils de mise en réseau, de prise de
+[00:18:05] décision à l'échelle et cetera. Puis bon
+[00:18:07] ben après, il y a un chemin qui s'est
+[00:18:09] parcouru, on s'est un peu confronté
+[00:18:10] aussi au réel. Les les vraies
+[00:18:12] révolutions sont lentes, elles ne sont
+[00:18:14] pas sanglantes. Voilà.
+[00:18:16] Peut-être peut-être peut-être et puis
+[00:18:17] elles passe par des contre réévolutions
+[00:18:18] et peut-être qu'on est aussi dans un
+[00:18:19] creux de vague et que ça va ça va
+[00:18:21] revenir
+[00:18:22] parce que moi j'étais aux US en 2010-211
+[00:18:23] et le notamment le mouvement Obama.
+[00:18:25] Ouais,
+[00:18:25] on va reparler après de comment les
+[00:18:27] élections, comment il a fait pour gagner
+[00:18:28] les élections. Mais il y a eu le
+[00:18:29] mouvement open data, tu sais, obliger
+[00:18:30] toutes les villes, les collectivités à
+[00:18:32] ouvrir des données,
+[00:18:33] les redonner aux citoyens dans une
+[00:18:34] logique quoi d'information, de
+[00:18:36] transparence
+[00:18:38] pour faire des applications. Moi je me
+[00:18:39] souviens, il y avait une appli qui avait
+[00:18:40] buzzé, c'était adopt Hydrant. C'était en
+[00:18:43] gros, il y a un problème aux US, les
+[00:18:45] bouches à incendie doivent être
+[00:18:46] dégagées. Voilà, il faut que ce soit
+[00:18:47] dégagé si les pompiers arrivent. Si tu
+[00:18:49] mets ta voiture, tu te la fais virer
+[00:18:50] direct et parfois il y a de la neige,
+[00:18:52] parfois il y a tout ça. Et donc tu
+[00:18:53] pouvais un peu comme For Square, les
+[00:18:55] boomers
+[00:18:56] For Square, tu pouvais checkin sur la
+[00:18:59] bouche à incendie
+[00:19:00] parce qu'ils avaient ouvert les données
+[00:19:01] des localisations de toutes les bouches
+[00:19:02] à incendie, hein. Tu pouvais checkin
+[00:19:04] dessus et si tu gagnais le checkin, tu
+[00:19:06] devenais responsable de la bouche à
+[00:19:07] incendie et tu pouvais l'adopter. Adopte
+[00:19:09] une bouche à incendie et tu devenais
+[00:19:10] responsable et c'est-à-dire que si elle
+[00:19:12] était dégueulasse, tu pouvais prendre
+[00:19:13] une photo, montrer que ça marche pas, tu
+[00:19:15] et tu reprenais pouvoir dessus. Ils ont
+[00:19:17] gamifié un peu le truc.
+[00:19:18] Ouais. Mais c'était un petit truc
+[00:19:19] citoyen dessus, quoi. Et je me rappelle,
+[00:19:20] il y avait ce mouvement-là et en France,
+[00:19:22] on a eu Et Étal en 2011, le premier
+[00:19:24] concours Et Étalab sur l'ouverture des
+[00:19:26] données euh publ. Enfin, il y avait eu
+[00:19:28] un gros mouvement d'espoir, quoi.
+[00:19:30] Ouais, tout à fait. Il y a tout un
+[00:19:32] mouvement et donc il est international
+[00:19:33] qui est en partie impulsé par Obama euh
+[00:19:35] mais il y a des espaces de coopération.
+[00:19:38] le partenariat pour un gouvernement
+[00:19:39] ouvert par exemple qui est créé dans ces
+[00:19:40] années-là euh aujourd'hui c'est 75 80
+[00:19:43] pays qui mettent en commun euh leur
+[00:19:46] pratique idéalement leur bonne pratique
+[00:19:48] en matière bah de collaboration entre la
+[00:19:51] société civile et l'État, de
+[00:19:52] participation entre les citoyens et les
+[00:19:54] décideurs et puis de transparence,
+[00:19:56] d'ouverture du code, d'ouverture des
+[00:19:58] données, de partage, de réutilisation de
+[00:20:00] tout ça. Voilà. Donc il y a un cadre qui
+[00:20:02] se met en place à ce moment-là euh et
+[00:20:04] qui évidemment est incarné par une
+[00:20:06] personnalité comme Obama. qui euh voilà
+[00:20:09] euh ouvre ça et évidemment c'est
+[00:20:10] d'ailleurs l'une des premières décisions
+[00:20:12] de son successeur Donald Trump premier
+[00:20:14] mandat première chose qu'il fait c'est
+[00:20:15] que il enlève tous les accès du site de
+[00:20:16] la maison Blanche quand il quand il
+[00:20:18] prend le voilà
+[00:20:19] mais moi je me rappelle notamment c'est
+[00:20:20] en 2013 Obama il avait obligé toutes les
+[00:20:22] agences fédérales à ouvrir des API avoir
+[00:20:24] des API ouvertes à partir des su open
+[00:20:26] data et je me rappelle quand Trump est
+[00:20:28] arrivé donc j'étais à SF en 2016 et moi
+[00:20:30] je j' un de mes amis qui s'appelle
+[00:20:31] Killline qui était presidential
+[00:20:33] innovation Fellow donc il était
+[00:20:35] on va dire
+[00:20:37] task force, une sorte de un extérieur
+[00:20:40] embauché pour innover et il me disait
+[00:20:42] Trump arrive, on prend tous les CSV, on
+[00:20:45] prend tout, tous les trucs Ripitub, on
+[00:20:46] les sécurise parce que Trump va arriver,
+[00:20:48] on sait pas ce qu'il va faire, il va
+[00:20:49] peut-être les effacer et tout. Enfin, il
+[00:20:50] y avait vraiment ce côté la tech garder
+[00:20:53] le trésor national quoi. Ben, on voit
+[00:20:54] qu'en tout cas sur ces enjeux de
+[00:20:55] transparence évidemment c'est au cœur du
+[00:20:57] pouvoir hein. Et et donc partage des
+[00:21:00] données, réutilisation des données
+[00:21:01] publiques, c'est quelque chose qui est
+[00:21:02] qui se s'observe un peu partout,
+[00:21:04] particulièrement en Europe et
+[00:21:05] particulièrement en France. Je pense
+[00:21:06] qu'on peut à la French justement
+[00:21:08] valoriser le fait que bah le portail
+[00:21:11] data.goov, Oouve, ces déclinaisons,
+[00:21:13] d'autres initiatives et cetera ont la
+[00:21:15] loi République numérique de 2015 et
+[00:21:17] cetera sont quand même des jalons qui
+[00:21:19] ont fait que bah la la France
+[00:21:21] aujourd'hui et depuis 10 ans est parmi
+[00:21:23] les meilleurs élèves en matière de voilà
+[00:21:26] d'interaction entre des données
+[00:21:28] publiques, des compétences informatiques
+[00:21:31] et des réutilisations. Et il y a des
+[00:21:33] programmes un peu même logique
+[00:21:35] Innovation Fillows avec les
+[00:21:37] entrepreneurs d'intérêt général au sein
+[00:21:38] de l'État et cetera. Enfin, il y a il y
+[00:21:39] a une ouverture euh Obama, il avait
+[00:21:42] nommé CTO et cetera. Enfin, il y a toute
+[00:21:44] cette réflexion sur ben justement
+[00:21:47] comment on met un peu plus de tech dans
+[00:21:50] la politique. Euh et voilà, il y a des
+[00:21:52] allers-retours mais on voit
+[00:21:53] qu'aujourd'hui les deux sont quand même
+[00:21:54] très imbriqués quoi.
+[00:21:55] Et en 2019, moi j'avais coécrité un
+[00:21:56] rapport qui s'appelait EP for Government
+[00:21:58] et PI pour les gouvernements. Why, how,
+[00:22:00] pourquoi ? Comment et qu'est-ce qu'on
+[00:22:02] fait quoi ? Et la France pareil, elle
+[00:22:04] était, j'avais fait le tour d'Europe de
+[00:22:05] toutes les initiatives. La France était
+[00:22:06] plutôt bonne. Toi, c'est dans ces
+[00:22:07] années-là que tu mets le code civil
+[00:22:09] surup, quoi.
+[00:22:10] Oui, oui, oui. Euh
+[00:22:12] bah moi en plus, ça s'est fait un peu à
+[00:22:13] l'arrache.
+[00:22:14] Je me rappelle, c'était en deux soirs
+[00:22:16] trois nuits.
+[00:22:16] En de non, une après-midi
+[00:22:18] pardon. Après-midi j'avais pas à
+[00:22:20] l'époque de code.
+[00:22:22] Tu avais connu ça avec quoi ?
+[00:22:23] Ben en fait, j'avais fait un scrapper
+[00:22:25] euh enle
+[00:22:26] pyon.
+[00:22:27] Oh là là, la honte.
+[00:22:29] Il a dit une
+[00:22:30] de Lé France. Hm.
+[00:22:32] Et euh avec Beautiful Soup, j'avais
+[00:22:34] extrait les bah le le contenu quoi. Et
+[00:22:36] j'avais dumpé ça un truc qui faisait euh
+[00:22:38] en gros euh pour chaque article, il
+[00:22:40] ajoutait le fichier et euh enfin les
+[00:22:42] versions pour chaque article, il
+[00:22:43] ajoutait le les articles ce machin et
+[00:22:46] donc avec Git, ça faisait le dif, quoi.
+[00:22:48] Ouais.
+[00:22:48] Et ça m'avait mis ah un petit moment
+[00:22:50] quand même euh
+[00:22:52] pour sortir les datas. Après, il y a une
+[00:22:53] version avec les il y a eu les dump
+[00:22:55] entre-temps euh pour déconner parce
+[00:22:57] qu'en fait ça faisait longtemps que ça
+[00:22:58] me ça me travaillait en fait. Je me
+[00:23:00] disais puttin ils sont tous là avec les
+[00:23:02] V2 final fois-ci c'est la bonne. Doc X.
+[00:23:07] Non mais attends mais tu rends compte tu
+[00:23:08] as déjà regardé hein les propositions de
+[00:23:10] de loi ? Bah attends alors attends
+[00:23:11] attends. Ça ça a été après ou
+[00:23:13] parce que du coup j'avais fait ça mais
+[00:23:14] pour la déconne et j'ai je me souviens
+[00:23:16] j'ai juste à l'époque tweeté
+[00:23:18] j'ai fait ça puis j'ai été me coucher et
+[00:23:20] le lendemain mon téléphone était devenu
+[00:23:22] fou parce qu'à l'époque il y avait pas
+[00:23:23] le de téléphone. Tu avais un un Non mais
+[00:23:25] ouais nonag [rires]
+[00:23:27] une notif une notif par tweet enfin par
+[00:23:30] interaction quoi. Mon téléphone mais
+[00:23:32] vraiment il scrollait j'arrivais pas à
+[00:23:33] tu vois je me suis réveillé j'avais 30 %
+[00:23:35] de batterie alors qu'il était branché.
+[00:23:41] J'étais un peu emmerdé
+[00:23:43] et euh en fait j'ai j'ai découvert un
+[00:23:46] peu pas ce mondelà mais en tout cas j'ai
+[00:23:49] j'ai découvert ça mais ça m'a toujours
+[00:23:51] intéressé si tu veux ce côté on parle
+[00:23:54] quand même truc qui est important quoi,
+[00:23:55] la loi et le côté archaïque de l'outil
+[00:23:59] et il y avait vraiment un truc pour moi
+[00:24:00] qui avait très à l'époque c'était
+[00:24:01] pendant le le mariage pour tous qui
+[00:24:04] avait cristallisé je me souviens le
+[00:24:07] enfin mon impression en tant donc profan
+[00:24:09] du domaine hein euh c'était de voir en
+[00:24:12] fait le dif du de la loi du mariage pour
+[00:24:15] tous et je me souviens très bien de de
+[00:24:18] parce qu'il y avait les gens qui qui
+[00:24:20] étaient devant ministère de la justice
+[00:24:21] là à Vandom euh il s'appelaient les Gurs
+[00:24:24] je crois ou je sais plus quoi. Ils
+[00:24:25] avaient les veilleurs, merci
+[00:24:26] ils avaient des des bougies toute la
+[00:24:29] nuit. Ils se relayaient comme ça et
+[00:24:31] toujours il y avait je me souviens euh
+[00:24:33] passer pas loin he pour parce qu'ils
+[00:24:35] étaient pas ils étaient pas d'accord.
+[00:24:36] Pas content [cri] pas content. pas
+[00:24:38] content
+[00:24:39] et avec les bougies ça empêchait de Ah
+[00:24:42] non mais genre for the watch for the
+[00:24:43] watch
+[00:24:44] non c'était près Game of Thrones en
+[00:24:45] plus. Ah
+[00:24:46] je peux pas te dire mais du coup il
+[00:24:48] était c'était pour protester quoi.
+[00:24:51] Et je me souviens de me dire qu'est-ce
+[00:24:53] qui fait que tu es motivé à ce pointl et
+[00:24:55] je me rappelle du coup bah voilà il y
+[00:24:56] avait toute le la discussion autour du
+[00:24:58] mariage pour tous quoi. à l'époque de
+[00:24:59] Tobira et je me rappelle très bien voir
+[00:25:01] le dif et en fait voir que 90 % du dif,
+[00:25:04] alors avec des des externalités quand
+[00:25:06] même importantes hein, mais bon était
+[00:25:08] euh père et mère changé par
+[00:25:12] le delta entre si tu veux
+[00:25:15] euh euh le le la discussion
+[00:25:18] dans la société et la réalité finalement
+[00:25:22] de la loi m'avait marqué et je m'étais
+[00:25:25] dit puttin si on
+[00:25:27] peut-être que si on commençait par par
+[00:25:29] ça, tu vois, la discussion serait un
+[00:25:31] petit peu différente. Ça veut pas dire
+[00:25:32] que ça ve enfin ça c'est lourd de sens
+[00:25:33] hein ce que ça veut dire. Mais le Delta
+[00:25:36] m'avait euh marqué, c'est ce qui
+[00:25:38] d'ailleurs a remotivé il y a quelques
+[00:25:40] années quand j'ai fait les JG GPT,
+[00:25:41] c'était pareil, c'était les gilets
+[00:25:43] jaunes. Euh j'ai vu des gens
+[00:25:47] soixantaine d'années dans des états de
+[00:25:48] rage en bas de ma fenêtre mais de rage,
+[00:25:51] tu vois. Je me suis dit "Mais qu'est-ce
+[00:25:52] qui pousse ? Euh tu vois le Et c'est je
+[00:25:55] parle même pas de la télé là, c'était de
+[00:25:56] mes yeux." Je me suis dit ce qui est
+[00:25:58] intéressant avec la loi, c'est que la
+[00:25:59] loi elle dit ou elle ne dit pas. Euh et
+[00:26:02] donc c'est ce qui a démarré un peu le
+[00:26:04] c'est quand même particulièrement
+[00:26:04] habitable.
+[00:26:06] Bah à l'époque de LLM maintenant on en a
+[00:26:07] plus rien à Mais [rires]
+[00:26:08] non attends attends euh proposition de
+[00:26:11] loi après la 4e virgule par rajouté et
+[00:26:13] cetera. Alors
+[00:26:15] tu veux savoir ce qui m'avait ce qui
+[00:26:16] m'avait hyper étonné et moi ce que
+[00:26:17] j'avais adoré c'est que
+[00:26:19] soudainement en fait je m'étais rendu
+[00:26:20] compte que bah déjà moi personnellement
+[00:26:22] en tant que que dev que bah la loi
+[00:26:24] c'était pas si éloigné du code. Euh bah
+[00:26:27] non, je te parle pas des prop je te
+[00:26:28] parle pas de de mise en place mais quand
+[00:26:29] tu regardes l'intu enfin comment c'est
+[00:26:31] écrit une loi
+[00:26:33] tu dis en tout cas le code par exemple
+[00:26:35] comment c'est écrit le code civil par
+[00:26:36] exemple en l'occurrence
+[00:26:37] euh bah ouais c'est du code pour les
+[00:26:40] humains quoi.
+[00:26:43] Comme disait l'autre, c'est des c'est
+[00:26:43] des phrases compliquées qui finissent
+[00:26:44] par les points verrou tu reconnais.
+[00:26:46] [rires]
+[00:26:47] Ouais.
+[00:26:47] Tu reconnais les patterns, tu
+[00:26:48] Ouais. Ouais. Mais justement, sauf que
+[00:26:49] en fait les ingénieurs et les gens qui
+[00:26:51] font du code, on les recrute sur de la
+[00:26:52] logique et quand tu discutes avec des
+[00:26:54] avocats et des juristes, ils ont aucune
+[00:26:57] logique. Mais non, c'est grave. C'est
+[00:26:58] très grave parce qu'en fait ils ont le
+[00:27:01] le fondamental, c'est de la logique en
+[00:27:03] dessous. On les forme pas à la logique,
+[00:27:05] on les forme que à touiller les mots et
+[00:27:07] résultat ça fait des trucs qui sont même
+[00:27:10] parfois des contresens de la légistique.
+[00:27:12] C'est vraiment le langage de l'écriture
+[00:27:14] de la loi.
+[00:27:15] En fait, je sais pas si si j'irai jusque
+[00:27:17] là, mais en tout cas le parallèle était
+[00:27:19] m'avait énormément marqué et je m'étais
+[00:27:22] dit "Mais attends, il y a des outils,
+[00:27:25] nous on a fait nos propres outils pour
+[00:27:27] manipuler du texte quoi. Il faudrait les
+[00:27:29] appliquer."
+[00:27:30] ce qui m'avait énormément euh fait
+[00:27:32] plaisir et je pense que c'est toujours
+[00:27:33] aujourd'hui un un sujet un petit peu euh
+[00:27:36] malheureusement
+[00:27:38] pas assez exploité, c'est que
+[00:27:39] soudainement en fait euh il y a plein de
+[00:27:43] gens qui se sont du coup servis de
+[00:27:44] l'outil en l'occurrence c'était GitHub
+[00:27:46] euh bah pour en fait s'éduquer sur bah
+[00:27:51] sur la loi sur le code. Je me voyais, je
+[00:27:53] vous souviens de voir des des dev
+[00:27:54] s'échanger des des commits de la loi et
+[00:27:58] ça m'avait marqué en fait de voir que
+[00:27:59] bah un, il y avait une appétence et que
+[00:28:01] deux soudainement en fait bah toute
+[00:28:03] cette masse de développeurs était alors
+[00:28:05] pas éduqué de la loi mais n'était pas
+[00:28:07] impressionné si tu veux par les
+[00:28:09] formulations parce qu'ils se disaient
+[00:28:10] bah finalement en fait oui bah là je
+[00:28:11] change tel mot à tel mot euh et donc
+[00:28:14] c'était la fondamentalité est différente
+[00:28:16] mais l'outil était le même et donc il y
+[00:28:17] avait cette
+[00:28:18] Ouais mais c'est justement le problème
+[00:28:19] enfin tu vois moi c'est moi c'est
+[00:28:20] vraiment ça qui m'a saoulé he c'est que
+[00:28:22] euh il y a un verbiage, on tuappelle ce
+[00:28:25] que tu veux verbiage juridique qui est
+[00:28:27] là pour un peu t'endormir et de l'autre
+[00:28:28] côté on dit nul n'est censé ignorer la
+[00:28:30] loi.
+[00:28:31] Oui mais JB attends je suis désolé
+[00:28:33] des rêf mut machin
+[00:28:36] attends mais e je suis désolé enfin tu
+[00:28:37] vois
+[00:28:40] lis lis les décisions juridiques.
+[00:28:42] Ça commence par vue il y a neuf pages de
+[00:28:44] vue. Tu sais même pas où ils veulent
+[00:28:46] venir et à la fin il fait un truc comme
+[00:28:47] ça. Non c'est c'est c'est embêtant. Moi
+[00:28:50] je su pas équipé pour pour
+[00:28:51] Non mais je suis pas d'accord. Tu vois
+[00:28:52] si jamais tu veux que la loi elle
+[00:28:54] s'applique à tout le monde, que tout le
+[00:28:55] monde la comprenne et que tout le monde
+[00:28:57] s'implique, il faut que ce soit
+[00:28:58] compréhensible. Et bah tu vois, je
+[00:29:00] préfère du Voltaire que du Egle. Voilà.
+[00:29:02] Et [rires] et c'est exactement le point,
+[00:29:03] tu vois, c'est qu'à un moment si tu veux
+[00:29:05] que les gens s'impliquent, il faut que
+[00:29:06] tu leur parles et tu arrêtes de les
+[00:29:08] enfumer en disant "Non mais tu comprends
+[00:29:10] mes émoluments. Non non, tu veux dire
+[00:29:12] tes factures quoi. Arrête de nous
+[00:29:13] gonfler, [rires] tu vois. Et et et
+[00:29:16] c'est important, c'est que tu peux être
+[00:29:18] précis tout en restant simple. Et le
+[00:29:20] juridique aime bien faire gens, ils sont
+[00:29:23] très très très très intelligents que
+[00:29:25] toi. Alors que beaucoup, c'est du
+[00:29:26] verbiage.
+[00:29:27] La loi faite par Chat GPT est beaucoup
+[00:29:29] plus [rires] simple et beaucoup plus
+[00:29:30] facile. Je pense qu' il y a un enjeu
+[00:29:32] d'interface en fait. Il y a un interface
+[00:29:34] aussi, c'est que la manière dont le
+[00:29:36] texte est écrit, c'est qu'effectivement
+[00:29:37] quand on vote une loi, en fait, on vient
+[00:29:39] modifier des lois préexistantes et donc
+[00:29:41] les fameux codes, c'est l'édif. Voilà.
+[00:29:44] Et et en fait bah aujourd'hui de
+[00:29:46] l'édition de documents collaborative, on
+[00:29:48] sait le faire un peu de manière un peu
+[00:29:50] plus jolie, un peu plus accessible, un
+[00:29:51] peu plus efficace. Et donc c'était un
+[00:29:52] peu de là que moi je suis parti euh avec
+[00:29:55] ce cette idée que ben en fait l'écriture
+[00:29:57] de la loi certes elle est c'est publique
+[00:29:59] mais euh pour qu'on ait notre mot à dire
+[00:30:02] un peu en temps réel dessus mais il faut
+[00:30:04] que euh il y ait d'autres interfaces euh
+[00:30:06] et d'autres démarches, d'autres projets
+[00:30:08] qui soient mises en place pour ouvrir un
+[00:30:10] peu ça. Et donc voilà, il y a des hauts
+[00:30:12] et des bas, des avancées, des reculs et
+[00:30:15] jamais gagné. J'ai une question, c'est
+[00:30:16] plutôt
+[00:30:18] faire du participatif, genre des budgets
+[00:30:20] participatifs de commune ou c'est plutôt
+[00:30:23] amener de la tech dans l'État ?
+[00:30:24] Il y a un peu tout. Euh nous, on a fait
+[00:30:26] les deux, c'estd que on a accompagné
+[00:30:29] beaucoup de communes et et de grandes
+[00:30:31] collectivités françaises dans des
+[00:30:33] démarches de consultation. Donc c'est
+[00:30:35] c'est volontaire, c'est la commune qui
+[00:30:36] qui ouvre un sujet de budget
+[00:30:38] participatif. Donc là, on vote pour une
+[00:30:40] partie de l'investissement de la commune
+[00:30:41] et et du coup voilà, il y a des des
+[00:30:44] aujourd'hui des choses qui se font et
+[00:30:45] qui se généralisent un petit peu
+[00:30:46] partout, mais on travaille aussi par
+[00:30:49] exemple sur les pétitions de
+[00:30:50] l'Assemblée, du Sénat et donc là, il y a
+[00:30:52] une vraie interaction avec l'écriture de
+[00:30:56] la loi et du coup, on espère qu'ensuite
+[00:30:59] ça parce que
+[00:31:00] Moi, j'ai une question pour toi juste
+[00:31:02] parce que tu parlais, tu vois, de
+[00:31:04] de la loi se fait en public et et c'est
+[00:31:08] vrai, tu vois, en en faisant ça et donc
+[00:31:11] du coup il y a quelques années avec les
+[00:31:12] avec les gilets jaunes et et la loi sur
+[00:31:14] les retraites euh il y a quand même pour
+[00:31:17] moi une enfin j'aimerais là-dessus il y
+[00:31:19] a quand même pour moi une différence
+[00:31:20] entre euh en public
+[00:31:23] si tu veux et accessible c'est-à-dire
+[00:31:25] que oui c'est en public mais c'est
+[00:31:28] tellement euh
+[00:31:30] pour pas dire voilà pour rester poli euh
+[00:31:32] compliqué on va dire de bah déjà
+[00:31:36] il y a un sujet forme parce que
+[00:31:37] clairement
+[00:31:38] Voilà, comme tu disais, après tel mot,
+[00:31:40] rajouter tel mot et du coup le côté si
+[00:31:43] tu veux, en plus la loi étant un graphe,
+[00:31:45] bah le côté externalité de la tu vois ce
+[00:31:48] du coup ça change tout machin machin
+[00:31:49] machin. Euh mais il y a quand même aussi
+[00:31:52] un enjeu euh de comprendre bon déjà dans
+[00:31:55] la forme mais dans le fond aussi,
+[00:31:56] c'est-à-dire
+[00:31:57] Ouais. euh de euh
+[00:32:01] et bien voilà ce qu'on a ce qu'on a
+[00:32:03] cherché à obtenir. Voilà ce que
+[00:32:04] sociétalement on l'esprit, tu vois, le
+[00:32:06] fameux esprit de la loi et cetera euh ce
+[00:32:08] qu'on ce qu'on cherchait à avoir qui
+[00:32:10] n'est pas forcément ni de la forme ni de
+[00:32:13] la mise en forme pour pour faire simple
+[00:32:15] mais qui est aussi quelque chose de
+[00:32:16] beaucoup plus profond parce que il
+[00:32:18] réagit il régit en fait tout ce ce avec
+[00:32:21] quoi on interagit. Et donc ma question
+[00:32:22] pour toi c'était avec ce contexte-là,
+[00:32:25] qu'est-ce qui te paraissait pour toi
+[00:32:27] être le facteur limitant ? C'est-à-dire
+[00:32:29] d'un côté, bah finalement c'est un
+[00:32:31] problème comme tu disais d'interface
+[00:32:32] mais dans la forme ou d'interface dans
+[00:32:34] le fond parce que tout le monde n'est
+[00:32:36] pas érudit sur euh quand tu es député,
+[00:32:38] on te demande de voter, est-ce que on
+[00:32:40] augmente de 0 2 % la quantité de ou de
+[00:32:44] baisse de 10 % la quantité d'un certain
+[00:32:46] métal dans les cuillères d'école ?
+[00:32:50] La cuillère n'existe pas. Et moi, un des
+[00:32:52] grands trucs qui m'avait été à l'époque,
+[00:32:54] j'avais découvert dans le monde
+[00:32:56] politique, c'était le problème de
+[00:32:57] l'interface, non pas vis-à-vis du
+[00:32:59] public, mais le problème en fait
+[00:33:00] finalement de feedback. C'est-à-dire que
+[00:33:02] les députés concrètement m'avaient dit
+[00:33:04] "En vrai, c'est toujours pareil, on voit
+[00:33:06] les mêmes personnes tout le temps euh
+[00:33:08] parce que simplement en fait on a un
+[00:33:09] problème aussi de fond euh de
+[00:33:12] d'autoéducation de nous et vis-à-vis de
+[00:33:14] nous, vis-à-vis du public, c'estàd des
+[00:33:16] externalités.
+[00:33:17] Euh et du coup toi maintenant avec le
+[00:33:19] recul, ça c'était mon c'était aussi un
+[00:33:21] peu ce qui m'avait un peu pas démotivé
+[00:33:22] mais tu vois ça fait un peu chier.
+[00:33:24] C'est un peu plus complexe que mettre le
+[00:33:25] code sur GitHub. Qu'est-ce qui pour toi
+[00:33:27] avec le recul maintenant
+[00:33:30] euh te paraît finalement pas si grave ou
+[00:33:34] finalement c'est toujours un problème et
+[00:33:35] c'est tout ? Je pense que je pense
+[00:33:36] [rires]
+[00:33:37] non mais je pense que non a en fait si
+[00:33:40] on regarde comment fonctionne
+[00:33:42] aujourd'hui l'écriture de la loi euh
+[00:33:44] donc déjà
+[00:33:46] la majorité du temps c'est le
+[00:33:48] gouvernement qui est élu désigné suite à
+[00:33:51] des élections. Il est représentatif de
+[00:33:53] la majorité théoriquement du parlement.
+[00:33:54] Voilà. Bon là on est dans une période un
+[00:33:56] peu exceptionnelle mais le et donc il a
+[00:33:58] l'initiative de la plupart des projets
+[00:34:01] de loi
+[00:34:02] qui sont portés par le gouvernement.
+[00:34:03] Donc d'abord, il y a effectivement le
+[00:34:04] Conseil d'État des juristes qui valide
+[00:34:06] un peu sur le fond et la forme et puis
+[00:34:08] ensuite c'est débattu donc à
+[00:34:10] l'assemblée. Ce qu'il faut savoir, c'est
+[00:34:11] que pendant tous ces temps-là, il y a un
+[00:34:13] lobbying très fort qui est fait par des
+[00:34:15] acteurs constitués euh qui donc
+[00:34:18] représentent des intérêts. Donc c'est le
+[00:34:19] travail des associations, c'est le
+[00:34:20] travail des de du du lobbying privé
+[00:34:22] industriel a deux qui sont tout le temps
+[00:34:24] invités. Moi de temps en temps souvent
+[00:34:25] toi tu t'as invité combien de temps
+[00:34:27] combien de fois JBIB toi dans les
+[00:34:28] commissions sénatoriales machin ? Ah
+[00:34:31] tu veux pas ? Non, c'est vrai.
+[00:34:34] En tout cas, il y a c'est comme ça que
+[00:34:36] se constitue un petit peu l'opinion des
+[00:34:39] parlementaires. Finalement, ils ils ont
+[00:34:40] ces influences là. Ils ont des
+[00:34:42] influences un agenda politique et
+[00:34:43] médiatique qui leur qui leur
+[00:34:44] mais ce qui n'est pas anormal.
+[00:34:45] Ce qui est pas anormal et cetera. Voilà.
+[00:34:47] Après effectivement,
+[00:34:49] bah l'enjeu c'est quand même que en fait
+[00:34:51] pareil, on donne à tous un accès à ça et
+[00:34:54] aujourd'hui on a un système qui est
+[00:34:56] quand même du lobby vient principalement
+[00:34:58] de gens qui ont des ressources
+[00:35:00] importantes à engager en fait.
+[00:35:02] voir beaucoup d'argent.
+[00:35:03] Bah ce que m'avait dit à l'époque
+[00:35:04] Dominique Rimbourg, je me souviens très
+[00:35:06] bien, enfin son assistant parlementaire
+[00:35:08] euh qui était pardon le vice-président
+[00:35:09] de la commission des lois.
+[00:35:10] Ouais.
+[00:35:10] Il m'avait dit finalement c'est toujours
+[00:35:12] la même chose. On a les industriels, les
+[00:35:15] associations et des insultes. Mais sa
+[00:35:18] mère en mer fils de [rires]
+[00:35:20] euh donc il m'a dit on a beaucoup de
+[00:35:23] bruit en fait parce qu'on a des gens en
+[00:35:24] soi qui sont
+[00:35:26] qui ont un énorme parti prix. Ouais.
+[00:35:29] Un énorme biais. Voilà.
+[00:35:30] soit du bruit et donc c'était compliqué
+[00:35:33] pour eux.
+[00:35:33] Et puis derrière il y a des logiques
+[00:35:34] aussi partisanes, électorales et cetera.
+[00:35:36] Évidemment, on le voit bien. Euh une
+[00:35:39] fois que la loi est votée, ce qui est
+[00:35:40] vraiment important, c'est les décrets
+[00:35:42] d'application. C'està-dire c'est comment
+[00:35:43] est-ce qu'on va la mettre en place parce
+[00:35:44] que c'est pas du jour au lendemain.
+[00:35:45] Je suis au courant.
+[00:35:46] Voilà. Et c'est queen fait en général,
+[00:35:48] il faut encore un an, 2 ans pour que ça
+[00:35:50] redescende jusqu'à des actes concrets de
+[00:35:52] l'administration qui vient mettre en
+[00:35:54] place. Voilà. Et et donc ça c'est la
+[00:35:57] mien de ça et le problème c'est que
+[00:35:59] d'une part peut-être qu'il y a des
+[00:36:02] enjeux d'efficacité amélioré dans tout
+[00:36:04] ça, mais il y a des enjeux
+[00:36:05] d'intelligibilité pour le citoyen et et
+[00:36:07] de capacité de de prise en fait
+[00:36:08] d'emprise avec le citoyen qui sont
+[00:36:10] importantes. Et puis surtout à la fin en
+[00:36:12] fait, il faut faire en sorte que
+[00:36:15] c'est c'est illusoire de se dire que
+[00:36:17] tout le monde va vouloir participer sur
+[00:36:19] tout.
+[00:36:20] Mais en fait, il faut qu'il y ait des
+[00:36:22] une sorte de contrepouvoir citoyen qui
+[00:36:24] puisse s'exercer un peu plus qu'une fois
+[00:36:26] tous les 5 ans et un peu plus que en
+[00:36:28] descendant dans la rue et en bloquant
+[00:36:29] tout pendant pendant 6 mois. Euh et et
+[00:36:32] c'est ça en fait euh ce qu'on essaie de
+[00:36:34] faire avec de la démocratie
+[00:36:35] participative qui est pas un exercice
+[00:36:36] nouveau qui existe depuis euh maintenant
+[00:36:38] des années mais qui est un peu renouvelé
+[00:36:39] par le numérique avec plein de limites.
+[00:36:41] On peut on peut y revenir après, mais
+[00:36:43] c'est c'est qu'on crée un peu plus ces
+[00:36:44] opportunités, ces fenêtres et que au
+[00:36:45] moment où il y a un sujet qui émerge euh
+[00:36:48] et d'ailleurs souvent on s'y attend pas
+[00:36:49] du tout, l'année dernière fameuse
+[00:36:51] pétition record contre la loi du plomb,
+[00:36:54] c'est au milieu de l'été une étudiante
+[00:36:55] qui met cette pétition alors que ça fait
+[00:36:57] déjà des mois que il y a des
+[00:36:58] mobilisations de scientifiques,
+[00:37:00] d'association contre cette loi et et
+[00:37:03] d'un seul coup, il y a une étincelle et
+[00:37:04] et 2 millions et demi enfin plus de 2
+[00:37:06] millions de signatures authentifié, un
+[00:37:08] record et cetera.
+[00:37:10] Et il s'est passé quoi après ? C'est
+[00:37:11] justement l'heure de la question qui
+[00:37:12] fage.
+[00:37:13] Il s'est passé que le Conseil
+[00:37:15] constitutionnel début août s'est
+[00:37:17] positionné à censurer certaines choses.
+[00:37:18] Est-ce qu'il l'aurait fait ? Est-ce
+[00:37:19] qu'il aurait été saisi sans cette
+[00:37:20] pétition ? On sait pas. Et il devait y
+[00:37:23] avoir un débat large en plignière et
+[00:37:25] cetera. Il se trouve que entre-temps il
+[00:37:27] y a eu quatre gouvernements
+[00:37:29] et et donc
+[00:37:29] c'est comme les qui ont pas été lu quoi
+[00:37:32] circuler il
+[00:37:34] non mais voilà c'estd que ensuite il y a
+[00:37:36] il y a évidemment il y a la réalité la
+[00:37:38] technique et puis après il y a le monde
+[00:37:39] politique et et son calendrier qui font
+[00:37:41] que c'est souvent déceptif ce genre
+[00:37:43] d'exercice
+[00:37:44] pour info, c'est vous qui avez fait la
+[00:37:45] plateforme de pétition.
+[00:37:46] C'est voilà c'est nous qui sommes le
+[00:37:48] prestataire de Non non. Alors du coup
+[00:37:49] sur les euh sur les pétitions, c'est
+[00:37:52] pareil, c'est un c'est c'est vieux au
+[00:37:53] Moyen-Âge, il y avait déjà des
+[00:37:54] pétitions. Euh ce qui a été nouveau avec
+[00:37:58] quand les mecs savent pas lire écrire,
+[00:37:59] tu fais une pétition, tu fais signer ce
+[00:38:00] que tu veux, quoi. Signer, voilà.
+[00:38:01] Exactement. Exactement. Une croix. Euh
+[00:38:04] mais ce qui a ce qui a la pétition en
+[00:38:06] général, c'est ce qui est le plus massif
+[00:38:07] en terme d'usage parce que c'est le plus
+[00:38:08] simple. C'est voilà, je je je vois un
+[00:38:11] texte, j'ai été mobilisé, sensibilisé,
+[00:38:14] je signe et ça va vite. Et donc
+[00:38:16] effectivement, il y a eu des acteurs qui
+[00:38:18] se sont spécialisés là-dedans. Donc
+[00:38:19] Change.org étant peut-être le plus connu
+[00:38:21] et Avas et d'autres et cetera qui qui
+[00:38:23] ont créé des plateformes.
+[00:38:25] Mesopinions.fr.
+[00:38:26] Il y en a plein. L'enjeu, c'est que les
+[00:38:29] institutions qui ont été d'un seul coup
+[00:38:31] assaillis de pétition comme ça ont un
+[00:38:33] enjeu de contrôle et ils ont besoin de
+[00:38:34] savoir que c'est vraiment des citoyens.
+[00:38:37] Oui,
+[00:38:38] c'est pas le vote de l'Eurovision quoi.
+[00:38:39] C'est pas [rires] le vote de
+[00:38:40] l'Eurovision et qu'ils ont limité à 10
+[00:38:42] votes par personne.
+[00:38:43] Oua parler,
+[00:38:44] ils ont limité à 10 vot person. C'est
+[00:38:47] c'est un numéro sur taxé. Alors
+[00:38:48] [raclement de gorge] ça va, c'est pas
+[00:38:49] [rires] grave. Avant avant je crois
+[00:38:51] c'était limité à 20 ou 40 et maintenant
+[00:38:52] ils ont limité qu'à 10 pour que ça soit
+[00:38:53] plus équitable. Et donc ce qu'ont décidé
+[00:38:55] de faire le Sénat, l'Assemblée, conseil
+[00:38:57] économique, social environnemental,
+[00:38:59] c'est d'avoir des plateformes dédiées de
+[00:39:01] pétition qui sont donc leur plateforme
+[00:39:05] officielle et pour authentifier les
+[00:39:08] connexions, on passe par France Connect.
+[00:39:10] Et donc
+[00:39:12] c'est ça paraît c'est super en vrai
+[00:39:15] et alors c'est d'autant plus intéressant
+[00:39:17] il y a pas plus intéressant il y a
+[00:39:18] l'aspect tracking là je justement
+[00:39:21] justement
+[00:39:22] justement faites faites-nous confiance
+[00:39:23] nous sommes chez Tiny Corp Megga
+[00:39:25] Corporation cette enquête anonyme
+[00:39:29] envoyée par le service RH à l'ensemble
+[00:39:31] nous vous promettons que rien n'est
+[00:39:33] [rires]
+[00:39:34] que vous pensez de la direction
+[00:39:37] je tiens solidariser des propos Jeanis
+[00:39:39] par que une vraie entreprise auqu
+[00:39:41] d'entre laquelle nous n'avons rien de
+[00:39:42] particulier [rires] et nous respectons
+[00:39:44] le travail. On peut y aller pardon. Mais
+[00:39:47] mais du coup en l'occurrence en fait,
+[00:39:49] c'est exactement contre ce problème que
+[00:39:51] ce système a été mis en place. c'est que
+[00:39:54] euh nous on a mis en place cette
+[00:39:56] plateforme euh pour les trois
+[00:39:57] institutions et donc on quand on se
+[00:40:00] connecte pour signer, on arrive sur
+[00:40:02] France Connect et France Connect ne
+[00:40:04] renvoie pas les coordonnées de la
+[00:40:05] personne, renvoie simplement un token
+[00:40:06] qui dit cette personne existe, elle est
+[00:40:08] unique.
+[00:40:09] Et donc si on essaie de se reconnecter
+[00:40:11] avec la même identité, France Connect va
+[00:40:13] dire c'est cette personne qui se
+[00:40:14] connecte. Et là la plateforme va dire
+[00:40:15] "Ah, cette personne a déjà signé la
+[00:40:17] pétition." Donc on peut pas signer deux
+[00:40:18] fois. Mais les plateformes de
+[00:40:20] l'Assemblée du Sénat ne collectent
+[00:40:21] aucune donnée personnelle. Il y a
+[00:40:23] simplement cette information qui vient
+[00:40:25] euh de France Connect. H c'est le H. Et
+[00:40:28] donc il se trouve que France Connect n'a
+[00:40:30] pas l'historique de signature de ces
+[00:40:32] personnes-là et euh la plateforme de
+[00:40:34] pétition n'a pas l'identité de la
+[00:40:36] personne. Donc ça son mis en place c'est
+[00:40:37] effectivement super important.
+[00:40:38] C'est bien exécuté hein euh et bien à la
+[00:40:41] hauteur de des attentes que j'ai de
+[00:40:45] vous. Mais c'est vrai que euh
+[00:40:48] fondamentalement, il y a quand même un
+[00:40:49] sujet bon après qui pour moi est un peu
+[00:40:52] irrésolvable. C'estàd que enfin surtout
+[00:40:54] aujourd'hui l'astrfing enfin
+[00:40:57] il y a pas besoin d'ailleurs d'aller sur
+[00:40:58] le t de pétition. L'opinion, elle est
+[00:40:59] faite sur Twitter, enfin elle est elle
+[00:41:00] est modelée sur Twitter, reprise après
+[00:41:02] dans le dans le cercle médiatique puis
+[00:41:03] on crée des trucs exn mais mais du coup
+[00:41:06] il y a quand même un un sujet plus
+[00:41:07] fondamental pour moi qui est quand même
+[00:41:09] que de l'externité l'externalité c'est
+[00:41:10] que la pétition faut-il tu vois des
+[00:41:14] capita roi bah je sais pas si j'y si j'y
+[00:41:17] voterai avec si je voterai avec mon nom
+[00:41:20] propre quoi.
+[00:41:20] S'il y a déjà plus de 50 % des gens qui
+[00:41:22] ont dit oui je vote. [rires]
+[00:41:24] Mais en attendant, je
+[00:41:25] Ouais, ça peut être exécutoire mais pas
+[00:41:27] pour qui tu penses hein.
+[00:41:28] Mais tu sais, c'est rhinocéros de UNESCO
+[00:41:30] quoi. Au début euh tu la société elle
+[00:41:32] est pas faite pour les rinoceros alors
+[00:41:34] tu as pas honte de pas en être un. Puis
+[00:41:35] après elle est faite que pour les
+[00:41:36] rhinocéros et après tu as plus aucune
+[00:41:38] solution que d'en être un quoi.
+[00:41:39] Absolument. Génial celui
+[00:41:40] non, il il est il est il est génial. Et
+[00:41:41] donc à la fin on y va tous. Mais donc
+[00:41:43] moi juste pour revenir donc technologie
+[00:41:44] on est sur les années 2010, open source
+[00:41:46] open enfin open data, transparence des
+[00:41:49] budgets. On a vu avec des ministres
+[00:41:51] Suédois là qui se sont fait virer pour
+[00:41:52] avoir pris un sneakers. Enfin, tu vois
+[00:41:54] euh avec leur carte de de députés. En
+[00:41:56] France, c'est pas pareil. Mais [rires]
+[00:41:59] pas du tout. En France, on a un décorum.
+[00:42:02] tu te rends compte, on a 5000 € par
+[00:42:04] mois. Il faudrait qu'on justifie avec
+[00:42:05] des notes de frais. Mais vous rendez
+[00:42:06] compte combien ça fait de notes de frais
+[00:42:07] ? Tu l'as déjà viralisé avec
+[00:42:12] Non mais non mais et et d'ailleurs on le
+[00:42:14] mettra avec la mère du 7e arrondissement
+[00:42:16] là qui dit je sais pas celle qui a dit
+[00:42:19] quand Igo, ils l'ont attaqué sur ses
+[00:42:21] notes de frais. Alors, elle a dit "OK,
+[00:42:22] mais tous les maires de Paris, vous
+[00:42:24] allez aussi donner vos notes de frais
+[00:42:26] dans le public." Il y en a une qui avait
+[00:42:27] genre 5000 € de frais de de d'habit
+[00:42:31] quoi. Elle disait "Ben ouais, mais moi
+[00:42:32] je je suis connu pour être bien sapé."
+[00:42:33] Comme vous le savez, chaque mère a une
+[00:42:35] enveloppe de 990 € par mois et chaque
+[00:42:40] maire peut dépenser comme comme il veut.
+[00:42:42] Donc moi, j'ai préféré effectivement
+[00:42:44] m'acheter des fringues pour être bien
+[00:42:46] sapé. Et d'ailleurs, je profite de
+[00:42:47] l'occasion pour remercier tous nos
+[00:42:49] concitoyens et concitoyennes qui euh qui
+[00:42:53] travaillent et qui effectivement euh
+[00:42:56] nous nous permettent d'avoir donc ces
+[00:42:59] ces indemnités
+[00:43:00] et merci aux français. [rires] Non,
+[00:43:02] c'était incroyable.
+[00:43:03] Merci au français de dire J'ai envie de
+[00:43:05] te dire elle a été élue, hein.
+[00:43:06] Non, mais elle a été élu
+[00:43:07] donc elle est élue. Donc si tu as le le
+[00:43:09] le peuple est souverain par
+[00:43:10] 900 € par mois d'indemnité de de frais
+[00:43:12] de représentation, ils font ce qu'ils
+[00:43:13] veulent avec. Donc donc il mouvement
+[00:43:15] normal. Bah c'est pas normal. Elle a été
+[00:43:17] élue.
+[00:43:17] Elle a été élue avec
+[00:43:19] les gens on droit des lire des voleurs.
+[00:43:20] Il existe il existait
+[00:43:22] il y en a eu [rires]
+[00:43:24] il y a il y a une petite il y avait une
+[00:43:25] petite a pas eu mais
+[00:43:27] il y avait une petite ligne quand tu as
+[00:43:28] pas quand tu as voté mais qui disait
+[00:43:29] qu'ils ont ça tu as pas lu alors bah tu
+[00:43:31] as signé sur
+[00:43:32] Ouais sauf que sauf que la petite ligne
+[00:43:33] c'est eux qui l'ont écrite. Ça ça pose
+[00:43:35] pour le coup des vraies questions enfin
+[00:43:37] troll mise à part tu vois parce que il y
+[00:43:39] a beaucoup si tu veux c'est aussi un
+[00:43:41] truc pour une question que j'ai pour toi
+[00:43:42] tu vois avec le recul encore une fois
+[00:43:44] c'est il y a quand même un
+[00:43:47] il y a deux choses plusieurs choses qui
+[00:43:48] sont en tout cas mixé dans le processus
+[00:43:50] démocratique.
+[00:43:51] Le premier c'est l'impossibilité
+[00:43:52] technique de demander tu vois à une
+[00:43:55] masse compliquée. Personnellement moi je
+[00:43:57] suis par exemple contre le vote
+[00:43:58] électronique. Je le dis voilà je le dis
+[00:44:00] depuis 15 ans. J'ai pas changé d'avis.
+[00:44:05] Le deuxième, c'est l'imposité technique
+[00:44:07] de connaître tous les sujets et euh et
+[00:44:11] après tu as aussi le sujet bah oui, mais
+[00:44:12] quand même le peuple est souverain,
+[00:44:14] c'est-à-dire l'élection, on va dire, en
+[00:44:16] tout cas le mandat électoral est absolu
+[00:44:20] euh dans le bah dans son sa légitimité,
+[00:44:24] quoi. Et donc moi le la question que je
+[00:44:27] me pose c'est aujourd'hui maintenant
+[00:44:28] c'est des choses qui sont en train qui
+[00:44:29] sont finalement mixé dans un seul
+[00:44:32] processus en tout cas dans un seul
+[00:44:33] mécanisme mais qui aujourd'hui bah se
+[00:44:37] détache. On peut faire voter si on veut
+[00:44:40] 70 millions de français tous les jours
+[00:44:42] si on a envie je te dis une bêtise mais
+[00:44:43] en tout cas des grands volumes. peu
+[00:44:45] comme tu disais l'assynchronisme, la
+[00:44:47] technologie, la distribution parce que
+[00:44:49] c'est pas parce qu'on peut le faire que
+[00:44:50] finalement c'est une bonne idée
+[00:44:52] euh qui était finalement vu comme hier
+[00:44:55] des contraintes euh et qui du coup avait
+[00:44:58] euh euh mise en forme le processus
+[00:45:00] électoral démocratique, les institutions
+[00:45:03] finalement ne le sont plus
+[00:45:05] mais il y a pas trop d'alternative ou en
+[00:45:07] tout cas l'alternative obvious, je
+[00:45:08] prends l'exemple du vote électronique
+[00:45:09] mais euh bah c'est pas si c'est gratuit
+[00:45:13] que ça euh et les externalités,
+[00:45:15] c'est-à-dire par exemple voilà les les
+[00:45:18] je sais pas moi le le maire voleur ou je
+[00:45:20] sais pas quoi. Oui, mais le maire il a
+[00:45:21] été élu quand même.
+[00:45:22] Mais en tout cas ce qu'on observe c'est
+[00:45:24] que à nouveau le numérique ne n'apporte
+[00:45:28] pas la solution à tout mais aujourd'hui
+[00:45:31] on sait qu'il y a des nouvelles manières
+[00:45:33] aussi de délibérer et d'associer le
+[00:45:35] citoyen qui vont au-delà euh du outils
+[00:45:39] numériques. Et donc ce qui est
+[00:45:40] intéressant, c'est qu'effectivement
+[00:45:42] c'est illusoire de se dire queon va
+[00:45:43] pouvoir voter sur tout, donner son avis
+[00:45:46] sur tout et cetera. Euh par contre,
+[00:45:49] on sait il y a des des méthodes qui
+[00:45:51] permettent de délibérer à grande échelle
+[00:45:54] avec donc des des process qui se passent
+[00:45:56] par étape. On fait une large phase
+[00:45:58] d'idéation, on est capable de l'analyser
+[00:46:00] derrière, de ressortir tous les tous les
+[00:46:02] éléments saillants. Euh on on peut avoir
+[00:46:05] donné un certain nombre d'informations
+[00:46:07] aussi en amont aux participants.
+[00:46:09] Aujourd'hui, c'est de plus en plus
+[00:46:10] facile de le faire de manière
+[00:46:11] intelligible, de manière accessible,
+[00:46:13] voire même de manière personnalisée
+[00:46:15] aussi. Il y a des des nouvelles choses
+[00:46:16] qui permettent de le faire parce que
+[00:46:17] tout ça ce que tu dis en plus c'est très
+[00:46:19] LLM post LLM. Il y a encore une autre
+[00:46:21] les LM aujourd' permettent de faire
+[00:46:22] beaucoup de choses et donc ensuite on
+[00:46:24] réunit les gens. Alors c'est en ligne,
+[00:46:26] c'est en présentiel, ça se fait aussi
+[00:46:27] beaucoup parce que en général le temps
+[00:46:29] enfin l'interaction la qualité de
+[00:46:30] l'interaction est un peu plus
+[00:46:32] importante. Il y a beaucoup de choses
+[00:46:33] qui passent par du non verbal qui sont
+[00:46:35] plus simples évidemment à comprendre
+[00:46:37] quand on est face- à faceace que quand
+[00:46:38] on est derrière son clavier. Euh il y a
+[00:46:40] aussi un effet assez négatif hein du
+[00:46:42] fait d'être à distance sur le débat et
+[00:46:45] je pense que son post post confinement
+[00:46:47] post zoom on a tous voilà et donc il y a
+[00:46:51] ces ces possibilités là aujourd'hui.
+[00:46:53] Aujourd'hui c'est assez simple
+[00:46:55] d'enregistrer une conversation, d'en
+[00:46:56] faire un transcript, de le comparer avec
+[00:46:58] une autre conversation qui a lieu
+[00:46:59] ailleurs sur un sur le même sujet mais à
+[00:47:01] un autre endroit avec un public
+[00:47:02] différent et cetera et cetera.
+[00:47:04] Aujourd'hui, on a des technologies qui
+[00:47:05] peuvent outiller toutes ces démarches et
+[00:47:07] et on les fait progresser. Alors, ça
+[00:47:08] prend un peu de temps, mais on a des
+[00:47:11] exemples de convention citoyenne par
+[00:47:12] exemple qui se généralise à travers le
+[00:47:13] monde. On en a eu plusieurs en France à
+[00:47:16] l'échelle nationale, à l'échelle locale,
+[00:47:17] bah la convention citoyenne contre le
+[00:47:20] sur le climat. On a fait quoi ?
+[00:47:21] Et c'est justement l'heure de la
+[00:47:23] question qui fâche.
+[00:47:25] Alors après, [rires] c'est toujours
+[00:47:25] pareil. C'est toujours pareil. C'estàd
+[00:47:26] que il y a il y a la question de
+[00:47:29] qu'est-ce qu'on fait du résultat de du
+[00:47:31] dispositif ? Ah super, j'ai un problème.
+[00:47:32] Je vais faire un grenel du grenel.
+[00:47:34] Exactement. Mais mais [rires] ça après
+[00:47:35] ça après c'est une question qui est qui
+[00:47:37] est vraiment politique, elle est et
+[00:47:39] c'est que effectivement quand on met en
+[00:47:42] place ces démarches, il y a des règles
+[00:47:43] du jeu, il faut les respecter surtout
+[00:47:45] qu'on est celui qui les fixe. Et et le
+[00:47:47] problème c'est qu'il y a aussi eu
+[00:47:49] beaucoup de de mauvais exemples de
+[00:47:51] démarches qui ont été lancées qui
+[00:47:52] étaient assez pionnières qui ont bien
+[00:47:54] fonctionné sur le euh en matière de de
+[00:47:56] de processus d'outils mis en place même
+[00:47:59] de résultats. Mais ensuite le le portage
+[00:48:02] politique qu' en a été fait a été très
+[00:48:03] faible. reculer, il y a rien à rien
+[00:48:06] justement on va les reprendre un par un.
+[00:48:08] Moi, j'avais noté une petite une stack
+[00:48:10] entre guillemets une pile de projets
+[00:48:11] techno qui peuvent aider aujourd'hui à
+[00:48:13] un futur élu ou un élu. D'abord où les
+[00:48:16] citoyens les comparateurs de programme
+[00:48:18] il y avait eu je crois que c'était
+[00:48:18] vox.org il y a
+[00:48:20] 12 13 ans, c'était Édouard Schlouberger
+[00:48:22] et d'autres je sais plus si enfin
+[00:48:24] vox.org Il faisait un comparateur de
+[00:48:25] programme mais après l'M tu vois ça
+[00:48:28] permettait de savoir tu un questionnaire
+[00:48:29] ça permettait de savoir ça c'est quelque
+[00:48:31] chose qui est utilisé aujourd'hui par un
+[00:48:33] en général à chaque cycle électoral on a
+[00:48:34] une nouvelle version c'estd que ça avait
+[00:48:36] commencé dans les années 2000 il y avait
+[00:48:37] un système qui s'appelait le polytest
+[00:48:38] ensuite il y a eu des médias qui avaient
+[00:48:40] leur propre version effectivement avait
+[00:48:42] un système un peu cr sourcé où chacun
+[00:48:44] pouvait venir comparer et puis on
+[00:48:46] pouvait comparer deux à deux les
+[00:48:47] programmes. C'était c'était assez bien
+[00:48:48] fait.
+[00:48:49] Le dernier cycle électoral, c'était une
+[00:48:50] application qui s'appelait Élysée qui
+[00:48:52] avait un peu fait un buzz comme ça où
+[00:48:53] c'était un Tinder de
+[00:48:56] politique.
+[00:48:56] On va voir ce que 2027 va nous réserver
+[00:49:00] mais il y aura il y aura des choses
+[00:49:01] voilà et des ça c'est c'est pas des
+[00:49:03] choses très nouvelles et d'ailleurs je
+[00:49:04] pense que sans doute il y aura un
+[00:49:06] certain nombre de personnes qui vont
+[00:49:07] poser la question à leur LM favori de en
+[00:49:10] fait faut que je vote pour qui quoi. Et
+[00:49:11] donc ça ça va recomposer aussi un petit
+[00:49:12] peu l'exercice mais comparateur de
+[00:49:14] programme effectivement euh
+[00:49:15] faut bien indexer. Donc les hommes
+[00:49:16] politiques doivent bien indexer leur
+[00:49:18] programme dans les LLM pour
+[00:49:19] en tout cas en tout cas il y a je pense
+[00:49:20] qu' 27 ça va être un sujet he
+[00:49:22] bon il faut qu'il y ait des programmes
+[00:49:23] déjà mais mais de moins en moins voilà
+[00:49:26] ce que tu dis c'est qu'implicitement le
+[00:49:27] programme est exécuté slash respecté
+[00:49:30] déjà écrit déjà écrit [rires] qu' en a
+[00:49:32] un que les personnes soient élu et
+[00:49:33] qu'ensuite ça soit mise en place
+[00:49:35] respecté mais mais effectivement compare
+[00:49:37] programme c'est des outils importants
+[00:49:38] donc il y a les pétitions donc on en a
+[00:49:39] parlé un peu des pétitions de
+[00:49:40] l'Assemblée nationale. Alors JBS, je
+[00:49:42] sais que tu es critique et tu as raison
+[00:49:43] parce que les trois dernières c'est
+[00:49:45] fiasco sur fiasco quoi.
+[00:49:46] En fait c'est pas ça, c'est que il y a
+[00:49:47] une il y a une hypocrisie en fait totale
+[00:49:51] mais ça je pense que ça c'est mon côté
+[00:49:53] hyper optimiste. Je pense que c'est
+[00:49:54] juste cette génération de politique qui
+[00:49:56] va espérons dégager rapidement. Allez,
+[00:49:59] hop, ça dégage.
+[00:50:01] Les pétitions, elles sont ignorées. Euh,
+[00:50:04] quand elles sont pas ignorées, il y a un
+[00:50:05] projet de loi euh il est voté et en fait
+[00:50:08] quand tu regardes le décret
+[00:50:09] d'application, il l'enlève la partie
+[00:50:11] importante. Et en fait, il y a personne
+[00:50:12] qui relie les décrets et surtout il y a
+[00:50:13] quasiment le le le la cour enfin l'appel
+[00:50:17] pour dire attendez le ce que vous avez
+[00:50:19] mis là dans les décrets d'application,
+[00:50:21] c'est correspond pas à la loi, c'est un
+[00:50:22] processus qui est hyper compliqué.
+[00:50:24] [grognement]
+[00:50:24] Euh quand il y a des euh
+[00:50:27] quand il y a des euh budgets
+[00:50:29] participatifs, tu regardes, c'est 0,01
+[00:50:33] % du budget la commune. Donc vraiment,
+[00:50:35] tu vois, c'est abusé. Les cahiers de
+[00:50:37] éléance,
+[00:50:38] je sais pas combien des milliers, des
+[00:50:40] centaines de milliers et Macron il est
+[00:50:41] arrivé, il en a rien fait.
+[00:50:43] Bah si, ils vont les ouvrir là. C'est
+[00:50:44] vont les ouvrir.
+[00:50:44] Ils vont les ouvrir. Mais ça fait 10 ans
+[00:50:45] qu' nous dit qu'il vont nous ouvrir.
+[00:50:46] Bah tous les ans, il dit qu'il va faire
+[00:50:47] un référendum l'année prochaine. Enfin,
+[00:50:49] tu vois,
+[00:50:49] on nous a dit qu'on allait faire des
+[00:50:50] référendums d'initiative populaire.
+[00:50:53] Aujourd'hui, il y en a pas.
+[00:50:56] [cri]
+[00:50:57] Ah,
+[00:50:57] tu vois. Et un moment, il y a il y a un
+[00:50:59] certain, c'est que on met plein de
+[00:51:00] d'outils
+[00:51:01] mais en fait bah il faut
+[00:51:03] C'est sûr que si on fait le bilan 10 ans
+[00:51:05] après, donc est-ce que ça a vraiment
+[00:51:06] transformé ? C'est c'est faible. C'est
+[00:51:08] pas tellement que les citoyens n'y ont
+[00:51:10] pas cru, n'ont pas participé, que en
+[00:51:12] gros les gens qui étaient là pour les
+[00:51:13] mettre en place l'animé n'ont pas
+[00:51:15] réussi. Je pense qu'il y a il y a un
+[00:51:16] enjeu d'incarnation politique et de
+[00:51:18] portage de ça qui est là que je trouve
+[00:51:20] le travail que tu as fait et que tout le
+[00:51:22] monde a fait c'est fort, c'est qu'on a
+[00:51:23] vu que c'était pas un problème de tech
+[00:51:26] mais c'était un problème de volonté
+[00:51:28] parce que juste pour le rappel hein et
+[00:51:30] et mais donc les les trois dernières
+[00:51:31] pétitions c'était euh tu disais le la
+[00:51:34] loi du plombou
+[00:51:35] 2005 ils l'ont ça s'est pas passé comme
+[00:51:38] prévu du pl dans l'ail
+[00:51:39] il y avait du plomb dans l'ail oh
+[00:51:41] pardon je me prends pour m ça du plomb
+[00:51:44] dans l'mir
+[00:51:45] Pas mal, pas mal du tout. Il y en avait
+[00:51:47] une précédente là 265 signatures. Il y
+[00:51:49] avait une pétition euh contre la Bravem
+[00:51:52] qui était la brigade motorisée pendant
+[00:51:54] les qui avait notamment été très décrié
+[00:51:56] pendant les manifestations contre la
+[00:51:58] réforme des retraites.
+[00:51:58] Et il s'était passé quoi ?
+[00:51:59] Et du coup, il y a eu une c'estit la
+[00:52:02] première qui dépassait les 100000 sur la
+[00:52:04] plateforme de l'Assemblée nationale qui
+[00:52:05] attend 23000. Ça marche.
+[00:52:07] Et la [rires] la règle sur elles sont
+[00:52:08] différentes de chaque plateforme et sur
+[00:52:09] l'Assemblée nationale, il y a il y a le
+[00:52:12] le jalon réel, c'est 500000 signatures
+[00:52:14] qui déclenche un débat dans l'émissy et
+[00:52:16] en fait il y a la possibilité pour les
+[00:52:18] commissions référentes, donc en gros les
+[00:52:20] spécialistes au sein de l'assemblée de
+[00:52:21] chaque sujet de de traiter en avance les
+[00:52:24] pétitions avant qu'elles soient
+[00:52:25] débattues par tout le monde. Et il se
+[00:52:27] trouve que la commission des lois qui
+[00:52:28] était saisie a estimé que c'était une
+[00:52:31] pétition instrumentalisée et donc il y
+[00:52:33] aurait pas de débat sur le fond sur le
+[00:52:35] génial. C'est quand même génial.
+[00:52:36] Génialement
+[00:52:37] là, il y a la plus grosse répétition
+[00:52:39] mais en fait ah finalement non se passe
+[00:52:42] après ça après ça arrive pour de vrai.
+[00:52:44] Moi je me souviens très bien les gilets
+[00:52:46] jaunes au début
+[00:52:47] au début c'est un truc de russe. Je me
+[00:52:50] souviens très bien. Ça les empêche pas
+[00:52:52] de débattre on les paye. C'est leur
+[00:52:54] métier c'est leur boulot. Donc un moment
+[00:52:56] ils peuvent très bien dire tu
+[00:52:57] sais pourquoi ? Parce qu'on s'en fout on
+[00:52:59] regarde pas le débat. Non mais il
+[00:53:00] pourrait très bien Non. Alors c'est bon
+[00:53:02] c'est pas vrai parce que tu viens de
+[00:53:03] voir [rires] ce qui vient de se passer
+[00:53:04] sur la commission des lois de
+[00:53:05] l'audiovisuel qui a été quand même qui a
+[00:53:07] été quand même très très suivi. Ah
+[00:53:08] fantastique. Ah mais parce que c'était
+[00:53:09] du spectacle
+[00:53:10] mais pas seul fantastique
+[00:53:11] parce que c'est une première qui était
+[00:53:12] correctement diffusée sur une plateforme
+[00:53:14] visible. Bon bref mais c'est pas parce
+[00:53:16] que ils peuvent très bien dire attention
+[00:53:18] on pense que c'est instrumentalisé on va
+[00:53:20] quand même faire le débat mais on va
+[00:53:21] dire que ça va rester qu'en 8h. Ils sont
+[00:53:23] quand même payés c'est quand même leur
+[00:53:24] boulot. Ils sont payés quand même. Donc
+[00:53:25] te dire ah non c'est instrumentalisé on
+[00:53:27] prend pas le sujet alors que c'est la
+[00:53:27] première. C'est de l'hypocrisie totale.
+[00:53:30] Et la dernière c'éit la loyad. C'était
+[00:53:32] sur la loyadement très
+[00:53:33] récemment.
+[00:53:33] Très récemment. Qui pareil n'a pas été
+[00:53:35] débattue, qui a été enlevé avant d'être
+[00:53:37] débattu.
+[00:53:38] Bon, pourquoi pas ? Elle faisait combien
+[00:53:39] de combien de
+[00:53:40] Elle a dépassé euh de mémoire elle a
+[00:53:42] dépassé les 500000.
+[00:53:43] Elle [raclement de gorge] a dépassé les
+[00:53:44] 500000 donc elle a dépassé le le quota.
+[00:53:46] Il devait y avoir un débat et ils l'ont
+[00:53:47] retiré avant qu'il y ait le débat parce
+[00:53:49] qu'ils ont eu peur du débat quoi. Ils
+[00:53:50] ont eu peur du débat.
+[00:53:52] parce que c'est c'est une loi sur les
+[00:53:54] propos antisémites et sur tu vois tu as
+[00:53:56] un problème c'est qu'en fait ils font
+[00:53:57] des règles et les règles elles changent
+[00:53:58] en fait en fait mais au moins la
+[00:53:59] technique moi ce que je suis très
+[00:54:00] content de cet épisode on montre que moi
+[00:54:02] c'est pas un problème de techno. La
+[00:54:03] techno vous l'avez faite. Après, c'est
+[00:54:04] le problème de volonté les les comment
+[00:54:06] tu dire l'assemblée citoyenne la
+[00:54:08] constituante
+[00:54:09] Ouais. Il y a eu 147 propositions. Bah
+[00:54:11] Cro dit on va on aura j'aurais le droit
+[00:54:12] à un vélo
+[00:54:13] de tr de trois jokers
+[00:54:14] de trois jokers. Puis finalement c'est
+[00:54:17] il y a que des jokers, il y a même pas
+[00:54:18] un de de carreaux, tu vois. Il y a que
+[00:54:19] des jokers dans le jeu, tu vois. Ouais.
+[00:54:21] Tu vois, moi tu vois la la l'assemblée
+[00:54:23] citoyenne pour avoir suivi à l'époque
+[00:54:25] quelques travaux euh
+[00:54:27] euh du quelques conférence qui avait été
+[00:54:29] retransmise,
+[00:54:32] il y a des trucs en fait c'est dur quoi.
+[00:54:34] C'est dur dans le sens où en fait ça ça
+[00:54:37] pour moi ça fondamentalement même
+[00:54:39] j'apprécie l'exercice démocratique mais
+[00:54:41] ça ne règle rien fondamental parce que
+[00:54:43] tu mets en face de gens en l'occurrence
+[00:54:46] tiré au sort donc le kidame qui arrive
+[00:54:49] tu vois avec ses dents de lait des gens
+[00:54:52] qui en phase viennent l'éduquer
+[00:54:55] sur les sujets desquels ils vont ils
+[00:54:59] vont décider au sens large quoi. Mais
+[00:55:02] ils arrivent, ils ont des dents de lait.
+[00:55:03] En face, c'est des c'est des tigres
+[00:55:04] dents de sabre. Et que ce soit des
+[00:55:06] assauts, des lobistes,
+[00:55:10] des lobistes ou ce que tu veux.
+[00:55:11] Ben mon point c'est que il y a un
+[00:55:13] problème à un moment donné enfin en tout
+[00:55:14] cas j'is trouvé pour cet exercice là un
+[00:55:16] problème d'incarnation où je me souviens
+[00:55:18] avoir entendu des bas en particulier à
+[00:55:20] l'époque c'était le grand débat sur
+[00:55:21] l'énergie
+[00:55:22] euh sur l'énergie des des intervenants
+[00:55:25] de ces sujets-là qui racontaient des
+[00:55:27] trucs mais absolument cons et débiles
+[00:55:29] mais parce que ce sont soit des figures
+[00:55:31] euh souvent médiatiqu plus que reconnu
+[00:55:35] euh médiatique du coup bah bon bah bon
+[00:55:39] bah tiens toi allez hop Euh, on les met
+[00:55:42] devant des gens qui contrairement ce que
+[00:55:44] je peux d'ailleurs reconnaître au corps
+[00:55:46] parlementaire, à minima étant leur
+[00:55:48] métier, bah ils peuvent se développer un
+[00:55:50] certain cuir finalement face au NIM.
+[00:55:53] Alors ça veut pas dire qu'ils le font,
+[00:55:54] mais en tout cas structurellement versus
+[00:55:56] quelqu'un qui n'a jamais été confronté,
+[00:55:59] c'est comme la première fois que tu as
+[00:55:59] interagi avec, tu vois, le monde le
+[00:56:01] monde médiatique où tu te fais manger
+[00:56:03] tout cru, quoi.
+[00:56:03] Après ce qui est ce qui est quand même
+[00:56:05] ça a été observé et à nouveau, il y a
+[00:56:07] des milliers de cas maintenant à travers
+[00:56:08] le monde. C'estàdire que ça marche.
+[00:56:10] C'està-dire que même si les gens
+[00:56:11] débarquent, ils ne connaissent rien au
+[00:56:13] sujet,
+[00:56:14] à la fin du processus, ils se sentent
+[00:56:16] capable, légitimes de faire des
+[00:56:18] propositions, de les délibérer ensemble.
+[00:56:21] Ils sont pas toujours d'accord à la fin.
+[00:56:22] en tant qu'individu
+[00:56:22] en tant qu'individu qui participe à un
+[00:56:24] collectif et d'ailleurs ils sont pas
+[00:56:26] quelques
+[00:56:27] choisis
+[00:56:28] évidemment évidemment il y a c'est tout
+[00:56:30] un process mais mais ça ça a été ça a
+[00:56:31] été montré ça marche et c'est ça
+[00:56:33] transforme les participants et puis
+[00:56:34] finalement c'est l'expérience
+[00:56:35] démocratique ultime c'estàd que
+[00:56:36] n'importe qui dans la société doit
+[00:56:38] pouvoir
+[00:56:40] tout le monde e attends maintenant fais
+[00:56:42] le parallèle c'est comme si moi quand
+[00:56:43] quelqu'un arrive et m'envoie un ticket
+[00:56:45] sur VLC je dis ah non toi tu es trop con
+[00:56:47] j'en veux pas les les fonctionnalités de
+[00:56:49] VLC elles ont évolué sur 25 ans parce
+[00:56:51] que justement nous on a vu il y a 50
+[00:56:54] personnes qui viennent nous demander la
+[00:56:55] même chose et ouais les mecs ils savent
+[00:56:57] pas utiliser Windows et ils savent pas
+[00:56:59] qu'en fait ils pouvaient cliquer mais en
+[00:57:00] fait s'il y en a 50 qui peuvent pas
+[00:57:01] cliquer à ce moment
+[00:57:01] hyper facile
+[00:57:02] tu vois
+[00:57:03] hyper facile. On va te virer GB. On va
+[00:57:04] on [rires] va on va é quelqu'un d'autre.
+[00:57:06] Mais très bien.
+[00:57:08] Mais ce que je veux dire c'est ce que je
+[00:57:09] veux dire c'est que c'est le dit
+[00:57:12] l'argument qui est ah non mais les gens
+[00:57:14] sont pas assez bons pour faire des
+[00:57:15] propositions. C'est invalide. C'est pas
+[00:57:17] mon point que c'est que
+[00:57:19] tu peux traiter correctement les gens
+[00:57:21] même si leur bug report il est nul quoi.
+[00:57:23] Non mais c'est c'est pas mon point.
+[00:57:24] c'est que mon point c'est que si tu si
+[00:57:25] tu vas pour avoir été concerné par le
+[00:57:27] sujet en l'occurrence dans le cas du du
+[00:57:29] monde médiatique, c'est tu dis un truc,
+[00:57:32] tu développes un truc, tu es cité, ça
+[00:57:35] dit l'inverse de ce que tu as voulu dire
+[00:57:36] et tu t'apercevoir que toi tu é Non mais
+[00:57:39] tu arrivais avec tes dents de laitou
+[00:57:41] face à des gens c'est le métier qui sont
+[00:57:43] ceintures noir mais tu t'es fait avoir
+[00:57:44] une fois, tu te fais pas une fois deux
+[00:57:45] fois. Oui. Ouais. En tout cas, en tout
+[00:57:47] cas, juste ce qui est important, c'est
+[00:57:49] que euh sur ces sujets et ça a été
+[00:57:51] montré avec plein d'exemples, en
+[00:57:53] général, les citoyens sont vont un peu
+[00:57:54] plus loin que les politiques justement
+[00:57:56] quand ils sont dans ces démarches où ils
+[00:57:58] doivent réfléchir, ils sont confrontés à
+[00:58:00] des avis contradictoires.
+[00:58:01] Ouais, d'accord.
+[00:58:02] Et non, mais surtout c'est des exercices
+[00:58:04] transformatifs. Tout le monde est
+[00:58:06] capable de se mettre à ce niveau-là
+[00:58:07] s'ils sont bien accompagnés et cetera.
+[00:58:08] Et c'est des exercices, ils doivent
+[00:58:10] écouter des avis divergents et se faire
+[00:58:12] leur propre opinion. Et donc peut-être
+[00:58:13] qu'il y a des charlatan dans le dans le
+[00:58:14] lot, mais sur chaque sujet, voilà, il il
+[00:58:16] y a et ça c'est ça c'est des choses donc
+[00:58:19] qui marchent et surtout qui sont la
+[00:58:20] démonstration finalement du des
+[00:58:23] fondamentaux démocratiques, c'est que la
+[00:58:25] décision, elle doit être prise par tout
+[00:58:27] le monde. Et donc si on se dit bah en
+[00:58:29] fait cette personne n'est pas capable de
+[00:58:31] s'exprimer sur l'énergie parce que c'est
+[00:58:32] un sujet technique en fait pourquoi
+[00:58:34] est-ce que cette personne a le droit de
+[00:58:35] vote tout simplement ? parce que tu vois
+[00:58:37] y a cette analogie et en fait on a on a
+[00:58:39] la démonstration aujourd'hui avec un
+[00:58:40] certain nombre de dispositifs que c'est
+[00:58:42] pas les citoyens qui soient en défaut à
+[00:58:44] la fin c'est qu'effectivement il y a un
+[00:58:46] système politique qui empêche la
+[00:58:48] concrétisation d'un certain nombre de
+[00:58:50] choses et par exemple la convention sur
+[00:58:51] le climat elle allé beaucoup plus loin
+[00:58:52] que les politiques climatiques ont été
+[00:58:54] mises en place
+[00:58:54] du coup mais est-ce que c'est pas une
+[00:58:55] des un des objectifs ou un des buts
+[00:58:57] alors après peut-être bien mal exécuté
+[00:58:59] euh de la démocratie représentative de
+[00:59:02] dire écoute euh
+[00:59:04] moi je vais pas savoir tout c'est ton
+[00:59:07] job de savoir en tout cas de décider
+[00:59:10] pour moi et d'ailleurs c'est pour ça que
+[00:59:11] tu es élu
+[00:59:12] tu vois euh
+[00:59:14] après ça veut pas dire que ça marche
+[00:59:15] mais
+[00:59:16] mais d'où l'idée un peu entre
+[00:59:17] guillemets, on parle de techno. Toi je
+[00:59:20] sais que il y a un sujet qui tient à
+[00:59:21] cœur c'est les autres modes de scrutin.
+[00:59:23] Ouais.
+[00:59:23] Et notamment il y a une idée. Bon c'est
+[00:59:24] juste comme ça mais que la texte ça
+[00:59:25] permettrait de de d'y arriver. C'est
+[00:59:27] tout ce qu'on appelle la démocratie
+[00:59:27] liquide. Alors est-ce que tu veux
+[00:59:29] [raclement de gorge] expliquer un peu
+[00:59:29] plus ce que c'est la démocratie liquide
+[00:59:30] ? Oui, ben en fait, on on voit bien que
+[00:59:32] euh justement la délégation de toutes
+[00:59:34] nos responsabilités une fois tous les 5
+[00:59:36] ans à quelqu'un qu'on connaît pas
+[00:59:37] vraiment et qui en plus derrière en fera
+[00:59:39] un peu ce qu'il veut euh c'est assez euh
+[00:59:42] dysfonctionnel. Euh ça euh ça marche pas
+[00:59:46] vraiment. Euh et donc euh
+[00:59:48] il y en a qui disent c'est certains
+[00:59:50] utilisent, il disent c'est nos nouveaux
+[00:59:51] maîtres quoi, c'est la nouvelle
+[00:59:52] aristocratie. il décide pour nous on
+[00:59:54] délecte trop de pouvoir pendant 5 ans et
+[00:59:55] on croit que la démocratie elle s elle a
+[00:59:57] lieu tous les 5 ans alors qu'en fait
+[00:59:58] elle est tous les jours quoi.
+[00:59:59] Oui. En fait aujourd'hui on a les outils
+[01:00:01] qui rendent possible et et les besoins
+[01:00:02] surtout d'aller beaucoup plus vite que
+[01:00:04] une fois tous les 5 ans parce que on le
+[01:00:05] voit ce qu'on est en train de dire là
+[01:00:06] dans 2 mois ça sera invalidé parce qu'il
+[01:00:08] y aura autre chose et et donc il y a cet
+[01:00:10] enjeu-là d'avoir un exercice beaucoup
+[01:00:12] plus réactif, beaucoup plus dynamique.
+[01:00:14] Et puis par ailleurs, il y a le fait que
+[01:00:16] aujourd'hui
+[01:00:18] donc déjà le mode d'élection a un
+[01:00:21] certain nombre de billets, il y a
+[01:00:23] peut-être d'autres modes d'élection sur
+[01:00:25] lesquels on peut s'entendre. Bah au lieu
+[01:00:27] de voter sur un scrutin uninominal à
+[01:00:30] deux tours ou en général bah au premier
+[01:00:32] tour, on élimine quelqu'un qu'on veut
+[01:00:34] pas voir, enfin on essaie de non c'est
+[01:00:35] surtout on essaie de choisir quelqu'un
+[01:00:36] mais qui souvent n'arrive pas au second
+[01:00:38] tour et derrière on doit éliminer celui
+[01:00:39] qu'on veut pas et c'est un choix un peu
+[01:00:41] par défaut. Il y a des mécaniques,
+[01:00:42] il y a des stratégies de vote quoi. On
+[01:00:43] vote pas pour qui on vote pour chor,
+[01:00:46] il y a des méthodes de condors, il y a
+[01:00:47] du jugement majoritaire, il y a de
+[01:00:49] l'évaluation, il y a il y a plein plein
+[01:00:51] plein de mécaniques, elles sont elles
+[01:00:53] ont toutes des avantages, des défauts.
+[01:00:55] Euh mais euh en tout cas, il y a des
+[01:00:57] choses qui peuvent qui peuvent exister.
+[01:00:58] Et puis il y a il y a cette idée euh qui
+[01:01:01] est arrivée en fait avec aussi un peu
+[01:01:02] plus le numérique qui a essayé d'être
+[01:01:04] mise en pratique, notamment le parti
+[01:01:05] pirate a essayé de développer ça, donc
+[01:01:07] ce qu'on appelait la démocratie liquide.
+[01:01:08] Alors dans les faits, on n'a jamais
+[01:01:09] vraiment réussi à le mettre en place.
+[01:01:11] Euh, il y a des enjeux techniques,
+[01:01:13] c'est de déléguer, c'est de c'est de
+[01:01:15] déléguer de manière beaucoup plus
+[01:01:16] dynamique et de se dire que bah sur le
+[01:01:17] sujet de l'énergie, on va déléguer à
+[01:01:19] Steve. Peut-être sur le sujet des médias
+[01:01:22] et de la communication, on va déléguer à
+[01:01:23] JB.
+[01:01:24] Et voilà. Et puis surtout bah si en fait
+[01:01:26] on est
+[01:01:26] alors il y a plus qu'une chaîne de
+[01:01:27] télévision, ça [rires] s'appelle
+[01:01:29] l'ORTFJB VLC. Et si on estime que si on
+[01:01:32] estime qu'on n'est pas content, à
+[01:01:33] n'importe quel moment, on peut récupérer
+[01:01:34] cette voix-là et la transmettre à
+[01:01:36] quelqu'un d'autre et cetera. Donc en
+[01:01:37] fait, on compose un petit peu selon les
+[01:01:39] sujets, on délègue nos nos prises avec
+[01:01:42] des permission
+[01:01:43] et surtout la personne à qui on a
+[01:01:44] délégué sa voix, bah peut à son tour
+[01:01:46] venir déléguer
+[01:01:48] ses prises de décision. Plutôt plutôt
+[01:01:50] que délire un seul député qui va devoir
+[01:01:52] voter sur tous les sujets, tu es capable
+[01:01:54] de voter pour des gens spécialistes d'un
+[01:01:56] sujet et de déléguer ton vote. Ça va
+[01:01:57] dans le sens de la décorrélation, de la
+[01:01:59] contrainte versus l'esprit. Mais du
+[01:02:01] coup, comment dans un modèle comme ça
+[01:02:03] par exemple ? parce qu'il y a un gros
+[01:02:04] sujet, je j'avais lu un petit peu sur le
+[01:02:06] quinquena versus Septena à l'époque,
+[01:02:08] en tout cas les problématiques de
+[01:02:09] stabilité, de temps long, de cycle
+[01:02:12] électoral et donc de lois faite pour en
+[01:02:15] fait respecter le cycle électoral et pas
+[01:02:17] les projets et cetera.
+[01:02:18] comment dans un modèle comme ça et
+[01:02:20] d'ailleurs je suis curieux de savoir
+[01:02:21] pourquoi sur le parti pirate ça a pas
+[01:02:22] fonctionné enfin si ça a pas fonctionné
+[01:02:23] j'entends euh comment tu réconcilie avec
+[01:02:26] quand même un besoin un peu structurel
+[01:02:28] dans dans des structures gouvernantes de
+[01:02:31] stabilité ou en tout cas de dire qu'une
+[01:02:33] décision elle va pas être là pour 15
+[01:02:34] jours quoi
+[01:02:35] non mais tu pourrais tu pourrais le
+[01:02:37] faire tu pourrais tu pourrais en même
+[01:02:39] temps que tu fais une élection tu fais
+[01:02:41] une élection tu as une campagne en
+[01:02:43] parallèle sur le les sujets numériqu on
+[01:02:45] lit Steve Morin sur en tant que référent
+[01:02:48] de l'État français sur les sujets
+[01:02:50] numériques et ça veut dire que on va
+[01:02:51] faire
+[01:02:52] voilà [rires]
+[01:02:53] parce que tu as fait une campagne contre
+[01:02:54] M qui a gagné si on peut m'enlever
+[01:02:58] mais donc non mais tu le fais sur un un
+[01:02:59] temps un temps de un an et ça veut dire
+[01:03:01] que pendant un an tu es inenlevable et
+[01:03:03] ça veut dire que tu n'as aucun pouvoir
+[01:03:05] de fait mais ça veut dire que tout sujet
+[01:03:07] numérique débat d à l'assemblée tu dois
+[01:03:09] rentrer dans le débat et tu dois et
+[01:03:11] c'est toi qui fait qui valide ou qui
+[01:03:12] fait les vétu comme le comme le ministre
+[01:03:14] mais dans ce cas
+[01:03:16] en tout cas il y a des Il y a des
+[01:03:17] modalités différentes qui peuvent être
+[01:03:19] envisagé sur quand est-ce qu'on choisit
+[01:03:20] et cetera. Ce ça a été tenté, je pense
+[01:03:23] que technologiquement ils n'ont pas
+[01:03:24] réussi à le faire parce que derrière il
+[01:03:26] faut effectivement supporter une chaîne
+[01:03:28] de délégation qui peut devenir très très
+[01:03:29] vite complex. Faisable, c'est un Google
+[01:03:30] Docs. C'est un Google Docs avec des
+[01:03:32] droits et des droits que tu peux déjà je
+[01:03:34] peux déjà compter le nombre de
+[01:03:36] commentaires qui vont écrire blockchain.
+[01:03:37] Je peux le compter déjà là. Je
+[01:03:39] alors ça été ça a été tenté ça a été
+[01:03:40] tenté avec autour de la blockchain et
+[01:03:43] cetera. Ouais mais non mais non mais
+[01:03:44] super papier Google Macaroons comment il
+[01:03:46] gère les droits justement à partir de
+[01:03:48] Oui après il y a plein de technos de
+[01:03:49] délégation
+[01:03:52] en tout cas technologiquement c'est un
+[01:03:54] beau sujet on pourrait y réfléchir après
+[01:03:55] il faut voir dans les faits si ça
+[01:03:57] apporterait pour l'énergie tu votes pas
+[01:03:59] pour ceux que s'intéresse mais tu votes
+[01:04:00] tiens l'énergie je donne ma voix à
+[01:04:01] Jeanovici parce que je crois que il est
+[01:04:03] plus pertinent que les autres et pour le
+[01:04:05] social je donne un tel à un tel tu vois
+[01:04:07] je te rappelle que quand même là quand
+[01:04:08] tu fais quand tu passes quand tu passes
+[01:04:10] à l'assemblée tu as quand même soit le
+[01:04:12] rapporteur
+[01:04:13] Soit le ministre qui dit non favorable,
+[01:04:17] non favorable, non favorable et qui et
+[01:04:18] cetera. Ton non favorable, ça pourrait
+[01:04:20] être autre une autre personne qui a un
+[01:04:21] miné. Ça pourrait être quelqu'un qui a
+[01:04:22] été élu sur ce sujet.
+[01:04:24] En tout cas, voilà. Mais il y en a qui
+[01:04:25] disent que ce serait la société des
+[01:04:26] youtubeurs, tu vois, et des influenceurs
+[01:04:29] ou des experts en même temps. C'est ça
+[01:04:30] mais après on est du coup c'est aussi un
+[01:04:32] système où on a la possibilité de ne pas
+[01:04:34] déléguer sa voix. qu'on peut aussi les
+[01:04:35] gar en direct et puis on peut voilà via
+[01:04:37] des chaînes doner effect
+[01:04:41] et en fait ça ça mériterait quand même
+[01:04:43] sans doute d'être un peu creusé parce
+[01:04:45] que ça permettrait aussi de découpler
+[01:04:48] aujourd'hui on on vote de manière assez
+[01:04:50] binaire et unique. Euh on voit que ce
+[01:04:52] système d'ailleurs il apporte plus la
+[01:04:53] stabilité qu'il était censé apporter et
+[01:04:54] puis c'est pas qu'en France hein au
+[01:04:56] Royaume-Unient d'avoir des élections.
+[01:04:58] Euh c'est pareil euh les c'est c'est des
+[01:05:00] partis qui n'étaient jamais au pouvoir
+[01:05:02] jusque-là qui qui ont gagné les
+[01:05:03] élections. On voit que il y a une
+[01:05:05] recomposition politique tout simplement
+[01:05:07] parce que peut-être le système de
+[01:05:09] parties et cetera fonctionne plus avec
+[01:05:11] ce ce temps-là. Et il y a beaucoup de
+[01:05:13] gens qui sur certains sujets vont
+[01:05:14] peut-être pas être d'accord avec la
+[01:05:15] ligne globale du mouvement politique
+[01:05:18] dont ils sont le plus proche. Et donc ça
+[01:05:20] permettrait un peu plus de raffinement
+[01:05:22] et et sans doute de déplacer un peu des
+[01:05:24] moi je trouve pas on vote pas assez on
+[01:05:25] vote pas assez souvent et là ça
+[01:05:26] remettrait du débat tu vois ça pas
+[01:05:29] ça c'est un truc qui m'a choqué en fait.
+[01:05:30] Donc moi j'ai moi j'ai vécu aux
+[01:05:31] États-Unis un an et notamment j'étais
+[01:05:33] aux États-Unis pendant le weekend de
+[01:05:36] l'élection d'Obama. C'est la première
+[01:05:38] fois que donc moi je vois une élection
+[01:05:40] aux États-Unis et en [grognement] fait
+[01:05:42] alors il y a plein de défauts et je
+[01:05:44] trouve que notamment leur système de
+[01:05:45] vote est un peu bizarre mais tu votes en
+[01:05:48] même temps que tu votes pour ton maire,
+[01:05:50] ton régional, ton gouverneur et ton
+[01:05:53] président, tu votes pour ce qu'ils
+[01:05:55] appellent des des propositions. C'est
+[01:05:56] des référendums. Vote for propositions
+[01:05:58] 55
+[01:06:02] mais surtout Ouais, c'est ça. vote a on
+[01:06:03] probation 655 mais tu as une trentaine
+[01:06:06] de référendum et en fait nous on n pas
+[01:06:08] du tout ça et donc en fait alors j'ai
+[01:06:10] l'impression que tu veux dire
+[01:06:12] mais exemple les suiss en fait ils font
+[01:06:14] des des alors ils s'appellent pas ça des
+[01:06:16] référendum [rires] des fois ils
+[01:06:17] appellent ça des votations ils en ont
+[01:06:18] plein nous on a très très très peu de de
+[01:06:21] référendum et à chaque fois ça a l'air
+[01:06:23] mais comment comment tu tu reconciles
+[01:06:25] parce que c'est c'est maintenant plus ou
+[01:06:26] moins un lien établi que alors c'était
+[01:06:29] dans le cadre présidentiel ou même
+[01:06:30] d'ailleurs législatif que finalement
+[01:06:33] le résultat était fonction de la
+[01:06:34] présence médiatique
+[01:06:36] et ou du matraquage médiatique. Et donc
+[01:06:37] en fait si tu si tu récurses là-dedans,
+[01:06:40] l'alternative c'est de tomber dans
+[01:06:42] finalement euh parce que la présence
+[01:06:45] médiatique est fonction de qui finance
+[01:06:48] métique c'est vrai aussi pour ceux qui
+[01:06:49] sont élus. Donc en fait de toute façon
+[01:06:51] ça tu l' sur tous les points. Donc c'est
+[01:06:53] mais sauf qu'il y a quand même il y a
+[01:06:54] quand même je sais pas
+[01:06:55] en tout cas dans les phases de campagne
+[01:06:56] électorale, on a quand même des règles
+[01:06:57] en France qui font que il y a une équité
+[01:06:59] de temps de parole. Alors après bon et
+[01:07:02] cetera elle est peut-être de plus en
+[01:07:04] plus menacée. C'est peut-être de plus en
+[01:07:05] plus menacé aujourd'hui mais en tout cas
+[01:07:06] il y a il y a quand même ces règles là.
+[01:07:08] Et puis je pense que après c'est un
+[01:07:09] enjeu de mobilisation, c'est-à-dire que
+[01:07:11] sur des sujets qui sont vraiment
+[01:07:13] fondamentaux, importants, qui vont
+[01:07:16] révolter des gens ou leur tenir
+[01:07:17] complètement à cœur et cetera, bah il y
+[01:07:19] a des gens qui sont prêts à faire des
+[01:07:20] sitines toute la nuit ou des choses
+[01:07:21] comme ça. Et donc ça crée des mouvements
+[01:07:22] de société et ça aussi ça a été étudié
+[01:07:24] par la science politique. Qu'est-ce qui
+[01:07:25] fait qu'un mouvement citoyen devient
+[01:07:28] finit par l'emporter ? Et donc il faut
+[01:07:30] qu'il y ait une petite portion de la
+[01:07:32] population qui y croit vraiment et qui
+[01:07:33] pousse pour ce sujet et ça finit par
+[01:07:35] marcher.
+[01:07:36] Mais justement les référendums, il y a
+[01:07:37] le problème, c'est la jurisprudence de
+[01:07:39] Gaulle, quoi. C'est qu'un président s'il
+[01:07:41] perd un référendum, il est désavoué, il
+[01:07:42] s'en va, tu vois, il quitte le pouvoir.
+[01:07:44] Donc ils ont peur de ça quoi. Ouais.
+[01:07:45] Mais c'est faux. Parce que tu vois, par
+[01:07:46] exemple, là où je suis pas là, je suis
+[01:07:48] là où je suis pas d'accord, c'est que tu
+[01:07:49] ferais à chaque fois que je fais un
+[01:07:51] référendum, tu poserais quatre
+[01:07:52] questions, tu vois. Donc 16 choix, c'est
+[01:07:54] tout à fait un truc qui est faisable.
+[01:07:56] Euh
+[01:07:56] mais tu sais ce qu' dit c'est tu votes
+[01:07:58] contre celui qui a parl non parce que
+[01:08:01] plus tu fais de vote
+[01:08:04] plus tu déluis tu vois
+[01:08:06] tu vois regarde regarde ce qui s'est
+[01:08:07] passé alors parce que tu parles la
+[01:08:08] jurisprudence de Gaulle mais en fait
+[01:08:10] c'est la jurisprudente Méloni là sur les
+[01:08:11] juges elle a justement tellement merdé
+[01:08:15] en mettant tout sur un seul truc
+[01:08:17] et ben ouais mais justement
+[01:08:19] fais nouveauté sur plein de trucs tu
+[01:08:20] aurais un référendum tous les 6 mois ou
+[01:08:21] tu en aurais quatre tous les 6 mois tu
+[01:08:23] te dirais pas celui-là c'est un oui ou
+[01:08:24] non contre lui consul
+[01:08:25] C'est pas une validation.
+[01:08:26] Voilà. Et là en fait le problème c'est
+[01:08:28] que justement moins tu fais voter les
+[01:08:29] gens, plus chaque vote est important et
+[01:08:31] à chaque fois c'est contre. Et donc je
+[01:08:33] pense que justement les hommes
+[01:08:34] politiques français ont pas bien compris
+[01:08:35] ce
+[01:08:36] et puis par ailleurs le référendum un
+[01:08:37] des défauts c'est que c'est très
+[01:08:38] binaire. C'est oui ou non souvent sur
+[01:08:39] des questions complexes et donc c'est
+[01:08:40] assez réducteur parfois de se
+[01:08:42] positionner. Donc c'est là qu'il peut y
+[01:08:43] avoir d'autres modalités aussi
+[01:08:45] d'appréciation de notes de choses comme
+[01:08:47] ça qui pe voulez que Steve Morin soit
+[01:08:49] juste président suprême empereur suprême
+[01:08:52] ou généralissime ? Ce que j'aime bien,
+[01:08:54] c'est que il a mis suprême et [rires]
+[01:08:56] c'est ça qui est après le titre, tu
+[01:08:58] sais, vous savez Jean-Baptiste, le
+[01:09:01] peuple français mérite mieux que ça.
+[01:09:03] C'est pour ça que j'accepte son mandat
+[01:09:05] [rires]
+[01:09:06] de chef suprême
+[01:09:09] maréchal
+[01:09:10] et mon fils reprendra [rires]
+[01:09:13] non sur sur l'aspect plateforme
+[01:09:15] participative
+[01:09:17] je y a Obama moi je me rappelle j'étais
+[01:09:18] aux US sur la l'élection Bern Sanders
+[01:09:20] Donald Trump il y avait un gros enjeu de
+[01:09:22] plateforme participation et tu me
+[01:09:24] donnais quelques chiffres
+[01:09:26] de mobilisation de campagne mais tu me
+[01:09:28] disais le le tracking qu'ils sont
+[01:09:30] capables de faire c'est incroyable quoi.
+[01:09:32] C'est une dinguerie. Enfin,
+[01:09:33] bah effectivement,
+[01:09:35] les deux campagnes d'Obama ont beaucoup
+[01:09:37] optimisé le système euh qui aujourd'hui
+[01:09:40] été réutilisé par beaucoup d'autres.
+[01:09:42] Faut savoir qu'aux États-Unis, ils ont
+[01:09:44] pas le RGPD et un certain nombre de
+[01:09:46] réglementation protectrice des données
+[01:09:48] des utilisateurs. Donc en fait la
+[01:09:49] campagne d'Obama, ils avaient été
+[01:09:50] capables d'acheter des bases de données
+[01:09:52] sur les utilis sur les citoyens
+[01:09:54] américains. Donc il possédait jusqu'à
+[01:09:55] 500 informations par citoyen américain.
+[01:09:58] 500 information
+[01:09:58] et derrière on était au début du big
+[01:10:00] data et cetera. Donc ça permettait de
+[01:10:02] cibler très précisément telle personne
+[01:10:04] habite dans tel quartier à telle
+[01:10:06] activité à tel âge consomme ça.
+[01:10:09] Elle a un Yorkshire qui achète du
+[01:10:10] whiskas.
+[01:10:11] Et donc [rires]
+[01:10:13] a priori les sujets sur lesquels elle va
+[01:10:14] être sensible c'est ça, ça et ça. Et
+[01:10:16] donc si on envoie quelqu'un faire du
+[01:10:17] porte à porte et lui dire ça et ça et ça
+[01:10:20] sur son opposant et ça et ça sur Obama,
+[01:10:22] il y a plus de chance qu'il vote pour
+[01:10:23] Obama. Et ça industrialisé. aussi les
+[01:10:27] gens qui a tres parce qu'il avait aussi
+[01:10:28] une grosse mobilisation exement.
+[01:10:29] Exactement. C'est des outils, c'est des
+[01:10:31] outils de mobilisation très très forts.
+[01:10:33] C'est des outils qui aujourd'hui euh
+[01:10:35] cette usage du community organizing de
+[01:10:38] de mobiliser des gens, de décentraliser
+[01:10:40] les organisations et de faire en sorte
+[01:10:42] que chacun a une petite action à faire
+[01:10:44] et que c'est ça qui est décisif et c'est
+[01:10:46] ça qui va ben ça marche aussi quelle que
+[01:10:49] soit finalement la position dans le
+[01:10:50] spectre politique. On voit que ça a très
+[01:10:52] bien marché avec Zoran Mamdani qui a
+[01:10:54] fait sa campagne.
+[01:10:56] né enantist
+[01:10:59] jot
+[01:11:01] ça marche aussi avec d'autres mécanique
+[01:11:03] et cetera sur sur de campagn
+[01:11:04] mais l'homme politique ou la femme
+[01:11:05] politique qui a des idées et que le
+[01:11:07] peuple va les rencontrer, c'est un peu
+[01:11:09] fini quoi. Ça ça a l'air d'être un peu
+[01:11:10] fini. En tout cas, c'est pas comme ça
+[01:11:11] qu'aujourd'hui les campagnes se passent,
+[01:11:13] même si sans doute il y a quand même
+[01:11:15] besoin encore d'avoir ce ce symbole ou
+[01:11:18] ce ce cette locomotive, cette
+[01:11:20] incarnation qui est importante. Mais
+[01:11:22] dans les faits, ce qu'on sait, c'est que
+[01:11:24] c'est part de du contact, part de la
+[01:11:26] discussion. C'est un chiffre qu'on qu'on
+[01:11:28] donnait en préparant l'émission. Mettre
+[01:11:30] une affiche dans la rue, ça convaint une
+[01:11:32] personne sur 100000. Donc ça sert c'est
+[01:11:34] c'est faible comme
+[01:11:36] alors que faire du porte à porte, c'est
+[01:11:37] une personne sur 14 à qui on peut faire
+[01:11:39] changer d'aide
+[01:11:40] parce que du coup moi c'est ça mon point
+[01:11:42] c'est que tu vois on parlait de du
+[01:11:43] tracking évidemment moi j'ai mon prisme
+[01:11:45] tu vois immédiatement mon mon pas de
+[01:11:47] recul mais quelque part si je suis un
+[01:11:50] votant quelqu'un qui vient quelques-uns
+[01:11:53] disons
+[01:11:54] qui viennent à ma rencontre pour
+[01:11:56] m'expliquer leur point de vue je me dis
+[01:11:59] pas forcément que c'est une mauvaise
+[01:12:01] c'est flippant parce que tu vois ça
+[01:12:02] dépend de quel côté côté de la barrière,
+[01:12:03] tu trouves ? Mais euh c'est comme à
+[01:12:05] l'époque la les sujets de la pub la pub
+[01:12:07] ciblée, les gens disaient bah après tout
+[01:12:09] qui est à avoir de la pub autant qu'elle
+[01:12:10] soit intéressante pour moi. Tu vois,
+[01:12:12] c'est à peu près la même chose et
+[01:12:14] effectivement c'est un mouvement et je
+[01:12:15] crois que on va peut-être
+[01:12:18] malheureusement effectivement de plus en
+[01:12:19] plus vers ça tous les
+[01:12:21] donc de l'extra de l'extra localisation
+[01:12:22] de l'extrapersonnalisation
+[01:12:24] de toute l'expérience
+[01:12:25] euh de l'électeur comme du consommateur
+[01:12:28] comme et enfant de programme en fonction
+[01:12:30] de la personne, tu lui fais un programme
+[01:12:32] en temps réel. par LM qui lui qui lui
+[01:12:33] plaît
+[01:12:34] 67 millions de programmes, 70 millions
+[01:12:35] de programmes.
+[01:12:36] Mais franchement en vrai, enter les LLM
+[01:12:37] parce que le LLM, il peut dire euh il
+[01:12:40] prend il lui mange une un programme ou
+[01:12:41] une proposition ou même simplement le
+[01:12:43] track record parce qu'il y a aussi le
+[01:12:44] sujet maintenant un peu désabusé
+[01:12:47] de à quoi bon de toute façon j'en ai
+[01:12:48] vécu assez pour voir que c'est pas c'est
+[01:12:49] pas appliqué.
+[01:12:50] Euh je manger track record et je vais me
+[01:12:53] dire est-ce que il est d'accord.
+[01:12:54] Alors, je je je pense qu'on va voir ça,
+[01:12:56] c'est-à-dire queon va voir des campagnes
+[01:12:58] qui sont euh comme ça personnalisées à
+[01:13:00] l'extrême euh qui sortent du commun et
+[01:13:04] du et du voilà pour aller vers de
+[01:13:07] l'ultrapersonnel. Mais en fait euh on
+[01:13:09] voit aussi qu'il y a une aspiration à
+[01:13:11] autre chose et que un message très fort,
+[01:13:14] un candidat ou une candidate euh qui
+[01:13:16] incarne cela, ça marche aussi et ça
+[01:13:18] marche toujours mieux parce que on reste
+[01:13:20] des êtres vivants sensibles et cetera et
+[01:13:23] on a besoin de de ça.
+[01:13:24] Non mais tu imagines c'est ah sur cette
+[01:13:26] vidéo Instagram, vous êtes resté 200
+[01:13:27] millisecondes de plus lorsque le
+[01:13:28] policier était en train de courir après
+[01:13:30] le jeûne. Voulez-vous voter pour notre
+[01:13:32] partie ? Tu vois ? Non mais là c'est le
+[01:13:33] truc évident mais c'est beaucoup plus
+[01:13:35] subtille que ça. C'est beaucoup plus de
+[01:13:36] toute façon déjà je veux dire si si vous
+[01:13:38] êtes utilisateur de Twitter
+[01:13:39] voilà hein il y a pas 50 faut pas être
+[01:13:42] c'est pas très complexe de voir ce qu'on
+[01:13:45] te montre quoi tu vois et ce qu'on te
+[01:13:46] montre d'autant plus tu vois
+[01:13:48] mais c'est qu'on va bientôt avoir des
+[01:13:49] candidats il y a en Angleterre en en
+[01:13:51] Australie en Japon essaie de faire on
+[01:13:53] essaie pourant de faire des émissions.
+[01:13:55] On parle pas d'IA mais c'est pas
+[01:13:56] possible c'est pas c'est pas possible
+[01:13:57] mais il y a des candidats I ou qui
+[01:13:58] disent qu'ils feront un programme ni par
+[01:14:00] enfin fait par donc ça c'est le truc
+[01:14:02] mais de l'autre côté moi j'avais bien
+[01:14:03] aimé ce que tu le mouvement auquel tu
+[01:14:05] avais participé c'est ma voix
+[01:14:07] c en 2016
+[01:14:07] ouais
+[01:14:08] c'était en 2016 c'est ça
+[01:14:09] ouais 2016 pour préparer les élections
+[01:14:11] législatives de 2017 c'était l'idée que
+[01:14:13] ben justement en fait il fallait se
+[01:14:15] c'est l'anti l'antiLM
+[01:14:16] c'est ça il fallait enfin se
+[01:14:18] réapproprier
+[01:14:19] réincarner dis réincarner disli
+[01:14:20] réincarner
+[01:14:20] parce que c'est j'utilise beaucoup mais
+[01:14:21] réincarner mais pas sur une seule
+[01:14:23] personne
+[01:14:24] que l'enjeu c'était ça, c'était que et
+[01:14:27] et et donc les affiches qui avaient été
+[01:14:29] crées à l'époque pour des campagnes
+[01:14:30] législatives, c'était en fait c'était
+[01:14:32] des miroirs réfléchissants.
+[01:14:33] C'est beau.
+[01:14:34] Et donc quand on passait, c'était ben en
+[01:14:35] fait voter voter pour vous et
+[01:14:37] voter pour vous-même quoi. Et alors ça a
+[01:14:38] donné quoi ?
+[01:14:39] Et c'est justement l'heure de la
+[01:14:40] question qui fâche.
+[01:14:42] Alors ça a donné
+[01:14:44] des résultats. [rires]
+[01:14:46] Mais tu es chaud à demander si ça a
+[01:14:48] marché. des projets des résultats des
+[01:14:51] résultats qui étaient qui
+[01:14:52] [raclement de gorge] étaient quand même
+[01:14:53] euh alors entre en gros 2 et 10 % dans
+[01:14:57] les territoires où il y avait eu des
+[01:14:58] candidats qui s'étaient présentés sur ce
+[01:15:00] projet. pas mal.
+[01:15:01] Je sais que sur une partielle, ça avait
+[01:15:02] été pas loin de 10 % il me semble à
+[01:15:03] Strasbourg. Donc c'est c'était une
+[01:15:04] élection hors du cycle donc il y avait
+[01:15:06] pas un énorme battage médiatique aussi
+[01:15:08] autour et donc localement il y avait une
+[01:15:10] campagne assez ciblée et il me semble
+[01:15:11] que voilà 6 7 8 %
+[01:15:13] mais la promesse était ouf. la promesse
+[01:15:15] derrière qui est d'ailleurs aussi ce qui
+[01:15:17] a été testé ailleurs dans le monde en
+[01:15:19] Argentine et cetera, il y a eu plusieurs
+[01:15:20] mouvements qui ont essayé de porter ça,
+[01:15:22] c'était de dire une fois que
+[01:15:26] un de ses citoyens est élu député,
+[01:15:29] ensuite il met en place un système de
+[01:15:31] consultation un petit peu en permanence
+[01:15:33] et que il est le porte-voie de ce qui
+[01:15:36] sort de ces consultations. En gros, en
+[01:15:38] gros,
+[01:15:38] alors il se trouve que euh ça euh ça
+[01:15:42] n'est pas autorisé dans la constitution
+[01:15:44] française. Ça s'appelle le mandat
+[01:15:45] impératif. Donc c'est pas quelque chose
+[01:15:46] qu'on peut faire euh comme ça. Euh et
+[01:15:48] que évidemment ça peut avoir énormément
+[01:15:50] de biais notamment d'astroturfing. Euh
+[01:15:52] il y a des sujets qui vont monter, être
+[01:15:53] manipulés et cetera si on n'a pas la
+[01:15:55] sécurisation du dispositif. Mais l'idée
+[01:15:56] était quand même magnifique. Voilà cette
+[01:15:58] idée
+[01:15:58] parce que l'idée c'était de dire on va
+[01:15:59] pas voter à votre place, on va juste
+[01:16:01] vous demander pour chaque loi, vous
+[01:16:03] votez en ligne, on met on on votera ce
+[01:16:05] que vous avez voté. En en Allemagne, il
+[01:16:06] y a eu des trucs assez rigolos
+[01:16:08] là-dessus.
+[01:16:09] D'accord. Pense pense d'abord le le
+[01:16:12] nouveau droit, ensuite on mettra les
+[01:16:14] sécurité. Tu vois,
+[01:16:15] en Allemagne, il y avait même un truc en
+[01:16:16] fait le le le mec avait dit que son son
+[01:16:19] indemnité parlementaire serait
+[01:16:22] redistribué aux gens qui avaient voté
+[01:16:24] pour lui.
+[01:16:27] Voilà. Exactement. 12 cent [rires] 12
+[01:16:29] centimes dans un par contre tu av un tim
+[01:16:32] à 30 un timbre à 30 centimes pour
+[01:16:34] l'argent [rires]
+[01:16:35] de côté
+[01:16:36] c'est 12 centimes mais au moins tu rends
+[01:16:37] l'argent
+[01:16:38] mais en tout cas voilà ce qui ce qu'on
+[01:16:39] peut dire c'est que ça fait 10 15 ans
+[01:16:41] que il y a énormément de tentatives qui
+[01:16:43] ont été faites de mouvements de
+[01:16:44] consultations sur des sujets et c'est et
+[01:16:46] c'est un mouvement qui est qui est
+[01:16:47] mondial c'està dire que il y a eu des
+[01:16:49] choses qui ont été faites à Taïw en
+[01:16:50] Amérique du Sud évidemment aux
+[01:16:52] États-Unis beaucoup en Europe pendant
+[01:16:56] longtemps on a dit mais c'est beaucoup
+[01:16:57] en Europe du Sud c'est bizarre C'est au
+[01:16:58] Portugal, ils ont fait des budgets
+[01:16:59] participatifs où 80 % de la population a
+[01:17:01] voté avec des SMS et cetera. En Espagne
+[01:17:04] où il y a quand même eu le mouvement que
+[01:17:06] nous on appelait les indigniers qui a
+[01:17:08] porté une génération nouvelle au pouvoir
+[01:17:10] à Madrid, à Barcelone, à Valence, à la
+[01:17:11] Corogne et cetera. Ils ont ils ont mis
+[01:17:13] en place des technologies numériques,
+[01:17:14] des nouvelles manières de faire.
+[01:17:16] Aujourd'hui, ça a aussi
+[01:17:19] réussi à à s'imposer dans en Europe
+[01:17:22] du Nord avec d'autres cultures
+[01:17:24] politiques et cetera. Et donc la
+[01:17:26] Commission européenne, elle met en place
+[01:17:27] des dispositifs de concertation et
+[01:17:28] cetera.
+[01:17:29] Il y a voilà, on on a appris beaucoup de
+[01:17:33] ce qui marche ou pas, de quels outils
+[01:17:36] sont intéressant. Il y a une nouvelle
+[01:17:37] génération d'outils parce
+[01:17:39] qu'effectivement avec des LLM, avec un
+[01:17:41] certain nombre de choses, on peut
+[01:17:42] synthétiser beaucoup plus
+[01:17:45] en quasi temps réel euh ce qui est les
+[01:17:47] contributions de milliers de personnes.
+[01:17:49] Euh et donc il y a encore un un avenir
+[01:17:53] pour tout ça. Maintenant la question, on
+[01:17:55] y revient, bah c'est ce qu'on disait
+[01:17:57] tout à l'heure avec JB, c'est que en
+[01:17:59] fait ça n'a de sens que si derrière il y
+[01:18:01] a un portage politique, il y a une
+[01:18:02] volonté d'en faire quelque chose parce
+[01:18:04] que sinon c'est des gadgets. Mais tu
+[01:18:05] disais là les hommes politiques et les
+[01:18:07] femmes politiques de la présente
+[01:18:07] élection, ils étaient tous sur une
+[01:18:08] plateforme qui s' Nash Builder, c'est ça
+[01:18:10] ?
+[01:18:10] Alors après pour faire des campagnes,
+[01:18:12] faire ça c'est la campag il
+[01:18:13] [raclement de gorge] y a des outils de
+[01:18:14] d'organisation de campagne où
+[01:18:16] effectivement bah aujourd'hui on on a
+[01:18:18] des grands fichiers et on va dire dans
+[01:18:20] tel bureau de vote, on s'aperçoit qu'il
+[01:18:23] y a plus d'abstention que dans le bureau
+[01:18:25] d'à côté alors qu'à priori
+[01:18:27] sociologiquement les gens devraient être
+[01:18:29] d'accord avec nous. Donc on va
+[01:18:30] concentrer nos efforts sur ce bureau de
+[01:18:32] vote et aller taper les portes dans tel
+[01:18:34] immeuble, tel immeu tel immeuble avec
+[01:18:36] tel discours, tel discours. Donc c'est
+[01:18:37] c'est déjà à ce qu'on on y revient. Euh
+[01:18:40] et il se trouve qu'il y a des outils qui
+[01:18:41] euh existent pour faire ça, que euh
+[01:18:43] pendant très longtemps, il y a eu un
+[01:18:44] outil américain qui a été utilisé de
+[01:18:46] manière assez hégémonique. Aujourd'hui,
+[01:18:47] il y a des outils, il y a un outil
+[01:18:48] français qui est quasiment leader
+[01:18:49] mondial de ce sujet hein, qui s'appelle
+[01:18:51] voilà, je sais pas s'il faut faire de la
+[01:18:52] pub, les gens les gens iront retrouver,
+[01:18:53] mais il y a un outil qui s'appelle
+[01:18:54] common
+[01:18:55] euh qui euh qui s'est beaucoup imposé
+[01:18:57] aussi dans ces outils politiques.
+[01:19:00] En tout cas, en Europe, je pense que
+[01:19:01] aujourd'hui
+[01:19:02] on reste en France,
+[01:19:03] aujourd'hui, ils sont aujourd'hui, ils
+[01:19:05] sont assez forts.
+[01:19:06] et et en fait voilà c'est c'est des
+[01:19:09] outils qui sont assez différents de ce
+[01:19:10] que nous on a fait et nous on a vraiment
+[01:19:11] fait de la participation citoyenne la
+[01:19:12] concertation du débat voilà et puis il y
+[01:19:15] a des outils d'optimisation de démarche
+[01:19:17] de campagne de mobilisation de
+[01:19:19] sensibilisation en fait c'est une
+[01:19:20] galaxie d'outils qui forme on a parlé de
+[01:19:22] l'open dat on a parlé de l'information
+[01:19:24] on a parlé c'est une galaxie d'outils
+[01:19:26] complémentaires qui peuvent former un
+[01:19:28] cercle un peu plus vertueux d'exercice
+[01:19:29] du pouvoir. Mais évidemment, ça peut
+[01:19:31] aussi être utilisé. C'est
+[01:19:32] mais mais de l'autre côté vraiment, il y
+[01:19:34] a on nous en voudra si on a pas parlé de
+[01:19:36] de deux cas,
+[01:19:37] mais le il y a un cas notamment comment
+[01:19:38] les certaines pétitions sont utilisées à
+[01:19:41] d'autres fins que la pétition.
+[01:19:43] Il y a le parti reconquête là qui s'est
+[01:19:45] pris 20000 € d'amende de l'ACNIL parce
+[01:19:46] queil faisait des pétitions sur les
+[01:19:48] permis à point sur je sais plus quoi
+[01:19:50] d'autre encore comme pétition et en fait
+[01:19:52] il détour le en fait c'est toujours
+[01:19:54] pareil c'estàd que aujourd'hui pour
+[01:19:55] faire une 500 signature le parrainage
+[01:19:57] 500 signatures aussi pour l'interdire
+[01:19:59] l'enlever et puis en fait ils
+[01:20:00] utilisaient ça pour leur mais en fait
+[01:20:01] c'est toujours la même chose c'estàd que
+[01:20:02] pour faire des campagnes aujourd'hui on
+[01:20:04] met la data au milieu et donc il faut
+[01:20:05] collecter un maximum de données sur les
+[01:20:08] sur les gens qui sont amenés à soutenir
+[01:20:10] donc c'està dire que la personne qui va
+[01:20:12] signer une pétition
+[01:20:13] de reconquête ou de je sais pas quoi.
+[01:20:14] C'est quelqu'un qu'ensuite ils vont
+[01:20:15] pouvoir mobiliser avec des SMS en lui
+[01:20:18] disant tiens au fait il y a une
+[01:20:19] conférence à tel endroit, viens signer
+[01:20:21] viens à la signature du bouquin,
+[01:20:23] n'oublie pas d'aller voter, parle à cinq
+[01:20:25] personnes autour de toi de tel truc et
+[01:20:26] cetera. Donc c'est puisque en Europe on
+[01:20:29] n pas on achète pas le fichier client de
+[01:20:31] des grands industriels et de toutes les
+[01:20:34] fé des sportive. On est obligé de de les
+[01:20:37] campagnes fonctionnent comme ça. C'estd
+[01:20:38] qu' elles ont besoin de collecter de la
+[01:20:39] donnée sur les électeurs pour ensuite
+[01:20:42] les mobiliser et cetera.
+[01:20:43] Il suffit de récupérer les données de la
+[01:20:44] NTS, tu vois. Je veux dire au moins tuas
+[01:20:45] [rires] tous les français
+[01:20:46] 19 millions de français combien ça coûte
+[01:20:49] en rouble ? C'est marrant toi.
+[01:20:51] Mais par contre, moi j'ai quand même un
+[01:20:52] un petit souci quand même. Je comprends
+[01:20:54] si tu veux le besoin d'engineering. Je
+[01:20:56] comprends
+[01:20:57] euh le côté un peu vertueux si tu veux
+[01:20:59] de dire bah c'est des gens qui sont on
+[01:21:01] va dire si la personne elle il ne faut
+[01:21:03] pas grand-chose pour aller voter sur
+[01:21:06] quelque chose avec lequel elle est
+[01:21:06] d'accord priori parce que voilà.
+[01:21:09] Mais de l'autre côté, j'ai quand même ce
+[01:21:10] petit côté un peu l'œil de Sauron quoi,
+[01:21:13] qui pour ton bien si tu veux te target
+[01:21:18] de pub avec lequel il considère qu'à
+[01:21:19] priorité peut-être déjà d'accord, mais
+[01:21:22] si tu veux à l'échelle d'une population,
+[01:21:24] ça me terrorise parce que il y a un côté
+[01:21:25] quand même très tu vois, c'est pas une
+[01:21:27] masse là, c'est une somme d'individus.
+[01:21:29] Je pense effectivement on est à la fois
+[01:21:31] arrivé dans une société
+[01:21:34] avec un un certain pouvoir de diffusion
+[01:21:37] de l'information qui est concentré sur
+[01:21:38] certaines personnes, des moyens
+[01:21:40] économiques qui sont engagés dans des
+[01:21:41] campagnes qui là aussi sont concentrés
+[01:21:42] sur certain.
+[01:21:43] Ça c'est le broadcast à la limite, tu
+[01:21:44] vois parce que ce qui me dérange c'est
+[01:21:46] la multip, c'est le méga unicast si tu
+[01:21:48] veux. C'est
+[01:21:48] la multitude quoi. Chacun est un
+[01:21:50] individu. Capable de cibl.
+[01:21:51] Oui oui oui bien sûr. Mais je pense que
+[01:21:53] c'est ce qu'on voit. et et la campagne
+[01:21:55] de Trump, elle est aussi passée, par
+[01:21:57] exemple aux États-Unis l'année dernière
+[01:21:58] par des multitudes de petits podcasts
+[01:22:01] dans lesquels il y avait des
+[01:22:02] influenceurs qui diffusaient voilà et c
+[01:22:04] des gros
+[01:22:05] mais donc en fait c'est effectivement
+[01:22:08] euh ce qui une tendance qu'on qu'on
+[01:22:11] observe et peut-être une contre-tendance
+[01:22:13] plus souhaitable c'est qu'effectivement
+[01:22:14] on va vers une atomisation
+[01:22:16] de
+[01:22:18] des campagnes, des prises de décision et
+[01:22:20] cetera et on cherche plutôt à émouvoir
+[01:22:22] ou à mobiliser des gens pas sur des
+[01:22:25] idées mais sur des figures, sur des
+[01:22:27] personnes, sur des faits divers sur des
+[01:22:29] choses comme ça. Et à l'inverse, on voit
+[01:22:31] que
+[01:22:32] malgré tout, voilà, pas sur diverse
+[01:22:34] peut-être et à l'inverse on voit que ben
+[01:22:38] en fait, il y a des grands problèmes
+[01:22:39] aujourd'hui et qui ne peuvent être
+[01:22:41] résolus que si on se met tous autour de
+[01:22:43] la table. Et aujourd'hui, on a des
+[01:22:44] outils pour le faire et faut espérer
+[01:22:46] qu'il y ait aussi des personnes pour
+[01:22:48] l'incarner, des discours mobilisateurs
+[01:22:51] qui vont aller au-delà de cette
+[01:22:52] atomisation de la société et sans doute
+[01:22:55] on va y venir.
+[01:22:56] Juste la dernière question, mais il y a
+[01:22:57] je sais pas si vous vous souvenez à un
+[01:22:58] moment sur Facebook, tu pouvais target
+[01:23:00] d'un point de vue marketing jusqu'à une
+[01:23:02] personne et il y a un gars qui avait
+[01:23:03] targeté son colloc
+[01:23:05] parce qu'en fait dès que son coloc il
+[01:23:06] faisait un truc, il cassait une
+[01:23:07] assiette, il faisait une pub dédiée à
+[01:23:09] lui. Vous avez vous venez de casser une
+[01:23:10] assiette, range [rires] rangez votre
+[01:23:12] rangez le lave-vaisselle plus souvent,
+[01:23:13] tu vois où il laissait ses chaussettes,
+[01:23:15] il disait "Vous vous vivez en
+[01:23:16] colocation, ne laissez pas vos
+[01:23:17] chaussettes et vous embrouillez avec vos
+[01:23:19] coloques". Et il a vraiment il l'a rendu
+[01:23:20] fou parce qu'à quelques dizaines de
+[01:23:22] minutes près, il faisait un targeting
+[01:23:23] dédui sur son cololloque. Parce que
+[01:23:25] selon l'âge, le sexe, le les goûts, tu
+[01:23:27] pouvais tomber sur une seule personne
+[01:23:28] maintenant c'est
+[01:23:30] parce que là c'est c'est mignon, c'est
+[01:23:31] un à un mais l'autre sinon c'est l'œil
+[01:23:32] de Saon. Mais parce que le
+[01:23:34] c'est aussi
+[01:23:36] justement le truc c'est com analytica
+[01:23:38] juste pour finir la dérive ultime
+[01:23:39] potentielle alors
+[01:23:41] avoir d'un point si c'est une différence
+[01:23:42] de degré ou une différence de nature
+[01:23:43] avec le le le le ciblage d'Oma hein
+[01:23:47] parce que 500 points de data c'est quand
+[01:23:48] même voilà c'est la donnée entre
+[01:23:50] guillemets publique ou achetable mais
+[01:23:51] Cambridge Analytica c'est weaponizé
+[01:23:53] quoi. est vraiment utilisé
+[01:23:54] en fait. C'est ce qu'a rajouté Cambridge
+[01:23:56] Analytica, c'est l'idée peut-être qu'ils
+[01:23:58] l'ont juste explicité par rapport à à ce
+[01:24:02] qui avait été fait par la campagne
+[01:24:03] d'OBA, mais c'est que
+[01:24:05] c'est finalement pas très compliqué
+[01:24:07] d'avoir un profilage des idées d'une
+[01:24:10] personne quand on connaît beaucoup
+[01:24:11] d'informations sur cette personne. Et
+[01:24:13] donc aujourd'hui pas très compliqué
+[01:24:14] aussi d'influencer cette personne
+[01:24:16] puisque on va lui soumettre certains
+[01:24:18] sujets ou des sujets venant de telle
+[01:24:20] personne ou tel groupe de personnes. Tu
+[01:24:21] mets la pichenette dans le dos et puis
+[01:24:22] ça
+[01:24:23] ex et donc aujourd'hui à nouveau, je
+[01:24:25] pense qu'il y a des
+[01:24:27] forces très puissantes. Si seulement tu
+[01:24:29] connaissais le pouvoir du côté obscur,
+[01:24:32] euh que ça peut être des États étrangers
+[01:24:33] qui ont volonté de faire ça, ça peut
+[01:24:35] être des grands industriels qui ont
+[01:24:35] volonté de faire ça, ça peut être voilà
+[01:24:37] des mouvements divers et variés qui ont
+[01:24:40] qui utilisent ces outils euh pour faire
+[01:24:43] du microciblage, pour faire euh aussi
+[01:24:46] des des gros coûts d'information et des
+[01:24:49] gros coûts médiatiques. et les outils
+[01:24:51] aujourd'hui le permettent. Et donc
+[01:24:53] Cambridge Analytica, ça a été utilisé
+[01:24:55] pour un petit peu manipuler une partie
+[01:24:57] de l'opinion avec justement ces
+[01:25:00] technologie là et cette idée que on va
+[01:25:02] être sensible à des choses différentes
+[01:25:04] et si on arrive si quelqu'un en face de
+[01:25:05] nous arrive à savoir comment nous
+[01:25:08] activer finalement et comment nous faire
+[01:25:10] changer d'avis ou nous choquer avec
+[01:25:12] quelque chose et ben en fait c'est un
+[01:25:14] énorme pouvoir politique parce
+[01:25:15] qu'ensuite on on peut et donc c'est
+[01:25:18] aussi tout ce qu'on a vu avec le
+[01:25:19] complotisme et tout ça enfin on a vu en
+[01:25:21] fait sur des à grande échelle
+[01:25:22] qu'aujourd'hui c'est possible
+[01:25:25] d'influencer l'évolution de lectorat sur
+[01:25:27] un certain nombre de sujets et je pense
+[01:25:29] qu'une manière de contrer ça bah c'est
+[01:25:31] développer de l'esprit critique c'est de
+[01:25:33] pouvoir en parler de pouvoir avoir des
+[01:25:35] expériences démocratiques différentes
+[01:25:37] parce que justement quand on rentre dans
+[01:25:38] une convention citoyenne quand on rentre
+[01:25:39] dans même un budget participatif où on
+[01:25:40] signe une pétition et cetera, bah on vit
+[01:25:42] quelque chose d'un peu différent et on
+[01:25:44] se dit oui je fais partie d'un tout un
+[01:25:45] peu plus large et j'ai peut-être à
+[01:25:48] certains moments des personnes qui vont
+[01:25:49] avoir un petit déclic qui vont dire
+[01:25:50] ouais en fait ça vaut le coup je vais
+[01:25:51] quand m'intéresser à ce sujet, je vais
+[01:25:53] quand même être ça. Et c'est comme ça
+[01:25:54] qu'on développe un des anticorps en tant
+[01:25:56] que que société pour ensuite résister à
+[01:25:58] ces manipulations très le nom est pas
+[01:26:00] mal.
+[01:26:01] Ouais.
+[01:26:01] Allez pour finir je vais te raconter
+[01:26:02] est-ce que tu veux savoir un truc que tu
+[01:26:03] ne sais pas sur moi alors que tu sais
+[01:26:05] beaucoup de choses
+[01:26:05] quelque chose que je ne sais pas sur toi
+[01:26:07] que tu peux pas
+[01:26:08] bon c'est pas physique déjà mais vas-y.
+[01:26:10] Euh j'ai été en CM2 j'ai été élu au
+[01:26:14] Parlement des enfants, le premier
+[01:26:15] parlement des enfants. Euh et c'est
+[01:26:18] assez rigolo parce que
+[01:26:19] ça vient de là. Attends, c'était rigolo
+[01:26:21] parce que c'est passé à la télé sur une
+[01:26:23] un truc que peut-être que vous
+[01:26:24] connaissez Canal J. Canal Jimmy
+[01:26:26] bien sûr. Canal J
+[01:26:27] et donc il y avait je sais pas pourquoi
+[01:26:28] parce que évidemment mon je pense que
+[01:26:30] mon institute il connaissait la députée
+[01:26:32] et cetera et donc je me suis j'ai fait
+[01:26:34] toute cette journée et j'ai je suis
+[01:26:36] retombé sur cette vidéo que que je ne
+[01:26:39] diffuserai pas. Heureusement elle est
+[01:26:40] pas sur les internets.
+[01:26:41] Heureusement elle ne sera pas incrustée
+[01:26:42] dans [rires] un peu trail pour les
+[01:26:43] monteurs.
+[01:26:44] On va faire on va faire une requête RGPD
+[01:26:46] article 15. [rires] C'est pas ça, c'est
+[01:26:49] qu'à la fin de la vidéo, je dis
+[01:26:51] franchement et on me demande ce que j'en
+[01:26:52] pense. Et en fait, on avait le le
+[01:26:55] ministre le ministre de l'éducation
+[01:26:57] nationale à l'époque, c'était Bairou. Il
+[01:26:59] avait fait un discours chiant.
+[01:27:01] D'ailleurs, tu me vois dans la vidéo en
+[01:27:02] train de m'endormir comme ça
+[01:27:03] ce jour-là, les députés, ils sont tous
+[01:27:06] des enfants. Pas seulement parce qu'ils
+[01:27:09] ont réalisé une sorte de rêve,
+[01:27:12] mais parce que ils savent qu'ils vont
+[01:27:15] participer à quelque chose de grand. Ah,
+[01:27:19] c'est absolument génial. Mais à la fin,
+[01:27:20] je dis c'était nul. On nous a même pas
+[01:27:22] permis de voter. C'est-à-dire que en
+[01:27:24] fait c'était et c'était [rires] et
+[01:27:25] c'était c'était symptomatique. C'était
+[01:27:28] queen fait on a fait venir des enfants
+[01:27:31] partout et on a même pas pu voter.
+[01:27:33] Voilà, c'était une anecdote et tu
+[01:27:34] pouvais pas le savoir parce que c'était
+[01:27:36] pas c'était de dire qu'il y avait un
+[01:27:37] conseil des enfants et voilà c'était pas
+[01:27:39] de faire voter, c'était dire qu'il en
+[01:27:40] existait.
+[01:27:40] Non, en fait, on a on s'est tellement
+[01:27:42] plaint puisque c'est la remontée, c'est
+[01:27:43] que l'année d' après ils ont fait voter
+[01:27:44] les trucs. ça ça
+[01:27:46] comme quoi la mobilisation citoyenne
+[01:27:49] écoute moi super. Enfin franchement
+[01:27:51] merci d'avoir fait le panorama. On voit
+[01:27:52] que la tech il y a plein de solutions.
+[01:27:54] Parfois c'est pas les c'est pas la tech
+[01:27:56] qui manque. Voilà, faut voir les
+[01:27:58] solutions au-dessus. Mais en tout cas
+[01:27:59] euh franchement merci pour ce panorama.
+[01:28:01] Juste donc un rappel, toi aussi avec un
+[01:28:03] collectif, vous lancez la suite coop la
+[01:28:06] suite. Coop pour une distribution de la
+[01:28:08] suite numérique mais pour les
+[01:28:09] associations, la santé, les
+[01:28:10] collectivités, le du privé quoi.
+[01:28:12] J'annonce mais j'ai hâte de voir parce
+[01:28:14] que moi je je l'ai dit la dernière fois,
+[01:28:16] visio je kiffe. Euh donc j'ai hâte
+[01:28:18] d'utiliser
+[01:28:20] utiliser Visio parce que juste ça marche
+[01:28:21] quoi.
+[01:28:21] Quoi ? C'est Visio Doc, Grist, c'est euh
+[01:28:25] non Chaprix. Matrix Matrix Chap, c'est
+[01:28:28] le nom de celle de l'État. Donc voilà,
+[01:28:29] ce sera juste Matrix. Euh il y a
+[01:28:31] fichier, il y a fichier,
+[01:28:32] il y a fichier, enfin voilà, toute une
+[01:28:33] suite et puis c'est joli et ça marche
+[01:28:35] quoi. Oua
+[01:28:36] et c'est open et c'est libre.
+[01:28:37] Tout à fait.
+[01:28:38] Et ben écoute, merci beaucoup pour ce
+[01:28:39] panorama. Moi j'aime beaucoup la
+[01:28:40] transition de d'abord open source
+[01:28:41] politics puis ensuite maintenant aller
+[01:28:43] dans les suites collaboratives. Enfin
+[01:28:44] moi je trouve qu'il y a une vraie
+[01:28:45] cohérence. Donc voilà, merci beaucoup.
+[01:28:47] Ben écoutez, c'était à la French,
+[01:28:49] c'était sympathique
+[01:28:49] avec une certaine idée de la tête. C'est
+[01:28:52] cool. Merci Valentin.
+[01:28:55] Ça fait ouais 15 ans, je sais plus. Euh
+[01:28:57] et donc ça fait plaisir de voir que tu
+[01:28:58] as tu gardes vieux
+[01:29:00] le flambeau. Ouais. Ah on a ou il y a
+[01:29:02] quelques cheveux blan certaines idée de
+[01:29:03] la démocratie. Mais moi ce que j'aime
+[01:29:04] bien tu sais c'est souvent les gens du
+[01:29:06] monde du logiciel libre, ils disent
+[01:29:08] c'est dur à la fin le logiciel libre
+[01:29:10] gagnera. Tu vois ? Et ben peut-être que
+[01:29:11] pour la démocratie pour la démocratie
+[01:29:13] c'est où la politique c'est pareil la
+[01:29:14] transparence le libre l'ouvert le
+[01:29:17] participatif
+[01:29:19] faut encourager nos amis euh tech à
+[01:29:24] faire des choses dans ce domaine. C'est
+[01:29:26] pas si compliqué. Moi, j'avais quand
+[01:29:27] même un
+[01:29:29] un pas de recul avec une perception de
+[01:29:31] complexité, que ce soit lié au langage,
+[01:29:34] puis c'était pas mon monde quoi. Et je
+[01:29:38] pense ça manque cruellement de pour le
+[01:29:40] coup de de diversité d'opinion dans ce
+[01:29:42] monde dans le monde de la tech
+[01:29:43] démocratique si je puis dire parce que
+[01:29:45] c'est très Ouais. Mais la tech parce que
+[01:29:46] c'est très militant. Moi c'est ce qui
+[01:29:48] m'avait aussi un trappel un peu un peu
+[01:29:50] dérangé, c'était un peu trop militant.
+[01:29:52] C'est pour mon après ça concerne que moi
+[01:29:54] hein mais du coup je me suis dit tiens
+[01:29:56] ce serait bien qu'il ait il y a plus de
+[01:29:57] tech. Non mais je et puis surtout c'est
+[01:30:00] pas si
+[01:30:01] c'est pas si compliqué que ça. Et et en
+[01:30:03] fait tu te rends compes tu te rends
+[01:30:05] compte et tu te rends compte pour parler
+[01:30:06] avec des politiques franchement la
+[01:30:08] plupart il n'avait gavu quand même tu
+[01:30:09] vois ils ont l'air d'être hyper sûr ce
+[01:30:11] deux dans les plateaux de télé mais il
+[01:30:12] n'avait gavu donc à un moment aussi
+[01:30:14] quoi. Un problème de merde, c'est que
+[01:30:16] quand il disait, il disait moi je parle
+[01:30:17] à des industriels, des militants et j'ai
+[01:30:19] des mails d'insulte. Bande d'ctoplace,
+[01:30:21] bande capa, band de fous ça,
+[01:30:23] band de joyeux drill. Quelle bande de
+[01:30:25] moul bande de pirat ?
+[01:30:27] Non mais comment je fais ce que je veux
+[01:30:28] dire c'est que mais c'est pas ça c'est
+[01:30:29] ce que je veux dire c'est que toi tu
+[01:30:30] peux y aller aussi toi aussi tu peux
+[01:30:32] t'engager. C'est pas si dur.
+[01:30:33] Non mais si Estros ou Balc député
+[01:30:35] franchement moi [rires] moi je peux être
+[01:30:37] Allez c'était en direct de Nice avec
+[01:30:41] sponsorisé par
+[01:30:43] C'est sérieux la politique ? Non mais
+[01:30:44] écoutez voilà merci beaucoup c'était
+[01:30:46] vraiment cool. On se retrouve la semaine
+[01:30:47] prochaine dans la French pour un autre
+[01:30:49] sujet tech et société. C'était sympa
+[01:30:52] merci Valentin. Merci Valentin, c'était
+[01:30:54] vraiment cool. Si vous voulez participer
+[01:30:55] à cet épisode, vous pouvez la commenter,
+[01:30:56] vous pouvez mettre un like, vous pouvez
+[01:30:57] vous abonner, vous inscrire pour les
+[01:30:59] nouvelles updates. Vous pouvez la
+[01:31:00] partager aussi autour de vous. Voilà,
+[01:31:02] c'était à la French sur l'aspect
+[01:31:03] démocratie participative et tech. Salut.
+[01:31:07] Salut.
+[01:31:07] Plaisir.
+[01:31:08] Mario, il dit "Its mei Mario." Parce qu'
+[01:31:11] ça veut dire super en japonais en fait.
+[01:31:13] C'est la façon dont tu le dis. Tu le dis
+[01:31:14] tellement des convictions qu'on y croit.
+[01:31:15] C'était politicien aussi. Non.
+[01:31:17] Ouais. Bientôtô. C'est pas toi qui
+[01:31:19] décide de faire la politique, c'est la
+[01:31:20] politique qui t'appelle.
+[01:31:21] C'est ça.
+[01:31:21] Oh Tu sais, je viendrai quand ce
+[01:31:23] sera tout foutu,
+[01:31:25] tu vois. Il chera un homme providentiel
+[01:31:27] et voilà.
+[01:31:28] Mais tu auras qui à blâmer du coup ?
+[01:31:29] Le passé toujours. Tu connais l'histoire
+[01:31:31] des trois lettres ? C'est Grand Batchef
+[01:31:33] qui arrive au pouvoir et la première
+[01:31:35] chose qu'il arrive, il y a trois lettres
+[01:31:36] de son prédécesseur. Il a un petit
+[01:31:37] manuel. Petit manuel dit première
+[01:31:39] galère, tu ouvres la première première
+[01:31:41] lettre. Donc première lettre, il y a une
+[01:31:44] grosse crise et cetera et il ouvre et il
+[01:31:46] dit "C'est de la faute du mec du maître
+[01:31:48] d'avant. OK, ça va." Et encore et là une
+[01:31:50] gros grosse galère. Donc vite, il va
+[01:31:52] ouvrir. C'est de la faute des
+[01:31:53] Américains. Ouais, c'est de la faute des
+[01:31:54] Américains et cetera. c'est trop
+[01:31:56] bien ce truc. Il y a une dernière lettre
+[01:31:58] fait bon bah là pas le choix là. C'est
+[01:31:59] c'est la révolte. Il ouvre la lettre, il
+[01:32:01] bon bah prends un stylo et trois
+[01:32:03] enveloppes.
+[01:32:03] [rires]

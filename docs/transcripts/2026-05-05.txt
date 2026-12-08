@@ -1,0 +1,2605 @@
+L’Open source a changé : AI Slop, Prompt Request, Clean room engineering…
+https://www.youtube.com/watch?v=_0-PeP_MXgU
+
+[00:00:03] Steve, il faut absolument la faire cette
+[00:00:05] soirée à la French. Oh,
+[00:00:06] recommence pas. Je te dis que ça
+[00:00:07] m'intéresse pas. De toute façon, moi je
+[00:00:08] fais ça que pour l'argent.
+[00:00:10] Oui, mais tu es con. C'est c'est notre
+[00:00:11] argent là, c'est nous qui payons là.
+[00:00:13] Ah oui, attends, excuse-moi un coup de
+[00:00:16] téléphone. Ah bah, c'est Julien tiens.
+[00:00:18] Ouais, Julien, tu es en bas. OK, monte.
+[00:00:20] Salut les gars.
+[00:00:21] Salut Julien. Comment ça va ?
+[00:00:22] Bah bien et vous ? De quoi vous parliez
+[00:00:23] ?
+[00:00:23] J'ai essayé de convaincre Steve de faire
+[00:00:25] une soirée en live en public à la French
+[00:00:28] avec la communauté.
+[00:00:28] C'est génial. C'est Steve qui paye. Bah
+[00:00:30] oui, c'est Steve qui paye quoi.
+[00:00:37] Bienvenue dans la French, le podcast qui
+[00:00:39] a une certaine idée de la tech. Dans cet
+[00:00:40] épisode, on va parler d'IA et d'open
+[00:00:42] source et comment le mouvement open
+[00:00:44] source et les communautés open source
+[00:00:45] sont complètement chamboulées avec
+[00:00:47] l'arrivée de l'IA entre contribution
+[00:00:49] générée par IA, gestion des communautés,
+[00:00:51] gestion du copyright, tout est
+[00:00:52] complètement chamboulé et les cartes
+[00:00:53] sont complètement rebattes pour un très
+[00:00:55] grand nombre de projets. C'est ce dont
+[00:00:56] on va débattre avec Steve et JB. Lia
+[00:00:58] est-il le sauveur de l'open source ou le
+[00:01:00] faux soyur du mouvement open source ?
+[00:01:02] C'est ce qu'on va voir aujourd'hui dans
+[00:01:03] la French. C'est parti.
+[00:01:21] On est super heureux de vous retrouver
+[00:01:22] dans la French et d'ailleurs on a une
+[00:01:24] annonce à vous faire puisque le 12 juin,
+[00:01:26] on va faire une soirée à la French, une
+[00:01:28] soirée spéciale à la French dans les
+[00:01:30] locaux de néon noir. On vous partage le
+[00:01:32] lien d'inscription, vous mettez votre
+[00:01:33] nom, votre prénom, votre email. Vous
+[00:01:35] pourrez voir exactement les infos, la
+[00:01:37] date, le lien d'inscription. Une soirée
+[00:01:39] un peu un peu cool hein. On va se faire
+[00:01:40] une soirée à la frenétendue hein.
+[00:01:42] Détendu. Bah
+[00:01:43] ouais. Et en plus on va faire un épisode
+[00:01:45] live c'est ça qui va être cool quoi.
+[00:01:47] Ça y est tu l'annonces officiellement.
+[00:01:49] Eh bah voilà, on verra si on coupe ou
+[00:01:51] pas au montage mais [rires]
+[00:01:53] voilà que
+[00:01:53] les gens verront l'envers du décor.
+[00:01:54] C'est ça.
+[00:01:55] Les gens verront l'envers du décor. Ça
+[00:01:56] sera voilà quelques surprises, des
+[00:01:58] invités de marque. Donc voilà une soirée
+[00:02:00] à la French pour se voir en vrai parce
+[00:02:02] que YouTube c'est bien mais le vrai
+[00:02:04] c'est mieux. Alors ça sera à Paris pour
+[00:02:06] la première. On verra pour pour ceux qui
+[00:02:08] ceux qui vivent en région mais en tout
+[00:02:09] cas ça va être sympa. Et puis néon noir
+[00:02:10] c'est plein de gens se posent des
+[00:02:11] questions sur néon noir. Ils verront ils
+[00:02:13] verront ce que c'est quoi.
+[00:02:14] Ils verront le B bah tant mieux qu'il se
+[00:02:16] pose des questions. [rires]
+[00:02:17] Ça fait tu vois ça la légende.
+[00:02:19] On la queue. Il y aura la queue aux
+[00:02:21] arcades. Je pense là pour le time
+[00:02:22] crisis.
+[00:02:22] Pour le time crisis la Time Crisis 3.
+[00:02:25] Ah
+[00:02:26] le Scud race là-bas.
+[00:02:28] Ouais c'est c'est les arcades. C'est
+[00:02:30] c'est c'est du enfin c'est robuste mais
+[00:02:32] c'est fragile. C'est dire que c'est tu
+[00:02:34] vois c'est très solide. Ça pèse 400 kg
+[00:02:36] mais tu souffles dessus, elle s'allume
+[00:02:37] [rires] plus.
+[00:02:39] Voilà, la tech c'est un peu comme ça.
+[00:02:41] C'est c'est un peu ça. Et donc justement
+[00:02:43] là, on revient sur on vient sur notre
+[00:02:44] épisode sur ce que LIA change pour
+[00:02:46] l'open source. Alors vous êtes des
+[00:02:48] contributeurs, des mainteneurs de
+[00:02:50] projets, vous avez lancé des projets
+[00:02:51] open source, vous connaissez bien ce
+[00:02:52] milieulà. Si on commençait par le
+[00:02:54] constat de en quoi c'est cool, qu'est-ce
+[00:02:56] que l'IA change en bien pour l'open
+[00:02:58] source ? C'est le mouvement du logiciel
+[00:02:59] libre. D'ailleurs, on va dire, on va on
+[00:03:01] va préciser du logiciel libre. Bah déjà,
+[00:03:04] je sais pas ce que tu en penses mais
+[00:03:05] moi, il y a un truc quand même que qui
+[00:03:06] est cool, c'est que
+[00:03:10] moi je m'attaque à des trucs beaucoup
+[00:03:11] plus gros euh parce que simplement bah
+[00:03:16] ça, comment dirais-je ? me permet de
+[00:03:18] charger de contexte beaucoup plus vite.
+[00:03:20] Euh je suis pas très fan des enfin je
+[00:03:23] suis pas fan du tout hein des PRIA,
+[00:03:25] toutes les PR que j'ai faites en mode
+[00:03:27] désolé c'est de l'IA mais c'est pour
+[00:03:29] aussi pas venir les mains vides. Ça
+[00:03:31] avait rien à voir avec la vraie solution
+[00:03:32] et tout mais
+[00:03:35] euh pour mettre un pied dans la
+[00:03:36] conversation je trouve ça vachement bien
+[00:03:37] parce que simplement ça permet de
+[00:03:39] charger le contexte en disant ouais mais
+[00:03:40] là ce que tu fais c'est fait ailleurs.
+[00:03:42] En tout cas ça s'améliore là-dessus.
+[00:03:43] Donc ça ça j'aime beaucoup. la page
+[00:03:45] blanche quoi. Syndrome un peu de
+[00:03:46] démarrer.
+[00:03:47] Ouais, parce que là où tu démarrais par
+[00:03:48] une isichou en disant ça marche pas et
+[00:03:49] puis tu en as pour une demi-journée.
+[00:03:51] Bon, ça limite c'est le c'est le cas
+[00:03:52] chouette mais il y a plein de cas où tu
+[00:03:55] sais que tu en as pour une demi-journée
+[00:03:56] à comprendre ce qui marche pas ou le
+[00:03:58] truc que tu as pas compris et du coup tu
+[00:03:59] démarres pas ou tu repousses.
+[00:04:02] Mais avec Zdm, est-ce que tu t'es donné
+[00:04:03] une ambition plus grande maintenant
+[00:04:04] qu'il y a LIA pour pour le projet ZDML
+[00:04:06] en pas ?
+[00:04:08] Enfin, oui et non, disons qu'il y a des
+[00:04:10] choses qui avant en fait on aurait euh
+[00:04:15] je viens dire on aurait absorbé ou on
+[00:04:16] aurait fait avec parce que pas le scope
+[00:04:18] parce que ça peut être une distraction
+[00:04:20] parce que
+[00:04:22] c'est c'est un peu comment dire un
+[00:04:25] virage quoi dans dans ce qu'on fait. On
+[00:04:27] retient son souffle un peu si ça marche
+[00:04:28] pas. Donc on aurait plutôt intégré. Là
+[00:04:32] il y a des trucs ouais qu'on a dit vas-y
+[00:04:34] tant pis on le refait on le fait
+[00:04:35] refaire. Alors, ça fonctionne bien pour
+[00:04:38] nous parce qu'on sait exactement ce
+[00:04:39] qu'on veut. Ça génère énormément de de
+[00:04:41] conneries. Euh mais euh ça excite tout
+[00:04:46] le monde quand ça marche si tu veux.
+[00:04:48] Donc en fait, on se dit tiens euh on va
+[00:04:51] euh bah réécrire un dans notre cas un
+[00:04:53] templatur Ginja 2 euh qui qui n'a pas de
+[00:04:55] spec. Bon, c'est l'enfer. Euh de rage un
+[00:04:58] soir, j'ai dit vas-y, j'ai passé 2
+[00:05:00] heures et j'avais un truc qui marchotait
+[00:05:03] et du coup c'est encourageant parce que
+[00:05:04] ça change un peu la perspective
+[00:05:06] là-dessus.
+[00:05:06] Toi JB le positif de l'IA pour l'open
+[00:05:09] source.
+[00:05:09] Bah le côté positif c'est que ça permet
+[00:05:11] de coder plus. Euh ça te permet d'aller
+[00:05:14] faire les choses que tu avais pas envie
+[00:05:15] de faire et qui traînent dans ton dans
+[00:05:17] ton dans ton bas de catalogue.
+[00:05:20] Ça permet aussi toutes les toutes les
+[00:05:23] branches que tu as faites. Nous c'est un
+[00:05:25] peu ce qu'on fait en ce moment sur VLC.
+[00:05:26] On a fait plein de branches il y a très
+[00:05:28] longtemps pour les produits mais en fait
+[00:05:29] on n pas réussi vraiment à finir
+[00:05:32] quelqu'un s'est adi à une objection et
+[00:05:33] en fait
+[00:05:36] aller sur l'objection et réparer
+[00:05:37] l'objection ça va prendre beaucoup de
+[00:05:39] temps. Là tu dis bah allez j'envoie
+[00:05:41] j'envoie Claude pour aller voir ce qu'il
+[00:05:43] est capable de faire. Donc ça te permet
+[00:05:44] d'itérer plus. Euh et le 2e truc un
+[00:05:47] petit peu pour euh pour une certaine
+[00:05:49] catégorie de logiciels euh open source
+[00:05:51] euh plus SAS, c'est qu'en fait
+[00:05:53] [grognement] bah euh globalement
+[00:05:55] historiquement l'open source et les
+[00:05:56] projets libres sont pas très bons en
+[00:05:58] design, en interface graphique, en faire
+[00:06:01] des s un petit peu euh alors que là euh
+[00:06:04] bah tu vas pouvoir le faire. Tu que tu
+[00:06:05] peux tu peux générer des fronttaines et
+[00:06:07] souvent dans l'open source des gens qui
+[00:06:08] font du front en pas beaucoup. Euh là
+[00:06:10] quand même tuas tu as pas mal de
+[00:06:12] templating I qui te fait euh un fontain
+[00:06:14] incroyable mais au moins propre quoi. Et
+[00:06:16] plus le truc euh plus le truc dégueu.
+[00:06:18] Donc ça c'est quand même assez cool. Euh
+[00:06:20] design produit nouvelles fitures. Je
+[00:06:22] vois que nous ce qu'on utilise sur VLC
+[00:06:24] sur Keyber c'est pas la c'est pas le
+[00:06:25] même usage sur Kyber. Pas mal comme
+[00:06:27] comme dis Steve pas mal de prototypage.
+[00:06:30] On veut tester un nouveau truc, on y va
+[00:06:33] on teste rapidement. Euh sur VLC, c'est
+[00:06:35] Ouais. a pas mal de maintenance et puis
+[00:06:37] nous on fait pas mal de recherches en
+[00:06:38] séc en fait grâce au modèle
+[00:06:41] parce que justement le le l'IA entre
+[00:06:43] guillemets comment elle arrive alors
+[00:06:44] hormis le coût du compute le coût des
+[00:06:46] token que on
+[00:06:47] c'est gratuit c'est infini c'est gratuit
+[00:06:49] vas-y
+[00:06:50] c'est payé par les investisseurs pour
+[00:06:51] l'instant mais il y avait quand même
+[00:06:53] cette cette idée folle que l'open source
+[00:06:56] va tout rattraper on va pouvoir
+[00:06:58] rattraper des projets clos source le
+[00:07:00] logiciel libre va gagner donc quand on
+[00:07:01] recevait Samuel Pakou de la dinum il
+[00:07:03] disait grâce à l'open source j'ai avec
+[00:07:04] peu de développeurs je suis capable de
+[00:07:06] réimplémenter des briques open source,
+[00:07:08] des agglomérer pour faire des vrais
+[00:07:09] produits. Il y avait quand même cette
+[00:07:10] idée que certes le l'IA élève le jeu
+[00:07:14] pour tout le monde pour aussi bien pour
+[00:07:16] les les projets software un peu fermés
+[00:07:18] ouverts, mais les pour les projets
+[00:07:19] ouverts, c'était c'était une man. Moi,
+[00:07:20] je pensais vraiment que l'open source
+[00:07:21] allait bénéficier énormément et de
+[00:07:25] pas free lunch quoi. Il y a il y a pas
+[00:07:27] de free lunch. Il y a non, il y a quand
+[00:07:30] même un sentiment quand ça se débrouille
+[00:07:32] bien de se dire "Ah merde, ça euh ça j'y
+[00:07:35] aurais pas été, tu vois." Euh mais après
+[00:07:38] euh mon expérience en tout cas c'est que
+[00:07:40] quand je lève le rideau, bon c'est
+[00:07:43] disons que si je savais pas ce que je si
+[00:07:44] je savais pas ce que ce à quoi je
+[00:07:46] m'attendais à la fin, euh je
+[00:07:51] enfin je me mets dans la merde tout
+[00:07:52] seul, tu vois. On a fait l'épisode sur
+[00:07:53] la dette. là c'est de la dette.
+[00:07:56] C'est de la dette en dizaine de pour
+[00:07:57] quoi. Donc mais par contre clairement il
+[00:08:00] y a il y a un vrai côté
+[00:08:03] si tu veux sur l'open source quoi. Si tu
+[00:08:05] sais vraiment ce que ce que tu veux, il
+[00:08:06] y a pas un côté forcément
+[00:08:07] démultiplicateur de nombre de gens. En
+[00:08:09] tout cas, moi mon expérience c'est pas
+[00:08:10] ça.
+[00:08:12] Par contre, il y a quand même un côté
+[00:08:13] sur quantique sur la compréhension des
+[00:08:15] choses
+[00:08:17] et à minimal de savoir ce qui est dans
+[00:08:18] le champ du possible et donc du coup un
+[00:08:20] petit peu créer de de enfin momentum
+[00:08:22] quoi, tu vois, de l'inertie euh
+[00:08:26] la doc
+[00:08:26] dans la team quoi avec la doc. La doc,
+[00:08:28] c'est quand même cool. La doc généré par
+[00:08:30] non
+[00:08:31] en fait non mais le truc c'est qu'en
+[00:08:32] fait elle a une façon de parler et
+[00:08:34] aujourd'hui
+[00:08:35] quand tu vois c'est du tex généré par
+[00:08:37] LIA les gens le sentent et tu te fais
+[00:08:38] démonter quoi.
+[00:08:39] Ouais mais c'est fini le mon code speaks
+[00:08:41] for itself tu vois mon code par le
+[00:08:43] Ah oui ouais limite quasiment tu as plus
+[00:08:46] besoin de doc parce que le mec il va
+[00:08:47] lire il est capable d'envoyer le LLM
+[00:08:49] pour aller analyser ton code pour te
+[00:08:50] faire ta doc en fonction de ton besoin
+[00:08:51] tu vois. Donc c'est c'est de la doc à la
+[00:08:53] volée mais c'est de la doc quoi. Non
+[00:08:54] mais ce que je veux dire c'est quand
+[00:08:55] même
+[00:08:55] Ah mais du coup oui comme il dit JB tu
+[00:08:58] aurais curses quoi. [rires] Du coup il y
+[00:08:59] a plus besoin de doc. Tu vois la doc
+[00:09:00] c'était une étape intermédiaire de
+[00:09:03] l'histoire mais mais oui absolument
+[00:09:06] English tout hier et puis
+[00:09:08] moi je pense que globalement et ça c'est
+[00:09:10] mon point principal c'est que l'IA va
+[00:09:13] être un un un gros gain pour l'open
+[00:09:17] source
+[00:09:19] à
+[00:09:21] moyen terme d'ici 1 ou 2 ans. Euh d'ici
+[00:09:24] là ça va être un peu sport, ça va être
+[00:09:26] un petit peu difficile parce qu'il y
+[00:09:27] avoir énormément de feuilles de sécurité
+[00:09:28] qui on va être trouvé. Donc ça va être
+[00:09:29] un peu un peu difficile à à appréhender.
+[00:09:32] Euh on il y a pas mal de d'outillage en
+[00:09:35] fait qui va devoir s'habituer au PR, au
+[00:09:38] triage, à l'open source, mais euh tu vas
+[00:09:42] pouvoir euh faire des choses qu'on
+[00:09:44] pouvait pas faire en open source. C'est
+[00:09:46] [grognement] coder une niche, tu vois,
+[00:09:47] je fais mon soft de de gestion de bande
+[00:09:49] d'arcade par exemple, tu vois.
+[00:09:51] Aïe aïe [grognement] aïe.
+[00:09:52] Tu vois, avant tu avais tu avais un mec,
+[00:09:54] tu avais deux mecs qui faisaient une
+[00:09:55] sorte de shareware proprio. Je vais
+[00:09:57] faire mon soft de gestion de plongé, je
+[00:09:59] vais faire ce genre de truc qui cétait
+[00:10:02] tu avais jamais en fait ça allait jamais
+[00:10:04] être un projet open source sérieux parce
+[00:10:06] que ça la communauté était trop faible
+[00:10:08] aujourd'hui et c'est comme on l'a dit
+[00:10:10] maintenant avec Li en fait il y a plus
+[00:10:11] de projets qui sont trop chers à faire.
+[00:10:13] Donc déjà on va avoir une explosion des
+[00:10:15] petits projets open source sur des
+[00:10:17] niches que tu n'avais pas avant. Euh
+[00:10:19] donc ça c'est très intéressant sur des
+[00:10:22] projets, on va pouvoir faire des projets
+[00:10:23] un peu plus ambitieux, c'estàd tu vas
+[00:10:24] monter en en ambition euh pour les gros
+[00:10:27] projets.
+[00:10:28] Et je pense que ceux qui vont vraiment
+[00:10:31] être en galère, c'est justement c'est
+[00:10:33] les petits moyens projets propriétaires
+[00:10:36] parce que eux les failles de sécurité
+[00:10:38] elles seront toujours là parce que nous
+[00:10:40] là enfin dans l'open source on va
+[00:10:41] prendre très très cher au niveau de
+[00:10:42] faille de séc
+[00:10:45] là catastrophe. On a trouvé une faille
+[00:10:46] d' 16 ans, il y a 18 ans, des machins et
+[00:10:48] cetera. Mais comme le code est là, tout
+[00:10:51] le monde la va jouer en fait sur la
+[00:10:52] sécurité et va tester sur l'open source.
+[00:10:54] Et je pense que le niveau de sécurité
+[00:10:56] des projets open source dans 1 an, un an
+[00:10:57] et demi va monter énormément. Alors que
+[00:10:59] les ce que j'appelle des petits projets
+[00:11:01] propriétaires, c'estàd euh bah pas
+[00:11:03] Google, euh pas Facebook, pas Microsoft,
+[00:11:05] mais euh la la masse de de sharewar qui
+[00:11:08] sont devenus des SAS, euh pas mal de
+[00:11:11] boîtes de SAS même de de la Frenchtech
+[00:11:13] he sur des trucs, eux, ils vont pas
+[00:11:15] avoir cette ce focalisation de de tout
+[00:11:18] le monde et donc ça va être ça va être
+[00:11:20] plus dur pour eux. Mais ça c'est à moyen
+[00:11:22] terme. Avant, je pense que ça va être un
+[00:11:24] petit peu difficile parce que il va
+[00:11:26] falloir gérer ce ce cet afflux de merge
+[00:11:29] request d'issue de personnes qui savent
+[00:11:32] et bah la plupart des projets open
+[00:11:34] source ne sont pas du tout équipés pour
+[00:11:36] ça. Mais justement avant de parler des
+[00:11:38] des enjeux des problèmes, il y a il y a
+[00:11:40] deux études qui sont sorties. Alors
+[00:11:41] c'est pas récent récent mais c'est c'est
+[00:11:43] intéressant. J'aimerais avoir votre
+[00:11:44] avis. Il y a une étude le Dora Report.
+[00:11:46] Dora, c'était une étude sur la
+[00:11:47] productivité des développeurs. Donc
+[00:11:49] c'est Google qui a un Google qui qui le
+[00:11:50] finance. et il montrait aussi étrange
+[00:11:53] que ça puisse paraître parce que vous
+[00:11:54] parlez des defeniors hein, vous dis
+[00:11:55] quand tu disais faut savoir ce qu'on
+[00:11:57] veut, il disait que globalement, on
+[00:11:59] mettra les chiffres à l'écran mais
+[00:12:01] globalement les defeniors gardent tout
+[00:12:03] ce qui est prototyping, taper euh tout
+[00:12:06] ça, aller jusqu'à la le prototype qui
+[00:12:08] fonctionnel, on gagne du temps. Par
+[00:12:10] contre, dès qu'il faut vérifier la
+[00:12:12] sécode review, refactor machin, à la fin
+[00:12:14] on perd de la productivité. Et il y a
+[00:12:16] une deuxième étude qui est sortie qui
+[00:12:17] s'appelle l'étude metter MTR de juillet
+[00:12:20] 2025. Donc ça date d'un an quand même
+[00:12:21] hein, mais qui disait qu'ils ont fait
+[00:12:23] une étude sur 16 dev senior et selon eux
+[00:12:26] ils perdent jusqu'à 20 % du temps de
+[00:12:28] productivité end to end hein, tu vois
+[00:12:29] vraiment end to end du début à la fin
+[00:12:31] par rapport à s'ils avaient fait la
+[00:12:33] tâche sans sans est-ce que vous vous le
+[00:12:35] ressentez ou
+[00:12:36] alors 16 c'est un petit nombre hein mais
+[00:12:37] non non moi je suis je je suis enfin
+[00:12:39] d'expérience je suis absolument pas du
+[00:12:40] tout d'accord c'est pas du tout ce que
+[00:12:41] je vois et surtout mais ça on en avait
+[00:12:44] parlé hein codé avec Codex il y a un an
+[00:12:47] et Codex il y a 6 mois
+[00:12:49] 4.5 4.6 4. Le delta il estrueux
+[00:12:53] et surtout toutes ces études, elles sont
+[00:12:54] assez mauvaises. Désolé pour les
+[00:12:56] créateurs de ces études, c'est qu' il
+[00:12:58] regarde le développeur
+[00:13:01] dans son unicité. Or, la [grognement]
+[00:13:04] question en fait, c'est combien de
+[00:13:05] personnes ils ont pas recruté ? Moi ce
+[00:13:07] que je vois c'est que et surtout avec
+[00:13:09] les meilleurs dev autour de VLC Kyber,
+[00:13:11] c'est qu'en fait un bon dev senior c'est
+[00:13:13] comme si tu lui donnais deux stagiaire
+[00:13:16] junior [grognement] à temps plein à côté
+[00:13:17] de lui. Et en fait ces gens-là en fait
+[00:13:19] ils sont pas comptés dans tes métriques
+[00:13:21] parce qu'en fait quand tu comptes les
+[00:13:22] métriques, tu comptes la productivité
+[00:13:23] d'une seule personne. Or la bonne maille
+[00:13:25] pour regarder la productivité c'est la
+[00:13:28] maille de l'équipe et toutes ces études
+[00:13:30] elles le font pas ça. Donc en fait ce
+[00:13:31] que je pense surtout c'est que ça va
+[00:13:32] permettre de faire avec deux
+[00:13:34] développeurs seniors et deux juniors ce
+[00:13:36] que tu faisais avec une quasiment 10 12
+[00:13:38] personnes et donc en fait il faut
+[00:13:40] regarder la productivité de tout le
+[00:13:41] monde. Moi ce que je dirais c'est plutôt
+[00:13:44] ça augmente globalement de 30 % la
+[00:13:46] productivité.
+[00:13:48] Moi ça dépend des tâches.
+[00:13:50] Je suis moins tirambique que ça. Ça
+[00:13:53] dépend des tâches. J'ai eu des tâches où
+[00:13:55] où c'était assez bluffant et des tâches
+[00:13:58] où en fait c'était bluffant 24 he puis
+[00:14:01] après il faut aller regarder et là c'est
+[00:14:04] pas bluffant du tout. J'ai j'ai passé
+[00:14:06] mon weekend dernier à justement
+[00:14:07] déslopifier
+[00:14:09] du code et j'ai passé tout mon weekend
+[00:14:11] tu vois. Donc euh parce que le truc
+[00:14:13] alors après c'est peut-être lié à Zig,
+[00:14:16] c'est peut-être lié à ce qu'on fait, il
+[00:14:17] peut y avoir plein de choses mais euh en
+[00:14:20] ça Zic est un peu particulier parce que
+[00:14:22] il a des façons de faire un peu
+[00:14:23] particulières où tu vois que il a essayé
+[00:14:24] de porter du il a essayé de généraliser
+[00:14:25] du code d'autres langages.
+[00:14:27] Ah bah de toute façon moi je suis
+[00:14:28] d'accord en fonction des langages, j'ai
+[00:14:30] pas du tout les mêmes résultats hein.
+[00:14:31] Euh et on a essayé on a essayé on a
+[00:14:33] essayé de l'assembleur avec avec tous
+[00:14:35] les outils. C'est catastrophique tu
+[00:14:37] vois.
+[00:14:39] Tu as passé tout le weekend c'est ça ? a
+[00:14:42] cré de l'emploi en fait. [rires]
+[00:14:44] Non, par contre par contre I 2027 pour
+[00:14:46] régler le chômage mais il y en aura des
+[00:14:48] des candidats I
+[00:14:49] et du coup en fait tu vois c'est là où
+[00:14:50] j'aime bien même moi en tant
+[00:14:51] qu'ingénieur tu vois c'est c'est de dire
+[00:14:53] que grâce quand même à ce slop aussi
+[00:14:56] slop soit-il euh j'ai pu faire le
+[00:14:58] screenshot qui allait bien l'envoyer à
+[00:15:00] la personne qui allait bien qu' l'a
+[00:15:02] excité et du coup tu vois ça a créé
+[00:15:04] quand même de la valeur même si d'après
+[00:15:06] il a fallu alors que la brique en
+[00:15:09] question je l'aurais pas faite
+[00:15:11] tu vois en 2 J'aurais enfin j'aurais
+[00:15:14] fait autre chose, j'aurais pas fait ça.
+[00:15:15] Là, je me suis dit "Vas-y, tu sais quoi
+[00:15:16] ? Je vais tester." Alors, en plus
+[00:15:17] c'était un truc tout bête he j'ai dit
+[00:15:18] "Prends la version A, tu me fais la
+[00:15:20] version B un peu différente." Bon, ça a
+[00:15:23] marché mais c'était c'était horrible.
+[00:15:25] Euh mais par contre, il y a quand même
+[00:15:27] de la valeur qui est sortie et euh et ça
+[00:15:29] c'est quand même très quantifiable pour
+[00:15:31] le coup.
+[00:15:31] Donc les les atouts pour l'open source
+[00:15:33] sont les mêmes que les atouts pour le
+[00:15:34] software engineering en général. Mais il
+[00:15:36] faut bien comprendre que l'open source
+[00:15:38] c'est pas une silver boulette, c'est pas
+[00:15:40] un un truc qui va changer. Enfin, tu
+[00:15:43] vois, c'est pas de la magie quoi. Le
+[00:15:46] c'est une façon différente de développer
+[00:15:48] des logiciels. Donc les gains en général
+[00:15:50] que tu as sur les autres logiciels, tu
+[00:15:52] tu as les mêmes. La différence c'est que
+[00:15:54] l'accès au code source te permet d'avoir
+[00:15:56] une cinétique différente. Le fait que tu
+[00:15:58] es accès au code source te permet
+[00:15:59] d'aller chercher les failles de sécurité
+[00:16:01] de façon plus facile.
+[00:16:03] le revers de la médaille qui est le
+[00:16:04] revers positif, c'est que résultat tu as
+[00:16:06] plus de gens qui regardent et grosso
+[00:16:08] modo ça augmente le niveau de de
+[00:16:11] sécurité.
+[00:16:11] Il y a quand même des sujets là, il y a
+[00:16:13] des projets NextJs je crois qui ont des
+[00:16:14] bottes qui sont les premiers répondants
+[00:16:16] un peu aux issus, facile à répondre tu
+[00:16:18] vois pour la communauté. C'est censé
+[00:16:20] faire gagner du temps maintenur ça.
+[00:16:22] Pourquoi ça fait gagner du temps ?
+[00:16:24] Bah parce que ça répond à un moment où
+[00:16:25] un maintenur a pas besoin de répondre
+[00:16:26] sur des choses qui étaient faciles ou
+[00:16:27] évidentes. Mais c'est jamais évident.
+[00:16:29] Enfin, c'est jamais simple. Euh enfin tu
+[00:16:31] vois euh
+[00:16:31] bah il y a pas RTFM quoi. Non, il peut
+[00:16:33] pas répondre RTFM ou genre
+[00:16:35] Non mais moi je je regarde dans mon dans
+[00:16:36] mon workflow, tu vois quand j'ai quand
+[00:16:37] j'ai géré des gros projet, j'essaie de
+[00:16:40] de voir les moments où euh où Lia euh
+[00:16:43] aurait pu vraiment me faire gagner du
+[00:16:45] temps. C'està dire pas forcément
+[00:16:46] répondre parce que après étant donné il
+[00:16:48] met des métriques genre le temps à la
+[00:16:49] première réponse ces trucs là. Mais ça
+[00:16:51] c'est des métriques complètement
+[00:16:52] stupides. Euh par contre il y a des il y
+[00:16:54] a des vrais sujets typiquement peut-être
+[00:16:57] pour filtrer mais et encore tu vois
+[00:16:58] parce que souvent en fait une issue tuas
+[00:17:01] tu as deux catégories pour moi en tout
+[00:17:02] cas tu as deux catégories d'ichou mais
+[00:17:03] je m'en défaire à JB c'est lui
+[00:17:05] tu as la bonne issue et la mauvaise
+[00:17:06] issue quoi.
+[00:17:06] Ouais c'est ça. Non mais tuas l'ou tu as
+[00:17:07] le bug obquel cas ça c'est j'ai pas j'ai
+[00:17:10] envie de te dire c'est facile parce que
+[00:17:12] il y a le bug obvious ok la tout douou
+[00:17:14] est faite. D'ailleurs, souvent les gens
+[00:17:16] qui ont le bug of views, Liad pour le
+[00:17:17] coup peut les aider à faire si c'est pas
+[00:17:20] la PR dire bah voilà, j'ai une première
+[00:17:22] draft qui marche pour moi, je suis
+[00:17:24] débloqué, ça fait la conversation mais
+[00:17:27] c'est pas là où tu vois pour moi mon mon
+[00:17:29] le temps est passé le temps é passé sur
+[00:17:30] les P sur les issues qui sont pas
+[00:17:32] obvious qui sont des sujets de design,
+[00:17:34] d'architecture
+[00:17:36] de et c'est des c'est d'ailleurs des
+[00:17:39] pour ça par exemple que pour ce type de
+[00:17:41] bug là se pointer avec une pool request
+[00:17:43] bah souvent on se fait recevoir. Il y a
+[00:17:45] des gens qui ont du mal à comprendre
+[00:17:45] pourquoi ils se font recevoir pas très
+[00:17:47] bien parce que c'est un problème qui est
+[00:17:50] plus profond que le juste le truc
+[00:17:51] marche. Exactement. Et donc ce que tu
+[00:17:53] veux créer c'est la conversation pour
+[00:17:55] dire bon moi j'ai ce problème là qui a
+[00:17:57] l'air d'être un problème de design,
+[00:17:59] d'abstraction de d'architecture et
+[00:18:01] cetera. Il se manifeste sur son use
+[00:18:04] case. Quel enfin comment on peut
+[00:18:06] discuter quoi ? Et c'est vrai que l'IA,
+[00:18:08] elle permet au minimage, enfin pour
+[00:18:10] celui qui se point d'avoir un peu plus
+[00:18:11] de contexte sur dire "Voilà, j'ai
+[00:18:13] identifié ça, c'est un problème
+[00:18:15] architecturel pour moi, voilà ce que mon
+[00:18:17] explo a donné." Euh mais je la vois pas
+[00:18:20] du côté du maintenur si tu veux répondre
+[00:18:22] euh bah ça ça va pas ou ça ça va. Alors
+[00:18:24] ou peut-être ça va dire bon bah ton
+[00:18:25] rebase il est automatiquement des trucs
+[00:18:27] comme ça. Mais
+[00:18:28] ça c'est pas c'est chouette mais je veux
+[00:18:31] dire c'est pas le truc qui change
+[00:18:32] sur VLC par exemple. Donc là, on vient
+[00:18:34] de porter VLC sur Vega OS qui est donc
+[00:18:36] le nouveau le nouveau OS de d'Amazon
+[00:18:40] pour les Fire TV stick et on vient de
+[00:18:43] porter VLC sur Webos donc les télé LG et
+[00:18:47] en fait quand
+[00:18:47] ça existe toujours.
+[00:18:48] Ouais, ça existe toujours bah téléf Non
+[00:18:50] mais oui mais WebSOS.
+[00:18:51] Ouais bien sûr. Euh c'est c'est les les
+[00:18:54] TélG les télés LG c'est web OSOS. Euh
+[00:18:56] mais mais la télé existe toujours.
+[00:18:58] Ouais,
+[00:18:58] mais LG même font pas que des
+[00:19:01] laveel-linges.
+[00:19:01] Non, ils font quand même les meilleures
+[00:19:02] télés en général, hein.
+[00:19:03] Ouais, ouais. Oui, ils font leur panel
+[00:19:04] en plus.
+[00:19:05] Ils font leurs panel avec les très très
+[00:19:06] bonnes colorimétries. Et euh
+[00:19:08] en fait, [grognement] quand tu portes
+[00:19:09] quand tu portes VLC sur une nouvelle
+[00:19:10] plateforme, à chaque fois, faut faire
+[00:19:11] une nouvelle sortie audio, une nouvelle
+[00:19:13] sortie vidéo et une nouvelle interface.
+[00:19:15] Ouais.
+[00:19:15] Et en fait comme on en a fait tellement
+[00:19:18] parce que VLC c'est très modulaire
+[00:19:19] l'architecture, elle est assez bien
+[00:19:20] faite, ça li ça ça
+[00:19:25] accélère énormément le code et puis
+[00:19:27] surtout donc ça c'est vraiment pour les
+[00:19:29] petites fitures, c'est très très cool.
+[00:19:31] Tu l'as fait ? Vous l'avez fait là dans
+[00:19:32] le cas de Vegas OSOS et de
+[00:19:33] Ouais, bien sûr. Ah ouais, non mais
+[00:19:34] c'est même la question se pose même plus
+[00:19:35] en fait. Euh
+[00:19:37] OK. Bah oui, enfin cela dit euh tu vois
+[00:19:39] toutes les app, tu lui dis "Allez,
+[00:19:42] non, tuas on est beaucoup plus précis
+[00:19:44] mais tu dis bah voilà le dernier sortie
+[00:19:45] audio qu'on a faite, elle marchait bien
+[00:19:46] comme ça. Tu prends celle-là, voilà
+[00:19:48] l'API, la nouvelle API, regarde ce
+[00:19:51] dossier, il y a toutes les les bonnes
+[00:19:52] façons de faire, vas-y boss quoi." Et ça
+[00:19:54] te donne un premier draft et après tu le
+[00:19:55] reworkes. Le le deuxième sujet, c'est
+[00:19:58] effectivement les les PR qui sont plus
+[00:19:59] complexes, qui sont sur les débats
+[00:20:01] philosophiques.
+[00:20:03] Très souvent en fait tu as une
+[00:20:04] discussion, tu as quelqu'un qui fait
+[00:20:05] "Moi, je le ferai comme ça, il y a
+[00:20:07] quelqu'un qui passe un mois, un mois et
+[00:20:09] demi, 2 mois voir des ét
+[00:20:12] of du Google Summer of Code, on regarde
+[00:20:15] et on fait [grognement] "Tu sais quoi ?
+[00:20:17] Ça va pas du tout." [rires]
+[00:20:19] Et là, mais c'est catastrophique. Tu
+[00:20:20] démotives la personne mais en même temps
+[00:20:22] bah fait le résultat c'était pas ça
+[00:20:24] queil faut faire. Alors que là en fait
+[00:20:26] et ben on a déjà pendant la sélection en
+[00:20:28] ce moment du Google Summer of Code, on a
+[00:20:30] déjà des gens qui ont fini leur Summer
+[00:20:32] of Code ou en tout cas leur prototype et
+[00:20:33] on sait déjà qu'en fait c'est pas la
+[00:20:35] bonne façon de faire et donc en fait ça
+[00:20:36] permet d'intégrer sur la page blanche et
+[00:20:39] euh et là euh notamment euh il y a il y
+[00:20:41] a deux personnes se qui sont en train de
+[00:20:43] reprendre toutes les MR ouvertes de VLC
+[00:20:46] et voir lesquels on peut on peut rebaser
+[00:20:48] et cetera. Ça c'est le c'est le
+[00:20:49] réchauffement climatique. Si le Google
+[00:20:50] Summer of Code est fini en mai, c'est
+[00:20:53] que le réchauffement climatique.
+[00:20:54] Voilà. Et puis et puis euh [rires]
+[00:20:56] ça y est. Ouais. La récolte se fait 2
+[00:20:59] mois plus tôt cette année. Euh c'est
+[00:21:01] quoi cette histoire ?
+[00:21:02] Et de refactoring. Par exemple, nous on
+[00:21:04] a eu euh notamment sur les ports
+[00:21:06] mobiles, tu vois les UI VLC sur iOS, sur
+[00:21:08] Android, c'est c'est c'est vraiment
+[00:21:10] difficile avec une certaine
+[00:21:12] fragmentation. Là quand même,
+[00:21:14] vous arrivez à Ouais. Euh
+[00:21:16] bah ouais parce que tu vois par exle sur
+[00:21:17] la codebase VLC iOS c'est à la fois la
+[00:21:19] code base pour iOS, pour TVOS, pour
+[00:21:22] l'iPad et tu vois ça a été c'est sur 15
+[00:21:25] ans, il y a une partie qui est en
+[00:21:25] objectif C, il y a une partie qui qui
+[00:21:27] est en Swift, là tu arrives, tu
+[00:21:29] fais bah non review. Ah oui et Vision
+[00:21:31] West, vas-y refais les vues et cetera.
+[00:21:33] Donc pour moi c'est assez c'est assez
+[00:21:35] positif là-dessus.
+[00:21:37] C'est vraiment côté pas mal mais et
+[00:21:40] c'est un gros mais c'est que ça marche
+[00:21:42] bien pour une équipe comme VLC ou Kyber
+[00:21:45] qui sont des équipes de gens qui savent
+[00:21:48] faire de l'open source, qui ont toujours
+[00:21:50] travaillé ensemble comme ça, qui sont de
+[00:21:53] taille alors on va dire petite mais
+[00:21:55] assez grosse pour l'open source, une
+[00:21:56] vingtaine de personnes
+[00:21:58] et donc et qui savent collaborer
+[00:22:01] ensemble tout en ayant un code assez
+[00:22:03] modulaire parce que c'est toujours un
+[00:22:04] truc que j'ai vraiment forcé sur tous
+[00:22:05] mes projets d'avoir un truc très
+[00:22:07] modulaire. Donc ça permet d'avancer,
+[00:22:08] d'être débloqué. Ça c'est très efficace
+[00:22:10] et moi je pense que le gain il est plus
+[00:22:11] qu'à quelques pourcou làdus
+[00:22:13] de performance hein.
+[00:22:14] Non mais je trôlais un peu sur la télé
+[00:22:16] mais on a quasiment jusqu'à 10 % des
+[00:22:17] gens qui nous regardent sur une smart
+[00:22:18] TV. Donc bonjour TV.
+[00:22:20] Tu veux dire sur YouTube en télé ?
+[00:22:21] Ouais sur YouTube en télé.
+[00:22:22] En fait c'est sur une télé si tu veux où
+[00:22:24] l'image a 200 ms de retard sur le son
+[00:22:25] puisquelle est smart. [rires] Tu vois
+[00:22:27] c'est le buffer Android.
+[00:22:29] Ah, j'ai des cicatrices.
+[00:22:30] Alors, tu es méchant parce que [rires]
+[00:22:32] maintenant Android a une API qui
+[00:22:35] s'appelle A a Audio comme Android Audio
+[00:22:37] qui est donc celle qui a remplacé Audio
+[00:22:40] Flinger, audio track, audio track Java
+[00:22:44] Oboé et qui est vraiment bien et qui a
+[00:22:45] vraiment pas de latence et
+[00:22:47] et qui met 200 misecondes de retard sur
+[00:22:48] la vidéo pour attraper l'audio. [rires]
+[00:22:50] C'est ça
+[00:22:50] exactement.
+[00:22:52] C'est ça la zéro late.
+[00:22:54] Donc je suis le premier à adorer cracher
+[00:22:55] sur les API de Android. Mais Android
+[00:22:58] enfin il faut avoir la dernière version
+[00:23:00] a quand même une bonne API d'audio. Une
+[00:23:01] bonne approche [rires] pas Android hein.
+[00:23:03] Je not je reproche à saloperie de
+[00:23:06] médiathèque ou je ne sais quoi là.
+[00:23:10] M que dal que c'était de la faute c'est
+[00:23:12] de la faute d'android. C'est parce
+[00:23:13] qu'ils avaient pas fait leur CTS. C'est
+[00:23:14] parce que leur app de base était Ouais
+[00:23:16] c'est ça. C'est voir d'ailleurs
+[00:23:18] l'épisode avec Gael. Donc donc voilà
+[00:23:20] donc regardez le foot sur une Smart TV,
+[00:23:21] ça vous permet d'entendre les buts chez
+[00:23:23] vos voisins avant de le voir chez vous.
+[00:23:24] [rires]
+[00:23:26] Préparer pour les chips, tu vois.
+[00:23:28] Attends, c'est qui ? Non mais c'est en
+[00:23:29] plus c'est qui qui a marqué tu vois qui
+[00:23:31] [rires] sait pas ? Et donc là, tu vois,
+[00:23:32] tu es content.
+[00:23:33] Ça n'a rien à voir avec la smart télé
+[00:23:34] avec tu
+[00:23:35] sais mais on aime bien troller. On aime
+[00:23:36] bien on aime bien troll. On aime trop.
+[00:23:38] Dernier point un peu euh potentiellement
+[00:23:39] positif, hein, j'ai vraiment essayé de
+[00:23:40] trouver tous les points positifs, mais
+[00:23:42] je sais pas si vous avez vu une
+[00:23:43] discussion entre Peter Steinberger, donc
+[00:23:44] le créateur d'Open Clow, et euh Andrey
+[00:23:47] Carpati, tu vois, donc l'ancien
+[00:23:48] ingénieur d'open AI, vraiment qui qui
+[00:23:50] fait des cours super sur les enfin
+[00:23:52] vraiment qui est assez influence sur le
+[00:23:53] sujet. Ils ont une discussion sur
+[00:23:54] Twitter où Peter Schenberger lui dit
+[00:23:56] "Est-ce qu'on peut pas changer PR, tu
+[00:23:58] vois pour pool request ? Est-ce qu'on
+[00:24:00] peut pas le transformer en prompt
+[00:24:01] request
+[00:24:02] En gros, il dit plutôt que de faire une
+[00:24:03] PR avec du code, une discussion,
+[00:24:06] attends, laisse laisse-toi pénétrer par
+[00:24:08] l'idée dans un premier temps. OK, je
+[00:24:10] laisse unbeliever. Non, pr request. En
+[00:24:13] gros, ce qu'il dit c'est que ça
+[00:24:14] permettrait de démocratiser
+[00:24:15] potentiellement la contribution open
+[00:24:17] source parce que déjà un le code est
+[00:24:20] potentiellement généré par l'IA donc ça
+[00:24:21] sert à rien de s'emmerder à l'écrire ou
+[00:24:22] à le montrer et de et deux l'idée c'est
+[00:24:25] que ça permet à des gens d'avoir que
+[00:24:27] l'imagination le cas d'usage le cas
+[00:24:29] métier le cas pour ensuite que le le
+[00:24:31] contributeur se enfin le maintenur se
+[00:24:33] dise "OK c'est intéressant je le code
+[00:24:34] moi-même à ma manière avec l'IA" quoi.
+[00:24:36] Tu
+[00:24:36] sais il y a il y avait un ça me rappelle
+[00:24:38] un débat que on avait bah tois tu as
+[00:24:40] fait aussi du parachute. Oui oui oui.
+[00:24:42] C'est toi qui m'a mis au parachute
+[00:24:43] d'ailleurs.
+[00:24:43] Oui. Bah voilà. Et euh
+[00:24:45] tuit à être entrepreneur, autant faire
+[00:24:47] de la chute libre en contrôlé. [rires]
+[00:24:51] Et il y avait ce débat à l'époque qui
+[00:24:53] était de dire enfin peut-être qu'il
+[00:24:54] existe toujours cela dit mais je ne suis
+[00:24:55] plus euh qui était de dire est-ce que en
+[00:24:58] fait il faut que ce soit un sport en
+[00:24:59] l'occurrence qui se démocratise ? Donc
+[00:25:01] en fait est-ce qu'on doit le rendre euh
+[00:25:03] plus facile d'accès ? Donc c'était le
+[00:25:04] grand débat à l'époque sur ce qu'on
+[00:25:05] appelait l'ouverture automatique versus
+[00:25:07] la progression accélérée en chute. Euh
+[00:25:10] l'ouverture automatique c'était quand tu
+[00:25:11] te jettes d'un avion comme une merde à
+[00:25:13] 1000 m et cetera
+[00:25:14] comme comme les militaires quoi. Quand
+[00:25:15] ils sautent le parachute s'ouvre
+[00:25:17] automatiquement
+[00:25:19] la progression accéléré en chute la
+[00:25:20] pâque où tu démarres directement à 4000
+[00:25:22] m et tu démarres directement en chute
+[00:25:23] libre. Et
+[00:25:26] il y avait ce débat en fait qui était de
+[00:25:27] dire "Oui, mais en fait est-ce qu'on
+[00:25:30] veut qu'il y ait juste plus de gens mais
+[00:25:32] entre guillemets bien sûr moins motivé
+[00:25:34] ou en fait est-ce qu'on veut garder une
+[00:25:36] certaine barrière à l'entrée quelque
+[00:25:37] part pour que finalement ce soi les gens
+[00:25:39] motivés qui un petit peu surpassent ce
+[00:25:42] trucl Alors évidemment la réponse ceux
+[00:25:45] qui disaient la pâque c'est le truc de
+[00:25:49] de voilà non justement de tourist tu
+[00:25:51] vois parce que tu commences direct tu
+[00:25:53] vois tu tu vas pas le chercher, tu vois
+[00:25:54] alors qu' en en OA il faut plus de temps
+[00:25:57] juste pour le contexte la PAC donc c'est
+[00:25:59] pour apprendre à sauter en parachute sur
+[00:26:01] un épisode sur l'open source he mais
+[00:26:02] voilà on y va [rires] non mais voilà et
+[00:26:03] tu sautes et c'est un plus cher déjà
+[00:26:05] c'est plus cher parce que tu sautes avec
+[00:26:06] deux moniteurs dans un premier temps
+[00:26:08] puis un qui te tient puis ensuite au
+[00:26:10] bout du 4e 5e saut tu commences à être
+[00:26:11] tout seul c'est un peu C'est en Ouais,
+[00:26:13] c'est ça.
+[00:26:14] Le luxe du du parachute.
+[00:26:16] C'est en en le normalement si tout se
+[00:26:17] passe bien, le 7e saut tu le fais 100%.
+[00:26:19] 7e saut tu le fais tout seul.
+[00:26:20] Euh voilà. Donc faut savoir que quandon
+[00:26:22] fait du parachute, on a fait 7 fois 40
+[00:26:25] secondes de chute libre, donc 280
+[00:26:27] secondes, c'est-à-dire 5 minutes. Après,
+[00:26:28] vous êtes tout seul, [rires]
+[00:26:30] c'est ça va vite. Mais comme quoi, on
+[00:26:32] apprend vite quand on veut. Mais et
+[00:26:34] l'autre en gros [grognement] l'autre tu
+[00:26:35] sautes tout seul dès le début. Dès le
+[00:26:37] début avec une sangle, ça s'ouvre et en
+[00:26:39] fait tu montes en fait
+[00:26:41] les temps de chute libre de plus en
+[00:26:43] plus.
+[00:26:43] Et ça pour les parachutes en fait c'est
+[00:26:46] c'est d'être toujours en fait ce qui est
+[00:26:47] important dans la dans le parachute
+[00:26:49] c'est quand tu ouvres le parachute.
+[00:26:51] [rires]
+[00:26:51] Voilà. Ah bon ? Tu fasses n'importe
+[00:26:53] quoi, on s'en fout. Mais quand tu ouvres
+[00:26:54] le parachute tu dois être face sol et
+[00:26:57] donc stable c'estàd pas ce qu'on appelle
+[00:26:58] en autorotation.
+[00:27:00] Et et donc il y avait ce débat en fait.
+[00:27:02] Donc voilà, les pro, les contrees. La
+[00:27:04] vérité, c'est que la vérité est au
+[00:27:05] milieu. Et en fait, moi ça me rappelle
+[00:27:06] beaucoup ce débat
+[00:27:08] euh bah ce que tu décris, ce qu'il
+[00:27:09] décrivve, c'est-à-dire est-ce qu'on veut
+[00:27:11] qu'il y ait plus de gens euh entre
+[00:27:15] guillemets évidemment à l'échelle,
+[00:27:17] moins qualifiés machin, c'est quoi la
+[00:27:19] barrière à l'entrée ? Est-ce qu'il faut
+[00:27:20] quand même être un peu motivé ? Parce
+[00:27:21] que pour prendre l'exemple du parachute,
+[00:27:23] euh les gens qui arrivent au brevet si
+[00:27:27] tu veux où tu peux sauter à plusieurs,
+[00:27:28] ce qu'on appelle le brevet B2, euh ben
+[00:27:32] en fait ça chute énormément. Une fois
+[00:27:33] qu'ils ont fait leur pack, ils arrêtent
+[00:27:34] quoi. Il y a peu de gens qui continuent
+[00:27:35] alors qu'avant il y avait en proportion
+[00:27:37] plus de gens qui continuaient. Donc
+[00:27:39] c'est pour moi toujours l'argument. Euh
+[00:27:40] j'ai pas la réponse he mais c'est ça en
+[00:27:43] fait.
+[00:27:44] [rires]
+[00:27:44] C'est ça. Non, mais c'est ma façon de
+[00:27:46] réfléchir. C'est-à-dire,
+[00:27:48] je suis pas fermé dans l'absolu. Moi,
+[00:27:50] par contre, de mon point de vue, ça me
+[00:27:52] paraît euh extrêmement inefficace.
+[00:27:55] Euh parce que en fait, à chaque fois, et
+[00:27:58] c'est comme l'argument du coup euh de de
+[00:28:00] la de la chute libre, c'était de dire
+[00:28:01] "Oui, mais tu peux pas t'abstraire même
+[00:28:03] si tu as euh les manières d'y arriver
+[00:28:06] sont différentes, tu peux pas
+[00:28:07] t'abstraire de comment ça fonctionne si
+[00:28:10] tu veux." Et donc moi ce qui me ce qui
+[00:28:12] me on va dire me caresse un peu du le
+[00:28:14] mauvais sens du poil avec voilà les
+[00:28:15] prompest, c'est que il y a une
+[00:28:18] déconnexion complète de comment ça
+[00:28:20] marche au point où en fait on s'en fout
+[00:28:24] et euh voilà et moi je bah je m'en fous
+[00:28:27] pas quoi, tu vois. et et surtout c'est
+[00:28:29] pas que je m'en fous pas dans le sens
+[00:28:31] enfin peut-être que c'est ça, mais moi
+[00:28:33] c'est pas mon c'est pas mon avis au sens
+[00:28:35] que ça m'intéresse, tu vois le craft, le
+[00:28:37] machin. C'est juste que je sais que
+[00:28:38] quand on s'en fout, je sais ce qui se
+[00:28:40] passe et j'ai 25 ans d'expérience pour
+[00:28:42] savoir ce qui se passe quand on s'en
+[00:28:43] fout. Euh donc ça touche un petit peu à
+[00:28:46] la fondamentalité même pour moi de ce
+[00:28:48] qui est le software engineering,
+[00:28:50] c'est-à-dire est-ce que c'est un outil
+[00:28:51] enfin un moyen ou une fin ? Évidemment,
+[00:28:54] c'est c'est ni l'un ni l'autre. C'est
+[00:28:55] dans les c'est entre les deux. Mais euh
+[00:28:57] c'est l'expérience du enfin c'est Giro
+[00:29:00] Dream of Sushi où il te faut 2 ans à
+[00:29:01] faire le riz.
+[00:29:02] Ouais.
+[00:29:03] Tu sais avant de toucher le poisson, tu
+[00:29:04] vois. [rires]
+[00:29:05] Et il y a de la enfin et tu vois et pour
+[00:29:06] moi il y a il y a quand même de la
+[00:29:07] valeur à ça dans le sens peut-être pas
+[00:29:09] aller jusqu'à [rires] ce niveau-là mais
+[00:29:11] si tu veux enf
+[00:29:14] [rires] tu n'es pas prêt. En fait moi je
+[00:29:16] le vois différemment c'est que en fait
+[00:29:18] on passe notre temps à dire en
+[00:29:20] entrepreneuriat l'important c'est pas
+[00:29:22] l'idée c'est l'exécution. Et c'est quand
+[00:29:24] même c'est vrai enfin tu vois tu fais on
+[00:29:26] ferait l'exemple je suis sûr que on on
+[00:29:29] peut trouver 10 idées de start-up en une
+[00:29:31] heure et des idées. Enfin je moi j'ai
+[00:29:33] fait pendant très longtemps. Je faisais
+[00:29:34] tous les soirs avec
+[00:29:36] ma femme on sortait une nouvelle idée de
+[00:29:38] start-up à peu près sérieuse. C'est pas
+[00:29:39] très dur à faire. Donc là en fait si
+[00:29:41] c'est juste du prompt bah tout le monde
+[00:29:42] est capable de faire du prompt. Nous
+[00:29:44] aussi, on est capable de faire en tant
+[00:29:45] que maintenur. Donc en fait,
+[00:29:46] tu peux pas tu si tu fais juste du promp
+[00:29:49] tu vois c'est c'est grosso modo ah j'ai
+[00:29:51] une idée, j'ai codé l'idée. Ouais mais
+[00:29:53] en fait la plupart du temps en fait tu
+[00:29:54] sais les gens qui sont derrière le soft
+[00:29:56] ils y ont déjà pensé. S'ils le font pas
+[00:29:58] c'est parce qu'il y a une raison
+[00:29:59] architecturale c'est et cetera. Donc
+[00:30:01] pour moi euh c'est et puis surtout
+[00:30:05] ça reste une pool request en fait que tu
+[00:30:07] les prompt ou que tu les réfléchis. Euh
+[00:30:09] moi moi ce qui est très important c'est
+[00:30:11] que les gens ils ils il ils il ils
+[00:30:13] s'approprient en fait euh le code qui a
+[00:30:15] été fait c'est qu'en fait j'en ai rien à
+[00:30:17] faire si tu l'as fait euh en demandant à
+[00:30:18] ton chien en en payant une armée euh
+[00:30:22] de de personnes euh qui sont en
+[00:30:24] outsourcing ou que c'est toi qui le fait
+[00:30:25] ou avec c'est pas mon problème.
+[00:30:28] L'important c'est que tu comprennes ton
+[00:30:29] code et que tu sois capable de le
+[00:30:31] défendre. Et ça c'est hyper important.
+[00:30:33] Et d'ailleurs, on pourra
+[00:30:34] [raclement de gorge] on va on va en
+[00:30:34] reparler, mais par exemple, nous on a
+[00:30:36] une politique sur l'acceptation des
+[00:30:39] tools IA euh dans Vidéolane qui n'est
+[00:30:41] pas une politique euh complètement
+[00:30:44] contre ou complètement pour mais qui est
+[00:30:46] justement en fait tu qui est de la
+[00:30:48] responsabilité individuelle des gens qui
+[00:30:51] apportent du code. Et c'est ça qui est
+[00:30:52] important, c'est que fais des prompes si
+[00:30:55] tu veux, c'est pas mon problème. Sauf
+[00:30:56] que quand tu viens me parler, tu me
+[00:30:58] présentes un truc construit pour pas me
+[00:30:59] perdre pas me faire perdre mon temps.
+[00:31:01] Donc là leur leur débat pourri là de de
+[00:31:04] est-ce que j'appelle ça prompt request,
+[00:31:05] merge request, pool request, je m'en
+[00:31:07] moque. Mais juste tu respectes mon
+[00:31:09] temps.
+[00:31:10] Mais justement
+[00:31:10] c'est un peu Ouais, je suis un peu
+[00:31:11] d'accord. C'est de la branlette un peu
+[00:31:12] quand même.
+[00:31:13] Ouais mais franchement quand tu vois la
+[00:31:14] discussion, on dirait deux barrons de la
+[00:31:16] tech.
+[00:31:16] Non mais ça fait genre tu sais les
+[00:31:18] philos les philosophers, tu vois
+[00:31:22] c step head tu vois. Mais le mais le
+[00:31:24] mais j'aime beaucoup ce que dit JB et je
+[00:31:26] vais te le piquer hein. C'est
+[00:31:28] Non non non, c'est copyrighté. Attends,
+[00:31:29] tu es gentil, tu rien plus de public de
+[00:31:32] French.
+[00:31:33] Donc non, mais tu vois le j'aime
+[00:31:35] beaucoup le terme que tu t'emploies de
+[00:31:36] de défensabilité en fait. C'est que moi
+[00:31:39] ça m'est arrivé à à ZML
+[00:31:42] de bah de gueuler parce que on discute
+[00:31:46] d'un truc qui a été fait par une IAIA et
+[00:31:48] du coup quand je pose des questions, pas
+[00:31:49] capable de me répondre. Bon bah là c'est
+[00:31:51] la chasse instantanée, tu [rires] vois.
+[00:31:53] Non mais parce
+[00:31:55] ça et c'est ce qu'on avait dit sur les
+[00:31:56] l'épisode en fait c'est il faut pas
+[00:31:58] faire du vibe coding, il faut se faire
+[00:31:59] assister en code par l'IA. C'estàd que
+[00:32:01] bah moi j'arrive quand j'utilise je suis
+[00:32:02] assez précis. Je veux une classe comme
+[00:32:04] ça. Je veux que tu fasses comme ça. Non
+[00:32:05] j'ai pas compris explique ta fonction et
+[00:32:07] donc ça veut dire que tu tu as fait de
+[00:32:09] l'appropriation voire de l'incarnation
+[00:32:10] du code. Ça y est je l'ai posé. [rires]
+[00:32:13] Non en gros c'est pas c'est comme
+[00:32:14] toujours aussi bien pour les artistes
+[00:32:15] pour le code c'est en gros les gens ne
+[00:32:17] veulent pas du générer par l'IA, ils
+[00:32:18] veulent du générer peut-être avec de
+[00:32:20] l'IA. C'est c'est le c'est vraiment le
+[00:32:23] comment dire quand tu quand tu quand tu
+[00:32:24] prévois quelque chose, quand tu dessines
+[00:32:27] un chemin, si tu veux, ce qui est
+[00:32:30] important c'est pas juste de faire le
+[00:32:32] chemin. Ce qui est important c'est les
+[00:32:33] informations que tu utilises pour faire
+[00:32:34] ton modèle du monde. Et donc ces
+[00:32:37] informations, tu peux pas t'en
+[00:32:38] abstraire. Tu vois euh si elle a décidé
+[00:32:41] de Li n'importe quoi d'ailleurs, il se
+[00:32:44] passe quelque chose euh pour une petite
+[00:32:47] raison qui est différente de celle que
+[00:32:48] tu pensais, ça peut invalider
+[00:32:50] complètement ton modèle du monde, ton
+[00:32:51] programming modèle, ton plugin modèle,
+[00:32:53] ce que tu veux, n'importe quoi. Ça a des
+[00:32:55] conséquences réelles qui font que tu vas
+[00:32:56] te manger le mur et tu pourras pas taper
+[00:32:58] plus fort en espérant que ça passe. Et
+[00:33:00] donc le fait, c'est pour ça que j'aime
+[00:33:02] bien ce terme de défensabilité, c'estàd
+[00:33:04] que tu peux, tu vois, on peut piquer des
+[00:33:06] trous d'ailleurs que ce soit avec un
+[00:33:07] humain ou avec de Lia, c'est pas le
+[00:33:08] sujet, mais en fait on peut affiner le
+[00:33:11] modèle du monde
+[00:33:13] et on peut comme ça explorer et dire
+[00:33:15] "Bon ben maintenant qu'on a un meilleur
+[00:33:17] meilleure compréhension du monde, une
+[00:33:19] meilleure compréhension du de la
+[00:33:20] problématique de Carnel GB10 machin truc
+[00:33:24] et tout, euh
+[00:33:26] est-ce que le carnet de GB10 il est lent
+[00:33:28] parce que euh Il est lent le GB10.
+[00:33:31] Est-ce qu'il est lent ? Parce que c'est
+[00:33:32] le compiler qui est pourri, tu vois. Et
+[00:33:33] suivant x raison et suivant la cause,
+[00:33:37] c'est pas la même la même solution
+[00:33:39] immédiate, mais c'est pas la même
+[00:33:40] trajectoire de boîte, tu vois. Tu mets
+[00:33:42] pas les poids au mêmes endroits et tout.
+[00:33:43] Et donc si on on jette le truc en disant
+[00:33:47] bah écoute, on s'abstrait de la
+[00:33:48] compréhension, on ne fait finalement on
+[00:33:50] s'intéresse que au résultat et on le
+[00:33:52] brute forçant de plus en plus.
+[00:33:55] Ben moi ça me ça me ça me frotte un peu
+[00:33:59] dans le contresens du poil d'autant que
+[00:34:01] je suis avec attention le le compte de
+[00:34:03] FFM PEG et en fait tu vois même moi mes
+[00:34:05] abstractions que j'avais avec lesquelles
+[00:34:07] j'ai grandi en fait tu vois que les
+[00:34:09] compilers globalement ça marcheain tu
+[00:34:11] dis FFMP ça marche pas
+[00:34:12] nous ne trollons nous ne trollons jamais
+[00:34:15] sur ce compte de Twitter mais tu veux
+[00:34:16] que je te dise [rires] mais tu veux que
+[00:34:17] je te dise parce que nous c'est un gros
+[00:34:19] sujet en ce moment c'est on se rend
+[00:34:21] compte de l'état catastrophique
+[00:34:24] des compilers GPU. Quand je dis
+[00:34:26] catastrophique, c'est c'est c'est
+[00:34:29] terrible, tu vois ce qui se passe.
+[00:34:30] Attends, pendant pendant six versions
+[00:34:34] majeures, il y a deux mecs de LLVM qui
+[00:34:36] ont essayé en prenant les fonctions
+[00:34:38] qu'on avait optimisé pour David de les
+[00:34:40] améliorer dans l'VM et ça leur a pris
+[00:34:43] des années effectivement quand tu
+[00:34:45] regardes. Mais en fait, il faut donner
+[00:34:46] un exemple.
+[00:34:47] Il y a eu tout le débat avec Ravid
+[00:34:48] aussi.
+[00:34:48] Ravid pour moi et il y a un deuxième
+[00:34:50] point. Donc ça c'était le premier point
+[00:34:51] de défensabilité. Le deuxième point,
+[00:34:53] c'est ça dépend un un tool open source.
+[00:34:57] Non maisends
+[00:34:58] tuas en fait en fait c'est pour ça que
+[00:34:59] le leur
+[00:35:00] d'ingénieur
+[00:35:02] leur bataille là de coque débile sur
+[00:35:04] Twitter parce qu'ils ont besoin de
+[00:35:05] trolller très bien mais si tu fais un
+[00:35:07] soft qui est un soft fondamental
+[00:35:10] d'infrastructure
+[00:35:12] qui va être qui va tourner sur
+[00:35:14] l'ensemble des machines parce que c'est
+[00:35:15] de l'infra carnel Linux c'est du XZ
+[00:35:19] c'est de la décompression c'est une
+[00:35:20] bibliothèque quick et qui et tu vas
+[00:35:23] avoir des centaines de millions
+[00:35:24] d'utilisateurs ou si j'ai fait mon mon
+[00:35:27] soft open source de gestion de bornes
+[00:35:29] d'arcade où il y aura quatre
+[00:35:31] utilisateurs dont Steve, c'est pas le
+[00:35:33] même impact, tu vois. Je veux dire, si
+[00:35:35] je me plante sur l'UI, ouais, c'est pas
+[00:35:37] très grave, tu vois. Donc, je peux dire
+[00:35:38] je peux accepter un peu plus de de de
+[00:35:40] des slop parce que c'est utile et
+[00:35:42] cetera. Donc en fait, il y a pas de
+[00:35:44] bonne il y a pas une réponse et donc
+[00:35:45] c'est pour ça que c'est ça exactement
+[00:35:46] c'est ça que j'aime pas, c'est que c'est
+[00:35:48] pour ça que
+[00:35:50] c'est pas important que tu l'appelles
+[00:35:52] pool request ou merge request ou ou
+[00:35:55] euhou promp request ou ce que tu veux.
+[00:35:57] L'important c'est
+[00:36:00] ta tambouille mais toi ce que tu soumets
+[00:36:02] au projet en fait c'est le filtre de
+[00:36:05] qualité et en fonction des projets la
+[00:36:08] l'exigence de qualité et de performance
+[00:36:10] et de feure. De toute façon, c'est
+[00:36:11] toujours pareil hein. Soit tu fais plus
+[00:36:12] de performance, soit plus de qualité,
+[00:36:14] soit plus de feure. C'est un triangle,
+[00:36:15] tu peux pas équilibrer les trois. Donc
+[00:36:17] bah c'est pas la même réponse. Et donc
+[00:36:19] une fois de plus, la façon de faire, ça
+[00:36:21] doit jamais être dans le naming.
+[00:36:22] Ouais. C'est avec les LLM, le français
+[00:36:24] ou l'anglais est un langage de
+[00:36:26] programmation. Voilà, c'est tout
+[00:36:28] maintenant.
+[00:36:28] Mais c'est faux. Mais c'est absolument
+[00:36:29] faux parce que ça serait un langage du
+[00:36:32] programmation si quand tu posais la même
+[00:36:33] question, tu aurais toujours la même
+[00:36:34] sortie.
+[00:36:35] Le principe ça, tu peux tu peux tu peux.
+[00:36:37] Ouais, ouais.
+[00:36:37] C'est pas le cas mais techniquement, on
+[00:36:39] pourrait. Nous, on a des trucs
+[00:36:40] là-dessus.
+[00:36:40] Ouais, il faut être vraiment vraiment
+[00:36:42] très précis à tel point que tu
+[00:36:44] Ah alors oui. Alors, ouais. Non, quand
+[00:36:46] je dis même question me répond, je parle
+[00:36:47] token égalité. Je parle pas par code
+[00:36:50] généré. Je pose la même question pour
+[00:36:51] que tu dises que c'est un langage de
+[00:36:52] programmation, c'est que le même code
+[00:36:54] produit la même sortie.
+[00:36:55] Non, mais ça ça on sait faire.
+[00:36:57] pas non alors pas avec des token de
+[00:36:58] service mais non globalement alors il y
+[00:37:02] a si on veut parler un peu des des
+[00:37:03] sujets il y a ceux qui tripotent avec
+[00:37:06] les bit forbit equality c'est pas
+[00:37:08] tellement l'important l'important c'est
+[00:37:09] le la ttoonisation mais
+[00:37:11] ouais mais sauf que là c'est c'est du
+[00:37:12] langage compilé après donc
+[00:37:13] non ce que je veux dire c'est que tu
+[00:37:14] peux le faire tu peux le faire en open
+[00:37:16] source enfin open source excuse-moi en
+[00:37:18] en API ils le font pas mais
+[00:37:20] techniquement on pourrait on pourrait le
+[00:37:22] faire nous on a des des travaux
+[00:37:24] là-dessus Non parce que c'est la langage
+[00:37:26] de programmation encore. Donc je suis
+[00:37:27] d'accord. En tout cas, je pense que
+[00:37:28] c'est un langage de programmation qui
+[00:37:29] est un peu faible.
+[00:37:30] Non mais c'est la c'est la slide de
+[00:37:31] Carpati justement à Startup School de Y
+[00:37:33] Combinator où il dit le code 1.0 c'était
+[00:37:36] du code euh binaire ou voilà qui
+[00:37:38] s'exécute pour des programmes des
+[00:37:39] applications. Ensuite tu avais euh des
+[00:37:42] poids le code 2.0 c'est tu tu fais des
+[00:37:45] poids et ça design des réseaux neurones.
+[00:37:48] Et le code 3.0 c'est du langage naturel
+[00:37:50] qui
+[00:37:52] des LLM qui design les
+[00:37:54] [raclement de gorge]
+[00:37:56] problèmes que j'ai avec ça, c'est que
+[00:37:58] pour moi le langage naturel euh
+[00:38:01] c'est pas une très bonne description de
+[00:38:03] ce que je suis en train de faire quoi.
+[00:38:05] J'ai beaucoup de mal des fois quand je
+[00:38:06] prompte
+[00:38:07] mais on le voit on le voit quand tu
+[00:38:08] parles. [rires]
+[00:38:10] Non mais c'est important c'est hyper
+[00:38:11] important c'est que
+[00:38:12] Non mais bien sûr. Non mais oui oui
+[00:38:13] moi on me dit souvent JB tu fais enfin
+[00:38:15] tu es hyper précis sur tes mots mais en
+[00:38:16] fait c'est difficile ça prend ça prend
+[00:38:19] beaucoup de temps si tu passes plus de
+[00:38:20] temps à crafter tes mots bah finalement
+[00:38:22] tu t'in à programmer
+[00:38:23] le truc en plus c'est que j'ai pour moi
+[00:38:24] j'ai l'impression qu'il y a une perte
+[00:38:25] d'information si tu veux euh le le
+[00:38:29] problème que j'ai moi par exemple dans
+[00:38:31] les cas avec Dia un peu avancé c'est que
+[00:38:33] le contexte est tellement élevé
+[00:38:36] de ce que je cherche à obtenir de ce que
+[00:38:38] j'ai chargé et cetera, que quand je le
+[00:38:40] redescends en langage naturel, bah c'est
+[00:38:44] pas c'est pas terrible quoi. Et euh par
+[00:38:47] contre quand je pars de zéro et que je
+[00:38:48] le laisse justement créer son contexte,
+[00:38:50] tu vois, en le laissant se démerder
+[00:38:51] machin, là ça ils se débrouillent tous.
+[00:38:54] Enfin, ils se débrouillent, on arrive
+[00:38:55] tous les deux à un truc cool, tu vois.
+[00:38:57] Mais euh mais son sont des trucs
+[00:38:58] vraiment qui me prennent la tête. Euh
+[00:39:01] même moi, tu vois, quand je dois
+[00:39:02] l'expliquer à quelqu'un d'autre ou quand
+[00:39:03] je dois faire une nichou, tu vois, quand
+[00:39:04] j'ouvre une chou à il y a un truc qui
+[00:39:07] marche pas. Mais alors là, on a eu le
+[00:39:08] cas par exemple avec la gestion des
+[00:39:11] flots de 128. Tu vois dans LLVM. Ah
+[00:39:13] voilà. Et la gestion ? Alors non mais
+[00:39:16] Ah c'est en fait c'est genre en
+[00:39:18] gros pile tu perds euh face tu perds.
+[00:39:20] C'est-à-dire que tu vois c'est et Ah oui
+[00:39:22] alors attends au-delà de FP enfin
+[00:39:24] au-delà des flot de 80.
+[00:39:26] Alors du coup gestion des flot 128 dans
+[00:39:28] LLVM sur macOS enfin sur Darwin Arm 64
+[00:39:32] c'est ça. Bonne chance.
+[00:39:33] Du coup en fait n'existe pas. Du coup il
+[00:39:34] y a il y a le patch dans enfin il y a le
+[00:39:36] code dans l'M qui dit si Darwin 64 bit
+[00:39:38] max. Donc mais ça ça fait qu'à la fin
+[00:39:39] moi mon code il compile pas si tu veux
+[00:39:41] du tout parce qu'il dit bah non j'ai pas
+[00:39:43] le je sais pas quoi tu sais les intrins
+[00:39:45] et tout machin
+[00:39:46] et
+[00:39:48] et ça si tu veux euh bah Lia nous a aidé
+[00:39:51] vachement à aller dire bah tiens oui là
+[00:39:53] il y a un if ah ça c'est cool mais par
+[00:39:55] contre quand on a ouvert l'ichou en
+[00:39:57] l'occurrence c'était en plus combiné à
+[00:39:59] un autre bug dans l'VM qui est ouvert
+[00:40:01] depuis 2011
+[00:40:02] tu vois donc du coup ça compile pas
+[00:40:04] et tu dis ouais mais parce que moi ma ma
+[00:40:07] release elle est elle marche marche pas
+[00:40:08] du coup là, il y a pas de release du
+[00:40:09] coup parce que ça compile pas
+[00:40:10] et
+[00:40:11] et en plus donc tu tombes sur une issue
+[00:40:12] de 2011 dans L où il y a un mec en 2025
+[00:40:17] qui dit ça fait ça fait longtemps là
+[00:40:19] c'est pas faire fixé
+[00:40:21] et quand on a dû synthétiser si tu veux
+[00:40:24] ça en l'occurrence aux gens de de Zig il
+[00:40:28] y avait tellement de contexte de dire
+[00:40:29] qu'en fait c'est l'association de
+[00:40:31] compiler RT Zig avec compiler RT LLVM
+[00:40:34] dans le cas de Flow 128 machin machin tu
+[00:40:37] Tu vois, c'était tellement chargé en en
+[00:40:40] contexte que si tu as pas vécu
+[00:40:42] l'après-midi avec nous, c'est dur.
+[00:40:43] Alors, si je devais en plus te donner à
+[00:40:45] Unia, alors là c'est compliqué mais ça
+[00:40:47] tu vois c'est des problèmes qui qui qui
+[00:40:50] prennent du temps. Du coup,
+[00:40:51] moi j'ai vraiment essayé j'ai vraiment
+[00:40:52] essayé de trouver tous les points
+[00:40:53] positifs
+[00:40:56] et négatifs. Bon, les points négatifs,
+[00:40:57] il y a quand même l'éléphant au milieu
+[00:40:59] de la pièce. Je suis pas un éléphant, tu
+[00:41:00] es mignon quand même. Un
+[00:41:02] prix un peu. G
+[00:41:03] Ouais mais oh c'est bon, c'est bientôt
+[00:41:05] le summer.
+[00:41:07] Ça dépend sur quoi, hein. Mais euh Non,
+[00:41:10] [rires]
+[00:41:10] non, je peux euh qu'est-ce
+[00:41:14] qu'est-ce que je voulais dire ? Euh euh
+[00:41:16] oui, non, l'éléphant au milieu de la
+[00:41:17] pièce, c'est euh le AI slop euh sur les
+[00:41:20] mainteneurs. Enfin, toi JB, vous enfin
+[00:41:22] vous avez vous avez maintenu des
+[00:41:24] projets, mais VLC, tu dois le voir
+[00:41:25] encore plus. Déjà que les maintenurs,
+[00:41:27] ils étaient en burnout 1.0 euh avec Lia,
+[00:41:30] ils sont en non, ils sont pas en burnout
+[00:41:31] 2.0. Enfin alors nous en fait sur VLC et
+[00:41:34] ça ça a été une stratégie très il y a
+[00:41:36] longtemps en [rires] contreion
+[00:41:38] on envoie des fuck
+[00:41:39] mais exactement exactement c'est que
+[00:41:42] déjà on n'est pas sur guitubre on n'est
+[00:41:44] pas sur git la on est sur notre propre
+[00:41:46] instance
+[00:41:46] faut venir frapper fautir frapperà
+[00:41:50] tu peux voir mon guide tu
+[00:41:52] le deuxième truc c'est que en fait on a
+[00:41:54] une sille de de barbares quand même hein
+[00:41:56] qui compile je crois que sur entre les
+[00:41:58] combinaison c'est 39 architectur sinon
+[00:42:00] ta merge request tu peux même pas la
+[00:42:01] soumettre. Donc en fait déjà
+[00:42:04] ça te calme. Et ensuite nous on a un
+[00:42:07] système de bot pas par mais un bot de
+[00:42:09] très longtemps qui détexte si tu as déjà
+[00:42:11] compilé sur VLC, si tu as déjà contribué
+[00:42:13] sur VLC et te donne des informations pas
+[00:42:15] en y mais pas contextualisé en disant
+[00:42:17] est-ce que tu as bien pensé à et tu
+[00:42:18] donnes le lien sur la checklist. Donc
+[00:42:20] déjà tu vois ça ça te donc les gens qui
+[00:42:22] arrivent en slop et puis ensuite obious
+[00:42:25] flop close copilot fix j
+[00:42:29] et [rires] tu vois et déjà close quoi
+[00:42:31] donc déjà non mais attends tu es un
+[00:42:33] nouveau contributeur tu es un nouveau
+[00:42:34] contributeur faire mave
+[00:42:36] mais quoi je me fais maave [rires]
+[00:42:38] et en fait ça passe très bien et en fait
+[00:42:40] lui il est en mode sushi touche pas tu
+[00:42:42] touches pas le poisson pendant 2 ans
+[00:42:43] non mais en fait ça passe très bien
+[00:42:45] c'est qu'en fait c'est très bien mais
+[00:42:46] c'est c'est une question de politess
+[00:42:47] c'est très bien expliqué
+[00:42:49] en fait on dit "Bah en fait voilà pour
+[00:42:51] les premiers contributeurs avant de nous
+[00:42:52] lancer une request on vous conseille de
+[00:42:54] venir nous parler tu vois un truc comme
+[00:42:56] ça
+[00:42:56] même un Rytmi. Allez un Redmi
+[00:42:57] mais même un Rytmi il y a rien à ver un
+[00:42:58] RI une taille dans un Redmi pointer Non
+[00:43:01] mais de manière générale te pointer dans
+[00:43:03] un ripo que tu connais pas surtout des
+[00:43:05] gros projets tu vois qu'on beaucoup
+[00:43:07] d'inertie avec une pool request
+[00:43:10] c'est on va dire pas quoi
+[00:43:12] non mais c'est deux fois sur trois c'est
+[00:43:14] pas la bonne façon de faire
+[00:43:15] et et donc en fait
+[00:43:16] parce que tu te pointes dans une soirée
+[00:43:17] où tu connais personne et tu dis c'est
+[00:43:18] comme ça que ça marche. Les gens te
+[00:43:19] disent bah tu es gentil mais
+[00:43:21] c'est une question de ton et en fait on
+[00:43:23] c'est une question de ton c'est une
+[00:43:24] question et en fait très souvent ça n
+[00:43:26] arrivé c'est un étudiant c'est un et ah
+[00:43:28] c'est une c'est une bonne idée c'est pas
+[00:43:30] que ça comment on voulait le faire et
+[00:43:31] puis on a vu que tu as utilisé de l'IA
+[00:43:33] parce qu'il y a un point MD et cetera on
+[00:43:35] veut pas dire essaie de comprendre ton
+[00:43:36] code de le soumettre tu closes vergest
+[00:43:38] et c'est très rapide et c'est on a même
+[00:43:40] quasiment un bot qui est capable de
+[00:43:41] détecter ça et ça va très bien pareil
+[00:43:44] les issu enfin tu vois même remarque une
+[00:43:47] issue de toute façon c'est simple une
+[00:43:48] issue qui est longue, tu la closes parce
+[00:43:49] qu'en fait les gens ils écrivent pas des
+[00:43:51] issoues longues. que c'est enfin tu vois
+[00:43:52] c'est clairement et et les les tons de
+[00:43:54] phrases en fait tu prends pas trop la
+[00:43:56] tête et et franchement avec ça tu vires
+[00:44:00] en truc nous on vire 90 % du slop puis
+[00:44:03] après il y a 10 % bah en fait finalement
+[00:44:04] c'est peut-être pas mal et alors là
+[00:44:05] quand c'est pas mal tout de suite on dit
+[00:44:07] bah tiens tu devrais faire ça et cetera
+[00:44:08] c'est tout à fait gérable il faut pas
+[00:44:10] avoir peur de dire non comme d'habitude
+[00:44:13] il faut bien documenter ton projet c'est
+[00:44:16] clair et avoir une b avec le ton comment
+[00:44:18] dirais-je ça va avec le ton aussi du
+[00:44:20] projet en lui-même. C'est-à-dire que tu
+[00:44:22] vois, si tu as un truc où tu dis, tu
+[00:44:23] vois quand Linus il insulte tout le
+[00:44:25] monde, bah ça fait presque marrer les
+[00:44:28] gens. Peut-être pas poursueli qui est du
+[00:44:29] côté du mauvais côté de la barrière.
+[00:44:31] Mais euh il y a aussi un ton et ça aussi
+[00:44:34] c'est un sujet dans les communautés open
+[00:44:35] source tout court, c'est que bah ouais
+[00:44:38] c'est c'est pas évident quand tu vois tu
+[00:44:41] veux être sympa. Enfin, tu vois ceux qui
+[00:44:44] ont été burnés par le truc où en fait à
+[00:44:46] la fin ils ils essaient de faire plaisir
+[00:44:47] à tout le monde et en fait à la fin ils
+[00:44:48] font plaisir à personne. sont surchargé
+[00:44:51] et euh et ça crée des situations un peu
+[00:44:53] particulières ou quand tu as des voilà
+[00:44:54] des projets comme je sais pas quel âge
+[00:44:55] ça maintenant VLC mais plus
+[00:44:58] 25 ans
+[00:44:59] où tu dis bah non et en fait bah les
+[00:45:01] gens disent OK mais ta métaphore [rires]
+[00:45:03] tu vois même pareil la façon de dire non
+[00:45:05] c'est pas non quoi
+[00:45:07] c'est en fait on aimerait bien on pense
+[00:45:09] que c'est pas la façon de faire enfin tu
+[00:45:10] vois c'est sûr que là je te le dis non
+[00:45:12] mais en fait c'est
+[00:45:13] mais après c'est compliqué tu vois quand
+[00:45:15] quand tu as des enfin je veux dire après
+[00:45:16] c'est on fait l'open source mais il y a
+[00:45:18] il y a des fois, tu vois, c'est quand
+[00:45:20] même complexe
+[00:45:22] euh euh avant d'ailleurs les ail hein,
+[00:45:24] c'était complexe de moi ça m'arrivait de
+[00:45:26] tu vois, je faisais pourant un effort et
+[00:45:27] tout hein, tu vois. Mais il y a des fois
+[00:45:29] en fait tu dis non mais là enfin euh les
+[00:45:32] gars ils débarquent, ils te font des PR
+[00:45:35] tu vois qui sont des fois grosses. Donc
+[00:45:36] ça fait chier parce que tu vois à
+[00:45:37] l'époque de Léa, il y avait pas le Mais
+[00:45:39] ça va pas du tout, c'est pas du tout ce
+[00:45:41] qu'il faut faire, c'est pas du tout ce
+[00:45:42] que tu voulais. Une fois, deux fois, le
+[00:45:44] type il s'énerve parce que tu comprends
+[00:45:45] pas, tu il comprends pas que tu lui
+[00:45:46] dises "Non,
+[00:45:47] bah c'est pas grave. Euh ah bah oui non
+[00:45:49] mais c'est relou parce que du coup tu
+[00:45:50] vois mais sauf que tu vois c'est ce que
+[00:45:51] j'ai toujours dit sur VLC VLC et
+[00:45:54] j'explique à chaque fois
+[00:45:55] quand quelqu'un vient contribuer sur VLC
+[00:45:58] statistiquement il va pas rester. C'est
+[00:46:00] c'est clair le corps de VLC c'est 10
+[00:46:02] personnes. Il y a plus de 1000
+[00:46:03] contributeurs, c'est 1 % des gens. Donc
+[00:46:05] la personne qui arrive et donc bah les
+[00:46:08] les la qualité elle est hyper difficile
+[00:46:12] à l'entrée. Le code il doit être une
+[00:46:13] certaine qualité. C'est une des raisons
+[00:46:15] par exemple pour laquelle on utilise du
+[00:46:16] C. C'est beaucoup plus facile de checker
+[00:46:18] la qualité du C ou la mauvaise qualité
+[00:46:20] du C. On va pas troller sur les langages
+[00:46:22] tout de suite, mais c'est un langage qui
+[00:46:24] est assez simple. Finalement, il y a 29
+[00:46:25] keywords et donc tu arrives et tu fais
+[00:46:27] bah non, ça on sait que ça marche pas,
+[00:46:28] ça on sait que ça marche pas et cetera.
+[00:46:30] Et tu as plein de chèqus que que tu as
+[00:46:31] pris [grognement]
+[00:46:33] mais c'est on revient sur le problème si
+[00:46:35] tu comprends ce que tu as fait tu es ton
+[00:46:37] code. Et là par exemple, on a eu
+[00:46:39] effectivement primit pour les drive by
+[00:46:41] si si les gens ils débarquent tu vois,
+[00:46:44] ils viennent juste faire une contribu et
+[00:46:45] après ils se tirent. Bah alors là
+[00:46:46] l'incentive du slop, elle est x 12000 en
+[00:46:49] fait.
+[00:46:49] Et bah ouais mais justement par exemple
+[00:46:50] nous ça nous arrivé symétrie, tu vois
+[00:46:52] des
+[00:46:53] en ce moment par exemple Félix c'est ce
+[00:46:54] qu'il fait c'est qu'il reprend des
+[00:46:56] anciennes merch request plutôt
+[00:46:57] intéressantes enant terme de feure qui
+[00:46:58] ont mal été fait et réutilise Lia mais
+[00:47:01] comme lui c'est un développeur VLC
+[00:47:02] depuis 25 ans.
+[00:47:03] Ah ça c'est une bonne idée.
+[00:47:04] Il reprend et donc c'est ce qu'on disait
+[00:47:05] tout à l'heure c'est reprendre des
+[00:47:07] anciennes mer request. On reprend plein
+[00:47:08] de trucs. Moi j'ai moi je faisais ça
+[00:47:10] pendant pendant très longtemps en fait.
+[00:47:11] Les gens quand ils disparaissaient au
+[00:47:12] bout de 3 mois, je reprenais leur
+[00:47:13] Merquest, je gardais leur autorship
+[00:47:14] parce que je m'en fichis, j'avais déjà
+[00:47:16] une milliard de commit et et je faisais
+[00:47:18] ça. Sauf que là, il le fait avec de l'IA
+[00:47:19] et donc c'est bien mais il faut si
+[00:47:22] jamais tu commences à te compromettre
+[00:47:24] sur ta qualité, tu t'en sortiras pas
+[00:47:26] parce que tu vas massacrer ta dette
+[00:47:27] technique et surtout tu donnes un
+[00:47:28] mauvais message. Donc utiliser de l'IA,
+[00:47:30] d'accord, mais tu maîtrises ton code.
+[00:47:32] Tu dis "C'est une question de ton. Tu
+[00:47:33] parlais de sushi, tu vois ? Et ben
+[00:47:35] voilà, c'est c'est une question de ton.
+[00:47:36] Tu touches pas le ton avant. Mais moi
+[00:47:38] enfin peut-être que peut-être que c'est
+[00:47:40] l'âge les garage mais moi plus le tu en
+[00:47:42] passe en fait plus je me rends compte
+[00:47:43] que c'est vraiment une histoire Ouais.
+[00:47:44] 100 % de ton. C'est comment tu te
+[00:47:46] pointes tu te pointes dans des dans des
+[00:47:49] dans des dans des univers que tu connais
+[00:47:50] pas avec des gens dont c'est le
+[00:47:51] quotidien de vivre avec ce truc là. Euh
+[00:47:55] bah il y a une forme de voilà à Rome
+[00:47:57] fait comme les Romains euh tu vois et du
+[00:48:00] coup parce que eux ils sont coincés
+[00:48:01] après. Enfin, tu vois,
+[00:48:02] d'ailleurs, ça me fait rire, ça a rien à
+[00:48:03] voir, mais c'était une anecdote
+[00:48:04] politique. Alors, je me souviens plus,
+[00:48:05] c'était qu'homme politique, mais il
+[00:48:06] voulait mettre des les faire du fer
+[00:48:09] routage. En gros, il voulait que les les
+[00:48:11] camions arrêtent de de passer sur les
+[00:48:12] routes nationales en France. Et il a été
+[00:48:14] allé voir la CGT conducteur là, il leur
+[00:48:17] a dit "Bon, comment je fais pour mettre
+[00:48:18] tous les camions en Belgique sur des
+[00:48:20] trains pour aller directement en Espagne
+[00:48:22] ?" Tu vois, combien de temps ça prend,
+[00:48:23] combien ça coûte, tu vois ? il il
+[00:48:24] raconta, je me suis plus qu'un homme
+[00:48:25] politique et il y a le directeur de la
+[00:48:27] CGT apparemment qui se lève et qui dit
+[00:48:30] bah ça dépend qui demande tu vois
+[00:48:32] [rires]
+[00:48:32] ça qui demande tu vois c'est un peu
+[00:48:34] c'est un peu c'est un peu ça quo mais
+[00:48:35] c'est exactement ça regarde l'exemple et
+[00:48:36] nous mais même avant l'IA c'était le
+[00:48:38] même problème sur la contribution open
+[00:48:39] source un mec qui arrive qui fait oh là
+[00:48:41] là j'ai trop une superbe idée on
+[00:48:43] pourrait alors une des blagues dans VLC
+[00:48:45] c'était la la aller dans la frame
+[00:48:48] précédente qui est un problème qui dans
+[00:48:51] le cas simple est très simple et dans le
+[00:48:52] cas complet est un problème quasiment NP
+[00:48:54] compl Quoi ? Des Bam,
+[00:48:55] desfram de tous les formats et cetera.
+[00:48:57] Donc ça peut être un problème que tu
+[00:48:58] résous en
+[00:49:00] allez 2 he pour quelqu'un qui comprend
+[00:49:02] pas ce qu'il fait et puis bah ça nous a
+[00:49:03] pris 10 ans pour le faire quoi. Etth
+[00:49:07] il y a combien de fois on a eu un mec
+[00:49:09] qui fait "Bon de toute façon vous êtes
+[00:49:10] vraiment tous des tocar les des dev de
+[00:49:11] VLC, moi j'ai résenvoie une merde
+[00:49:14] request. Qu'est-ce que tu fais ? Écoute
+[00:49:16] mec, je ne te dois rien. Tu vois, à un
+[00:49:18] moment, nous on c'est notre temps libre,
+[00:49:20] je ne te dois rien. Et après tu as des
+[00:49:22] mecs qui font bah écoute, moi ça
+[00:49:24] m'intéresserait de passer sur le sujet.
+[00:49:25] Et d'ailleurs, tu en as de plus en plus
+[00:49:26] des gens qui vont sur des issues et qui
+[00:49:28] disent "Moi, ça m'intéresserait de
+[00:49:30] bosser sur ce projet pour ça marche bien
+[00:49:32] pour ça."
+[00:49:33] Et là, tu vois, pour trouver des fatures
+[00:49:34] et cetera et le mec il ou la nana
+[00:49:36] d'ailleurs arrive et te dit "ça
+[00:49:38] m'intéresserait", tu lui dis "Bah tiens,
+[00:49:40] regarde ça où il faudrait pas." Tu
+[00:49:41] donnes trois des idées, il revient avec
+[00:49:43] une merquest, il fait "Bah bonjour, je
+[00:49:44] suis nouveau sur le projet. Je suis pas
+[00:49:46] très sûr de moi. Je me suis un peu
+[00:49:47] demandé euh voilà le premier jet, il le
+[00:49:49] marque en draft, tu vois. Bah en fait,
+[00:49:51] tu vois le le ton, il y en a un, tu as
+[00:49:53] envie de l'aider et l'autre, tu as envie
+[00:49:54] de lui mettre une tarte.
+[00:49:55] Mais mais il y avait aussi ce côté-là un
+[00:49:56] peu de les projets open source pour
+[00:49:58] beaucoup. Ça dépend des projets de la
+[00:49:59] taille mais c'était parfois les def
+[00:50:01] débutants, les Google summer of code ou
+[00:50:03] tu vois pour aussi apporter une
+[00:50:05] contribution apprendre à coder sur un
+[00:50:06] projet en contribuant un truc cool là
+[00:50:08] avec des sharew enfin c'est pas spécial
+[00:50:11] c'est pas spécial
+[00:50:14] il y a il y a un influ de bah c'est
+[00:50:16] ghost ils ont carrément tu peux pas
+[00:50:18] envoyer pour request il faut être white
+[00:50:19] listé tu vois tu peux pas faire projets
+[00:50:22] haut niveau entre guillemets des projets
+[00:50:23] très populaires
+[00:50:24] popula
+[00:50:25] donc bah il y a beaucoup de d'inbound en
+[00:50:27] en fait. Et donc quand tu peux plus
+[00:50:29] gérer l'inbound, bah et alors le
+[00:50:31] problème c'est pas tant l'inbound, le
+[00:50:32] problème c'était le selon eux hein, le
+[00:50:34] gaspillage de temps euh lié à l'inbound
+[00:50:38] qui appelle ça les drive by pull pour
+[00:50:39] request. C'est le gars il débarque, il a
+[00:50:40] tiens hop la patate chaude, tu te
+[00:50:43] démerdes. parce que parce que là si vous
+[00:50:44] parlez de VLC ou de Gostiic qui sont des
+[00:50:46] projets un peu d'élite euh même sils
+[00:50:49] ouverts à la contribution, ils sont
+[00:50:50] plutôt euh sympa en tant que personne,
+[00:50:52] mais mais sinon quand même dans les
+[00:50:54] milieux open source, les mainteneurs de
+[00:50:55] petits projets ou seul, ils sont quand
+[00:50:57] même c'est connu qu'il y a un certain
+[00:50:58] burnout des mainteneurs ni les moyens ni
+[00:51:00] le temp sur VC en fait. Mais c'est en
+[00:51:02] fait
+[00:51:03] le travail et c'est un travail global et
+[00:51:05] que je dis à chaque fois, c'est il faut
+[00:51:08] enfin quelle que soit la taille de ton
+[00:51:10] projet, tu as toujours plus à faire. En
+[00:51:12] fait, c'est à toi en tant que mainteneur
+[00:51:14] de turn it down, quoi. Et c'est-à-dire
+[00:51:17] que tu bah tu ralentis et tu ralentis
+[00:51:19] les fitures et tu dis c'est comme ça et
+[00:51:21] et tu n'as pas peur. Moi ça m'est arrivé
+[00:51:23] à un moment j'ai je maintiens encore
+[00:51:25] plein de bibliothèques de dire "Écoutez
+[00:51:26] moi je fais pas de rele moi là si vous
+[00:51:27] voulez vous forquez mais moi j'ai j'ai
+[00:51:30] pas le temps."
+[00:51:31] Go fork yourself. Mais ouais, mais c'est
+[00:51:33] c'est OK de dire ça
+[00:51:35] et je suis désolé parce qu'en fait
+[00:51:36] un un programme open source et pas open
+[00:51:39] source, il n'a plus de bug le jour où il
+[00:51:41] a plus d'utilisateur. Tu as toujours des
+[00:51:42] trucs à faire donc c'est une question de
+[00:51:44] de
+[00:51:44] non sauf Tex qui est le projet qui a qui
+[00:51:47] a fini.
+[00:51:48] Alors donc ça se dit tech hein parce que
+[00:51:50] c'est un KY et pas un X mais bon euh
+[00:51:52] mais bon tu es gentil hein.
+[00:51:53] Bah ouais mais
+[00:51:54] ils ont dit on a fini.
+[00:51:55] Ouais et il a dit ce programme est
+[00:51:56] complet. C'est fini
+[00:51:57] c'est fini. Et maintenant il a décidé
+[00:51:58] que tous les bugs étaient faisaient
+[00:51:59] partie de la spec. [rires]
+[00:52:02] En fait, it's a you problem quoi. C'est
+[00:52:04] l'utilisateur le bug. C'est
+[00:52:05] Ah, c'est génial. C'est génial.
+[00:52:07] Mais mais blagues à part là-dessus en
+[00:52:09] fait c'est les gens qui vont vraiment se
+[00:52:13] faire slopifier et hors sécurité, hors
+[00:52:16] problème de sécurité hein, parce que le
+[00:52:18] problème de sécurité c'est un peu
+[00:52:19] différent en fait.
+[00:52:21] Imagine qu'il y aurait eu 1 million de
+[00:52:23] singes en face en train de coder
+[00:52:24] n'importe quoi, il aurait le même
+[00:52:26] problème. Il faut et c'est important
+[00:52:27] pour les les les les maintenurs open
+[00:52:30] source de de limiter le tsunami, de dire
+[00:52:32] "Attendez, non et c'est normal, il faut
+[00:52:34] apprendre à dire non." Mais justement
+[00:52:35] là, je prends l'exemple quelques
+[00:52:36] projets. La jazz band c'est un projet 71
+[00:52:39] projets pyon 10 ans d'existence, ils
+[00:52:41] viennent de dire modèle où tout le monde
+[00:52:42] pouvait contribuer, il disait "On
+[00:52:44] accepte tout, ils viennent de tout
+[00:52:45] fermer." Tu vois CL, tu vois Daniel
+[00:52:48] Steinberg qui vient de dire il avait un
+[00:52:49] système de bug bountti, il disait bon il
+[00:52:51] y en a marre, on recevait que du AI
+[00:52:52] slop, il y avait ça c'est sur la c'est
+[00:52:54] justement sur Attends, le point SQ est
+[00:52:56] différent.
+[00:52:56] Ouais mais bon, il a quand même fermé il
+[00:52:58] a quand même fermé le truc, tu vois. TL
+[00:52:59] dr fermeture automatique des pierres
+[00:53:01] externes, not JS au camel patch massif
+[00:53:03] de 10000 lignes qui ont prouvé des
+[00:53:04] débats existentiels dans les maintenurs.
+[00:53:07] C'est dire apprends à dire non. Non mais
+[00:53:08] Zig, ils ont carrément une strict euh no
+[00:53:11] AI policy. Si tu es soupçonné que c'est
+[00:53:14] de l'AI, tu te fais ban.
+[00:53:15] D'accord. Donc OK. Parce que soupçonné,
+[00:53:18] ouais parce qu'il y a eu il y a eu le
+[00:53:19] cas justement, je crois que c'est chez
+[00:53:20] Linux en ce moment, c'est euh Sacha
+[00:53:23] Levin qui apparemment qui un des
+[00:53:24] contributeurs qui a fait une une PR mais
+[00:53:28] en ne disant pas que s'il y avait de
+[00:53:30] l'IA dedans parce qu'en gros LDUX, ils
+[00:53:32] ont politique mais en disant pas qu'il y
+[00:53:34] avait là dedans et en fait finalement il
+[00:53:36] y en avait et ça a mis un débat. Mais
+[00:53:37] parce que mais tu tu défends pas ton
+[00:53:40] code. Défends ton code, hô ton code,
+[00:53:42] sois honneur de ton code, assume, assume
+[00:53:45] ce que tu fais et quand tu dis bah non,
+[00:53:47] on narrive plus, c'est ce que je te dis.
+[00:53:48] Quand ça va plus et ben tu fermes les
+[00:53:50] vannes. Tu n'as pas d'obligation et ça
+[00:53:52] c'est important, on est tu es tu es un
+[00:53:54] adulte, tu n'as pas d'obligation envers
+[00:53:57] des gens qui sont random. S'ils sont pas
+[00:53:59] contents, ils forquent. Mais à un moment
+[00:54:01] ta santé mentale, elle est plus
+[00:54:02] importante que le reste. Et et ça, je
+[00:54:05] suis obligé de le répéter tellement à
+[00:54:06] tellement de maintenur open source.
+[00:54:08] C'est normal quoi. Ouais, je deviens
+[00:54:09] vieux, tu vois, j'ai les cheveux blancs
+[00:54:10] maintenant et cetera. Mais en général,
+[00:54:12] c'est tout à fait gérable et puis
+[00:54:13] surtout tu vas utiliser de l'IA pour
+[00:54:14] fight au lia. C'està dire OK bah toutes
+[00:54:16] les mer request qui ressemblent à de
+[00:54:17] Lia, tu vas entraîner Lia qui va et
+[00:54:19] automatique close tu vois et tu voir tu
+[00:54:22] auras un petit bot qui va te poser les
+[00:54:23] questions sur ton code si tu es pas
+[00:54:24] capable de répondre à les questions sur
+[00:54:26] ton code il y a plein d'outils. C'est
+[00:54:27] pour ça que je te dis que ça va être
+[00:54:28] difficile. C'est ce que je dis en
+[00:54:29] introduction. ça va être difficile
+[00:54:30] pendant un ou 2 ans et puis tu vas
+[00:54:31] t'adapter. Euh, il y a quand même la
+[00:54:34] vraie question qui est la partie sur la
+[00:54:35] partie CQ et là la partie sére.
+[00:54:39] Après, c'est quand même cool. Moi, je
+[00:54:40] trouve que il y ait des gens qui
+[00:54:42] explorent l'extrême de ça parce que je
+[00:54:46] préfère que on aille trop loin et qu'on
+[00:54:49] poule back queon découvre jamais. Tu
+[00:54:51] vois, nous à ZML, moi j'ai j'ai on a eu
+[00:54:54] des bonnes expériences, des mauvaises
+[00:54:55] expériences avec Lia, mais j'ai dit on
+[00:54:58] essae quand même enfin je préfère qu'on
+[00:55:00] aille trop loin et qu'on revienne que
+[00:55:02] l'inverse parce qu'au moins on aura
+[00:55:05] exploré quoi. J'ai pas envie qu'on soit
+[00:55:07] dans un truc. Par contre, il y a
+[00:55:09] clairement des trucs où Ouais, ça va pas
+[00:55:11] du tout, tu vois. Même si ça fait du
+[00:55:12] code qui marche et tout, ça ne va pas du
+[00:55:15] tout, tu vois. Et même d'ailleurs, d'un
+[00:55:16] point de vue organisationnel
+[00:55:19] euh ça pose des des des soucis parce que
+[00:55:23] du coup, tu te dis "Mais attends, là en
+[00:55:25] fait personne ne comprend ce qu'il fait,
+[00:55:27] tu vois dans alors ça peut être fine ou
+[00:55:29] pas fine, ça c'est un autre débat mais
+[00:55:32] il y a des moments où c'est pas fine du
+[00:55:34] tout, tu vois. C'est pas une commodité
+[00:55:36] ce qu'on est en train de faire ou ce
+[00:55:37] qu'on est en train de faire qui paraît
+[00:55:38] tout petit à des implications qui sont
+[00:55:40] énormes sur le reste des fois même de
+[00:55:41] l'architecture, du programming model,
+[00:55:42] des genres de truc. Euh mais par contre,
+[00:55:45] c'est quand même cool d'avoir été au
+[00:55:47] moment où on s'est dit "Ah non là là,
+[00:55:50] j'ai mis trop de Nutella là, je suis
+[00:55:51] malade." [raclement de gorge] C'est il
+[00:55:52] faut mettre du pain un peu quand même.
+[00:55:53] Voilà [rires] pour aller avec mon
+[00:55:55] Nutella.
+[00:55:56] Tu alternes, tu vois, tu cherches.
+[00:55:58] Et ta mayonnaise, tu la mets entre le
+[00:56:00] Nutella et finir mon pain. Pain et je
+[00:56:03] conseille pain beurre salé. Nutella. Euh
+[00:56:05] voilà, ça fait du bourlet mais c'est
+[00:56:07] c'est ce qu'on dit. Il y a que deux
+[00:56:08] types de beurre hein. [rires] Le beurre
+[00:56:10] et le beurre doux.
+[00:56:13] [rires]
+[00:56:14] C'est les
+[00:56:14] les bretons aimeraient pas aimer pas en
+[00:56:17] plus.
+[00:56:18] Voilà. Mais c'est pour ça. Non et mais
+[00:56:19] donc euh donc mais plein de projets open
+[00:56:21] source en ce moment donc ont des
+[00:56:22] politiques et discutent. Il a autorisé
+[00:56:24] mais il faut mettre je crois que pour
+[00:56:26] les NU c'est un assisted by. Il faut un
+[00:56:27] tag spécifiquement pour dire attention
+[00:56:29] il y a dedans il structure il y en a qui
+[00:56:31] l'interdisent complètement il y en a qui
+[00:56:32] disent interdiction. Moi moi j'ai été
+[00:56:34] dans des bah dans les cos musique qui
+[00:56:36] sont très anti
+[00:56:38] et j'ai été ouvrir des issou en disant
+[00:56:40] voilà j'ai eu ce problème là j'ai fait
+[00:56:43] par contre j'ai j'ai disclose avec voilà
+[00:56:45] c'était à l'époque Gemini et tout m'a
+[00:56:47] trouvé une manière parce que c'était une
+[00:56:48] grosse code base un truc bien relou puis
+[00:56:50] je voulais pas venir à poil quoi. Tu
+[00:56:51] vois, ça m'a débloqué
+[00:56:54] mais c'était même pas une PR, c'était
+[00:56:55] dans l'ichu. J'avais mis le le j'avais
+[00:56:56] mis le dif, tu vois en mode
+[00:56:58] qu'est-ce que je fais ? Et à la fin, tu
+[00:56:59] poses la question qu'est-ce que je fais
+[00:57:00] ?
+[00:57:00] Voilà, qu'est-ce que je fais ? Mais du
+[00:57:01] coup, moi aussi maintenant Lia m'a donné
+[00:57:03] permis d'avoir un petit peu plus de
+[00:57:04] contexte. Donc quand je rentre dans la
+[00:57:05] discussion, je dis juste "Bonjour, les
+[00:57:07] unions dans translate marche pas ou des
+[00:57:09] trucs comme ça." J'ai un peu plus de
+[00:57:10] contexte. Ah oui, c'est le donc la
+[00:57:12] conversation est un petit peu plus haut
+[00:57:13] niveau.
+[00:57:14] Et tu t'es fait envoyer bou ou pas ?
+[00:57:17] Et le et d'ailleurs le créateur du
+[00:57:19] projet, il a répondu dans les 2 heures
+[00:57:21] avec non pas une répli, il a dit "Bon
+[00:57:23] bah c'est fixé avec le commit, il avait
+[00:57:25] fixé le truc à sa je me s je me sentais
+[00:57:26] un peu mal parce que j'ai j'avais pas
+[00:57:29] d'urgence si tu veux mais par contre par
+[00:57:31] ce qui était marrant c'est il a vu Steve
+[00:57:33] il a fait ou là là
+[00:57:33] ouais voilà non mais ce qui était
+[00:57:35] marrant par contre c'était que la son
+[00:57:36] comi à lui n'avait rien à voir [rires]
+[00:57:39] avec mon truc donc j'étais un peu mal
+[00:57:41] mais bon j'ai été et globalement tu vois
+[00:57:44] c'est comme tout c'est le C'est
+[00:57:45] l'intention
+[00:57:47] euh des street policy, c'est parce qu'on
+[00:57:50] met des policiers mais la vérité c'est
+[00:57:51] que quand il y a des bonnes intentions
+[00:57:52] et qu'il y a le bon, les gens ils sont
+[00:57:53] c'est pas des
+[00:57:54] lui il a dit "Ah mais oui mais tiens, ça
+[00:57:56] me rappelle un truc, je me souviens bien
+[00:57:58] c'est tu as déjà donné un exemple et et
+[00:58:01] tu avances et puis bah là c'est pour les
+[00:58:03] projets structur, il y a quand même une
+[00:58:04] armée de maintenur de petits projets
+[00:58:05] utilisés par plein de gens avec plein de
+[00:58:07] com pas le temps l'énergie
+[00:58:10] l'argent." Ouais, mais c'est vrai que
+[00:58:12] pour c'est ce que c'est mais c'est le
+[00:58:13] problème pour les petits projets open
+[00:58:15] source comme c'est vrai pour les petits
+[00:58:17] projets au propriétaire. Les petits les
+[00:58:19] petits projets propriétaires, ils vont
+[00:58:20] voir plein de problèmes pour la même
+[00:58:22] raison, c'est qu'ils sont pas assez, ils
+[00:58:24] sont sur des petites codeb
+[00:58:26] et donc qui vont risquer soit de perdre
+[00:58:28] leur business parce que des gens vont se
+[00:58:29] dire bah je peux reconnaître leur fature
+[00:58:31] et rajouter la feature dont j'ai besoin.
+[00:58:33] Voilà. Donc voilà,
+[00:58:34] même les projets même les gros projets
+[00:58:36] proprios, tu vois. Nous, on a des des en
+[00:58:37] ce moment, on a des grosses pull request
+[00:58:39] sur XLA. Le un gros c'est le c'est le
+[00:58:41] compiler de Google qui fait tourner tout
+[00:58:43] Gemini, tous les TPU, tous les trucs
+[00:58:44] comme ça. Donc c'est des des grosses
+[00:58:46] enfin c'est des grosses c'est des c'est
+[00:58:47] des bugs mais c'est des gros bugs qu'on
+[00:58:49] les nous a permis de trouver la la route
+[00:58:51] cause au final. Mais le truc c'est que
+[00:58:53] les gens en face donc tu dirais c'est
+[00:58:55] chez Google tu vois ils sont staffés
+[00:58:57] machin machin et ils sont overworked tu
+[00:59:00] vois il y a une énorme disymétrie
+[00:59:01] d'ailleurs entre les tailles de projet
+[00:59:03] et souvent et les gens qui sont qui les
+[00:59:04] réglés mais par contre du coup quand tu
+[00:59:05] viens tu arrives avec le bon niveau de
+[00:59:07] contex pour moi c'est pas une question
+[00:59:08] d'op source ou pas c'est une question de
+[00:59:09] juste
+[00:59:11] taille et et pour moi les deux gros
+[00:59:13] sujets qui sont vraiment compliqués à
+[00:59:14] gérer avec l'IA pour l'open source c'est
+[00:59:17] la sq
+[00:59:19] justement
+[00:59:19] justement et le deuxième sujet c'est le
+[00:59:21] problème de business, c'est qu'en fait
+[00:59:23] l'IA détruit un des business modèles les
+[00:59:26] plus classiques de l'open source qui est
+[00:59:28] le bug multi
+[00:59:31] de de projets open source. Donc il y a
+[00:59:33] plein alors je vous j'ai j'ai je fais un
+[00:59:36] cours sur les business model de l'open
+[00:59:37] source un de ces qu je vous le donnerai
+[00:59:39] mais
+[00:59:39] on fera l'épisode dessus parce que je
+[00:59:40] fais un vrai sujet acheter la formation
+[00:59:43] formation de à 18h comment vivre de son
+[00:59:46] projet fait un live donc allez-y il fait
+[00:59:49] un zoom pardon il fait un zoom
+[00:59:51] vous êtes dur les gars mais bon ok
+[00:59:52] comment commence avec un seul eur j'ai
+[00:59:55] j'ai créé 40 projets open source qui me
+[00:59:56] rapportent [rires] les 100000 € par
+[01:00:00] ma villa à Bali
+[01:00:01] tu as plein de projets donc tu as Le
+[01:00:03] classique, c'est la double licence à la
+[01:00:05] cute, à la Kyber par exemple. tu as eu
+[01:00:08] beaucoup de choses notamment sur les un
+[01:00:10] peu des services en ligne. C'était ce
+[01:00:11] qu'on appelait du corps open core et
+[01:00:14] avec des extension propriétaire et
+[01:00:16] notamment tu vois tuas tu as un corps
+[01:00:18] qui est complètement open source, tu as
+[01:00:20] beaucoup d'extensions qui sont communes,
+[01:00:22] donc par exemple éclipse et puis tu as
+[01:00:25] quelques features très très importantes
+[01:00:26] qui sont clut source et tu payes. Et en
+[01:00:28] général dans ces trucs là, c'est la
+[01:00:30] connexion, l'active directory,
+[01:00:33] des plus de télémétrie et de de truc,
+[01:00:37] voilà,
+[01:00:38] des statistiques et puis l'intégration à
+[01:00:42] exchange. Ce business model là, il va se
+[01:00:45] faire massacrer dans les prochaines
+[01:00:46] années parce que tu reprends l'open core
+[01:00:48] et puis tu arrives et tu fais "H
+[01:00:50] code-moi juste l'extension qui va bien
+[01:00:52] avec l'active directory." Et en fait ça
+[01:00:54] c'est vraiment un truc qui a été fait
+[01:00:55] tellement de fois que
+[01:00:57] D'accord. Donc le commercial open
+[01:00:59] source, le cost là. Donc le commercial
+[01:01:01] open source qui travaille sur de l'open
+[01:01:02] core, que ce soit de l'opencore par un
+[01:01:04] éditeur ou par une fondation, il faut
+[01:01:07] que les extensions soient très très
+[01:01:08] spécifiques. Genre oui mais là c'est la
+[01:01:10] connexion avec ce soft de l'industrie
+[01:01:13] qui est important mais toutes les
+[01:01:14] connexions avec les trucs les plus
+[01:01:15] courants. C'estàd
+[01:01:16] encore mec hein. Moi j'ai
+[01:01:18] parce que moi j'ai j'ai branché j'ai
+[01:01:19] branché le binary Ninja MCP
+[01:01:22] ça fait ça fait peur. Et donc
+[01:01:24] effectivement donc là tout ce business
+[01:01:26] model qui dans le monde euh du SAS et
+[01:01:30] des start-ups euh l'équivalent c'était
+[01:01:31] donc euh euh du fremium, c'est-à-dire
+[01:01:33] que tu tu as un SAS et la première truc
+[01:01:35] c'est gratuit et tu rajoutes les trucs
+[01:01:37] et ben ce business- làà il est il se
+[01:01:39] fait vite déchirer parce que euh là tu
+[01:01:42] vas demander à Lia de faire les
+[01:01:43] extensions et c'est encore pire que ça
+[01:01:44] c'est que tu vas faire des extensions
+[01:01:47] vraiment spécifiques à ton use case.
+[01:01:48] C'estàd qu'en fait toi tu voulais tu
+[01:01:49] voulais ton active directory. Ouais mais
+[01:01:50] en fait ce que tu voulais c'est aussi
+[01:01:51] une intégration que quand la personne
+[01:01:53] était dans ce groupe là de l'active
+[01:01:55] directorique tu activé un fl
+[01:01:56] supplémentaire et donc voilà donc ça
+[01:01:58] c'est un vrai problème de business sur
+[01:02:00] l'open source mais il y a un nouveau
+[01:02:02] modèle open source que tu négliges qui
+[01:02:04] est un autre modèle de commercial open
+[01:02:06] source c'est de se faire racheter son
+[01:02:07] projet open source par une boîte de l
+[01:02:09] open rachète VLC voilà [rires]
+[01:02:12] je l'ai vash je l'ai vu là sur Bun sur
+[01:02:14] Vopique a racheté Bun en décembre voilà
+[01:02:17] Open a racheté Astral donc
+[01:02:19] après racheter Astral Open il rachè open
+[01:02:21] cl. Non mais il rachète le le projet
+[01:02:22] comme avant avant comme qu'on
+[01:02:24] sponsorisait, on mettait beaucoup
+[01:02:25] d'argent sur un projet pour maîtriser
+[01:02:27] voilà maîtriser la R map. Donc il
+[01:02:29] rachète les communautés dev mais eux là
+[01:02:30] tu vois pareil c'est un certain type
+[01:02:32] d'opur c'est de l'open source qui font
+[01:02:34] des tools de développement qui sont
+[01:02:36] utilisés pour tous les autres. Tu vois
+[01:02:38] tous les packagers
+[01:02:41] node réécrit en Rust réécrit en Z réussi
+[01:02:44] en machin. Voilà tous les outils de
+[01:02:46] développement Python.
+[01:02:48] Mais c'est quand même un certain nombre
+[01:02:49] de projets open sour quel problème sur
+[01:02:51] les trucs récré en zig. Je je
+[01:02:53] je sais pas mais tu es pas assez mur
+[01:02:54] pour savoir ce que c'est le zig. Je
+[01:02:55] t'explique la prochaine fois.
+[01:02:56] Non mais pareil j'étais à à Cubecon là
+[01:02:58] il y a un mois et pareil Lang Fuse ça
+[01:03:00] fait partie d'un projet d'une boîte
+[01:03:01] maintenant. Enfin ils ont racheté ils
+[01:03:02] ont pris le maintenur ils ont pris tout
+[01:03:03] enfin tu vois. Donc il y a cet aspect la
+[01:03:05] bataille pour la communauté des
+[01:03:06] développeurs mais c'est des modo
+[01:03:08] est-ce que ça a été racheté pour parce
+[01:03:09] que ça voilà le bateau coulait ou pas
+[01:03:12] c'est pas le but de faire Ouais
+[01:03:13] il y a une double lecture au truc
+[01:03:15] mais juste pour finir donc sur l'aspect
+[01:03:16] SQ parce que là eu le cas alors la SQ
+[01:03:19] dans les projets open source c'est un
+[01:03:20] vrai sujet il y a eu le la sortie de
+[01:03:22] mythos avec voilà Mythos myth on sait
+[01:03:25] pas trop mais
+[01:03:26] qui disent qu'ils ont trouvé des failles
+[01:03:27] de FFM 16 ans des failles dans Freebra
+[01:03:31] dans
+[01:03:31] ton code JB ton ils t'ont
+[01:03:33] Jean évidemment mais mais et d'ailleurs
+[01:03:35] si tu écoutes bien Daniel de Cur que je
+[01:03:37] connais bien lui son problème dia et di
+[01:03:40] slop c'est pas sur les merge request
+[01:03:42] c'est pas sur les issu c'est sur les
+[01:03:44] reports de sécurité et c'est vrai que on
+[01:03:47] a une quantité de report et ça nous on
+[01:03:49] le voit sur VLC et on le voit sur FFMPEG
+[01:03:51] des gens qui arrivent à faire attends
+[01:03:53] voyez n'importe quoi, tout et n'importe
+[01:03:55] quoi. Et comme la la communauté de la
+[01:03:57] sécurité, elle est complètement toxique
+[01:04:00] depuis quand même un bout de temps, si
+[01:04:02] tu les écoutes, toutes les failles de
+[01:04:04] sécurité, c'est entre CVSS 9 et 10, tu
+[01:04:07] vois, toutes les failles de sécurité. Un
+[01:04:09] grave problème avec Google là-dessus.
+[01:04:11] D'ailleurs,
+[01:04:11] Ouais, bah on s on a eu un gros fight
+[01:04:13] là-dessus justement avec Google. Euh
+[01:04:16] en fait, les mecs de la sécurité, ils
+[01:04:18] sont adver ils sont euh euh ils ont une
+[01:04:21] incitation incentivé, ils ont une
+[01:04:23] incitation très très forte à trouver des
+[01:04:25] failles de sécurité. Tu trouves une
+[01:04:26] faille de sécurité, tu mets ton nom en
+[01:04:28] gros, tu réserves un nom de domaine, tu
+[01:04:30] trouves un nom à ta faille de sécurité,
+[01:04:32] euh tu vas tu appes à Google, tu as du
+[01:04:34] bug banty, tu as de l'argent mais tu as
+[01:04:36] pas un centime pour aller résoudre la
+[01:04:38] fauille de sécurité. Et donc en fait, il
+[01:04:40] y a il y a une sorte de ballooning et
+[01:04:41] puis surtout tu vends du pen test et tu
+[01:04:43] vends de la peur. Attention, il y a des
+[01:04:44] failles bois bois bois bois. Mais tu as
+[01:04:46] la cette toute cette industrie de la SC
+[01:04:48] n'a pas travaillé à résoudre les
+[01:04:50] failles. Il y a aucun quasiment aucun
+[01:04:52] business model, aucun aucun argent aller
+[01:04:54] trouver tes failles. On est à à réparer
+[01:04:56] tes failles. On te même d'ailleurs les
+[01:04:57] pen testers, ils viennent te dire où
+[01:04:58] sont tes failles mais ils sont pas là
+[01:04:59] pour t'aider à réparer. Donc en fait euh
+[01:05:02] et là avec Lia, c'est encore pire. en a
+[01:05:04] des milliers et c'est pour ça que Daniel
+[01:05:06] il a coupé dans le cœur en disant plus
+[01:05:07] de report de sécurité par L
+[01:05:09] parce que donc il y a eu le enfin dans
+[01:05:11] Mythos donc il y a eu plein de
+[01:05:12] communiqués de presse comme quand ils
+[01:05:13] ont trouvé plein de failles quelques
+[01:05:14] failles euh quelques failles zéro D
+[01:05:17] enfin tu vois quelques trucs un peu
+[01:05:18] sérieux mais là c'est Marcus c'est un
+[01:05:20] mec de la communauté la communauté cyber
+[01:05:22] à cœur qui j'aime bien il fait un je
+[01:05:25] crois je sais plus s'il parle de la
+[01:05:26] faille de de de FFM PEG ou de Freeb il
+[01:05:29] dit en gros c'était une faille ça
+[01:05:30] faisait cracher le système mais c'était
+[01:05:31] pas d'exécution de code à distance donc
+[01:05:33] c'est pas non plus une faille
+[01:05:34] incroyable.
+[01:05:34] Oui. Après bon
+[01:05:35] et il disait juste que Claude dit que ça
+[01:05:38] a coûté 20000 dollars de compute, tu
+[01:05:39] vois donc enfin moins de 20000 dollars.
+[01:05:41] Donc il dit moins de 20000 ça veut dire
+[01:05:42] 20000 déjà. Voilà, il dit vu qu'il est
+[01:05:45] subventionné, il estime que c'est 40000
+[01:05:46] dollars de vrais compute, tu vois, de
+[01:05:48] vrais computer. Et en gros, il dit 40000
+[01:05:50] dollars mais s'il y avait eu cet argent
+[01:05:53] là dans les projets depuis longtemps,
+[01:05:55] les les failles, elles auraient été
+[01:05:56] trouvées. Tu vois, c'est juste qu'en
+[01:05:58] fait maintenant qu'on met 40000 dollars
+[01:05:59] pour trouver une faille, on est étonné
+[01:06:00] qu'on en trouve, tu vois. Mais si depuis
+[01:06:02] 15 ans on avait mis il y avait 40000
+[01:06:04] dollars euh par euh par par mois, par an
+[01:06:07] ou j'en sais rien mais pour trouver des
+[01:06:08] failles, il y aurait des gens qui
+[01:06:10] auraient passé du temps on les aurait
+[01:06:11] trouvé. Faut ce que je dire c'est pas
+[01:06:12] incroyable c'est défense défense. Ouais
+[01:06:14] ouais c'est complètement pourri comme
+[01:06:15] explication. Je je vois où il veut
+[01:06:16] venir. Mais nous par exemple donc il y a
+[01:06:18] il y a un programme qui s'appelle OSS
+[01:06:20] fuz qui est donc du fuzing. Donc le
+[01:06:21] fuzing c'est l'idée c'est que tu prends
+[01:06:23] des inputs euh normaux et tu changes de
+[01:06:27] façon aléatoire certains bits pour aller
+[01:06:29] euh faire péter les programmes euh open
+[01:06:32] source. C'est pas exactement ça mais
+[01:06:33] c'est un bon résumé. Et en fait euh
+[01:06:35] Google principalement a donné de
+[01:06:37] l'argent avec un programme qui s'appelle
+[01:06:39] OSS Fuz euh qui te permet en fait de
+[01:06:42] faisaer les programmes open source et
+[01:06:43] depuis très longtemps et ça a sorti
+[01:06:45] énormément de failles de sécurité dans
+[01:06:47] VLC, dans FFM PEG. Le problème c'est que
+[01:06:49] en fait ce switching, il est assez
+[01:06:51] aléatoire et là nous euh et et on fait
+[01:06:54] énormément sur VLC, c'est qu'on utilise
+[01:06:56] Cloud principalement, soyons très
+[01:06:58] honnête euh pour crafter
+[01:07:02] des samples qui sont pas juste de
+[01:07:04] l'aléatoire, qui sont vraiment
+[01:07:05] différents, qui sont exprès pour aller
+[01:07:07] dans des codes pass et nous on a résolu
+[01:07:09] lu plein plein plein de failles de
+[01:07:10] sécurité dernièrement dans VLC qui sont
+[01:07:13] des choses que tu n'aurais pas trouvé
+[01:07:14] avec de l'IA et pourtant le compute
+[01:07:17] d'OSS Fuz payé par Google, on en a mis
+[01:07:19] plus que 20000 €. Donc bah en fait,
+[01:07:21] c'est des nouveaux outils qui vont
+[01:07:23] trouver une autre faille, une autre
+[01:07:24] classe de faille de sécurité. Ça va être
+[01:07:26] difficile parce que tu vas t'en prendre
+[01:07:28] plein. Euh nous, on s'est fighté avec
+[01:07:30] FFM PEG sur Google parce que ils ont
+[01:07:33] quasiment publié en gros la faille de
+[01:07:35] sécurité sans mettre les 90 jours et
+[01:07:37] sans nous aider à les réparer et cetera
+[01:07:39] et ils ont envoyé un une presse release
+[01:07:41] dans dans Tech Runch. Donc vraiment là,
+[01:07:42] il fallait vraiment ils ont vraiment
+[01:07:43] fait tout n'importe comment. Donc ça va
+[01:07:45] être un peu dur pendant 6 mois, un an,
+[01:07:46] mais je pense que on va avoir tellement
+[01:07:47] de failles de sécurité que tu vas monter
+[01:07:49] le niveau des trucs open source
+[01:07:50] beaucoup. Et pour justement fabriquer
+[01:07:53] ces samples craftés spécifiques, il faut
+[01:07:55] avoir accès au code. Et donc en fait les
+[01:07:57] projets open source vont avoir un gain
+[01:07:59] très fort en niveau de sécurité par
+[01:08:01] rapport au programme propriétaire. Donc
+[01:08:03] c'est difficile pendant un an mais c'est
+[01:08:05] une énorme opportunité. Mais ok, donc
+[01:08:08] pour la sécurité c'est ça va être chaud
+[01:08:11] au début puis ensuite on va on va level
+[01:08:13] up. Dernier point moi je voulais parler
+[01:08:14] c'est que j'ai que que j'ai vu au FDEM
+[01:08:16] d'ailleurs, c'est le clean room
+[01:08:17] engineering. Le clean room engineering
+[01:08:20] c'est évidemment les projets sont
+[01:08:22] copyrightés. Enfin, selon la licence, tu
+[01:08:24] as pas le droit de voilà comme Malus, tu
+[01:08:26] as pas le droit de réutiliser un projet,
+[01:08:28] enfin, tu dois respecter la licence du
+[01:08:29] projet, que ce soit une licence copy
+[01:08:30] left GPL à GPL ou il faut redistribuer
+[01:08:33] le code, copyright projet close source
+[01:08:35] fermé, euh pas logiciel libre. Et en
+[01:08:38] gros, il y a des mecs qui disent "Bah en
+[01:08:39] fait, il y a toute une histoire du clean
+[01:08:41] room engineering, c'est tu demandes à et
+[01:08:43] là comment ils font avec Lia, tu tu
+[01:08:45] prends un projet, tu dis de générer les
+[01:08:47] specs et tu regénères le code à partir
+[01:08:50] des specs et et tu le mets sous
+[01:08:51] licence." Une boî qui a fait ça avec
+[01:08:52] Redis.
+[01:08:53] Ouais bah justement mais il parlait
+[01:08:54] d'accis, tu payes 50000 € par an par
+[01:08:56] Ris, est-ce que tu peux pas le refaire ?
+[01:08:57] Et ce qui était ouf c'est qu'à Fem
+[01:08:59] peut-être, je sais pas si tu l'as vu le
+[01:09:00] talk, j'ai vu.
+[01:09:00] Moi j'étais dans la salle et je me dis
+[01:09:02] mais il est sérieux et le le talk
+[01:09:03] s'appelle let's kill open source
+[01:09:05] together. [rires]
+[01:09:07] le truc qui s'appelle comme dans la
+[01:09:08] salle juridique, tu vois, avec Karen
+[01:09:09] Sandler, avec Karen Sandler et tout et
+[01:09:12] en fait les mecs sont j'ai même pas
+[01:09:14] déterminer s'ils sont sérieux ou pas.
+[01:09:16] Évidemment, c'est le Fem, c'est un
+[01:09:17] Ah non, mais ça fonctionne. Moi je
+[01:09:18] connais des j'ai des exemples de gens
+[01:09:20] qui ont fait ça et ça fonctionne
+[01:09:21] mais ça fonctionne même quand je dis ils
+[01:09:22] sont sérieux et je me suis dit est-ce
+[01:09:23] qu'ils rigolent en mode regarder le
+[01:09:25] danger
+[01:09:25] ou est-ce qu'ils sont en mode bah venez
+[01:09:27] on le fait quit à vu que ça va être
+[01:09:28] fait.
+[01:09:29] Ouais mais tu vois alors
+[01:09:30] et le projet s'appelle malus
+[01:09:31] justement. [rires] Non mais tu vois, non
+[01:09:33] mais c'est c'est une c'est une très
+[01:09:35] bonne question et le tok qui était
+[01:09:36] vraiment sympa mais c'est ne pas
+[01:09:37] comprendre ce que c'est un projet open
+[01:09:38] source. OK, j'arrive, je refais le code
+[01:09:40] et après quoi il faut le faire évoluer.
+[01:09:41] Tu fais comment en fait ? Le problème de
+[01:09:44] la on peut avoir un débat long
+[01:09:46] là-dessus. Oui oui
+[01:09:47] le problème en fait enfin moi je te dis
+[01:09:50] refaire VLC c'est pas très dur hein dire
+[01:09:52] tu arrives tu prends FMP tu prends
+[01:09:54] placeb tu prends l' spatial audio
+[01:09:56] intéressant non mais ce qui est
+[01:09:57] intéressant en fait c'est la valeur
+[01:09:58] c'est la valeur qu'elle est pas dans le
+[01:10:00] code dans VLC elle est dans les mecs
+[01:10:01] assez fous pour le faire sur 25 berges
+[01:10:04] voilà et surtout c'est pas ça c'est que
+[01:10:06] comprendre l'architecture et là
+[01:10:07] aujourd'hui tu vois là donc là c'est la
+[01:10:09] vraie question sur Kyber les gens me
+[01:10:10] disent "Attends mais là tu pars sur un
+[01:10:12] modèle open du licence open source
+[01:10:14] commercial tu te rends pas compte les
+[01:10:16] gens ils vont refaire ton code en open
+[01:10:17] source pour ne pas être dans la GPL, tu
+[01:10:19] vois ? Parce que moi j'ai une licence
+[01:10:20] justement très copy leftft pour être sûr
+[01:10:22] que les grosses sociétés qui veulent
+[01:10:23] modifier le code doivent leur faire.
+[01:10:26] Mais j'ai pas j'ai pas de peur en fait.
+[01:10:28] La la complexité de la compréhension du
+[01:10:31] crafting des paquets réseaux de de de
+[01:10:34] comment fonctionnent les cloqus, la
+[01:10:35] synchronisation, je pourrais passer de
+[01:10:37] semaines avec eux, ils y arriveraient
+[01:10:39] pas. En fait, c'est une question de
+[01:10:41] connaissance, de compréhension, de
+[01:10:43] compréhension métier qui est pas juste
+[01:10:45] du code.
+[01:10:45] Ouais, mais tous les projets sont pas à
+[01:10:46] ce niveau-là de technicité.
+[01:10:48] Et ben peut-être que tous les projets
+[01:10:49] doivent pas survivre aussi. Enfin, tu
+[01:10:50] vois euh
+[01:10:51] non, il y a il y a beaucoup de projets
+[01:10:53] qui sont à ce niveau de complexité mais
+[01:10:54] juste on s'en rend pas compte. Redis, il
+[01:10:57] y a quand même un gros niveau
+[01:10:58] complexité. C'est incroyable hein. C'est
+[01:11:00] facile. Alors moi je te dis en une
+[01:11:01] journée, je te fais 80 % de rédis
+[01:11:04] [rires] et puis après même avec Delia,
+[01:11:05] je passe 2 ans pour faire les 20
+[01:11:06] derniers et toi tu achètes les 20
+[01:11:08] derniers. et tu l'appelles Redit. Voilà.
+[01:11:10] [rires]
+[01:11:11] Non mais non mais juste pour le mais
+[01:11:13] parce que le copyright enfin c'est aussi
+[01:11:15] une protection. C'est aussi tu vois et
+[01:11:16] justement c'est un enjeu qu'ils
+[01:11:17] expliquent dans le to
+[01:11:20] est-ce que la licence c'est économique ?
+[01:11:22] Est-ce que c'est une version économique
+[01:11:23] de à qui qui a la valeur ou est-ce que
+[01:11:24] c'est moral et c'est une vision anglaise
+[01:11:26] la version économique et la version
+[01:11:28] française c'est une version morale.
+[01:11:29] C'est qui le copyright honneur ? C'est
+[01:11:31] qui à qui ça appartient droit
+[01:11:32] patrimonial tu vois ? Et donc c'est deux
+[01:11:33] versions des choses. Mais je prends
+[01:11:35] juste
+[01:11:35] on vient parler de sécurité. Tu achètes
+[01:11:37] aussi le fait que tu as des maintenurs
+[01:11:38] qui vont s'occuper de la sécurité. Qui
+[01:11:40] va s'occuper de la sécurité de ton
+[01:11:41] projet que tu as fait tout seul et que
+[01:11:43] tu as reconné ? Tu vois ?
+[01:11:44] Ouais. Mais regarde alors je suis
+[01:11:45] d'accord mais pourquoi les maintenurs
+[01:11:46] open source les projets open source du
+[01:11:48] libre ils ont le droit de se faire clean
+[01:11:50] room engéer là pour pas pour que le
+[01:11:51] projet aille ailleurs même si j'entends
+[01:11:53] que ça sera pas maintenu versus Oracle
+[01:11:55] versus Google.
+[01:11:56] Mais c'est pareil. Regarde là on va
+[01:11:57] faire la suite numérique on va dire
+[01:11:58] refais-moi Office et puis voilà. Oui
+[01:12:00] mais non mais Oracle versus il y a quand
+[01:12:01] même 10 milliards de dollars en jeu. Non
+[01:12:03] non mais mec, moi j'ai
+[01:12:06] j'ai testé j'ai filé un
+[01:12:06] [raclement de gorge] plugin binaire
+[01:12:08] parce que j'avais j'avais un bug dedans
+[01:12:09] et donc du coup je l'ai filé à binar
+[01:12:11] Ninja
+[01:12:12] je l'ai branché le binary Ninja MCP et
+[01:12:15] j'ai demandé à Codex de me rever générer
+[01:12:16] le truc tu vois et bah il m'a r généré
+[01:12:19] le truc il m'a trouvé le bug tu vois et
+[01:12:22] donc même le même le logiciel si tu veux
+[01:12:25] close source n'est pas n'est pas à
+[01:12:28] l'abri de ça parce que ça peut être
+[01:12:29] aussi au niveau protocolaire tu vois tu
+[01:12:32] branches
+[01:12:33] tu branches, je sais pas moi, Active
+[01:12:35] Directory, il y a un protocole machin
+[01:12:37] binaire truc et tout. Bah binaire truc
+[01:12:39] et tout, tu le sniffes, tu lui fou le le
+[01:12:41] voyeur Shark et tu lui dis bah voilà le
+[01:12:43] protocole c'est ça, branche-moi et il se
+[01:12:44] débrouillera. Tu vois ? Parce que parce
+[01:12:46] que moi pour le fun à un moment je me
+[01:12:47] suis dit bon je vais prendre les crédits
+[01:12:49] compute qui fil au start-up là 100000
+[01:12:50] dollars ou 200000 dollars machin Azure
+[01:12:52] Google
+[01:12:53] et je vais
+[01:12:54] ça c'est 15 minutes de close. [rires]
+[01:12:57] D'ailleurs j'ai vu que vous avez fait un
+[01:12:58] caton où vous offrez 48 he d'un 72 rac
+[01:13:02] de GB300
+[01:13:04] avec
+[01:13:04] c'est drôle de voir que maintenant
+[01:13:06] 72 rac ou 72 GPU ?
+[01:13:08] Non un RAC de 72 GPU.
+[01:13:10] Ouais ouais
+[01:13:10] ouais un RAC un V72. Ouais, voilà ça.
+[01:13:13] Mais non et et en fait, il y avait un
+[01:13:15] projet de Damian Reills et un avocat et
+[01:13:17] et un autre gars, son pote développeur.
+[01:13:18] Ils ont dit "On va tuer le copyright
+[01:13:20] dans la musique." Il dit "On va générer
+[01:13:21] toutes les musiques possibles."
+[01:13:23] Sono
+[01:13:23] ou bah alors c'est pas si non c'était
+[01:13:25] pas SO justement, enfin c'était avant
+[01:13:26] mais ils ont dit "On va générer toutes
+[01:13:27] les musiques possibles comme ça on
+[01:13:28] pourra plus dire qu'une musique est
+[01:13:29] copyrighté parce qu'on pourra dire bah
+[01:13:31] regarde en fait les quatre mélodies là
+[01:13:32] qui sont protégées, je les ai déjà
+[01:13:33] faites avant."
+[01:13:34] Aucun problème c'est fait. Ça s'appelle
+[01:13:35] paille
+[01:13:36] p on a on a fait
+[01:13:39] tout est dans pi dans tout est tout est
+[01:13:41] dans pi le le nombre univers mais
+[01:13:43] pourquoi je dis ça et donc moi je me
+[01:13:44] suis dit je vais faire la même chose
+[01:13:45] avec le code on va prendre tous les
+[01:13:46] crédits gratuits je vais monter tu sais
+[01:13:48] tous les programmes start-up on va
+[01:13:49] prendre 100000 200000 dollars de chez
+[01:13:50] Google de chez machin c'est-à-dire 10
+[01:13:52] minutes de compute là comme tu dis et on
+[01:13:53] va générer du code et on va dire que ce
+[01:13:55] code il est sous licence GPL tu vois et
+[01:13:57] comme ça on va on va faire chier tu vois
+[01:14:01] tu occupes le terrain tu inondes tu
+[01:14:03] inondes Je te dis
+[01:14:06] ce truc là, moi je suis très client
+[01:14:08] des projets comme ça gigamonesque
+[01:14:11] où bah il y a il y a toute une vague là
+[01:14:13] en ce moment de de projets comme ça en
+[01:14:14] zig où les gens ils réimplémentent les
+[01:14:17] packagers les n'importe quoi. C'est fait
+[01:14:19] de Lia. Lia est très mauvaise en zig
+[01:14:21] mais enfin elle est pas très bonne en
+[01:14:23] zig mais enfin bon moi j'adore je veux
+[01:14:25] dire c'est moon chotesque personne
+[01:14:27] personne se serait dit il y en aura
+[01:14:28] peut-être tu un ou deux tu vois il y en
+[01:14:30] aura 10 il y en aura 9 et demi qui
+[01:14:32] serviront à rien ou qui mourront parce
+[01:14:34] que les types c'est comme quand tu sais
+[01:14:35] quand il y a des forques ou des hard
+[01:14:36] fork où les gens ils relicenent bon il y
+[01:14:38] a quatre commites de rel et puis ça
+[01:14:40] meurt parce que les gens ils ont autre
+[01:14:41] chose à faire mais par contre le côté
+[01:14:43] explorateur de l'affaire moi je je suis
+[01:14:45] absolument client
+[01:14:46] donc plutôt hyp plutôt pas hyp je suis
+[01:14:49] hyp
+[01:14:50] Ouais, moi c'est ce que j'ai dit hein,
+[01:14:51] je pense que ça va être un peu difficile
+[01:14:53] pendant 1 an, un an et demi. Énormément
+[01:14:55] de failles de sécurité qui vont être
+[01:14:56] remontées,
+[01:14:58] une un peu un flou artistique sur
+[01:15:01] comment on gère en fait l'afflux de de
+[01:15:03] trucs en IA et à la fin
+[01:15:07] net bénéfice parce que on va augmenter
+[01:15:09] énormément la sécurité des projets open
+[01:15:10] source, beaucoup plus que les logiciels
+[01:15:12] non open source propriétaire. Je pense
+[01:15:14] aussi que quand les gens auront bien se
+[01:15:18] seront bien appropriés les outils d'IA,
+[01:15:19] en fait, tu vas avoir des projets open
+[01:15:22] source qui était assez petit euh qui
+[01:15:24] n'arrivaient pas à gérer, qui vont être
+[01:15:25] capable de chipper plus de feature,
+[01:15:27] capable d'être plus rapide et plus
+[01:15:28] réactif. Euh et donc en fait ça va
+[01:15:31] globalement plus aider le logiciel open
+[01:15:34] source que les petits propriétaires. Je
+[01:15:36] parle pas des gros logiciels
+[01:15:37] propriétaire, des grosses plateformes
+[01:15:38] qui eux ont sont un cas euh à part mais
+[01:15:41] globalement pour pour les gens de tous
+[01:15:43] les jours, ouais ça va être un ça va
+[01:15:44] être un positif. Par contre ouais je
+[01:15:46] pense que pendant un an, un an et demi,
+[01:15:47] ça va être difficile mais comme ça va
+[01:15:48] être aussi difficile pour toutes les
+[01:15:50] start-ups, je serai j'aurais une
+[01:15:51] start-up de sas aujourd'hui, moi je
+[01:15:52] serais pas bien, tu vois. Donc c'est pas
+[01:15:55] étonnant.
+[01:15:56] Moi non, je je je kiffe.
+[01:16:01] J'achète pas les narratifs
+[01:16:03] grandiloquant.
+[01:16:05] On va tous mourir.
+[01:16:07] Non mais genre dans 3 mois en tropique à
+[01:16:10] drop un nouveau modèle le game est
+[01:16:12] changé forever. Ah c'est bon casser les
+[01:16:14] couilles. Ça fait 5 ans qu'il y a plus
+[01:16:16] de développeur tous les dans 6 mois
+[01:16:17] quoi.
+[01:16:18] Voilà donc
+[01:16:18] attends après GPT3 GPT on pouvait pas
+[01:16:21] c'était ça allait tellement
+[01:16:22] révolutionnaire qu'on allait s'arrêter.
+[01:16:23] Tu vois Dario Modi, il a dit "Ça fait 3
+[01:16:26] ans qu'il nous dit que dans 6 mois, il y
+[01:16:27] a plus de développeur." Bon si tu veux,
+[01:16:30] je je indépendamment j'y crois ou j'y
+[01:16:31] crois pas à un moment donné, tu vois.
+[01:16:34] C'est
+[01:16:34] comme les agents immobiliers l'année
+[01:16:35] prochaine c'est la crise immobilière, tu
+[01:16:37] vois. Ouais, c'est ça.
+[01:16:39] Lou, on t'écoute pas. Exactement. Donc
+[01:16:42] euh j'achète pas comme ça c'est ces
+[01:16:43] trucs hyper grandiloquant. En tout cas,
+[01:16:45] je suis pas l'audience qui écoute ça.
+[01:16:47] Peut-être aussi par mon métier euh enfin
+[01:16:50] ZML et puis mon métier au sens large vu
+[01:16:52] des tendances. Tu en as vu des
+[01:16:53] voilà j'ai j'ai je les ai vu ces tons
+[01:16:55] comme ça très pérentoire
+[01:16:58] 50 fois. Par contre
+[01:17:01] même si tu vois je suis pas tout à fait
+[01:17:03] d'accord ou je suis très sceptique sur
+[01:17:04] des gens qui sont hyper maximalistes
+[01:17:06] là-dessus. Euh ben moi, j'aime voir
+[01:17:08] l'exploration parce que
+[01:17:10] je préfère qu'on aille trop loin et
+[01:17:11] qu'on revienne que qu'on découvre
+[01:17:13] jamais. Et puis il y a des il y a des
+[01:17:15] moments comme ça hyper chouette euh
+[01:17:17] hyper chouette comme je dis à chaque
+[01:17:18] fois, tu sais, dans dans toutes les
+[01:17:20] dimensions quoi, euh technique, euh
+[01:17:22] mathématiques, algorithmique, drama et
+[01:17:24] cetera. Et là-dessus, je reste très
+[01:17:27] client et très enthousiaste. Si vous
+[01:17:30] aimez l'épisode, n'hésitez pas à vous
+[01:17:31] abonner, à le commenter ou à le liker, à
+[01:17:33] le partager à vos amis, à vos collègues,
+[01:17:35] à vos enfants. Si vous en avez pas,
+[01:17:36] faites-en pour faire monter à la French
+[01:17:38] dans l'algorithme YouTube.
+[01:17:39] Et ben au boulot.
+[01:17:40] À bientôt. Attends, on attend les 5
+[01:17:41] secondes là. Ah [rires]
+[01:17:44] on attend les 5 secondes. On attend les
+[01:17:46] 5 secondes.
+[01:17:46] Il est fort. Attends mais du coup là ça
+[01:17:48] fait 5 secondes. Vous avez vous avez du
+[01:17:50] coup du coup vous avez liké la petite
+[01:17:52] cloche du coup la la cloche, le
+[01:17:54] commentaire, le like, le partage voilà
+[01:17:56] sinon sinon regardez une autre vidéo.
+[01:17:58] Voilà si si vous appréciez. C'était à la
+[01:18:00] French, on parlait d'IA pour l'opence.
+[01:18:02] Qu'est-ce que en quoi ça la hype ? En
+[01:18:04] quoi ça la ça la met en danger ? Et bah
+[01:18:06] dites-nous en commentaire quelle est
+[01:18:08] vous votre opinion là sur le sujet.
+[01:18:10] Merci à la semaine prochaine.
+[01:18:11] Salut
+[01:18:12] ciao. Normalement, j'étais à Ber
+[01:18:13] [musique] sur Mer parce qu'il y a la
+[01:18:15] World Cup Kite International. C'est une
+[01:18:19] des plus grosses manifestations de
+[01:18:20] [musique] cervolant au monde. Mais
+[01:18:22] laisse tomber, j'ai halluciné. J'ai il y
+[01:18:24] avait je sais pas entre 500 et 1000
+[01:18:26] cervolants en l'air avec des servvolants
+[01:18:28] qui font 100 m de long. C'est un truc de
+[01:18:31] psychopathe. Et puis surtout, il y a une
+[01:18:32] compétition de c volant mais compétition
+[01:18:34] internationale, il y avait des Chinois,
+[01:18:36] des colombiens, des mecs qui viennent de
+[01:18:37] partout dans le monde et euh et surtout
+[01:18:39] ils se synchronisent fin de la journée,
+[01:18:41] il font "Bon, allez, on se met 44." Ils
+[01:18:42] se mettent à 44, ils sont sur un espace
+[01:18:44] tout petit et ils te font des figures à
+[01:18:46] 44.
+[01:18:47] Tu devrais le sponsoriser.
+[01:18:48] Tuappellererais ça Kite Burk quand même.
+[01:18:51] Kite Burk, mec, c'est génial.
+[01:18:52] Est-ce que tu sais pourquoi ça s'appelle
+[01:18:53] ser volant ?
+[01:18:54] C'est une très bonne question. Je vais
+[01:18:55] demander à Claude.
+[01:18:56] Et ben ser volant parce qu'en français à
+[01:18:58] l'avance c'était serpent volant et ça
+[01:18:59] s'écrivait s volant. Ça s'est ça s'est
+[01:19:02] transformé en ser S C Rf mais en fait
+[01:19:05] c'est serp volant et c'est pour ça que
+[01:19:07] et en Indonésie en Indonésie en
+[01:19:09] Indonésie en Indonésie il y a des
+[01:19:10] combats de servant à
+[01:19:12] Marseille il y a il y a une fête de la
+[01:19:14] du vent et euh Marseille c'est pas
+[01:19:16] toujours le vent
+[01:19:17] prier pour le Covid
+[01:19:20] ah bah mistral Mistral Ah qu'est-ce tu
+[01:19:22] Yeah.

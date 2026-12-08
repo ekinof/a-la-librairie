@@ -1,0 +1,2655 @@
+PHP, Linux, SSL : l’IA trouve toutes les failles et pourquoi ça va continuer
+https://www.youtube.com/watch?v=ay-1QZZjlFU
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Et là
+[00:00:03] aujourd'hui, on va parler du sujet de
+[00:00:04] Lia et de la sécurité. C'est la vulna
+[00:00:07] apocalypse. Il y a des failles partout,
+[00:00:09] on en découvre tous les jours, des
+[00:00:10] dizaines, des centaines, certaines
+[00:00:11] extrêmement graves. Il y a quelques
+[00:00:13] semaines, on avait jusqu'à 70 % du web
+[00:00:15] qui était menacé par une faille
+[00:00:16] critique. On a vu des sites de
+[00:00:18] gouvernement s'arrêter parce que la
+[00:00:20] faille était trop importante. Et là, on
+[00:00:21] a invité quelqu'un qui s'occupe de la
+[00:00:23] sécurité au cœur de la fondation PHP et
+[00:00:25] on le reçoit dans la French pour
+[00:00:26] discuter de tout ça. C'est parti.
+[00:00:28] [musique]
+[00:00:44] Annonce importante, le décembre, on se
+[00:00:46] retrouve pour la conférence à la French.
+[00:00:48] On a réuni toute la communauté sur une
+[00:00:50] journée pour aller franco-aximiser
+[00:00:51] ensemble et partager cette certaine idée
+[00:00:54] de la tech que l'on partage dans nos
+[00:00:55] épisode. Il y aura une journée entière
+[00:00:57] avec des surprises, des cadeaux, des
+[00:00:59] invités et on va se retrouver en
+[00:01:00] communauté et ça ça n'a pas de prix.
+[00:01:02] Donc on se retrouve le 3 décembre. Si
+[00:01:04] vous avez votre ticket, bah à très vite.
+[00:01:06] Si vous l'avez pas encore, c'est ici
+[00:01:08] surfrench.org. Prenez votre ticket et on
+[00:01:11] se retrouve. Allez, on retourne à
+[00:01:12] l'épisode. On est dans la French pour
+[00:01:14] parler de dia et sécurité. On l'a vu
+[00:01:16] dans énormément d'articles en ce moment,
+[00:01:18] même encore les derniers jours,
+[00:01:20] d'énormes failles ont été trouvées dans
+[00:01:21] la majorité des software qu'on connaît à
+[00:01:23] l'échelle mondiale. Et pour ça, on a
+[00:01:25] invité un invité de marque. Steve, toi,
+[00:01:27] la sécurité bah chez Deml, c'est sérieux
+[00:01:28] ?
+[00:01:29] J'en ai rien à Ah, pardon.
+[00:01:30] [rires]
+[00:01:31] Euh oui, oui. Alors, pour le coup, oui,
+[00:01:32] alors dans malheureusement dans mon
+[00:01:33] domaine, c'est un sujet qui est pas
+[00:01:35] encore qui va faire très mal à beaucoup
+[00:01:37] de gens. Euh nous, on prend ça
+[00:01:40] sérieusement. Mais
+[00:01:41] déjà, rien que rentrer dans vos locaux,
+[00:01:42] c'est chiant. Donc déjà,
+[00:01:43] voilà. Déjà, voilà. Euh non, plus un peu
+[00:01:45] plus fondamental mais euh Ouais. Ouais.
+[00:01:47] C'est un sujet qui est qui est qui est
+[00:01:49] un peu qui est émergent disons dans le
+[00:01:51] dans le domaine mais encore tout neuf
+[00:01:52] hein.
+[00:01:53] Ouais. Bah ouai ben bah qu' il va
+[00:01:54] falloir s'y mettre.
+[00:01:55] Ouais. Ah bah nous on y est on est on
+[00:01:57] est prêt. Nous on est
+[00:01:57] comme disait mon prof de rugby. Vous tu
+[00:01:59] connais la distance du succès ?
+[00:02:01] Oh
+[00:02:01] la distance à parcourir pour obtenir le
+[00:02:03] succès. Vous la connaissez ?
+[00:02:04] C'est 6 m parce que pour réussir faut 6
+[00:02:07] m.
+[00:02:09] Voilà.
+[00:02:12] [rires]
+[00:02:12] JB avec VLC vous êtes dans des
+[00:02:14] programmes avec Google. Enfin, c'est
+[00:02:15] assz sérieux.
+[00:02:15] Nous ça prend nous ça on prend très cher
+[00:02:17] là. Là c'est c'est catastrophique, hein.
+[00:02:19] Ah ouais ? Bah tu vas nous en parler un
+[00:02:20] peu plus bah de ce que tu as le droit de
+[00:02:22] dire hein. Parce que quand même
+[00:02:23] tout dire tout dire
+[00:02:24] et ben il va tout dire aujourd'hui.
+[00:02:27] Et pour ça on reçoit Alexandre Dobois.
+[00:02:35] Salut Alexandre.
+[00:02:36] Salut.
+[00:02:36] Salut Alexandre.
+[00:02:36] Salut.
+[00:02:37] Comment ça va ?
+[00:02:37] Ça va super. En plus, tu es ven tu es
+[00:02:39] venu avec une casquette en mode h, tu
+[00:02:41] vois. Attends, excuse-moi, comment ça ça
+[00:02:42] va ? Super. [rires] C'est
+[00:02:45] Il a l'air bien trop reposé là. Euh
+[00:02:47] ouais, ouais, ouais. C'est c'est chaud.
+[00:02:49] Mais ça bah
+[00:02:50] tu es tu es à la French là, tu es pour
+[00:02:51] un bon moment. Voilà, c'est un petit
+[00:02:53] moment de repos.
+[00:02:54] Exactement. Far ce qui me passionne.
+[00:02:55] Trop content.
+[00:02:55] Tu sais, c'est comme dans Matrix 3 là à
+[00:02:57] la fin là, tu sais.
+[00:02:57] Non, ça existe pas ça.
+[00:02:59] Si, le film.
+[00:02:59] Non.
+[00:03:00] Si,
+[00:03:00] Matrix Reloaded. Non, le trisème, j'ai
+[00:03:02] oublié lequel. Révolution.
+[00:03:03] Si. Révolution. Non, il y a qu'un film.
+[00:03:05] Matrix. Arrête de parler.
+[00:03:06] On est d'accord que
+[00:03:06] OK, donc arrête. qui vaut le coup les
+[00:03:08] autres sont des merdes internationales.
+[00:03:09] Non, ça n'existe pas. Problème, c'est
+[00:03:11] que tout de suite parce qu'il a fait un
+[00:03:12] truc qui s'appelle VPC ou je sais pas
+[00:03:14] quoi là, il croit qu'il a des avis VTC.
+[00:03:17] Voilà, il a des avis sur des films.
+[00:03:19] Il y a des films, faut pas en parler, il
+[00:03:20] vaut mieux les avoir oublié.
+[00:03:22] Non mais juste alors je suis d'accord
+[00:03:23] surtout sauf la scène où toute c'est le
+[00:03:26] mort d'or, il y a les sentinelles
+[00:03:27] partout et il monte, il monte, il monte,
+[00:03:28] tu vois, il monte et pour la première
+[00:03:30] fois, il passe les nuages, il voit le le
+[00:03:31] soleil qu'ils ont pas vu depuis plus de
+[00:03:32] 200 ans. C'est magnifique, c'est 2
+[00:03:34] secondes, c'est beau et ça fait ah et il
+[00:03:36] retombe dans le truc. Bah voilà. à la FR
+[00:03:37] c'est ça quoi. J'ai
+[00:03:38] OK Matrix moi heureusement je suis un
+[00:03:40] peu jeune he je les ai pas vu.
+[00:03:41] Ah
+[00:03:42] ça y est.
+[00:03:43] Aïe [rires] et ouais
+[00:03:43] désolé je casse l'ambiance direct. Ah
+[00:03:45] il nous a boomerisé. Tu as quel âge ?
+[00:03:47] J'ai 30 ans.
+[00:03:48] Wou.
+[00:03:48] Oh dis donc. Oh quand même ça va quand
+[00:03:50] même hein. Mais d'accord mais je suis
+[00:03:52] [rires] 30 ans. Il faut connaître
+[00:03:53] Matrix. Non non c'est c'est culte c'est
+[00:03:56] Non si je pense que j'ai vu le 1 en
+[00:03:57] vrai.
+[00:03:57] Tu as Marcel Pagnol et Matrix for
+[00:03:59] voilà Matrix quoi. [rires]
+[00:04:01] Donc là on rigole on rigole mais là tu
+[00:04:03] viens parce que toi tu as été en
+[00:04:04] première ligne tu as été un
+[00:04:05] Ouais. On y est toujours hein.
+[00:04:07] Ouais, toujours en première ligne. Bah
+[00:04:09] déjà, est-ce que tu peux dire un peu
+[00:04:10] plus toi ce que tu fais aujourd'hui, tes
+[00:04:12] activités pour comprendre un peu parce
+[00:04:13] qu'on va comprendre que la sécurité
+[00:04:16] c'est compliqué en terme de de
+[00:04:18] ressources humaines, quoi.
+[00:04:19] Ouais. Euh du coup, moi je suis CTO chez
+[00:04:22] l'Étiol, la coopérative d'EThiol. Et en
+[00:04:25] parallèle de ça, je suis ingénieur
+[00:04:27] sécurité à la Fondation PHP
+[00:04:30] et je maintiens aussi d'autres projets
+[00:04:33] comme Symphony qui est un des frameworks
+[00:04:35] les plus utilisés en PHP au monde et du
+[00:04:38] coup forcément la sécurité, on a
+[00:04:40] commencé à à le sentir arriver il y a
+[00:04:43] quelques temps quoi. Je dis ça parce que
+[00:04:45] la fondation c'est plus récent. Je suis
+[00:04:47] arrivé en juillet. Donc c'est pour ça
+[00:04:50] que tout ce qui était cybercu avec
+[00:04:53] notamment toute l'air IA et cetera, je
+[00:04:56] l'ai plutôt senti commencer à arriver
+[00:04:58] avec le framework Symphony jusqu'à bah
+[00:05:01] l'explosion ensuite des agents en début
+[00:05:04] d'année qui là maintenant fait que c'est
+[00:05:05] un carnage total quoi.
+[00:05:07] Bah il arrive au bon moment quoi.
+[00:05:08] C'est-à-dire il y a eu 20 ans à peu près
+[00:05:09] cool. Toi tu arrives en juillet. Ouais
+[00:05:12] bah en fait c'est ça a commencé à
+[00:05:13] vraiment être le carnage début d'année
+[00:05:15] parce que vraiment les agents de code
+[00:05:17] qui sont sortis bah début d'année
+[00:05:19] dernière on va dire, ils ont vraiment
+[00:05:21] pris en popularité en début d'année 2026
+[00:05:25] et c'est à ce moment-là que c'est parti
+[00:05:27] en live quoi. Vraiment
+[00:05:29] parce que nous on en a parlé au début un
+[00:05:30] peu des épisodes tu vois, on a parlé un
+[00:05:31] peu de ce que Lia faisait dans le monde
+[00:05:32] de l'open source et tout mais là on est
+[00:05:34] quand même dans une autre échelle quoi.
+[00:05:35] on avait parlé parce que tu sais,
+[00:05:36] j'avais raconté que notamment euh ce que
+[00:05:38] tu ce que tu trouvais c'était des
+[00:05:40] gadgets très compliqués, très longs
+[00:05:41] quoi. C'estàd que euh tu avais une
+[00:05:43] faille que tu combisais à une deuxième
+[00:05:45] faille et que là avec les agents ils
+[00:05:46] étaient capables de prendre une 2 3 4 5
+[00:05:48] failles de faire des des chaînes hyper
+[00:05:50] longues pour faire des des exploits. Euh
+[00:05:52] on en a parlé sur VLC, on en a parlé sur
+[00:05:54] FFM PEG et cetera et cetera.
+[00:05:55] Exploit dans le sens exploit dans le
+[00:05:56] sens exploitation quoi.
+[00:05:57] Ouais. Quand exploit vraiment c'est
+[00:05:59] exploit, c'estd que tu fais faire un
+[00:06:02] ordinateur un truc qui est pas demandé
+[00:06:05] par l'utilisateur et qui est hors du
+[00:06:06] fonctionnement et qui en général
+[00:06:09] est exploitable. C'estàd que c'est pas
+[00:06:11] juste je fais cracher l'ordi, c'est que
+[00:06:12] je peux en je peux le le le weaponiser,
+[00:06:16] je peux en faire une arme. C'est dire
+[00:06:17] par exemple bah je vais aller extraire
+[00:06:19] des fichiers de ton ordinateur privé
+[00:06:22] aller qui pourrait ficherouir notre
+[00:06:24] calcul bleu à part alors la blague
+[00:06:27] habituellement c'est de lancer la
+[00:06:29] calculatrice parce qu'à partir du moment
+[00:06:30] où tu lances une calculatrice
+[00:06:32] c'est que tu as été capable d'exécuter
+[00:06:34] un programme que personne ne lance he
+[00:06:35] parce que la calculatrice je crois que
+[00:06:36] personne ne la lance [grognement]
+[00:06:37] et donc là en fait ce que tu
+[00:06:38] il y a que la Nessa qui lance c'est elle
+[00:06:40] qui gère le truc
+[00:06:41] mais c'est un bon exemple c'est que si
+[00:06:42] tu peux lancer la calculatrice que tu
+[00:06:43] peux faire c'est télécharger un script
+[00:06:46] depuis internet et exécuter ce script.
+[00:06:49] Donc en fait l'exemple de j'exécute
+[00:06:51] quelque chose,
+[00:06:52] ça veut dire en fait
+[00:06:53] game over quoi. Non parce que moi il y a
+[00:06:55] 25 ans que la première fois que
+[00:06:55] j'entendu le terme le gars enfin tu vois
+[00:06:57] qui disait "Ah bah là j'ai eu plusieurs
+[00:06:58] exploits".
+[00:06:59] Bah trop bien tu vois.
+[00:07:00] Ouais [rires]
+[00:07:02] j'ai plusieurs exploit.
+[00:07:02] Trop bien aussi.
+[00:07:03] Bah trop bien. Mais
+[00:07:04] mais enfin cela dit à l'air des agents,
+[00:07:06] c'est aussi un exploit. enfin les
+[00:07:08] circonvolutions euh
+[00:07:11] qui sont de du coup de fait accessibles
+[00:07:13] maintenant euh ou très peu cher disons,
+[00:07:17] c'est quand même euh
+[00:07:19] nous expliquer une faille juste avant
+[00:07:20] sur VLC.
+[00:07:22] Ouais, il fallait euh enfin c'est à cinq
+[00:07:25] rebonds le truc hein mais bon Ah ouais
+[00:07:27] mais ça finit quand même.
+[00:07:29] Et avant les agents en fait tu pouvais
+[00:07:31] pas enfin tu es un humain normal.
+[00:07:34] Il faut aller la je suis
+[00:07:35] pas sûr que les gens de la sécurité
+[00:07:36] soient des gens normaux, je vous aime
+[00:07:38] très fort. [raclement de gorge] Mais tu
+[00:07:39] vois quand tu voyais les exploit à P to
+[00:07:40] qui était vraiment le truc où tu allais
+[00:07:42] éclater les navigateurs avec notamment
+[00:07:44] des équipes françaises de Cinactive
+[00:07:46] Quarkslab qui était vraiment des des
+[00:07:48] gens très très forts et tu sentais déjà
+[00:07:50] tu vois tu tu faisais des techniques
+[00:07:53] assez compliquées du return return
+[00:07:57] orienté programming où en fait ben en
+[00:08:00] fait tu vas pas rajouter du code mais tu
+[00:08:01] vas juste récupérer des retours de
+[00:08:03] fonction de de plein d'endroits dans le
+[00:08:05] code pour faire exécuter écrire un
+[00:08:07] propre programme en écant le programme.
+[00:08:08] Enfin, c'est des trucs complètement
+[00:08:09] délirants. Euh des plein plein pas toi
+[00:08:13] plein de d'overflow que qui normalement
+[00:08:15] sont pas exploitable mais en fait tu
+[00:08:17] l'utilises l'autre et tu fais des
+[00:08:18] différentiels. Tu avais déjà Mais tu
+[00:08:20] vois c'était déjà des trucs, tu vois, tu
+[00:08:23] avais une trentaine d'étapes avec quatre
+[00:08:25] ou cin trucs à faire. Là, tu arrives, il
+[00:08:27] y a 250 étapes, l'agent il s'en fiche,
+[00:08:29] hein, lui, il a un but hein, s'il faut
+[00:08:30] qu'il passe 3 mois, il va il va il va
+[00:08:33] mettre
+[00:08:33] il va enchaîner 20 petits exploits et il
+[00:08:37] va te le faire. Et donc en fait euh
+[00:08:38] plein de failles de sécurité qui étaient
+[00:08:40] considérées comme pas importantes
+[00:08:42] deviennent importantes parce que tu
+[00:08:44] arrives et ce que tu dis c'est ouais ben
+[00:08:46] en fait ça c'est pas grave, c'est juste
+[00:08:47] un out of reed buffer euh weed et tu dis
+[00:08:51] bon on s'en fiche. Ouais mais en fait
+[00:08:52] c'est que combiner avec ça, combiner
+[00:08:54] avec ça, combiner avec ça, combiner avec
+[00:08:56] ça et ben en fait tu es out of bond
+[00:08:57] read. En fait, tu vas pouvoir réussir à
+[00:09:00] euh bypasser la SLR qui était la
+[00:09:03] dernière étape. Euh tu arrives, bah tu
+[00:09:05] fais un truc, ouais, c'est pas grave,
+[00:09:07] c'est une sortie d'information. Ouais,
+[00:09:08] mais en fait on sortie d'information de
+[00:09:10] un octé par un octé en side channel ou
+[00:09:13] hors side channel, tu vas utiliser ça
+[00:09:15] euh pour euh faire un une sortie de VM
+[00:09:18] parce qu'il y a beaucoup de beaucoup
+[00:09:19] d'exploit notamment dans les navigateurs
+[00:09:21] où en fait tu es dans la la VM
+[00:09:23] JavaScript, la soundboxible et en fait
+[00:09:27] tout était théoriquement possible mais
+[00:09:29] humainement était pas faisable. Là on
+[00:09:31] est des agents vas-y ils y vont.
+[00:09:34] Justement Alexandre, toi est-ce que tu
+[00:09:35] peux nous dire comment on devient quoi
+[00:09:38] tu quoi lead security core security ? Il
+[00:09:40] y a pas vraiment de lead à proprement
+[00:09:42] parler à la fondation.
+[00:09:43] Comment on en arrive à gérer la sécurité
+[00:09:45] à la fondation PHP quoi ?
+[00:09:46] Euh c'est déjà des centaines et des
+[00:09:50] centaines de contributions à d'autres
+[00:09:51] projets open source euh pourtir de la
+[00:09:53] confiance. Euh en fait le gros problème
+[00:09:55] dans tout ça, c'est la confiance que tu
+[00:09:57] accordes aux gens.
+[00:09:59] tu dans l'équipe de sécurité donc voilà
+[00:10:00] faut que les gens tu saches qu'ils vont
+[00:10:02] pas faire n'importe quoi. On l'a vu avec
+[00:10:04] certains mainteneurs, je crois que
+[00:10:05] c'était bah XZ qui avait eu ce souci
+[00:10:08] justement d'un maintenur qui avait
+[00:10:09] contribué des années et des années
+[00:10:11] sur le carnet Linux. Non non non
+[00:10:14] compression un gars qui avait contribué
+[00:10:16] pendant des années
+[00:10:16] ex sur l'alcoo de compression ouais sur
+[00:10:19] sur le programme exactement
+[00:10:20] c'était révélé en fait être un à cœur de
+[00:10:22] je sais plus quel
+[00:10:23] pays ou
+[00:10:23] quel pays et qui en fait avait mis une
+[00:10:25] bague d'or et du coup voilà donc il y a
+[00:10:27] cette histoire de confiance à avoir et
+[00:10:28] moi du coup j'ai fait centaines de
+[00:10:29] contributions dans l'écosystème PHP donc
+[00:10:31] framework symphony et cetera donc déjà
+[00:10:33] j'avais bâti un petit peu bah les
+[00:10:34] réseaux même pendant les les conférences
+[00:10:36] rencontrer les gens en vrai ce genre de
+[00:10:37] chos
+[00:10:37] donc déjà on sait qui tu es on sait que
+[00:10:39] tu tu es quelqu'un on t'a vu en vrai
+[00:10:41] Euh, typiquement pour rentrer dans la
+[00:10:43] cortine symphonie, je sais qu'il y a eu
+[00:10:44] des débats sur certaines personnes où on
+[00:10:46] savait pas trop parce qu'en fait c'était
+[00:10:48] que des pseudos sans photo sur internet
+[00:10:53] et on se disait est-ce que c'est une
+[00:10:56] bonne chose ? Enfin, est-ce que on prend
+[00:10:57] le risque parce que du alors que il y a
+[00:10:59] d'autres personnes, on les voit en
+[00:11:00] conférence et cetera.
+[00:11:01] Euh donc bref, tout ça c'est fait et
+[00:11:03] puis de fil en aiguille à un moment donc
+[00:11:06] début de l'année, il y a la fondation
+[00:11:08] qui lance l'écosystème Security Team qui
+[00:11:11] est euh une équipe qui va récupérer des
+[00:11:14] fonds notamment de la fondation Linux et
+[00:11:16] de leur initiative Alpha Oméga pour euh
+[00:11:20] sécuriser l'écosystème. Il y a Claude
+[00:11:22] Mitos qui arrive, le gouvernement
+[00:11:24] américain la banni en disant "Ça va être
+[00:11:25] la fin du monde quand tout le monde va
+[00:11:26] l'avoir, on va tous mourir et cetera.
+[00:11:30] Mais on va le donner accès à Mythos à
+[00:11:31] certaines personnes autorisées. Donc du
+[00:11:34] coup la fondation fait partie de ces
+[00:11:37] organismes qui sont autorisés. La
+[00:11:39] fondation lance l'écosystème Security
+[00:11:40] Team avec une personne désignée pour
+[00:11:42] faire en fait un des centaines des
+[00:11:44] milliers de scans des package PHP les
+[00:11:48] plus utilisés et cetera pour prévenir
+[00:11:50] les mainteneurs avec le modèle le plus
+[00:11:52] puissant qui existe à ce moment-là et
+[00:11:54] faire les patch avant que ce soit mis
+[00:11:56] entre de mauvaises mains. Donc moi je me
+[00:11:58] propose, je dis bah moi je suis chaud de
+[00:12:00] faire partie de cette équipe là pour
+[00:12:02] filer un coup de main quoi. Ça se fait
+[00:12:04] un petit peu petit à petit. Et dans
+[00:12:06] cette équipe là, il y avait notamment
+[00:12:07] des gens de la fondation qui étaient
+[00:12:08] déjà dans l'équipe de sécurité et à un
+[00:12:10] moment ils disent
+[00:12:12] on leur dit bah est-ce que vous voulez
+[00:12:13] qu'on fasse un scan mythos du de
+[00:12:15] l'interpréteur PHP ? Ils disent bah si
+[00:12:17] vous voulez mais bon voilà on a déjà
+[00:12:19] tellement de trucs que pour l'instant on
+[00:12:21] galère. Et moi j'envoie un message dis
+[00:12:23] bah si jamais vous voulez un coup de
+[00:12:25] main pour traiter les rapports de
+[00:12:26] sécurité hésitez pas. Si je peux filer
+[00:12:28] un coup de main là-dessus ce serait
+[00:12:29] cool. Et je m'attendais pas. Mais du
+[00:12:31] coup, un des gars de l'équipe de
+[00:12:31] sécurité me dit "Ah bah en vrai, ça
+[00:12:33] pourrait nous intéresser. Euh vas-y, je
+[00:12:35] vais en parler à la directrice de la
+[00:12:36] fondation, voir s'il y a moins que tu
+[00:12:38] sois rémunéré pour ça et cetera."
+[00:12:40] Et ça s'est fait comme ça parce que du
+[00:12:41] coup il me connaissait
+[00:12:42] de par mes autres contributions et tout
+[00:12:44] donc il savait que j'étais pas
+[00:12:46] Donc c'est drôle parce que la sécurité
+[00:12:47] c'est à la fois très tech mais très
+[00:12:49] humain quoi.
+[00:12:50] Ah ouais bien sûr. C'est
+[00:12:52] ouais c'est toute une histoire de
+[00:12:53] confiance toute une histoire de d'avoir
+[00:12:55] rencontré déjà les gens un peu en vrai
+[00:12:57] d'avoir déjà touché d'autres écosystèmes
+[00:12:59] un peu un peu critiques en fait et ouais
+[00:13:03] c'est vraiment bâtir bâtir une confiance
+[00:13:04] au fur et à mesure des années quoi.
+[00:13:06] parce que on va parler d'IA, on va
+[00:13:08] parler de PHP Touchel hein aussi, tu
+[00:13:09] vois la grosse faille euh qui a enfin en
+[00:13:11] tout cas qui a fait qui a fait la
+[00:13:12] presse. Mais euh justement juste avant,
+[00:13:14] j'aimerais qu'on parle aussi de
+[00:13:15] l'écosystème, tu vois, pour que les gens
+[00:13:16] comprennent, tout le monde connaît pas
+[00:13:17] forcément l'écosystème PHP tel qu'il est
+[00:13:19] aujourd'hui, comment fonctionnent les
+[00:13:20] fondations. Mais moi, j'ai juste une
+[00:13:22] question que qu'on m'a m'a posé
+[00:13:23] récemment et je trouvais ça intéressant,
+[00:13:25] c'est est-ce qu'au fond on n pas assez
+[00:13:27] de temps humain pour gérer tout ce qui
+[00:13:30] est en train de se passer quoi ? Enfin,
+[00:13:31] quelqu'un disait on a c'est juste on est
+[00:13:32] en déficit de de charge mentale et de
+[00:13:34] bande passante quoi.
+[00:13:35] Est-ce que c'est pas un peu ça qui se
+[00:13:36] passe avec la sécurité Lia ? Si
+[00:13:38] complètement
+[00:13:39] parce que tu vois tu t'es proposé, ils
+[00:13:40] ont dit si vas-y vas-y vas-y
+[00:13:41] ou et encore c'était
+[00:13:43] il vient avec le pack s'est fait tiens
+[00:13:44] et encore il y avait pas eu cette
+[00:13:45] histoire de PHP Touchel parce que depuis
+[00:13:47] qu'on a cette exposition médiatique là
+[00:13:48] c'est c'est devenu n'importe quoi
+[00:13:50] vraiment les le nombre de rapports et a
+[00:13:52] fait peut-être x 10 je pense
+[00:13:54] donc on en reçoit plusieurs dizaines par
+[00:13:57] jour donc bon c'est la galère
+[00:14:01] et si si on on est en train de regarder
+[00:14:03] un petit peu aussi au sein de la
+[00:14:05] fondation qui parmi les core
+[00:14:07] développeurs qui sont déjà là seraient
+[00:14:09] intéressés pour faire du travail de
+[00:14:10] sécurité parce que on on n'est pas assez
+[00:14:13] enfin là à la fondation. Donc pour le
+[00:14:15] langage qui fait tourner 70 % du web
+[00:14:18] mesurable euh c'est on est euh allez on
+[00:14:21] va dire quatre ou cinq à devoir tout
+[00:14:25] gérer.
+[00:14:26] Ah c'est
+[00:14:26] l'habituel même de XKCD là 4 ou
+[00:14:29] cette brique
+[00:14:31] à temps partiel en prestar. Ouais.
+[00:14:33] Ouais. Parce que alors moi je suis à
+[00:14:34] temps partiel, il y en a d'autres, ils
+[00:14:35] sont à temps plein mais c'est pas à
+[00:14:36] temps plein sur la sécurité, ils sont à
+[00:14:38] temps plein pour la fondation.
+[00:14:39] Donc c'est aussi review des PR, des issu
+[00:14:42] euh c'est euh faire voter des RFC, ça va
+[00:14:45] être faire des bugs fix, enfin tous ces
+[00:14:48] trucs-là en fait.
+[00:14:49] Parce que vous êtes obligé de vous de de
+[00:14:50] concentrer vos efforts sur ce qui est
+[00:14:52] potentiellement plus important, quoi.
+[00:14:54] Ouais. Ouais. et on avait c'est un peu
+[00:14:56] aussi ce qui est devenu le problème
+[00:14:57] c'est que vu qu'on a reçu qu'on reçoit
+[00:14:59] énormément de choses, on a eu un gros
+[00:15:02] moment de mais comment on fait pour
+[00:15:03] savoir ce qu'on doit trier en premier en
+[00:15:04] fait et on a commencé à vouloir faire un
+[00:15:06] peu chronologiquement marche pas du
+[00:15:08] tout. Euh donc on a on reparlé aussi
+[00:15:11] mais on a développé notre propre outil
+[00:15:13] justement pour prioriser, faire les
+[00:15:15] premières analyses et cetera. Un joueur
+[00:15:17] d'échec nous Laurent Fressina donc un
+[00:15:19] grand maître d'échec et il disait il y a
+[00:15:20] trop de possibilités aux échecs. Donc en
+[00:15:23] fait notre but c'est de réduire ce qui
+[00:15:24] est humainement faisable à calculer
+[00:15:26] pendant le temps d'une partie pour
+[00:15:27] essayer d'y arriver.
+[00:15:28] Il y a la version plus corporate c'était
+[00:15:30] un des rash c'était un des rash. Il
+[00:15:32] avait reçu 2000 CV pour un poste et il
+[00:15:34] savait qu'il pourrait pas traiter les
+[00:15:35] 2000 CV. Bon c avant Lia. Il avait jeté
+[00:15:37] les 80 %, il avait dit "Je travaille pas
+[00:15:40] avec des gens malchanceux." [rires]
+[00:15:42] Ça c'est connu celle-là.
+[00:15:44] Ouais, on va pas se permettre ça
+[00:15:45] malheureusement. Je suis d'accord. Je
+[00:15:46] suis d'accord. Mais ce que je réduire
+[00:15:48] [rires]
+[00:15:50] réduire au à quelque chose qui est
+[00:15:52] humainement faisable ou observable,
+[00:15:53] voilà, c'est important.
+[00:15:55] Ouais, bien sûr.
+[00:15:55] Ouais, mais tu as des outils quoi
+[00:15:56] aujourd'hui.
+[00:15:57] Bah ouais, tuas tu as la contreofensive
+[00:15:59] quoi.
+[00:15:59] C'estd que maintenant enfin nous on euh
+[00:16:02] sur VLC principalement, mais c'est là où
+[00:16:04] on est le plus exposé.
+[00:16:06] Nous tous les rapports de CQ en fait ils
+[00:16:08] parlent ils partent dans un LM qui va
+[00:16:10] juste les déjà vérifier et dire ouais ça
+[00:16:13] a l'air d'être un vrai truc ou non
+[00:16:14] j'arrive pas à reproduire tu vois et ça
+[00:16:16] ça déjà ça te permet de faire ton triage
+[00:16:18] et dire attends non le mec il te dit ah
+[00:16:20] mais en fait en vrai ça a pas l'air
+[00:16:21] d'être si grave et cetera juste au moins
+[00:16:22] un prériage pour savoir sur quoi tu te
+[00:16:24] focalises
+[00:16:24] exactement c'est ça qu'on est en train
+[00:16:25] de développer aussi ouais on n pas
+[00:16:27] trouvé en fait on voulait un truc qui se
+[00:16:28] qui s'intègre bien dans Guitub
+[00:16:31] qui fasse un joli board dans où on a
+[00:16:34] tout ce qui est là avec tous les
+[00:16:35] duplicateurs toutes les priorités et
+[00:16:37] cetera. Et donc euh bah voilà, c'est je
+[00:16:40] m'en suis occupé de ce trucl et là c'est
+[00:16:42] en production et ça marche assez bien.
+[00:16:43] Mais très étonnamment quand j'ai
+[00:16:45] commencé à chercher ce qui existait,
+[00:16:47] rien. Tout le monde fait son truc pour
+[00:16:49] l'instant de son côté.
+[00:16:50] Ouais. et il y a aucun outil qui existe
+[00:16:53] pour faire une belle intégration et
+[00:16:55] aider les dans ce cas-là quoi.
+[00:16:57] Et ben on va on va en parler mais pour
+[00:16:59] comprendre d'abord pour vraiment
+[00:17:00] comprendre ces enjeux de sécurité et
+[00:17:02] qu'est-ce qui se passe, parlons un peu
+[00:17:04] de PHP aujourd'hui l'écosystème PHP donc
+[00:17:06] tu disais c'est 70 % du web dans le sens
+[00:17:08] où
+[00:17:09] peut c'est quoi 45 % du web ?
+[00:17:12] Comment
+[00:17:13] WordPress c'est quoi 45 Moi que j'ai
+[00:17:15] c'est 43 mais voilà c'est 43 45 c'est
+[00:17:17] clairement grâce à WordPress c'est 60 %
+[00:17:20] des blogs aussi
+[00:17:21] prestash shop c'est quasiment quoi c'est
+[00:17:23] la moitié des sites d'commerce
+[00:17:24] ça je j'ai pas le chiffre mais c'est
+[00:17:25] c'est gros quoi. C'est c'est vraiment
+[00:17:27] gros. C'est vraiment gros pr les
+[00:17:28] maginent les les encore WC.
+[00:17:32] Ouais, il y a les Shopify aussi.
+[00:17:33] Wommerce
+[00:17:35] Shopify c'est pas du Non, Shopify c'est
+[00:17:36] du Ruby.
+[00:17:37] C'est du Rouais
+[00:17:38] du Rails. Ouais. Ouais.
+[00:17:39] OK. Moi je confonds je confonds parfois
+[00:17:40] Shopify et Presta Shop.
+[00:17:42] Prestop. Ouais.
+[00:17:43] Tu confonds pas PHP Ruby.
+[00:17:44] Non c'est bon.
+[00:17:44] Ça va ça va ça va. [rires]
+[00:17:46] en live sur à la French
+[00:17:49] l'imposteur.
+[00:17:51] Donc donc ouais donc c'est un énorme
+[00:17:52] écosystème. Puis aussi il y a des
+[00:17:54] framework donc tu parlais de symphonie,
+[00:17:55] il y a la ravel aussi. La ravel
+[00:17:56] symphonie c'est les deux mastodons.
+[00:17:59] Sachant que la Ravel se base beaucoup
+[00:18:01] sur Symphony. Symphony se base sur pas
+[00:18:03] grand-chose en fait.
+[00:18:05] Pas grandchose. Beaucoup de dépendance
+[00:18:07] évidemment mais
+[00:18:08] il y a pas du Zend aussi. Ça existe
+[00:18:09] encore il y a bah alors ça existe mais
+[00:18:12] euh plus personne ne l'utilise.
+[00:18:14] Euh non non ça maintenant c'est très
+[00:18:16] loin. C'est seulement les trucs legacy
+[00:18:18] maintenant qui utilisent ça. Maintenant
+[00:18:19] tout le monde est sur Symphony la Ravel
+[00:18:21] quand on utilise des framework. Puis
+[00:18:23] après, il y a des gens qui s'inspirent,
+[00:18:24] Drupal, Jumla, tu vois, il y a des gens
+[00:18:25] qui sont dans les aussi utilise beaucoup
+[00:18:28] Symphonie en fait. et symphony est en
+[00:18:29] fait très français, très européen, très
+[00:18:33] japonais aussi, on sait pas trop
+[00:18:34] pourquoi.
+[00:18:35] Mais aux États-Unis
+[00:18:37] beaucoup la ravel mais en écrasante
+[00:18:39] majorité et mais alors qu'en fait ouais
+[00:18:42] symphonie c'est un peu les fondations de
+[00:18:43] tout ça moins connu mais pourtant c'est
+[00:18:46] les fondations de truc
+[00:18:48] parce que justement je trouve que je
+[00:18:49] trouvais que l'écosystème PHP enfin pour
+[00:18:50] faire des confes dans plein de pays, il
+[00:18:53] est quand même moi je trouvais plutôt
+[00:18:54] franco franco-allemand quoi. un peu
+[00:18:56] anglais, un peu un peu anglais mais il
+[00:18:58] est quand même européen et euh et c'est
+[00:19:00] vrai qu'aux US enfin Californie, il
+[00:19:02] créateur déjà et euh
+[00:19:05] grenlandais euh Danemarkemark, c'est ça
+[00:19:07] ? Ouais. Voilà.
+[00:19:08] Un Grenlandais donc bientôt américain
+[00:19:10] fran c'est symphonie c'est le nom
+[00:19:11] d'histoire mais symphonie c'est Lille.
+[00:19:13] Ouais c'est
+[00:19:14] Ouais c'est français. Ouais ouais tout à
+[00:19:15] fait. Ouais
+[00:19:16] Fabien potencier tout ça.
+[00:19:18] Ouais. OK fait
+[00:19:19] donc oui c'est c'est Est-ce que c'est
+[00:19:21] étonnant ? Je sais pas mais en tout cas
+[00:19:22] c'est ça enfin je découvre mais ça
+[00:19:25] m'étonne pas des masses non plus que ce
+[00:19:26] soit très populaire que ce soit très
+[00:19:28] populaire enfin que ce so une sorte de
+[00:19:29] baris centre autour de l'Europe quoi.
+[00:19:31] Donc oui et puis et puis je trouve aussi
+[00:19:32] que si tu veux enfin tu me rappelles en
+[00:19:34] Californie quand tu disais PHP c'était
+[00:19:36] pas quand même le langage le plus hype
+[00:19:37] et le plus sexy tu vois c'était pas les
+[00:19:39] costèes le plus sexy
+[00:19:39] c'est pas sexy mais ça marche.
+[00:19:40] Mais ça marche. Bon ben voilà
+[00:19:42] contrairement aux autres [rires]
+[00:19:45] non mais ça fonctionne bien c'est c'est
+[00:19:47] là ça fait tourner. Je je vais être très
+[00:19:49] très méchant mais c'est vrai
+[00:19:53] il y a pas un seul système où tu peux
+[00:19:55] pas faire une site un site web en PHP.
+[00:19:58] Tu arrives, tu fais tes balises machin,
+[00:19:59] tu ouvres tes balises PHP, ça rentre
+[00:20:01]  et ça marche tout de suite. Il y
+[00:20:03] a rien à faire. Je fais un truc en rails
+[00:20:06] aï aïe aïe aïe aïe. Avant de faire le
+[00:20:08] moins de truc, les phases CGI, les
+[00:20:09] machins et cetera. Ouais mais non mais
+[00:20:11] il me parle de start-up les start-up à
+[00:20:12] la mode. Dans les 2005, tout le monde
+[00:20:14] faisait Ouais. Fa
+[00:20:16] Zilla, hop.
+[00:20:17] Voilà. Non mais il se traîne une sale
+[00:20:19] réputation et après et après tu faisais
+[00:20:21] tu vois c'était la mode et cetera, même
+[00:20:24] tes trucs en go enfin tu vois la
+[00:20:27] facilité de démarrer en PHP elle est
+[00:20:31] unmatched. Il y a pas un seul écosystème
+[00:20:33] qui est aussi simple pour commencer. Et
+[00:20:35] donc c'est pour ça que c'est populaire,
+[00:20:36] c'est que c'est hyper hyper facile. Et
+[00:20:39] puis ensuite tu as des bonnes perfs, les
+[00:20:41] gens oublient hein. Mais les perfs de
+[00:20:43] PHP notamment grâce à Facebook, c'est
+[00:20:45] clair parce que Facebook pendant était
+[00:20:47] en PHP.
+[00:20:48] Ah oui oui,
+[00:20:49] les perfs de PHP
+[00:20:52] va faire un truc en
+[00:20:53] c'est utilisé beaucoup ça HVM et tout.
+[00:20:55] Bah en fait ça était surtout remerdé en
+[00:20:57] fait plein de techniques. Ouais Facebook
+[00:20:59] ils ont essayé effectivement de faire un
+[00:21:00] peu leur fork et cetera. C'est devenu
+[00:21:01] carrément un autre langage maintenant.
+[00:21:03] Hax
+[00:21:04] le hack. Ouais. Ouais,
+[00:21:06] mais mais effectivement, il se traîne
+[00:21:07] une très sale réputation PHP. C'est pour
+[00:21:09] ça que il est souvent moqué sur
+[00:21:12] internet. Mais c'est alors une
+[00:21:14] réputation, on va dire justifiée à
+[00:21:16] l'époque parce que vraiment c'était un
+[00:21:18] peu un carnage. Tout le monde merge un
+[00:21:20] petit peu ce qu'il avait envie et
+[00:21:21] cetera, ce qui a fait un espèce de
+[00:21:22] patchwork un peu bizarre. C'était un peu
+[00:21:23] magique quoi. C'était un peu
+[00:21:25] PHP7, il y a eu l'introduction de
+[00:21:27] l'abstract syntax 3. Donc c'est une
+[00:21:28] façon de représenter le code source euh
+[00:21:32] de manière beaucoup plus performante qui
+[00:21:33] permet de faire beaucoup plus
+[00:21:34] d'optimisation et cetera. On a le Justin
+[00:21:36] Time Compiler aussi qui existe. Bref,
+[00:21:38] maintenant vraiment dans les versions
+[00:21:39] récentes de PHP, les performances sont
+[00:21:42] excellentes. S'il y a le retard de
+[00:21:43] feature, si on peut appeler ça un retard
+[00:21:46] qui est entre guillemets rattrapé, ça va
+[00:21:48] paraître un peu on peut se moquer mais
+[00:21:51] bref, il y a eu les énumérations qui ont
+[00:21:52] été ajoutées il y a quelques années.
+[00:21:53] Bref, c'est en fait c'est plein de trucs
+[00:21:54] comme ça qui sont ajoutés qui sont en
+[00:21:55] train de vraiment rattraper tout le truc
+[00:21:57] et ouais les perfs les perfs sont là, ça
+[00:21:59] fonctionne.
+[00:22:00] Il y a un maintenant dans Ouais ouais.
+[00:22:03] Bon alors après voilà lesit ça ça amène
+[00:22:05] des super performances sur des trucs qui
+[00:22:06] sont très intenses pour le CPU beaucoup
+[00:22:09] de math et les trucs comme ça évidemment
+[00:22:11] pour afficher une page HTML
+[00:22:13] peu d'intérêt
+[00:22:14] mais mais ça le mérite d'être là
+[00:22:16] donc en fait PHP vraiment donc c'est
+[00:22:17] quoi ça langage qu'à 30 ans 31 ans 8 94
+[00:22:20] 95 c'était un peu hype au début vraiment
+[00:22:22] pour faire du web c'était PHP quoi.
+[00:22:24] C'était vraiment le truc cool. Puis
+[00:22:25] c'est devenu un peu, je crois le
+[00:22:26] fondateur est parti à un moment, il a
+[00:22:27] dit "Bon, c'est bon, il y a pas un truc
+[00:22:29] comme ça où il en a eu marre à un moment
+[00:22:30] ?" Il a dit bon euh
+[00:22:31] non mais à l'époque de PHP 34
+[00:22:34] 34 c'était un fouttoir en fait tout le
+[00:22:36] monde tu avais et surtout il y avait pas
+[00:22:38] de syntaxe c'était pas cohérent le
+[00:22:40] langage était pas cohérent c'était pas
+[00:22:42] clair ce qui était dans le langage ce
+[00:22:43] qui était dans l'ellipsée tu avais des
+[00:22:45] modules tuas tu as activé des modules et
+[00:22:47] cetera et à partir de PHP5 arrive une
+[00:22:50] notion objet en fait qui se rajoute dans
+[00:22:52] le langage et commence à nettoyer mais
+[00:22:54] par défaut tu es pas en mode tu es en
+[00:22:56] mode de compatibilité donc les gens
+[00:22:57] continuent à faire un peu n'importe
+[00:22:59] quoi. Et puis à ce moment-là, justement,
+[00:23:01] c'est ce moment où per PHP5 où tu as
+[00:23:03] Facebook qui lance HVM et Ax et cetera.
+[00:23:07] Et donc il va avoir un gros fouttoir
+[00:23:09] autour de PHP6 et puis pour PHP7 disent
+[00:23:11] "Attends, on va rééfléchir." Et donc là,
+[00:23:13] il y a vraiment plein d'options de
+[00:23:15] compilation qui viennent d'un peu des
+[00:23:16] idées qui ont été faites autour de
+[00:23:17] [grognement] Facebook. Langage commence
+[00:23:19] à être et puis beaucoup beaucoup de
+[00:23:21] choses sont déprated euh sont vraiment
+[00:23:24] des préquated par défaut quoi. Et tu es
+[00:23:26] beaucoup plus explicite dans ce que tu
+[00:23:28] actives dans ton PHP par rapport à
+[00:23:29] d'autres. Donc ça veut dire que ben ça
+[00:23:31] fonctionne et est certes poussé
+[00:23:33] énormément aussi par WordPress qui quand
+[00:23:34] même est automatique.
+[00:23:35] Après enfin on oublie quand même que PHP
+[00:23:37] euh ce que ça veut dire quoi. C'est
+[00:23:38] personal homepage hein. Donc euh
+[00:23:40] donc au début c'est personal homepage et
+[00:23:41] je crois que la nouvelle définition elle
+[00:23:42] me fait rire elle est elle est
+[00:23:44] autorécursive c'est
+[00:23:45] PHP Hypertex processor. Voilà, PHP sort
+[00:23:48] mais avec le PHP dans le PHP, ça donne
+[00:23:50] une idée quand même de de du scope d'où
+[00:23:53] ça venait et euh et de l'évolution parce
+[00:23:56] que tu tu euh tu parlais des enum machin
+[00:24:01] et tout enfin il y a quand même un
+[00:24:03] historique, il y a un écosystème à
+[00:24:04] déplacer tu vois la transition Python 2
+[00:24:07] vers Python 3. Voilà, on l'a tous connu.
+[00:24:11] Ouais, ça
+[00:24:12] mais tu vois, il y a ça c'est facile de
+[00:24:13] démarrer avec Nilo et tout. Euh 95 quand
+[00:24:17] même, tu vois.
+[00:24:17] Ouais, bien sûr. Et je pense que alors
+[00:24:20] il y a sûrement des trucs qui ont un peu
+[00:24:21] bougé mais il y a de grandes chances
+[00:24:23] pour que du code écrit en l'an 2000
+[00:24:26] puisse encore tourner aujourd'hui.
+[00:24:28] Ouais, ça m'étonnerait pas
+[00:24:28] avec un PHP à la dernière version. Il y
+[00:24:31] aura peut-être des trucs à changer si tu
+[00:24:32] as forcément une cienne mais euh c'est
+[00:24:35] très très rétrocompatible
+[00:24:38] euh à l'instard de GO, je crois
+[00:24:40] d'ailleurs aussi.
+[00:24:41] H
+[00:24:42] et euh mais voilà, ouais, on essaie
+[00:24:43] quand même de déprécier. Maintenant, il
+[00:24:45] y a des vrais process, il y a vraiment
+[00:24:46] un cycle de release avec des
+[00:24:48] processation de de tout ce genre de
+[00:24:50] choses. Donc c'est
+[00:24:51] donc on a vraiment eu PHP 95 2005
+[00:24:55] l'air un peu faste, tu vois.
+[00:24:57] On va dire PHP, tu disais 3 4 5 jusqu'à
+[00:25:00] 7. un peu l'hiver de PHP quoi. Et là
+[00:25:03] depuis le 7 c'est pas l' c'est juste que
+[00:25:05] ça été
+[00:25:06] ça partait dans tous les sens donc ça
+[00:25:08] marchait bien justement popularité mais
+[00:25:09] il y avait pas de il y avait pas de
+[00:25:11] direction quoi. et et c'est là où
+[00:25:13] c'était un peu le fouttoir et les gens
+[00:25:14] étaient perdus et c'est là où tu as tes
+[00:25:16] framework en fait Laravel
+[00:25:19] et et Symphony qui montent en puissance
+[00:25:22] et en fait le fait que les gens se
+[00:25:24] mettent à écrire quasiment plus de PHP
+[00:25:26] direct mais beaucoup de PHP à travers
+[00:25:27] des framework a permis à ce que quand
+[00:25:30] ces framework faisaient les choses bien
+[00:25:31] au moins ça allait bien sur la suite.
+[00:25:33] Mais quand je dis que c'est l'hiver
+[00:25:34] c'est que ça partait dans tous les sens
+[00:25:36] c'est que oui c'était des faits d'hiver.
+[00:25:37] C'est pas c'est par tellement dans tous
+[00:25:39] les sens qu'il y a pas eu de PHP 6 hein.
+[00:25:41] Ah d'accord. OK. Ils ont saé le 6.
+[00:25:43] Il y avait le 6 et puis en fait ça
+[00:25:44] partait tellement dans tous les sens,
+[00:25:46] ils ont dit on va faire un refaire table
+[00:25:49] rase,
+[00:25:50] on saute le 6, il y a eu un vote sur les
+[00:25:52] sur une AFC pour sauter le 6, ça a été
+[00:25:55] accepté. Ils sont passés direct à 7.
+[00:25:56] C'est comme le film saut sais le saut,
+[00:25:58] il y a eu 1 2 3, ils ont 6
+[00:26:00] parce que ça faisait saucisse quoi.
+[00:26:01] Super.
+[00:26:01] B après ça faisait saucelette le dernier
+[00:26:03] cé [rires] non plus. Bon allez
+[00:26:05] c'est du s
+[00:26:07] annonce bonus le 30 novembre on sera à
+[00:26:09] Tecrox pour un épisode en live. à leur
+[00:26:12] conférence qui fêteront leurs 10 ans et
+[00:26:14] si vous achetez un ticket, vous aurez
+[00:26:15] même le droit de participer à leur
+[00:26:16] soirée des 10 ans où on sera également.
+[00:26:19] Donc n'hésitez pas aller voir la
+[00:26:21] conférence Techrox et on sera aussi le
+[00:26:22] 10 décembre à OSXP, la conférence sur
+[00:26:24] l'open source où on fera le keynote de
+[00:26:26] fin avec un épisode dédié sur comment
+[00:26:29] sortir des hyperviseurs propriétaires,
+[00:26:31] comment sortir des bases de données
+[00:26:32] propriétaires et comment sortir des
+[00:26:34] logiciels de gestion de tickets
+[00:26:35] propriétaire. On se retrouve donc soit
+[00:26:38] le 30 novembre, soit le 10 décembre. On
+[00:26:40] avance donc ouais et juste un mot donc
+[00:26:42] avant de repasser sur l'Aond
+[00:26:45] PHP quoi ? Elle se crée en 2021
+[00:26:47] euh 2021 2022 ah oui elle est bon
+[00:26:51] c'était quoi ?
+[00:26:52] Elle est nulle part.
+[00:26:53] Bah il y a bien une entité légale dans
+[00:26:54] cloud. Elle est
+[00:26:55] non euh ben elle est rattachée au open
+[00:26:57] collective donc c'est amérique aux
+[00:26:59] États-Unis
+[00:26:59] donc3. OK. Euh ouais, ça a été fait
+[00:27:04] notamment par c'est l'initiative
+[00:27:06] notamment de d'une personne de chez Jet
+[00:27:08] Brains, Roman Pronsky
+[00:27:11] qui était product lead PHP Storm, Jet
+[00:27:14] Brains et cetera et qui s'était mis
+[00:27:15] d'accord avec
+[00:27:17] d'autres personnalités du de
+[00:27:19] l'écosystème, maintenur principal de
+[00:27:21] Symphony, ce genre de personnes en se
+[00:27:24] disant "En fait qu'on fasse quelque
+[00:27:26] chose parce que si des gens partent et
+[00:27:29] euh enfin si les mains Maintenurs
+[00:27:31] principaux de PHP partent, c'est un peu
+[00:27:32] la galère quoi. Et c'est ce qui s'est
+[00:27:34] passé en fait. Nikita Popov qui est l'un
+[00:27:36] des plus gros contributeurs à PHP qui a
+[00:27:38] apporté les générateur, ce genre de de
+[00:27:40] fonctionnalité un peu poussé euh a
+[00:27:43] décidé à un moment a dit "Bon bah voilà,
+[00:27:44] moi maintenir PHP ça m'intéresse plus
+[00:27:46] tant que ça et j'ai envie d'aller faire
+[00:27:47] autre chose. Il est parti chez Redat je
+[00:27:48] crois et euh c'est à ce moment-là qu'ils
+[00:27:51] sont dit "Mais en fait si lui il part et
+[00:27:52] qu'on a pas un truc derrière en fait on
+[00:27:55] va mourir quoi. Le langage va mourir et
+[00:27:57] trop de business repose là-dessus." Et
+[00:27:58] donc du coup, ils ont monté une
+[00:27:59] fondation, un truc à but non lucratif
+[00:28:02] pour avoir la possibilité de payer des
+[00:28:04] gens à travailler sur le langage,
+[00:28:06] sachant que la fondation n'a aucune
+[00:28:10] aucune emprise entre guillemets sur le
+[00:28:12] projet PHP. On paye des gens pour bosser
+[00:28:14] sur le projet mais il y a aucune
+[00:28:15] décision que la fondation peut prendre
+[00:28:17] et imposée au projet PHP.
+[00:28:19] D'accord. Donc il y a un technical
+[00:28:21] Steing Committe sûrement qui fait son
+[00:28:23] Ouais. Bah voilà. Donc à la fondation,
+[00:28:25] il y a un bord où ils prennent les
+[00:28:26] décisions de où va aller l'argent pour
+[00:28:28] le marketing aussi de PHP pour un petit
+[00:28:30] peu redorer son image et cetera. Mais le
+[00:28:32] process des RFC, enfin je veux dire les
+[00:28:34] les gens de la fondation qui travaillent
+[00:28:37] pour la fondation quand ils veulent
+[00:28:38] ajouter des features passent par le
+[00:28:40] process de RFC dont on reparlera euh qui
+[00:28:44] comme tout le monde quoi. Il y a pas de
+[00:28:46] passe de droit particulier. Évidemment,
+[00:28:47] on a des façons de communiquer beaucoup
+[00:28:49] plus rapides, on a un slack et cetera,
+[00:28:50] donc ça ça facilite les échanges. Mais
+[00:28:53] la fondation en elle-même n'a aucun
+[00:28:55] pouvoir de décision sur le projet PHP.
+[00:28:57] C'est vraiment deux choses qu'on essaie
+[00:28:59] de bien distinguer quoi.
+[00:29:00] Moi moi j'ai la liste des fondateurs là,
+[00:29:02] c'est Akia, Automatique, Craft CMS, Jet
+[00:29:05] Brains, Laravel, Prestashop, Private
+[00:29:07] Packagist, Symphony, Tideways et Zend de
+[00:29:11] Perforce, quoi. Donc voilà, c'est
+[00:29:12] vraiment les les 10 fondateurs les 10
+[00:29:14] fondateurs là-dessus. Bah tu vois euh
+[00:29:15] bah bizarrement il y a pas de boîte
+[00:29:16] française. Ah si bah Symphonie enfin
+[00:29:17] tout prestashop. Ouais aussi. Ouais
+[00:29:20] quand même. Si si. Non mais si si je le
+[00:29:22] nom est anglais mais
+[00:29:23] et automatique du coup on connaît pas on
+[00:29:25] connaît moins mais c'est ceux qui sont
+[00:29:26] derrière WordPress du coup.
+[00:29:27] Ouais voilà. Automatique oui c'est c'est
+[00:29:28] justement ceux qui sont derrière
+[00:29:29] WordPress. Le budget c'est à peu près un
+[00:29:31] million de dollars par an.
+[00:29:32] Ouais c'est ça. Ouais
+[00:29:33] voilà. Bah il va augmenter avec les
+[00:29:35] [rires]
+[00:29:35] Ouais. Ouais avec les
+[00:29:36] On a eu un petit pic de don suite
+[00:29:39] parce que vous fonctionnez
+[00:29:40] principalement au don.
+[00:29:41] C'est pas principalement c'est on
+[00:29:42] fonctionne au don.
+[00:29:43] Ah d'accord. C'est que au don. Il y a
+[00:29:44] pas de
+[00:29:44] Il y a rien d'autre. Euh c'est que les
+[00:29:47] entreprises et les particuliers qui
+[00:29:49] donnent de l'argent en se disant que si
+[00:29:51] on est plus là, bah c'est ça peut être
+[00:29:53] chaud.
+[00:29:55] Euh ça fonctionne à 100 % comme ça.
+[00:29:57] Voilà. Donc
+[00:29:58] donc on est sur un équilibre un peu
+[00:30:02] Ouais. On a pas de marge quoi. C'est
+[00:30:04] c'est toujours un petit peu chaud quoi.
+[00:30:05] Sur l'écosystème, j'ai oublié de te
+[00:30:06] poser deux questions sur tout ce qui est
+[00:30:09] packagiste
+[00:30:10] et composeur.
+[00:30:11] Oui.
+[00:30:12] Alors est-ce que tu peux nous expliquer
+[00:30:13] ce que c'est ? C'est le gestionnaire de
+[00:30:15] paquet de PHP. Contrairement à beaucoup
+[00:30:18] de langag où il y a plein de
+[00:30:20] gestionnaires de paquet. Dans PHP, il y
+[00:30:22] en a un seul qui fonctionne très bien,
+[00:30:23] dont tout le monde est très content, qui
+[00:30:25] est très réputé parce que très efficace,
+[00:30:28] très rapide pour résoudre les arbres de
+[00:30:30] dépendance, pour les bref tout. Donc il
+[00:30:32] y a composeur qui est le gestionnaire de
+[00:30:35] dépendance et packagiste qui est la le
+[00:30:38] dépôt la la registrie, je sais pas
+[00:30:39] comment le registre. Ouais. où il y a
+[00:30:42] toutes les métadonnées, tous les paquets
+[00:30:43] qu'il faut aller télécharger et cetera.
+[00:30:45] Euh
+[00:30:46] aujourd'hui, c'est quoi ? C'est 300000
+[00:30:47] paquets quelque chose comme ça.
+[00:30:48] Ça doit être au moins ça. Ouais. Et euh
+[00:30:50] voilà. Donc c'est le GTA paquet de PHP,
+[00:30:53] il y en a qu'un seul et tout le monde
+[00:30:55] est très content. Donc on en fait pas
+[00:30:56] d'autres.
+[00:30:56] Et qu'est-ce que c'est que ce truc ?
+[00:30:58] Ça c'est Franken PHP.
+[00:31:00] Alors attends parce que j'ai j'ai on a
+[00:31:01] le papa. Est-ce que quelqu'un peut nous
+[00:31:02] ramener le papa ? Ça vous possible ?
+[00:31:05] Donc là c'est le ça c'est le bébé. Puis
+[00:31:06] on a le papa là-bas. Allez on J'ai eu 20
+[00:31:08] minutes de retard ce matin pour aller
+[00:31:09] chercher le papa. Donc [rires] donc
+[00:31:11] voilà, on va le montrer le papa. Vas-y.
+[00:31:13] Hop. Vas-y. Vas-y.
+[00:31:17] Hop. Le papa. Voilà le papa il est là.
+[00:31:20] Pap. Qu'est-ce que c'est que ce truc
+[00:31:22] ? Déjà faut savoir que la mascotte de
+[00:31:24] PHP, c'est un éléphant. Donc c'est pour
+[00:31:25] ça qu'on fait plein de peluches.
+[00:31:26] Éléphant PHP tromp en bas hein. Élhant
+[00:31:29] trompe en bas parce que ça permet voilà,
+[00:31:31] ça permet un équilibre comme on peut le
+[00:31:33] voir parfait. Presque
+[00:31:34] presque parfait.
+[00:31:35] PHP en gros pour faire pour le faire
+[00:31:36] tourner historiquement faut deux choses.
+[00:31:38] Faut un serveur web. Enginex, Apach,
+[00:31:41] CADI, ce que vous voulez et un une une
+[00:31:46] SAPI. Donc c'est ce qui va faire en gros
+[00:31:48] le lien entre l'interpréteur PHP et le
+[00:31:51] serveur web. Historiquement, il y a PHP
+[00:31:53] FPM qui est celui que globalement tout
+[00:31:55] le monde utilise euh mais on voit que
+[00:31:57] c'est un peu pénible parce que du coup,
+[00:31:59] il faut un serveur web et en plus de ça,
+[00:32:00] il faut un autre truc et cetera. Donc
+[00:32:02] c'est pas fou, c'est pas très pratique
+[00:32:04] pour faire des dockers et cetera.
+[00:32:06] Pareil, ça demande de la config en plus.
+[00:32:07] Bref, c'est un peu pénible. Euh et du
+[00:32:10] coup c'est sur ce constatlà que du coup
+[00:32:11] euh Kevin Dinglace donc qui est le
+[00:32:14] gérant des des tiules qui
+[00:32:15] on recevra parce que lui aussi c'est un
+[00:32:17] c'est un c'est un cas très positif de
+[00:32:20] l'écosystème.
+[00:32:20] Parfait. Euh qui a créé Franen PHP qui a
+[00:32:23] en fait euh faire tourner PHP mais de
+[00:32:26] façon moderne quoi. Ça inclut
+[00:32:28] directement un serveur web et PHP euh
+[00:32:31] directement dans un seul binaire. Donc
+[00:32:33] comme voilà, si tu utilises Python pour
+[00:32:35] interpréter du Python, tu lances un seul
+[00:32:37] programme et ça interprète. Là c'est
+[00:32:38] pareil, l'idée c'est d'avoir un seul
+[00:32:40] truc qui permet d'interpréter du PHP
+[00:32:42] rapidement euh et de pouvoir en plus de
+[00:32:44] ça apporter des énormes gains de
+[00:32:46] performance grâce à un mode worker.
+[00:32:47] Bref, ce genre de chos mais parce qu'il
+[00:32:49] y a du go, il voilà c'est pour ça Fran
+[00:32:52] PHP quoi. C'est un serveur PHP mais avec
+[00:32:59] Franken PHP. Du coup, Kevin n'est pas
+[00:33:01] parti de zéro pour un serveur web. Faire
+[00:33:02] un serveur web, c'est extrêmement
+[00:33:04] compliqué et il s'est basé sur CAD qui
+[00:33:06] est un serveur web en go qui est très
+[00:33:07] très réputé dans l'écosystème Go
+[00:33:10] notamment. Et donc en fait, il prend CAD
+[00:33:13] et il utilise euh plutôt que d'appeler
+[00:33:16] le binaire PHP, il utilise PHP comme une
+[00:33:19] comme une lib
+[00:33:21] ce qui permet déjà de pas avoir
+[00:33:22] l'overrade réseau ou ce genre de chos.
+[00:33:24] Donc gagner en performance là-dessus.
+[00:33:25] Effectivement, la glue entre CAD et euh
+[00:33:28] PHP se fait en go et en C. Euh il y a tu
+[00:33:32] peux appeler du C directement avec go.
+[00:33:34] Bref, et euh et voilà. Et ce que surtout
+[00:33:36] ce qui est super, c'est que en fait euh
+[00:33:38] la fondation PHP euh a rendu ça
+[00:33:41] officiel. Le dépôt a été bougé sous
+[00:33:44] l'organisation PHP sur GitHub et c'est
+[00:33:46] vraiment managé maintenant par la
+[00:33:49] fondation et par les développeurs de moi
+[00:33:51] je trouve le marketing Franken PHP tu
+[00:33:53] vois du PHP du mélanger Franken PHP
+[00:33:58] moi ça fait super moi dès qu'il y a du
+[00:33:59] FFI j'aime bien donc Ouais ouais et ben
+[00:34:02] donc justement alors là maintenant qu'on
+[00:34:03] a compris un peu l'écosystème la
+[00:34:05] fondation comment ça marche comment elle
+[00:34:06] est malgré tout sous-financée par
+[00:34:08] rapport aux enjeux euh on moi je te
+[00:34:11] propose qu'on démarre sur PHP Touchel et
+[00:34:12] après on élargit sur tout l'écosystème
+[00:34:14] un peu sécu.
+[00:34:15] Donc PHP Touchel c'est quoi ? C'est le
+[00:34:16] 21 octobre c'est ça ?
+[00:34:18] Ouais c'est ça.
+[00:34:19] Anniversaire je m'en souviens.
+[00:34:20] 21 octobre c'est la date de sortie du
+[00:34:21] patch. Ouais
+[00:34:22] c'est la date de sortie du patch mais en
+[00:34:23] fait ça a une histoire un peu plus
+[00:34:25] ancienne l'histoire des PHP touchanous
+[00:34:27] pour refaire déjà un qu'est-ce que c'est
+[00:34:29] qu'est-ce que ça fait
+[00:34:30] et de d'où ça vient parce que ça a
+[00:34:32] plusieurs années en fait c'est une
+[00:34:33] discussion qui date quoi.
+[00:34:34] Ouais PHP Touchal. Alors, ces deux
+[00:34:36] failles.
+[00:34:37] Alors, on pourra revenir sur les détails
+[00:34:39] techniques s'il y a besoin, mais l'idée
+[00:34:41] c'est de pouvoir dire c'est que c'est
+[00:34:42] deux failles qui permettrai de faire du
+[00:34:44] RCE, donc du remote code execution,
+[00:34:46] exécution de code arbitraire sur un
+[00:34:47] serveur. Donc n'importe exécuter du code
+[00:34:51] sur une machine à distance quoi.
+[00:34:52] Voilà, c'est ça.
+[00:34:54] Et euh
+[00:34:54] ce qui est très grave en sécurité parce
+[00:34:55] que tout le monde est pas expert de
+[00:34:56] sécurité, ce qui est globalement le truc
+[00:34:57] le plus grave qui peut arriver, on va
+[00:34:59] dire, entre guillemets quoi.
+[00:35:01] grossièrement euh et en fait alors c'est
+[00:35:04] marrant parce que tout à l'heure tu as
+[00:35:05] parlé de Quarksab.
+[00:35:06] Ouais.
+[00:35:06] Et en fait ces deux failles ont été
+[00:35:08] découvert par Quarklab en 2024.
+[00:35:10] OK. Donc ça date donc tuas
+[00:35:12] avant Lia donc euh tu disais tout à
+[00:35:14] l'heure que les gars étaient chauds
+[00:35:15] bah en France Quarkslab et Skinctif
+[00:35:17] c'est les deux deux deux équipes les
+[00:35:20] plus les plus fortes quoi. Enfin
+[00:35:21] historiquement
+[00:35:22] c'est ça. Donc en fait il y a il y a
+[00:35:23] l'Allemagne qui a commandité un audit
+[00:35:26] sur PHP parce que l'Allemagne utilise
+[00:35:28] beaucoup pour ses sites gouvernementaux
+[00:35:29] en France aussi mais en Allemagne
+[00:35:30] particulièrement.
+[00:35:31] C'est c'est l'Allemagne par STF ou c'est
+[00:35:34] Ouais c'est il y a le souverain fund.
+[00:35:36] Souver c'est STF quoi
+[00:35:38] ? C'est ça.
+[00:35:38] Mais qui donne de l'argent à la
+[00:35:39] fondation PHP, le souverain de Tech Fun,
+[00:35:40] ils ont financé un auditud.
+[00:35:43] C'est ça. Et euh et donc bon, il y a il
+[00:35:46] trouve des choses et notamment donc
+[00:35:48] c'est fait par Quarkslab et Quarlab
+[00:35:50] trouve des choses notamment ces
+[00:35:51] trucs-là.
+[00:35:53] Sauf que à ce moment-là donc encore une
+[00:35:55] fois on est c'était il y a 2 ans mais
+[00:35:56] c'était complètement différent. Il y
+[00:35:58] avait pas d'IA, il y avait pas d'agent,
+[00:35:59] il y avait des un petit peu mais bref,
+[00:36:00] [raclement de gorge] il y avait pas des
+[00:36:01] agents pour faire des choses
+[00:36:02] automatiques. Et euh Qulab prévient en
+[00:36:05] disant "On a trouvé des trucs mais euh
+[00:36:09] on voit pas comment les exposer."
+[00:36:10] Voilà, on sait qu'il y a un problème, on
+[00:36:11] est incapable de montrer que c'est
+[00:36:13] utilisable.
+[00:36:15] Du coup, bah voilà, manque de moyens et
+[00:36:17] cetera. En plus, pas possible à prouver,
+[00:36:20] bah ça prend du temps et puis
+[00:36:22] finalement, ça se fait pas trop, quoi.
+[00:36:23] Parce que c'est un truc qui va un peu
+[00:36:24] toucher tout finalement. Quand on
+[00:36:26] regarde les patch qui ont été déployés,
+[00:36:27] c'est 10000 lignes de code C quasi
+[00:36:30] écrite en intégralité quasi écrite à la
+[00:36:33] main.
+[00:36:33] Wou !
+[00:36:34] Ouais. Donc bien chaud mais bref du coup
+[00:36:37] en 2024 ça ça stagne un peu puis
+[00:36:38] finalement ça tourne un peu dans
+[00:36:39] l'oubli. Euh
+[00:36:40] en gros on se dit la faille elle existe,
+[00:36:42] elle est théoriquement exploitable, elle
+[00:36:44] est trop complexe pour un humain de
+[00:36:46] l'exploiter.
+[00:36:48] C'est ce que j'ai expliqué en fait ça
+[00:36:49] arrive énormément. C'est que si tu
+[00:36:50] écoutes les chercheurs en sécurité,
+[00:36:54] toute faille c'est le c'est la fin du
+[00:36:55] monde.
+[00:36:56] Ah ouais. [grognement]
+[00:36:57] Et la seule chose que tu devrais faire
+[00:36:59] dès qu'il t'entends parler d'une sécur
+[00:37:00] faille de sécurité, c'est d'arrêter de
+[00:37:02] manger, d'arrêter de respirer et de
+[00:37:03] t'occuper de la fauille de sécurité et
+[00:37:05] prévenir tous tes jtiateurs. Euh et
+[00:37:08] j'exagère un tout petit peu mais pas
+[00:37:10] beaucoup parce que sinon de toute façon
+[00:37:11] tu as un risque ils ont fait un site web
+[00:37:12] avec un logo avec une mascotte pour
+[00:37:14] parler de ta fauille de sécurité. Il y a
+[00:37:15] une [rires]
+[00:37:16] c'est que maintenant elles ont des noms,
+[00:37:17] des websites, du marketing
+[00:37:18] parce qu'en fait il y a un certain
+[00:37:19] nombre de de de chercheurs en séc en
+[00:37:22] fait, ils ont bah tu vois c'est que de
+[00:37:23] la fame quoi et donc en fait il ils ils
+[00:37:25] marketent leur faille de s et en plus
+[00:37:28] c'est basé sur il y a un score qui
+[00:37:30] s'appelle les CVE avec un système qui
+[00:37:32] s'appelle CVSS qui est donc un système
+[00:37:34] de scoring qui n'a aucun sens c'est
+[00:37:36] qu'en fait quasiment 90 % des failles
+[00:37:40] elles sont entre tu es modéré ouais
+[00:37:42] 7 et 9 quoi. Maintenant, c'est un peu ça
+[00:37:44] revient un peu sympa mais ça sert à rien
+[00:37:46] d'avoir une échelle qui va que de 7 à 9,
+[00:37:48] tu vois ou 7 à 10 quoi et de 1 à 5 parce
+[00:37:50] qu'en fait
+[00:37:51] à chaque fois c'est est-ce que ça peut
+[00:37:52] être exploité par réseau ? Ben en fait
+[00:37:54] comme tous les ordinateurs sont en
+[00:37:55] réseau, tu coches toujours la case
+[00:37:56] [grognement] donc tu vois déjà et donc
+[00:37:57] en fait tu arrives et en fait tu es noyé
+[00:37:59] dans c'est la c'est la fin du monde et
+[00:38:01] les f de sécurité qui sont sans la fin
+[00:38:03] du monde tu en as tout le temps. Et en
+[00:38:05] fait à la fin tu dis bah en fait est-ce
+[00:38:07] que c'est exploitable ? parce que tu
+[00:38:08] vois par exle
+[00:38:10] toutes les failles de sécurité de VLC,
+[00:38:11] je peux dire quasiment toutes celles
+[00:38:13] qu'on a vu, la plupart à la fin c'est la
+[00:38:15] SLR, donc la le la
+[00:38:19] l'aléatoirisation
+[00:38:21] euh la
+[00:38:22] adress randomisation adpace L
+[00:38:25] randomisation
+[00:38:26] layout
+[00:38:27] layout
+[00:38:29] c'est le
+[00:38:30] shuffling. C'est dur [rires] dire fait
+[00:38:32] en fait que que les bout de code sont
+[00:38:35] chargés à des endroits aléatoires dans
+[00:38:38] ton process. Ouais. C'est
+[00:38:40] l'aléatoirisation de l'espace mémoire
+[00:38:42] dans les process
+[00:38:45] pour je suis sûr qu'il y a un nom en
+[00:38:46] français chercheur de sécurité en un
+[00:38:48] vrai nom mais c'est en fait que
+[00:38:51] ton adresse mémoire en fonction à chaque
+[00:38:53] fois que tu lances VLC ou un autre
+[00:38:54] programme elle change. Donc en fait tu
+[00:38:56] peux pas aller sauter toujours. Donc
+[00:38:58] c'est sûr tu peux faire cracher le
+[00:38:59] programme mais tu peux pas faire une
+[00:39:01] exécution de code puisque l'exécution de
+[00:39:03] code c'est game over. tu peux pas la
+[00:39:05] faire sur une exécution de code qui
+[00:39:06] repose sur le fait que tu connaisses
+[00:39:07] l'adresse. Le la une des raisons pour
+[00:39:09] lesquelles ça a été fait, c'est que
+[00:39:11] particulièrement sur Windows, euh si par
+[00:39:14] exemple tu veux lancer un programme, tu
+[00:39:15] vas utiliser les fonctions de l'OS pour
+[00:39:17] lancer un programme. et ces fonctions de
+[00:39:19] l'OS, user 32, euh tous ces voilà,
+[00:39:21] cannel 32 et tout, elles étaient
+[00:39:23] traditionnellement chargées au même
+[00:39:25] endroit dans tous les process puisque
+[00:39:27] simplement c'était euh les pages euh où
+[00:39:30] elles sont chargées qui étaient
+[00:39:31] attribuées et euh et d'ailleurs il y a
+[00:39:33] des adresses un peu magiques dans les
+[00:39:34] process euh euh en général euh je pense
+[00:39:38] à dans Windows, il y a je sais je sais
+[00:39:40] plus si c'est de le pas le TLB mais le A
+[00:39:42] il y a une adresse où tu peux avoir des
+[00:39:43] informations de ton programme à toi qui
+[00:39:45] sont maintenus par le carnel et tout et
+[00:39:47] c'est des adresses fixes. Si tu l'as des
+[00:39:49] références, ça marche. Et comme les
+[00:39:52] adresses étaient connues, bah en fait si
+[00:39:55] ton ton si ton exploit euh en fait
+[00:39:59] imposait d'aller de sauter l'exécution
+[00:40:01] de code à un endroit,
+[00:40:02] il peut faire un jump vers la
+[00:40:03] voilà, tu pouvais tu avais une sorte de
+[00:40:05] d'adresse magique où tu pouvais jumper
+[00:40:06] immédiatement et tu savais que ce serait
+[00:40:08] là. Et donc la SLR, c'est une manière de
+[00:40:10] dire bah tu sais plus, tu sais plus
+[00:40:11] mais ça veut dire que tu peux pas
+[00:40:12] retrouver mais au moins ça tu peux plus
+[00:40:14] le faire. Et donc en fait donc ça tu as
+[00:40:16] énormément de failles de sécurité qui
+[00:40:17] sont pas exploitables. C'est des vraies
+[00:40:19] failles, c'est sûr, mais par elle-même
+[00:40:21] et donc à un moment tu dis bah ok ça
+[00:40:23] c'est grave, je vais le réparer mais
+[00:40:25] c'est pas critique.
+[00:40:27] Et en fait et c'est assez difficile
+[00:40:29] parce qu'en fait tu en as énormément et
+[00:40:31] tu as énormément de gens qui racontent
+[00:40:33] n'importe quoi. C'est dire qu'à peu près
+[00:40:35] la moitié des réports de de sécurité
+[00:40:38] qu'on reçoit sur Videolan, c'est
+[00:40:39] poubelle direct.
+[00:40:41] Non mais c'est poubelle parce que je
+[00:40:42] travaille pas avec des gens malchanceux.
+[00:40:43] [rires]
+[00:40:44] Non mais c'est pou Ouais, c'est même pas
+[00:40:46] ça. C'est qu'en fait
+[00:40:47] avec des chercheurs malchanceurs,
+[00:40:48] je travaille pas avec des chercheurs
+[00:40:49] malchanceux. [rires]
+[00:40:50] Mais non, mais c'est juste qu'en fait,
+[00:40:52] attends, mais tu rigoles mais à un
+[00:40:53] moment 20 % des mails qu'on recevait sur
+[00:40:56] la mailing list de sécurité de Videolan,
+[00:40:59] c'était pour nous dire qu'il fallait
+[00:41:00] faire attention parce qu'on avait un FTP
+[00:41:02] ouvert et que donc on pouvait voir le
+[00:41:04] code source de VLC.
+[00:41:06] Ah,
+[00:41:07] OK. Donc c'est pour te donner le niveau,
+[00:41:09] c'est qu'en fait dans la dans dans la
+[00:41:11] sécurité en fait tu as des
+[00:41:14] des scripts qui disent quoi des ça
+[00:41:15] c'était avant les les bottes en plus
+[00:41:17] hein. C'était des gens humains qui
+[00:41:18] avaient écrit cher VLC.
+[00:41:19] Ouais, exactement. Et après et cetera et
+[00:41:21] donc tu en as plein. Donc en fait c'est
+[00:41:22] très difficile parce qu'en fait
+[00:41:26] des report tu en reçois beaucoup en ce
+[00:41:28] moment tu en reçois beaucoup beaucoup.
+[00:41:30] Ils sont en plus longs très longs.
+[00:41:34] Ah oui c'est le truc de
+[00:41:35] parce que maintenant c'est LM rédigé.
+[00:41:36] Donc en plus et ils ont oublié de dire
+[00:41:38] au LLM sois concis s'il te plaît. Euh
+[00:41:40] voilà, il fait alors là j'ai fait 2 + 2
+[00:41:42] puis après j'ai pris le résultat et je
+[00:41:44] l'ai multiplié tu vois donc c'est c'est
+[00:41:46] très long et donc c'est très difficile
+[00:41:48] de gérer un influx de faille de sécurité
+[00:41:50] parce que tu sais pas où en mettre de la
+[00:41:52] tête. Donc quand on te dit quand les
+[00:41:54] mecs qui sont parmi les meilleurs
+[00:41:55] Quarkslab Sinactive d'autres Black Hat
+[00:41:58] et qui te disent "Ouais, on sait pas
+[00:42:00] trop comment l'exploiter". tu dis bon
+[00:42:03] OK
+[00:42:04] mais ça fait penser de temps en temps il
+[00:42:06] y en a qui trollent sur les réseaux
+[00:42:07] LinkedIn ou X ou d'autres et qui disent
+[00:42:09] "Ah c'est incroyable ce finlandais vient
+[00:42:12] d'open sourcer le logiciel utilisé par
+[00:42:14] tous les États du monde. Regardez Linux
+[00:42:17] toutes les sources sont disponibles et
+[00:42:19] tout ça et il y a des gens qui croient
+[00:42:20] et qui sont en mode "Ah merde tu vois".
+[00:42:22] Il faut toujours faire euh je n'y
+[00:42:24] croyais pas et pourtant c'était vrai.
+[00:42:26] [rires] Tu sais, il faut cliquer ça fait
+[00:42:28] l'engagement comme ça son truc il
+[00:42:29] remonte et tout et s'il est vraiment
+[00:42:30] mort s'il est vraiment fort le si mort
+[00:42:33] il le met en bleu il écrit et tu cliques
+[00:42:35] dessus en fait ça t'envoie c'est une
+[00:42:36] image.
+[00:42:37] J'ai en lisant ça j'ai décidé de quitter
+[00:42:39] la France.
+[00:42:40] Donc donc voilà donc PHP Touchel donc là
+[00:42:43] la faille elle est elle est quasiment
+[00:42:44] inexploitable quoi. C'est trop
+[00:42:45] compliqué. On laisse tomber 2024. Ouais,
+[00:42:47] à ce moment-là, ils se disent euh tant
+[00:42:48] pis, on y aura pas euh enfin voilà c'est
+[00:42:51] et puis surtout que encore une fois,
+[00:42:51] c'est c'était un truc, ça allait toucher
+[00:42:54] une énorme partie du moteur. Donc c'est
+[00:42:56] super risqué quoi. C'est le genre de de
+[00:42:58] truc que tu déploies, tu peux pas juste
+[00:43:00] dire bah tiens, on va refaire un H fix
+[00:43:02] dans la foulée. Tu vois,
+[00:43:03] si tu l'envoies en plus de ça, bah 70 %
+[00:43:05] du web, si tu préviens tout le monde de
+[00:43:06] mettre à jour, tu peux pas balancer ton
+[00:43:08] R fix tranquille quoi. Euh donc bref, ça
+[00:43:12] se il se passe plus rien pendant
+[00:43:13] globalement 2 ans jusqu'à cet été. Donc
+[00:43:16] 1er août 2026, il y a Open AI qui font
+[00:43:19] tourner des modèles sur le code source
+[00:43:20] de PHP et calif qui en plus de ça
+[00:43:23] c'était distingué récemment en faisant
+[00:43:25] un jailbreak d'un iPhone en live assez
+[00:43:28] assez incroyable euh qui font des scans
+[00:43:31] et puis qui qui disent à au projet PHP
+[00:43:34] on a trouvé des trucs c'est un peu chaud
+[00:43:37] quoi. Et il s'avère que c'est la même
+[00:43:39] chose que Quarkslab avait démontré avait
+[00:43:42] trouvé il y a 2 ans. Sauf que eux du
+[00:43:43] coup avec leur leurs IA, ils arrivent
+[00:43:45] avec un avec un proof of concept
+[00:43:49] et c'est là que c'est chaud
+[00:43:51] du coup parce qu'on se rend compte qu'il
+[00:43:52] y a vraiment un truc à faire et c'est
+[00:43:53] pour ça que là ça devient la priorité
+[00:43:55] numéro une quoi parce que là on est à un
+[00:43:58] moment où vu que tout le monde a un LLM,
+[00:44:00] on n'est pas à l'abri que euh il y a un
+[00:44:02] LLM d'un coup avec un petit peu
+[00:44:04] d'aléatoire, il a un coup de génie et
+[00:44:06] finalement il tombe dessus et il arrive
+[00:44:07] à à l'exploiter quoi. Donc le temps
+[00:44:10] presse et là il faut faut tout envoyer
+[00:44:12] et du coup il y a je pense trois
+[00:44:15] personnes de l'équipe de sécurité qui
+[00:44:17] passent à temps plein là-dessus. Ils
+[00:44:19] font que ça pour sortir un patch le plus
+[00:44:22] vite possible.
+[00:44:22] Là à ce moment-là c'est ce proof of
+[00:44:25] concept, il est comment dire ? Il est
+[00:44:27] privé ou il
+[00:44:28] tout est privé ?
+[00:44:29] OK
+[00:44:29] tout est privé. Alors
+[00:44:30] ils sont responsables un peu quand même.
+[00:44:31] Ils viennent voir en bon il y a
+[00:44:32] énormément de tierces parties dans cette
+[00:44:35] histoire de gens qui voulaient aussi des
+[00:44:37] crédits et cetera. a raison hein, Open
+[00:44:39] AI qui ont fait tourner leur modèle et
+[00:44:40] cetera, qui ont dépensé de l'argent pour
+[00:44:42] ça fait mais du coup ça commence à faire
+[00:44:44] beaucoup beaucoup de monde qui est au
+[00:44:46] courant
+[00:44:47] et du coup forcément c'est un l
+[00:44:49] ça commence à devenir compliqué et euh
+[00:44:51] on annonce du coup que le fix va sortir
+[00:44:54] je crois le 22 octobre
+[00:44:57] et euh
+[00:44:58] ah quand même 2 mois euh 3 mois après
+[00:45:00] ouais il faut 2 3 mois pour bien faire
+[00:45:02] tout coordonner avec tout le monde et
+[00:45:04] cetera. Ouais.
+[00:45:05] Et puis euh la veille alors on allait
+[00:45:09] dire que voilà, on dit voilà, on va on
+[00:45:11] va on va sortir un patch de sécurité
+[00:45:14] dans 2 jours et sauf que
+[00:45:17] 24 heures après, il y a une fuite
+[00:45:20] notamment il y a Amazon effectivement
+[00:45:22] ils auraient identifié les choses parce
+[00:45:23] qu'en fait il y avait tellement de gens
+[00:45:24] qui commençaient à être au courant que
+[00:45:26] voilà ça commençait à être un peu
+[00:45:27] compliqué. Effectivement quelques jours
+[00:45:29] avant tout que tout soit patché, il y a
+[00:45:31] effectivement les ID de CVE qui fuitent
+[00:45:33] sur Hacker News, il me semble, il y a un
+[00:45:35] message anonyme qui est posté avec
+[00:45:38] voilà, va y avoir deux CVE énormes qui
+[00:45:39] vont sortir PHP et cetera.
+[00:45:42] Et ouais non, ils ont dit 10/ 10.
+[00:45:44] Ouais,
+[00:45:45] ce qui était faux en terme de sévérité.
+[00:45:47] Ouais.
+[00:45:47] Euh ils ont dit c'est 10/ 10 et cetera.
+[00:45:49] C'était pas vrai, c'était 9,3. Il faut
+[00:45:51] bien mousser
+[00:45:54] news ça prend du temps à monter hein.
+[00:45:56] Ah mais en anonyme dommage. Il y a déjà
+[00:45:58] eu des failles 10/ 10 d'ailleurs. Il y a
+[00:46:00] déjà eu des failles 10.
+[00:46:00] Il y en a eu euh il y en a eu une
+[00:46:03] histoire sur PHP à un moment une bague
+[00:46:04] d'or avait été introduite dans une
+[00:46:06] release candidate. Ça ça aurait été un
+[00:46:07] 10/ 10
+[00:46:08] euh mais bon c'est
+[00:46:09] parce que c'est comme en gymnastique
+[00:46:11] quoi. 10/ 10 ça existe pas depuis Nadia
+[00:46:13] Comanci. Nadia Comanci la poutre il y a
+[00:46:16] plus vraiment tu peux faire le TCP là.
+[00:46:19] Je pense qu'elle est 10/ 10. Ouais, la
+[00:46:20] dernière faille Linux carnel, c'est un
+[00:46:23] c'est un 10/ 10 he
+[00:46:24] c'est un Nadia Comanci du du la faille.
+[00:46:28] Je ne vois pas je ne vois pas
+[00:46:31] une faille de sécurité plus grave que
+[00:46:32] celle qui vient d'arriver sur le carnel
+[00:46:34] Linux. Là
+[00:46:35] sur la stack réseau ils ont trouvé une
+[00:46:37] RCE la stack réseau de Linux. Donc c'est
+[00:46:40] n'importe quelle machine qui a du réseau
+[00:46:41] est vulnérable immédiatement. Et
+[00:46:44] oui mais après enfin non c'est pas 10
+[00:46:46] parce que tu pouvais le mitiguer sans
+[00:46:48] patcher aussi. Si tu pouvais juste drop
+[00:46:50] le paquet.
+[00:46:50] Ouais. Enfin, sauf que là, ça va être
+[00:46:51] des centaines de millions de zombies,
+[00:46:53] hein.
+[00:46:53] Bah, après, on en parle après de notre
+[00:46:55] écosystème, mais donc ouais, donc 9,3 au
+[00:46:59] lieu d'être
+[00:46:59] voilà et ensuite, il y a une des
+[00:47:02] entreprises de sécurité qui était dans
+[00:47:04] le truc de coordination, je ne sais plus
+[00:47:05] laquelle, euh qui poste une vidéo de ce
+[00:47:09] Proof of Concept sur les réseaux par
+[00:47:11] erreur. Donc il y a une vidéo qui
+[00:47:13] commence à circuler sur les réseaux qui
+[00:47:15] montre que c'est possible et du coup bah
+[00:47:16] ça commence à donner un peu des indices
+[00:47:18] de plus en plus et on sait que les LM
+[00:47:20] plus tu les guides et plus ils peuvent
+[00:47:21] devenir bons quoi.
+[00:47:24] Et donc c'est à ce moment-là que c'est
+[00:47:25] un peu la panique et on dit bon bah faut
+[00:47:26] avancer d'une journée le patch parce que
+[00:47:29] là ça commence à devenir trop créos et
+[00:47:31] du coup on dit bon ben voilà dans 24
+[00:47:33] heur il y a un patch il faudra que tout
+[00:47:36] le monde soit prêt à mettre à jour
+[00:47:39] sachant que c'est un calcul qui est un
+[00:47:42] peu délicat parce que tu veux prévenir
+[00:47:44] tout le monde pour que tout le monde
+[00:47:46] soit prêt à se mettre à jour mais en
+[00:47:48] même temps quand tu préviens c'est que
+[00:47:49] tu préviens qu'il y a un problème et que
+[00:47:50] du coup avec maintenant tous les Ouais,
+[00:47:52] tu peux être sûr que des millions de
+[00:47:54] personnes vont se jeter dessus et
+[00:47:55] essayer de trouver avant que le patch
+[00:47:56] sorte.
+[00:47:57] Donc en gros, c'est euh le la
+[00:48:00] communication sort et il faut lire le
+[00:48:02] tweet avant avant les attaquants, quoi.
+[00:48:04] Ouais. Bah en fait là, bah non, c'est
+[00:48:05] pas tant ça. C'est plus que dès que le
+[00:48:07] patch va sortir et que tout sera prêt,
+[00:48:09] il faut vite Ouais. Faut que tout le
+[00:48:12] monde soit prêt
+[00:48:13] en fait. L'histoire c'est ça.
+[00:48:16] Quelques heures passent et cetera et je
+[00:48:19] crois peut-être une vingtaine d'heures
+[00:48:21] avant le que le patch sorte, il y a bahà
+[00:48:24] du coup c'est parfaitement public et la
+[00:48:25] fondation ne se le cache pas. Il y a
+[00:48:27] Chen Guard qui décide de rompre
+[00:48:29] l'embargo de manière unilatérale en
+[00:48:32] proposant leur eux ils étaient dans la
+[00:48:34] coordination parce que c'est des
+[00:48:35] providers de bref de d'imag et cetera.
+[00:48:39] Donc du coup ils avaient les patch en
+[00:48:40] avance et ils voulaient protéger leurs
+[00:48:41] utilisateurs. Donc ils ont tout déployé
+[00:48:42] avant. Sauf que du coup ça veut dire que
+[00:48:45] les binaires patchés étaient dans la
+[00:48:46] nature.
+[00:48:47] Ça veut dire que du coup les LLM qui
+[00:48:49] sont aujourd'hui assez forts pour ça
+[00:48:51] était ils sont capables de faire du
+[00:48:52] différentiel binaire et regarder dans le
+[00:48:55] conteneur quelles sont les différences
+[00:48:56] dans le binaire pour comprendre ce qui a
+[00:48:58] été patché ou pas patché. Chose
+[00:49:00] impossible évidemment il y a un an et
+[00:49:02] demi.
+[00:49:02] 1 an.
+[00:49:04] Maintenant, c'est possible et après bah
+[00:49:07] du coup bon leur PDG a essayé de se
+[00:49:08] défendre tant bien que mal sur la ça a
+[00:49:10] été une catastrophe.
+[00:49:13] Turbo fils de là
+[00:49:15] fait griller très très très
+[00:49:17] fort. C'est vraiment
+[00:49:19] il y a rien qui justifie ça.
+[00:49:20] C'est nul.
+[00:49:22] Ouais. Donc la fondation a clairement
+[00:49:25] fait comprendre la PHP fondation du coup
+[00:49:27] était a clairement fait comprendre que
+[00:49:28] ils étaient pas contents du tout. Ça va
+[00:49:30] être J'espère que ça va être la première
+[00:49:31] boîte qui veut de s'équipe qui va finir
+[00:49:34] dans l'espace plus derrière. Mais
+[00:49:35] là tu te rends compte, tu ronds le truc,
+[00:49:36] tu rends la confiance. Ils sont plus
+[00:49:37] dans là c'est terminé là. [cloche]
+[00:49:41] Shame [musique]
+[00:49:44] shame.
+[00:49:45] Ouais,
+[00:49:45] clairement. Donc
+[00:49:46] bah tu parles d'un truc Shady là,
+[00:49:48] Ouais. Ouais. Puis après voilà. Ben mais
+[00:49:50] bon après il y a toujours histoire de
+[00:49:51] fuite de CVE. On sait pas trop qui
+[00:49:53] c'est. Voilà. Il y a aussi ces histoires
+[00:49:54] là. Bon
+[00:49:56] les choses commencent un petit peu à se
+[00:49:57] faire petit à petit mais
+[00:49:58] on le saura. au fur et à mesure
+[00:50:00] l'histoire l'histoire va faire son rôle
+[00:50:02] mais donc juste donc pour comprendre en
+[00:50:04] déployant ces patch là il y a des LLM
+[00:50:06] qui ont été capables de voir le
+[00:50:07] différentiel et dire il s'est passé
+[00:50:09] quelque chose sur cette surface là et
+[00:50:11] donc il se pas il y a il y a il a y
+[00:50:12] potenti
+[00:50:13] c'est même plus fort que ça parce que
+[00:50:14] maintenant on voit que les LMS arrivent
+[00:50:15] à décompiler
+[00:50:18] de mieux en mieux les choses les
+[00:50:20] programmes et donc du coup c'est pas
+[00:50:23] juste ah on sait que des choses ont
+[00:50:24] bougé c'est que les LM commence à être
+[00:50:26] assez fort pour juste en lisant le
+[00:50:28] binaire savoir exactement ce qui a
+[00:50:30] bougé.
+[00:50:30] Surtout, tu branches le Guidra MCP
+[00:50:32] machin,
+[00:50:34] c'est fou. Enfin, il y a des il y a déjà
+[00:50:36] des ré de truc close source. Il y a eu
+[00:50:39] le reverse engineering là, REA.
+[00:50:41] REA. Ouais. Mais en vrai, enfin, tu le
+[00:50:43] fous sur un MCP, tu lui dis "Bah
+[00:50:45] réimplémente-moi ça, byte for bitte".
+[00:50:48] Ils arrivent hein. Donc bah c'est du
+[00:50:50] bruit de force mais ça marche.
+[00:50:51] Donc
+[00:50:53] c'est quoi le juste je suis curieux
+[00:50:54] quand même parce que je découvre pas les
+[00:50:57] CV qui les trucs comme ça mais faut
+[00:50:59] quand même être enfin on parle d'un truc
+[00:51:01] faut quand même être un sacré connard
+[00:51:03] pour quand tu as un truc où tu dis bah
+[00:51:06] tiens potentiellement lol ça peut faire
+[00:51:08] tomber tout internet
+[00:51:10] je vais je vais faire du karma pourquoi
+[00:51:13] pourquoi ça détonne ça a toujours été
+[00:51:15] comme ça
+[00:51:15] ? Ça m'étonne, ça m'étonne pas mais je
+[00:51:16] veux dire enfin en fait je pardon je
+[00:51:20] suis pas surpris mais je suis à chaque
+[00:51:22] fois je me dis mais quand même quoi tu
+[00:51:24] vois tu es vraiment tu gagnes du karma
+[00:51:26] tu es le premier mais genre le mec de
+[00:51:28] chain guard parce qu'en plus limite
+[00:51:29] c'est c'est une chose le
+[00:51:30] [raclement de gorge] gars anonyme qui
+[00:51:31] lique les CVE
+[00:51:32] sachant que ça c'est criminel hein.
+[00:51:34] Ouais non mais voilà la vidéo par
+[00:51:37] erreur. Oups on s'est gourré dans la
+[00:51:39] date dans le poste du tweet. Oups. Tu
+[00:51:41] vois ? Mais là, l'autre qui dit "Je mets
+[00:51:43] mon nom derrière et en fait je vous
+[00:51:44] emmerde." Parce que c'est ça en fait
+[00:51:46] sa défense c'était vu qu'on avait le
+[00:51:47] truc en avance et que apparemment il y
+[00:51:49] avait des tentatives et que c'était que
+[00:51:51] ça commençait à se savoir, on voulait
+[00:51:54] protéger nos utilisateurs auparavant.
+[00:51:55] Mais
+[00:51:55] du coup, comment réagit la fondation ?
+[00:51:56] Est-ce que vous avez du coup bah embrayé
+[00:51:58] le pas en disant bah merde bah du coup
+[00:51:59] c'est maintenant qu'on sort ou est-ce
+[00:52:00] que
+[00:52:00] bah du coup on a avancé de 24 heures
+[00:52:02] mais on voulait quand même faire ce truc
+[00:52:03] de on prévient tout le monde avant de
+[00:52:05] mettre
+[00:52:05] là vous aviez avancé déjà du de 24 heur
+[00:52:07] en fait
+[00:52:08] l'autre 4 heur après il sort son truc.
+[00:52:10] devait le sortir le
+[00:52:12] 22 octobre.
+[00:52:14] On avait prévu de faire une
+[00:52:15] communication
+[00:52:16] le 21 pour le 22,
+[00:52:18] sauf que le 20, il y a eu une fuite.
+[00:52:20] Donc le 20, on a dit "Bon ben, en fait,
+[00:52:22] on va pas faire la sortie le 22, on va
+[00:52:23] le faire le 21." Et donc le 20, on a
+[00:52:24] communiqué en disant "Dans 24 heures
+[00:52:26] tout le monde se met à jour."
+[00:52:27] D'accord. OK. OK. Ah ouais Donc
+[00:52:29] c'est un peu nul aussi parce que du coup
+[00:52:31] ta réaction c'est pas sortir, c'est dire
+[00:52:33] bon bah attendez 2 minutes mais surtout
+[00:52:35] qu'il y avait des dizaines de personnes
+[00:52:38] impliqué là-dedans. Genre tout était
+[00:52:39] prévu au millimètres, il y avait des
+[00:52:41] interviews qui avaient été données pour
+[00:52:43] le Wall Street Journal pour expliquer ce
+[00:52:44] qui s'était passé. Enfin il y avait
+[00:52:46] énormément de communications qui avaient
+[00:52:47] été faites et ça a été euh ce mec ils
+[00:52:49] sont mis tout le monde à dos. Enfin là
+[00:52:50] c'est tous les gens qui ont été
+[00:52:52] impliqués, toutes les toutes les enfin
+[00:52:53] les organisations qui
+[00:52:55] ont été impliqués làdedans.
+[00:52:57] Ils vont rentrer dans l'histoire par le
+[00:52:58] vide d'ordure quoi. Voilà.
+[00:52:59] Mais non, tu rêves. Regarde Crowd
+[00:53:01] Strike, ils sont toujours là tu vois.
+[00:53:02] Non mais ils sont là mais ils ont de la
+[00:53:03] réputation tu vois. C'est juste
+[00:53:05] ils s'en fout. Mais
+[00:53:05] je sais pas parce que du coup c'est un
+[00:53:06] sujet de Non mais CR ils ont ils ont ils
+[00:53:08] ont créé un down
+[00:53:11] d'ailleurs mais là c'est genre tuas tu
+[00:53:13] as rompu la confiance avec les gens qui
+[00:53:15] travaillent au quotidien.
+[00:53:15] Mais non parce qu'il y a certains des
+[00:53:16] clients ils vont être ravites en fait.
+[00:53:17] Ils sont très contents parce qu'ils se
+[00:53:19] disent rien à des autres en fait.
+[00:53:20] Au moins la prochaine fois je serai au
+[00:53:22] courant en avance. Bah du coup là-dedans
+[00:53:24] contre K parce que les gens qui te
+[00:53:27] mettront en avance ils diront bah non
+[00:53:28] toi tu es pas trop stable pas trop
+[00:53:30] stable donc ouais mais
+[00:53:31] c'est un peu empoisonné l'eau du he je
+[00:53:32] trouve
+[00:53:33] c'est dangereux je suis d'accord je suis
+[00:53:34] pas sûr que ce soit si enfin je suis pas
+[00:53:35] aussi optimiste que toi sur le fait
+[00:53:38] queils vont se faire
+[00:53:39] pour moi c'est comme le but de Maradona
+[00:53:41] avec la main quoi. Tu vois ça te permet
+[00:53:42] de passer le match d'après [rires] mais
+[00:53:43] tu rentres dans l'histoire comme le gros
+[00:53:45] trich trichur du truc quoi. Donc bon
+[00:53:47] enfin OK donc là on arrive le 21 octobre
+[00:53:49] nous sommes au mois d'octobre le
+[00:53:50] mercredi 21 de l'an 2000
+[00:53:52] vous publiez
+[00:53:53] on publie la le le batch et du coup on
+[00:53:58] bah on monitore la situation forcément
+[00:54:00] donc c'est un peu le c'est j'aime bien
+[00:54:02] le fémisme on monitore la situation tout
+[00:54:05] est rouge
+[00:54:06] tout est rouge partout
+[00:54:07] non en vrai pas tant que ça parce que du
+[00:54:08] coup en fait bon on est confiant parce
+[00:54:10] que du coup on a quand même Calif
+[00:54:12] Quarkslab open AI tout ça qui sont tous
+[00:54:14] passés sur le patch quoi. Ils ont essayé
+[00:54:15] de le casser. On avait accès au au
+[00:54:18] modèle de pain testing d'open AI, donc
+[00:54:20] les daybreak red qui ont tourné pendant
+[00:54:22] des heures sur le patch pour essayer de
+[00:54:24] le casser. Ça a pas fonctionné. Donc
+[00:54:27] confiant.
+[00:54:28] Les gens de WordPress sont au courant.
+[00:54:29] Les gens Ouais.
+[00:54:31] Avant.
+[00:54:31] Ouais. Ouais.
+[00:54:32] Donc eux le moment ils peuvent mettre en
+[00:54:34] prod.
+[00:54:34] Ouais. Ouais. Ouais. Tout le monde est
+[00:54:35] tout le monde est tout ces tous ces gros
+[00:54:36] partenaires sont au courant qu'il va y
+[00:54:38] avoir
+[00:54:38] d'ailleurs est-ce qu'ils ont pas mis en
+[00:54:39] prode parce que là pour le coup c'est
+[00:54:41] des sas donc ils mettent en prode un
+[00:54:42] petit peu en avance
+[00:54:44] et bon comme ça c'est fait quoi parce
+[00:54:45] que c'est quand même des grosses cibles
+[00:54:46] tu vois
+[00:54:47] ça je sais pas peut-être qu'ils ont eu
+[00:54:48] je sais que
+[00:54:50] je sais que le site de PHP lui-même
+[00:54:51] était patché depuis un moment
+[00:54:52] ouais
+[00:54:53] pour ce pour pour ces partenaires là en
+[00:54:55] vrai je sais pas
+[00:54:56] d'accord
+[00:54:56] il y a c'est possible mais je
+[00:54:58] ça coûte rien tu vois mais le jour où le
+[00:55:00] patch sort et l'annonce est faite la
+[00:55:01] presse est au courant tout ça ça a été
+[00:55:04] enfin ça a été la vule d'apocalypse
+[00:55:06] vraiment les gens sont dit so enfin en
+[00:55:08] tout cas dans les médias
+[00:55:09] 60 % d'internet
+[00:55:10] 70 % d'internet é à risque et moi je me
+[00:55:13] rappelle les sites web des certains
+[00:55:15] états ont été ont été d pas eu le temps
+[00:55:17] sont encore down pour certains bah tu
+[00:55:19] vois et après ça dépend quand tourne
+[00:55:21] mais quand est-ce qu'ils sort mais oui
+[00:55:22] mais ils seront peut-être encore down
+[00:55:23] mais non et moi ce qui m'a fait rire
+[00:55:25] c'est un tweet de la NSA donc National
+[00:55:27] Security Agency donc quand même l'agence
+[00:55:29] de national sécurité américaine qui dit
+[00:55:31] bon 70 % du web est à risque C'est une
+[00:55:33] faille d'extrêmement grave. Si vous avez
+[00:55:35] pas patché dans les 24 heures, coupez
+[00:55:37] passer offline, tu vois. Quand même
+[00:55:38] c'est c'est grave. Et le premier
+[00:55:40] commentaire, il y a un mec qui dit "Vous
+[00:55:42] êtes juste dégoûté qu'on ait trouvé
+[00:55:43] votre bac d'or." [rires]
+[00:55:48] Chance qu'elle a chance qu'elle qu'elle
+[00:55:49] était déjà
+[00:55:51] la Népation. Enfin voilà, d'ailleurs si
+[00:55:54] vous nous écoutez, elle sa
+[00:55:55] non, ils écoutent pas. [rires] Ils
+[00:55:57] savent déjà français déjà.
+[00:55:58] Ils savent déjà ce qu'on va dire vu que
+[00:55:59] j'ai voilà. Mais donc ouais et là et ce
+[00:56:03] que tu me disais d'ailleurs c'est c'est
+[00:56:04] drôle parce que elle a un énorme
+[00:56:05] retentissement médiatique. H
+[00:56:07] je sais pas aujourd'hui si les gens sont
+[00:56:09] couverts. D'ailleurs, il y a il y a une
+[00:56:12] seule exploit connue hein de de ça.
+[00:56:15] C'est le gars qui a fait le le challenge
+[00:56:16] sur son style My Bitcoin là.
+[00:56:18] Euh il paraîtrait que ça commence un
+[00:56:20] petit peu de plus en plus à l'époque
+[00:56:22] commence à à les concept commencent à
+[00:56:24] fleurir on va dire sur internet. Mais ça
+[00:56:26] a pris euh quasi une semaine avant que
+[00:56:30] des concepts soient publiés
+[00:56:31] parce que le premier là, j'ai bien aimé,
+[00:56:33] il a fait un challenge, il a dit euh il
+[00:56:34] a dit euh voler mes Bitcoin, il y a 2000
+[00:56:36] dollars en Bitcoin sur mon serveur, il
+[00:56:38] est pas patché. Si vous arrivez à
+[00:56:39] l'exploiter, vous prenez Bitcoin et
+[00:56:42] apparemment ça ça a été récupéré après
+[00:56:45] euh
+[00:56:46] enfin mes Bitcoin mon pouem de Bitcoin
+[00:56:48] parce que
+[00:56:48] mais bon après on sait pas tu vois
+[00:56:49] peut-être que en fait c'est juste lui
+[00:56:51] qui a dit en fait non je le fais plus on
+[00:56:53] on en sait rien mais dans tous les cas
+[00:56:54] nous on regardait ce qui se passait et
+[00:56:55] on regardait surtout tous les gens qui
+[00:56:57] disaient
+[00:56:58] ah bah regardez le patch il a été envoyé
+[00:57:00] mais regardez je viens de le casser en
+[00:57:01] local et en fait ça marche pas du tout
+[00:57:03] votre truc et tout était faux enfin ok
+[00:57:06] en fait en fait les gars arrivaient a
+[00:57:08] potentiellement bypassé certains trucs
+[00:57:10] en local, mais en sur le réseau,
+[00:57:15] personne n'y arrive. On a eu aucune en
+[00:57:17] tout cas personne à ce moment-là, on
+[00:57:18] avait aucune preuve. Il y avait
+[00:57:20] tellement de gens qui se targuaient
+[00:57:21] d'avoir réussi à que le patch n'était
+[00:57:23] pas complet et cetera, mais c'était pas
+[00:57:25] vrai. C'est aussi que le langage de la
+[00:57:28] de la fondation PHP dans le communiqué
+[00:57:31] de presse est très très cautionneux en
+[00:57:33] disant on espère avoir tout patché mais
+[00:57:35] on n'est pas 100 % sûr quoi. Et donc les
+[00:57:37] gens ils sont parce que c'est un patch
+[00:57:39] compliqué sur sur le le cœur quoi. Et
+[00:57:43] donc il y a quand même tout de suite les
+[00:57:44] gens sont un peu en Mais
+[00:57:45] après c'est pas mal de mettre aussi tous
+[00:57:46] les utilisateurs un peu sur le bord de
+[00:57:48] la chaise quoi en mode bon ouvrez ouvrez
+[00:57:50] un peu les écouti parce que peut y avoir
+[00:57:53] des followup il peut y avoir
+[00:57:54] Ouais bien sûr mais en fait il y a eu il
+[00:57:56] y a eu alors un énorme retentissement
+[00:57:58] comme celui-ci parce que quand tu dis il
+[00:58:02] y a un problème dans SSH ou un truc
+[00:58:04] comme ça en vrai personne sait ce que ça
+[00:58:06] veut dire tu dis il y a 70 % du web qui
+[00:58:10] est à risqu là d'un coup tout le monde
+[00:58:12] comprend
+[00:58:13] Tu vois ? Donc déjà, il y a ce trucl qui
+[00:58:14] a fait que ça c'est sorti juste de la
+[00:58:16] bulle techque
+[00:58:16] pour être un peu plus dans le grand
+[00:58:17] public.
+[00:58:18] Et oui, tu disais précautionneux, faut
+[00:58:21] aussi rappeler que ce trucl ce genre de
+[00:58:23] faille est arrivé dans pas dire tous
+[00:58:27] mais grossièrement tous les langages
+[00:58:28] quoi. C'est pas une première, c'est loin
+[00:58:31] d'être la dernière et PHP a juste eu ce
+[00:58:34] retentissement parce que 70 % du web et
+[00:58:37] cetera,
+[00:58:37] mais c'est ça n'en fait pas un langage
+[00:58:40] plus à risque qu'un autre. Et l'état
+[00:58:41] aujourd'hui aujourd'hui l'état de ta
+[00:58:44] connaissance de la faille c'est quoi ?
+[00:58:46] les gens ont plutôt patché. Est-ce que
+[00:58:47] vous avez une connaissez la couverture
+[00:58:49] un peu de patch ou non ? Vous mon pouz
+[00:58:51] pas savoir quoi. On peut pas vraiment
+[00:58:53] faud encore des sit down des
+[00:58:54] gouvernements qui sont
+[00:58:55] faudrait regarder les on pourrait
+[00:58:57] regarder typiquement les les
+[00:58:59] statistiques d'installation des images
+[00:59:00] d'cker officielles. Ça pourrait donner
+[00:59:02] une idée même si ces images sont gérées
+[00:59:05] par Docker et pas par la fondation. On n
+[00:59:07] pas accès à tout. Euh non non, on sait
+[00:59:10] pas trop, on peut juste espérer. Mais
+[00:59:11] bon, après de toute façon, on est
+[00:59:13] les gens sont au courant maintenant. Il
+[00:59:14] faut faut le faire. Voilà, on peut pas
+[00:59:15] faire tout à leur place non plus. Et tu
+[00:59:17] me disais que là, elle a fait énormément
+[00:59:19] de retentissement. Mais toi, si on parle
+[00:59:20] de CQ plus forcément de PHP TCHEL CQ
+[00:59:23] euh d'ailleurs PHP Touchel c'est en
+[00:59:26] référence à Lock for Shell hein. C'est
+[00:59:27] ça hein.
+[00:59:27] Tu finirais bien sur PHP TEL.
+[00:59:28] Ouais, vas-y. Ben
+[00:59:29] moi je l'ai donné l'exemple nous
+[00:59:30] Videéolan. Donc ce qu'il faut savoir
+[00:59:32] c'est que le site web de Vidéolan, c'est
+[00:59:34] un site web statique avec un générateur
+[00:59:38] en PHP qu'on a écrit il y a 20 ans avant
+[00:59:40] que les gens fassent des des générateurs
+[00:59:44] statiques. Euh et donc les versions de
+[00:59:47] PHP sur le générateur, ils sont très
+[00:59:48] bien. Et puis on a le forum et le wiki.
+[00:59:50] Donc on a des trucs en en PHP. Et donc
+[00:59:52] nous ce qu'on a fait c'est qu'on a coupé
+[00:59:55] qu'on a coupé le forum, on a coupé le
+[00:59:56] wiki en disant bah en fait on prend pas
+[00:59:58] on n pas le temps et on shutdown quoi.
+[01:00:01] Et et on a mis à jour notamment PHPB le
+[01:00:05] forum mettre à jour quand tu as quelques
+[01:00:07] versions de retard euh c'est quand
+[01:00:09] [rires] même pas c'est quand même pas
+[01:00:12] un grand bonheur. Mais là aujourd'hui,
+[01:00:15] tous les jours, on a une 4 c emails de
+[01:00:21] ministère de l'Intérieur, du ministère
+[01:00:24] de Allemand, des Américains en disant
+[01:00:27] "Bonjour, êtes-vous vulnérable à la à la
+[01:00:31] faille de PHP Tchel ?" Et par exemple
+[01:00:36] euh dans le MDM notamment par exemple,
+[01:00:38] je crois que c'est le ministère de
+[01:00:39] l'intérieur en fait, ils avaient
+[01:00:40] désactivé VLC.
+[01:00:42] D'accord. OK. sur Android parce queils
+[01:00:44] ont d'avoir dans leur MDM Android, ils
+[01:00:46] étaient désactivés tant qu'on leur ait
+[01:00:47] pas de ça. Donc en fait il y a les
+[01:00:49] certes qui ont dit dans tous les pays
+[01:00:51] attention très très sérieux parce qu'en
+[01:00:52] fait alors pour VC ça va parce qu'en
+[01:00:54] fait VC marche quasiment sans BAEN mais
+[01:00:56] on est une des seules applications en
+[01:00:57] fait qui marche quasiment sans ben. Le
+[01:01:00] quand tu pings VC c'est juste pour les
+[01:01:01] mises à jour et pour récupérer les
+[01:01:02] métadonnées d'art tu vois. Mais c'est
+[01:01:05] vrai que bah tout le monde est vraiment
+[01:01:06] en mode OK qu'est-ce qu'on fait ?
+[01:01:08] Donc c'est quand même sérieux. Ils ont
+[01:01:09] vraiment vu les histoires de logistique
+[01:01:11] supply chain. Enfin, ils font gaffe. Ah
+[01:01:12] mais là là tous les États tous les États
+[01:01:14] tous les trucs gouvernementaux, ils sont
+[01:01:17] ils vont y passer les trois prochain.
+[01:01:19] En France, ils ont une faille par jour
+[01:01:20] mais au moins, ils font gaffe à ils font
+[01:01:21] gaffe à celle-là, quoi. Donc mais
+[01:01:22] en tout cas celle-là Ouais. Elle fait et
+[01:01:25] parce qu'en fait tout le monde a du PHP.
+[01:01:27] Il y a pas une boîte qui a pas du PHP
+[01:01:29] quelque part. Il y a pas une boîte qui a
+[01:01:30] pas un service tu vois il y a il y a pas
+[01:01:32] un tu as forcément un service qui un
+[01:01:34] service qui dépend de machin et cetera.
+[01:01:36] Euh voilà. Euh bon et le truc rigolo,
+[01:01:39] c'est que en mettant à jour PHP,
+[01:01:40] justement, on a eu un on a eu un petit
+[01:01:43] problème de SEO parce qu'on a cassé le
+[01:01:45] SEO de vidéo LAN, les les métadonnées
+[01:01:48] euh ou le générateur. Donc on a on a
+[01:01:50] changé une reg
+[01:01:52] plus euh plus plus pareil quoi. Et donc
+[01:01:55] tu vois en tant qu'utilisateur enfin et
+[01:01:58] et le 6 admin enfin le mec de de
+[01:02:01] Vidéolan, un des mecs de Vidolan qui
+[01:02:02] s'occupe de de l'infra en fait il m'a
+[01:02:04] dit il a dit qu'il pouvait patcher mais
+[01:02:06] il a surtout shutdown parce qu'en fait
+[01:02:08] il me disait mais j'ai tellement
+[01:02:08] d'autres trucs à patcher partout que bah
+[01:02:10] comment je fais quoi ?
+[01:02:11] Non mais c'est on se rend pas compte
+[01:02:13] enfin tout le monde doit se mettre au
+[01:02:15] courant et se mettre à jour. Pour finir
+[01:02:17] sur la partie plus séq en à large,
+[01:02:19] disons ça comme ça, toi tu me disais que
+[01:02:20] certes, elle a eu un énorme
+[01:02:21] retentissement PHP Touchel, mais qu'en
+[01:02:23] fait vu sa difficulté à l'exploiter et
+[01:02:26] vu euh c'est c'est de loin pas la chose
+[01:02:31] la plus préoccupante du moment quoi. Il
+[01:02:32] y a des failles qui sont sorties là les
+[01:02:34] les dernières semaines, derniers mois
+[01:02:35] qui sont bien plus Ouais. Ouais.
+[01:02:37] exploitable et dangereuse quoi.
+[01:02:38] SSH avec Alpine, toutes les
+[01:02:41] distributions Alpine qui ont un serveur
+[01:02:43] SS, un démon SSH qui tourne. Pour un
+[01:02:46] utilisateur qui n'a pas de mot de passe
+[01:02:48] comme route par exemple, n'importe
+[01:02:50] quelle chaîne de caractère supérieure à
+[01:02:52] 256 caractères est considéré comme mot
+[01:02:54] de passe valide.
+[01:02:55] Voilà, c'est fou. C'est gravissime parce
+[01:02:58] que Alpine donc c'est une mini c'est une
+[01:03:01] une distribution Linux très légère dont
+[01:03:03] l'objectif en fait c'est pour faire des
+[01:03:05] dockers parce qu'en fait évidemment plus
+[01:03:06] ton docker est gros plus ça met du temps
+[01:03:07] à goûter et donc en fait tu as plein de
+[01:03:09] conteneurs où tu fais
+[01:03:11] aussi le le le gros avantage d'Alpine
+[01:03:13] c'était que ça se basait pas sur la GIPC
+[01:03:15] parce que c'était les GIPC version Gipsé
+[01:03:19] L et c'était aussi que du coup c'est
+[01:03:21] enfin de facto le le sous-jacent c'est
+[01:03:24] Muzzle
+[01:03:24] donc celle-là ouais elle fait elle fait
+[01:03:25] très mal
+[01:03:26] ouais et surtout les dernières versions
+[01:03:28] du carnet Linux que tu regardes, je
+[01:03:31] crois que je sais pas quelle release du
+[01:03:33] les dernières releas, tu scrolles et tu
+[01:03:35] as les CVE, tu en général tu as une
+[01:03:37] liste de CVE et là tu scrolles, tu
+[01:03:38] scrolles, tu scroll
+[01:03:41] scroll, tu scrolles, tu scrolles et tu
+[01:03:43] as
+[01:03:44] 1500 CVE,
+[01:03:45] tu vois, tu as Debian Security upgrade
+[01:03:48] votre carnel Linux et là tu as
+[01:03:49] il y a plus de 1300 failles qui avaient
+[01:03:51] été et là c'est comme Open AI là, ils
+[01:03:53] ont communiqué il y a quelques jours en
+[01:03:55] disant on a fait tourner un modèle pour
+[01:03:58] l'équivalent d' 1,2 million de dollars
+[01:04:01] de comp
+[01:04:01] et de comput et ils ont corrigé 960
+[01:04:04] faill je crois dans le carnet Linux
+[01:04:07] je crois que dernière il y avait genre
+[01:04:08] 3000 3000 fix de CQ hein
+[01:04:11] dans la dernière release
+[01:04:12] et il y en a quand même un dernièrement
+[01:04:14] et qui moi celui qui me fait le plus
+[01:04:16] peur c'est en fait tu envoies un paquet
+[01:04:19] un Cernel Linux alors tout le monde l'a
+[01:04:22] pas mais parce que c'est une option MP
+[01:04:25] tu sais MCPT T en bref, c'est c'est une
+[01:04:28] option et euh bah tes routes, tu envoies
+[01:04:32] un paquet, tes routes exécution sur tous
+[01:04:34] les tous les carnels Linux. MTCP.
+[01:04:36] Ouais. Donc donc cette faille là qui est
+[01:04:37] donc qui est sur la partie MPTCP qui est
+[01:04:40] certes une option
+[01:04:42] du carel Linux mais qui est activer
+[01:04:44] quasiment partout notamment parce que
+[01:04:46] dès que tu fais du go en fait tu as
+[01:04:47] besoin de ça et là bah
+[01:04:50] oui c'est pas lié à go
+[01:04:52] contre Kemp
+[01:04:53] puisque c'est en fait c'est multipass
+[01:04:55] TCP c'est que quand tu as plusieurs
+[01:04:56] liens réseaux ça peut en fait c'est très
+[01:04:59] utilisé par exemple sur tous les
+[01:05:00] téléphones quand tu as le wifi marche
+[01:05:02] plus bien mais que la 5G marche du coup
+[01:05:04] voilà
+[01:05:05] et donc là c'est une faille
+[01:05:06] kernel Linux tu'envoies un paquet crafté
+[01:05:09] et un accès route quoi.
+[01:05:11] Je sais pas si c'est accès route et
+[01:05:12] cetera. On pourra regarder mais
+[01:05:14] tu exécutes du code. Et là tu imagines
+[01:05:16] le milliard de device de de de setup box
+[01:05:21] de de téléphone de télévision de tous
+[01:05:24] les trucs IoTi et cetera qui sont jamais
+[01:05:26] mis à jour et là en fait tu vas avoir
+[01:05:28] des des
+[01:05:30] centaines de millions de zombies quoi.
+[01:05:31] Ben
+[01:05:31] heureusement que personne est au courant
+[01:05:33] et que personne n'a jamais entendu
+[01:05:34] parler. Après la bonne nouvelle sur les
+[01:05:37] vieux téléphones c'est que c'est des
+[01:05:38] vieux Linux donc probablement ils
+[01:05:40] avaient même pas encore MPTCP.
+[01:05:41] D'accord. Mais par exemple toutes les
+[01:05:43] télés
+[01:05:44] les
+[01:05:44] les Samsung 2016 elles ont tout ça. Donc
+[01:05:47] c'est pas Android d'avant il y a 2 ans
+[01:05:51] qui sont pas exploitables.
+[01:05:51] On va arrêter l'épisode tout de suite
+[01:05:53] pour aller patcher la télé de du truc.
+[01:05:55] Non, mais surtout qu'en fait il y a
+[01:05:55] plein il y a plein de device en fait. Il
+[01:05:57] y a plus personne qui est maintien et ça
+[01:05:59] c'est en fait c'est un c'est un c'est un
+[01:06:01] vrai sujet. C'est que sous Android en
+[01:06:03] téléphone au bout de 2 ans 2 ans et
+[01:06:04] demi, c'est fini. Tes télés au bout de 3
+[01:06:07] ou 4 ans bah c'est fini. Tu as plus de
+[01:06:08] maintenance. Toutes les boîtes tous les
+[01:06:10] start-ups d'IoTI des balances
+[01:06:12] connectées, les machins et cetera, la
+[01:06:13] boîte elle est morte, toi tu l'utilises
+[01:06:14] encore et cetera. Mais pour se rendre
+[01:06:16] compte, le le sujet là, c'est un sujet
+[01:06:18] absolument critique parce que quand tu
+[01:06:20] achètes quand tu fais par exemple un
+[01:06:21] device avec un SOC euh euh n'importe
+[01:06:24] quoi, un téléphone ou n'importe quoi, un
+[01:06:26] objet connecté avec un Linux dessus, le
+[01:06:28] Linux c'est pas Linux, c'est le Linux du
+[01:06:31] fabricant, tu vois, Médiathek ou je sais
+[01:06:33] pas qui. Et ce Linux souvent c'est un
+[01:06:35] vieux carnel nul, tu vois, c'est tout le
+[01:06:38] principe. On en avait parlé à épisode
+[01:06:40] avec Gael Duval sur les les Google
+[01:06:43] Google Services machin
+[01:06:45] euh c'est parce que les carnels en fait
+[01:06:46] sont liés au SOC et souvent les carnels
+[01:06:48] ils sont figés dans le temps. C'est des
+[01:06:50] trucs qui sont des forques euh qui sont
+[01:06:52] des qui sont quand tu les prends ils
+[01:06:53] sont déjà plus maintenus les trucs.
+[01:06:55] Parce que il faut le comprendre hein,
+[01:06:56] c'est que contrairement à Windows,
+[01:07:00] Linux n'a pas d'habill stable. Donc en
+[01:07:02] fait tu peux pas arriver juste avec un
+[01:07:05] driver sur Windows. Tu arrives, tu
+[01:07:06] installes ton Windows et tu rajoutes un
+[01:07:08] driver.
+[01:07:09] sous Linux, il y a pas vraiment ce
+[01:07:10] concept là, c'est des modules, tout est
+[01:07:12] là, tout est et cetera. Donc en fait, en
+[01:07:14] fait bah tu as le kernel Linux, ensuite
+[01:07:16] tu as le kernel qui est dérivé qui est
+[01:07:17] l'androidp
+[01:07:18] qui a été séparé ensuite par MediThek ou
+[01:07:21] Qualcom. Donc tu es déjà deux
+[01:07:23] downstream. Ensuite c'est pour cette
+[01:07:25] version, il y a un troisème downstream
+[01:07:26] et ensuite ils vont le patcher avec tous
+[01:07:28] les drivers qu'il y a sur cette version
+[01:07:30] du téléphone qu'ils ont mis à jour. Et
+[01:07:32] donc en fait c'est ce
+[01:07:33] qui se arrive jamais en fait he pour fa
+[01:07:36] et un moment Android voulait faire un
+[01:07:37] truc où soit-disant tu pouvais mettre
+[01:07:40] ils ont jamais fait donc en fait bah tu
+[01:07:42] peux pas mettre toi à jour ton ton
+[01:07:44] kernel de ton téléphone.
+[01:07:46] Mais mais donc là aujourd'hui toi une tu
+[01:07:48] disais une des failles que qui sera tu
+[01:07:50] en as parlé est-ce que le dernier
+[01:07:52] retentissement la dernière faille qui
+[01:07:54] est vraiment sortie dans l'écosystème et
+[01:07:55] qui é à la presse c'est quoi ? C'était
+[01:07:57] Bleed. Bleed là en 2000. C'est trop
+[01:08:00] vieux.
+[01:08:00] C'est trop vieux. Mais en tout cas le
+[01:08:01] monde entier avait été au courant quoi.
+[01:08:03] Ah non alors non, c'est la première
+[01:08:05] faille qui avait qui était sortie avec
+[01:08:06] un nom
+[01:08:07] Ouais. Avec un
+[01:08:07] qui av été marketé qui avait un website
+[01:08:09] et tout.
+[01:08:09] Lock for Shell.
+[01:08:10] Lock for Shell
+[01:08:11] après bien sûr. Ouais.
+[01:08:12] Bah Xz pour moi aussi ça Xz. Ouais,
+[01:08:14] XZ elle est incroyable mais elle a pas
+[01:08:15] de nom XZ, c'était une attaque. Mais
+[01:08:18] vraiment une attaque. Ouais. Euh j'ai
+[01:08:20] l'impression quand même sur les Mais ce
+[01:08:23] qui est embêtant c'est que là c'est on
+[01:08:25] en avait parlé il y a quasiment je sais
+[01:08:27] pas 6 mois ou un an l'épisode
+[01:08:29] tu l'avais dit 2 ans ça va être
+[01:08:30] pendant 2 ans. Ça va être le Wwa et et
+[01:08:33] pour le moment
+[01:08:34] bah c'est vrai c'est le Dawa. Après,
+[01:08:37] c'est bien,
+[01:08:39] c'est bien les failles, elles sont là
+[01:08:40] quoi. Donc maintenant, on va commencer à
+[01:08:43] avoir à prendre la sécurité informatique
+[01:08:44] au sérieux.
+[01:08:45] Et ton et donc là toi entre guillemets
+[01:08:47] avec l'IA qui arrive parce que vous avez
+[01:08:49] à la fois de l'IA des attaques mais vous
+[01:08:52] utilisez l'IA pour contrer pour
+[01:08:53] défendre.
+[01:08:55] vous avez développé vos outils. Bah
+[01:08:57] alors déjà l'avantage c'est queon a
+[01:08:58] accès à des modèles qui sont grâce à des
+[01:09:01] partenariats. Donc ce qui fait que on a
+[01:09:04] accès à des alors on va pas parler des
+[01:09:07] modèles open weight ou des psic et
+[01:09:10] cetera, mais euh les modèles cloud chat
+[01:09:13] GPT et cetera, maintenant ils ont des
+[01:09:14] des gardes de fou pour pas que vu qu'ils
+[01:09:16] sont trop puissants, ils mettent des
+[01:09:17] gardes de fous pour pas que tu puisses
+[01:09:18] faire n'importe quoi et demander
+[01:09:19] n'importe quoi. Et nous, on a accès au
+[01:09:22] même modèle sans garde de fou. Donc on a
+[01:09:24] beaucoup plus de de possibilités. Euh
+[01:09:27] un grand pouvoir implique de grandes
+[01:09:29] responsabilités.
+[01:09:30] Exactement. Ouais. Il a fallu que
+[01:09:31] j'achète une clé de sécurité et tout
+[01:09:32] pour y avoir le droit machin. Ouais. C
+[01:09:35] c'est c'est très contrôlé et j'ai le
+[01:09:36] droit de de le faire seulement sur le
+[01:09:38] dépôt du de PHP et cetera. en fait, ils
+[01:09:40] analysent l'intégralité de ce que je
+[01:09:41] fais et cetera quoi pour être sûr que je
+[01:09:43] fais pas n'importe quoi. Et euh donc ça
+[01:09:45] c'est génial parce que ça nous donne en
+[01:09:46] fait une longueur d'avance sur les gens
+[01:09:48] qui utilisent juste des LM classiques
+[01:09:51] public quoi.
+[01:09:52] Euh ce que j'aime bien faire moi quand
+[01:09:54] on reçoit des rapports, c'est je prends
+[01:09:56] le rapport, je le mets dans ben c'est
+[01:09:59] ces modèles sans sans garde fou et je
+[01:10:01] dis bon bah essayer de me trouver tous
+[01:10:03] les enfin tous les points d'entrée pour
+[01:10:05] cette vulnérabilité là. Et en général,
+[01:10:07] il trouve plein d'autres choses à
+[01:10:09] patcher qui en fait Ah, il y a plein
+[01:10:10] d'autres points d'entrée pour ce truclà.
+[01:10:11] Donc ça donne une grosse longueur
+[01:10:12] d'avance parce que on est une
+[01:10:14] organisation qui est approuvée et
+[01:10:18] quelqu'un au fin fond de je ne sais quel
+[01:10:20] pays ne peut pas avoir accès à ça. Donc
+[01:10:22] on a la chance d'avoir, on va dire entre
+[01:10:26] gros guillemets une longueur d'avance du
+[01:10:28] côté des good guys ce qui est pas
+[01:10:30] toujours le cas.
+[01:10:32] Donc on essaie d'en profiter un maximum
+[01:10:33] quoi. Ouais. et vous avez développé vos
+[01:10:35] outils un peu
+[01:10:35] et on développe notre propre outil
+[01:10:37] effectivement pour euh parce qu'on
+[01:10:38] reçoit trop de rapport. Du coup,
+[01:10:40] évidemment avec tout ça euh il y a tout
+[01:10:42] le monde qui se dit "Ah, je vais envoyer
+[01:10:43] un truc à PHP." Comme ça, avec un peu de
+[01:10:45] chance, moi aussi je reste
+[01:10:46] retentissement et cetera, la fame, tout
+[01:10:47] ça. Bref, et euh et du coup, bah nous on
+[01:10:51] arrive plus à suivre le flux vu qu'on
+[01:10:53] est 4 5, allez, on va dire 6. Si on
+[01:10:56] prend les aussi les temps partiels, ceux
+[01:10:57] qui font un peu moins et cetera. Donc il
+[01:10:59] reçoit trop de choses donc on peut pas
+[01:11:00] traiter. Donc on a développé notre
+[01:11:02] propre outil en open source he bien sûr
+[01:11:06] qui permet en gros de dès qu'on a des
+[01:11:07] rapports qui arrivent sur GitHub, ça les
+[01:11:10] passe dans un LLM qui fait une première
+[01:11:12] analyse qui va chercher aussi tous les
+[01:11:13] duplicates. Vu que tout le monde utilise
+[01:11:15] les mêmes modèles pour faire des
+[01:11:16] recherches, bah tout le monde trouve les
+[01:11:17] mêmes trucs évidemment. Donc on a 15
+[01:11:20] fois le même rapport qui est envoyé.
+[01:11:22] Donc voilà, on a ce cet outil là que
+[01:11:25] j'ai eu la chance de de faire from
+[01:11:27] scratch. Donc ça c'était trop cool.
+[01:11:29] Vraie opportunité pour justement faire
+[01:11:30] de l'analyse de duplicata, essayer aussi
+[01:11:32] de prioriser un petit peu voir les
+[01:11:34] choses qu'il faut regarder en premier
+[01:11:35] même si voilà c'est pas c'est pas
+[01:11:37] parfait, c'est pas déterministe, mais ça
+[01:11:39] nous donne un petit peu une idée de où
+[01:11:41] attaquer quoi, parce que sinon on est
+[01:11:42] vraiment perdu dans le flow.
+[01:11:43] Et dans le monde de la sécurité, c'est
+[01:11:45] on travaille beaucoup avec des bugs by,
+[01:11:46] c'est-à-dire des on recevait de l'argent
+[01:11:48] si on était capable de trouver des
+[01:11:49] failles ou quoi que ce soit. Ça s'est
+[01:11:51] écoulé. Ça s'est écroulé parce que donc
+[01:11:52] il y avait l'internet Bugby Buounty qui
+[01:11:54] existait pour euh pour tout ça et
+[01:11:55] notamment PHP on faisait partie euh
+[01:11:57] début 2026 internet Bugby Buunty ils ont
+[01:11:58] dit euh on arrête on claque la porte
+[01:12:00] parce qu'en fait il payait à la
+[01:12:01] trouvaille sauf que maintenant la
+[01:12:02] trouvaille elle est gratuite enfin elle
+[01:12:04] est limitée
+[01:12:04] donc ça marche plus.
+[01:12:06] Euh et donc ils ont arrêté, ils ont dit
+[01:12:08] "Bon ben on pour l'instant ça marche
+[01:12:10] pas, donc on met en pause ce programme
+[01:12:11] là." Sauf que nous on peut pas se mettre
+[01:12:14] en pause, on n pas ce luxe, donc faut
+[01:12:15] continuer. Donc non, PHP ne donne jamais
+[01:12:18] d'argent pour euh pour la découverte.
+[01:12:22] C'est communautaire, on a déjà pas assez
+[01:12:24] d'argent pour payer les gens qui
+[01:12:25] travaillent dessus. Donc donc voilà. Et
+[01:12:27] ouais. Non non, on donne pas d'argent
+[01:12:29] PHP. Mais mais c'est drôle parce que
+[01:12:31] même dans les maths, c'est CIA, il y a
+[01:12:32] eu des découvertes en maths, en tout cas
+[01:12:34] des en mathématiques quoi.
+[01:12:36] Euh et les euh certaines universités ou
+[01:12:38] fondation qui donnent des prix disaient
+[01:12:40] "On risque de plus donner des prix pour
+[01:12:41] les trouvailles parce que voilà et on va
+[01:12:43] peut-être donner des prix pour la
+[01:12:43] compréhension
+[01:12:44] mais pas pour la trouvaille." Donc parce
+[01:12:46] que justement ce que tu disais, il y a
+[01:12:47] trop de financement dans un épisode, tu
+[01:12:48] disais il y a trop de financement sur
+[01:12:50] trouver les failles et pas assez sur la
+[01:12:51] la maintenance ou le patch.
+[01:12:52] Mais attends, mais c'est ce que je t'ai
+[01:12:53] dit tout à l'heure, même tout à l'heure,
+[01:12:54] les failles de sécurité, les chercheurs
+[01:12:56] en sécurité, ils t'en donnent plein et
+[01:12:57] cetera, ils font leur nom et il y en a
+[01:12:58] pas un seul qui t'envoie un patch. Il y
+[01:12:59] a pas un seul qui t'envoie un patch. Il
+[01:13:01] y en a pas un seul qui est capable. Il y
+[01:13:02] en a pas un seul qui est capable
+[01:13:03] d'écrire du code d'ailleurs. Sa pas en
+[01:13:04] fait.
+[01:13:05] Ouais, ils savent enfin la Ouais, tu en
+[01:13:07] as quelques-uns mais c'est la grosse
+[01:13:08] masse en fait.
+[01:13:11] Trouver la difficulté c'est patcher un
+[01:13:13] truc pour patcher un des symptômes.
+[01:13:16] C'est pas trop dur. Et c'est ce que tu
+[01:13:18] viens de dire. Il y a plusieurs points
+[01:13:19] de il y a plusieurs points en fait
+[01:13:21] d'entrée. Et ce qui est important c'est
+[01:13:23] la route cause. Et comprendre la route
+[01:13:25] cause ça veut dire qu'il faut comprendre
+[01:13:27] et ça c'est dur. Mais pour le
+[01:13:30] mais pour le patch du coup justement
+[01:13:32] c'est il y a donc grâce aux initiatives
+[01:13:35] donc de la Luc Fondation avec Alpha
+[01:13:36] Oméga et cetera donc j'ai j'ai la chance
+[01:13:38] de faire partie un petit peu de ces ces
+[01:13:40] projets là justement euh donc on crée un
+[01:13:43] outil qui s'appelle Scrutinier qui
+[01:13:45] permet de d' industrialiser la recherche
+[01:13:48] de faille mais autorisée. Donc il y a
+[01:13:51] plein de d'écosystèmes. l'écosystème
+[01:13:53] Python, Rust, Eclipse. Bref, il y a tout
+[01:13:55] le monde qui est là qui utilise cet
+[01:13:57] outil pour justement faire un pipeline
+[01:13:59] industrialisé de recherche de failles.
+[01:14:03] Et euh pourquoi je dis ça ? C'est parce
+[01:14:04] qu'en fait donc ils ont cherché plein de
+[01:14:06] trucs. C'est ce qui a été utilisé par
+[01:14:07] mon collègue à la fondation pour scanner
+[01:14:10] les paquets. Et euh à un moment bah
+[01:14:13] Alpha Oméga, les fondation et cetera,
+[01:14:15] ils ont dit "Arrêtez de chercher,
+[01:14:17] commencez à patcher". Et du coup, il y a
+[01:14:19] eu notamment les initiatives comme Patch
+[01:14:21] Planet qui ont été créées justement en
+[01:14:24] disant en fait on est en train de
+[01:14:26] bombarder tous les mainteneurs. Donc on
+[01:14:28] peut parler aussi du burnout des
+[01:14:29] maintenurs, il y en a plein qui
+[01:14:30] abandonnent l'open source et cetera à
+[01:14:31] cause de toutes ces choses-là. Euh et
+[01:14:34] justement voilà, il y a des initiatives
+[01:14:36] par les boîtes qui ont ouvert les
+[01:14:38] vannes. Encore une fois, Google,
+[01:14:39] Anthropique, Open AI qui financent ces
+[01:14:40] choses-là pour payer des gens à aider à
+[01:14:43] patcher justement parce que il y a trop
+[01:14:45] de choses en fait, on s'en sort plus.
+[01:14:46] Donc faut donner aussi de l'argent pour
+[01:14:47] patcher et ça montre bien que
+[01:14:49] typiquement l'audit là qu'il y a eu en
+[01:14:50] 2024 euh a révélé des choses, c'est bien
+[01:14:53] de les révéler mais après il faut avoir
+[01:14:54] les moyens de les corriger et Patch de
+[01:14:57] Planet du coup aide un peu justement à
+[01:14:59] faire ça parce que euh
+[01:15:00] et de déployer les correctifs
+[01:15:01] et déployer les correctifs.
+[01:15:03] Non mais c'est c'est là par exemple la
+[01:15:05] faille de MPTCP dont on a parlé Ubuntu
+[01:15:08] au bout de 3 jours, ils avaient toujours
+[01:15:10] pas de de
+[01:15:11] Non, au bout de 3 semaines
+[01:15:13] contre Kemp,
+[01:15:14] pardon, excuse-moi. 3 semaines, ils sont
+[01:15:16] fait,
+[01:15:17] ils sont fait maraver en mode vous avez
+[01:15:19] enfin vous ne faites vous avez rien fait
+[01:15:21] là pour l'instant et donc et tout des
+[01:15:23] bienan a réalisé, tout le monde a
+[01:15:24] réalisé pas eux.
+[01:15:26] Donc tu vois donc en fait la fin c'est
+[01:15:28] quand les gens ont déployé quoi et ça
+[01:15:30] peut être loin quoi. Bah tu fais quoi ?
+[01:15:32] Bah rejoins-nous dans le Discord. Mais
+[01:15:34] on t'a pas vu dans le Discord. Allez
+[01:15:36] rejoins-nous. Allez viens. Allez viens.
+[01:15:38] Tu seras bien. Tu seras bien dans le
+[01:15:40] Discord à la French. Écoutez, comme vous
+[01:15:42] l'avez compris, on a un Discord dans
+[01:15:44] lequel on franco maximise, on rigole, on
+[01:15:46] s'entraide. Et ben voilà, vous pouvez
+[01:15:47] nous rejoindre avec le le lien qui
+[01:15:49] s'affiche à l'écran ou le lien en
+[01:15:51] description. On se retrouve dans le
+[01:15:53] Discord, on retourne à l'épisode et ben
+[01:15:54] là justement on arrive à la fin. Est-ce
+[01:15:55] que tu as un dernier mot ? Alors déjà,
+[01:15:57] on peut dire on va mettre le lien de la
+[01:15:59] fondation PHP pour donner, pour
+[01:16:01] sponsoriser, pour tout ça.
+[01:16:02] Il y a aussi un appel important qui a
+[01:16:04] été fait par la fondation par la FUP,
+[01:16:06] l'Association française des utilisateurs
+[01:16:08] de PHP. Donc c'est un appel important
+[01:16:09] sur le financement des événements et des
+[01:16:12] rassemblements développeurs
+[01:16:13] communautaires associatifs parce qu'en
+[01:16:15] gros bon moi j'organise des confes donc
+[01:16:16] je je j'ai signé j'ai cigné l'appel même
+[01:16:18] si euh nous on est un peu plus un peu
+[01:16:20] plus gros mais en gros ce qui se passe
+[01:16:22] il disait que euh la FUP a fait une
+[01:16:24] lettre ouverte avec plus de 80
+[01:16:26] organisateurs d'événements de communauté
+[01:16:27] développeurs en France pour dire les
+[01:16:29] événements tech indépendants, neutre et
+[01:16:32] souvent associatifs sont en train de
+[01:16:34] mourir. Il y a plus assez d'argent pour
+[01:16:36] les maintenir, faire en sorte que les
+[01:16:37] gens se rencontrent. En gros, les
+[01:16:38] sponsors sponsorisent plus ou plus
+[01:16:40] assez. Les entreprises ne payent plus
+[01:16:42] les tickets, les gens n'achète plus de
+[01:16:43] tickets. Donc si tu veux, ces
+[01:16:45] écosystèmes sont en train de mourir et
+[01:16:46] la discussion entre pères euh p IRS
+[01:16:49] hein, mais entre développeurs euh et
+[01:16:51] souvent ces événements-l parfois ça
+[01:16:53] permettait de gagner un tout petit peu
+[01:16:55] d'argent rarement, mais pour alimenter
+[01:16:57] les fondations, bah en gros, c'est bah
+[01:16:59] c'est le modèle s'écroule et ils sont
+[01:17:02] plus en train de vivre. Et c'est drôle
+[01:17:04] parce que ils ont eu l'audience des
+[01:17:05] médias en disant regardez voilà PHP tou
+[01:17:08] l'appel il est avant PHP Touchel ils ont
+[01:17:10] dit bah regardez voilà quand les
+[01:17:11] communautés elles ont pas les espaces
+[01:17:13] les temps pour se parler de manière
+[01:17:14] libre
+[01:17:14] ah
+[01:17:15] bah regardez au fond 12 mois après donc
+[01:17:17] j'ai fait une affiche moi qui s'appelle
+[01:17:19] tu sponsorises pas la conf dans 12 mois
+[01:17:21] tuas il y a une tu vois il y a peut-être
+[01:17:22] une faille que que les les boîtes ont
+[01:17:24] pas que les développeurs ont pas pu sur
+[01:17:26] laquell ils ont pas pu discuter quoi.
+[01:17:27] Ouais les
+[01:17:28] ça c'est un vrai sujet comment vous
+[01:17:29] rencontrez comment est-ce que vous
+[01:17:30] travaillez ensemble et faut des espaces
+[01:17:31] quoi. Faut du temps et des espaces quo
+[01:17:32] Ouais. Ouais, c'est sûr que c'est c'est
+[01:17:33] super compliqué. Moi les conférences,
+[01:17:35] j'y vais pas pour la conférence, j'y
+[01:17:36] vais pour vraiment rencontrer les gens
+[01:17:38] parce que c'est trop bien quoi. Bah déjà
+[01:17:39] voir qui est derrière le pseudo et
+[01:17:41] l'image.
+[01:17:41] Mais ça déjà on le perd de plus en plus
+[01:17:43] parce qu'en fait maintenant les gens
+[01:17:44] balancent des paires dans tous les sens.
+[01:17:45] Il y a plus cet échange, ce truc un peu
+[01:17:47] kiffant dans l'open source où tu
+[01:17:49] échanges avec la personne, tu discutes
+[01:17:50] puis après "Ah bah toi, je t'ai vu sur
+[01:17:52] des PR, tu vois la personne en live et
+[01:17:53] tout." C'est c'est trop bien. Moi c'est
+[01:17:55] ça qui m'a qui m'a plu dans l'open
+[01:17:57] source et qui m'a permis d'arriver
+[01:18:00] dans ces positions là. Tout ça déjà
+[01:18:02] c'est terminé. Et effectivement la FUB,
+[01:18:05] donc l'Association française des
+[01:18:06] utilisateurs de PHP organisait tous les
+[01:18:08] ans le forum PHP à Disney. Euh c'était
+[01:18:11] entre 6 et 800 personnes qui venaient.
+[01:18:15] Plus gros rassemblement PHP en France.
+[01:18:17] Euh on ne sait pas du tout et on on est
+[01:18:21] très pessimiste sur le fait que il y en
+[01:18:23] aura encore. En fait, on pense que
+[01:18:24] l'année, on ne sait pas encore, mais il
+[01:18:26] y a des chances que l'année prochaine,
+[01:18:27] il y ait même plus cet événement. Et en
+[01:18:28] fait quand on regarde dans l'écosystème
+[01:18:30] PHP mais dans les autres écosystèmes,
+[01:18:32] honnêtement, je pense que bon PHP c'est
+[01:18:34] celui que je connais le mieux. Je pense
+[01:18:35] que quatre conférences sur C qu'il y
+[01:18:37] avait cette année ne seront plus là
+[01:18:38] l'année prochaine. Et on sait pas trop
+[01:18:40] comment faire en fait. On n pas trop de
+[01:18:42] solution parce que bah bon après il y a
+[01:18:44] plein de trucs. Il y a il y a mais il y
+[01:18:46] a aussi le contexte économique global
+[01:18:48] qui fait que c'est beaucoup plus
+[01:18:49] compliqué. Les entreprises veulent
+[01:18:50] mettre moins d'argent. Euh bref, il y a
+[01:18:53] tout un truc qui fait que les événements
+[01:18:55] c'est
+[01:18:57] on sait pas où est-ce que ça va mener,
+[01:18:59] mais si c'est plus là, on va vraiment
+[01:19:01] perdre un un gros un gros truc, quoi.
+[01:19:04] Donc justement avec la FUPE au 3
+[01:19:06] décembre dans le cadre de la Conf à la
+[01:19:07] French, on est en train d'essayer de
+[01:19:08] voir comment on peut réunir 100
+[01:19:10] organisateurs d'événements de Conftech
+[01:19:11] indépendant qu' meetup dans le dans la
+[01:19:14] suite de de dans la suite de l'appel de
+[01:19:16] la FUP pour dire bah être sur scène à
+[01:19:19] 100 avec toute la presse, toute la
+[01:19:20] communauté et dire bah voilà ce qui se
+[01:19:22] passe, voici les événements, comment il
+[01:19:24] s'ouffrent, pourquoi et quelles sont des
+[01:19:25] actions. On a plusieurs idées d'ailleurs
+[01:19:28] qu'on présentera à ce moment-là. Mais en
+[01:19:29] tout cas voilà, le 3 décembre ça va être
+[01:19:31] aussi être en rendez-vous pour les
+[01:19:32] communautés de développeurs et si la
+[01:19:34] conf à la French elle peut aider
+[01:19:35] là-dessus euh bah on sera très content.
+[01:19:37] Grave carrément.
+[01:19:38] Et ben écoute franchement Alexandre
+[01:19:39] c'était Merci c'était cool. Merci
+[01:19:41] beaucoup. Voilà c'était c'était super
+[01:19:43] cool. Tu as du boulot.
+[01:19:44] Ouais
+[01:19:45] voilà tu as du boulot. C'était les
+[01:19:46] l'heure et demi un peu cool tu vois de
+[01:19:48] ta journée.
+[01:19:48] C'est ça. Maintenant faut retourner
+[01:19:49] donc maintenant faut retourner dans les
+[01:19:50] limbes
+[01:19:51] dans les abisses. Dans faut retourner
+[01:19:53] dans les ténèbres
+[01:19:54] il faut. Ouais.
+[01:19:55] Voilà.
+[01:19:57] C'était à la French sur bah l'IA, la
+[01:19:59] sécurité en particulier PHP Touchel avec
+[01:20:01] Alexandre Debois qui est à la fondation
+[01:20:02] PHP. On se retrouve à la semaine
+[01:20:04] prochaine avec un sujet. On va essayer
+[01:20:06] de pas que de parler d'IA mais bon, il y
+[01:20:07] en aura un peu quand même he sûrement
+[01:20:09] sûrement quoi.
+[01:20:10] À la semaine prochaine. Salut.
+[01:20:11] Ciao.
+[01:20:13] Les chaussettes de l'archi du siège
+[01:20:14] sont-elles sèches ?
+[01:20:14] Le sauciss sont secs.
+[01:20:15] Je vais chez ce cher Serge. Sachez que
+[01:20:16] c'est la phrase la plus dure à dire.
+[01:20:18] Vas-y essaye.
+[01:20:18] Ouais. Je vais c'est
+[01:20:19] voilà à plus. Vas-y,
+[01:20:21] je vais chez ce cher Serge. [rires]
+[01:20:23] Je vais chez ce cher Serge.
+[01:20:24] Ah, pas loin, pas loin. Je vais chez ce
+[01:20:25] Tout croit qu'il peut, mais
+[01:20:26] pas loin. C'est parfait.
+[01:20:27] Je vais chez ce chercher.
+[01:20:29] Salut.
+[01:20:29] Je vais je vais chez ce
+[01:20:32] Non mais non, mais c'est insupportable.
+[01:20:34] Et le pire, c'est je vais chercher six
+[01:20:35] sierges chez ce serfer.

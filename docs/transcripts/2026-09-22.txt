@@ -1,0 +1,2546 @@
+La Révolution des Robots Humanoïdes
+https://www.youtube.com/watch?v=Mw2q8jZmxjU
+
+[00:00:00] Bienvenue dans la French, le podcast
+[00:00:01] préféré de la scène tech française et
+[00:00:03] francophone. Aujourd'hui, on va parler
+[00:00:05] de robotique et de robotique humanoïde
+[00:00:07] avec un tlier du sujet. Il a fait partie
+[00:00:09] des plus grandes boîtes du monde.
+[00:00:10] Aujourd'hui, il a créé sa propre société
+[00:00:12] et il vient nous expliquer où en est la
+[00:00:14] recherche sur la robotique humanoïde. Et
+[00:00:15] on lui pose toutes les questions sans
+[00:00:17] concession. C'est parti dans la French.
+[00:00:34] [musique]
+[00:00:35] Vous êtes dans la French et on va parler
+[00:00:37] ensemble sur un sujet que vous avez
+[00:00:38] attendu depuis très longtemps. C'est
+[00:00:39] tout ce qui est robot et robot humanoïde
+[00:00:41] en particulier. Il y a eu plein
+[00:00:42] d'actualités récemment et on va parler
+[00:00:44] ensemble avec un expert sur les
+[00:00:45] prochaines années et vous on va vous le
+[00:00:47] faire deviner avec le jeu que vous
+[00:00:48] connaissez, le 4 à la suite en quatre
+[00:00:50] étapes 4 points, 3 points, de points ou
+[00:00:52] un point selon si vous le trouvez plus
+[00:00:54] ou moins rapidement en fonction des
+[00:00:55] indices. Alors vous êtes prêts en quatre
+[00:00:57] points ? On devine notre invité. C'est
+[00:00:58] parti. Je suis un chercheur français né
+[00:01:01] en 1992, spécialiste du deep learning,
+[00:01:04] de la vision par ordinateur et de
+[00:01:05] l'apprentissage des comportements. En
+[00:01:07] 2020, je soutiens à Sorbon université ma
+[00:01:09] thèse intitulée Deep Multimodal Learning
+[00:01:12] for Vision and Language Processing,
+[00:01:14] consacré à l'apprentissage conjoint à
+[00:01:16] partir d'images de langage. Donc très
+[00:01:17] compliqué tout ça. Je poursuis ensuite
+[00:01:19] mes recherches aux États-Unis, notamment
+[00:01:21] à la Brown University avec une question
+[00:01:23] qui va guider la suite de ma carrière.
+[00:01:25] Comment faire passer l'intelligence
+[00:01:26] artificielle de la compréhension des
+[00:01:28] données numériques à l'action dans le
+[00:01:30] monde physique et la robotique ? Ça
+[00:01:32] c'était pour quatre points. Vas-y Steve,
+[00:01:34] pour trois points. On y va. En 2018, ma
+[00:01:37] librairie open source de réseau de
+[00:01:39] neurones pré-entraîné est utilisée à
+[00:01:41] Tesla. André Carpati me recrute après la
+[00:01:44] création de Tesla EAE et c'est là que
+[00:01:46] j'y construis les réseaux de perception
+[00:01:48] de l'autopilote qui s'étendent quelques
+[00:01:50] années plus tard au contrôle complet du
+[00:01:52] véhicule autonome.
+[00:01:54] Lorsque Tesla annonce son robot
+[00:01:56] humanoïde Optimus, je deviens le premier
+[00:01:58] chercheur à porter des réseaux de
+[00:01:59] neurones de l'autopilote pour contrôler
+[00:02:02] Optimus. Il ne s'agit plus seulement
+[00:02:05] pour une de comprendre la route, mais de
+[00:02:08] percevoir un environnement, de manipuler
+[00:02:11] des objets et d'agir avec un corps.
+[00:02:15] Alors, Tesla, alors Sorbon, thèse, Tesla
+[00:02:19] euh pas encore Optimus. Bah, il
+[00:02:22] André Carpati. Bon euh
+[00:02:23] André, c'est André Carpati. Non,
+[00:02:25] il parle pas français.
+[00:02:27] Si quand il parle français, on
+[00:02:28] l'invitera.
+[00:02:30] Début 2024, je quitte Tesla pour créer
+[00:02:32] le robot afin de rendre accessible les
+[00:02:33] réseaux de neurones pour la robotique et
+[00:02:35] de créer un standard collaboratif. Je
+[00:02:37] rencontre les cfondateurs de Hugging
+[00:02:38] Face et décide d'hy héberger le robot
+[00:02:40] avec l'idée que la robotique progressera
+[00:02:42] plus vite si les chercheurs et les
+[00:02:43] développeurs peuvent partager plus
+[00:02:45] facilement leur modèle de données et
+[00:02:47] leur dataset. Quelques mois après, je
+[00:02:49] codesigne le bras robotique SO1 qui
+[00:02:51] coûte une centaine d'euros. Des
+[00:02:53] centaines de milliers de brass sont
+[00:02:54] assemblés par des étudiants, des
+[00:02:55] chercheurs, des start-ups ou des
+[00:02:56] entreprises comme Nvidia ou Open AI et
+[00:02:58] des milliers de datasets et de modèles
+[00:03:00] sont partagé sur le hub.
+[00:03:02] Alors ça c'était pour deux points.
+[00:03:04] Franchement inventeur de le robot. Euh
+[00:03:06] oui là toute personne qui se respecte
+[00:03:09] aura trouvé.
+[00:03:09] Voilà c'est ça. Si vous avez pas trouvé
+[00:03:11] taper à la French à la French. Allez
+[00:03:14] dernier pour un point. Allez là vous
+[00:03:15] l'aurez. En 2025, après avoir organisé
+[00:03:17] le plus gros acaton sur la robotique au
+[00:03:19] monde sur 44 pays en même temps, je
+[00:03:22] quitte Hugging Face pour passer de
+[00:03:23] l'open source à l'industrialisation des
+[00:03:25] robots. Je confonde à Paris Huma pour
+[00:03:28] Universal Mechanical Assistant dont je
+[00:03:30] deviens le CEO avec l'ambition de
+[00:03:32] développer des robots mobiles humanoïdes
+[00:03:35] généralistes capable d'apprendre de
+[00:03:36] nouvelles tâches et doter de dextérité
+[00:03:38] proche de celle de l'humain. En 2026, ma
+[00:03:41] société UMA dévoile son premier
+[00:03:43] prototype fonctionnel et prépare des
+[00:03:45] pilotes pour le monde de l'industrie.
+[00:03:47] Alors, après Autopilote chez Tesla,
+[00:03:49] après Optimus chez Tesla, après le robot
+[00:03:51] chez Ging Face et maintenant UA, je suis
+[00:03:54] je suis je suis
+[00:03:57] Remy
+[00:04:03] [musique]
+[00:04:05] Salut Remy, comment ça va ?
+[00:04:06] Bah super, merci. On est un peu chez toi
+[00:04:08] quand même hein.
+[00:04:09] Bah oui j'habite juste juste à côté.
+[00:04:11] J'habite [rires]
+[00:04:13] c'est pas loin. C'est pas loin. On peut
+[00:04:14] le dire. On peut le dire. C'est
+[00:04:16] J'habite pas très loin mais surtout je
+[00:04:18] travaille juste à côté.
+[00:04:19] Ah il habite il habite juste [rires] à
+[00:04:20] côté et il dort quelque part. Mais
+[00:04:24] ça après ça bah entrepreneur travail
+[00:04:28] maison est la limite quoi.
+[00:04:30] Voilà.
+[00:04:31] Où est la limite ? Ouais. Bah merci de
+[00:04:33] merci de venir parce que ça fait
+[00:04:34] longtemps qu'on c'est un sujet que les
+[00:04:35] gens voulaient adresser et tu es un peu
+[00:04:38] le tolier du sujet. Euh tellement le
+[00:04:40] toolier que en fait le robot, moi je
+[00:04:42] pensais que c'était un collectif mais en
+[00:04:43] fait c'est même toi au début le robot.
+[00:04:45] Bah oui oui j'ai commencé même avant de
+[00:04:48] rejoindre face. J'avais déjà les
+[00:04:50] premiers commits, tu vois de ma chambre.
+[00:04:55] Le guitup le robot a été créé avant
+[00:04:57] avanting face.
+[00:04:59] Et le robot, pourquoi le robot ?
+[00:05:01] [grognement]
+[00:05:02] le robot parce que c'est en référence à
+[00:05:05] le net qui est un des premiers réseaux
+[00:05:07] de convolution créé par notre parin à
+[00:05:10] tous Yan Lequin.
+[00:05:12] OK,
+[00:05:13] c'est en référence à ça.
+[00:05:14] Belle référence quoi.
+[00:05:15] Donc donc tu arrives face avec le robot,
+[00:05:17] tu arrives avec
+[00:05:18] euh effectivement je pitche l'idée que
+[00:05:21] ça pourrait être une addition géniale
+[00:05:24] chez Ging Face pour démocratiser l'IA
+[00:05:27] pour la robotique.
+[00:05:29] Bah écoute,
+[00:05:30] c'est top. Donc le Ging Face valait 100
+[00:05:32] millions. Tuas tu fais le robot, il va
+[00:05:34] 13 [rires] milliards. C'est un peu ça
+[00:05:35] c'est pas vraiment
+[00:05:36] coïncidence ou réalité scientifique ?
+[00:05:39] Nous ne savons pas. Nous savons pas.
+[00:05:40] Non mais c'est c'est trop cool. Et donc
+[00:05:42] là aujourd'hui tu es le CE de Huma.
+[00:05:44] Alors on dit huma ou Uma ?
+[00:05:46] Euh quand tu es français tu dis Huma.
+[00:05:48] Ouais.
+[00:05:48] Euh en référence à tu vois humanoïde
+[00:05:53] humain humaniste. Quand tu es anglophone
+[00:05:57] tu disa
+[00:05:58] et quand tu es américain tu dis I
+[00:06:00] invest. Exactement. [rires]
+[00:06:01] Voilà, ça c'est un peu c'est un peu ça
+[00:06:03] l'idée. Toi, tu t'amuses ? Tu t'amuses
+[00:06:04] un peu ? Toi, tu as des robots à la
+[00:06:05] maison ? Tu as des petits
+[00:06:07] Ouais, ben évidemment. euh étant euh moi
+[00:06:11] mon mon robot euh on va dire allez tous
+[00:06:13] les ans, j'ai ma petite page eBay avec
+[00:06:17] des réplicats de Johnny 5, tu vois pour
+[00:06:19] ceux qui ont connu hein euh enfin Short
+[00:06:22] Circut le film et puis Johnny I am
+[00:06:24] Johnny 5 le le deuxè euh et oui moi je
+[00:06:30] je il y a un côté un peu magico magique
+[00:06:33] dans le fait de voir tu vois la physique
+[00:06:37] le robot s'animé, moi c'est quelque
+[00:06:39] chose qui parle mais comme beaucoup de
+[00:06:42] sujets dans ce domaine à l'ados en moi
+[00:06:44] quoi ou à l'enfant même en moi. Donc
+[00:06:46] j'ai j'ai pas j'ai très peu bricolé
+[00:06:48] quand j'étais plus jeune, j'ai fait pas
+[00:06:49] mal de trucs mais ça fait peut-être plus
+[00:06:51] de 10 ans que j'ai pas j'ai pas
+[00:06:53] prototypé mais
+[00:06:56] je moi j'avais toujours ce petit côté
+[00:06:57] genre je trouvais ça un peu comment ça
+[00:07:00] me faisait marrer de faire des robots
+[00:07:02] mais tu vois faire l'asservissement
+[00:07:05] faire entre un entre une entre un bras
+[00:07:08] articulier et un truc un peu tu vois qui
+[00:07:11] a des mouvements un peu humains, il y
+[00:07:12] avait un delta que j'arrivais pas à
+[00:07:13] résoudre. C'est pour ça que j'ai pas
+[00:07:14] trop poussé mais maintenant
+[00:07:16] Et toi JB en terme de robot, tu en es où
+[00:07:18] ?
+[00:07:18] Mais moi c'est un petit peu pareil enfin
+[00:07:19] tu vois Johnny 5 Goldorac et cetera.
+[00:07:21] Mais pour moi le le le vrai truc
+[00:07:25] important sur les robots pour moi, c'est
+[00:07:28] Évangélion. Donc c'est beaucoup plus
+[00:07:30] tard parce que je m'en souviens, j'avais
+[00:07:31] des petits robots en plastique et
+[00:07:33] cetera. J'ai toujours aimé ça mais pour
+[00:07:35] moi c'est Ouais.
+[00:07:38] Évangé Lion et puis Azimov vraiment le
+[00:07:41] cycle des robots. Moi, donc c'est
+[00:07:42] vraiment vraiment tu vois entre plutôt
+[00:07:45] collège et et début du lycée.
+[00:07:48] Vraiment gros fantasme sur les robots
+[00:07:50] par la culture
+[00:07:53] Saifi quoi et Azimov et Evangelion même
+[00:07:56] si c'est pas vraiment des robots full
+[00:07:57] puisque justement il y a des humains au
+[00:07:59] milieu mais ouais vraiment j'ai ça m'a
+[00:08:01] vraiment marqué et j'ai vraiment
+[00:08:02] toujours adoré ça.
+[00:08:02] Ghost in the Shell ou Evangelion ?
+[00:08:06] Ouais. Non, Evang Gu, je dois avouer, il
+[00:08:08] y a le le côté musical, l'ambiance qui
+[00:08:10] est qui est et puis c ça devait être mon
+[00:08:12] premier, je pense ça a été mon premier
+[00:08:15] grosse claque. Alors, je regardais un
+[00:08:16] peu de manga à l'époque, mais
+[00:08:17] il y a beaucoup d'épisodes
+[00:08:18] d'introspection quand même. Évangéli
+[00:08:20] non, la fin faut pas parler de la fin de
+[00:08:23] [rires]
+[00:08:23] faut pas parler de la fin. Je je sais
+[00:08:25] pas, il y a un truc ou vraiment j'ai
+[00:08:26] vraiment trop kiffé quoi.
+[00:08:27] Une des actualités dont on parlait dans
+[00:08:29] un épisode il y a quelques semaines,
+[00:08:30] c'était un peu les Jeux Olympiques des
+[00:08:31] robots, les World Robotic Humanoï
+[00:08:35] Olympic Games. Je crois que c'était un
+[00:08:36] peu ça.
+[00:08:37] Tu as regardé un petit peu ?
+[00:08:38] Bah oui. Oui, c'était c'était super.
+[00:08:40] Ah oui, même toi de la robotique, tu as
+[00:08:41] trouvé ça cool ?
+[00:08:42] Euh ouais, ben surtout tu peux voir le
+[00:08:45] le delta entre l'année dernière et cette
+[00:08:48] année ou
+[00:08:49] parce que il y avait déjà l'année
+[00:08:50] dernière. Ouais. Ouais. Ouais.
+[00:08:51] D'accord. Ça a commencé quand ? Attends,
+[00:08:52] ça a commencé quand ?
+[00:08:53] L'année dernière. Ouais. Ah d'accord.
+[00:08:54] OK.
+[00:08:55] Alors, il y avait déjà quand même la euh
+[00:08:59] enfin le football euh avec des petits
+[00:09:01] human
+[00:09:02] d'accord.
+[00:09:03] Euh avait lieu, si je ne m'abuse, à la
+[00:09:06] conférence humanoïde euh tous les ans.
+[00:09:09] D'accord.
+[00:09:10] Et du coup euh ça cette ligue en fait a
+[00:09:13] évolué en les Olympic Games Humanoid.
+[00:09:17] D'accord. Mais en fait c'était la
+[00:09:20] plupart des équipes étaient chinoises.
+[00:09:23] Mais tu avais le droit de concourir si
+[00:09:24] tu étais pas chinois ?
+[00:09:25] Le droit mais il y en avait très peu.
+[00:09:26] Ouais. Euh et c'est pas encore un
+[00:09:32] quelque chose d'extrêmement
+[00:09:33] international, on va dire, mais euh mais
+[00:09:35] en tout cas, c'est euh euh diffusé de
+[00:09:38] plus en plus et euh ça fait ça dynamise
+[00:09:41] aussi, ça rend euh cette nouvelle
+[00:09:45] technologie et ses évolutions accessible
+[00:09:47] au grand public. Donc c'est assez
+[00:09:49] génial, je trouve. Et euh d'ailleurs
+[00:09:50] juste un chiffre, je crois le 100 m
+[00:09:52] l'année dernière il faisait en 21
+[00:09:53] secondes, là il le faisait en 8,64 pour
+[00:09:56] te montrer l'évolution quoi.
+[00:09:57] Ouais. Bah après euh je trouve ça euh je
+[00:10:00] trouve ça moi je trou je trouve chouette
+[00:10:01] dans l'histoire
+[00:10:02] c'est c'était quand même euh parce que
+[00:10:05] si on pose la question du sport, tu vois
+[00:10:06] euh pourquoi on regarde le sport, est-ce
+[00:10:07] que tu regarderais euh Carl Lewis contre
+[00:10:09] une voiture ? Non.
+[00:10:11] Euh ce que j'ai trouvé chouette dans
+[00:10:13] leur histoire, c'est qu'ils ont rendu ça
+[00:10:14] hyper ludique. C'était marrant à
+[00:10:15] regarder et donc c'était parce que c'est
+[00:10:18] un peu ça finalement c'est la mise en
+[00:10:19] scène.
+[00:10:19] Ouais.
+[00:10:20] Et ça j'ai trouvé ça j'ai trouvé ça
+[00:10:21] vraiment cool. Cette année,
+[00:10:23] tu avais des petits robots qui rentrent
+[00:10:25] en compétition avec des énormes robots.
+[00:10:28] [rires]
+[00:10:28] Ouais. En plus, il se cassent la gueule
+[00:10:29] et tout, on se marre. Enfin, c'est
+[00:10:31] Et d'ailleurs, il se cass enfin, il y
+[00:10:32] avait des étincelles, ça a cramé quoi.
+[00:10:33] Ouais. Non, non, c'est c'est ça qu'on
+[00:10:35] veut voir en fait. Ouais. Et puis côté
+[00:10:37] sécurité, moi je trouve ça fou parce que
+[00:10:39] tu vois ces robots qui foncent dans des
+[00:10:41] sortes de sacs pour les arrêter.
+[00:10:43] Euh parce qu' ils sont pas prévus pour
+[00:10:45] s'arrêter.
+[00:10:46] En fait, tu vois, l'année dernière euh
+[00:10:48] les robots n'arrivaient pas à voir, ils
+[00:10:51] avaient ils étaient pas connectés
+[00:10:52] vraiment aux caméras.
+[00:10:53] Donc donc ils étaient télécommandés.
+[00:10:56] Donc ça c'était l'année dernière. cette
+[00:10:58] année, ils arrivaient un peu plus à
+[00:11:00] suivre les lignes. Donc tu avais des
+[00:11:02] épreuves un peu plus autonomes. Donc
+[00:11:04] déjà, tu vois la la différence est
+[00:11:06] impressionnante mais ils arrivent quand
+[00:11:08] même pas à s'arrêter et donc ils font
+[00:11:10] sur
+[00:11:10] parce que du coup le truc en fait ils
+[00:11:11] avaient les catégories entre parce que
+[00:11:13] tu as la Oui, parce que c'est vrai que
+[00:11:14] quand j'y pense, tuas tuas la partie un
+[00:11:16] peu mécanique quoi.
+[00:11:17] Donc en fait autonome ou pas, on s'en
+[00:11:19] fout. Il faut que c'est la j'imagine la
+[00:11:20] prouesse euh mécanique et puis il a la
+[00:11:23] partie bien sûr autonome où là c'est le
+[00:11:25] s'arrêter c'est pour les faibles.
+[00:11:27] Non mais du coup tu vois c'est quand
+[00:11:28] même il y a il y a différent c'est
+[00:11:29] intéressant tu vois les dimensions entre
+[00:11:31] bah les performances d'un humanoïde qui
+[00:11:32] court et les performances d'un d'un du
+[00:11:35] réseau de neurones qui le ou je sais pas
+[00:11:37] de de l'asservissement quoi. Et euh ça
+[00:11:39] s'arrêter c'est euh enfin on verra après
+[00:11:42] quoi. Sais c'est la blague de Ferrari
+[00:11:44] contre Lamborghini. Tu sais quand
+[00:11:45] Lamborghini Ferrari crée les voitures
+[00:11:47] Ferrari et Lamborghini euh arrive sur le
+[00:11:50] marché, il faisait des tracteurs
+[00:11:51] Lamborghini avant et donc il arrive sur
+[00:11:53] le marché des voitures de luxe et il
+[00:11:54] vend l'aérodynamisme et il dit "Nous nos
+[00:11:56] voitures sont plus aérodynamiques." Et
+[00:11:58] Ferrari aurait dit à Lamborghini, il a
+[00:11:59] dit "L'aérodynamisme c'est la
+[00:12:01] technologie de ceux qui savent pas faire
+[00:12:02] des moteurs puissants, tu vois ? [rires]
+[00:12:04] Parce que genre si tu fais un moteur
+[00:12:05] puissant, tu t'en fous de
+[00:12:06] l'aérodynamisme quoi." Mais
+[00:12:07] pour moi, s'arrêter, c'est pareil, tu
+[00:12:08] vois. S'arrêter, c'est pour celui qui a
+[00:12:10] qui a du temps
+[00:12:11] à faire en sorte que le robot s'arrête.
+[00:12:12] Le but, c'est de franchir la ligne le
+[00:12:13] premier, tu
+[00:12:14] vois. Bah oui. Oui.
+[00:12:15] Et il y a des choses qui t'ont étonné,
+[00:12:16] impressionné ou tu vois, on était au
+[00:12:18] niveau on était au niveau de l'état de
+[00:12:19] l'art ?
+[00:12:20] Euh oui, on on était euh on était au
+[00:12:24] niveau de l'état sur pas mal de
+[00:12:26] disciplines. Donc clairement la course
+[00:12:28] euh ce sont des robots qui sont assez
+[00:12:30] spécialisés, qui sont assez légers, qui
+[00:12:32] ont des des jambes assez fines avec des
+[00:12:35] une sorte de ressort des des moteurs
+[00:12:36] assez spécialisés. ces mêmes robots ne
+[00:12:38] seraient pas capable de faire de la
+[00:12:39] manipulation d'objets de d'assembler ton
+[00:12:42] frigo ou du [grognement] coup ça reste
+[00:12:46] un robot quoi. Tu fais une tâche.
+[00:12:47] Ouais. Ouais. Oui, exactement. Donc
+[00:12:49] c'est on n'est pas encore dans des
+[00:12:51] robots qui sont extrêmement généralistes
+[00:12:53] mais déjà on pouvait le voir dans
+[00:12:56] d'autres disciplines. Donc il y avait
+[00:12:58] une discipline qui qui était concentrée
+[00:13:01] sur la manipulation où là tu avais des
+[00:13:03] combinaisons de d'anciennes techniques
+[00:13:06] avec les dernières techniques d'IA et tu
+[00:13:08] pouvais créer un un benchmark euh tu tu
+[00:13:12] pouvais comparer quand même les méthodes
+[00:13:14] actuelles et euh et je pense que l'année
+[00:13:17] prochaine on verra des prouesses encore
+[00:13:19] plus importantes.
+[00:13:20] Et JB tu en penses quoi ? Tu allé à euh
+[00:13:22] à le THIC où ils ont un labo de
+[00:13:23] robotique et les papiers de recherche
+[00:13:25] qui reviewent, ils ont un club de
+[00:13:26] robotique d'étudiants. Tu vois, moi
+[00:13:28] quand j'étais un club d'étudiants
+[00:13:28] [raclement de gorge]
+[00:13:29] euh à Central, c'était un truc de
+[00:13:31] blague, tu vois. On faisait euh tu on
+[00:13:32] t'apprenait à configurer un routeur. Là,
+[00:13:34] ils lisent des papiers de recherche sur
+[00:13:35] comment tu fais de l'entraînement,
+[00:13:37] comment tu fais des modèles qui font pas
+[00:13:38] juste une action et cetera. Moi, je à
+[00:13:40] chaque fois je suis bluffé à chaque fois
+[00:13:42] que je lis un papier et cetera. Ça
+[00:13:43] avance très vite et on en parle pas,
+[00:13:45] c'est pas des LLM mais franchement c'est
+[00:13:47] dingue. Donc Optimus, le robot et
+[00:13:50] maintenant Huma. Uma vous vous
+[00:13:51] positionnez où ? C'est quoi ta ta thèse
+[00:13:53] avec Huma ? Bah, UMA, c'est un labo de
+[00:13:59] DIIA frontière pour la robotique et où
+[00:14:02] on développe aussi des capacités euh
+[00:14:04] cutting edge, des capacités à la
+[00:14:06] frontière de ce qui est possible en euh
+[00:14:09] mé mécanique et mécatronique. Donc en
+[00:14:12] fait, on combine ces deux et ça nous
+[00:14:14] permet de de viser les déploiements de
+[00:14:18] robots les plus rapide et en plus les
+[00:14:21] plus safe vu qu'on est à la frontière de
+[00:14:24] l'IA euh de notre catégorie. C'est ça
+[00:14:27] notre notre focus.
+[00:14:28] Des robots humanoïdes pour faire des
+[00:14:29] tâches à destination de j'imagine
+[00:14:32] beaucoup de marchés.
+[00:14:33] Ouais. Mais principalement l'industrie
+[00:14:35] euh ben on va com on commence par
+[00:14:37] l'industrie là où les euh les tâches
+[00:14:39] sont relativement bien cadré. Euh donc
+[00:14:42] notamment en logistique où il y a un
+[00:14:45] besoin d'automatiser des tâches assez
+[00:14:47] répétitives mais où tu as besoin de
+[00:14:49] dextérité, tu as besoin de de t'adapter
+[00:14:52] de d'intelligence.
+[00:14:54] Donc logistique en premier, puis ensuite
+[00:14:56] tu as l'assemblage, donc tout ce qui est
+[00:14:59] industrie euh de Alors, ça peut être
+[00:15:02] aussi de l'assemblage de de cluster. Euh
+[00:15:05] ça peut être du de la réparation du
+[00:15:08] maintien de de bah de cluster.
+[00:15:12] Et puis tu peux avoir une généralisation
+[00:15:15] qui te permet de de faire tout un tas de
+[00:15:17] tâches qui demandent à la dextérité. Et
+[00:15:18] puis à terme, on pourra vivre ce moment
+[00:15:23] où on aura des robots chez nous.
+[00:15:25] D'accord. Donc le person comment dit
+[00:15:27] personnal robot personal personnal
+[00:15:28] pour faire la cuisine [rires]
+[00:15:31] le mélange les p tout levage
+[00:15:35] c'est vraiment
+[00:15:36] mais d'ailleurs j'ai vu plusieurs tweets
+[00:15:38] assez malir le lave-vaisselle et le
+[00:15:40] vider et le ranger sans casser les
+[00:15:41] assiettes et sans les ébrécher.
+[00:15:44] Et tu as entièrement raison et j'ai bien
+[00:15:45] aimé, il y avait plusieurs personnes un
+[00:15:46] peu pour qui croient que les robots
+[00:15:48] viendront donc justement pour
+[00:15:49] l'émancipation de l'être humain, mais il
+[00:15:51] disait "J'en ai marre que les robots
+[00:15:52] fasse de l'entraînement sur les enfin
+[00:15:54] écrivent des poèmes, fasse des images,
+[00:15:56] des tableaux, des vidéos. Euh moi je
+[00:15:57] veux des robots qui rangent la
+[00:15:59] vaisselle, qui ramassent les chaussettes
+[00:16:00] et tu vois
+[00:16:01] euh parce que ils font les LM, ils
+[00:16:03] faisaient que les trucs cool quoi.
+[00:16:04] Bah ouais, surtout faire ta
+[00:16:07] lessive, sortir les trucs de la lessive
+[00:16:09] pour le mettre dans la séchante, tu vois
+[00:16:10] vraiment la la tâche la plus débile qui
+[00:16:12] soit, toujours chiant, tu as pas envie
+[00:16:13] de faire ça, euh toutes les tâches
+[00:16:15] ménagères mais relou quoi. On parle du
+[00:16:18] du de l'aspirateur mais c'est pas le
+[00:16:19] truc le plus chiant que tu fais chez
+[00:16:20] toi. Aspirateur
+[00:16:22] l'aspirateur c'est réglé
+[00:16:23] tu vois. En plus c'est déjà réglé.
+[00:16:24] Mais c'est tous les petits autres trucs
+[00:16:26] qui sont relous tu vois.
+[00:16:27] Ouais, par exemple, tu vois. Non, mais
+[00:16:28] après, il y a des trucs sur lesquels
+[00:16:28] aujourd'hui c'est déjà bien, tu vois,
+[00:16:30] parce que là, on parle de pros et tout,
+[00:16:31] mais écrire un plugin VLC quoi. [rires]
+[00:16:34] Tu as déjà essayé ?
+[00:16:35] C'est comme il y a des gens, ils
+[00:16:36] essayent de modifier ZML pour le porter
+[00:16:38] une autre architecture. On va pas le
+[00:16:39] faire à la main quand même. [rires]
+[00:16:42] Bonjour cher robot, mais pas c'est que
+[00:16:46] cette année à la saison de à la French,
+[00:16:48] il y a plus personne en face. C'est que
+[00:16:49] des rebrets. Une question qu'on se pose
+[00:16:50] souvent pour démarrer parce que on est
+[00:16:52] franchement on est hyper fier d'avoir un
+[00:16:54] pontte de la robotique avec nous, c'est
+[00:16:57] l'état de l'art aujourd'hui qu'est-ce
+[00:16:58] que les robots savent très bien faire et
+[00:17:02] entre guillemets, qu'est-ce que les
+[00:17:03] humains savent encore faire facilement
+[00:17:05] que les robots ont du mal à faire quoi ?
+[00:17:06] D'ailleurs, qu'est-ce qu'ils font très
+[00:17:07] bien les robots ? Ah bah là on parle de
+[00:17:09] robots industriels, donc des grands bras
+[00:17:12] qui ont des capacités clairement
+[00:17:13] surhumaines qui peuvent porter des des
+[00:17:15] euh des charges très lourdes, être très
+[00:17:17] précis, très rapide et donc qui euh qui
+[00:17:19] sont déployés euh dans des processus
+[00:17:21] industriels. Le truc, c'est que euh ces
+[00:17:23] robots ne sont pas adaptables. on doit
+[00:17:25] les programmer, tu vois, de de définir
+[00:17:28] des points dans l'espace que le robot va
+[00:17:31] atteindre avec une vitesse précise qu'on
+[00:17:35] a programmé sur un ordinateur, sur un
+[00:17:37] contrôleur et puis si le bidule est pas
+[00:17:41] aligné de 5 mm, le robot il s'en fiche.
+[00:17:44] C'est hard codé quoi. C'est
+[00:17:45] exactement et donc il va répéter le
+[00:17:47] mouvement et c'est très hard codé. Et
+[00:17:50] donc si le bidule est décalé de 5 mm, il
+[00:17:53] va y avoir une erreur. Donc on va devoir
+[00:17:54] arrêter la chaîne de montage et cetera.
+[00:17:57] Là, on arrive dans un nouveau type de
+[00:17:58] robot où en fait tu as une compréhension
+[00:18:01] assez fine du réel de la physique et
+[00:18:05] donc le robot va pouvoir s'adapter à
+[00:18:07] tout un tas d'imprévus. La raison pour
+[00:18:10] laquelle la plupart des tâches, même
+[00:18:11] dans l'industrie, dans la logistique,
+[00:18:13] sont pas encore automatisées, c'est que
+[00:18:16] tu vois 0.1 1 % du temps, tu as quelque
+[00:18:19] chose d'imprévu
+[00:18:20] qui aurait pu prédire,
+[00:18:22] qui est extrêmement dur à à programmer
+[00:18:25] et du coup, c'est pour ça que tu as
+[00:18:27] besoin de nouvelles techniques
+[00:18:28] d'intelligence artificielle qui ont une
+[00:18:30] compréhension de la physique et qui
+[00:18:32] permettent de de s'adapter à tout un tas
+[00:18:34] de d'événements imprévus.
+[00:18:35] Et donc aujourd'hui, par contre, où
+[00:18:37] est-ce que les robots vraiment galèrent
+[00:18:39] aujourd'hui ? Quels sont les ver
+[00:18:40] technologiques ? C'est quoi ? C'est la
+[00:18:42] préhension, c'est la physique, c'est
+[00:18:44] porter des charges et euh là bah
+[00:18:47] robot humanoï alors ah les robots
+[00:18:49] humanoïde ben c'est donc on on a pu
+[00:18:54] développer des systèmes très autonomes
+[00:18:57] pour se mouvoir dans l'espace, marcher,
+[00:19:00] courir. Ça maintenant on sait faire même
+[00:19:02] en utilisant des caméras,
+[00:19:05] on arrive à à avoir des comportements
+[00:19:08] super intelligents, mais c'est pour la
+[00:19:10] manipulation. d'objets. Euh donc on est
+[00:19:13] à la French donc je peux donner cet
+[00:19:14] exemple mais euh rouler une clope, tu
+[00:19:17] vois, je pense que enfin ça impossible
+[00:19:21] impossible de le faire avec la robotique
+[00:19:23] d'aujourd'hui
+[00:19:24] et et rompre une baguette en deux là
+[00:19:25] comme ça [rires]
+[00:19:26] faire un sandwich faire un sandwich
+[00:19:28] baguette mais pas avec un couteau quoi.
+[00:19:30] Tu vois que tu ouvres comme ça à la main
+[00:19:32] parce que comme ça tu as un peu la m là
+[00:19:33] le truc agréable beurre il
+[00:19:35] ça ne sait pas faire. Bah exactement et
+[00:19:37] puis tu sais tu as aussi se laver les
+[00:19:39] mains. C'estàd que tu as pas envie
+[00:19:40] d'avoir un robot qui
+[00:19:43] tu vois qui va laver tes toilettes et
+[00:19:46] qui ensuite te fait ton sandwich
+[00:19:49] dans la cinétique tu sais. Clic clic.
+[00:19:51] Donc ben ouais mais tu vois faut prévoir
+[00:19:53] ce genre de truc c'est et du coup donc
+[00:19:56] il faut avoir voilà des interfaces où
+[00:19:58] euh
+[00:19:59] il se lave les mains ou enfin tu as tout
+[00:20:01] tu as plein de choses à penser comme ça
+[00:20:02] et et ça on le voilà on n' pas encore
+[00:20:05] atteint ce niveau de dextérité
+[00:20:06] qui rend la monnaie qui prend la monnaie
+[00:20:08] enfin tu vois non mais bon mais ah
+[00:20:10] la monnaie mais ça existe plus tu sais
+[00:20:12] Ah bah si [raclement de gorge] bitco
+[00:20:14] plus
+[00:20:14] c'est bitcoin et c'est l'euro numérique
+[00:20:16] et c'est
+[00:20:17] les bitcoins vont être imprimés sur du
+[00:20:18] papier on aura des billets bitcoin bon
+[00:20:19] c'est une longue histoire
+[00:20:20] [rires]
+[00:20:22] On donnera un robot qui viendra dans un
+[00:20:23] scanner qui tapera sur le clavier.
+[00:20:26] Ça sera du stockage froid partout et ça
+[00:20:27] coûtera trop cher les data center.
+[00:20:30] [rires]
+[00:20:30] Euh non. Et donc mais pour toi
+[00:20:32] aujourd'hui il y a est-ce qu'il y a un
+[00:20:33] moment un peu euh un moment tournant
+[00:20:36] parce que les les robots humanoï pas
+[00:20:38] dans la science-fiction il y en a
+[00:20:39] toujours eu il y en a mais là on a
+[00:20:41] l'impression que ça y est on y arrive
+[00:20:42] enfin quoi.
+[00:20:43] Ah bah totalement. Enfin, moi je je
+[00:20:45] pense que
+[00:20:47] durant les trois dernières années, tu as
+[00:20:48] eu une accélération absolument folle.
+[00:20:51] Euh enfin, faut voir la voiture
+[00:20:52] autonome. Aujourd'hui, c'est une réalité
+[00:20:56] ça. Ça c'est vraiment tu peux rentrer
+[00:20:58] dans des voitures qui ont pas de volant
+[00:21:00] et te faire conduire. Alors, c'est pas
+[00:21:02] encore généralisé
+[00:21:03] parce que tu as démarré le truc.
+[00:21:04] Heureusement que c'est toi. Si céit un
+[00:21:05] autre, ça aurait pas marché. Mais
+[00:21:06] mais ouais. Et puis tous les tous les
+[00:21:08] ans ça se ça devient encore plus safe,
+[00:21:11] enfin encore plus sécurisé.
+[00:21:13] Et ça sauve déjà des vis ce genre de
+[00:21:16] choses. Tu vois quand tu rentres
+[00:21:18] euh
+[00:21:20] du matin, il est vraiment [rires]
+[00:21:24] Est-ce que tu gères dans ou dehors de la
+[00:21:26] voiture ? Enfin, tu vois, c'est des
+[00:21:27] questions. Euh
+[00:21:28] mais tu vois euh la plupart des
+[00:21:30] accidents de la route, c'est de
+[00:21:31] l'inattention, c'est des gens qui sont
+[00:21:33] fatigués,
+[00:21:34] trop de vitesse,
+[00:21:34] des gens qui sont bourrés,
+[00:21:36] tu vois. C'est c'est ça les la plupart
+[00:21:38] du des accidents de de conduite. Bon
+[00:21:40] bref, cette même technologie maintenant
+[00:21:42] arrive dans la robotique humanoïde.
+[00:21:46] Et je pense que tous les gens qui
+[00:21:48] suivent le ce champ là de de recherche
+[00:21:51] sont absolument impressionnés par les
+[00:21:53] capacités. Toi dis avec Kber robotique
+[00:21:56] c'est un
+[00:21:57] Moi je suis très embêté parce que en
+[00:21:58] fait à force de voir des clients de de
+[00:22:01] Kyber en fait j'ai de tout à tout j'ai
+[00:22:04] des gens qui me disent en fait les
+[00:22:05] humanoïes tu vas voir il y a plein de
+[00:22:07] boîtes qui se lancent maintenant elles
+[00:22:08] vont tous se péter la gueule parce qu'en
+[00:22:10] fait il y a tellement de sujets non non
+[00:22:13] non réglés et donc qui font des des
+[00:22:15] demi-obbots ou juste des mains et cetera
+[00:22:18] euh et qui disent bah non en fait ça va
+[00:22:19] être très très long parce qu'en fait on
+[00:22:21] va faire des modèles pour chacune de
+[00:22:23] tâche tu vois Et c'est des gens qui sont
+[00:22:24] dans la robotique depuis 15 ans, 20 ans
+[00:22:26] qui te disent ça. Et de l'autre côté, tu
+[00:22:27] as des gens qui disent "Oh là, moi mon
+[00:22:28] robot" notamment euh euh je suis allé
+[00:22:30] voir une une licorne chinoise qui fait
+[00:22:32] des robots euh cet été. Euh alors eux,
+[00:22:35] tu les écoutes en fait euh tu regardes
+[00:22:36] leur showroom, c'est un truc de
+[00:22:37] psychopathe. Il y a une dizaine de
+[00:22:38] robots qui font du kung fuit-disant
+[00:22:41] c'est pas enregistré, j'y crois pas.
+[00:22:43] Mais et ils te disent "Mais non, nous on
+[00:22:44] a maintenant c'est bon, on a on a des
+[00:22:46] VLA qui sont capables de faire 25 types
+[00:22:48] d'actions et cetera." Donc c'est moi qui
+[00:22:51] qui
+[00:22:52] alors que tu vois un un des usages de
+[00:22:54] Kyber, c'est de permettre à ses boîtes
+[00:22:56] de bosser pour faire de la télémétrie,
+[00:22:58] de la l'observabilité ou même de
+[00:23:00] l'enregistrement pour entraîner des
+[00:23:01] modèles. Je suis très très embêté parce
+[00:23:03] que en fait quand tu parles à des gens
+[00:23:04] qui ils ont l'air tous sur le papier
+[00:23:06] hyper bon et tu vois plein de choses
+[00:23:08] différentes et niveau différences. Donc
+[00:23:09] c'est moi c'est ça qui me me pose
+[00:23:11] problème. Est-ce qu'il y a des gens qui
+[00:23:12] sont trop optimistes ? Est-ce qu'il y a
+[00:23:13] des gens qui sont trop pessimistes ?
+[00:23:14] Est-ce qu'en fait c'est juste qu'il y a
+[00:23:15] un certain nombre de tâches qui sont
+[00:23:16] très bien maîtrisé mais qu'en fait il y
+[00:23:18] a besoin de faire une centaine de tâches
+[00:23:19] et une fois qu'on aura fait les modèles
+[00:23:20] pour ces centaines de tâches, on aura un
+[00:23:22] maxi modèle qui sera un maxi mixture of
+[00:23:24] expert of task. Je sais pas.
+[00:23:27] B les bons sont optimistes et les pas
+[00:23:28] bons sont pessimistes. Non, [rires]
+[00:23:30] c'est pas un peu ça. Bon
+[00:23:31] alors mais dis toi qui es bon c'est tu
+[00:23:32] es optimiste ou pessimiste ? Moi je moi
+[00:23:34] je suis optimiste.
+[00:23:34] J'ai un exemple qui est qui là tout
+[00:23:37] récent, c'est que on a une équipe Go to
+[00:23:39] Market avec des gens qui sont des
+[00:23:42] experts de du déploiement de robots qui
+[00:23:45] ont fait ça durant les les cin dernières
+[00:23:47] années dans les meilleurs endroits et
+[00:23:48] surtout ils l'ont fait avec la
+[00:23:50] technologie précédente de la nôtre. Et
+[00:23:53] euh et donc nous, on développe une sorte
+[00:23:55] de de produit à leur destination pour
+[00:23:59] que eux puissent prendre nos techniques
+[00:24:02] d'IA euh et venir automatiser les tâches
+[00:24:06] de nos clients. Et donc là, en une
+[00:24:09] demi-heure en une demi-heure de de de
+[00:24:12] données, donc on les a pas aidé hein,
+[00:24:14] ils l'ont fait eux-mêmes. En une
+[00:24:15] demi-heure, ils ont réussi à automatiser
+[00:24:18] la tâche du client. la tâche précise qui
+[00:24:21] était la tâche clé. Donc en fait les ça
+[00:24:25] enfin ils étaient totalement
+[00:24:26] impressionnés. Donc ça il faut il faut
+[00:24:29] imaginer que si c'est une demi-heure
+[00:24:30] aujourd'hui dans un an
+[00:24:34] moins, tu vois.
+[00:24:35] Euh et au bout d'un moment ça va être
+[00:24:37] genre 3 secondes. Tu juste tu dis au
+[00:24:39] robot "Vas-y, automatis-moi ça", il le
+[00:24:41] fait.
+[00:24:41] C'est comme dans Dragon Ball Z quoi. Il
+[00:24:43] regarde la technique, il est capable de
+[00:24:45] la reproduire et il la refait quoi.
+[00:24:46] Exactement.
+[00:24:47] Comment tu as réussi à placer Dragon
+[00:24:48] Ball Z ? Mais oui, je peux je peux
+[00:24:50] toujours ça c'est une manière de vivre
+[00:24:51] pour m'aider
+[00:24:51] en fait. Après, il fait croire qu'il a
+[00:24:52] vu Dragon Ball Z alors qu'on sait que en
+[00:24:54] fait il l'a jamais regardé. Il a regardé
+[00:24:55] que des résumés sur chat [rires] GPT. Et
+[00:24:57] ouais, j'ai généré des épisodes. Tu
+[00:24:59] as généréodes
+[00:25:00] les épisodes de Dragon Ball Z.
+[00:25:02] dans mais donc parce que là c'est la
+[00:25:04] question d'IB mais il y a aussi à ton
+[00:25:06] avis là aujourd'hui est-ce qu'on part
+[00:25:07] sur des robots généralistes humanoïdes
+[00:25:09] généralistes qui s'adapte à toutes les
+[00:25:10] tâches ou est-ce qu'on reste sur l'idée
+[00:25:13] du robot quand même spécialisé là tu
+[00:25:15] disais
+[00:25:16] les robots humanoïdes qui font la course
+[00:25:18] ils sont bons qu'à faire la course quoi.
+[00:25:19] Donc même sur les robots humanoïdes
+[00:25:21] est-ce qu'on va vers du généraliste ou
+[00:25:22] du spécialisé ? Ben je pense qu'on est
+[00:25:24] euh on est encore euh dans une étape de
+[00:25:29] prototype, donc euh il y a des plein
+[00:25:32] d'entreprises qui essayent euh tout un
+[00:25:34] tas de choses euh de cibler des aussi
+[00:25:36] des industries. Il faut bien commencer
+[00:25:37] quelque part, tu vois, nous on commence
+[00:25:39] par la logistique, mais je pense dans
+[00:25:41] quelques années, on aura convergé vers
+[00:25:43] euh une forme qui est la plus
+[00:25:45] généraliste possible. Et tout l'intérêt,
+[00:25:47] c'est de pouvoir
+[00:25:49] en fait s'insérer dans des
+[00:25:51] environnements où tu as des personnes en
+[00:25:54] fait de pouvoir venir
+[00:25:57] effectuer des tâches qui jusqu'à présent
+[00:26:01] ne peuvent pas être fait par des robots.
+[00:26:02] Donc des tâches de dextérité, donc
+[00:26:03] d'apprendre aussi des personnes. C'est
+[00:26:07] pour ça que il faut des robots qui
+[00:26:08] soient assez humanoïdes pour que
+[00:26:11] l'interface soit la plus proche. Et puis
+[00:26:14] aussi tu es amené à contrôler des
+[00:26:16] flottes de robot,
+[00:26:18] en fait tu dois
+[00:26:20] tu vas comprendre en fait les intention.
+[00:26:23] OK ? Tu vois, si tu as une interface
+[00:26:26] euh si tu as un robot qui est qui est
+[00:26:28] très humanoïde, qui est tu vas plus
+[00:26:30] facilement comprendre les intentions
+[00:26:33] que si tu as un robot qui ressemble un
+[00:26:35] peu à une seerelle genre tu vois tu en
+[00:26:37] as un sur Amazon euh enfin un de Amazon
+[00:26:41] qui a les jambes les genoux inversés.
+[00:26:44] Donc ça ressemble un peu à des soft
+[00:26:46] tril.
+[00:26:46] D'accord. ce robot là qui s'appelle
+[00:26:48] Digit euh s'il se tourne et que tu as vu
+[00:26:52] qu'il a des jambes différentes, bah en
+[00:26:54] fait il peut taper dans les murs ou te
+[00:26:57] blesser, tu vois si tu si tu t'es pas
+[00:26:58] rendu compte qu'il était différente de
+[00:27:02] de taologie. Donc tu as tu as tout cette
+[00:27:04] complexité.
+[00:27:05] Est-ce que tu es en train de dire
+[00:27:06] qu'avec des robots humanoïdes, on n pas
+[00:27:08] besoin d'adapter
+[00:27:10] l'industrie, la société et tout au
+[00:27:12] robot.
+[00:27:12] Exactement.
+[00:27:13] OK. D'accord. Parce que ça ça c'est un
+[00:27:15] point très très important hein, les gens
+[00:27:16] oublient hein, mais c'est que une des
+[00:27:18] raisons des des de l'humanoïde c'est
+[00:27:20] qu'en fait on a quand même une regarde
+[00:27:22] autour de toi combien il y a de
+[00:27:24] rectangle.
+[00:27:25] Vas-y.
+[00:27:26] Tu as des exercices comme ça.
+[00:27:27] Non mais regarde autour de toi. Les
+[00:27:29] humains, on adore les rectangles.
+[00:27:30] Maintenant tu vas dans la nature, tu as
+[00:27:32] combien de rectangles ?
+[00:27:34] Euh
+[00:27:34] que dalle. Et ça en fait et en fait tu
+[00:27:37] vas te rendre compte que tout notre
+[00:27:38] environnement physique en fait on l'a
+[00:27:41] on l'a plus que shapé quoi. Il est
+[00:27:43] adapté mais que à nous.
+[00:27:45] Merde je vois plus que des rectangles
+[00:27:46] maintenant. Et ben regarde, regarde,
+[00:27:47] c'est ouf. Une fois que je te l'ai dit,
+[00:27:48] tu vas péter mais tu pètes les plombs
+[00:27:50] et
+[00:27:52] et donc en fait un humaoïde même si
+[00:27:54] c'est par exemple un humanoïde de taille
+[00:27:56] humaine enfant quoi tu vois 80 cm 90 cm
+[00:27:59] 1 m jusqu'à 2 m en fait il passe bien il
+[00:28:04] va être capable de prendre le bus parce
+[00:28:05] que tu tuis on on a toujours on a tout
+[00:28:08] notre environnement et tout ce auquel tu
+[00:28:09] ne penses pas de la vie quotidienne a
+[00:28:11] été prêt. Pareil tu vois la cuisine tu
+[00:28:14] vois regarde tu prends un robot et tu
+[00:28:16] vas faire la cuisine.
+[00:28:17]  la poêle, tu vois et regarde
+[00:28:19] regarde le le ce que tu vas faire avec
+[00:28:21] la poêle. Puis après il faut prendre une
+[00:28:21] bouilloire et puis tu vois et tu as
+[00:28:23] plein de petites tâches et en fait si tu
+[00:28:24] as pas de main qui avec des pouces des
+[00:28:26] pouces opposables avec une certaine
+[00:28:28] dextérité et cetera, tu peux pas les
+[00:28:30] faire donc dire changer tout
+[00:28:33] l'environnement. Donc c'est ça en fait
+[00:28:34] pourquoi les humanoïdes c'est pas juste
+[00:28:36] le fantasme. Évidemment, c'est un
+[00:28:37] fantasme des années 30 40 50
+[00:28:41] science-fiction mais c'est aussi qu'il y
+[00:28:42] a une véritable raison physique, c'est
+[00:28:44] que bah par exemple il y a des gens qui
+[00:28:46] font des des humanoïd notamment des
+[00:28:47] français un truc très cool sur le bas
+[00:28:49] c'est une boule. Bah ouais mais en fait
+[00:28:50] si tu as le moindre escalier ou le
+[00:28:52] moindre truc en pente bah c'est
+[00:28:55] compliqué. C'est dans Star Wars le petit
+[00:28:56] rebord avec la boule il s'en sort hein.
+[00:28:58] Comment il s'appelle là
+[00:28:59] ? BB8
+[00:29:01] monter les escaliers
+[00:29:02] Ouais c'est ça exactement. Donc on va
+[00:29:03] faire exactement cet exemple. Tu vas
+[00:29:04] regarder, tu vas regarder ce film donc
+[00:29:06] dans dans de bébé 8 et tu vas regarder
+[00:29:08] combien de fois il triche. Tu vas regard
+[00:29:10] c'est ouf. Il y a plein de trucs qui
+[00:29:11] fait c'est pas possible, il a pas pu
+[00:29:12] passer. Ouais mais si il a fait le tour
+[00:29:13] parce qu'il y a il a une rampe il a
+[00:29:15] quand même fait l'exercice. Ça tu vas
+[00:29:17] voir tu vas voir. Il il a le registre et
+[00:29:19] il connaît le nombre de rectangle dans
+[00:29:20] sa code. Exactement.
+[00:29:22] Il y a une réalité aussi économique
+[00:29:23] c'est que tu as plein de de centres
+[00:29:26] logistiques euh qui ont des étages qui
+[00:29:29] ont des medzanines et il y a des marches
+[00:29:31] pour y aller. Donc en fait si tu as un
+[00:29:32] robot qui a une plateforme mobile avec
+[00:29:35] des roues, bah il va pas grimper les
+[00:29:38] escaliers. Ou alors il faut avoir un
+[00:29:39] téléporteur. Donc bon, tu préfères avoir
+[00:29:41] des régler le problème d'humanoïde ou de
+[00:29:43] la dépendant. [rires]
+[00:29:45] Bah choisir chaque chose qui est plus
+[00:29:48] mais du coup ça pose quand même la
+[00:29:49] question de la de la généralisation
+[00:29:52] versus la spécialisation. C'est-à-dire
+[00:29:55] je vais prendre l'exact opposé un robot
+[00:29:56] qui fait une margarita, une pizza
+[00:29:59] margarita. Euh bah enfin c'est un robot
+[00:30:02] après tout. Euh mais d'cun argumenterait
+[00:30:05] que il est il a il a pas besoin d'être
+[00:30:08] humanoïde.
+[00:30:08] Ah lui non clairement.
+[00:30:09] Du coup enfin ce que je veux dire c'est
+[00:30:10] que ça existe sur un spectre.
+[00:30:12] Oui.
+[00:30:13] Et euh comme tout spectre tu as des
+[00:30:14] limites quoi. Et peut-être que le
+[00:30:16] spectre le plus large mais peut-être pas
+[00:30:17] forcément le plus efficace est
+[00:30:19] l'humanoïde.
+[00:30:20] Ouais mais la bonne remarque c'est
+[00:30:21] qu'attention humanoïde de forme veut pas
+[00:30:24] dire humanoïde d'action. C'est-à-dire
+[00:30:26] que parfois tu peux choisir de faire un
+[00:30:28] robot humanoïde parce que il va mieux
+[00:30:30] s'adapter dans l'espace et dans
+[00:30:32] l'environnement. Ça veut pas dire qu'il
+[00:30:33] est capable de faire toutes les taches
+[00:30:34] d'un humain. Peut-être que tu l'as
+[00:30:35] entraîné mais que
+[00:30:36] ou de la même manière qu'un humain. Je
+[00:30:37] prends
+[00:30:37] c'est peut-être que en fait c'est juste
+[00:30:38] que tu c'est un un robot qui est
+[00:30:40] spécifique pour une tâche et il s'est
+[00:30:42] monté les escaliers. Ça m'a fait le coup
+[00:30:43] avec ça le robot de je sais toi tu
+[00:30:45] saurais euh nous dire je crois que
+[00:30:47] c'était Boston celui qui Boston Dynamic
+[00:30:50] celui tu sais qui se retourne et c'est
+[00:30:51] pas du tout comme il a pas de tu sais de
+[00:30:53] coup machin en fait il il est euh tu
+[00:30:56] vois quand il veut faire demi-tour en
+[00:30:57] fait bah juste il tourne la tête et tu
+[00:30:59] vois et et genre il il a pas besoin de
+[00:31:01] faire demi-tour en fait quand il ou
+[00:31:03] quand il tombe des fois dans les il se
+[00:31:05] relève à une vitesse
+[00:31:07] sais on dira un film d'horreur mais du
+[00:31:08] coup c'est je trouvais ça intéressant
+[00:31:10] parce que ça reste humanoïde mais avec
+[00:31:12] des capacités
+[00:31:14] Le truc le plus ouf moi qui m'a le
+[00:31:15] dérangé le plus, c'est les articulations
+[00:31:18] des coudres dans le mauvais sens.
+[00:31:19] Ouais.
+[00:31:20] C'est que
+[00:31:21] Ouais. Bit, il est capable en fait de et
+[00:31:23] tu fais "Mais non mais mais" et là tu
+[00:31:25] fais "Ah oui tiens, en fait c'est un
+[00:31:26] robot mais euh
+[00:31:28] ouais bah enfin c'est clair que tu peux
+[00:31:32] avoir des développer des capacités
+[00:31:34] surhumaines sur ces robots-là. Euh mais
+[00:31:38] moi ce qui m'intéresse le plus, c'est
+[00:31:41] toute la notion de safety, de sécurité,
+[00:31:43] c'est que tu peux tu peux ajouter des
+[00:31:45] senseurs qui font que tu t'assures que
+[00:31:48] ce robot soit le plus sécurisé possible.
+[00:31:51] Donc il y a des senseurs, mais est-ce
+[00:31:52] que ça aurait du sens de limiter la
+[00:31:54] rotation à 270° du coup pour pas qu'il
+[00:31:56] puisse faire comme un humain ? mieux
+[00:31:58] qu'un humain le coude lui donner que
+[00:31:59] deux sens de liberté quand tu as des
+[00:32:02] humains autour
+[00:32:04] euh tu te au contact du main je pense
+[00:32:07] qu'il faut potentiellement
+[00:32:09] limiter
+[00:32:10] euh après tu peux
+[00:32:13] une fois que tu l'as déployé dans un
+[00:32:14] environnement tu vois très industriel
+[00:32:16] bah là pour regagner en productivité
+[00:32:18] bien sûr tu peux avoir plein de
+[00:32:20] capacités surhumain il va se retourner
+[00:32:22] immédiatement et cetera, mais rien ne
+[00:32:24] t'empêche de de développer un robot qui
+[00:32:26] est qui a des capacités surhumaines
+[00:32:29] et de le brider de le brider un peu pour
+[00:32:31] que il soit prédictif pour les personnes
+[00:32:35] qui sont en mode tu es un en mode
+[00:32:37] entouré d'humain
+[00:32:39] soit soit c'est c'est hyper intéressant
+[00:32:42] parce que ce que j'avais jamais pensé le
+[00:32:44] côté
+[00:32:46] pour les gens autour en tout cas pour un
+[00:32:48] être humain prédire entre guillemets ou
+[00:32:50] l'action du robot parce que dans ta tête
+[00:32:52] tu as une cinétique d'un corps humain
+[00:32:54] et que donc du coup il peut pas faire je
+[00:32:56] sais pas le bras à l'envers Et donc tu
+[00:32:57] passes derrière et tu vois et tous les
+[00:33:00] petits trucs comme ça dans les dans les
+[00:33:01] tuas vu, il y avait une soirée
+[00:33:02] d'entreprise avec un robot qui dansait
+[00:33:05] enfin qui faisait des sports de combat
+[00:33:06] et tuas un mec un peu ivre qui l'attrape
+[00:33:08] par derrière en mode lutte et puis le
+[00:33:11] robot il il est avec les genoux il a pas
+[00:33:12] les genoux il a hop il a attrapé avec
+[00:33:14] les genoux derrière comme ça pour se
+[00:33:15] [rires] et il s'y attendait pas du tout
+[00:33:16] il s'y attendait pas du tout parce que
+[00:33:17] lui il peut mettre les derrière il l'a
+[00:33:19] lâché directement je te laisse
+[00:33:20] tranquille [rires] c'est
+[00:33:21] clair
+[00:33:21] je pense qu'il faut qu'on fasse qu'on
+[00:33:22] fasse un mémorandum sur une pause sur la
+[00:33:25] laia pour les mecs bourrés en soirée
+[00:33:27] [rires]
+[00:33:28] qui euh on va faire voilà une de vos
+[00:33:31] forces avec UMA, c'est tout ce qui est
+[00:33:32] l'apprentissage en tout cas une de tes
+[00:33:33] tests, c'est l'apprentissage des robots.
+[00:33:35] Tu disais il y a soit les robots, ils
+[00:33:36] sont très hardcodés, ils ont une tâche
+[00:33:38] et tout.
+[00:33:39] Là, tu disais souvent on les entraîne
+[00:33:41] pour une tâche plus une autre, genre
+[00:33:42] marcher plus faire quelque chose.
+[00:33:44] On va vers où sur l'entraînement ? C'est
+[00:33:45] quoi ? On va apprendre, on va apprendre
+[00:33:46] un million de modèles de robots qui vont
+[00:33:48] faire des tâches et à la fin on va faire
+[00:33:50] l'intégral et ça sera un robot complet
+[00:33:51] ou est-ce que non, on va aller dans le
+[00:33:53] le sorte de super LLM global, un modèle
+[00:33:56] de physique complet des robots. C'est
+[00:33:58] quoi pour toi les les thèses ?
+[00:33:59] Euh
+[00:34:02] je pense que ça va ça va il y aura
+[00:34:04] plusieurs étapes mais celle celle sur
+[00:34:06] laquelle on se concentre là aujourd'hui,
+[00:34:09] c'est d'arriver à avoir un seul modèle
+[00:34:11] de robot qui soit le plus généraliste
+[00:34:13] possible. Donc idéalement un humanoïde
+[00:34:15] avec des jambes qui soient assez légers,
+[00:34:17] on qui a des capacités de de dextérité
+[00:34:19] et cetera.
+[00:34:21] Euh et ensuite d'avoir une IA qui est
+[00:34:25] fondation et afin de permettre de
+[00:34:30] d'avoir une interface la plus naturelle
+[00:34:33] avec ce robot. Tu vois, ce qui a fait
+[00:34:35] euh ce qui a dé l'adoption des LLM,
+[00:34:38] c'est euh le fait que tu peux leur
+[00:34:40] parler en langage en langage naturel. Du
+[00:34:42] coup euh mes parents l'ont adopté très
+[00:34:45] rapidement, tu vois et enfin toute la
+[00:34:48] société, une grande partie de la société
+[00:34:51] l'a adopté. Bah là avec ces robots, le
+[00:34:53] l'enjeu c'est que tu puisses leur parler
+[00:34:56] très facilement pour euh automatiser les
+[00:34:58] tâches que tu veux. Donc tout le monde
+[00:35:01] peut s'approprier cette technologie et
+[00:35:04] l'utiliser.
+[00:35:05] Donc c'est plus du langage naturel,
+[00:35:06] c'est de la quoi ? De la physique
+[00:35:07] naturelle. Bah en fait, tu peux tu peux
+[00:35:09] même lui lui parler enfin à terme, c'est
+[00:35:11] ça qu'on c'est cette interface qu'on
+[00:35:12] veut développer, c'est
+[00:35:15] tu le regardes, tu lui dis bah voilà
+[00:35:17] robot,
+[00:35:19] j'aimerais bien que tu automatises cette
+[00:35:20] tâche, ben je vais te montrer comment on
+[00:35:22] fait. C'est un truc qu'il a jamais vu,
+[00:35:24] que le robot n'a jamais vu. Tu l'as fait
+[00:35:27] une ou deux fois et ensuite tu lui dis
+[00:35:29] "Bon bah voilà, réessaye." Et après s'il
+[00:35:31] se rate un petit peu, tu le corriges
+[00:35:32] avec la voix et il le tu vois le robot
+[00:35:35] t'entend, il dit "Ah oui, tu as raison,
+[00:35:36] c'est mieux que je le fasse comme ça."
+[00:35:37] Et puis au bout d'un moment, il le fait
+[00:35:38] mieux que toi.
+[00:35:39] Donc ça veut dire que tu as de
+[00:35:40] l'apprentissage en live.
+[00:35:41] Euh, exactement.
+[00:35:42] Ça veut dire que c'est que ton ton
+[00:35:45] entraînement, tu le fais pas avant comme
+[00:35:47] un LM en pré-entraînement. C'estd que là
+[00:35:49] tu fais tu apprends à tes robots à faire
+[00:35:52] de l'apprentissage quasiment ce que vous
+[00:35:54] appelez l'apprentissage temps réel quoi.
+[00:35:55] Tu vois tu mets dans le contexte.
+[00:35:57] C'est ça.
+[00:35:57] Voilà.
+[00:35:59] Bravo. Bravo. Bravo. Bravo. À tout de
+[00:36:00] suite la skive. Oh là là. Oh
+[00:36:02] ouais. Ici, on fait ce qui marche,
+[00:36:03] monsieur. La beauté du geste. Tu es
+[00:36:05] gentil, hein.
+[00:36:07] Excusez-nous, Rami.
+[00:36:08] Mais [rires] mais ça, oui, nous euh on
+[00:36:11] on essaie de pousser ça au maximum pour
+[00:36:12] pouvoir apprendre le plus de skill, tu
+[00:36:16] vois, le plus de talent, de petites
+[00:36:17] tâches le plus rapidement possible,
+[00:36:19] d'augmenter euh notre base de données et
+[00:36:21] de d'entraîner la prochaine génération
+[00:36:24] de notre IA, de notre modèle fondation.
+[00:36:26] Donc on appelle ça le real time
+[00:36:28] learning, donc l'apprentissage en temps
+[00:36:30] réel qui regroupe tout un tas de
+[00:36:32] techniques. Mais effectivement euh le
+[00:36:35] context learning, le context learning
+[00:36:37] euh c'est une sorte d'apprentissage.
+[00:36:40] Oui. C'est enfin ou du de la manière de
+[00:36:43] le guider quoi un peu. Euh
+[00:36:44] bah tu as tu as même euh une une preuve
+[00:36:47] mathématique qui compare le context
+[00:36:50] learning euh à une mise à jour à la bac
+[00:36:54] prop. Donc il y a la mise à jour
+[00:36:57] de euh de tes paramètres.
+[00:36:59] D'accord. Oui.
+[00:36:59] de de à l'intérieur de ton réseau de
+[00:37:01] neurone. Tu as un parallèle qui peut
+[00:37:02] être fait.
+[00:37:03] D'accord.
+[00:37:03] Tu vois ? Donc euh en fait c'est une
+[00:37:05] sorte d'apprentissage et euh
+[00:37:07] le contexte entraîne la rétroation de
+[00:37:09] gradient.
+[00:37:09] C'est c'est tu as tu as une équ une
+[00:37:12] équivalence mathématique.
+[00:37:14] D'accord.
+[00:37:16] Ah donc ça ça marche.
+[00:37:17] Bah ouais. Alors après tu vas
+[00:37:19] bon bah c'est juste que d'un point de
+[00:37:22] vue contextuel si tu veux d'un point de
+[00:37:23] vue contextuel le context learning c'est
+[00:37:25] une sorte d'apprentissage.
+[00:37:26] D'accord.
+[00:37:27] Et bon après
+[00:37:28] c'est comme l'expérience quoi. Tu vois
+[00:37:30] ce que c'est la phrase de désolé he je
+[00:37:32] c'est saison 2 je ressors des citations.
+[00:37:34] Oh là là ça c'est interdit. C'est
+[00:37:35] interdit hein. Je nous ne sommes pas
+[00:37:37] d'accord. Vas-y. Tu
+[00:37:38] sais tuas il y a il y a trois manières
+[00:37:39] d'apprendre. C'est Confucius. Il y a
+[00:37:40] trois manières d'apprendre. La première
+[00:37:41] c'est par la l'intellectualisation qui
+[00:37:45] est la plus sage. La deuxième c'est par
+[00:37:47] l'imitation qui est la plus simple. Et
+[00:37:49] la troisième c'est par l'expérience qui
+[00:37:51] est la plus am. Tu vois [rires] est-ce
+[00:37:53] que le context la plus amer
+[00:37:56] Confuus
+[00:37:58] pas sorti de l'inverse.
+[00:38:00] C'est pas la plus sage, c'est la plus
+[00:38:01] noble d'ailleurs. Mais bon, je me suis
+[00:38:02] trompé.
+[00:38:03] Tu nous as déjà cité Sunsu ou pas encore
+[00:38:04] ?
+[00:38:04] Sunsu ? Euh oui bah oui bien sûr mais je
+[00:38:06] t'en souviens pas. [rires]
+[00:38:10] Non non mais mais donc ouais donc le
+[00:38:12] contex learning ça marche quand même
+[00:38:13] quoi.
+[00:38:13] Tu veux pas qu'on fasse un truc mais
+[00:38:15] pour cette saison c'est nous qui
+[00:38:16] t'imposons les auteurs que tu dois
+[00:38:18] citer.
+[00:38:18] Et ben tu sais quoi ? Prochain épisode,
+[00:38:20] tu me donnes un auteur et je dois citer
+[00:38:21] un truc de lui. Attention, attention,
+[00:38:23] attention hein. Ça peut te faire une
+[00:38:25] sortir, on va te sortir le dernier livre
+[00:38:27] d'un homme politique. On peut bien
+[00:38:29] rigoler hein.
+[00:38:29] Ouais, [rires] c'est clair.
+[00:38:30] J'espère qu'il a un homme
+[00:38:31] ma vision pour la France, ça peut être
+[00:38:32] n'importe qui.
+[00:38:33] J'espère qu'il a un homon
+[00:38:35] [rires] sortirai.
+[00:38:36] Mais alors une question, il on peut
+[00:38:38] apprendre soit via le contexte, soit via
+[00:38:39] le temps réel en C'est combien de gestes
+[00:38:41] ? C'est quoi ? 10 gestes, 50 gestes.
+[00:38:43] En fait, ça dépend de la complexité de
+[00:38:44] la tâche. C'est que tu vas avoir des
+[00:38:46] tâches qui pour l'instant sont assez
+[00:38:47] simples. Donc en un geste de context
+[00:38:50] learning, on commence à voir des
+[00:38:51] capacités de généralisation.
+[00:38:53] Oui. Un geste.
+[00:38:54] OK. De généralisation. OK.
+[00:38:55] Wou. Donc tu lui dis, je sais pas tiens
+[00:38:57] bois du café. Ah bon ? Faut qu'il puisse
+[00:38:59] qu'il y a un estomac, unophage, c'est
+[00:39:00] chiant
+[00:39:00] tout de suite. Mais déjà porte la
+[00:39:02] ça'approche de l'humain mais tu écoutes
+[00:39:03] ce que dit un peu réy s'il te plaît.
+[00:39:04] C'est genre attrape cet objet que tu as
+[00:39:06] jamais euh vu et euh je sais pas tu fais
+[00:39:09] telle telle action avec cet objet euh et
+[00:39:13] ben tu vois ça dure je sais pas 6
+[00:39:15] secondes l'interaction. Bah si tu lui
+[00:39:18] montres une fois
+[00:39:19] et donc par exemple attrape une
+[00:39:20] bouteille,
+[00:39:22] remplis le verre avec la bouteille.
+[00:39:23] D'accord. Exactement.
+[00:39:24] La bouteille est en verre. Et si est-ce
+[00:39:27] que il y a une généralisation où la
+[00:39:28] bouteille est en plastique, tu vois,
+[00:39:30] c'est pas tout à fait la même
+[00:39:31] préhension. Ça reste une bouteille, tu
+[00:39:32] vois. Est-ce que tu on voit des capacité
+[00:39:34] de généralisation par exemple en
+[00:39:37] parce que tu vois en bouteille mais Oui,
+[00:39:39] je sais mais [rires]
+[00:39:40] mais du coup je Ouais,
+[00:39:41] si tu veux le plus fou le plus fou qui
+[00:39:43] ne marche pas euh à 100 % encore mais
+[00:39:45] qui commence à marcher, c'est euh faire
+[00:39:49] euh euh faire des œufs.
+[00:39:52] Omelette,
+[00:39:52] comment ? Omelette brouillé. Euh, ça
+[00:39:54] c'est dur ça.
+[00:39:55] Exactement. Je suis meilleur qu'un
+[00:39:56] robot.
+[00:39:56] Attends, c'est faire des œufs.
+[00:39:57] [raclement de gorge]
+[00:39:58] Ouais, c'est faire des actions qui ont
+[00:40:01] des des une horizon un horizon enfin une
+[00:40:04] temporalité qui est plus longue que 5
+[00:40:07] secondes. Ça peut aller jusqu'à la
+[00:40:08] minute.
+[00:40:08] Ah, tu vois ce que tu veux dire ?
+[00:40:09] D'accord. Et on commence
+[00:40:11] mais c'est parce que attends, ça veut
+[00:40:12] dire que l'action entière est dans
+[00:40:13] l'espace latent. C'est pour ça qu'il y a
+[00:40:15] une limitation ou c'est une succession
+[00:40:17] de c'est quoi le type de truc comme ça ?
+[00:40:20] C'est genre c'est lat ou c'est
+[00:40:22] autorégressif ou les trucs comme ça ?
+[00:40:24] Euh ben
+[00:40:25] un peu des deux peut-être.
+[00:40:27] Bah enfin nous ce qu'on nous ce qu'on ce
+[00:40:32] qui fait un peu la
+[00:40:34] le côté unique de huma, c'est qu'on se
+[00:40:36] concentre sur le les world model.
+[00:40:42] D'accord. D'acord.
+[00:40:42] Pour la robotique.
+[00:40:43] OK. D'accord.
+[00:40:44] Et donc c'est avec ce genre de modèles
+[00:40:46] qui sont en fait beaucoup plus enfin un
+[00:40:47] peu plus compacts que les viets ou
+[00:40:50] et du coup tu as quand même un horizon.
+[00:40:52] Du coup, si c'est la temp, tu dois quand
+[00:40:53] même donner une une limite.
+[00:40:54] Ouais, exactement. Mais tu peux euh en
+[00:40:56] vrai si tu dépenses assez de compute, tu
+[00:40:59] peux tu peux Ouais, tu peux venir
+[00:41:01] planifier et à différents à différents
+[00:41:04] niveaux
+[00:41:05] euh tu vois de hiérarchie.
+[00:41:08] Oui.
+[00:41:08] Temporelle, tu vois. Tu peux
+[00:41:09] J'allais dire comment tu gères la
+[00:41:10] discontinuité dans ce cas-là, tu vois,
+[00:41:12] parce que quand tu finis euh ton action
+[00:41:16] telle que tu as fini dans ton espace
+[00:41:17] latent, il y a il y a celle d'après. Et
+[00:41:18] donc comment tu gères le l'entre deux ?
+[00:41:21] Ben en fait tu peux Ouais, tu peux avoir
+[00:41:23] des modèles qui sont un peu
+[00:41:24] hiérarchiques. Donc ça s'appelle system
+[00:41:26] one, système 2.
+[00:41:28] OK. Donc tu as ton système 2 qui a un
+[00:41:30] modèle un peu plus gros, genre un LLM
+[00:41:33] qui a déjà la capacité de te donner tes
+[00:41:35] séquences d'action.
+[00:41:37] Euh et d'ailleurs les modèles actuels
+[00:41:39] genre Astra commence à avoir cette
+[00:41:41] capacité assez puissante dans le réel.
+[00:41:45] Et puis ensuite, tu as un système One
+[00:41:47] qui est un un réseau vachement plus
+[00:41:49] compact
+[00:41:51] euh genre latent world model qui euh lui
+[00:41:55] peut contrôler ton robot directement,
+[00:41:57] donner les actions et donc tu
+[00:41:59] alors quand tu donner les actions, ça
+[00:42:00] veut dire quoi produire ? Donc
+[00:42:01] c'est quoi la sortie du du réseau
+[00:42:03] ? Alors la la sortie du système 2, c'est
+[00:42:05] du texte, admettons ou euh
+[00:42:08] ou un vecteur un peu des tokens un peu
+[00:42:10] latent.
+[00:42:11] Ouais. Et ton système one, la sortie,
+[00:42:14] c'est euh ta séquence d'action moteur,
+[00:42:17] genre des angles, par exemple. Des
+[00:42:19] angles.
+[00:42:20] D'accord. Donc c'est c'est de la
+[00:42:21] commande, c'est pas du euh
+[00:42:24] comment dirais-je ? C'est pas encore de
+[00:42:25] l'électrique. Il y a encore après une
+[00:42:26] partie.
+[00:42:26] Alors, tu peux même tu peux même aller
+[00:42:28] jusqu'au euh jusqu'au torque.
+[00:42:31] Donc euh Ouais. Donc jusqu'à euh
+[00:42:33] clairement c'est quel voltage vol que tu
+[00:42:37] mets dans ton mode ou tu pourrais
+[00:42:39] intégrer dans le modèle carrément.
+[00:42:40] Attention.
+[00:42:42] Ça dépendagoteur et donc faut bien une
+[00:42:43] abstraction. Mais
+[00:42:44] bah ouais, exactement. Mais euh tu peux
+[00:42:47] avoir des moteurs ou
+[00:42:48] Et ça marche mieux quand on fait ça ou
+[00:42:50] c'est un peu inutile ?
+[00:42:52] Non. Bah ça peut marcher mieux quand bah
+[00:42:54] tu vois quand tu commandes avec l'angle
+[00:42:56] H
+[00:42:57] euh ton moteur il a tendance à vouloir
+[00:43:00] vraiment absolument atteindre l'angle.
+[00:43:03] Donc si tu as un objet qui bouche sur le
+[00:43:05] le
+[00:43:06] Ah oui,
+[00:43:07] qui bouche le chemin, bah par exemple la
+[00:43:08] table, bah il va vraiment forcer contre
+[00:43:11] la table. Alors que si tu le contrôles
+[00:43:13] en torque, donc en voltage ou ou tension
+[00:43:18] en couple du coup torque,
+[00:43:20] tu
+[00:43:21] ben il va il va être capé par le torque
+[00:43:25] et donc il va pas pouvoir forcer contre
+[00:43:28] la table, il a déjà attention. Par
+[00:43:30] exemple, si tu lui dis mets la main sur
+[00:43:31] la table, donc le robot enfin le moteur
+[00:43:34] quoi, le réseau, peu importe.
+[00:43:36] Donc il a il crée une torque, ça y est,
+[00:43:39] il touche la table. Donc là, il y a le
+[00:43:41] torque monte.
+[00:43:42] Ouais,
+[00:43:42] mais il continue d'appuyer. Certes, tu
+[00:43:45] as un couple constant, mais il continue
+[00:43:47] d'appuyer. Qu'est-ce qui se passe pour
+[00:43:49] que il considère la tâche finie et que
+[00:43:50] du coup il arrête d'appuyer avec ce
+[00:43:53] Comment ça fonctionne ça ? Bah après, tu
+[00:43:55] vas avoir ton système 2 qui va tu
+[00:43:58] comprendre que bah tu es en contact de
+[00:44:00] la table et donc euh si tu as tu as
+[00:44:02] peut-être raté envoyer une autre
+[00:44:03] commande
+[00:44:03] ouais tu as peut-être raté euh la tâche
+[00:44:06] et euh tu vois tu as tu as tu as tapé la
+[00:44:08] table au lieu d'attraper le verre. Du
+[00:44:09] coup bah il faut que tu reviennes en
+[00:44:11] arrière et tu
+[00:44:14] C'est ce que je me disais si tu lui fais
+[00:44:15] un trompleœil au lieu que ce soit une
+[00:44:16] bouteille c'est une bouteille en gâteau.
+[00:44:18] Tu es déjà en train de faire des
+[00:44:19] trompiles toi ?
+[00:44:20] U bouteille en gâte [rires] aussi une
+[00:44:21] bouteille en gâte. Tu as jamais vu ceux
+[00:44:22] qui font des gâteaux trompleil là ? Il
+[00:44:23] va se dire, il va se dire "Ah mince,
+[00:44:25] normalement j'aurais dû".
+[00:44:27] Mais il a un lidard pour ça mec.
+[00:44:28] Ouais, il est un lidard.
+[00:44:30] Pas toujours. Pas toujours.
+[00:44:31] Oui.
+[00:44:31] Si faudra- si le trempel il est beau ?
+[00:44:34] Non parce que rien qu'à la pression, il
+[00:44:35] va se dire ou là normalement ça aurait
+[00:44:36] du verre, du plastique, normalement
+[00:44:37] j'aurais je devrais pas pouvoir presser
+[00:44:38] autant. Et c'est bizarre qu'il y a de la
+[00:44:39] chantiller qui sorte, tu vois. Il va se
+[00:44:41] dire "Là je me suis fait avoir quoi."
+[00:44:42] Bah ouais. Bah oui, parce qu'il est
+[00:44:43] capable aussi de prédire les
+[00:44:45] conséquences de ses actions et s'il y a
+[00:44:46] un mismatch entre ce qui se passe et ce
+[00:44:49] qu'il a prédit,
+[00:44:51] bah il peut euh corriger, comprendre, tu
+[00:44:53] vois, de
+[00:44:53] Est-ce que par exemple euh ça aurait du
+[00:44:56] sens de dire bah voilà, j'entraîne mon
+[00:44:58] modèle avec des euh sortir du torque par
+[00:45:01] exemple. Voilà,
+[00:45:02] en partant du principe que dans le
+[00:45:04] moteur, dans le microcontrôleur du
+[00:45:05] moteur, il y a un asservissement par
+[00:45:07] torque du coup. Mais est-ce que ça
+[00:45:09] aurait du sens peut-être plus tard ou
+[00:45:11] d'une manière générale ? Parce que c'est
+[00:45:13] moteur par moteur en fait, tu vois. On
+[00:45:15] se base sur le fait que il y a une
+[00:45:17] chaîne de valeur qui te sort une
+[00:45:18] interface qui dit le torque machin truc.
+[00:45:20] Mais à la fin ça reste quand même du
+[00:45:22] comment du de l'électrique enfin tu vois
+[00:45:24] du physique. Est-ce que ça aurait du
+[00:45:25] sens après de fine tuner ou parce que du
+[00:45:28] coup c'est moteur par moteur. Là c'est
+[00:45:30] même pas la série de moteurs, c'est même
+[00:45:31] pas robot par robot. C'est ce moteur
+[00:45:33] précis. C'est une discussion qu'on avait
+[00:45:34] eu avec Yan, tu sais, sur les la
+[00:45:36] perception où en fait, par exemple
+[00:45:38] l'exemple du chat, en fait, il a une
+[00:45:40] perception du monde, finalement il il ne
+[00:45:42] réagit pas en mode je il y a une
+[00:45:44] planification mais tu vois c'est
+[00:45:48] son asservissement moteur, il est lié à
+[00:45:50] son propre corps directement, tu vois,
+[00:45:52] c'est difficilement
+[00:45:54] euh tu vois transférable. Est-ce que ça
+[00:45:56] aurait du sens ou est-ce que c'est
+[00:45:57] quelque chose dans le futur qui est
+[00:45:58] intéressant
+[00:45:59] de dire bah voilà quand on déploie, on a
+[00:46:01] une forme une forme de calibration du
+[00:46:03] Ah bah totalement. Ouais.
+[00:46:04] Ça c'est un truc qui qui se fait déjà ou
+[00:46:06] qui se fera pens. Euh tu as bon après tu
+[00:46:09] as tous les procédures de recalibration
+[00:46:12] qui sont assez classiques mais dans les
+[00:46:14] choses un peu assez nouvelles qu'on voit
+[00:46:16] c'est
+[00:46:18] euh tu as ton humanoïde qui avance et là
+[00:46:21] d'un coup il perd un moteur. Genre tu as
+[00:46:23] un moteur qui arrête de fonctionner. May
+[00:46:26] Maid quoi ?
+[00:46:26] Exactement. Exactement. Et là bah le but
+[00:46:29] c'est que il il arrive à se tu vois à
+[00:46:31] garder l'équilibre et à se mettre dans
+[00:46:33] une position de sécurité on va dire
+[00:46:35] comme les humains. C'est quand ils
+[00:46:36] ratent [rires] au skateboard, il se fait
+[00:46:37] super mal puis il garde une position en
+[00:46:39] mode direct il s rien passé.
+[00:46:41] Il s'est rien passé. Juste il il saigne.
+[00:46:43] Voilà, il se met en boule.
+[00:46:44] Ouais. Voilà.
+[00:46:46] Ouais. Il se met en pls, tu vois. Et et
+[00:46:48] du coup euh et du coup bah là tu vois il
+[00:46:51] il rate un enfin tu as un moteur qui qui
+[00:46:53] dysfonctionne
+[00:46:54] et Lia doit comprendre ça, doit le
+[00:46:57] détecter automatiquement et du coup euh
+[00:47:01] reprendre, tu vois, s'adapter. Donc
+[00:47:04] c'est une sorte de calibration très
+[00:47:05] dynamique.
+[00:47:06] D'accord. Et il faut qu'il a était quand
+[00:47:08] même un minimum entraîné pour ça et puis
+[00:47:10] après bah il se met en pls. Ou il boî ça
+[00:47:13] le robot il marche avec [rires] ça
+[00:47:15] dépend ça dépend que quelle est la
+[00:47:17] taille du robot et le poids du robot
+[00:47:18] parce qu' un truc qui j'ai une question
+[00:47:19] pour toi làdessus parce que moi c'est un
+[00:47:20] truc j'avais pas réalisé. J'avais vu une
+[00:47:23] vidéo d'un comme tu parles du tu vois
+[00:47:25] des des problèmes par exemple
+[00:47:26] mécaniques, une vidéo de quelqu'un qui
+[00:47:27] avait acheté un humanoïde il y a
+[00:47:29] peut-être un an, un an et demi, 2 ans et
+[00:47:31] il le et 80 kg le truc et il le sort et
+[00:47:34] le et le gars en fait se blesse les
+[00:47:36] avant-bras tellement c'est lourd et il
+[00:47:38] dit "Putain, j'en ai partout." Enfin, tu
+[00:47:39] sais, enfin, il se blesse et en fait
+[00:47:42] il se blesse ou il se fatigue ? Oui, il
+[00:47:43] se blesse. Non non
+[00:47:43] non, genre il a tu sais enfin il est pas
+[00:47:44] il est pas au sang mais tu vois, il il
+[00:47:47] en il a bien galéré quoi. Tu vois 80 kg.
+[00:47:49] Et et je me posais la question, tu vois,
+[00:47:52] est-ce que moi je serais à l'aise de
+[00:47:54] mettre ça chez moi ? Tu vois, un truc de
+[00:47:56] 80 kg d'ailleurs dans étant humanoï dans
+[00:47:58] le gros du poids est sur le torse.
+[00:47:59] Bah ta télé déjà mec, elle fait 80 kg.
+[00:48:01] Ouais mais voilà mais genre mais genre
+[00:48:03] tu vois le le robot qui soudainement
+[00:48:05] perd l'équilibre et pof poum tombe sur
+[00:48:07] le chat tu vois.
+[00:48:08] Plus de chat
+[00:48:08] et plus de chat.
+[00:48:09] Ah le chat c'est vos hein. Il tombera
+[00:48:10] plus sur euh
+[00:48:11] Oui mais tu sais le chat c'est des con
+[00:48:12] hein. Donc tu sais il joue et pof.
+[00:48:15] Euh et du coup, je me posais la question
+[00:48:17] euh comme tu parlais de comme tu parlais
+[00:48:19] de ça, comment ça se passe par exemple
+[00:48:22] parce que dans un environnement même
+[00:48:23] industriel, tu vois, quelqu'un bouscule
+[00:48:24] le robot, ça tombe sur le collègue,
+[00:48:26] enfin vu les poids des bousins, on parle
+[00:48:28] quand même. Est-ce que il y a des c'est
+[00:48:31] des trucs qui sont, on va dire
+[00:48:33] généralisé dans le modèle ou est-ce que
+[00:48:35] c'est des choses qui sont spécifiquement
+[00:48:37] mises à part en mode si jamais on sort
+[00:48:38] de truc alors là en fait le robot il se
+[00:48:40] tu sais il descend sur son sur sa propre
+[00:48:42] empreinte ce genre de chos
+[00:48:44] euh ou est-ce que pour l'instant on s'en
+[00:48:46] fout et puis on verra plus tard.
+[00:48:47] La safet c'est votre truc quoi.
+[00:48:49] Euh ouais ouais. Et ben en fait, tu as
+[00:48:51] envie de déployer ces robots euh pour
+[00:48:54] euh euh éviter que des personnes se
+[00:48:59] blessent à faire des tâches répétitives.
+[00:49:01] Donc si tu les déploies et que le robot
+[00:49:02] est pas assez safe et qui vient blesser
+[00:49:05] ou casser le son environnement, c'est
+[00:49:08] pas top. Donc euh nous on pense que là
+[00:49:12] il y a on voit une accélération en terme
+[00:49:13] de capacité d'IA de de robot humanoïd
+[00:49:17] l'entreprise qui va vraiment gagner
+[00:49:19] c'est l'entreprise qui aura la capacité
+[00:49:24] de de déployer ses robots en étant les
+[00:49:27] plus sécurisés possible. Et donc pour ça
+[00:49:30] nous on a trois points. Le premier c'est
+[00:49:33] le hardware. Le design mécatronique du
+[00:49:36] robot. Il doit être le plus léger
+[00:49:38] possible.
+[00:49:39] D'accord. Oui.
+[00:49:41] S'il pait pas 80 kg, tu te poserais
+[00:49:43] moins la question quoi.
+[00:49:44] Ouais. Donc dit même 20 kg déjà. Ouais.
+[00:49:46] 20 kg ça va. C'est un gros chat.
+[00:49:48] 20 kg sur un chatouff.
+[00:49:51] Il y a des chats de 20 kg.
+[00:49:52] Des chats de 20 kg. C'est un gros chat
+[00:49:53] quoi.
+[00:49:53] Oui oui oui. Enfin ou enfin humanoïde
+[00:49:55] qui tombe de 2 m 20 kg.
+[00:49:57] C'est un enfant de 4 ans sur un chat
+[00:49:58] quoi. Tu vois c'est [rires] Ouais voilà.
+[00:50:00] ou un robot sur un enfant de 4 ans.
+[00:50:03] Mais c'est clair, c'est
+[00:50:05] en fait si tu détectes donc le premier
+[00:50:07] c'est le c'est le la mécatronique, il
+[00:50:09] faut faire en sorte que tes designs
+[00:50:10] soient les plus légers possibles. Donc
+[00:50:13] ça veut dire que ton robot il est pas
+[00:50:14] non plus extrêmement capable de faire de
+[00:50:16] lever tant de poids que ça. Mais si tu
+[00:50:19] le déploies dans un environnement où tu
+[00:50:21] as des humains autour euh et des chats,
+[00:50:24] tu veux qu'il soit le plus léger
+[00:50:25] possible, peut-être pas forcément très
+[00:50:27] grand non plus, tu vois, limiter sa
+[00:50:29] taille et cetera. Et le deuxième point,
+[00:50:31] c'est que dès qu'il voit quelqu'un
+[00:50:34] arriver dans dans son champ d'opération,
+[00:50:37] bah il faut qu'il commence à peut-être
+[00:50:38] ralentir, peut-être faire attention à
+[00:50:41] pas faire des mouvements
+[00:50:44] dynamiques.
+[00:50:45] Signaler que il a bien qu' t'a bien
+[00:50:47] détecté et qu'il faut quand même que tu
+[00:50:49] fasses attention quand tu t'approches à
+[00:50:51] pas gêner ces Ouais.
+[00:50:53] Exactement. Exactement. Donc tu peux
+[00:50:54] imaginer tout un design qui va être très
+[00:50:57] important dans un premier temps euh pour
+[00:51:00] faire accepter ces robots, pour que les
+[00:51:01] gens s'habitue à ces robots.
+[00:51:03] Et justement là, tu parles contexte
+[00:51:05] industriel, c'est un de vos premiers
+[00:51:06] marchés. Si on élargit un peu, donc le
+[00:51:08] robot dans un contexte industriel, il a
+[00:51:09] appris en un ou quelques gestes ou
+[00:51:12] quelques dizaines de minutes un geste
+[00:51:14] avancé ?
+[00:51:14] Ouais.
+[00:51:15] On va dire d'une 20 de 20 30 secondes.
+[00:51:17] Donc toute la séquence euh mais tu dis
+[00:51:19] tu parlais de flotte de robots
+[00:51:21] donc entreprises elles ont quoi ? 10,
+[00:51:23] 20, 50, 100, 200. Est-ce que les robots
+[00:51:25] quoi il quand il y en a un qui améliore
+[00:51:26] le geste quoi, il partage aux autres ?
+[00:51:28] Comment ça comment ça fonctionne ?
+[00:51:30] Bah ouais, clairement l'idée c'est que
+[00:51:33] tu as une flotte de robot. Quand tu vas
+[00:51:36] réussir à apprendre un nouveau geste à
+[00:51:38] un robot,
+[00:51:40] les données de de cet apprentissage vont
+[00:51:43] être envoyées dans un serveur central où
+[00:51:46] tu vas avoir l'apprentissage de la
+[00:51:48] prochaine génération de ton modèle d'IA
+[00:51:51] fondation. qui va être redistribué sur
+[00:51:54] tous tes robots. Et donc en gros, si tu
+[00:51:56] apprends à un robot,
+[00:51:58] tu apprends à tous.
+[00:51:59] C'est en gros les robots, le serveur là
+[00:52:01] c'est une c'est la machine à café des
+[00:52:02] robots quoi. Ils discutent, ils se
+[00:52:04] partagent les tips de comment ils ont
+[00:52:05] fait en permanence inconstamment.
+[00:52:07] Mais attends, ça veut dire que du coup
+[00:52:09] dans un dans un modèle comme ça un peu
+[00:52:11] de dessin quoi ?
+[00:52:12] Ouais.
+[00:52:13] Euh tu ess swarm abeille quoi. Essin
+[00:52:16] d'abeille quoi. Que pas dessin en mode
+[00:52:18] Oui. Non. etessin etessin
+[00:52:20] euh est-ce que c'est un peu genre du
+[00:52:22] coup ce serait système 1 le robot
+[00:52:25] système 2
+[00:52:27] la on va dire un peu à la bor tu vois où
+[00:52:29] tu as la la mer enfin en gros tuas
+[00:52:31] est-ce que tu as est-ce que tu as en
+[00:52:33] gros trois niveaux c'est-à-dire le
+[00:52:34] [rires] robot la mécanique du robot les
+[00:52:36] mécatronique
+[00:52:37] le raisonnement interne du robot et le
+[00:52:39] raisonnement après de ruche c'est clair
+[00:52:42] ou plutôt carrément Non non en fait
+[00:52:43] c'est pas intéressant on fait direct la
+[00:52:45] ruche parce que
+[00:52:47] en fait tu peux avoir plusieurs euh
+[00:52:50] plusieurs étapes euh mais en gros tu as
+[00:52:53] un premier le genre système zéro, c'est
+[00:52:56] genre le système nerveux
+[00:52:58] du robot, c'est il contrôle tous
+[00:53:00] l'effets et gestes de ton robot. Euh il
+[00:53:03] s'assure que tes que tes moteurs
+[00:53:06] fonctionnent bien et cetera. Ensuite, tu
+[00:53:08] as le système 1 où là tu as un contrôle
+[00:53:10] qui te permet de planifier des actions
+[00:53:12] qui durent plusieurs secondes, genre sur
+[00:53:15] 4 secondes.
+[00:53:16] Ouais. Tu vois
+[00:53:17] mettre l'eau, paf ! Ensuite, tu as ton
+[00:53:19] système 2 qui a un réseau de neurone
+[00:53:21] encore un peu plus gros qui lui te
+[00:53:24] permet de coordiner ton robot qui tourne
+[00:53:25] en parallèle sur ton robot et qui te
+[00:53:28] permet de savoir si tu as réussi
+[00:53:29] l'action, si tu reçois un reward, enfin
+[00:53:31] tu as une récompense, de planifier un
+[00:53:34] petit peu plus loin. Donc on va dire à
+[00:53:37] de l'ordre de la minute de 2 minutes, tu
+[00:53:39] vois, voir peut-être un petit peu plus.
+[00:53:41] Et puis après, on peut parler de système
+[00:53:43] 3 qui lui est encore plus gros et qui va
+[00:53:48] sans doute contrôler la flotte de robot
+[00:53:50] quand tu vas avoir des tâches qui
+[00:53:51] nécessitent d'avoir plusieurs robots,
+[00:53:53] d'une coordination de plusieurs robots
+[00:53:54] genre euh vas-y, assemble-moi ma maison.
+[00:53:59] Mais du coup euh le le truc que je me
+[00:54:01] dis c'est enfin la question que je me
+[00:54:04] pose c'est pourquoi pas aller
+[00:54:06] directement ou en alors je vais pas dire
+[00:54:08] forcément
+[00:54:10] Ouais mais tu vois si tu es sur ta si tu
+[00:54:11] es sur des tâches à 6 secondes tu vois
+[00:54:13] ou un truc où tu as où tu en fait le le
+[00:54:16] robot je sais pas si c'est un horizon
+[00:54:18] intéressant mais ou si ça vaut le coup
+[00:54:19] tout simplement est-ce que c'est
+[00:54:20] intéressant tu vois d'avoir directement
+[00:54:22] en fait peut-être pas la téléopération
+[00:54:24] au niveau voilà micro mais voilà le
+[00:54:27] système zéro le système 1 et direct le
+[00:54:29] système 2 en fait c'est tu vois la la
+[00:54:32] reine mère qui contrôle tous ces minions
+[00:54:35] tu vois et du coup à une vue l'attente
+[00:54:37] d'ensemble en fait
+[00:54:38] mais toi Steve tu marches comment
+[00:54:42] tu réfléchis combien de fois à gonfler
+[00:54:43] tes poumons mais
+[00:54:45] c'est du réflexe ça ça [rires]
+[00:54:47] justement justement moi ce que je dis
+[00:54:49] c'est que tu tu ne tu ne tu ne
+[00:54:50] capitalises pas sur on va dire la dette
+[00:54:54] biologique tu vas direct au borg et
+[00:54:56] c'est pas ça c'est que les temps de
+[00:54:57] Attence en fait c'est la même différence
+[00:54:59] entre tes registres et ta rame quoi. Il
+[00:55:02] y a deux ordres de grandeur de latence.
+[00:55:03] Donc tout est batch pour toi.
+[00:55:05] Non, ce que je veux dire c'est que tu es
+[00:55:06] obligé d'avoir des trucs plus ou moins
+[00:55:07] loin. Tu es obligé d'avoir Ouais. Ouais.
+[00:55:10] ton robot humanoïde s'il y a pas un
+[00:55:12] système il tombe.
+[00:55:13] Non mais ce que je me dis c'est que
+[00:55:14] imagine tu vois tu as un flux tu as un
+[00:55:15] modèle voilà un modèle quoi et au lieu
+[00:55:18] d'avoir
+[00:55:20] la vue du même si imaginons de vidéo la
+[00:55:23] vue du robot machin en fait il a 1000
+[00:55:25] vues en même temps et en fait il
+[00:55:27] raisonne de manière latente sur tout en
+[00:55:29] même temps tu vois
+[00:55:29] trop trop lent en flu quoi trop lent
+[00:55:32] trop lent c'est un problème de dans 10
+[00:55:33] ans. c'est je pense qu'il y a des défis
+[00:55:36] d'ingénierie de par exemple de temps de
+[00:55:38] latence de d'accès internet. Peut-être
+[00:55:41] que tu as quand même envie que ton robot
+[00:55:44] il puisse savoir cette capacité de
+[00:55:45] planification sans avoir accès à
+[00:55:47] internet ou qu'il soit quand même un
+[00:55:49] minimum autonome dans des zones où
+[00:55:51] peut-être que tu vas avoir une coupure
+[00:55:53] d'internet, tu vois dans San Francisco
+[00:55:55] quoi.
+[00:55:56] Ouais par exemple.
+[00:55:56] Il y a pas internet San Francisco de
+[00:55:57] toute façon. [rires] Non, il y a des
+[00:55:58] coup
+[00:55:59] non, il y a des endroits où il y a
+[00:56:00] internet. Oui mais j'ai entendu moi j'ai
+[00:56:02] pas fait électricité
+[00:56:04] mais moi j'aimerais bien que ce que tu
+[00:56:05] dis c'est vrai hein c'est parfait pour
+[00:56:06] Keyber mais de fait ce que tu vois moi
+[00:56:08] j'y crois pas mal c'est qu'en fait tu as
+[00:56:09] tu as des d'abord souvent ton robot
+[00:56:12] c'est plusieurs robots c'est plusieurs
+[00:56:13] sous-systèmes et en fait mais
+[00:56:15] mais mais mon point pourquoi tu enfin du
+[00:56:17] coup je serais très curieux vas-y c'est
+[00:56:18] bon pour la pour à la French saison 3 on
+[00:56:20] fait ça on modélise ça avec un dans un
+[00:56:23] de tes modèles Remy
+[00:56:24] où on feed en même temps plusieurs
+[00:56:25] robots dans un seul modèle
+[00:56:27] et on voit comment ça se comporte. Bah
+[00:56:29] déjà essayie de synchroniser les
+[00:56:30] capteurs entre deux machines, tu vois.
+[00:56:31] Ouais mais ça c'est pas grave. C'est
+[00:56:32] réglé ça. On a Kber.
+[00:56:34] Ouais c'est ce qu'on m'a expliqué hein.
+[00:56:35] Moi je [rires]
+[00:56:37] c'est ce qui a marqué sur la brochure.
+[00:56:40] Bah là l'IBC on a fait une démo assez
+[00:56:42] rigolote où on a mis des robots. On a
+[00:56:44] mis un robot et il y a
+[00:56:47] aucune intelligence dans le robot. Tu
+[00:56:48] sais c'est un c'est un Richhi Mini, tu
+[00:56:50] vois ?
+[00:56:50] C'est un Optimus.
+[00:56:51] Non c'est un Richhi. [rires]
+[00:56:54] On va encore se faire accuser de Elon
+[00:56:56] Bashing.
+[00:56:58] Non, une fois de plus
+[00:57:00] mais non mais nous [rires]
+[00:57:01] est-ce que tu penses qu'on peut avoir un
+[00:57:02] compteur par saison de Elon
+[00:57:04] Bing ? sont supervisés. Donc voilà, il y
+[00:57:06] en a pas. Oui, c'est vrai. C'est pour ça
+[00:57:08] que je dis ça supervisé. Non, téléopéré.
+[00:57:09] Donc là, tu vois,
+[00:57:10] téléopéré. Oui, voilà.
+[00:57:11] Là, c'est un robot, c'est rigolo. C'est
+[00:57:14] qu'on a fait le truc où euh il fait de
+[00:57:17] la détection de personne qui passe
+[00:57:18] devant parce que c'est sur un salon et
+[00:57:19] puis il faut il suit les gens et donc tu
+[00:57:21] as tout le robot qui se déplace et
+[00:57:22] cetera. Et ce qu'on a fait pour ce soit
+[00:57:23] un plus rigolo, c'est que la personne
+[00:57:25] qui suit, c'est celui qui a le chapeau
+[00:57:26] cône de VLC sur la tête. Hyper, tu vois,
+[00:57:28] c'est une démo en fait, c'est pas pour
+[00:57:30] c'est rigolo, c'est parce qu'il fallait
+[00:57:31] le coder, tu vois. Donc [rires] il y a
+[00:57:33] pas de c'est pas de la c'est juste
+[00:57:35] trouve le truc orange et tu suis.
+[00:57:37] Tu rigoles. Exactement. On a pas collé.
+[00:57:38] On a dit il faut faire un truc où tu
+[00:57:40] traques le truc orange et ça ça a
+[00:57:41] généré. Mais là si tu t'éteins et si tu
+[00:57:44] as plus de réseau parce que évidemment
+[00:57:45] la Lia elle est à distance.
+[00:57:48] Ah oui
+[00:57:48] le robot il tient il tombe pas. Tu vois
+[00:57:50] c'est un robot il a pas de jambe, il a
+[00:57:51] pas de bras, il a juste une tête, il est
+[00:57:52] tout mignon, il te fait coucou. Mais tu
+[00:57:54] vois quand tu coup perè le réseau, il il
+[00:57:57] est stable. un un humanoïde, il y a plus
+[00:58:00] de réflexion, il tombe parce que rien
+[00:58:01] que juste euh
+[00:58:03] Oui, mais il pourrait très bien avoir un
+[00:58:04] système euh tu vois, c'est comme le
+[00:58:05] système Z0,
+[00:58:06] celui qui fait qui tiens.
+[00:58:07] Ouais. Voilà. Système zéro. Mais moi du
+[00:58:08] coup, je dis système zéro, moi je suis
+[00:58:10] vendu. Quand jeis quand je faisais des
+[00:58:12] voitures quand jeais des voitures
+[00:58:13] autonomes, euh le système zéro c'était
+[00:58:15] euh dans le lidar électriquement, il y a
+[00:58:18] un truc qui détecte dans le Lidar qui ça
+[00:58:20] va passe toute la logique. Si par
+[00:58:22] exemple, il y a un obstacle trop près,
+[00:58:23] ça active tu vois l'arrêt d'urgence.
+[00:58:26] Ouais. Voilà. de manière voilà
+[00:58:28] système 1, tu vois comme tu dis les
+[00:58:30] penché ça coupe. Bon bah il tombe pas.
+[00:58:33] Moi j'ai je suis en mode tu vois système
+[00:58:35] 2 tu vois sais c'est genre c'est c'est
+[00:58:37] Starcraft tu vois c'est
+[00:58:39] c'est Ouais [rires]
+[00:58:41] ton système 2 il doit tourner sur le
+[00:58:43] robot.
+[00:58:44] D'accord.
+[00:58:45] Euh donc tu as et sur ton robot tu as
+[00:58:48] des batteries. Si tu veux une une
+[00:58:50] autonomie assez importante, il faut que
+[00:58:53] la puissance de calcul qui est dédiée à
+[00:58:56] ce système 2 soit assez petite et pas
+[00:58:58] effectué à une fréquence trop
+[00:59:00] importante.
+[00:59:01] C'est quoi les ordres de grandeur ?
+[00:59:02] Parce que de mon point de vue profane,
+[00:59:04] ouais,
+[00:59:05] le gros d'énergie, il part quand même
+[00:59:07] dans le dans la dans le mouvement, on va
+[00:59:09] dire. Euh ou est-ce que justement au
+[00:59:12] contraire, c'est tu veux limiter cette
+[00:59:14] partie là ? Parce que c'est vrai qu'on
+[00:59:15] se rend pas compte mais enfin tu vois un
+[00:59:16] CPU à 50 W
+[00:59:18] sur 5h, ça
+[00:59:21] un gros CPU quand même.
+[00:59:22] Non mais si tu mets des gros modèles GPU
+[00:59:24] CPU bah je vois bien 50 W
+[00:59:27] ça consomme combien ton cerveau Steve ?
+[00:59:29] 20 W
+[00:59:30] pas en moyenne en moyen en moyenne en
+[00:59:34] moyen
+[00:59:34] le mien 40 W
+[00:59:36] ouais [rires]
+[00:59:36] en tout cas deux fois plus que le tien
+[00:59:37] voilà c'est ça que c'est c'est tout ce
+[00:59:39] qui compte pour mo
+[00:59:39] ça veut juste dire que le mi est deux
+[00:59:40] fois plus efficace que le tien
+[00:59:41] oui ou deux fois il est il est il est
+[00:59:43] underclocké quoi. Mais voilà [rires]
+[00:59:46] mais ouais, tu as tu as des plus Nvidia
+[00:59:49] dessus donc tu vois les torts
+[00:59:52] et pour l'instant même les réseaux qui
+[00:59:55] sortent qui sont état de l'art il
+[00:59:57] tournent ces réseauxl ne tournent pas
+[00:59:59] forcément si facilement sur C
+[01:00:02] premiers robot chauffage.
+[01:00:03] Franchement bah tu si tu veux un système
+[01:00:05] 2 qui soit assez smart tu as besoin de
+[01:00:09] genre 4 milliards de paramètres. Ouais
+[01:00:11] quand même.
+[01:00:12] Donc après est-ce que tu le compresses
+[01:00:14] il tourne avec ZML in parle ? Ouais
+[01:00:17] ouais
+[01:00:18] est-ce que tu tu vois tu l'exportes en
+[01:00:20] inside 8 et du coup tu es assez low
+[01:00:24] Ouais. Tuutilises pas les mêmes aus et
+[01:00:25] tout machin ou
+[01:00:26] Ouais exactement. Du enfin ouais tu peux
+[01:00:29] arriver avec un hardware qui est
+[01:00:30] vachement spécialisé et du coup
+[01:00:33] mais moins généralisable du coup si
+[01:00:34] c'est spécialisé.
+[01:00:35] Exactement. Donc donc là, on est quand
+[01:00:37] même à une étape où on a du harddoir
+[01:00:39] assez généraliste. Euh on fait pas tous
+[01:00:41] les tricoptimisation de dingue et donc
+[01:00:45] voilà, on a besoin d'un réseau qui est
+[01:00:46] pas trop gros.
+[01:00:48] Mais tu pourrais par exemple, ce sera
+[01:00:50] parce que là on parle de 4 milliards,
+[01:00:52] mais est-ce est-ce que ce serait
+[01:00:53] intéressant de je sais pas d'avoir 10
+[01:00:55] milliards de paramètres ?
+[01:00:56] Vous savez ce que c'est 10 milliards ?
+[01:01:01] des milliards
+[01:01:03] des milliards charmant vous voyez ce que
+[01:01:05] ça fait déjà 1 milliard l'Armina
+[01:01:07] non mais tu tu vois d'avoir est-ce que
+[01:01:09] est-ce queil y aurait un avantage
+[01:01:11] mettons de côté la perf et l'énergie
+[01:01:13] est-ce que ce serait intéressant d'avoir
+[01:01:15] des modèles plus gros est-ce qu'il y a
+[01:01:16] une loi de scaling ou est-ce que
+[01:01:18] finalement
+[01:01:19] euh oui oui tu là on commence à avoir
+[01:01:22] des scaling low pour pour la robotique
+[01:01:25] donc ouais il y a un intérêt d'accord
+[01:01:26] et je pense que au bout d'un moment si
+[01:01:28] tu coordonnes une flotte de robot, tu as
+[01:01:31] besoin de de l'avoir dans le cloud et
+[01:01:34] que les robots
+[01:01:35] là par exemple pour le système 2, tu
+[01:01:36] disais 4 milliards, c'est à peu près
+[01:01:37] l'ordre de grandeur aujourd'hui.
+[01:01:39] Ouais. Et encore nous, on essaie de le
+[01:01:40] compresser en dessous de ça.
+[01:01:42] En paramètres ou juste en en checkpoint
+[01:01:44] ?
+[01:01:44] Par en paramètres.
+[01:01:44] En paramètres.
+[01:01:46] Moi, je voulais revenir sur la partie
+[01:01:47] industrie. Donc, tu disais des robots
+[01:01:49] qui peuvent agir en flotte, ils peuvent
+[01:01:51] apprendre les uns des autres à la
+[01:01:52] machine à café là en serveur, ils
+[01:01:53] peuvent se partager les données à
+[01:01:54] l'chelle d'un groupe, ils peuvent se
+[01:01:56] partager dans d'autres usines à l'autre
+[01:01:57] bout du monde. On a un apprentissage en
+[01:01:58] fait le plus immédiat possible.
+[01:02:01] Mais moi, j'avais une question sur les
+[01:02:03] enjeux de euh de conformité secret que
+[01:02:06] vous allez devoir avoir parce que vous
+[01:02:07] allez connaître des secrets, enfin des
+[01:02:09] procès de fabrication d'une entreprise
+[01:02:11] potentiellement d'une autre. Donc il va
+[01:02:12] falloir il va falloir bien garantir,
+[01:02:14] enfin ça va être un des enjeux aussi de
+[01:02:16] la confiance, c'est la sécurité bien
+[01:02:17] sûr, mais c'est aussi la sécurité des
+[01:02:19] données de dire bah écoutez nous euh vos
+[01:02:21] entraînements ne vous appartiennent qu'à
+[01:02:23] vous et vous vos entraînements
+[01:02:24] n'appartiennent qu'à vous quoi. Il va y
+[01:02:25] avoir cet enjeu-là quoi.
+[01:02:26] Bah totalement, totalement. Après nous
+[01:02:28] ce qui est c'est pas la première fois
+[01:02:31] que cette question se pose. Ça fait
+[01:02:33] quand même depuis des années que tu as
+[01:02:34] des systèmes euh qui sont entraînés avec
+[01:02:38] des données, tu vois, métier qui sont
+[01:02:41] déployés dans l'industrie et dans les
+[01:02:43] usines. Euh donc
+[01:02:46] tu as des
+[01:02:49] conventions qui sont en place et en
+[01:02:51] particulier nous ce qui nous intéresse
+[01:02:52] c'est d'apprendre des skills de
+[01:02:55] manipulation.
+[01:02:57] C'est ça qui est le plus important. Euh
+[01:03:00] et donc qui sont généralisables à plein
+[01:03:05] de tâches et plein d'industries
+[01:03:06] différentes. On voilà, on se concentre
+[01:03:08] là-dessus.
+[01:03:10] Donc OK, parce que là, j'ai vu un truc,
+[01:03:11] c'est dans l'IA, c'est Google qui a
+[01:03:14] apparemment racheté une boîte.
+[01:03:16] Non, mais ils ont racheté,
+[01:03:17] ça commence mal comme histoire.
+[01:03:17] Non, ils ont racheté Attends,
+[01:03:21] non, Google a racheté une boîte.
+[01:03:22] Attends, c'était dans les assurances ou
+[01:03:24] une banque ?
+[01:03:24] [rires]
+[01:03:27] En fait parce qu'il pour acheter toutes
+[01:03:28] les données d'email, toutes les
+[01:03:30] discussions, tout pour essayer de
+[01:03:31] refaire des agents autonomes et de voir
+[01:03:33] les process d'une boîte sur 40 ans, ils
+[01:03:34] ont acheté une PME quoi, tu vois ? Une
+[01:03:36] PME industrielle.
+[01:03:37] Ah mais c'est une boîte française,
+[01:03:39] je je crois.
+[01:03:40] C'est un cabinet comptable qui doit pas
+[01:03:42] être racheté par Google pour ça.
+[01:03:44] Ils ont voulu racheter une boîte pour
+[01:03:46] tout pour apprendre des process. En
+[01:03:47] gros, 10 millions d'euros la boîte,
+[01:03:48] c'est moins cher que des données
+[01:03:49] d'entraînement à très grande échelle
+[01:03:51] pour avoir tous les emails, toutes les
+[01:03:53] discussions entre les salariés, tout
+[01:03:54] tout. Tu vois, ils ont voulu racheter
+[01:03:55] pour avoir les process. Non, mais en
+[01:03:56] tout cas, ce que je veux dire, voilà, il
+[01:03:57] y a des enjeux de tu vois, il y a des
+[01:03:59] boîtes qui vaudront moins cher que les
+[01:04:01] données d'entraînement, tu vois. Enfin,
+[01:04:02] c'est mon mon petit après, enfin, c'est
+[01:04:05] le c'est tu le tu le tu le sublimes et
+[01:04:07] puis c'est quand même c'est une manut
+[01:04:09] moins cher une fois.
+[01:04:11] Et pour Google
+[01:04:11] et puis après oui, non mais je veux dire
+[01:04:13] oui mais tu vois du coup ça met le prix
+[01:04:15] à tout le monde du coup. Et euh alors
+[01:04:18] est-ce que les robots humanoïdes on
+[01:04:19] parlait tout à l'heure qu'ils ont
+[01:04:20] plusieurs degrés de liberté mais est-ce
+[01:04:22] qu'un je sais pas un 6e doigt un 7e
+[01:04:24] doigt est-ce que un 3è œil non mais
+[01:04:25] est-ce qu'il y a des choses qui vont
+[01:04:27] être potentiellement les tête quand
+[01:04:29] c'est quand même cool les tête
+[01:04:30] oui c'est quand même cool mais ce que je
+[01:04:31] veux dire est-ce que il y a des est-ce
+[01:04:33] qu'aujourd'hui l'industrie va plus vers
+[01:04:34] des humanoïdes vraiment humains ou
+[01:04:36] est-ce qu'on réfléchit à à améliorer vra
+[01:04:39] l'humain humanoïde
+[01:04:41] euh tu as plein de de voix différent euh
+[01:04:45] par exemple
+[01:04:46] certains pouces pour avoir
+[01:04:48] certains pouces,
+[01:04:49] voilà, des justement trois doigts,
+[01:04:53] et deux doigts parce que ça simplifie et
+[01:04:55] que
+[01:04:57] si tu diminues le nombre de pièces, tu
+[01:05:00] peux en faire plus pour moins cher.
+[01:05:01] Ouais. Si tu fais 99 % des gestes avec
+[01:05:03] ça, pourquoi t'emmerder avec comme le
+[01:05:05] doigt de pied ? D'ailleurs, le doigt de
+[01:05:06] pied, il sert à rien
+[01:05:07] par exemple.
+[01:05:08] Enfin, à part à trouver les meubles la
+[01:05:09] nuit, [rires]
+[01:05:11] je trouve le petit doigt de pied, il
+[01:05:11] sert à rien mais bon. OK. Non.
+[01:05:14] Euh donc tu as ça puis euh donc tu as
+[01:05:17] aussi euh comme tu dis des senseurs en
+[01:05:21] fait autour de la de la tête et du corps
+[01:05:23] pour pouvoir garantir une sécurité.
+[01:05:27] Euh la seule chose c'est que plus tu
+[01:05:29] rajoutes de senseurs, plus ton système
+[01:05:31] est complexe,
+[01:05:32] plus ça te coûte cher.
+[01:05:33] Plus ça coûte cher à faire tourner,
+[01:05:36] à assembler, tu vois. Donc tu dois
+[01:05:39] trouver le juste milieu. Etth donc nous
+[01:05:42] nous on aime beaucoup les la main à cinq
+[01:05:46] doigts. On trouve que c'est ça permet de
+[01:05:48] faire encore plus de choses et ça vaut
+[01:05:50] le coup de s'y concentrer.
+[01:05:53] On a des a du vrai design de l'humanoïde
+[01:05:56] quoi.
+[01:05:57] Ouais bah nous on a notamment un des
+[01:05:59] condateurs qui est Rob qui est un
+[01:06:00] spécialiste de la main. Donc il a déjà
+[01:06:03] open sourcé des designs avant avant
+[01:06:06] avant Uma.
+[01:06:07] Euh et là il il design notre propre main
+[01:06:13] avec incroyable. Il s'appelle Rob. Rob
+[01:06:15] c'était le nom du robot de Nintendo.
+[01:06:17] Ouais.
+[01:06:17] Ah ouais
+[01:06:17] ouais. Donc tu vois il
+[01:06:21] avait le destin tracé pour lui.
+[01:06:22] Une main robotique Talk to the hand. Et
+[01:06:23] ben mec, elle va te répondre.
+[01:06:25] Alors tiens, moi j'ai une question pour
+[01:06:26] toi Réy. Est-ce que tu es team ligament
+[01:06:29] ou team ou team actuateur ? Enfin, tu
+[01:06:32] vois, tu vois, c'est un grand débat
+[01:06:34] pour les mains
+[01:06:35] pour Ouais. Mais en général, d'ailleurs
+[01:06:39] euh
+[01:06:41] secret industriel.
+[01:06:43] Exactement. [rires]
+[01:06:44] Je
+[01:06:44] un peu des deux. Je pense que
+[01:06:47] euh
+[01:06:49] pour l'instant, il y a encore des
+[01:06:52] questions d'ingénierie qui ont pas été
+[01:06:54] résolu. Donc si tu veux une main qui a
+[01:06:57] de très grandes degrés de liberté, donc
+[01:06:59] beaucoup de moteur
+[01:07:01] euh pour pouvoir l'articuler, avoir
+[01:07:03] beaucoup de dextérité, euh il te faut
+[01:07:05] des des petits des petits moteurs.
+[01:07:09] Ouais. et surtout de les concentrer,
+[01:07:12] d'avoir une concentration, une densité
+[01:07:13] de moteur et donc ça chauffe, ça chauffe
+[01:07:17] très rapidement euh surtout si euh tu
+[01:07:21] veux qu'il soit le plus transparent
+[01:07:24] possible. Donc c'estàdire que la main
+[01:07:26] soit normale et l'air d'une main quoi.
+[01:07:28] Enfin déjà que qu' soit petit mais en
+[01:07:31] plus que quand ton doigt tape un objet
+[01:07:35] h
+[01:07:36] euh que le automatiquement ton doigt se
+[01:07:40] replie.
+[01:07:40] Ah oui, c'est pas l'objet qui bouge.
+[01:07:42] D'accord.
+[01:07:42] Exactement. Et donc ça ça veut dire
+[01:07:44] c'est c'est une une transparence en
+[01:07:45] terme de kinématique.
+[01:07:47] D'accord.
+[01:07:48] Une fidélité du de la transmission en
+[01:07:51] fait. Et donc ça ça implique aussi
+[01:07:54] potentiellement une fragilité. Et donc
+[01:07:56] s'il est petit, c'est fragile, tu as une
+[01:07:58] densité de de voltage qui fait que ça
+[01:08:02] peut surchauffer plus rapidement. Donc
+[01:08:04] tu as plein de de problèmes comme ça.
+[01:08:07] Commence à être résolu mais c'est quand
+[01:08:09] même le début. Et puis ensuite tu as les
+[01:08:12] mains enfin les les doigts et les mains
+[01:08:14] avec du tendon. les tendons et alors là
+[01:08:16] bah tu peux déporter tes moteurs.
+[01:08:19] Ce qui est la d'ailleurs la biologie est
+[01:08:21] comme ça hein.
+[01:08:21] Exactement. Nous on a ça. Euh on a des
+[01:08:23] muscles dans tout euh l'avant-bras qui
+[01:08:25] peuvent contrôler euh nos doigts, nos
+[01:08:28] mains. Donc tu peux le déporter. Euh
+[01:08:31] donc tu peux avoir des plus gros moteurs
+[01:08:33] qui sont un peu plus robustes euh qui
+[01:08:36] surchauffent moins, tu vois. Et déporter
+[01:08:38] le poids aussi. Donc avoir moins de poid
+[01:08:40] par que la main de 20 kg qui te met une
+[01:08:42] mandale, c'est Ouais.
+[01:08:43] D'ailleurs, tu mets pas la mandale avec
+[01:08:44] la main, tu noteras. Tu as vu ce que tu
+[01:08:45] as fait comme geste ?
+[01:08:47] Ouais. C'est pas ta main qui a mis laam
+[01:08:48] mandale,
+[01:08:49] c'est l'épaule et ouais, tu vois, c'est
+[01:08:50] ton épaule qui a mis la mandale.
+[01:08:52] Bud Spencer, je peux te dire qu'il la
+[01:08:54] met avec
+[01:08:54] Non mais en vrai, c'est c'est hyper
+[01:08:55] important. C'est qu' met, c'est le
+[01:08:57] torse, c'est le corps entier.
+[01:08:59] C'est la hanche. C'est la hanche. Tu as
+[01:09:01] déjà fait du tennis ? Écoute, écoute ton
+[01:09:03] prof de tennis qui va te dire.
+[01:09:05] Non, nous on a fait du MMA dans la
+[01:09:06] street.
+[01:09:06] Ouais, c'est ça.
+[01:09:07] On a rien à voir.
+[01:09:08] Non, je sais. Toi, tu vas faire du golf.
+[01:09:09] Alors, arrête de [rires] si tennis. Ça a
+[01:09:11] fait beaucoup de tennis parce que c'est
+[01:09:13] quelqu'un qui rend beaucoup de services.
+[01:09:14] Oh là là.
+[01:09:15] C'est faux.
+[01:09:16] C'est beau. C'est beau.
+[01:09:17] Une question qui est importante.
+[01:09:19] Ouais, c'est [rires] ça.
+[01:09:20] Une question qu'on est obligé de poser
+[01:09:21] parce que tout le monde va nous le
+[01:09:22] reprocher si on l'a pas posé, c'est
+[01:09:24] l'aspect l'impact de la robotique des
+[01:09:27] robots humanoïdes sur la société, le
+[01:09:30] marché du travail. Euh moi, je connais
+[01:09:32] les entrepreneurs quand ils sont
+[01:09:34] optimistes. Euh mais c'est quelle est ta
+[01:09:36] vision aujourd'hui de robot humanoïdes
+[01:09:38] pour l'industrie puis ensuite personnel
+[01:09:40] ?
+[01:09:41] Voilà. Quelle est ta la vision derrière
+[01:09:42] humain et pour bah pour l'humanité quoi.
+[01:09:46] Ouais. Ben en fait comme chaque
+[01:09:49] technologie, tu peux avoir un impact qui
+[01:09:51] peut être très bénéfique et ensuite il
+[01:09:54] faut réussir à comprendre là où on peut
+[01:09:58] atténuer un potentiel impact négatif.
+[01:10:01] Euh pour la robotique, l'impact positif
+[01:10:04] surtout en Europe, c'est quand même la
+[01:10:06] réindustrialisation,
+[01:10:08] c'est d'être capable de reproduire à des
+[01:10:11] coûts assez bas des biens et services
+[01:10:17] qui sont assez vitaux.
+[01:10:19] Euh donc par exemple, tu vois les
+[01:10:20] masques pour du Covid euh tu on s'est
+[01:10:25] aperçu que on a on avait pas la capacité
+[01:10:28] de production
+[01:10:29] en Europe alors que on parle de d'un
+[01:10:32] morceau de tissu avec un élastique.
+[01:10:34] On a demandé à on a demandé à Bernard
+[01:10:36] Arnaud de transformer les usines Kenzo,
+[01:10:39] Chanel ou je sais plus quelles usines
+[01:10:40] pour faire des masques. Enfin je sais
+[01:10:41] pas si tu imagines Macron il avait
+[01:10:43] décroisé son téléphone pour dire on a il
+[01:10:45] y avait plus d'industrie. Il a demandé à
+[01:10:46] une industrie de de couture quoi, tu
+[01:10:48] vois. Enfin ce que je veux dire
+[01:10:49] après c'est la question c'est comme
+[01:10:50] toujours. Est-ce que enfin parler du
+[01:10:52] Covid mais est-ce que tu optimises pour
+[01:10:53] le pour le cas euh structurellement le
+[01:10:56] cas imprévu quoi tous les mécanisme
+[01:10:59] d'optimisation de spécialisation quand
+[01:11:01] tu optimise si tu vois il y a il y a un
+[01:11:03] enfin quand tu codes s'il y a une data
+[01:11:05] qui est pas bonne bah ça crache tu vois
+[01:11:07] et
+[01:11:07] mais des conséquences entendons-nous
+[01:11:09] mais on est dans les temps des
+[01:11:10] ingénieurs la réindustrialisation de
+[01:11:12] l'Europe de la France de la société
+[01:11:13] enfin tu vois
+[01:11:14] moi ça fait hyper longtemps que je le
+[01:11:16] dis hein ce qui est important c'est
+[01:11:17] c'est ce que j'appelle ce que j'ai
+[01:11:19] longtemps pitché chip robot, c'est qu'en
+[01:11:21] fait tu dis "Oh là là, en fait on a tout
+[01:11:22] externalisé. Oui, mais le coût du
+[01:11:25] travail en Europe, il est trop élevé."
+[01:11:28] Et puis là, tu dis "Super, on va tout
+[01:11:29] robotiser." Tu as des énormes usines, tu
+[01:11:31] as quatre gars et tu regardes le capex
+[01:11:33] de la de l'usine et la usine, elle te
+[01:11:34] coûte un milliard. Tu fais h et tu
+[01:11:37] regardes, en fait, en une industrie, il
+[01:11:39] y a quand même beaucoup trop de robots
+[01:11:40] trop forts. Tu vois, par exemple,
+[01:11:42] justement, tu me racontes de on fait
+[01:11:44] beaucoup de robots qui sont des énormes
+[01:11:46] trucs qui soulèvent des portières de de
+[01:11:48] de véhicules. Ouais. Mais bon là, tu me
+[01:11:50] parles de plier un mouchoir pour faire
+[01:11:52] un masque, en fait, tu vois. Et donc, il
+[01:11:54] faut faire plein de petits robots très
+[01:11:56] peu cher, mais vraiment très très peu
+[01:11:57] cher [rires] parce que sinon si c'est
+[01:11:59] transformé tout ton OPEX humain en capex
+[01:12:02] d'investissement, on va pas le faire non
+[01:12:03] plus. Donc c'est c'est une équation qui
+[01:12:05] est un peu compliquée à moi les robots,
+[01:12:07] enfin moi je suis assez hypé dans le
+[01:12:08] sens où moi mon but c'est de d'avancer
+[01:12:10] dans la société pour qu'on travaille
+[01:12:11] moins parce queon aura la technologie
+[01:12:13] nous aura aidé. les robots si ça va dans
+[01:12:15] la bonne direction c'est quand même cool
+[01:12:17] c'est s'enlever les tâches difficiles
+[01:12:19] compliquées. Après faut bien évidemment
+[01:12:21] les gens les compétences qui sont qui
+[01:12:24] sont en compétition avec les les
+[01:12:26] technologies de robot faut des nouvelles
+[01:12:27] formations, des nouveaux emplois faut
+[01:12:29] faut un système social qui va avec. Mais
+[01:12:31] franchement mais c'est trop bien mais
+[01:12:34] mais j'espère à la société de mais c'est
+[01:12:35] Kan 132 il disait on travaillera 15
+[01:12:38] heures par semaine en 2030 tout ça vo
+[01:12:41] [rires]
+[01:12:42] mais franchement mais pour le travail
+[01:12:44] c'est pas dans la machine à remonter le
+[01:12:44] temps qu'à un moment il va dans le futur
+[01:12:46] et il y a plus personne qui bosse
+[01:12:47] et je dis Wells ouais dans dans time
+[01:12:49] machine mais mais ce que je veux dire
+[01:12:50] c'est enfin c'est cool quoi le travail
+[01:12:52] libre pour travailler sur ce que tu veux
+[01:12:54] ça veut pas dire ne rien c'est
+[01:12:55] pas tu vois tu vas faire des poèmes
+[01:12:56] double double poème poette poette
+[01:12:58] oh la vache
+[01:12:59] en fait pour moi tu as deux aspects qui
+[01:13:01] qui sont euh vraiment moteurs pour moi,
+[01:13:04] c'est le côté réindustrialisation,
+[01:13:06] tu vois, supply chain et puis tu as
+[01:13:08] aussi la démographie euh la perte de
+[01:13:11] démographie. Enfin, on tu vois en Chine,
+[01:13:14] tu as une un enfant par famille par
+[01:13:17] exemple actuellement. Donc on est quand
+[01:13:19] même sur une pente descendante en terme
+[01:13:20] de démographie.
+[01:13:21] Le Japon avait compensé sa démografie
+[01:13:23] 80. Et puis donc tuas tu as tous ces
+[01:13:26] enjeux là qui en fait cette technologie
+[01:13:27] peut réussir à y répondre. Donc c'est
+[01:13:29] c'est génial et il faut y aller. Et puis
+[01:13:31] après tu as tout l'aspect
+[01:13:34] au-delà de ça qui est bah on vit dans un
+[01:13:36] monde où on va vivre dans un monde où on
+[01:13:40] aura pas à faire à travailler
+[01:13:44] euh tu vois à faire des choses qui qu'on
+[01:13:47] a pas envie de faire tu vois pour pour
+[01:13:48] vivre. Euh on va pouvoir se concentrer
+[01:13:50] sur notre passion sur tu vois nos les
+[01:13:54] liens avec les personnes, notre famille,
+[01:13:56] nos amis. On va avoir un peu plus de
+[01:13:58] temps pour ça. Moi je pense qu'on peut
+[01:14:00] arriver.
+[01:14:00] Si on n pas d'amis, on fait comment ?
+[01:14:03] On va s'en créer justement pas d'amiser
+[01:14:08] mais c'est ce que les Romains appelaient
+[01:14:09] l'IUM. OTUM l'IUM
+[01:14:11] c'est la philosophie, les arts et
+[01:14:12] s'occuper de la société
+[01:14:14] et quand tu travaillais,
+[01:14:16] c'était le negosium. Tu ne faisais pas
+[01:14:19] l'oom donc tu travaillais, tu étais
+[01:14:20] commerçant. C'est le négocium. Le négo
+[01:14:22] quoi. Bah
+[01:14:22] c'est la honte. C'est voilà. Et à
+[01:14:24] l'époque, ils avaient des esclaves. Donc
+[01:14:26] l'esclave un paquet de films tournés
+[01:14:28] comme ça sur finalement c'est toujours
+[01:14:29] la même chose en fait
+[01:14:30] mais comme
+[01:14:31] c'està dire tu vois la la classe
+[01:14:33] exploitée la classe
+[01:14:37] voilà exactement mais qui se rebelleront
+[01:14:39] ce que Jean Covici appelle les esclaves
+[01:14:40] énergétiques là que ce soit un robot
+[01:14:42] quoi. Tu vois
+[01:14:44] bah faut juste bien les programmer pour
+[01:14:45] pas qu'il se rebellent c'est tout.
+[01:14:46] Mais attention hein il y a déjà des
+[01:14:47] syndicats. On en a parlé dans un épisode
+[01:14:49] carapace
+[01:14:50] les syndicats de IA.
+[01:14:52] un syndicat d'agent, quelqu'un qui a
+[01:14:53] fait un syndicat des agents pour pas
+[01:14:55] pour pas token maxer pour pour avoir des
+[01:14:59] des fenêtre de contexte plus petitte.
+[01:15:00] Enfin, tu vois, c'était pour la
+[01:15:02] humain. Donc donc vous êtes basé à Paris
+[01:15:05] entre autres et que Paris pour l'instant
+[01:15:08] euh on est donc Paris c'est notre
+[01:15:11] headquarter, notre quartier général euh
+[01:15:16] et on a créé la l'entreprise en France
+[01:15:19] et ensuite on a aussi Londres. OK,
+[01:15:21] on a toute la partie commerciale et puis
+[01:15:25] ensuite on a Genève pour le design de la
+[01:15:27] main.
+[01:15:27] Et s'il y a des gens qui s'intéresse à
+[01:15:29] être pilote, enfin en tout cas de tester
+[01:15:31] des process avec UMA, ils vont sur UMA
+[01:15:33] point.
+[01:15:34] Ils vont sur UMA.bot.bot.
+[01:15:37] Ah, c'est cool ça le pointbot.
+[01:15:38] Ouais, c'est paraît-il ça va être à la
+[01:15:41] mode pour la robotique. On lance ça
+[01:15:44] comment ? Ouais, c'est nouveau point qui
+[01:15:46] était le nouveau pointio
+[01:15:48] exactement. [rires]
+[01:15:50] Exactement. Et euh ben il peuvent nous
+[01:15:52] contacter. On a d'ailleurs plusieurs de
+[01:15:55] nos euh clients potentiels qui qui nous
+[01:15:58] qui nous ont contacté comme ça. Ensuite,
+[01:16:00] on a fait des visites de site. On a euh
+[01:16:03] pu voir comment on pourrait aider.
+[01:16:05] Préparez-vous parce qu'on a reçu des
+[01:16:07] boîtes il y a quelques mois dans la
+[01:16:08] French. Ils ont eu plus de 200 lead leur
+[01:16:09] plus gros clients de l'année grâce à la
+[01:16:10] French. Donc préparez-vous,
+[01:16:12] préparez-vous. On veut on veut 5 %. Euh
+[01:16:15] [rires]
+[01:16:15] vous recrutez aujourd'hui ?
+[01:16:17] Oui.
+[01:16:17] Quel type de profil ? Euh côté al plein
+[01:16:21] de profils. Euh côté euh I euh tu vas h
+[01:16:27] world model, donc euh modèle du monde,
+[01:16:28] tu vas aussi avoir euh de l'infra pour
+[01:16:31] commencer à scaler notre technologie
+[01:16:35] euh compute, tu vois, donc tout ce qui
+[01:16:37] est euh manager des serveurs de calcul
+[01:16:40] et d'entraînement. Euh et puis aussi
+[01:16:45] tout ce qui est manufacturing des
+[01:16:48] robots, donc industrialisation
+[01:16:50] des robots.
+[01:16:51] Vous embauchez des électroniciens, des
+[01:16:53] des électriques et tout.
+[01:16:54] Exactement. Exactement. Des
+[01:16:56] mécatroniciens,
+[01:16:58] des voilà des personnes qui ont toute
+[01:17:00] l'expertise pour pouvoir construire ces
+[01:17:03] robots à l'échelle.
+[01:17:05] Si vous voulez rejoindre une boîte à la
+[01:17:06] French là qui est en train de faire ça,
+[01:17:07] UMA euh voilà, c'est à Paris, c'est
+[01:17:09] Londres. Euh non, c'est cool. Un dernier
+[01:17:12] mot sur tu es hypé par les humanoïes de
+[01:17:15] façon. Ah bah oui, ça fait 1 an euh
+[01:17:19] qu'on est côte côte bah ici quoi. Et à
+[01:17:22] chaque fois que je passe chez Huma,
+[01:17:25] c'est moi je suis je suis ravi. En plus,
+[01:17:27] j'adore parce que Réy pendant des mois,
+[01:17:29] il m'a fait un peu la pédagogie parce
+[01:17:32] que moi j'arrivais avec mon Twitter, tu
+[01:17:34] as vu ça ? Il me disait "Non, assie-toi
+[01:17:40] là, tu es voilà, tu on t'a mis un truc
+[01:17:41] brillant, tu es content, on va
+[01:17:42] t'expliquer comment ça marche. Et si
+[01:17:44] vous avez l'occasion si vous avez
+[01:17:47] l'occasion un jour de visiter le labo de
+[01:17:51] de Huma, c'est incroyable parce que il y
+[01:17:53] a tout un tas de choses dont on peut pas
+[01:17:54] parler ici mais qui sont vraiment euh
+[01:17:58] comment dire extrêmement profondes et et
+[01:17:59] je voyais pas si tu veux la portée
+[01:18:01] de certains sujets sur voilà la
+[01:18:03] mécatronique sur les actuations et tout.
+[01:18:06] où eux en fait si tu veux c'est créé de
+[01:18:08] bases comme ça et ça c'est absolument
+[01:18:10] fascinant et euh et donc à chaque fois
+[01:18:12] c'est Disneyland hypé par les robots
+[01:18:16] évidemment enfin tu vois c'est moi moi
+[01:18:18] moi surtout euh je vais en je pense
+[01:18:21] qu'il y aura beaucoup de robots beaucoup
+[01:18:22] de robots différents et pour plein de
+[01:18:26] tâches différentes et bah va falloir
+[01:18:29] gérer tout ça faire faire rentrer ça
+[01:18:30] dans entreprise va falloir gérer la
+[01:18:32] sécurité le contrôle à distance la
+[01:18:33] supervision juste vérifier que ça va
+[01:18:35] bien et cetera. Donc enfin, tu vois,
+[01:18:37] c'est ma thèse avec Kyber depuis depuis
+[01:18:39] longtemps et euh et pour moi, c'est
+[01:18:41] super cool, quoi.
+[01:18:42] Moi, j'ai fait le calcul humain de 25
+[01:18:45] ans formé, technicien, tu vois, euh le
+[01:18:48] coût énergétique parce que tu sais,
+[01:18:49] c'est un des enjeux l'énergie, tu vois,
+[01:18:50] le coût énergétique de faire un humain
+[01:18:52] pendant 25 ans, le nourrir, le loger,
+[01:18:53] l'instruire versus un robot, euh bah
+[01:18:56] écologiquement ça passe. Alors après,
+[01:18:58] faut voir, faut
+[01:18:59] vraiment des [rires] calculs chelous
+[01:19:01] quand même. Mais mais parce que je me
+[01:19:02] suis dit est-ce que c'est possible
+[01:19:02] d'avoir autant de robots plutôt que tu
+[01:19:04] vois des et donc comme ça nous humain on
+[01:19:06] fait des trucs cool quoi. Enf en tout
+[01:19:07] cas voilà moi je crois qu'il y a
+[01:19:09] beaucoup pas mal de robots et je crois
+[01:19:10] pas mal au robots pas cher tu vois pas
+[01:19:13] juste aux humanolog je pense il y a un
+[01:19:15] vrai usage mais je pense qu'il y a un
+[01:19:16] vrai sujet de robot pas cher un robot à
+[01:19:18] 200 € quoi.
+[01:19:19] Ah oui d'accord. Ah oui oui oui
+[01:19:22] ouais d'accord vraiment pas cher quoi.
+[01:19:23] Un mixeur quoi
+[01:19:25] mais non mais pour faire
+[01:19:25] Seb [rires]
+[01:19:27] pour pour faire des masques pour le
+[01:19:28] Covid 28
+[01:19:30] c'est c'est la prochaine version celle
+[01:19:31] mais
+[01:19:31] du coup si si ton objectif parce que moi
+[01:19:33] ma compréhension de la chose c'est que
+[01:19:35] l'intérêt des robots particulièrement
+[01:19:36] humanoïdes c'est leur généralisation sur
+[01:19:38] les tâches sur un truc faire des mas que
+[01:19:40] tu as vraiment besoin quand tu fais une
+[01:19:42] usine mais quand tu fais une usine Oui.
+[01:19:43] Tu es spécialisé.
+[01:19:44] Oui. Voilà. D'accord. OK. Donc voilà,
+[01:19:46] c'est les deux choses, tu vois, c'est
+[01:19:47] une machine au sens robot, au sens
+[01:19:49] machine, pas au sens,
+[01:19:52] il lui imagine marionnette qui fait des
+[01:19:54] trucs. Mais c'est pour moi, c'est les
+[01:19:56] deux trucs qui vont
+[01:19:57] ton robot, il se rembourse au bout d'un
+[01:19:59] moment. Donc au bout d'un moment, il
+[01:20:00] devient quasi gratuit. Enfin, il fait
+[01:20:03] gagner de l'argent, tu vois.
+[01:20:04] Il est rentable. Ouais.
+[01:20:05] Donc, il va y avoir cette
+[01:20:07] aussi ça. Ouais, ça me fascine de voir
+[01:20:09] comment on va, on va dire, équilibrer le
+[01:20:10] spectre. Moi toute techno qui va le
+[01:20:12] progrès qui libère l'homme la femme de
+[01:20:14] tâches compliquées
+[01:20:16] difficiles ardu et qui augmente la durée
+[01:20:18] de vie de tout le monde hein parce que
+[01:20:19] les boulots difficiles ils ont 10 ans de
+[01:20:21] 10 ans moins de vie que les les ouvriers
+[01:20:23] que les cadres donc voilà bah écoute
+[01:20:25] franchement super content de t'avoir
+[01:20:26] reçu. Voilà ben faut retourner au boulot
+[01:20:27] pour nous tous. Allez
+[01:20:29] allez c'est pas tant que c'est encore
+[01:20:30] nous qui bossons.
+[01:20:33] Merci beaucoup Remy. C'était à la French
+[01:20:35] sur les robots hmanoïdes avec la star
+[01:20:37] mondiale Tesla Optimus. Le roboting face
+[01:20:40] est maintenant huma la boîte qui est
+[01:20:42] comme ça sur les robotiques sur la
+[01:20:43] robotique. On se retrouve la semaine
+[01:20:45] prochaine avec Steve et JB pour un autre
+[01:20:47] sujet. À bientôt.
+[01:20:48] Salut ciao.
+[01:20:49] Moi juste une petite anecdote. Semaine
+[01:20:50] dernière, on avait des petites peluches
+[01:20:52] Yoshi et Vegeta et ils ont voulu faire
+[01:20:54] tourner Sens dessus, tu sais, pour te
+[01:20:55] mettre pour tu vois nous modifier tout
+[01:20:57] ça. Et ben Sens a dit pas, c'est pas
+[01:20:59] libre de droit, il y a des trucs
+[01:21:00] copyrightés. Donc on ne Oh, un modèle en
+[01:21:02] plus
+[01:21:03] mec. Franchement, il respecte rien et il
+[01:21:05] y avait il y avait un petit Yoshi, ils
+[01:21:06] ont dit non Nintendo, on modifie pas les
+[01:21:08] images où il y a un truc Nintendo
+[01:21:09] dessus. C'est trop risqué en terme de
+[01:21:10] copyright et par contre il respecte les
+[01:21:12] droits maintenant qu'ils arrivent quoi.
+[01:21:13] Enfin voilà, c'est Ouais, bah il ils se
+[01:21:15] rend compte du truc donc vo pas d'IA sur
+[01:21:16] les épisodes de la dernière fois à cause
+[01:21:18] de petits Yoshi qu'il y avait. C'est
+[01:21:19] pour ça qu'on a plus rien de copyrité
+[01:21:20] là.
+[01:21:21] D'ailleurs, copyright copyright pass le
+[01:21:23] libérer le modèle. Il faut libérer Rémy
+[01:21:25] aussi.

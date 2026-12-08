@@ -1,0 +1,2791 @@
+Ils ont effacé la prod! Histoires vécues de backup, rançons, et cloud défaillants
+https://www.youtube.com/watch?v=Unp40gp3WRs
+
+[00:00:00] Bienvenue dans la French. Dans cet
+[00:00:01] épisode, on va parler de backup. Vous
+[00:00:03] avez adoré notre épisode sur la
+[00:00:05] souveraineté numérique, la résilience
+[00:00:06] numérique, mais il y a un des sujets
+[00:00:07] qu'il fallait creuser en profondeur et
+[00:00:09] c'est le sujet du backup et on va le
+[00:00:10] faire avec deux experts du sujet. C'est
+[00:00:12] parti dans la French.
+[00:00:29] Bienvenue dans la French. On va parler
+[00:00:31] comme on l'a dit de backup et pour ça,
+[00:00:33] on va inviter les deux toliers du sujet.
+[00:00:35] Un Steve, on peut le dire. On peut le
+[00:00:37] dire.
+[00:00:38] Peut-être. Les toliers Ah ils vont nous
+[00:00:39] montrer. Ah ils vont le démontrer. Ils
+[00:00:40] vont ils vont démontrer pendant
+[00:00:41] l'épisode. Et ces deux toliers, c'est
+[00:00:43] Gilles et Julien.
+[00:00:50] Bonjour.
+[00:00:50] Bonjour.
+[00:00:51] Et ben écoutez, ça se fait super plaisir
+[00:00:52] de vous voir. J'ai la voix cassée parce
+[00:00:54] qu'on était à la soirée de Kyber là, la
+[00:00:57] soirée pour la levée de fonds de Kyber
+[00:00:58] de mercredi et j'ai encore la voix
+[00:00:59] cassée. Donc euh
+[00:01:01] Mais une façon ou une autre, c'était une
+[00:01:01] bonne soirée.
+[00:01:02] Et donc c'était une
+[00:01:04] On fait on fait une deuxième soirée ce
+[00:01:05] soir donc ta voix elle est comment ?
+[00:01:07] Et ben on verra.
+[00:01:08] Mais attention parce que quand l'épisode
+[00:01:09] sort, quelque part tu vois, on remonte
+[00:01:11] dans le temps donc euh
+[00:01:13] C'est vrai.
+[00:01:14] Ça vient.
+[00:01:14] Donc voilà, tu tu tu travailles les
+[00:01:15] secrets de tournage mais
+[00:01:16] Je travaille les secrets de tournage.
+[00:01:17] Mais c'est ça aussi, on veut montrer
+[00:01:18] l'envers du décor, on veut montrer un
+[00:01:19] peu tout ça. Et écoutez, super content
+[00:01:21] d'être là et puis en plus vous arrivez
+[00:01:22] donc pas avec rien parce qu'en plus ça
+[00:01:23] fait ça fait ? Ça fait quelques années
+[00:01:25] que vous avez lancé Placar.
+[00:01:27] Alors, quelques années, 2 ans qu'on
+[00:01:29] qu'on travaille en sur
+[00:01:30] Bah donc quelques années,
+[00:01:32] Quelques années.
+[00:01:33] Non mais c'est surtout Gilles qui
+[00:01:34] travaille dessus pendant depuis plus de
+[00:01:35] 10 ans lui.
+[00:01:35] Ouais donc moi c'était c'était à base
+[00:01:37] d'un projet open source donc j'ai
+[00:01:38] travaillé dessus pendant 10 ans et
+[00:01:39] c'était vraiment un projet secondaire
+[00:01:40] jusqu'à ce que je réalise que il y a de
+[00:01:42] plus en plus de monde qui viennent en me
+[00:01:43] demandant "Ça sort ? Ça sort ?" et
+[00:01:45] cetera.
+[00:01:46] Donc projet ouais, il a plus de 10 ans
+[00:01:47] et là ça fait
+[00:01:49] ça fait 2 ans qu'on travaille ensemble
+[00:01:50] d'un point de vue plus
+[00:01:51] plus produit quoi.
+[00:01:52] Et il s'appelait comment il s'appelait
+[00:01:53] comment le ?
+[00:01:54] Placar. Toujours
+[00:01:54] Placar. Toujours Placar.
+[00:01:55] Toujours Placar depuis le
+[00:01:57] Alors, attendez, il faut quand même
+[00:01:58] préciser quelque chose.
+[00:01:59] La première fois que j'ai dit à monsieur
+[00:02:02] Steve, je vais
+[00:02:03] je vais rejoindre Gilles dans sa
+[00:02:05] magnifique aventure qui est placard.
+[00:02:07] change-moi ce nom.
+[00:02:08] Non, et je l'ai regardé et je lui ai dit
+[00:02:10] Euh je suis d'accord, en placard c'est
+[00:02:11] ça va être difficile quoi, il faut que
+[00:02:12] j'en parle avec Gilles. J'en ai parlé
+[00:02:14] avec Gilles, Gilles a été euh enfin
+[00:02:17] visionnaire comme d'habitude, m'a
+[00:02:18] absolument convaincu que c'était la
+[00:02:20] bonne chose à faire. Je suis revenu vers
+[00:02:22] vers Steve un peu la le la queue entre
+[00:02:24] les jambes.
+[00:02:27] Non, mais placard c'est très bien et et
+[00:02:30] franchement je je suis hyper content de
+[00:02:31] ça.
+[00:02:31] nom à ?
+[00:02:32] Est-ce que j'ai le droit de le ? Je sais
+[00:02:33] pas. C'était le nom d'un serveur qui
+[00:02:35] était un peu dissimulé.
+[00:02:39] OK, c'est bien ce que je pensais.
+[00:02:42] Il y a prescription, il y a
+[00:02:43] prescription.
+[00:02:44] C'est un serveur qui était dissimulé
+[00:02:45] dans un
+[00:02:46] serveur FTP euh qui s'appelait placard
+[00:02:48] et qui aussi avait des bonnes choses.
+[00:02:55] Le placard, c'était le serveur des
+[00:02:56] Astèques.
+[00:02:57] Je crois.
+[00:02:59] Ouais, mais il avait la même chose.
+[00:03:01] C'est ça et c'est c'était une sauvegarde
+[00:03:03] de des œuvres culturelles essentielles
+[00:03:06] de l'humanité. De l'humanité.
+[00:03:10] Pendant très longtemps, mon serveur
+[00:03:11] principal il s'appelait chaussure parce
+[00:03:13] que en fait euh quand j'étais à quand
+[00:03:15] j'étais en école euh j'avais besoin d'un
+[00:03:16] serveur et j'avais pas Tu vois, j'avais
+[00:03:18] trouvé une carte mère que j'avais
+[00:03:19] réparée et j'avais pas les thunes pour
+[00:03:20] m'acheter un truc et donc j'avais une
+[00:03:22] boîte à chaussures parce que c'est hyper
+[00:03:23] dangereux et donc pendant très longtemps
+[00:03:24] euh mon site web il s'appelait
+[00:03:25] chaussure.jbk.com justement pour ça.
+[00:03:27] Très bon. Placard Il y avait un cas
+[00:03:29] depuis le ?
+[00:03:30] Il y avait un cas depuis le début,
+[00:03:31] ouais.
+[00:03:31] D'accord, OK. Donc c'est le le cas de
+[00:03:33] placard c'est un
+[00:03:34] Ouais, il est resté du coup on dérive un
+[00:03:35] peu les noms avec euh avec le cas. Ça
+[00:03:37] fait partie Ça fait partie du truc quoi.
+[00:03:38] Il y a que des il y a il y a que des cas
+[00:03:39] ?
+[00:03:40] À quel moment c'est ? Dès le début
+[00:03:41] c'était un truc pour faire du du du de
+[00:03:44] la sauvegarde, du ?
+[00:03:45] Alors en fait au début c'était vraiment
+[00:03:46] un projet de weekend en fait. Je
+[00:03:47] travaillais on travaillait déjà ensemble
+[00:03:48] dans une autre boîte sur un un sujet qui
+[00:03:49] a rien à voir mais c'était vraiment je
+[00:03:51] découvre un type d'algo que je
+[00:03:52] connaissais pas, je me dis il faut que
+[00:03:53] je fasse un projet pour pour jouer avec
+[00:03:55] quoi. Donc je fais ça le weekend,
+[00:03:56] j'arrive avec un prototype de placard
+[00:03:58] qui ressemble vraiment à ce qu'on a
+[00:03:59] aujourd'hui mais
+[00:04:00] évidemment beaucoup moins de
+[00:04:01] fonctionnalités et puis je le montre à
+[00:04:03] deux trois collègues puis voilà ça
+[00:04:05] restait un projet de de on va dire un
+[00:04:07] projet de tiroir
+[00:04:08] sur lequel je suis revenu au fil
+[00:04:17] Et du coup
+[00:04:18] je travaille dessus un petit peu en
+[00:04:20] toujours dilettante entre deux projets
+[00:04:22] j'ai j'ai beaucoup de projets open
+[00:04:23] source en fait ils sont pas tous sérieux
+[00:04:24] et celui-là c'était un projet qui était
+[00:04:25] pas sérieux c'était un projet
+[00:04:26] d'apprentissage plus qu'autre chose
+[00:04:27] quoi. Et c'est juste vraiment la
+[00:04:28] répétition des gens qui me disaient bah
+[00:04:30] ça sort quand ça sort quand parce que je
+[00:04:31] publie quand même des articles dessus
+[00:04:34] et je constate en fait qu'il y a plein
+[00:04:35] de gens qui ont des problèmes qui sont
+[00:04:36] récurrents quelle que soit la que ce
+[00:04:37] soit en professionnel en boîte ou alors
+[00:04:39] en perso dans des lab des assos toujours
+[00:04:41] le backup récurrent et à chaque fois ils
+[00:04:42] me demandent quand est-ce que ça sort
+[00:04:43] quand est-ce que ça sort et à un moment
+[00:04:44] je me suis dit bon je vais peut-être le
+[00:04:45] peut-être le faire au fil de l'eau ça va
+[00:04:46] pas être mon projet principal mais je
+[00:04:48] vais quand même le pousser un petit peu
+[00:04:49] un petit peu loin. Juste bah jusqu'à ce
+[00:04:50] qu'on en parle et voilà je me fais
+[00:04:52] botter le cul par deux trois j'ai le
+[00:04:53] droit de dire le ?
+[00:04:54] Oui tu as le droit de dire ce que tu
+[00:04:54] veux.
+[00:04:55] Je me fais botter le cul par un pote qui
+[00:04:56] me dit bon bah en fait sors un truc
+[00:04:58] quoi.
+[00:04:58] Dès que tu dis une une profanité on
+[00:05:00] prend 10 vues.
+[00:05:00] Faites pas chier les mecs [ __ ]
+[00:05:02] Oh merde
+[00:05:03] merde [ __ ]
+[00:05:04] [ __ ] chier hein.
+[00:05:05] Fait chier [ __ ]
+[00:05:06] [ __ ] [ __ ]
+[00:05:07] Mais non [ __ ] c'est les autres là
+[00:05:08] [ __ ] merde.
+[00:05:09] Toi tu es connu entre autres pour être
+[00:05:10] commiteur OpenBSD.
+[00:05:11] Ouais.
+[00:05:12] OpenBSD
+[00:05:13] OpenSMTPD à la base plus je dois avoir
+[00:05:15] je sais pas une
+[00:05:17] 80 repos de de d'Anaryk que j'ai pu
+[00:05:19] faire
+[00:05:19] Je pense que ça mérite d'expliquer
+[00:05:21] Ouais OpenBSD parce qu'on est en 2026
+[00:05:23] Et ça mérite d'expliquer
+[00:05:24] C'est comme FreeBSD mais en mieux ?
+[00:05:26] C'est la base de l'informatique
+[00:05:28] Ouais on va se faire des copains.
+[00:05:29] Ah là ça y est ça y va là.
+[00:05:30] C'est la base de l'informatique moderne
+[00:05:31] c'est un peu de culture il faut
+[00:05:32] partager.
+[00:05:32] Surtout aussi expliquer OpenSMTPD parce
+[00:05:34] que c'est énorme deal.
+[00:05:35] Alors déjà OpenBSD qu'est-ce que ?
+[00:05:37] Alors vas-y.
+[00:05:37] OpenBSD c'est un système d'exploitation
+[00:05:40] libre gratuit très accès sécurité les
+[00:05:42] gens le connaissent très accès sécurité
+[00:05:43] en réalité c'est que c'est très accès
+[00:05:45] qualité en fait il y a des règles
+[00:05:46] strictes.
+[00:05:48] Encore une fois, il y a des règles très
+[00:05:50] strictes sur sur la façon dont on fait
+[00:05:51] les choses et
+[00:05:52] il y a pire review, il y a
+[00:05:54] comment dire une responsabilité de
+[00:05:56] revue, c'est-à-dire que la personne qui
+[00:05:57] qui commet un truc qui serait flingué se
+[00:05:59] fait autant engueuler que les personnes
+[00:06:00] qui ont dit "Ouais ouais, c'est un c'est
+[00:06:01] un bon commit."
+[00:06:03] Et il y a vraiment une une direction qui
+[00:06:05] est prise de
+[00:06:06] c'est pas grave si on a les choses en
+[00:06:07] retard, mais il faut qu'on les ait bien
+[00:06:08] en fait et du coup tu vois des choses
+[00:06:10] qui arrivent avec avec beaucoup de
+[00:06:11] retard par rapport à d'autres OS où
+[00:06:13] c'est immédiatement dispo, mais tu as
+[00:06:14] une seule façon de faire qui est bien
+[00:06:15] calée qui était bien discutée, bien
+[00:06:17] débattue dans dans tous ses axes. Euh ce
+[00:06:19] qui en fait
+[00:06:20] alors c'est pas un un OS de hobbyste
+[00:06:22] loin de là en fait, mais c'est
+[00:06:24] c'est un OS que moi par exemple je peux
+[00:06:25] pas utiliser au travail parce qu'il y a
+[00:06:26] des limitations qui font que dans mon
+[00:06:27] travail quotidien c'est pas utilisable,
+[00:06:29] mais qui est celui qui serait mon OS
+[00:06:31] favori pour développer si si j'ai pas de
+[00:06:33] limite si je peux me dire en gros euh
+[00:06:35] OpenBSD c'était un peu l'OS des de de
+[00:06:38] des de classe militaire, de classe
+[00:06:40] spatiale.
+[00:06:41] Mais je crois que vous allez bientôt
+[00:06:42] avoir le wifi il me semble dans la
+[00:06:43] prochaine release, ?
+[00:06:44] Mais par contre il va être super et bien
+[00:06:47] meilleur que
+[00:06:48] 54 mégabits vraiment euh
+[00:06:51] Non non on a un wifi qui est bien
+[00:06:52] meilleur que sous Linux.
+[00:06:54] Votre page d'accueil elle est elle est
+[00:06:55] assez c'est le elle est assez culte,
+[00:06:58] elle est très rustique, mais il y a la
+[00:06:59] petite ligne rouge là sur le nombre de
+[00:07:01] failles de sécurité qui ont été trouvées
+[00:07:02] et je crois que
+[00:07:03] Attends dans la base install.
+[00:07:04] Dans la base install.
+[00:07:06] Oui bien sûr bien sûr.
+[00:07:07] Dans l'installation de base et je crois
+[00:07:08] que c'est deux depuis très longtemps
+[00:07:09] quoi, il y a marqué c'est ça quoi.
+[00:07:11] que la dernière était au mois donc
+[00:07:13] Et il y a toujours il y a toujours la
+[00:07:14] musique
+[00:07:15] qui va avec les ?
+[00:07:15] Alors non, il y a plus il y avait avant
+[00:07:18] ouais il y avait des chansons avant on
+[00:07:19] avait on avait un artiste alors c'est
+[00:07:20] pas toujours le même, on avait un
+[00:07:21] artiste qui faisait un morceau
+[00:07:23] emblématique qui est dont les paroles
+[00:07:24] étaient très liées à l'informatique et
+[00:07:26] au sujet de cette release-là,
+[00:07:28] mais c'est un c'est un enfer à gérer en
+[00:07:29] fait. Tu as une release tous les six
+[00:07:30] mois.
+[00:07:31] C'est des releases un peu à l'ancienne
+[00:07:32] donc tu as une vraiment une période de
+[00:07:33] freeze et de de stabilisation donc du
+[00:07:35] coup tu dis bon tu as une release de
+[00:07:36] quatre mois il te reste deux mois
+[00:07:37] pendant lesquels en fait tu sais pas tu
+[00:07:38] sais si tu vas garder la feature ou pas,
+[00:07:40] si tu as fait ton morceau sur ce truc-là
+[00:07:42] bon c'est l'enfer et du coup tu as ouais
+[00:07:43] tu as enfin c'est une logistique très
+[00:07:46] chiante en fait.
+[00:07:47] Et toi tu maintiens un
+[00:07:48] repo particulier ?
+[00:07:50] moi j'ai j'ai pris un peu de recul, je
+[00:07:51] suis encore en sous sous, c'est-à-dire
+[00:07:52] que j'ai toujours mon commit de vite, je
+[00:07:54] suis tu vois je suis dans des échanges
+[00:07:55] de mails non publics, donc je file des
+[00:07:57] coups de main sur mes parties mais tu
+[00:07:58] vois je suis sur placard, j'ai pas le
+[00:08:00] temps de
+[00:08:00] Moi j'avais une question pour toi Gilles
+[00:08:01] sur OpenBSD parce que je lui ai posé la
+[00:08:03] question l'autre jour, est-ce que c'est
+[00:08:04] toujours Theo de Raadt le ?
+[00:08:05] Ouais ouais ouais ouais. Parce que pour
+[00:08:07] ceux qui ont pas connu à l'époque Theo
+[00:08:08] c'était un peu l'antéchrist
+[00:08:10] Toi aujourd'hui il y a un peu le
+[00:08:11] l'aura le l'aura autour de Linus
+[00:08:13] Torvalds tu sais qui est hyper sec, on
+[00:08:15] se partage les trucs et tout machin, bah
+[00:08:17] à l'époque c'était TT O.
+[00:08:18] En fait il y il y a un truc à savoir
+[00:08:19] là-dessus, c'est c'est c'est quelque
+[00:08:20] chose que les gens ont de l'extérieur tu
+[00:08:22] vois ils voient juste un gars qui gueule
+[00:08:23] sur une mailing list enfin qui c'est pas
+[00:08:24] qui gueule, il flame un gars sur une
+[00:08:26] mailing list.
+[00:08:27] Le truc c'est quand tu le vois de
+[00:08:28] l'autre côté en fait c'est une façon de
+[00:08:29] protéger les devs de l'équipe du
+[00:08:31] bullshit en fait, c'est que si si tu as
+[00:08:33] quelqu'un qui commence à à polluer la
+[00:08:35] mailing list, tu as plein de gens qui
+[00:08:36] sont défocus de ce qu'ils font et du
+[00:08:38] coup quand tu as Theo qui arrive qui
+[00:08:39] rage un coup euh en réalité c'est tous
+[00:08:41] les autres qui gagnent du temps
+[00:08:42] derrière.
+[00:08:42] Donc c'est toujours lui du ?
+[00:08:44] C'est toujours lui ouais, c'est toujours
+[00:08:45] lui ouais.
+[00:08:45] D'ailleurs il y a un autre j'en profite
+[00:08:46] petit shoutout, il y a un autre euh
+[00:08:49] copain à nous tous qui est qui est très
+[00:08:52] enfin qui était commiteur je crois
+[00:08:53] Pierre-Yves
+[00:08:54] Pierre-Yves Richards CTO de Poolside euh
+[00:08:57] qui était commiteur pareil
+[00:08:59] C'était ton mentor.
+[00:09:00] Et toi tu l'avais bien connu aussi je
+[00:09:01] pense.
+[00:09:01] Et Steve les autres BSD ça existe ?
+[00:09:03] FreeBSD NetBSD
+[00:09:04] moi mon BSD de cœur c'est alors
+[00:09:06] NetBSD bah
+[00:09:08] Je pense tous les épitechs début 2000 on
+[00:09:10] a
+[00:09:11] un petit voilà parce que c'était l'OS
+[00:09:13] Pour info NetBSD c'était l'OS euh des
+[00:09:15] machines qui étaient installées à
+[00:09:17] l'Epitech en salle machine.
+[00:09:18] Avant de passer à ?
+[00:09:19] Euh avant de passer à euh en tech 3 sur
+[00:09:21] un net en rack donc tu faisais ce que tu
+[00:09:22] voulais. Et vraiment tout le monde
+[00:09:24] faisait Windows. Non moi
+[00:09:25] voilà et moi mon OS de cœur c'était
+[00:09:26] FreeBSD ouais. C'est toujours mon OS de
+[00:09:28] cœur.
+[00:09:29] Je cherche coûte que coûte enfin une
+[00:09:32] excuse pour l'utiliser qui n'existe pas
+[00:09:34] mais euh
+[00:09:35] Et donc ça fait 10 ans c'est ? Non plus
+[00:09:37] combien de ?
+[00:09:38] Ouais,
+[00:09:39] OpenBSD depuis longtemps.
+[00:09:40] Oh non, c'est 20 ans. Alors j'utilisais
+[00:09:42] ça, j'étais minot avant d'être
+[00:09:43] commiteur. J'étais minot, donc je dois
+[00:09:45] je passe 16 ans, j'en ai 45 maintenant.
+[00:09:46] Donc j'utilisais ça
+[00:09:48] ouais ouais. Mais il a 30 ans l'OS, tu
+[00:09:49] vois.
+[00:09:50] 20, donc ça fait 29 ?
+[00:09:51] Ouais. Mais je suis commiteur, je suis
+[00:09:53] commiteur depuis je crois que c'est
+[00:09:55] l'année où je suis sorti d'Epitech, en
+[00:09:56] 2016.
+[00:09:56] Ah oui, quand même, ouais.
+[00:09:57] 2016 de Epitech.
+[00:09:58] Il y a 20 ans.
+[00:09:59] Et pourquoi ?
+[00:10:01] Alors pareil, tu vois, c'est un problème
+[00:10:02] de je j'ai un souci. Alors à l'époque je
+[00:10:04] gérais beaucoup
+[00:10:05] Moi je me rappelle de ça, ouais, à
+[00:10:06] l'époque, ouais.
+[00:10:06] beaucoup d'admin sys à droite à gauche
+[00:10:08] et je faisais ça et et en tu vois et en
+[00:10:10] hobby et aussi pour pour aider les potes
+[00:10:12] et aussi pour faire un petit billet
+[00:10:14] tout à fait légalement.
+[00:10:15] Et pas très au black, pour des boîtes à
+[00:10:17] l'extérieur, pendant mes études. Et du
+[00:10:19] coup le le problème, c'est que le
+[00:10:20] serveur de mail à l'époque, c'était
+[00:10:21] Sendmail, qui est qui est un enfer à
+[00:10:23] gérer. Donc tu avais
+[00:10:24] Les failles de sécu de Sendmail et tout.
+[00:10:25] Tu avais la sécu, mais c'est pas le
+[00:10:26] c'est pas le pire à la limite.
+[00:10:28] C'est ça, le fichier de conf, faut un
+[00:10:29] doctorat en compilation pour réussir à
+[00:10:31] écrire le truc. Et j'étais en train donc
+[00:10:33] j'ai un un gars qui me demande de lui
+[00:10:35] faire un changement qui me tu Le
+[00:10:36] changement qu'il me demande est trivial
+[00:10:38] en fait. Enfin la la feature est
+[00:10:39] triviale. Je me dis bon, je vais me
+[00:10:40] poser devant je vais me poser devant ma
+[00:10:41] conf, je vais le faire. Je regarde le
+[00:10:42] truc,
+[00:10:43] je l'écris, je me dis je suis sûr que
+[00:10:44] c'est correct, mais en fait je suis sûr
+[00:10:45] que je vais le déployer, ça va vautrer,
+[00:10:46] quoi.
+[00:10:47] Et en fait je je regarde le truc, je
+[00:10:48] fais en fait je je vais prendre un
+[00:10:50] petit temps mort, je vais sortir, je
+[00:10:51] vais boire un coup, je vais revenir et
+[00:10:52] puis je vais voir si j'applique le
+[00:10:53] changement ou pas.
+[00:10:54] Et et en fait le il y a ce côté d'un
+[00:10:57] côté OpenBSD qui est ultra simple et qui
+[00:10:59] est vraiment dans l'idée que tout doit
+[00:11:00] être simple et
+[00:11:01] tu devrais limite pas toucher la conf et
+[00:11:02] ça devrait marcher out of the box. Et de
+[00:11:04] l'autre côté Sendmail qui était le
+[00:11:05] serveur par défaut de ce truc-là et tu
+[00:11:07] dis ouais tu as un problème de de il y a
+[00:11:09] il y a un truc qui va pas entre les
+[00:11:10] deux, quoi.
+[00:11:11] Et
+[00:11:12] et le protocole s'appelle Simple Mail
+[00:11:13] Transfer Protocol.
+[00:11:16] Il y a peut-être moyen de faire un truc
+[00:11:17] simple sur le Simple Mail Transfer. J'ai
+[00:11:19] j'ai
+[00:11:20] j'ai appelé un pote, un pote qui bosse
+[00:11:21] avec nous maintenant, Antoine.
+[00:11:22] Oui.
+[00:11:23] Je lui dis tu sais quoi, on va aller au
+[00:11:23] pub
+[00:11:26] J'ai besoin d'un cerveau, j'ai besoin
+[00:11:27] d'un canard de de debug là et je vais
+[00:11:28] faire un truc. Donc je dis je discute
+[00:11:30] avec lui de ça, il me bon, il me regarde
+[00:11:32] en mode, ouais, c'est c'est con comme
+[00:11:33] idée, fais pas ça. Et euh et puis bah le
+[00:11:35] lendemain, je me fais une petite session
+[00:11:37] euh tout seul, mon laptop au pub, une
+[00:11:39] nuit de venir après et puis je tu vois,
+[00:11:40] je fais un poc d'un d'un serveur de mail
+[00:11:42] simple. Je me dis à la fin du tu vois,
+[00:11:44] de ma fin de session, 4h avec des
+[00:11:46] petites bières, un peu un peu ivre, j'ai
+[00:11:48] un truc qui marche.
+[00:11:49] Sans IA. Ah bah oui, il y avait pas d'IA
+[00:11:51] à l'époque.
+[00:11:51] Euh et j'ai euh j'ai ce truc qui marche
+[00:11:53] et je me dis en fait euh j'ai un fichier
+[00:11:54] de conf de trois lignes et ça marche
+[00:11:56] quoi.
+[00:11:57] Et après je vais devoir rentrer chez moi
+[00:11:58] et configurer l'autre bousin là.
+[00:12:00] Donc je me suis dit bah je fais ça et
+[00:12:01] puis on verra bien où ça me mène. Et euh
+[00:12:03] et 1 an après euh bah tu vois, j'étais
+[00:12:05] avec Pierre-Yves qui était mon mentor
+[00:12:06] chez Open. Euh à l'époque, j'étais pas
+[00:12:07] encore commiteur, je commence à blaguer
+[00:12:10] enfin une petite blague là sur les euh
+[00:12:11] sur les mailing lists. Je dis j'ai un
+[00:12:13] super projet, il s'appelle Proc Stat D,
+[00:12:14] Proc Stat. Euh qui permettait de
+[00:12:16] monitorer des process.
+[00:12:18] Et euh et lui ça le fait marrer, il me
+[00:12:20] fait euh "Bah, tu veux pas ?"
+[00:12:22] C'est venu comme ça. Et en fait, il a vu
+[00:12:24] que je bossais sur ça et on on voit, on
+[00:12:25] s'est fait des petites sessions et ça a
+[00:12:26] été commité genre très vite après quoi.
+[00:12:27] OK. Alors pour info, peut-être euh bon,
+[00:12:29] si jamais pour ceux qui ont pas le
+[00:12:30] contexte quand même, Open BSD, c'est
+[00:12:32] aussi le maintenant de Open SSH.
+[00:12:34] Et Open SSH, c'est le serveur SSH enfin
+[00:12:37] SSHD, c'est le serveur SSH
+[00:12:39] de tout le monde.
+[00:12:39] qui sécurise tout le monde quoi, voilà.
+[00:12:41] Donc c'est tu vois, arriver et dire
+[00:12:43] bonjour Open SMTD,
+[00:12:45] c'est bonjour euh voilà.
+[00:12:47] Mais pas que, tu as énormément de
+[00:12:48] librairies qui ont été reprises d'Open
+[00:12:50] et qui sont utilisées aujourd'hui et
+[00:12:51] elles sont la base de sont la base de
+[00:12:53] as qui sont des des vrais succès, tu en
+[00:12:54] as qui sont des échecs euh tout ça.
+[00:12:56] Open SSL, c'est Open BSD aussi, ?
+[00:12:57] Non non non, alors
+[00:12:59] Tu vois, c'est comme Open SSL, c'est pas
+[00:13:00] Open BSD.
+[00:13:01] Non euh non, il me semblait qu'il y
+[00:13:02] avait eu un truc euh il y avait une
+[00:13:03] histoire avec Open SSL et Open BSD que
+[00:13:04] il y avait une free tail ou un truc
+[00:13:05] comme ça.
+[00:13:06] Ouais, alors en fait, ce qui s'est
+[00:13:07] passé, c'est que tu veux tu as euh c'est
+[00:13:09] quoi, c'était Heartbleed, euh la
+[00:13:10] vulnérabilité qui a qui a pété le monde.
+[00:13:12] Et euh et en fait, on on tout le monde
+[00:13:14] est contraint d'utiliser Open SSL, je
+[00:13:15] veux dire, c'est une brique majeure
+[00:13:16] d'Internet, tu vois, je sais pas, XKCD,
+[00:13:18] le le dessin là.
+[00:13:19] C'est la petite brique au milieu de tout
+[00:13:21] ça.
+[00:13:21] Tu regardes le truc, tu tu regardes la
+[00:13:23] qualité du code, ? Tu regardes le le le
+[00:13:26] mec a réinventé la roue sur 4000 trucs,
+[00:13:27] il a réimplémenté des fonctions, tu
+[00:13:29] sais, comme les PII my quelque chose, my
+[00:13:30] PII, my machin.
+[00:13:32] Et en fait, tu tu as comme problème que
+[00:13:35] il t'explique c'est qu'il est pas
+[00:13:36] financé, il est pas supporté, tu vois,
+[00:13:38] il est tout seul dans son garage à faire
+[00:13:39] ce truc-là qui est utilisé par la terre
+[00:13:40] entière.
+[00:13:41] Et euh et au final, il pourra jamais
+[00:13:43] atteindre un niveau de qualité sans être
+[00:13:45] aidé, soutenu.
+[00:13:47] Et tu regardes OpenBSD qui a une
+[00:13:48] philosophie de tu réimplémentes pas
+[00:13:49] n'importe quoi, on a fait on a fait un
+[00:13:50] malloc dans la libc qui est ultra vénère
+[00:13:52] et qui est censé euh spot plein plein
+[00:13:54] d'erreurs. Et toi, tu as toi, tu
+[00:13:56] bypasses ce truc-là avec tes
+[00:13:57] propre malloc.
+[00:13:58] Donc déjà, on va on va commencer à
+[00:13:59] cleaner ton truc. Puis en fait, le mec
+[00:14:00] arrive pas à suivre la cadence à
+[00:14:01] laquelle toi tu tu produis
+[00:14:03] tu vois. Tu as toute une équipe qui est
+[00:14:05] en train de refaire tu vois, refaire
+[00:14:06] toute la enfin toute la base du système,
+[00:14:08] partout où tu as OpenSSL s'assurer qu'on
+[00:14:10] fait les bons calls, tu vois. Et et euh
+[00:14:12] et au final, on fait bon, en fait, il va
+[00:14:14] jamais merger ce qu'on est en train de
+[00:14:14] faire.
+[00:14:16] On faisant LibreSSL et on on réduit le
+[00:14:17] scope, on fait vraiment que ça
+[00:14:18] C'est LibreSSL, d'accord. Et Boring
+[00:14:20] c'est Google.
+[00:14:21] Et Boring c'est
+[00:14:21] BoringSSL, c'est Google.
+[00:14:22] Et et donc justement, donc euh toi, donc
+[00:14:24] tu es sur OpenBSD depuis euh tant de
+[00:14:26] temps, commiteur, et euh tu t'en tu et
+[00:14:29] j'aime bien tu sais, c'est euh et le
+[00:14:30] truc qu'il dit c'est code drunk, edit
+[00:14:32] sober, tu vois. Euh écris le code euh on
+[00:14:35] va dire éméché, mais euh édite-le d'une
+[00:14:37] manière sobre. Mais apparemment, toi
+[00:14:38] non, tu avais pas besoin, ça marchait
+[00:14:39] déjà.
+[00:14:40] Bah si, il a dit quatre bières.
+[00:14:41] J'ai quatre bières, tu vois.
+[00:14:42] Éméché, mais
+[00:14:43] Éméché, éméché, tu vois, éméché.
+[00:14:44] J'étais joyeux.
+[00:14:45] Éméché et moi, j'ai une question, c'est
+[00:14:46] sur le backup, c'est pareil. Tu te dis
+[00:14:48] OK, il faut que je le fasse.
+[00:14:49] Ouais, c'est bah c'est
+[00:14:50] C'est pour rigoler.
+[00:14:50] J'ai un weekend, quoi. C'est en fait,
+[00:14:52] c'est Au moment où je commence un projet
+[00:14:53] à la base
+[00:14:55] Ouais, on
+[00:14:55] Ils sont pas mal tes weekends à faire
+[00:14:56] ça.
+[00:14:57] Une industrie de 3 DC.
+[00:14:58] C'est impressionnant à voir. C'est
+[00:14:59] impressionnant à voir.
+[00:15:00] Je vais passer un weekend, tu vas voir.
+[00:15:02] On va être en trop de bière. Le prochain
+[00:15:03] modèle s'appelle Gilles.
+[00:15:04] Ils avaient Claude, maintenant ils vont
+[00:15:06] l'appeler Gilles.
+[00:15:07] Ah tu vois, vous avez tous des projets
+[00:15:08] que vous avez commencé sans savoir si
+[00:15:09] c'est un projet sérieux, ?
+[00:15:10] Bah oui.
+[00:15:11] Ouais, bah celui-là d'ailleurs.
+[00:15:15] Celui-là.
+[00:15:16] Je rappelle quand même pour un pour
+[00:15:17] mettre un peu d'ambiance qu'il le dira
+[00:15:18] jamais, il a réussi à faire de les être
+[00:15:20] dans les 50 top
+[00:15:21] top commiteurs sur GitHub.
+[00:15:23] Ah ça se ça se perd en étant assidu à ce
+[00:15:25] truc-là.
+[00:15:27] Enfin après moi j'ai vu les commites
+[00:15:28] hein. Wip wip
+[00:15:31] Tibo wip wip Tibo. Donc euh bon
+[00:15:33] Synchronize
+[00:15:34] Synchronize
+[00:15:36] Add moins A, tu vois.
+[00:15:37] C'est cool parce que je mettrai plein
+[00:15:38] d'annotations pour que les gens suivent.
+[00:15:41] Et donc OK. Et tu te dis parce que je tu
+[00:15:43] voulais tester euh tu voulais apprendre
+[00:15:44] quelque chose quoi.
+[00:15:45] un truc quoi. Et en fait le Enfin si tu
+[00:15:47] regardes la la majeure partie des repos
+[00:15:48] que je fais il y a des des âneries enfin
+[00:15:49] il y a des trucs qui n'ont que comme
+[00:15:51] intérêt d'apprendre un truc en fait. Et
+[00:15:52] tu sais pas ça se trouve c'est c'est la
+[00:15:53] prochaine boîte qu'on va monter, tu
+[00:15:54] vois. Mais euh mais en fait sur le
+[00:15:56] moment c'est plus euh je je veux voir en
+[00:15:58] fait si je comprends bien la logique
+[00:15:59] derrière, je veux voir les implications
+[00:16:00] de ce truc-là. C'est bien d'avoir lu le
+[00:16:01] papier, c'est bien d'avoir tu vois lu
+[00:16:03] une page Wikipédia mais en réalité tant
+[00:16:04] que tu as pas internalisé ce qu'il y a
+[00:16:05] derrière, tu sais pas quoi. Et euh il y
+[00:16:07] a ce
+[00:16:08] bah ces algos qui ont l'air super mais
+[00:16:10] en fait tant que je les ai pas vu
+[00:16:11] fonctionner, tant que je vois pas les
+[00:16:12] limites du truc, euh il est super sur
+[00:16:14] papier quoi.
+[00:16:15] Et et ça part vraiment de ça et de euh
+[00:16:17] après tu vois le projet backup ça pousse
+[00:16:19] ça touche à la crypto ça touche à la
+[00:16:20] compression ça touche au chunking. C'est
+[00:16:22] trois films sur lesquels jamais tu
+[00:16:24] bosses en vrai. Enfin il y a il y a il y
+[00:16:25] a peu de boîtes où tu vas dire je vais
+[00:16:26] vraiment faire de la crypto. Si tu veux
+[00:16:27] faire de la crypto c'est euh les
+[00:16:28] militaires ou alors ou ou le bancaire et
+[00:16:30] encore le bancaire c'est un problème de
+[00:16:32] un problème de spec quoi. Si tu veux
+[00:16:33] vraiment dire tiens je vais je vais
+[00:16:35] prendre un cryptographe pour bosser avec
+[00:16:36] nous ce qu'on a fait, tu vois. Euh pour
+[00:16:37] aller euh chercher le le meilleur de ce
+[00:16:39] que tu pourrais faire, il y a pas 50
+[00:16:41] projets où tu colles ça en vrai.
+[00:16:42] OK.
+[00:16:42] Ça a toujours été ton truc toi la la
+[00:16:44] cryptographie.
+[00:16:45] Ouais cryptographie Ah oui.
+[00:16:47] Ah même temps graphie
+[00:16:49] Aujourd'hui ouais.
+[00:16:50] Crypto oui pour toi c'est cryptographie.
+[00:16:52] Donc donc là on là on a un black wizard,
+[00:16:54] le vol 70 tu vois un truc euh tu vois
+[00:16:56] Est-ce qu'on est-ce qu'on est-ce qu'on
+[00:16:57] est-ce qu'on peut dire ton pseudo de
+[00:16:58] l'époque pour ceux qui ont
+[00:16:59] tout.
+[00:17:00] D'accord OK. Parce que bon il avait un
+[00:17:01] pseudo évidemment comme tout le monde.
+[00:17:02] mais oui mais bon il
+[00:17:03] Et comme tout le monde maintenant il a
+[00:17:04] honte. Moi aussi j'ai honte.
+[00:17:06] Il était connu Il était connu un peu sur
+[00:17:08] la scène quoi.
+[00:17:08] Ouais c'est ça mais bon elle a
+[00:17:10] D'ailleurs c'est comme ça que je l'ai
+[00:17:10] connu euh Gilles. J'ai connu deux Gilles
+[00:17:13] avant de connaître Gilles.
+[00:17:13] Et puis Interpol cherche toujours
+[00:17:15] Voilà
+[00:17:16] donc donc voilà.
+[00:17:17] Vous vous êtes rencontrés à ?
+[00:17:18] C'est encore la mafia Epitech.
+[00:17:19] C'est la promo
+[00:17:21] 2005 et la promo 2006.
+[00:17:21] OK, donc Epitech mafia.
+[00:17:23] Mais vous avez travaillé ensemble à ce ?
+[00:17:25] Non.
+[00:17:26] Non, avant.
+[00:17:26] travaillé ensemble avant, ouais.
+[00:17:27] OK, vous avez travaillé chez qui ?
+[00:17:29] Euh, Ranta et Vipi, les deux.
+[00:17:31] Ranta et Vipi, ouais.
+[00:17:32] D'accord, donc c'est
+[00:17:33] On a eu des expériences communes et on
+[00:17:34] s'est retrouvés plusieurs fois en fait
+[00:17:35] sur
+[00:17:35] C'est quoi ?
+[00:17:36] Euh, Ranta c'est une des boîtes
+[00:17:39] euh, une des premières boîtes internet,
+[00:17:40] je pense, qui faisait un peu de tout,
+[00:17:41] qui faisait du marketing, des télécoms,
+[00:17:43] du bancaire. Euh, chez Ranta, on a créé
+[00:17:45] la première Fintech qui s'appelait B2B
+[00:17:47] qui a eu un agrément de la Banque de
+[00:17:48] France.
+[00:17:49] Euh, toi, je crois que tu avais rejoint
+[00:17:50] sur la partie télécom.
+[00:17:51] Télécom, ouais.
+[00:17:52] Exactement. Et euh,
+[00:17:54] dire, l'histoire elle est folle.
+[00:17:56] Après quand tu te seras présenté,
+[00:17:57] monsieur.
+[00:17:58] L'histoire, ouais, l'histoire est ?
+[00:17:59] Mais oui, tu as oublié, mais l'histoire
+[00:18:00] est folle.
+[00:18:01] Vas-y, raconte l'histoire.
+[00:18:02] Raconte l'histoire, c'est l'histoire qui
+[00:18:02] est folle.
+[00:18:03] Non, en fait, je venais de Donc je Moi,
+[00:18:05] j'ai bougé à Nantes quand j'ai quitté
+[00:18:06] Epitech et ras-le-bol de Paris, je suis
+[00:18:07] parti euh à Nantes.
+[00:18:08] En en région.
+[00:18:09] En région, en en province.
+[00:18:11] Loin, quoi.
+[00:18:12] Euh, et euh et puis à un moment, j'ai
+[00:18:13] euh j'ai Ben, il y a Google
+[00:18:15] qui appelle tous les ans euh tous les
+[00:18:16] développeurs d'Open pour proposer des
+[00:18:17] recrutements et puis je leur dis ils me
+[00:18:18] demandent ce que je fais, je dis "Ouais,
+[00:18:19] je travaille dans l'éducation, je
+[00:18:20] travaille à Epitech
+[00:18:22] Moi, c'était un un job presque
+[00:18:23] alimentaire le temps de monter mes
+[00:18:25] projets, tu vois. Et ils me font "Ah,
+[00:18:26] vous avez quitté ?" J'ai fait !" Alors,
+[00:18:28] un an après, j'ai quitté l'industrie, je
+[00:18:30] retourne tout de suite à Paris et je
+[00:18:31] verrai quand je retrouve un truc. Et en
+[00:18:32] fait, je venais de rejoindre une boîte
+[00:18:34] euh Scality qui fait du stockage
+[00:18:35] distribué et qui était vraiment cool, je
+[00:18:37] les ai rejoints à la
+[00:18:37] C'est cool, ouais. Ouais.
+[00:18:38] Extrêmement cool euh expérience. 3
+[00:18:40] semaines après que je les rejoigne, ils
+[00:18:41] me contactent, ils me font "Tu veux pas
+[00:18:42] me rejoindre à Ranta ?" Je fais "Je
+[00:18:44] viens d'arriver, c'est un peu c'est un
+[00:18:45] peu short, c'est puis c'est bien ce que
+[00:18:46] je fais, tu vois." Et en fait, tu tu
+[00:18:48] m'as relancé genre 6 mois après et 1 an
+[00:18:50] après. Et au bout d'un an, il me fait
+[00:18:51] euh "Tu viens et on on veut que tu
+[00:18:53] bosses sur SMTPD." Donc
+[00:18:54] Et là, je me dis "Ah, les projets tous
+[00:18:56] les soirs, je bosse dessus, là je
+[00:18:57] pourrais bosser dessus la journée euh en
+[00:18:59] job, en fait."
+[00:19:00] C'est quand même cool.
+[00:19:01] Donc je fais "Bon, euh c'est quoi les ?"
+[00:19:02] Il me fait "Ben, dis-moi les tiennes."
+[00:19:04] Bon ben, tu prends mes binômes avec qui
+[00:19:05] on va bosser, quoi. Avec qui on bosse,
+[00:19:06] en fait. Du coup, on a recruté Eric qui
+[00:19:08] bosse avec nous aujourd'hui aussi.
+[00:19:10] Euh, qui qui t'a fait sur ça quoi.
+[00:19:12] Pro-tip recrutement, toujours recruter
+[00:19:15] une équipe entière, la team. Ouais. On
+[00:19:17] pourrait vous raconter une histoire
+[00:19:17] marrante comme ça sur la team entière
+[00:19:19] dans un pays en plus.
+[00:19:20] Mais mais ce qui est ce qui est ouf
+[00:19:21] c'est qu'on voit que l'entrepreneuriat
+[00:19:23] en tout cas au moins d'un peu du tech
+[00:19:24] c'est aussi des relations qui ont duré,
+[00:19:26] parfois c'est de l'amitié, parfois c'est
+[00:19:27] Enfin non mais ce que je veux dire c'est
+[00:19:28] ça vient de loin quoi, c'est pas deux
+[00:19:30] mecs qui se rencontrent C'est pas le
+[00:19:31] Tinder de l'entrepreneur quoi, tu vois,
+[00:19:33] c'est des gens qui travaillent ensemble
+[00:19:34] depuis longtemps quoi, tu vois.
+[00:19:38] Tu te rappelles pas il y a 10 ans il y
+[00:19:39] avait ces mecs
+[00:19:40] Oui oui oui
+[00:19:41] en 2 heures ou 3
+[00:19:42] Ça c'est l'époque C'est l'époque de des
+[00:19:44] débuts de l'écosystème parisien où tu
+[00:19:45] avais les CTO stagiaires et tout
+[00:19:49] la première raison d'échec d'une boîte
+[00:19:50] je crois c'est la
+[00:19:51] la séparation des founders en fait.
+[00:19:53] Bah bien sûr.
+[00:19:54] Donc au final l'entrepreneuriat tu as
+[00:19:55] quand même intérêt à bien connaître les
+[00:19:56] gens de qui tu avec qui tu t'entoures
+[00:19:58] quoi, c'est c'est assez fondamental.
+[00:19:59] on s'est prévenus en montant placard
+[00:20:00] qu'on était un couple en fait, donc ça
+[00:20:02] passe.
+[00:20:03] Non mais en fait ceci étant dit on monte
+[00:20:05] dans le placard
+[00:20:05] Souvent souvent tu tu peux passer plus
+[00:20:07] de temps avec les gens avec qui tu
+[00:20:08] bosses qu'avec ta ta femme
+[00:20:10] Euh exactement.
+[00:20:11] la métrique c'est est-ce que c'est le
+[00:20:12] couple de founders qui va se séparer ou
+[00:20:14] le mari et la femme qui vont se séparer
+[00:20:16] avant, voilà, c'est ça la métrique.
+[00:20:17] C'est parce que je crois que c'est un
+[00:20:18] des deux.
+[00:20:19] Je crois que c'est 50 % des
+[00:20:20] entrepreneurs qui se séparent
+[00:20:22] Et donc toi vous vous êtes rencontrés
+[00:20:23] donc
+[00:20:24] rencontrés à l'Epitech, on a travaillé
+[00:20:25] ensemble chez Rentabiliweb qui est
+[00:20:27] devenu Dalenys qui s'est fait racheter
+[00:20:28] par Natixis. Euh moi entre-temps je suis
+[00:20:31] ?
+[00:20:31] Exactement ouais.
+[00:20:32] Mais surtout Julien euh particulièrement
+[00:20:34] à l'Epitech c'était euh le root de
+[00:20:36] l'Epitech.
+[00:20:37] D'accord.
+[00:20:37] Il était euh le root du bocal.
+[00:20:39] Exactement. Ah il y a un root quoi.
+[00:20:43] Ah ouais ouais, c'était le
+[00:20:45] C'était au haut de la pyramide.
+[00:20:46] Mais d'ailleurs Thierry dont on a parlé
+[00:20:48] tout à l'heure était aussi Pardon.
+[00:20:49] Il y avait plusieurs roots au bocal ou
+[00:20:51] tu as un ?
+[00:20:51] Non, tu avais toujours trois roots. Tu
+[00:20:55] avais après évidemment euh bah Nicolas
+[00:20:56] Sadirac qui était le root des roots. Euh
+[00:20:58] et généralement tu en avais un qui avait
+[00:21:00] tendance à toujours euh bah gérer la
+[00:21:02] boutique quand il était pas là. Euh dont
+[00:21:05] j'ai fait partie donc voilà, c'est
+[00:21:07] c'était une époque folle.
+[00:21:08] Et donc, vous tra- vous travaillez
+[00:21:10] ensemble à Rentabiliweb à Vipi. Toi, tu
+[00:21:12] étais à Vipi, tu étais tout en haut de
+[00:21:13] la de la tech.
+[00:21:15] Ah oui, oui, moi je suis rentré, je
+[00:21:16] ouais, je Jacques-Antoine qui m'a appelé
+[00:21:18] pour
+[00:21:19] rejoindre la tech de Vipi et
+[00:21:22] et développer la tech de Vipi.
+[00:21:23] été CTO du groupe tout de suite ou non,
+[00:21:24] tu as monté
+[00:21:24] Non, alors j'étais Non, alors c'est chez
+[00:21:26] Rentabiliweb où j'ai eu la chance où
+[00:21:27] j'ai eu Jean-Baptiste de Croixvergnier
+[00:21:28] qui m'a fait euh
+[00:21:30] euh une confiance hyper importante et
+[00:21:32] qui m'a Je suis vraiment rentré en tant
+[00:21:34] que sysadmin et j'ai fini R&D CTO du
+[00:21:36] groupe. Euh une super expérience et non,
+[00:21:39] chez Vipi, je suis rentré directement
+[00:21:40] comme CTO du groupe, ouais.
+[00:21:41] Et et tu as rien fait entre Tu as tu as
+[00:21:42] fait Rentabiliweb et directement ?
+[00:21:43] Ouais, je suis j'ai une grosse fidélité,
+[00:21:45] 8 ans, 8 ans.
+[00:21:47] C'est
+[00:21:47] C'est en fait, c'était Jacques-Antoine
+[00:21:48] Granjon qui était dans un pub et au bout
+[00:21:50] de quelques bières, il a dit
+[00:21:54] Open Julien Monjarret.
+[00:21:55] Je pourrais raconter une histoire comme
+[00:21:57] ça.
+[00:21:57] Rentabiliweb, Vipi, Placard, c'est que
+[00:21:59] crescendo, ouais.
+[00:22:00] Je regarde vos émissions régulièrement
+[00:22:01] et Alors, déjà, la très mal nommée
+[00:22:04] émission sur la souveraineté. Ce-
+[00:22:05] celui-là, euh il y a quelques semaines,
+[00:22:08] alors je On utilise systématiquement
+[00:22:10] dans notre wording commercial autonomie
+[00:22:12] stratégique parce que Médi m'a fait
+[00:22:14] remarquer à raison que souveraineté ça
+[00:22:16] posait un certain nombre de problèmes.
+[00:22:17] Alors, je je remarque Les conseils
+[00:22:19] donnés aux autres ne s'appliquent pas à
+[00:22:21] soi-même étant donné que vous avez
+[00:22:21] appelé votre votre votre votre votre
+[00:22:24] émission sur la souveraineté française.
+[00:22:26] Euh non, mais on s'est on s'est dit avec
+[00:22:27] Gilles que vous aviez pas parlé
+[00:22:29] finalement de d'un des assets les plus
+[00:22:31] importants des boîtes ou en tout cas le
+[00:22:32] moins fongible des boîtes qui est la
+[00:22:33] donnée. Euh
+[00:22:35] Et tu sais ?
+[00:22:36] Parce qu'on s'est dit qu'on allait On
+[00:22:38] allait pas préempter quand même
+[00:22:40] Tu vois, la boîte de la raison. La
+[00:22:41] garder en backup.
+[00:22:42] Voilà, moi je moi je propose déjà avant
+[00:22:44] de commencer de de se dire ce serait
+[00:22:46] quoi la note sur aujourd'hui la
+[00:22:48] souveraineté des données dans les ?
+[00:22:49] Ah, hyper facile. Tu demandes à JB, il
+[00:22:50] va te mettre
+[00:22:51] Alors, non, vas-y JB parce que JB JB JB
+[00:22:53] fournit les talons.
+[00:22:55] 2 sur 10. Franchement, c'est
+[00:22:56] catastrophique. On est
+[00:22:57] Je suis d'accord.
+[00:22:58] On est nul. Enfin, je veux dire, et par
+[00:22:59] exemple,
+[00:23:01] et et je l'ai vu de l'autre côté parce
+[00:23:02] que donc moi j'ai été CTO de de Scaleway
+[00:23:04] et euh bah backup tout le monde veut
+[00:23:06] Veeam. Et quand tu regardes Veeam, c'est
+[00:23:07] une solution mais c'est une naze.
+[00:23:09] Alors attention Veeam V I I M
+[00:23:10] V E E A M V E E A M
+[00:23:12] qui vont ?
+[00:23:13] Ah oui. Et et et en fait et les gens tu
+[00:23:15] te rends compte les gens ils font ils
+[00:23:17] ont d'abord ce que je leur demande si
+[00:23:18] ils font du backup tu te rends compte et
+[00:23:20] d'ailleurs quand on chez Vente-Privée
+[00:23:22] euh tu tu te souviens c'est très
+[00:23:23] difficile de faire comprendre à tout le
+[00:23:24] monde qu'il faut tout backuper. Et ils
+[00:23:26] te disent "Ah ben non j'ai pas besoin de
+[00:23:27] backuper ça." et surtout après euh
+[00:23:29] stockent sur du S3 que c'est pas
+[00:23:31] chiffré, ils savent pas où c'en est.
+[00:23:32] Enfin les solutions de backup elles sont
+[00:23:34] très très chères et souvent elles sont
+[00:23:35] très très chères et elles fonctionnent
+[00:23:36] pas. Et en plus les solutions c'est du
+[00:23:38] Dell et c'est du Veeam.
+[00:23:39] Non mais même si tu step back parce que
+[00:23:41] là tu m'as scoré le backup mais si tu
+[00:23:42] scores le l'indice de souveraineté et
+[00:23:44] d'autonomie des boîtes en matière de
+[00:23:45] données.
+[00:23:46] Alors là c'est encore pire parce que si
+[00:23:47] tu vas Enfin tu vois quand tu quand tu
+[00:23:49] regardes les les gros datasets les gens
+[00:23:51] ils utilisent BigQuery BigQuery hein
+[00:23:53] pour pour avoir utilisé c'est c'est
+[00:23:55] génial mais vraiment euh ah tu as tu as
+[00:23:57] C'est cher.
+[00:23:58] C'est très cher et ça augmente de prix
+[00:24:00] et ça a augmenté et ça réaugmente
+[00:24:01] bientôt là pour ceux qui regardent.
+[00:24:03] Et ça te crée un niveau de dépendance de
+[00:24:04] dingue.
+[00:24:04] Mais surtout c'est ça c'est que tu es
+[00:24:06] locké c'est-à-dire que tu mets tes
+[00:24:07] données euh tu as l'ingress qui fait que
+[00:24:09] tu peux jamais ressortir tes données.
+[00:24:10] Euh c'est-à-dire que bah par exemple euh
+[00:24:12] je connais une boîte là ils avaient ils
+[00:24:13] m'ont dit qu'ils avaient 800 Téra euh de
+[00:24:15] données dans BigQuery ils ont regardé la
+[00:24:17] facture et en fait la facture elle était
+[00:24:19] à plusieurs quasiment millions pour
+[00:24:21] ressortir toutes les données.
+[00:24:22] c'est l'ingress l'ingress vous ?
+[00:24:23] Oui l'ingress
+[00:24:24] Ouais c'est le c'est c'est le coût de
+[00:24:25] réseau sortant.
+[00:24:26] C'est l'exit tax quoi.
+[00:24:27] C'est l'exit tax.
+[00:24:28] Contrairement à l'ingress qui est le
+[00:24:29] coût de réseau entrant.
+[00:24:31] Oui c'est ça.
+[00:24:32] Donc
+[00:24:32] et au-dessus tu as quelques boîtes du
+[00:24:34] Snowflake du euh du Databricks et en
+[00:24:38] fait ce qui est très très compliqué
+[00:24:39] c'est que tout le monde te dit je suis
+[00:24:40] une plateforme de data. Ça c'est génial
+[00:24:42] et en fait c'est incompréhensible. Ah
+[00:24:44] non mais moi tu comprends moi je suis un
+[00:24:45] data lake moi un data warehouse un data
+[00:24:48] operator et cetera. Et en fait ils
+[00:24:49] utilisent Tout le monde te dit qu'il
+[00:24:51] fait tout de fait tout le monde ne fait
+[00:24:53] pas tout. Euh ça coûte très très cher et
+[00:24:55] une fois que tu as mis tes données en
+[00:24:56] fait tu peux jamais les ressortir parce
+[00:24:58] que c'est comme ça qu'il te il te il te
+[00:24:59] lock-in et ils font énormément de
+[00:25:00] business.
+[00:25:01] Et sur la partie backup, c'est encore
+[00:25:03] pire, c'est qu'en fait les gens ils ils
+[00:25:04] c'est à la fin qu'ils se disent "Oh là
+[00:25:06] !" parce que parce que quelqu'un au
+[00:25:07] marketing leur a dit "Il faut avoir une
+[00:25:09] ISO 9001, 14001, 27001." dedans il y a
+[00:25:12] un un mot backup et là ils ouvrent le
+[00:25:13] backup en disant "Ouais, ça va être une
+[00:25:14] petite case à cocher." et là ils sont
+[00:25:16] partis sur un plan de 4 ans euh parce
+[00:25:18] que c'est monstrueux.
+[00:25:19] Souvent ils la cochent.
+[00:25:21] Ah oui, c'est vrai, ils la cochent
+[00:25:22] d'abord.
+[00:25:22] Ouais, ils la cochent d'abord en disant
+[00:25:23] "Bon, alors on va rassurer tout le monde
+[00:25:25] c'est fait." alors que rien du tout.
+[00:25:26] Mais alors il y a il y a un truc quand
+[00:25:27] même qui est quand même une question je
+[00:25:28] pense que notre notre audience se pose,
+[00:25:30] c'est Julien Gilles,
+[00:25:32] vous êtes trop chers ou vous ne
+[00:25:34] fonctionnez ?
+[00:25:35] Vous vous situez où sur le spectre du ?
+[00:25:37] Alors, on ne fonctionne pas et on est
+[00:25:39] trop chers.
+[00:25:40] Voilà, ouais, bah c'est bien.
+[00:25:41] Exactement, c'est
+[00:25:41] C'est la c'est la c'est la recette du
+[00:25:42] succès à la française.
+[00:25:44] Backup avec plan
+[00:25:45] Dans ce domaine, c'est la recette du
+[00:25:46] succès, j'ai j'ai fait comprendre.
+[00:25:48] Ce qui est important, c'est que en fait,
+[00:25:50] c'est ça va être surtout la question,
+[00:25:52] c'est trop jeune, c'est qu'en fait tu as
+[00:25:53] besoin, tu as tellement de de moteurs,
+[00:25:56] de de de flux de données dans dans les
+[00:25:59] dans les sociétés qu'en fait il te faut
+[00:26:00] t'intégrer partout et tu peux même pas
+[00:26:02] le faire tout seul. Il faut des
+[00:26:03] intégrateurs, il faut des aides, il faut
+[00:26:05] des partenaires et ça c'est très long à
+[00:26:07] construire.
+[00:26:07] Justement, est-ce que tu peux nous
+[00:26:07] refaire un un
+[00:26:09] un repoint sur l'enjeu du backup
+[00:26:11] aujourd'hui, les pratiques, mais surtout
+[00:26:12] l'enjeu tu vois
+[00:26:13] Ouais, je je repars de la de l'enjeu sur
+[00:26:15] la souveraineté sur la l'autonomie, on
+[00:26:16] va dire, sur les données et après
+[00:26:19] Non mais c'est autonomie stra- ça vient
+[00:26:20] de lui, autonomie stratégique.
+[00:26:21] Ça va faire des bugs avec ça.
+[00:26:22] Ouais.
+[00:26:23] Non, le le sujet le sujet d'autonomie
+[00:26:24] stratégique, c'est aujourd'hui la
+[00:26:26] plupart des entreprises euh ont toutes
+[00:26:28] leurs données stockées au même endroit,
+[00:26:30] on va dire, règle générale, hein, qui
+[00:26:31] est évidemment vaut ce qu'elle vaut, il
+[00:26:33] y a il y a des évidemment des gens qui
+[00:26:35] font les choses très bien. Euh et euh ça
+[00:26:37] pose un certain nombre de problèmes. Le
+[00:26:38] premier problème, c'est tout bêtement un
+[00:26:39] problème de négoce avec les
+[00:26:41] fournisseurs. Du moment quand tu as
+[00:26:42] toutes tes données au même endroit et
+[00:26:43] que tu veux renouveler ton contrat, euh
+[00:26:45] le fournisseur sait très bien que tu es
+[00:26:46] piégé et étant donné que tu es piégé,
+[00:26:48] euh il a la main sur le prix. Euh le
+[00:26:50] deuxième sujet que ça pose euh et qui
+[00:26:52] est tout aussi important, c'est quand tu
+[00:26:53] as toutes tes données au même endroit,
+[00:26:54] si tu les perds à cet endroit, tu perds
+[00:26:56] tout. Et en l'occurrence, ça peut être
+[00:26:58] un cloud provider, un SAS, euh
+[00:27:01] chaussures chez toi.
+[00:27:02] les gens ne se rendent pas compte, c'est
+[00:27:03] que quand toi tu es
+[00:27:05] tu tu fais du cloud ou tu es avec un
+[00:27:06] fournisseur, euh toi tu mets toutes tes
+[00:27:08] données pour euh qui sont des données
+[00:27:10] importantes, mais lui, s'il fait
+[00:27:11] n'importe quoi avec tes données, bah
+[00:27:13] bon, il va te perdre comme client et
+[00:27:15] dans son contrat, ça va être une
+[00:27:16] pénalité, mais toi tu es 0,01 % de son
+[00:27:19] chiffre d'affaires. Donc bah toi, tu as
+[00:27:21] plus que tes yeux pour pleurer et lui,
+[00:27:23] bon bah OK, il a perdu un grand compte,
+[00:27:25] mais c'est pas grave parce qu'en fait,
+[00:27:26] lui, il en a des milliers et des
+[00:27:27] milliers. Donc
+[00:27:28] que contractuellement, lui, il se
+[00:27:30] déresponsabilise. C'est-à-dire que un ce
+[00:27:31] quelque chose que peu de gens savent,
+[00:27:33] c'est quasiment tous les fournisseurs
+[00:27:35] qui traitent ta donnée, qui la stockent,
+[00:27:37] ont une clause qui s'appelle une clause
+[00:27:38] de
+[00:27:39] shared model responsibility, qui veut
+[00:27:41] dire responsabilité partagée, mais quand
+[00:27:43] vous regardez de près, en fait, dans les
+[00:27:44] responsabilités, c'est le client qui a
+[00:27:46] toutes les responsabilités de faire les
+[00:27:47] sauvegardes de ses données. C'est un
+[00:27:49] c'est
+[00:27:49] C'est-à-dire c'est le moyen
+[00:27:50] magnifiquement nommé shared model
+[00:27:52] responsibility, ça veut dire que la
+[00:27:53] responsabilité, elle est chez toi.
+[00:27:55] C'est c'est hyper important, c'est que
+[00:27:56] en fait, euh pour plein de boîtes, en
+[00:27:57] fait, les données, notamment les données
+[00:27:59] de compta, les données de de clients, de
+[00:28:02] CRM et cetera, ça a une valeur
+[00:28:03] incroyable. Moi, quand j'avais 14-15
+[00:28:05] ans, euh ce que je faisais, c'est que je
+[00:28:07] faisais tu sais, j'avais des trucs pour
+[00:28:08] aller récupérer les fichiers effacés. Et
+[00:28:11] et la petite PME d'à côté, tu sais,
+[00:28:12] c'était des des soft euh et la petite de
+[00:28:15] moi, je faisais de l'argent comme ça,
+[00:28:16] sans à coup de 100 francs, 200 francs,
+[00:28:17] je prenais le disque dur, il disait
+[00:28:18] "J'ai effacé ma compta." Et et toi, tu
+[00:28:21] tu étais hyper content, toi, c'était
+[00:28:22] simple, tu branchais ça, c'était tout
+[00:28:24] simple, mais lui, enfin quasiment, il
+[00:28:25] allait t'embrasser, quoi. Je demandais
+[00:28:26] 100 francs, j'aurais pu demander 500 ou
+[00:28:28] 1000 francs. Et en fait, c'est important
+[00:28:29] et les gens se rendent compte de la
+[00:28:31] donnée que quand tu l'as perdue.
+[00:28:32] Moi, j'ai une question parce que le
+[00:28:33] terme backup, il veut dire beaucoup de
+[00:28:35] choses et plein de choses et en même
+[00:28:36] temps, euh bah justement, il veut
+[00:28:37] peut-être dire qu'une seule chose, mais
+[00:28:38] en tout cas, on croit souvent que par
+[00:28:39] exemple, avoir mis toutes mes données
+[00:28:41] chez un opérateur cloud, on se dit que
+[00:28:42] "Ah, il va faire de la réplication,
+[00:28:43] lui." Est-ce que ça c'est du ?
+[00:28:45] Alors,
+[00:28:47] en fait, c'est le c'est toujours pareil,
+[00:28:48] le ce qui compte c'est quel est le
+[00:28:50] risque que tu veux couvrir. Donc on en a
+[00:28:51] mentionné, il y a le fait il y a un
+[00:28:53] risque de de négo de ton contrat, il y a
+[00:28:55] un risque de perte de données. Souvent
+[00:28:57] en fait le risque que tu vas vouloir
+[00:28:58] couvrir, c'est un le premier risque que
+[00:29:00] les gens ont en tête c'est le risque de
+[00:29:01] perte de données. Le risque de perte de
+[00:29:02] données en fait tu as deux grosses
+[00:29:04] causes, ransomware, donc une industrie
+[00:29:06] financée euh enfin une industrie à
+[00:29:08] milliards euh soutenue par des États,
+[00:29:11] euh plusieurs États à travers le monde
+[00:29:13] qui soutiennent. Donc beaucoup de gens
+[00:29:15] s'imaginent euh ransomware un gars dans
+[00:29:17] l'Oural avec sous avec sa capuche
+[00:29:19] derrière son PC, c'est pas ça c'est des
+[00:29:21] entreprises dans des tours modernes avec
+[00:29:23] des fêtes de fin d'année, des RH
+[00:29:26] Mais est-ce qu'ils ont des suites à
+[00:29:26] capuche
+[00:29:28] Est-ce qu'ils ont des suites à ?
+[00:29:29] Alors aussi, mais euh mais c'est par
+[00:29:32] choix. D'accord, c'est ils se cachent de
+[00:29:33] personne. Euh et euh
+[00:29:35] En rançongiciel, s'il vous plaît.
+[00:29:38] ?
+[00:29:39] Oui, ah c'est pas mal.
+[00:29:40] Non mais c'est beau ça.
+[00:29:41] C'est une vraie industrie à plusieurs
+[00:29:42] milliards dont il faut avoir conscience
+[00:29:44] parce qu'elles font partie de
+[00:29:45] l'équilibre du monde d'aujourd'hui,
+[00:29:46] c'est-à-dire que c'est une industrie qui
+[00:29:47] sert aussi à aller euh faire ce qu'on
+[00:29:49] appelle la guerre hybride. Donc aller
+[00:29:51] déstabiliser en fait des pays. Donc ça
+[00:29:53] c'est ça c'est la première cause absolue
+[00:29:56] à laquelle les gens perdent des données.
+[00:29:57] Donc ça ça c'est c'est le premier risque
+[00:29:59] que tu vas essayer de couvrir.
+[00:30:00] Ransomware en rançongiciel, c'est ?
+[00:30:01] C'est une entreprise, une personne, une
+[00:30:02] organisation, un État qui va attaquer un
+[00:30:04] autre organisation, État, entreprise
+[00:30:06] avec deux buts principaux. La première
+[00:30:08] qui est de collecter de la donnée euh
+[00:30:10] qui va être utilisée derrière à des fins
+[00:30:12] de guerre économique ou juste de
+[00:30:13] chantage pour pouvoir aller euh euh bah
+[00:30:16] demander à l'entreprise euh de payer une
+[00:30:18] rançon pour ne pas divulguer les
+[00:30:20] données. Et euh et deuxième objectif,
+[00:30:23] détruire la donnée euh pour pouvoir
+[00:30:25] déstabiliser l'entreprise et
+[00:30:26] éventuellement effectivement lui donner
+[00:30:28] une rançon en échange de lui redonner
+[00:30:29] ses données. Donc c'est ça c'est ça le
+[00:30:31] moteur économique en fait qui nourrit
+[00:30:33] euh cette économie et c'est un c'est un
+[00:30:35] c'est une ligne de business qui croît
+[00:30:36] extrêmement vite, c'est-à-dire que
+[00:30:37] aujourd'hui euh on est dans un monde qui
+[00:30:40] est de moins en moins euh multilatéral,
+[00:30:42] vous le
+[00:30:42] on le on le voit au quotidien et donc ce
+[00:30:45] côté un petit peu
+[00:30:46] prédateur de différents états font que
+[00:30:49] ce cette ligne de business là est une
+[00:30:51] ligne de business extrêmement importante
+[00:30:53] parce qu'elle donne du renseignement,
+[00:30:55] elle permet de déstabiliser, elle génère
+[00:30:57] énormément d'argent. Donc ça c'est la
+[00:30:58] première raison en fait pour laquelle tu
+[00:31:00] vas protéger tes données.
+[00:31:01] adversarial ou en tout cas l'attaque sur
+[00:31:03] ton système.
+[00:31:04] La deuxième raison, c'est parce que bah
+[00:31:05] tout bêtement
+[00:31:07] les données inévitablement finissent par
+[00:31:10] se détruire, un disque dur il perd 100
+[00:31:12] il finit par perdre des données,
+[00:31:13] n'importe quel support sur lequel tu les
+[00:31:15] écris finissent par en fait perdre des
+[00:31:17] données. Alors s'il y a une erreur
+[00:31:18] humaine, s'il y a un agent un peu trop
+[00:31:20] bold innovator qui va passer dessus, bah
+[00:31:22] tu vas perdre des données. Donc ça c'est
+[00:31:24] la deuxième raison majeure. Après tu en
+[00:31:25] as plein d'autres, mais on va dire c'est
+[00:31:27] les deux grosses catégories en fait qui
+[00:31:29] qui sur lesquelles tu vas protéger tes
+[00:31:30] données. Maintenant pour répondre à ta
+[00:31:31] question
+[00:31:33] si tu es chez
+[00:31:34] AWS
+[00:31:36] et que tu te dis je veux me protéger du
+[00:31:38] ransomware ou je veux me protéger en
+[00:31:40] fait du
+[00:31:42] d'une perte de données.
+[00:31:44] En l'occurrence un hyper scaler il est
+[00:31:46] plutôt bon sur la perte de données
+[00:31:47] généralement parce que il a il a il a ce
+[00:31:50] qu'on appelle beaucoup de durabilité
+[00:31:51] donc il va avoir tendance à mettre tes
+[00:31:52] données à plusieurs endroits. Cela étant
+[00:31:55] dit,
+[00:31:56] il y a plusieurs scénarios dans lesquels
+[00:31:57] tu peux perdre tes données.
+[00:31:58] Principalement le principal étant si les
+[00:32:00] hackers récupèrent un compte admin sur
+[00:32:03] cet opérateur et vont mettre en œuvre ce
+[00:32:05] qu'il faut pour détruire tes données. Ça
+[00:32:06] c'est le c'est le le le la la première
+[00:32:08] cause que les gens ont tendance à
+[00:32:10] oublier. C'est c'est c'est la plus
+[00:32:12] facile en fait pour aller détruire des
+[00:32:13] des données.
+[00:32:13] Et récupérer des comptes admin, on a vu
+[00:32:15] récemment avec la messagerie voilà. Donc
+[00:32:17] en fait le truc classique c'est qu'en
+[00:32:19] fait tu as une tu as une clé tu as ta
+[00:32:21] clé admin pour ton S3 ton bucket S3 que
+[00:32:25] tu es soit en local soit tu as été un
+[00:32:27] boulet tu l'as mis sur ton GitHub
+[00:32:28] partagé, ils prennent accès avec un
+[00:32:30] token à ton GitHub où tu as installé un
+[00:32:32] NPM un un paquet vérolé, il va prendre
+[00:32:35] il va uploader ça et donc à ce moment là
+[00:32:37] ils sont admin de ton bucket donc de de
+[00:32:40] de ton espace S3 et là ils font drop et
+[00:32:42] toi tu as plus rien.
+[00:32:43] Même avec le tooling d'IA aujourd'hui,
+[00:32:45] tu as tu as quand même beaucoup de SRE
+[00:32:46] qui font exécuter les tâches et qui se
+[00:32:50] qui se mettent leur token à l'intérieur
+[00:32:52] à la cool.
+[00:32:52] Ouais ça s'est vu hein. Ça s'est vu
+[00:32:53] ouais.
+[00:32:54] Non puis après il y a un risque aussi
+[00:32:55] que les gens mesurent pas, c'est-à-dire
+[00:32:56] que même tu as tu as donné les durables
+[00:32:58] et répliqués, souvent les gens
+[00:32:59] confondent backup et réplication. Donc
+[00:33:02] réplication, tu copies la donnée mais à
+[00:33:04] chaque fois que tu la modifies à un
+[00:33:05] point A, elle est aussi modifiée à un
+[00:33:07] point B. Euh il y a souvent des
+[00:33:08] problèmes de corruption aussi,
+[00:33:09] c'est-à-dire tu as des gros tu as des
+[00:33:10] gros data set en fait sur lequel tu vas
+[00:33:12] aller faire des opérations. Il y a un
+[00:33:13] programme qui se comporte pas de manière
+[00:33:16] raisonnable pour X ou Y raison qui va
+[00:33:18] aller corrompre la donnée, la donnée est
+[00:33:19] immédiatement répliquée. Ça je prends
+[00:33:21] toujours la je prends toujours la
+[00:33:22] l'image de quelle est la donnée la plus
+[00:33:24] importante pour vous à titre ?
+[00:33:26] Mes photos.
+[00:33:27] C'est les photos photos c'est les photos
+[00:33:28] sans hésiter quoi.
+[00:33:29] La plupart aujourd'hui des gens vont se
+[00:33:31] dire j'ai des backups. ?
+[00:33:33] Je mets ça sur Google Photos.
+[00:33:35] Parce que c'est synchronisé avec parce
+[00:33:36] qu'ils vont mettre ça sur Google Photos
+[00:33:37] sur l'iPad. Est-ce que c'est un backup ?
+[00:33:39] Bah non parce que tu te fais péter ton
+[00:33:40] compte euh
+[00:33:41] Alors tu te fais péter ton compte euh
+[00:33:43] ex-boyfriend ex-girlfriend
+[00:33:48] adolescent en rébellion qui prend tes
+[00:33:50] photos qui les supprime. Alors on va me
+[00:33:51] dire bah oui il y a la corbeille. Ah oui
+[00:33:53] mais on va dans la corbeille, on fait
+[00:33:54] supprimer, il y a plus. Il y a un truc
+[00:33:56] aussi célèbre en Angleterre un peu moins
+[00:33:58] en France, c'est vol à l'arraché des
+[00:33:59] téléphones dans la rue, récupère les
+[00:34:01] photos, ils
+[00:34:03] voilà. Donc il y a il y a il y a
+[00:34:06] Ah oui parce que le vol à l'arraché non
+[00:34:07] mais ça
+[00:34:08] Parce qu'en fait le téléphone est
+[00:34:08] déverrouillé le téléphone est
+[00:34:09] déverrouillé. En fait c'est pour ça
+[00:34:10] qu'ils te le volent à l'arraché.
+[00:34:12] Parce qu'en fait
+[00:34:12] Encore une fois, ils ont tes data, tu
+[00:34:14] les as plus et euh et euh bah c'est tu
+[00:34:17] c'est une autre manière de faire de
+[00:34:18] l'extorsion en fait sur sur sur des
+[00:34:20] personnes en fait.
+[00:34:21] Euh et donc non c'est pas un backup donc
+[00:34:23] à un moment donné si tes photos c'est le
+[00:34:24] truc le plus important pour toi, tu peux
+[00:34:26] pas juste trier en et après il y a aussi
+[00:34:28] une autre chose tout bête hein, c'est
+[00:34:29] que ça arrive et nous on l'a vécu avec
+[00:34:32] plusieurs clients que tu es juste un
+[00:34:34] hyper scaler que ce soit d'ailleurs à
+[00:34:35] titre perso sur tes
+[00:34:36] photos ou
+[00:34:38] sur un compte entreprise qui juste fasse
+[00:34:40] une erreur et te détruisent tes données
+[00:34:42] et à ce moment-là tu peux rien tu peux
+[00:34:44] rien il est plus rien ça arrive.
+[00:34:46] Ça arrive rarement mais ça arrive. Il y
+[00:34:47] a des
+[00:34:48] Ça arrive beaucoup plus souvent que les
+[00:34:49] gens pensent.
+[00:34:50] Ouais ça c'est c'est
+[00:34:52] c'est beaucoup plus parce qu'en fait
+[00:34:53] même quand tu dis tu as une durabilité à
+[00:34:55] 99 les volumes de données ils sont
+[00:34:57] tellement gigantesques les gens ne se
+[00:34:59] rendent pas compte mais tu vois tu crois
+[00:35:00] que
+[00:35:01] des photos tout le monde a au moins 100
+[00:35:02] Go de photos hein.
+[00:35:03] Moi tu vois j'ai une anecdote avec un
+[00:35:04] pote qui qui avait ses photos sur Google
+[00:35:06] Photos il il met une vidéo de je sais
+[00:35:08] pas d'un nouvel an un peu arrosé où tu
+[00:35:09] avais une merde une chanson en
+[00:35:11] arrière-plan à la télé il se fait
+[00:35:12] copyright strike et ils ont fermé son
+[00:35:15] Google et puis va parler à va parler à
+[00:35:16] un humain chez eux quoi.
+[00:35:17] Ah ouais ça c'est en plus ça.
+[00:35:18] tu vois c'est ça c'est le truc
+[00:35:19] accidentel d'un blocage où en fait tu as
+[00:35:21] tout perdu d'un coup.
+[00:35:22] des données comme vous disiez.
+[00:35:23] si tu te fais bloquer ton compte Gmail
+[00:35:25] pour le récupérer
+[00:35:26] C'est un enfer c'est un enfer.
+[00:35:27] perdu le compte d'une de mes filles euh
+[00:35:29] je pense que je la récupérerai jamais je
+[00:35:31] pense que je l'ai perdu parce que bah
+[00:35:33] elle était bébé j'ai pris des photos
+[00:35:34] d'elle bébé et les bébés sont pas
+[00:35:35] toujours très habillés à mon avis le
+[00:35:37] compte a dû se faire flaguer
+[00:35:39] poum j'ai perdu toutes les photos de
+[00:35:41] alors heureusement j'ai des copies sur
+[00:35:42] mon téléphone mais de ses
+[00:35:44] 6-8 premiers mois en fait de vie parce
+[00:35:46] que bah Gmail a juste fermé le compte en
+[00:35:48] fait.
+[00:35:48] C'est pour ça que pour les mails c'est
+[00:35:49] OpenSMTPD je sais pas où faut regarder.
+[00:35:52] OpenSMTPD
+[00:35:52] Mais ça envoie des mails ça a l'air
+[00:35:53] sympa.
+[00:35:55] Mais il y a des histoires un peu une des
+[00:35:57] histoires les plus connues entre
+[00:35:58] guillemets du backup c'est Toy Story
+[00:36:00] 2
+[00:36:00] qui efface 90 % du film.
+[00:36:03] Non tout le film je crois.
+[00:36:04] Ouais alors OK il filme qui efface tout
+[00:36:06] le film.
+[00:36:07] Tout le film mais c'était fini à 90 %
+[00:36:09] Donc il efface tout le film.
+[00:36:10] Il efface tout le film mais c'était fini
+[00:36:11] à 90 % et en fait ils avaient une
+[00:36:13] salariée qui était enceinte et donc ils
+[00:36:15] l'avaient autorisée à travailler à la
+[00:36:17] maison avec une copie
+[00:36:18] Ouais.
+[00:36:18] et donc ils ont pu aller chez elle et
+[00:36:20] ils ont
+[00:36:20] comme elle était enceinte elle elle
+[00:36:22] avait son son ordinateur éteint.
+[00:36:24] Et donc en fait ils lui disent ils
+[00:36:25] l'appellent en disant surtout tu
+[00:36:27] n'allumes pas ton ordinateur, tu
+[00:36:28] n'allumes pas ton VPN." Et ils ont
+[00:36:30] récupéré en fait sur sa machine qu'il
+[00:36:32] débranche, ils récupèrent les données
+[00:36:34] parce que évidemment, quelqu'un avait
+[00:36:35] supprimé le film et c'était la nuit et
+[00:36:37] tous les Windows de tout le monde se
+[00:36:39] synchronisaient et tout le monde avait
+[00:36:40] vu "Ah oui, c'est normal d'effacer." et
+[00:36:42] tout a effacé.
+[00:36:43] Exactement. Réplication versus backup.
+[00:36:45] Et donc justement, et l'histoire dit
+[00:36:46] qu'ils l'ont été le chercher et qu'ils
+[00:36:48] ont ils avaient un escorte
+[00:36:49] Bah, tu m'étonnes. Sécurité de
+[00:36:50] l'ordinateur pour sauver tout le film,
+[00:36:52] tu vois, fini à 90 % les dizaines de
+[00:36:54] millions qui était l'un des plus un
+[00:36:55] énorme succès en plus. Donc tu vois
+[00:36:57] Et parce que à l'époque, euh, les
+[00:36:58] machines de Toy Story, euh, ce qu'il
+[00:37:00] faut savoir, c'est que c'était vraiment
+[00:37:02] des des machines de rendu 3D et que
+[00:37:04] chaque frame, ça prenait des heures et
+[00:37:06] des heures et des heures sur des super
+[00:37:07] gros calculateurs. Donc le re-rendu d'un
+[00:37:10] film coûtait aussi très très cher. Donc
+[00:37:11] c'était, euh, même s'ils avaient encore
+[00:37:13] des petits trucs, là, il fallait elle
+[00:37:15] avait les choses bien avant.
+[00:37:16] Il y a des histoires encore plus
+[00:37:16] récentes. Je me je j'ai plus le nom en
+[00:37:18] tête de la startup, mais une startup
+[00:37:19] comme ça qui investit, euh, des
+[00:37:20] investisseurs mettent 2 millions dedans
+[00:37:22] pour entraîner un modèle. Ils entraînent
+[00:37:23] le modèle, ils le stockent sur Google
+[00:37:24] Drive.
+[00:37:26] Ils perdent leur Google Drive. Alors, je
+[00:37:27] connais plus la raison, je crois que
+[00:37:28] c'est pas c'est pas de le volontaire, je
+[00:37:30] crois que c'est pas de leur fait, hein.
+[00:37:31] Je crois que c'est du du fait de du fait
+[00:37:33] de l'opérateur. Euh, mais en attendant,
+[00:37:36] ils ils juste 2 millions foutus à la
+[00:37:38] poubelle. Ils ont ils ont ils ont essayé
+[00:37:39] d'appeler l'hyperscaler concerné pour
+[00:37:41] lui dire "Écoutez, on voudrait une copie
+[00:37:43] des données." Non, les hyperscalers
+[00:37:44] n'ont pas de copie de vos données. Et et
+[00:37:46] ça, on l'a vu à scale il y a pas si
+[00:37:47] longtemps avec une boîte en en
+[00:37:49] Australie. Euh, UniSuper, euh, 130
+[00:37:52] milliards sous gestion. Donc c'est un
+[00:37:53] fond de pension, un fond de pension pour
+[00:37:54] les pour les retraités, euh,
+[00:37:56] australiens, les fonctionnaires. 600000
+[00:37:58] personnes sous gestion. Euh, UniSuper,
+[00:38:00] ils font tout de manière parfaite,
+[00:38:02] c'est-à-dire ils ont euh ils utilisent
+[00:38:04] deux régions euh totalement différentes
+[00:38:06] en fait chez un hyperscaler. Euh, et euh
+[00:38:10] donc ils ils respectent toutes les
+[00:38:11] règles d'infrastructure avec des
+[00:38:12] infrastructures vraiment séparées ainsi
+[00:38:14] de suite. Ce qui se passe, c'est que
+[00:38:15] chez cet hyperscaler, un ingénieur
+[00:38:17] supprime le compte de comptabilité le
+[00:38:19] compte de de
+[00:38:20] par erreur.
+[00:38:22] Par erreur, bah évidemment plus de
+[00:38:24] compte de comptabilité, tous les
+[00:38:25] services de l'hyperscaler qui suppriment
+[00:38:27] en boucle la totalité de leurs services.
+[00:38:29] Ils se retrouvent avec absolument rien.
+[00:38:30] Donc incapacité de pouvoir payer euh les
+[00:38:35] les les retraites, les retraités pendant
+[00:38:36] euh plus de 2 semaines, euh aucune idée
+[00:38:39] de sous où se retrouvent leurs où
+[00:38:40] étaient leurs leurs leurs fonds sous
+[00:38:42] gestion, 130 milliards sous gestion, tu
+[00:38:44] sais plus où est ton argent. Euh est-ce
+[00:38:45] que est-ce qui se passe, ce qui les
+[00:38:47] sauve, c'est qu'ils avaient pas une
+[00:38:48] réplication mais une copie de leurs
+[00:38:49] données mais à l'extérieur de cet
+[00:38:51] hyperscaler. Et l'hyperscaler en
+[00:38:53] question a dépensé des fortunes euh pour
+[00:38:55] pouvoir euh restaurer leur prod et en 2
+[00:38:57] semaines pour les faire repartir. Et en
+[00:38:59] fait, ils ont dû reconnaître
+[00:39:00] publiquement que non, nous n'avons pas
+[00:39:01] de sauvegarde de vos données parce que
+[00:39:03] ça coûterait trop cher. Il y a pas il y
+[00:39:04] a pas d'économie, il y a pas de monde
+[00:39:06] dans lequel ils peuvent se permettre de
+[00:39:07] de de sauvegarder les données en tâche
+[00:39:08] de fond, ça n'existe pas.
+[00:39:09] ce qui est rigolo sur ces histoires,
+[00:39:10] c'est que les gens se rendent pas compte
+[00:39:11] mais je pense que c'est la le le call
+[00:39:14] numéro 1 du support euh chez Scaleway,
+[00:39:16] je l'ai vu, on l'avait vu chez Shadow et
+[00:39:17] cetera, c'est un problème de moyen de
+[00:39:19] paiement. C'est c'est les les
+[00:39:21] problématiques principales, c'est la
+[00:39:23] personne qui la carte bleue, elle expire
+[00:39:25] mais en fait tu sais pas parce que c'est
+[00:39:27] c'est euh tu as euh tu as plein de de
+[00:39:29] comptes, tu as des orgas, des tenons,
+[00:39:31] des machins et en fait, il y a personne
+[00:39:33] sait vraiment qui gère le la partie
+[00:39:35] paiement et donc à un moment la partie
+[00:39:36] paiement ne marche plus soit parce que
+[00:39:37] le compte il est supprimé, soit parce
+[00:39:39] qu'il y a plus la bonne carte bleue,
+[00:39:40] soit parce que tu as changé de RIB,
+[00:39:41] parce que tu as changé de banque et là,
+[00:39:43] il y a des prods qui s'arrêtent et je te
+[00:39:45] dis enfin franchement euh chez chez
+[00:39:46] Scaleway et et c'est pas de la faute de
+[00:39:48] de l'hyperscaler. Qu'est-ce que tu veux
+[00:39:49] qu'il ? À un moment, euh tu payes pas,
+[00:39:52] tu reçois des mails, évidemment la
+[00:39:53] personne qui reçoit des mails, bah c'est
+[00:39:54] plus le bon mail, ça a mal été configuré
+[00:39:56] et au bout d'un mois en fait, tu coupes
+[00:39:58] quoi. Et et ça
+[00:39:59] des tu sais des des certificats qui
+[00:40:01] expirent quoi.
+[00:40:03] Ouais, c'est c'est le pendant, le
+[00:40:04] deuxième pendant, c'est mon site web
+[00:40:05] marche plus, ? Le certificat est expiré
+[00:40:08] quoi.
+[00:40:08] Mais il y a d'autres cas là, il y a un
+[00:40:08] cas, c'est Pocket OS là, le mec qui
+[00:40:10] racontait sur sur X, le CEO de Pocket
+[00:40:12] OS, il configure un agent curseur qui
+[00:40:15] efface en 9 secondes toute la base de
+[00:40:16] prod
+[00:40:17] euh comme ça et euh
+[00:40:19] Je crois que c'est Amazon qui a eu un
+[00:40:20] down de 18h hein sur le sujet hein
+[00:40:22] à cause d'un agent euh qui a bon ça ça
+[00:40:24] arrive
+[00:40:25] Non mais bien sûr bien sûr. Non mais ce
+[00:40:26] que je veux dire là c'est pour les aussi
+[00:40:27] on parle souvent d'IA donc là ils
+[00:40:29] effacent tout. On parle ?
+[00:40:30] Non jamais.
+[00:40:31] Et euh et c'est et c'est c'est le cloud
+[00:40:33] operator Railway là qui avait qui a
+[00:40:35] récupéré le qui a qui a pu leur redonner
+[00:40:37] à leur redonner un backup.
+[00:40:38] Ce qui est ce qui est vrai c'est toi
+[00:40:39] c'est un un truc qu'on voit de plus en
+[00:40:40] plus arriver côté placard c'est le tu as
+[00:40:42] un sujet sur l'IA vu qu'on a mis le pied
+[00:40:43] dedans euh qui est la qui est qui est la
+[00:40:45] qui est la réversibilité en fait
+[00:40:47] c'est-à-dire euh on vit dans un monde où
+[00:40:49] la majorité des données sont pas encore
+[00:40:51] forcément versionnées et il y a un vrai
+[00:40:53] question de comment tu fais quand ton
+[00:40:55] agent sur en fait tu as tu as tu as un
+[00:40:56] intérêt important à essayer en fait de
+[00:40:59] d'essayer plein de choses avec des
+[00:41:00] agents et d'innover assez rapidement. Le
+[00:41:02] vrai la la vraie question c'est quand un
+[00:41:04] agent se plante comment tu fais pour
+[00:41:05] revenir en arrière. Et bon on peut on
+[00:41:07] peut on peut on peut on peut mettre
+[00:41:08] plein de mots scientifiques sur le
+[00:41:09] derrière le truc au final ce qu'il faut
+[00:41:11] c'est avoir une version des données une
+[00:41:13] version des données c'est une copie une
+[00:41:14] copie des données c'est un snapshot
+[00:41:16] c'est un backup. Moi je veux vous parler
+[00:41:17] d'un dernier exemple c'était GitLab
+[00:41:18] parce qu'en 2017 ils ont publié euh un
+[00:41:20] truc mais c'est juste pour la petite
+[00:41:21] histoire comme quoi le backup c'est un
+[00:41:22] vrai métier. Alors là j'ai fait j'ai
+[00:41:23] pris des notes donc il y a un
+[00:41:24] administrateur qui fait un rm -rf sur un
+[00:41:26] mauvais serveur qui efface toute la base
+[00:41:29] pour 100 Go
+[00:41:30] mais attends il y a cinq niveaux de
+[00:41:32] backup qui ont foiré. Le premier les
+[00:41:34] instantanés les instantanés disques pas
+[00:41:36] configurés sur cette base sauvegarde
+[00:41:38] régulière le script il tournait dans le
+[00:41:40] vide donc tu vois deuxième numéro. Le
+[00:41:42] copie sur Azure pareil le script
+[00:41:43] tournait dans le vide il y avait il y
+[00:41:44] avait rien. Le backup de la
+[00:41:45] synchronisation était vide également en
+[00:41:47] gros ça a vraiment foiré toutes les
+[00:41:49] sécurités ils avaient pas regardé.
+[00:41:50] Alors là en fait tu tombes sur le cas
+[00:41:51] principal c'est dans le 70 % des cas les
+[00:41:54] gens qu'on voit ils ont pas une
+[00:41:55] politique de backup correcte et dans 90
+[00:41:58] % des gens qu'on voit qui ont une
+[00:41:59] politique de backup correcte ils ont pas
+[00:42:01] de politique de test pour vérifier que
+[00:42:03] leur backup fonctionne.
+[00:42:05] Pour GitLab et en fait ce qui s'est
+[00:42:07] passé ils ont documenté tout euh tout le
+[00:42:09] truc mais ils avaient un backup ils
+[00:42:10] avaient un backup hors ligne qu'ils
+[00:42:12] avaient fait 6h avant. Donc voilà, donc
+[00:42:14] ils ont perdu que 6h de données qu'un
+[00:42:15] salarié avait fait
+[00:42:16] sur un serveur test. Donc tu vois,
+[00:42:18] finalement
+[00:42:19] Et tu as jamais perdu de wallet de
+[00:42:20] Bitcoin quand les Bitcoins valaient 1 ?
+[00:42:22] Moi moi si tu veux, je peux vous
+[00:42:23] raconter une histoire que j'ai jamais
+[00:42:24] raconté euh en tout cas publiquement.
+[00:42:26] C'est à Zenly. On a un jour j'arrive, on
+[00:42:30] avait au tout début on avait un un
+[00:42:32] compte un globe avec le compteur du
+[00:42:33] nombre d'utilisateurs.
+[00:42:34] Et en bas. Et
+[00:42:35] donc on voyait en temps réel les
+[00:42:37] utilisateurs quoi. Et puis j'arrive et
+[00:42:38] je vois le
+[00:42:38] Avec la map avec le 3D Zenly.
+[00:42:40] Tu te souviens le globe ?
+[00:42:41] C'est joli. Et j'aimerais bien J'arrive
+[00:42:43] et le et le compte utilisateur total il
+[00:42:44] est à zéro. Et
+[00:42:46] bizarre.
+[00:42:47] Et en fait il s'est passé ? Il s'est
+[00:42:49] passé que lors d'un provisionnement Mais
+[00:42:51] tu vois, c'est jamais un truc. C'est
+[00:42:52] toujours une succession. Mon prof de
+[00:42:54] para il disait "Tu peux prendre des
+[00:42:56] largeurs sur Mon prof Mon directeur
+[00:42:57] technique de parachute il disait "Tu
+[00:42:58] peux prendre des largeurs sur un truc
+[00:43:00] mais pas sur deux." C'est toujours tu
+[00:43:02] vois.
+[00:43:03] Et il se trouve que il y avait un
+[00:43:04] security group sur AWS à l'époque qui
+[00:43:06] avait été ouvert temporairement pour
+[00:43:08] provisionner une database
+[00:43:10] avec un script, le même script de dev
+[00:43:12] comme ça les les devs ont le même truc
+[00:43:14] qu'en prod.
+[00:43:16] Il se trouve que ce truc-là avait été
+[00:43:17] par erreur commité l'IP du serveur avait
+[00:43:20] été par erreur commité le security group
+[00:43:23] pas euh
+[00:43:25] pas fermé.
+[00:43:27] Il se trouve que l'admin à l'époque JB,
+[00:43:30] si tu me regardes je t'aime, mais euh à
+[00:43:32] l'époque remarque que ça fait deux jours
+[00:43:34] que les backups marchent plus.
+[00:43:36] Donc qu'est-ce qu'il se ?
+[00:43:38] Il se dit "Je vais lancer un backup à la
+[00:43:39] main." parce que ça tourne évidemment,
+[00:43:40] ça backupe toutes les nuits.
+[00:43:42] Il lance le backup à la main et là il
+[00:43:43] voit 2 minutes après le load de la
+[00:43:46] database qui explose.
+[00:43:48] Et donc évidemment il se dit "Bah je
+[00:43:49] vais pas merde la prod, tu vois." Tu
+[00:43:51] arrêtes le backup. Donc il arrête le
+[00:43:53] backup. Ça c'est le classique. Il se
+[00:43:54] trouve que le load ne redescend pas.
+[00:43:56] Et donc il dit "Bah pourquoi le load ne
+[00:43:57] redescend ?"
+[00:43:59] Et là il y a quelqu'un dans l'open space
+[00:44:00] qui dit "Euh je crois qu'il y a un
+[00:44:01] problème."
+[00:44:03] Et en fait il se retourne et en fait
+[00:44:04] c'est un des devs qui avait pool
+[00:44:06] euh un plus iOS qui avait poule le le le
+[00:44:08] repo où l'IP avait été commité par
+[00:44:10] erreur et qui avait bah fait ce qu'on
+[00:44:12] lui avait dit de faire c'est-à-dire tu
+[00:44:13] lances provision.py ou je sais plus quoi
+[00:44:16] et donc il avait il a il a provision
+[00:44:18] évidemment tu es tu es face à la DB pour
+[00:44:19] la pour refaire le schéma tu vois.
+[00:44:21] Et en fait il a tué la machin et du coup
+[00:44:23] on s'en est sorti ? On a dû aller
+[00:44:25] récupérer dans les blocs euh euh des
+[00:44:29] utilisateurs de manière partielle on a
+[00:44:31] dû les j'ai personnellement recomposé
+[00:44:33] les utilisateurs à la main
+[00:44:35] Hmm.
+[00:44:35] et sur 1800 qu'on avait perdu j'en ai
+[00:44:37] recomposé 1200
+[00:44:39] et les 600 qui restaient parce que les
+[00:44:40] ennemis c'était tu sais ça ça venait en
+[00:44:41] background on les voyait tu sais on a on
+[00:44:44] avait des
+[00:44:45] des erreurs codes donc tu voyais les
+[00:44:46] unauthorized tu vois et donc on les
+[00:44:48] voyait venir comme ça tu vois pendant
+[00:44:50] mais pendant 2 ans les vagues de zombies
+[00:44:52] envoyer les tu sais les les vagues de
+[00:44:54] zombies
+[00:44:55] tu vois
+[00:44:56] Et et donc justement parce que donc
+[00:44:57] l'enjeu du backup même quand on se dit
+[00:44:59] qu'on va le faire c'est qu'en fait on
+[00:45:00] crée de plus en plus de données c'est de
+[00:45:02] plus en plus cher et on chiffre
+[00:45:04] maintenant en backup c'est chiffré et
+[00:45:06] donc on veut euh quand on veut bah
+[00:45:08] backuper il faut dupliquer et donc il
+[00:45:10] faut dupliquer mais on sait pas des on
+[00:45:11] sait pas déchiffrer le le le le le enfin
+[00:45:14] on sait pas on sait pas donc on sait pas
+[00:45:17] mais juste que dans 10 secondes
+[00:45:18] peut-être attends et je et je passe la
+[00:45:20] balle à à mais peut-être trois choses
+[00:45:22] importantes à rappeler avant la première
+[00:45:24] c'est que les les règles ont changé en
+[00:45:26] fait dans notre industrie récemment euh
+[00:45:28] parce que la l'industrie du ransomware
+[00:45:30] une des contre-mesures importantes c'est
+[00:45:32] que maintenant tous les backups doivent
+[00:45:32] être chiffrés. Ça c'était un truc ça
+[00:45:34] existait pas il y a 5 10 ans tout le
+[00:45:36] monde s'en fichait un peu en fait parce
+[00:45:37] que tant que tu avais tes backups en
+[00:45:39] clair c'était OK. Là aujourd'hui tu as
+[00:45:41] besoin qu'il soit chiffré parce que
+[00:45:42] cette industrie du ransomware target en
+[00:45:44] priorité les serveurs backup parce que
+[00:45:46] il se trouve que les serveurs backup ont
+[00:45:47] toutes les données des boîtes et donc si
+[00:45:49] tu veux
+[00:45:50] C'est le trésor quoi il y a que les
+[00:45:51] données de valeur.
+[00:45:52] Exactement donc en fait s'il y a un
+[00:45:53] endroit où tu peux tout récupérer c'est
+[00:45:54] bien là. Donc si tu les laisses en clair
+[00:45:56] évidemment tu leur facilites tu leur
+[00:45:58] facilites la tâche. Donc il y a il y a
+[00:46:00] il y a un truc qui est apparu qui fait
+[00:46:01] que maintenant il faut chiffrer ses
+[00:46:03] backup et ça
+[00:46:04] alors faut avoir des backup étape numéro
+[00:46:06] 1 ce que ce que peu de gens n'ont pas
+[00:46:07] encore et deuxième chose il faut
+[00:46:09] qu'il soit chiffré et et là-dessus en
+[00:46:11] fait ça rajoute une complexité encore
+[00:46:13] plus importante qui est qu'effectivement
+[00:46:14] le volume de données continue à doubler
+[00:46:17] alors tu as tous les 3 4 ans je sais
+[00:46:19] Ouais c'est ça. Ça c'est un peu ça c'est
+[00:46:21] un peu ralenti il y a il y a quelques
+[00:46:23] années et là je pense que ça va se
+[00:46:23] ré-accélérer parce que maintenant on
+[00:46:24] sait produire du contenu beaucoup plus
+[00:46:26] vite avec l'IA. Il y a eu un petit
+[00:46:27] tassement et je pense que là ça va
+[00:46:28] repartir bien.
+[00:46:29] Et et en fait ces ces ces changements en
+[00:46:32] fait structurels sur le marché
+[00:46:34] qui font que la plupart des soft de
+[00:46:36] backup et la plupart des algorithmes se
+[00:46:37] sont retrouvés obsolètes cumulés à un
+[00:46:40] troisième facteur qui est que côté open
+[00:46:42] source aujourd'hui il y a personne qui a
+[00:46:43] vraiment réussi à imposer un standard
+[00:46:46] que tout le monde connaît. Si je vous
+[00:46:47] connaissez Placar donc évidemment vous
+[00:46:48] allez me dire Placar mais si si tu
+[00:46:50] prends 10 personnes et tu leur demandes
+[00:46:52] c'est quoi la référence sur la partie
+[00:46:53] backup sur open source
+[00:46:54] Ils vont te répondre rsync.
+[00:46:56] Ou ils vont te répondre j'en ai pas la
+[00:46:57] moindre idée ce qui est quand même hyper
+[00:46:59] rare dans notre industrie.
+[00:46:59] Si on me demande parce que si on me
+[00:47:00] demande après la sortie de l'épisode ils
+[00:47:02] vont dire Placar évidemment.
+[00:47:04] Disons que si ils disent pas Placar
+[00:47:06] c'est un problème.
+[00:47:06] Moi dans les confs on avait été
+[00:47:07] sponsorisé par Rubrik à un moment
+[00:47:08] beaucoup donc voilà j'aurais dit Rubrik
+[00:47:10] mais qui est open source
+[00:47:11] Mais qui est pas open source mais qui
+[00:47:12] est pas open source.
+[00:47:13] c'est dans notre industrie avoir une
+[00:47:15] partie aussi vitale de la stack qui
+[00:47:17] n'est pas eu un play open source
+[00:47:19] significatif qui a créé un écosystème
+[00:47:21] significatif qui a fait qu'en fait tu as
+[00:47:23] tu as pu build en fait tout tu es où un
+[00:47:25] certain nombre de soft par-dessus à tout
+[00:47:27] un écosystème extrêmement rare en fait.
+[00:47:29] Moi j'en ai pas trouvé d'autres.
+[00:47:30] Et et justement ce que tu disais dans
+[00:47:31] certaines vidéos la Cloud Native Day
+[00:47:33] France mais c'est que certaines
+[00:47:34] industries les notaires doivent garder
+[00:47:35] les données 75 ans, les universités
+[00:47:37] doivent garder les diplômes 50 ans, la
+[00:47:39] durée de rétention de données qui est
+[00:47:41] qui sont venues quasi obligatoires ou en
+[00:47:43] tout cas recommandées par la CNIL ou en
+[00:47:44] France en tout cas parfois des durées
+[00:47:46] très longues et si ta boîte elle est pas
+[00:47:48] sûre la gouvernance de la boîte ou quoi
+[00:47:50] que ce soit elle est rachetée par je
+[00:47:51] sais pas qui
+[00:47:52] Voilà là l'open source c'est un tiers de
+[00:47:53] confiance c'est le fait que tu as pas de
+[00:47:55] vendeur locking en fait.
+[00:47:56] On en revient à autonomie stratégique en
+[00:47:57] fait, c'est-à-dire
+[00:47:59] avoir des copies de tes données, ça te
+[00:48:00] donne de l'optionalité donc ça te
+[00:48:02] dérisque sur les négociations avec tes
+[00:48:04] fournisseurs, ça te dérisque d'un point
+[00:48:05] de vue sécuritaire, ça te dérisque à
+[00:48:06] plein de niveaux
+[00:48:08] et le fait qu'en fait les données quand
+[00:48:09] tu les stockes, ces copies, elles soient
+[00:48:11] stockées dans un format où tu es libre
+[00:48:13] de faire ce que tu veux avant où tu y as
+[00:48:14] librement accès, c'est ça qui te redonne
+[00:48:16] de l'autonomie stratégique.
+[00:48:17] ça me ça me fait penser à à l'époque, il
+[00:48:19] y avait eu un petit voilà
+[00:48:21] un rififi sur je crois que c'était le
+[00:48:23] l'Île-de-France ou la mairie de Paris
+[00:48:25] que en fait ils voulaient construire un
+[00:48:26] data center
+[00:48:27] enfin data center bon
+[00:48:29] du pour stocker les données
+[00:48:31] d'identité donc
+[00:48:33] alors je sais plus si c'était parisien
+[00:48:34] ou bon
+[00:48:36] et du coup il y aurait ça avait un peu
+[00:48:37] trollé en mode oui mais attendez, il y a
+[00:48:39] des acteurs du cloud et tout et pourquoi
+[00:48:41] vous machin il disait ouais mais nous on
+[00:48:43] et l'argument était intéressant, il
+[00:48:45] disait ouais mais nous on on on fait le
+[00:48:46] truc pour le stocker pendant 100 ans.
+[00:48:48] Tu es sûr que c'était pas l'assurance ?
+[00:48:49] Je crois que c'était dans la mairie de
+[00:48:51] Paris il me semble.
+[00:48:52] Donc sur l'état civil alors.
+[00:48:53] Ouais, c'est ça.
+[00:48:54] Et c'est vrai que l'assurance maladie il
+[00:48:55] te parle de données 30 ans
+[00:48:58] l'état civil plutôt de 100 ans.
+[00:48:59] Le truc c'est que c'est je je trouve en
+[00:49:01] tout cas l'exercice de pensée
+[00:49:02] intéressant de dire si je devais
+[00:49:05] designer enfin tu vois il y a un truc
+[00:49:07] qui doit stocker les données 100 ans.
+[00:49:09] Moi aujourd'hui si tu veux
+[00:49:10] peut-être à part le papier je je je
+[00:49:13] demi-trolle en vrai hein.
+[00:49:15] Des disques de verre et des disques de
+[00:49:16] diamant que tu graves.
+[00:49:18] Mais est-ce qu'il y en a qui existent
+[00:49:19] d'il y a 100 ans qu'on sait que ça
+[00:49:20] marche quand ?
+[00:49:20] Non. Il y a un super papier de recherche
+[00:49:22] qui est fascinant.
+[00:49:23] Qui montre que en gros plus un matériau
+[00:49:26] ou est capable de stocker enfin
+[00:49:28] La densité tu vois.
+[00:49:30] d'information en gros
+[00:49:32] diminue avec
+[00:49:33] et divisé par 10 en fonction de la la
+[00:49:37] durée de vie du matériau. Genre les
+[00:49:38] tables de la loi en granite, tu en as
+[00:49:40] pour 10000 ans mais tu peux mettre 10 10
+[00:49:42] lois quoi, tu vois.
+[00:49:43] D'accord. Ah oui il y a une d'accord.
+[00:49:45] le papyrus et tu descends, tu descends
+[00:49:46] un disque dur je crois que c'est 10 ans
+[00:49:48] un disque dur.
+[00:49:48] Non plus c'est 30 ans.
+[00:49:49] Tu perds 5 % par an je crois.
+[00:49:51] 5 % enfin en tout cas c'est c'est assez
+[00:49:52] fort.
+[00:49:52] En plus, ça pose des problèmes de même
+[00:49:54] même de de Bien sûr, mais mais tu vois
+[00:49:56] de de continuité
+[00:49:58] euh de transmission de l'information, tu
+[00:50:00] vois, parce que on peut parler de
+[00:50:01] format, de machin, de tar.gz et tout et
+[00:50:03] tout. Mais euh
+[00:50:04] On a pas parlé de pétard encore.
+[00:50:05] On a pas parlé de pétard. Ah non,
+[00:50:06] justement.
+[00:50:07] Pétard.
+[00:50:07] Mais euh pétard. Mais euh mais euh mais
+[00:50:09] tu vois de de simplement dire est-ce que
+[00:50:11] dans 100 ans euh je suis la mairie de
+[00:50:13] Paris, il y a quelqu'un qui va opérer le
+[00:50:15] système d'information, il y aura une
+[00:50:17] continuité pendant 100 ans du système
+[00:50:18] d'information
+[00:50:20] pour regarder les données numériques
+[00:50:21] Donc en fait, là en plus avec Alors,
+[00:50:23] vous il y a il y a tout un écosystème
+[00:50:25] que tu as créé, euh mais euh alors, il y
+[00:50:27] a Closette, il y a Pétard, il y a plein
+[00:50:28] de trucs hyper intéressants. Mais est-ce
+[00:50:30] que tu peux nous dire un peu le d'où le
+[00:50:32] problème le par rapport au problème
+[00:50:33] qu'expliquait Julien,
+[00:50:35] qu'est-ce que tu as fait parce que c'est
+[00:50:36] des ? Là, on est dans les maths, on est
+[00:50:37] dans la crypto, dans le chiffrement, la
+[00:50:39] cryptographie.
+[00:50:40] Il faut avoir euh de la déduplication au
+[00:50:43] niveau du bloc.
+[00:50:45] Ouais, ben justement, c'est la
+[00:50:46] C'est la C'est la C'est la
+[00:50:47] déduplication, tu m'as dit, Steve.
+[00:50:49] Ah, écoute.
+[00:50:51] Gilles, peux-tu nous expliquer ce que
+[00:50:52] c'est que de la ?
+[00:50:54] Le point de départ en fait du projet,
+[00:50:55] quand je dis c'est un projet d'un
+[00:50:56] weekend pour apprendre quelque chose,
+[00:50:57] c'est euh c'est le découpage en fait des
+[00:50:59] des backups. Ce qui se passe, c'est que
+[00:51:00] la la majeure partie des données dans
+[00:51:01] les dans les sauvegardes, en fait, c'est
+[00:51:02] de la donnée redondante. On fait pas On
+[00:51:04] fait pas un backup d'un truc qui change
+[00:51:05] tous les jours à 100 % en réalité, c'est
+[00:51:07] euh j'ai un gros dataset, j'ai un delta
+[00:51:08] sur sur de ce dataset et je veux pas
+[00:51:10] perdre ce delta, je veux pas perdre
+[00:51:11] l'ensemble, mais je veux pas perdre ce
+[00:51:12] delta, mais j'ai beaucoup de données
+[00:51:13] redondantes.
+[00:51:14] Et euh bon, à la base, le projet était
+[00:51:16] très accès fichier, donc on a on est
+[00:51:17] sorti de ce truc-là, mais la
+[00:51:19] problématique reste la même, on a on a
+[00:51:21] des flux d'octets qui sont qui sont
+[00:51:23] stockés, qui vont changer en partie,
+[00:51:25] donc on va avoir des deltas qui vont se
+[00:51:26] faire. Comment je peux récupérer ces
+[00:51:27] deltas en fait et éviter de réécrire ce
+[00:51:29] qui était exactement la même chose sur
+[00:51:31] le précédent run.
+[00:51:32] OK.
+[00:51:32] On a l'incrémental, donc tous les
+[00:51:34] backups incrémentaux qu'on fait depuis
+[00:51:35] euh depuis 30 ans qui qui fonctionnaient
+[00:51:36] sur des modèles à peu près comme ça,
+[00:51:38] mais ils ont pas le le bon niveau de
+[00:51:40] granularité, c'est-à-dire que dans un
+[00:51:41] fichier, en gros, si j'ai un petit
+[00:51:42] changement et et que je décale le
+[00:51:44] fichier, que le changement il début, que
+[00:51:45] j'ai rajouté quelques octets au début,
+[00:51:47] c'est la même donnée mais elle est
+[00:51:48] shiftée, euh ça va pas attraper ces
+[00:51:49] choses-là, donc on a on a beaucoup de
+[00:51:51] pertes en fait d'efficacité là-dessus.
+[00:51:52] Ce que tu disais, le cas typique, c'est
+[00:51:53] tu rajoutes un octet au début du
+[00:51:55] fichier.
+[00:51:56] Ouais, j'ai ça décale tout et d'un coup,
+[00:51:57] bah ou je supprime un truc en plein
+[00:51:59] milieu, j'ai supprimé un octet en plein
+[00:52:00] milieu, tout tout est désaligné en fait.
+[00:52:02] Parce que les les approches en fait,
+[00:52:03] elles étaient très euh je pense que
+[00:52:05] c'est ça, ouais, mais même avant,
+[00:52:06] c'était euh on va faire du hashing, on
+[00:52:08] part hashing, les bricolages à base de
+[00:52:09] hashing, c'est le fichier dans son
+[00:52:11] intégralité est le même ou pas, quoi.
+[00:52:13] Après, mon fichier a changé, bon bah on
+[00:52:14] balance tout, on a il a peut-être changé
+[00:52:15] d'un octet, le fichier fait un téra,
+[00:52:16] bon, j'ai rebalancé beaucoup, quoi. Euh
+[00:52:19] après, on arrive sur des des des
+[00:52:21] approches par découpage. Donc
+[00:52:22] l'après-inversion de placard, je fais
+[00:52:23] euh moi de mon côté très naïvement,
+[00:52:25] c'est bon en fait, j'aimerais bien ne
+[00:52:26] pas repousser tout le fichier, je vais
+[00:52:27] le découper sur des choses qu'on ferait
+[00:52:28] tous, hein, des blocs de taille fixe et
+[00:52:30] je vais essayer de pousser que le bloc
+[00:52:32] qui vient. Et en fait, se passe le
+[00:52:33] problème des des bah voilà, de j'ai j'ai
+[00:52:35] changé un octet dans un fichier et là,
+[00:52:37] le fichier est repoussé. Et je me dis
+[00:52:38] bon en fait, il y a un problème de
+[00:52:39] décalage, est-ce qu'il y a une meilleure
+[00:52:40] ? Et je tombe donc sur les algos de de
+[00:52:43] content defined chunking. Donc euh
+[00:52:45] découpage défini par le contenu, on
+[00:52:47] pourrait appeler ça, je sais pas si
+[00:52:48] c'est comme ça que ça s'appelle en
+[00:52:48] français, mais ma ma traduction euh
+[00:52:50] Ça marche, c'est validé, c'est validé.
+[00:52:53] Du coup, il y a ces il y a ces algos-là
+[00:52:55] et je fais mes tests dessus. Il y a un
+[00:52:56] algo qui est ultra connu, qui s'appelle
+[00:52:57] Rabin Rabin-Karp. Euh qui est implémenté
+[00:52:59] par euh par qui était l'implémentation
+[00:53:02] de référence, en fait. Et dans toutes
+[00:53:03] les publications, c'était
+[00:53:04] l'implémentation de référence. Donc je
+[00:53:05] regarde ce truc-là, je le je
+[00:53:07] l'implémente et je vois qu'en fait, ça
+[00:53:08] marche plutôt bien. Ouais.
+[00:53:09] Et euh et je vois qu'en fait, c'est un
+[00:53:11] fil de recherche, c'est un champ de
+[00:53:12] recherche qui est ultra euh tu vois,
+[00:53:14] ultra actif, en fait. Il y a plein de
+[00:53:15] publications qui sont sorties depuis ce
+[00:53:16] Rabin-Karp, euh qui est qui a déjà je
+[00:53:18] sais plus quoi, 20 ans, peut-être. Euh
+[00:53:20] et euh et qui sont très modernes, qui
+[00:53:22] accélèrent x 10, x 20, x 30 les perfs de
+[00:53:24] de de de chunking.
+[00:53:26] Quand même.
+[00:53:27] Ouais, sachant que en fait, tu vois,
+[00:53:28] quand tu fais un chunking très fixe,
+[00:53:30] c'est ultra rapide, en fait, tu décales
+[00:53:31] ton ton truc. Quand tu fais du chunking
+[00:53:33] dynamique comme ça, tu lis chacun des
+[00:53:35] octets, donc là, tu c'est pas le même
+[00:53:36] coût pour pour aller dedans, donc avoir
+[00:53:37] un truc qui accélère 10 fois, 20 fois
+[00:53:38] par rapport à la tech d'il y a d'il y a
+[00:53:39] 20 ans, tu as envie de le tester, de
+[00:53:40] voir comment ça fonctionne. Donc je
+[00:53:42] teste ce truc là, je je me rends compte
+[00:53:43] qu'en fait c'est ultra ultra cool quoi,
+[00:53:45] ça marche ultra bien.
+[00:53:46] Euh du coup on a commencé par rapport à
+[00:53:47] notre écosystème, on a une librairie qui
+[00:53:49] s'appelle Go CDC Junker qui est la libe
+[00:53:51] finalement la libe de référence
+[00:53:52] là-dessus. Après
+[00:53:53] C'était ça ou Pipe ?
+[00:53:55] Pipe Piper.
+[00:53:55] Parce que non parce que Pipe Piper dans
+[00:53:57] le show de le show de Silicon Valley
+[00:53:59] dans le show Silicon Valley, il fait une
+[00:54:01] boîte de compression voilà avec un
+[00:54:03] algorithme inventé comme quoi il défie
+[00:54:05] la il défie la physique mais euh et au
+[00:54:07] fond vous vous êtes une c'est vous avez
+[00:54:08] vous vous êtes une boîte de de de
+[00:54:10] compression quelque part.
+[00:54:11] Ouais ouais ça a un
+[00:54:12] Quelque part.
+[00:54:12] un petit peu. On a tiré le truc. Après
+[00:54:14] je je te pour revenir sur les maths, il
+[00:54:16] y a beaucoup de maths mais c'est pas tu
+[00:54:17] vois c'est issu de la recherche, c'est
+[00:54:18] euh je je vais pas prétendre que c'est
+[00:54:19] moi qui ai inventé le l'algo de
+[00:54:21] compression, l'algo de ça.
+[00:54:22] c'est c'est des maths, ça reste des
+[00:54:23] maths.
+[00:54:23] beaucoup et on est obligé d'en prendre
+[00:54:24] compte, c'est-à-dire qu'on bench
+[00:54:25] beaucoup, on génère beaucoup de de de
+[00:54:27] graphes de de enfin vérifier en fait si
+[00:54:30] si le truc se comporte comme dit le
+[00:54:31] papier, est-ce que tu as tu as
+[00:54:32] aujourd'hui euh bah des des équipes
+[00:54:34] chinoises en fait, c'est les chinois qui
+[00:54:35] qui dirigent ce ce ce champ de recherche
+[00:54:37] aujourd'hui ou d'autres sur les autres.
+[00:54:38] Euh les publications sont en enfin tu
+[00:54:41] vois elles sont traduites en anglais,
+[00:54:42] elles sont tu vois tu peux avoir une
+[00:54:43] compréhension du truc.
+[00:54:45] Faut quand même le tester quoi.
+[00:54:46] Mais ça veut dire que tu as un algo de
+[00:54:47] compression, un algo de chunking, de du
+[00:54:50] chiffrement,
+[00:54:52] c'est ça les tes gros blocs quoi.
+[00:54:53] et et il y a un ordre à respecter pour
+[00:54:55] que ça fonctionne en fait. Et je parle
+[00:54:56] pas juste de pour que ça fonctionne d'un
+[00:54:58] point de vue logique compression
+[00:54:59] chiffrement mais mais vraiment que la
+[00:55:00] déduplication soit efficace, ça
+[00:55:01] présuppose que tu fasses ces choses dans
+[00:55:03] un certain ordre. Ça impose beaucoup
+[00:55:05] beaucoup de de restrictions sur sur la
+[00:55:07] façon dont on bosse donc on bosse
+[00:55:08] beaucoup sous contrainte en fait. Il y a
+[00:55:09] beaucoup de choses où on Tu sais tu
+[00:55:10] pourrais dire "Tiens c'est cool, je vais
+[00:55:11] faire ça." Ouais mais en fait attends,
+[00:55:12] le chiffrement il va dans tes pattes, la
+[00:55:14] compression elle va dans tes pattes et
+[00:55:15] tu peux pas faire exactement ça. Donc
+[00:55:16] comment tu euh comment tu trouves un
+[00:55:18] moyen créatif de d'obtenir ce que tu
+[00:55:20] veux à la fin malgré les contraintes du
+[00:55:22] chiffrement quoi.
+[00:55:23] Et et donc tout ce que vous c'est c'est
+[00:55:24] c'est techno euh là on parle en open
+[00:55:27] source. Est-ce qu'il y a des des euh des
+[00:55:28] grosses boîtes euh du monde du backup
+[00:55:30] qui font des les mêmes choses que ça ou
+[00:55:32] vous êtes vous êtes un peu plus plus en
+[00:55:34] ?
+[00:55:34] Alors tu tu prends l'open source en
+[00:55:35] fait, c'est facile de juger, tu
+[00:55:37] regardes, on voit nos différenciations,
+[00:55:38] nos différenciations typiquement si tu
+[00:55:39] prends les les les concurrents directs
+[00:55:41] qui sont très accès unique file system
+[00:55:43] où nous on va on va vraiment
+[00:55:45] on sort et on sort des file systems, on
+[00:55:47] veut pouvoir prendre un bucket de
+[00:55:48] plusieurs millions d'items et que ce
+[00:55:49] soit mon sujet quoi. Il y a pas de de je
+[00:55:51] peux pas avoir plus de temps de trucs
+[00:55:52] par répertoire. Ce truc-là doit sauter
+[00:55:54] en fait. Euh quand tu regardes du côté
+[00:55:57] entreprise, tu vois solution corpo, ils
+[00:55:59] vont pas vraiment te dire ce qu'ils
+[00:56:00] font. Tu tu peux inférer nous ce qu'on
+[00:56:01] fait beaucoup là, il y a une publication
+[00:56:03] de concurrent
+[00:56:05] qui est arrivée hier, je vois le blog
+[00:56:06] post en fait, je vois ce qui est écrit
+[00:56:07] et j'infère plein de modes de
+[00:56:08] fonctionnement mais c'est pas dit
+[00:56:10] ouvertement, tu vois.
+[00:56:11] En fait, ce qui se passe c'est que tu as
+[00:56:12] eu plusieurs générations de logiciels en
+[00:56:13] fait, il y en a certains qui euh bah ont
+[00:56:16] essayé de s'adapter au fait qu'il
+[00:56:17] fallait chiffrer les backups maintenant.
+[00:56:19] L'idée la plus simple, c'est de chiffrer
+[00:56:21] la base de stockage à distance pour
+[00:56:23] pouvoir stocker euh des des blocs en
+[00:56:26] clair dessus. Donc tu chiffres la base
+[00:56:27] mais tu continues machin. Le problème de
+[00:56:29] faire ça, c'est que ta ta base de
+[00:56:31] stockage a besoin des clés de
+[00:56:32] chiffrement. Si elle a besoin de tes
+[00:56:33] clés de chiffrement si elle a besoin des
+[00:56:34] clés de chiffrement, ça veut dire que tu
+[00:56:35] as un point de compromission
+[00:56:38] euh au moment où les mecs vont essayer
+[00:56:39] de d'aller taper la base en fait.
+[00:56:41] Mais en gros moi ce que j'avais lu c'est
+[00:56:42] qu'il y avait vraiment trois gros blocs
+[00:56:44] de techno hein, tout le découplage de
+[00:56:46] duplication par découplage dynamique.
+[00:56:47] Donc ça c'est vraiment pour
+[00:56:49] que euh si tu veux donc quand il y a un
+[00:56:51] octet ou quand il y a un mot qui a
+[00:56:52] changé quelque part dans le fichier, ça
+[00:56:53] change que aux limites du bloc. C'est ça
+[00:56:55] ça identifie. Il y a un aspect
+[00:56:57] chiffrement aussi, j'avais lu que vous
+[00:56:58] vous vous vous embêtez à faire en sorte
+[00:57:01] que en chiffrant deux fois le même le le
+[00:57:03] le même le même fichier ou la même
+[00:57:04] donnée, vous avez le même hash
+[00:57:06] Ouais.
+[00:57:07] pour pouvoir justement le reconnaître.
+[00:57:08] C'est ça.
+[00:57:08] Alors que normalement en général, il y a
+[00:57:10] un hash différent et ça peut être
+[00:57:11] différent.
+[00:57:11] tu imagines un pipeline où en fait tu
+[00:57:12] prends le fichier, tu vas le découper en
+[00:57:14] plein de petits bouts et tu le compares
+[00:57:15] à chacun de ces petits bouts pour éviter
+[00:57:16] un transfert inutile, un restockage
+[00:57:18] local. Chaque fois que tu transfères un
+[00:57:19] truc qui a déjà été stocké, tu as
+[00:57:20] augmenté la taille de ton store. Donc en
+[00:57:21] fait tu perds en tu Et donc du coup tu
+[00:57:24] as cette phase de découpage, tu as une
+[00:57:25] phase où tu dis en gros je vais le
+[00:57:26] stocker de l'autre côté donc je vais
+[00:57:27] quand même le compresser parce que c'est
+[00:57:29] peut-être de la donnée compressible. Au
+[00:57:30] pire, j'ai fait une compression pour
+[00:57:31] rien. Tu peux optimiser, tu peux tu peux
+[00:57:33] sauter sur les les trucs mais quand même
+[00:57:34] tu le ferais vu ce que tu gagnes sur
+[00:57:36] l'ensemble, ça passe quoi. Euh et
+[00:57:39] ensuite ce bah c'est deux-là, tu vas les
+[00:57:41] chiffrer quoi. Et et à partir du moment
+[00:57:43] où tu vas les chiffrer, tu veux aussi le
+[00:57:44] faire d'une certaine façon où en gros si
+[00:57:46] s'il y a une sous-clé qui a été
+[00:57:48] compromise, c'est pas l'ensemble qui est
+[00:57:49] compromis. Tu veux aussi réduire en fait
+[00:57:51] le qu'on pourrait appeler le le blast
+[00:57:53] radius là en cas de problème, je veux
+[00:57:55] pas que ça ça se ça se contienne ça
+[00:57:57] contienne quoi au maximum.
+[00:57:58] Et euh et en fait quand tu fais dans ces
+[00:58:00] sujets-là, donc on avait un cryptographe
+[00:58:01] qui bossait avec nous mais tu as aussi
+[00:58:02] des sujets des sujets statistiques en
+[00:58:03] fait. Tu veux que ton truc il scale au
+[00:58:05] pétabyte. Au pétabyte, ça va faire quand
+[00:58:06] même un sacré paquet de petits chunks et
+[00:58:08] tu commences à avoir des des enfin tu
+[00:58:10] vois des risques de réutilisation de de
+[00:58:12] de nonce et des choses comme ça donc tu
+[00:58:14] as
+[00:58:14] Puis puis j'ai les visionnaires hein.
+[00:58:15] C'est-à-dire qu'en fait il y a deux ans,
+[00:58:17] il avait anticipé la crise la crise de
+[00:58:18] la mémoire. Donc euh
+[00:58:20] Trop fort.
+[00:58:21] Trop fort. Exactement.
+[00:58:22] Il a acheté de la RAM.
+[00:58:22] Parce que c'est un parce que c'est un
+[00:58:24] algorithme qu'il connait.
+[00:58:25] Je l'avance sous le manteau maintenant.
+[00:58:27] Non mais en fait une des limitations tu
+[00:58:28] sais tu parlais des limitations de de
+[00:58:30] compétiteurs, ça va être souvent ils
+[00:58:31] vont avoir besoin d'avoir des giga et
+[00:58:33] des giga de RAM pour traiter des gros
+[00:58:34] data sets et ils vont dans tous les cas
+[00:58:36] avoir une limite à un moment donné parce
+[00:58:37] qu'ils sont obligés de de stocker les
+[00:58:39] index dans la RAM.
+[00:58:39] Bah on on le voit très bien en vidéo
+[00:58:41] hein. Quand tu fais de la compression
+[00:58:41] vidéo euh souvent en fait tu es tu te
+[00:58:43] rends compte que la compression vidéo,
+[00:58:44] elle est faite pour avoir une une
+[00:58:46] empreinte en RAM qui est finalement
+[00:58:47] assez faible et euh tous les les algos
+[00:58:49] de compression euh Z0, ZSTD et cetera,
+[00:58:52] ils ont pas le même besoin euh en RAM
+[00:58:54] avec euh des buffers tournants et cetera
+[00:58:55] et ça c'est hyper important parce que
+[00:58:56] sinon tu peux tu peux balloon euh ton
+[00:58:58] ton index en RAM.
+[00:59:00] Et donc Gilles a eu euh une vision il y
+[00:59:02] a il y a il y a un peu plus de deux ans
+[00:59:04] euh sur le fait qu'il fallait être
+[00:59:05] extrêmement euh
+[00:59:07] consommer très peu de RAM et euh et euh
+[00:59:09] et ça ça ça fait une sacrée différence
+[00:59:11] dans le monde dans lequel on vit
+[00:59:12] aujourd'hui. Je suis content parce que
+[00:59:12] ça ça ça valide ma thèse. Tu sais tu
+[00:59:15] sais j'ai une grande thèse
+[00:59:16] de l'incarnation.
+[00:59:17] L'incar Exactement.
+[00:59:21] Non mais que
+[00:59:23] nous autres européens de j'irais même
+[00:59:25] France nous autres français, faisons les
+[00:59:28] optimisations et l'efficience par goût.
+[00:59:31] Et pas par ni par enfin ni par nécessité
+[00:59:35] ni on le fait pas
+[00:59:36] mais on le fait par goût et voilà, je
+[00:59:38] suis ravi de voir que c'est cher à
+[00:59:40] connaître.
+[00:59:40] là on peut quasiment parler de tech
+[00:59:42] bretonne quand même.
+[00:59:43] Non, de de quoi ?
+[00:59:44] De tech bretonne bretonne.
+[00:59:48] Donc là on a parlé des duplications. Là
+[00:59:50] sur la partie importante c'est
+[00:59:51] chiffrement et indexation distribuée.
+[00:59:53] Est-ce que tu peux nous dire deux mots
+[00:59:54] sur un
+[00:59:55] Comment tu as pensé ça et tu as crafté
+[00:59:56] ça là ?
+[00:59:56] Donc en fait nous le l'idée c'est que tu
+[00:59:58] vas tu vas découper tes ressources en
+[01:00:00] fait et quand tu découpes tes ressources
+[01:00:01] tu vas tu vas avoir envie de les stocker
+[01:00:03] d'une façon qui est un peu optimale. Si
+[01:00:04] tu si tu poussais en fait tes ressources
+[01:00:05] mettons que tu tu sois sur un bucket S3,
+[01:00:07] tu pousses tous tes objets en fait tu te
+[01:00:08] retrouves à pousser des millions
+[01:00:09] d'objets, ces millions d'objets en fait
+[01:00:11] c'est des millions de read de millions
+[01:00:12] de get des millions de write et en fait
+[01:00:13] tu as une espèce d'amplification de tes
+[01:00:15] écritures et d'amplification de tes
+[01:00:16] lectures. Donc on a ce on a ce qu'on
+[01:00:18] appelle des packfiles en fait on va
+[01:00:19] regrouper des objets dans des ensembles
+[01:00:21] pour essayer d'avoir une espèce de bah
+[01:00:22] déjà de lecture séquentielle et de
+[01:00:24] regroupement et de récupérer un objet
+[01:00:25] qui contiendrait plusieurs chunks d'un
+[01:00:26] coup. Ça c'est le premier truc. Pour
+[01:00:28] retrouver nos petits à l'intérieur de ça
+[01:00:29] il faut qu'on ait des un paquet d'index
+[01:00:31] en fait et ces index nous on voilà si on
+[01:00:34] a des millions d'objets on va avoir des
+[01:00:35] millions de noms dans ces index et on va
+[01:00:36] vouloir avoir envie qu'ils soient
+[01:00:37] dédupliqués. Donc en fait ces index sont
+[01:00:39] aussi dans notre routine de de chunking
+[01:00:41] compression chiffrement packfile. Donc
+[01:00:43] c'est concrètement une espèce de base de
+[01:00:45] données en fait qu'on construit mais
+[01:00:46] serverless. En fait on a une on a tout
+[01:00:49] un ensemble de B-trees positionnés
+[01:00:50] par-dessus des packfiles qui sont
+[01:00:51] stockés sur du S3 et qui qui fournissent
+[01:00:54] une base de données.
+[01:00:54] En fait ton ton index tu le gères comme
+[01:00:57] une base de données.
+[01:00:57] Je le gère vraiment comme une base de
+[01:00:58] comme tu fais un comme tu fais un un
+[01:01:00] object storage distribué finalement.
+[01:01:02] C'est exactement ça en fait. C'est
+[01:01:04] exactement ça et en fait c'est pas un
+[01:01:05] index c'est des index et aujourd'hui on
+[01:01:07] nous on en met on doit faire on doit
+[01:01:08] c'est en fait trouver le bon équilibre
+[01:01:09] entre on pourrait mettre des index sur
+[01:01:10] tout OK et du coup tu augmentes la
+[01:01:12] taille de ton backup et tu augmentes le
+[01:01:14] temps de création de ton backup mais tu
+[01:01:15] pourrais faire des recherches folles en
+[01:01:16] fait sur tes sur tes trucs. Donc nous
+[01:01:17] aujourd'hui on fait ? On fait
+[01:01:19] mais on peut les faire évoluer le format
+[01:01:20] et le fait qu'on en rajoute
+[01:01:21] dynamiquement derrière.
+[01:01:22] C'est c'est c'est quasi un file system
+[01:01:24] dans l'histoire. C'est c'est ZFS GFS GFS
+[01:01:27] tu vois. Je suis pas le seul, je suis
+[01:01:29] pas le seul quand même.
+[01:01:29] Mais tu mets derrière. Mais on a on a
+[01:01:31] une abstraction qu'on appelle le VFS le
+[01:01:32] virtual file system qui présente les
+[01:01:34] sémantiques d'un file system. On a des
+[01:01:36] on a tout un tas d'index autour pour
+[01:01:37] pouvoir retrouver des objets de façon
+[01:01:38] rapide y compris par mime type. On
+[01:01:40] pourrait dire je veux dans mon data set
+[01:01:42] de je sais pas 100 millions d'objets, je
+[01:01:44] veux trouver tous les PDF immédiatement
+[01:01:45] en fait et je veux pas aller me
+[01:01:46] parcourir tout tout le reste. Donc tous
+[01:01:47] ces trucs là on les on les fournit de
+[01:01:48] base et ouais
+[01:01:50] Tu as une sorte de DSL où tu peux faire
+[01:01:52] des tous les PDF tu sais ?
+[01:01:54] Bah on va te sortir tous les tous les
+[01:01:56] PDF parce qu'on a fait une détection de
+[01:01:57] type en fait.
+[01:01:58] D'accord OK.
+[01:01:59] Mais après on pourrait on pourrait faire
+[01:02:01] du full text search. Après la question
+[01:02:02] on a fait un poc de full text search en
+[01:02:03] fait sur ces trucs là mais la question
+[01:02:05] c'est où est-ce que tu places la barre
+[01:02:06] entre oui on peut le faire
+[01:02:07] Et oui on va le faire parce que ça prend
+[01:02:08] quand même de la place quoi.
+[01:02:09] beaucoup de place et ça prend beaucoup
+[01:02:10] de temps. Tu vois les gens les gens
+[01:02:11] veulent faire en fait beaucoup les gens
+[01:02:13] ils veulent beaucoup par rapidité de
+[01:02:14] backup ce qui est un un très mauvais
+[01:02:16] indicateur pour moi mais tu vois ils
+[01:02:17] vont dire mais tu as pris 3 minutes au
+[01:02:18] lieu de 4 minutes.
+[01:02:19] Pour pour donner un un un ordre de
+[01:02:20] grandeur hein
+[01:02:22] le l'object le S3 de Scaleway sur la
+[01:02:25] région de Paris c'est à peu près 200
+[01:02:26] peta et sur les 200 peta de données mais
+[01:02:29] la la base de données d'indexation c'est
+[01:02:32] 300 tera quoi. Et ça c'est juste la base
+[01:02:34] de données qui doit être capable et donc
+[01:02:36] en fait ce que tu fais c'est que tu as
+[01:02:37] une sorte de base de données avec des
+[01:02:39] niveaux hiérarchiques en fait de données
+[01:02:40] qui sont implémentées et tu tu fais
+[01:02:42] query là-dessus qui doit te répondre
+[01:02:44] en temps
+[01:02:45] en temps quasiment linéaire et qui te
+[01:02:46] permet d'aller chercher tout.
+[01:02:47] Et qu'on traite comme la donnée à savoir
+[01:02:49] que nous les indexons
+[01:02:50] Et les mêmes
+[01:02:50] Oui oui ils sont dédupliqués. Donc ils
+[01:02:52] sont dédupliqués, ils font partie des
+[01:02:53] pack files
+[01:02:54] Non parce que comme HDFS ou tu as le
+[01:02:55] MySQL à côté
+[01:02:56] Tu as des fichiers tu as des fichiers en
+[01:02:57] fait. Par exemple on a on a on a on a
+[01:02:59] quelqu'un qui fait bah en l'occurrence
+[01:03:00] sur Scaleway des backups typiquement et
+[01:03:02] je le salue de 300 millions
+[01:03:05] d'objets sur Scaleway. Euh et en
+[01:03:08] l'occurrence
+[01:03:09] juste faire si on si on faisait des
+[01:03:11] snapshots qui n'étaient pas dédupliqués
+[01:03:13] juste stocker un index de 300 millions
+[01:03:15] d'items
+[01:03:16] c'est énorme c'est énorme. Et juste
+[01:03:18] peut-être une toute petite dernière
+[01:03:19] chose pour donner une idée aussi sur les
+[01:03:21] choses sur lesquelles on perd un tout
+[01:03:22] petit peu de temps au moment du backup,
+[01:03:23] tu peux en dire un mot, c'est
+[01:03:25] le fait qu'on garde même l'entropie en
+[01:03:26] fait des données sous-jacentes parce
+[01:03:28] qu'on a parlé des ransomwares, d'être
+[01:03:29] capable de détecter. Bah typiquement
+[01:03:31] perdre un tout petit peu de temps pour
+[01:03:32] garder l'entropie en fait
+[01:03:34] des fichiers sous-jacents, bah c'est
+[01:03:36] c'est un
+[01:03:37] ultra game changer pour être en train de
+[01:03:38] détecter si tes données elles sont en
+[01:03:40] train de se faire chiffrer ou pas par un
+[01:03:41] ransomware en fait. Moi j'ai une
+[01:03:42] question, c'est quand même c'est que là
+[01:03:45] je tu parles de mes photos, tu parles de
+[01:03:46] mon wallet Bitcoin que que j'ai perdu,
+[01:03:48] tu parles donc tu t'es quand même
+[01:03:49] globalement assez fichier. On peut
+[01:03:50] encore sauver tes photos ou ? Ouais,
+[01:03:52] laisse tomber. Là, tu vas te mettre à à
+[01:03:54] à faire du backup quand tu fais du
+[01:03:55] backup pour un un du cloud provider, en
+[01:03:57] fait tu tu as énormément de types de
+[01:03:58] données différentes, c'est-à-dire
+[01:04:00] du postgret, du redis, un Kafka et
+[01:04:02] cetera. Donc ça veut dire que
+[01:04:04] vous vous faites aussi tous les
+[01:04:05] connecteurs qui permettent de de de
+[01:04:07] d'aspirer parce que tu vois moi je je
+[01:04:09] vois une infra chez Scaleway d'un d'un
+[01:04:11] d'un client, en fait il y a tellement de
+[01:04:13] trucs différents quoi. Il y a du chart,
+[01:04:15] des snapshots de de VM et et des bases
+[01:04:17] de données donc
+[01:04:18] On a une abstraction en fait, on a un
+[01:04:19] modèle abstrait pour pour gérer les
+[01:04:21] données, on a une couche de SDK qui
+[01:04:24] permet à n'importe qui c'est un SDK qui
+[01:04:25] est open source qui permet à n'importe
+[01:04:26] qui d'écrire ses propres intégrations,
+[01:04:28] qui permet d'écrire des importeurs de
+[01:04:29] données, des exporteurs de données, du
+[01:04:30] stockage de données.
+[01:04:32] C'est vraiment 100 % open source et dans
+[01:04:33] le sens tu es même pas tu peux te faire
+[01:04:35] le tien, ne pas le release et tu peux ne
+[01:04:37] on peut ne même pas être au courant et
+[01:04:38] tu pourras le brancher sur placard
+[01:04:40] D'accord donc tu as tu as tu as une tu
+[01:04:41] as une abstraction que je peux
+[01:04:42] ré-implémenter moi-même.
+[01:04:43] Avec deux interfaces simples, on a
+[01:04:45] baissé le niveau de complexité, le coût
+[01:04:46] d'entrée pour
+[01:04:47] Et ça marche en en streaming aussi.
+[01:04:49] Ça marche en streaming aussi. Je
+[01:04:50] pourrais même tu vois ce que je fais
+[01:04:50] avec Kyber, le plugger, je pourrais
+[01:04:52] faire un importeur Kyber directement sur
+[01:04:54] placard.
+[01:04:55] Ouais ouais ouais. On a un mode STD in
+[01:04:56] STD out ouais.
+[01:04:57] C'est du Go, c'est du Go hein. Pour
+[01:04:59] avoir le niveau performance, Go routine
+[01:05:01] pour pouvoir paralléliser. Pragmatisme
+[01:05:03] Parce que
+[01:05:04] parce que à l'origine à l'époque il
+[01:05:05] apprenait Go et il m'a dit "Ah et tout,
+[01:05:06] je pense à faire Go est-ce que tu en ?"
+[01:05:07] J'ai dit "Oui je vais faire Go." On a
+[01:05:08] une team presque 100 % de développeurs
+[01:05:10] système qui font du C et c'est vraiment
+[01:05:12] pas pragmatique. C'est-à-dire
+[01:05:13] qui avait jamais fait de Go avant.
+[01:05:14] et qui avait jamais fait de Go avant,
+[01:05:15] mais tu peux te dire je pars là-dessus
+[01:05:16] parce que c'est c'est celui qu'on
+[01:05:18] préfère ou tu peux dire en gros il y a
+[01:05:19] un truc qui nous permet d'avoir accès à
+[01:05:20] plein de lib modernes et juste ça va
+[01:05:22] marcher quoi.
+[01:05:23] Et le chiffrement post-quantique là,
+[01:05:25] c'est tu tu l'avais prévu ou c'est dans
+[01:05:26] le cadre de Placard ?
+[01:05:27] C'est euh bah en fait on a c'est des
+[01:05:29] sujets de réflexion parce qu'on parle de
+[01:05:30] ça depuis euh
+[01:05:30] Mais ça il avait prévu avant que la la
+[01:05:32] quantique ça avant que la physique
+[01:05:33] quantique quoi.
+[01:05:34] Avant la physique quantique.
+[01:05:35] Est-ce qu'on peut juste parler un petit
+[01:05:37] peu de la ? Vous êtes combien ?
+[01:05:40] Aujourd'hui on est 15.
+[01:05:41] Du coup c'est c'est
+[01:05:41] Non non je le c'est moi le RH tu sais.
+[01:05:43] Ah c'est pas le RH je viens d'être
+[01:05:44] promu.
+[01:05:44] Non je viens d'être dégradé là.
+[01:05:46] Dégradé. Non mais promu attends c'est
+[01:05:48] cool RH.
+[01:05:48] Ouais bah c'est cool.
+[01:05:49] Vous êtes ? Comment vous ? Comment
+[01:05:51] On est euh on est 15 je crois à peu près
+[01:05:54] maintenant. Euh on est répartis un peu
+[01:05:56] partout en Europe. Euh donc on est
+[01:05:58] vraiment une team européenne. La boîte
+[01:06:00] est française. Euh on a fait le choix de
+[01:06:03] lever et de s'entourer majoritairement
+[01:06:05] de fonds européens. On a des business
+[01:06:06] angels euh
+[01:06:08] euh absolument formidables qui sont
+[01:06:11] répartis un peu partout dans le monde.
+[01:06:13] Euh et
+[01:06:14] et comment on ? Bah on fonctionne en
+[01:06:16] full décentralisé. Tout ce qu'on fait
+[01:06:18] c'est
+[01:06:19] ça se passe sur Discord.
+[01:06:20] OK.
+[01:06:26] Petite subtilité de la boîte euh c'est
+[01:06:28] que euh toutes nos meetings sont
+[01:06:30] publiques. Donc c'est-à-dire nos daily
+[01:06:31] sont publiques. Donc il y a il y a plein
+[01:06:32] de gens qui viennent en fait
+[01:06:33] Même les meetings RH de fin de période
+[01:06:35] d'essai.
+[01:06:37] Bah on a des petits chats privés pour
+[01:06:41] Et les audits euh
+[01:06:42] Non alors un truc que moi je fais
+[01:06:43] souvent quand je quand je bosse sur
+[01:06:45] autre chose c'est que nos les devs
+[01:06:47] travaillent dans des hackrooms. Et en
+[01:06:48] fait c'est euh c'est on a des très très
+[01:06:50] très bons ingénieurs honnêtement c'est
+[01:06:51] une des meilleures teams d'ingénierie
+[01:06:53] que j'ai vu j'ai vu de ma vie et
+[01:06:56] il y a des gens qui viennent les écouter
+[01:06:57] coder en fait pendant la journée dans
+[01:06:59] ces dans ces rooms-là et c'est
+[01:07:01] c'est c'est c'est toujours assez
+[01:07:03] on apprend toujours un truc quoi.
+[01:07:05] Et le nom et le nom quand même très à la
+[01:07:06] French quoi. Parce que placard
+[01:07:08] Moi j'étais pas pour
+[01:07:11] Utiliser dans maintenant ça c'est ça
+[01:07:13] c'est ça le truc.
+[01:07:14] C'est la première fois qu'on s'est
+[01:07:15] regardé, je me souviens.
+[01:07:16] On était en bagnole, je me rappelle. Tu
+[01:07:17] es dans ma bagnole et tu as regardé et
+[01:07:19] tu as fait placard.
+[01:07:20] Mais tu sais c'est comme la courbe,
+[01:07:20] c'est comme la courbe. Soit tu gardes un
+[01:07:22] nom à la française et tout pour pas être
+[01:07:23] international et tu es au milieu de la
+[01:07:24] courbe, tu es un beginner. Soit tu es
+[01:07:26] tout derrière et tu es un expert.
+[01:07:28] être suédois,
+[01:07:29] Kalax, placard, Kalax.
+[01:07:32] Et tu es à la fin de la courbe, on dit
+[01:07:33] "Ah, ils sont trop forts."
+[01:07:34] Ils y vont et ils y vont à fond.
+[01:07:35] Exact, juste qu'on place quand même
+[01:07:36] notre format de stockage. On a un format
+[01:07:38] d'export
+[01:07:39] remplaçant de tar dans notre qui
+[01:07:40] s'appelle pétar.
+[01:07:42] P T A R
+[01:07:44] P pour parallèle, je crois ou
+[01:07:46] Non,
+[01:07:47] s'il fallait un P quelque part
+[01:07:48] là-dedans.
+[01:07:48] Non, mais il y avait pas une histoire du
+[01:07:50] de la particularité du format qui était
+[01:07:52] Parce que parce que parce que parce que
+[01:07:53] parce que parce que
+[01:07:54] On va dire placard tar.
+[01:07:55] Placard tar.
+[01:07:57] Non, parce que en fait sur le coup, moi
+[01:07:57] j'étais là, j'ai vu pétar, mais j'avais
+[01:07:59] vu le le l'aspect et et après quand tu
+[01:08:01] me l'as dit pétar, j'ai dit j'ai dit il
+[01:08:02] m'a dit oui.
+[01:08:04] Tu sais quand c'est tar
+[01:08:05] C'est astal nom et tu dois trouver
+[01:08:06] qui va avec.
+[01:08:07] Pétar pour éviter que les données
+[01:08:08] partent en fumée.
+[01:08:09] Non, mais juste
+[01:08:11] Mais juste en deux mots pour la blague
+[01:08:13] sur pétar quand même, c'est au-delà de
+[01:08:14] la blague en fait, c'est que il y a un
+[01:08:16] truc que peu de gens savent, c'est que
+[01:08:17] le marché de la la bande magnétique
+[01:08:20] croit plus vite que celui des disques
+[01:08:21] durs.
+[01:08:22] Euh, c'est un marché de 10 milliards qui
+[01:08:24] croit très très vite. ? Parce que
+[01:08:25] quasiment
+[01:08:26] ?
+[01:08:27] Avec un ?
+[01:08:28] Quasiment avec
+[01:08:29] quelques gros fournisseurs dans le monde
+[01:08:31] qui sont les gros cloud provider. Sur
+[01:08:33] toutes les classes de services les moins
+[01:08:34] chers chez cloud provider, en réalité,
+[01:08:35] c'est de la bande magnétique. Donc les
+[01:08:37] données sont copiées sur bande
+[01:08:38] magnétique. En fait, on a sorti pétar à
+[01:08:40] l'époque où on voulait supporter la
+[01:08:41] bande magnétique pour la simple et bonne
+[01:08:43] raison qu'on voulait qu'on voulait
+[01:08:44] conserver toutes les propriétés de notre
+[01:08:46] moteur de stockage closet dans un flat
+[01:08:48] file. Et aujourd'hui, en fait, les
+[01:08:50] propriétés sont assez géniales.
+[01:08:52] C'est-à-dire vous pouvez avoir dans une
+[01:08:53] archive N versions d'un fichier qui sont
+[01:08:55] stockées sans que ça prenne plus de
+[01:08:56] place.
+[01:08:57] Typiquement, tu fais
+[01:08:58] Tu fais ton filer de photos avec tu sais
+[01:09:01] toujours le tout sort 1, tout sort 2
+[01:09:03] enfin moi j'en ai
+[01:09:04] vous voyez le truc quoi tu vois genre tu
+[01:09:05] as 50 photos la même chose. Tu le fais
+[01:09:07] avec zip ou avec tar en fait s'il va
+[01:09:08] faire il va juste compresser X fois
+[01:09:11] la même photo. Ce que tu vas avoir sur
+[01:09:13] pétard c'est tu vas juste aller stocker
+[01:09:15] une seule fois la photo parce qu'on va
+[01:09:17] dédupliquer à la volée.
+[01:09:18] Et est-ce que je peux backuper mon
+[01:09:19] MacBook avec euh ? Parce que tu sais
+[01:09:22] j'utilisais
+[01:09:23] Time Machine là.
+[01:09:24] Il existe plus ouais je suis en train de
+[01:09:25] faire une intégration de Time Machine.
+[01:09:26] Non tu peux le faire avec euh avec le
+[01:09:28] Donc on pourra faire tu tu tu peux
+[01:09:29] vraiment faire une intégration de Time ?
+[01:09:30] On pourra faire clic et ti
+[01:09:32] Je saurais que c'est copain qui euh qui
+[01:09:34] Ah bah fantastique. Et ben il s'est
+[01:09:36] réveillé en direct
+[01:09:37] Voilà voilà ça y est c'est on ça à nous
+[01:09:39] les shorts.
+[01:09:40] Et ben écoutez c'était super merci
+[01:09:41] Julien euh merci Gilles euh franchement
+[01:09:43] c'était cool c'est incroyable c'est cool
+[01:09:45] c'est de la belle tech c'est français
+[01:09:47] c'est les copains c'est sympa c'est
+[01:09:49] Non c'est pas de la belle tech.
+[01:09:51] C'est c'est la grosse tech.
+[01:09:52] Non c'est la meilleure technologie de
+[01:09:54] backup au monde.
+[01:09:55] Et voilà et rien que ça et rien que ça
+[01:09:56] et c'était dans la French aujourd'hui.
+[01:09:58] Non c'est vrai que là là faut
+[01:09:59] reconnaître que
+[01:10:01] ça ne laisse pas indifférent
+[01:10:04] la le l'engineering qui va là-dedans là
+[01:10:06] moi j'ai pas vu ailleurs que ça donc
+[01:10:08] Et toi tu backupe correctement tes ?
+[01:10:10] Non non non mais non mais
+[01:10:12] euh
+[01:10:13] ce ?
+[01:10:13] Ah ouais
+[01:10:14] ouais ouais ouais ouais
+[01:10:16] Mais oui.
+[01:10:17] Et ben écoutez c'est une belle leçon
+[01:10:18] c'est un bon rappel pour euh le backup
+[01:10:20] dans la souveraineté on inclura
+[01:10:21] juste le
+[01:10:22] je me permets le t-shirt quand même.
+[01:10:23] Ah oui le t-shirt. Bah voilà le pourquoi
+[01:10:25] j'ai mis ce t-shirt. D'habitude je dis
+[01:10:26] pas pourquoi mais là je vais le dire.
+[01:10:27] Denver le dernier dinosaure parce que
+[01:10:28] j'ai dit voilà si si le jour où il y
+[01:10:30] aura un dernier ça sera un placard quoi
+[01:10:32] tu vois ça sera ça sera ça donc donc
+[01:10:34] voilà.
+[01:10:35] On se retrouve la semaine prochaine pour
+[01:10:36] un épisode encore sympa. Merci c'était à
+[01:10:38] la French salut.
+[01:10:39] Salut.
+[01:10:40] Salut.
+[01:10:41] Je vous ai ramené un petit cadeau.
+[01:10:42] Ouais on rentre ?
+[01:10:43] Tu sais que moi je rentre chez moi le
+[01:10:44] soir avec pour pas la parce que je dois
+[01:10:45] la rendre.
+[01:10:46] Ah oui tu as pas vu toi JB viens voir.
+[01:10:48] Voilà je vous la passe.
+[01:10:49] C'est combien de ?
+[01:10:50] C'est 3,2 pétaflops.
+[01:10:51] Le gars ça m'aide pas du tout en nombre
+[01:10:52] de transistors hein.
+[01:10:53] 288 giga de HBM3E
+[01:10:56] 5 nanomètres
+[01:10:57] 280 ?
+[01:10:58] Franchement l'esthétique est dingue.
+[01:10:59] En nombre de transistors, tu dois être à
+[01:11:00] 400 milliards, quoi.
+[01:11:01] Ça fait un an que je vous je fais chier
+[01:11:02] avec.
+[01:11:04] Elle est là.
+[01:11:06] Ceci est l'avenir
+[01:11:07] de la France, l'Europe et du monde.

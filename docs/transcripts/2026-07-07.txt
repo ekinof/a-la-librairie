@@ -1,0 +1,3221 @@
+Les Worlds Models : l’IA post LLM, expliqué par Yann LeCun
+https://www.youtube.com/watch?v=m7ywFu3Yqh8
+
+[00:00:00] Bienvenue dans À LA FRENCH.
+Dans cet épisode,
+[00:00:01] on reçoit notre dernier
+invité de la saison.
+[00:00:04] Et cet invité, c'est un pionnier.
+[00:00:06] C'est le taulier. C'est le boss de fin.
+[00:00:09] Le boss de fin de l'IA telle
+qu'on la connaît aujourd'hui.
+[00:00:11] Il crée aujourd'hui une
+boîte à portée mondiale.
+[00:00:13] Il s'occupe des modèles du
+monde ou des World Models.
+[00:00:16] Et cet invité, on va discuter avec
+lui pendant une heure et demie.
+[00:00:19] Et en exclusivité dans
+À LA FRENCH, c'est parti !
+[00:00:37] Annonce importante.
+[00:00:45] Quand on a annoncé la
+soirée À LA FRENCH du 12 juin,
+[00:00:47] en moins de 24 heures, les
+250 places ont été vendues.
+[00:00:50] Alors on a passé une super
+soirée, mais des centaines de
+[00:00:52] personnes n'ont pas pu venir
+et sont restées sur liste d'attente.
+[00:00:54] Et nous, on n'aime pas la frustration.
+[00:00:56] Alors on a décidé de remettre ça en
+plus grand pour la conférence À LA FRENCH.
+[00:00:59] Le 3 décembre, on vous donne rendez-vous.
+[00:01:01] Nous serons 1200 venus
+de toute la France à célébrer
+[00:01:04] la tech À LA FRENCH et une
+certaine idée de la tech.
+[00:01:07] On est une nation d'ingénieurs.
+[00:01:08] On a inventé le Minitel avant
+Internet, le TGV avant les Hyperloops,
+[00:01:11] DivX, X264, VLC, avant
+le streaming sur Netflix.
+[00:01:14] On ne va pas se laisser dire
+comment on fait de la tech, non ?
+[00:01:16] Allez, la conférence qui a une certaine
+idée de la tech, ça sera le 3 décembre.
+[00:01:20] Une journée pour la communauté
+du show YouTube, annonce
+[00:01:22] avant-première, invité
+rare, des cadeaux, des jeux.
+[00:01:25] Et attention, ça va French maxer.
+[00:01:26] Ça va être la conférence
+tech la plus incroyable
+[00:01:28] à laquelle vous
+n'avez jamais assisté.
+[00:01:30] Et on va célébrer ensemble
+une certaine idée de la tech.
+[00:01:32] Vous pouvez aller sur
+alafrench.org dès maintenant,
+[00:01:34] réserver vos places avec des tarifs
+réduits pour ceux qui n'ont pas les moyens
+[00:01:36] et des tarifs soutiens
+pour ceux qui peuvent.
+[00:01:38] On se retrouve donc le 3 décembre en live.
+[00:01:40] Et en attendant, on retourne sur l'épisode.
+[00:01:43] On est dans À LA FRENCH
+et vous connaissez le jeu.
+[00:01:51] Pour deviner l'invité, en 4 points,
+si vous l'avez immédiatement,
+[00:01:54] 3 points si vous avez
+besoin d'indices, 2
+[00:01:56] points si vous avez besoin de plus d'indices,
+et 1 point quand tout est déjà dit.
+[00:02:01] Vous êtes parti pour jouer, Steeve ?
+[00:02:02] Je suis parti.
+[00:02:02] Parti pour ?
+[00:02:03] Moi, je vais gagner.
+[00:02:04] Allez, c'est parti.
+[00:02:04] Alors, en 4 points.
+[00:02:05] Notre invité est un
+chercheur extrêmement connu.
+[00:02:08] Non, on plaisante.
+[00:02:08] C'est Yann LeCun.
+[00:02:16] Voilà on va pas passer de temps
+[00:02:18] Bienvenue, Yann.
+[00:02:18] Un plaisir d'être ici.
+[00:02:19] Merci de m'inviter.
+[00:02:20] En plus, Néon Noir, c'est
+un lieu que tu connais.
+[00:02:22] Tu passes de temps en
+temps, quand tu viens en France.
+[00:02:24] Oui, 2-3 fois, je suis déjà passé.
+[00:02:25] Ça a beaucoup changé.
+[00:02:26] Ça s'est peuplé, meublé, agrandi.
+[00:02:31] Vous connaissez avec Yann
+depuis plus de temps que nous.
+[00:02:33] Depuis le tout début de ZML.
+[00:02:38] On a été présenté par Gabriel.
+[00:02:40] Par Gabriel Synnaeve.
+[00:02:42] Et alors, pour la petite histoire, on
+s'est accroché, accroché au sens... "Héééé !"
+[00:02:47] On s'est mis sur la gueule.
+[00:02:49] On s'est accroché sur les
+langages de programmation.
+[00:02:51] Oui.
+[00:02:52] Et en particulier, ce qu'on
+appelle le multi-stage programming.
+[00:02:55] Donc, en référence à un
+langage qui s'appelle Terra,
+[00:02:59] qui était une sorte de super set de Lua.
+[00:03:02] Oui.
+[00:03:02] Donc, l'idée, c'est d'avoir du
+métaprogramming dans le langage.
+[00:03:06] Tu vois, en fait, t'as
+un seul contrôle flow.
+[00:03:08] où tu programmes le langage
+avec le langage lui-même.
+[00:03:10] Par opposition au macro, ou en
+template, ou tout le métaprogramming.
+[00:03:13] Et du coup, il m'avait dit... "ah!!"
+[00:03:15] Et moi, je te vois aussi,
+Yann, à chaque fois,
+[00:03:17] parce que dès que Steeve fait
+un tweet de très French Maxing,
+[00:03:21] avec de la raclette ou
+des trucs comme ça, en
+[00:03:24] Savoie, tout ça, il y a un
+petit like de Yann LeCun.
+[00:03:27] C'est un peu ça.
+[00:03:28] Je peux toujours compter.
+[00:03:29] Au début, j'étais content.
+[00:03:30] J'ai regardé.
+[00:03:31] Maintenant, j'ai dit oui.
+[00:03:31] C'est un mot, ça, le French Maxing ?
+[00:03:33] French Maxing, c'en est rien maintenant.
+[00:03:35] C'est une maximisation de France.
+[00:03:36] Maximisation.
+[00:03:37] Comme disait Victor Hugo, qui
+avait utilisé je ne sais pas quel mot,
+[00:03:39] puis quelqu'un lui a dit: "Mais
+ce n'est pas un mot français."
+[00:03:41] Il a dit, "Ben maintenant, si."
+[00:03:45] C'est quand même classe de s'appeler
+Hugo quand tu peux définir quoi.
+[00:03:48] Le dictionnaire, c'est moi.
+[00:03:49] Mais cette discussion, la raison
+pour laquelle on avait discuté de ça,
+[00:03:53] c'est parce que moi, je
+suis un grand fan de LISP.
+[00:03:55] Et LISP, c'est un
+langage... Exactement.
+[00:03:58] Data is code.
+[00:03:59] Oui, data is code, et
+puis tu peux tripatouiller.
+[00:04:03] C'est un langage de
+programmation programmable.
+[00:04:05] Il y a beaucoup de
+parenthèses qu'on va faire.
+[00:04:08] Ça, ce n'est pas un problème.
+[00:04:10] Moi, je n'ai jamais pu m'y faire.
+[00:04:11] C'est vrai ?
+J'ai fait beaucoup de clôtures.
+[00:04:13] Tu n'étais pas en Emacs guy ?
+[00:04:14] Non, mais dans Emacs, j'étais customer.
+[00:04:18] Je n'étais pas programmeur à Emacs.
+[00:04:19] Par contre, quand j'ai fait
+beaucoup de Clojure, que j'adore,
+[00:04:23] d'ailleurs, poussé par quelqu'un
+qui s'appelle Pierre-Yves Ritschard
+[00:04:26] qui est le CTO
+de Poolside, maintenant.
+[00:04:30] J'avais vraiment l'impression de
+faire un langage, tu vois, du futur.
+[00:04:34] Enfin, quelque part du passé,
+puisque la syntaxe, c'est tout.
+[00:04:36] C'est un peu le passé.
+[00:04:36] Mais putain, je n'ai
+jamais réussi à m'y faire.
+[00:04:38] Les parenthèses, ça me... J'avais tout
+fait, les colorations, les machins et tout.
+[00:04:42] Je n'ai jamais réussi à m'y faire.
+[00:04:44] Et little kown fact,
+[00:04:45] en 87, quand je terminais mon doctorat,
+[00:04:52] j'ai rencontré un jeune étudiant de
+polytechnique qui s'appelait Léon Botou.
+[00:04:56] Oh !
+[00:04:57] Et puis, il a dit, je voudrais faire un
+projet pour ma fin d'étude de Polytechnique.
+[00:05:02] Est-ce que je vais
+faire un stage avec toi ?
+[00:05:03] Je lui ai dit, tu ne peux pas,
+parce que je n'ai pas fini ma thèse.
+[00:05:05] Ce n'est pas grave, je ne
+vais pas le dire à l'école.
+[00:05:07] Et je lui ai dit, bah écoute,
+je commence à écrire
+[00:05:11] un nouveau simulateur
+de réseau de neurones.
+[00:05:15] Est-ce que tu veux m'aider ?
+[00:05:16] Et j'ai dit, je voudrais bien
+avoir un langage d'interface.
+[00:05:20] J'ai pensé à utiliser Forth
+et des trucs comme ça.
+[00:05:26] Plutôt que de réinventer un langage,
+en fait, il faudrait peut-être un LISP.
+[00:05:29] Donc, je voudrais bien un attrapate LISP.
+[00:05:32] Et on avait tous les deux des Amiga 1000.
+[00:05:34] Je vois que tu n'en
+as pas ici, sur ta table.
+[00:05:36] Mais c'est un manque.
+[00:05:37] Oui, la prochaine fois, ce sera réglé.
+[00:05:40] Mais n'empêche, je ne vous ai pas foutu de
+votre gueule, je vous ai ramené une BeBox.
+[00:05:42] Une BeBox.
+[00:05:43] Mais justement, la BeBox
+est un aspiré de l'Amiga.
+[00:05:48] Exactement.
+[00:05:48] Voilà.
+[00:05:49] Et tu l'avais fait exprès, bien sûr.
+[00:05:52] Alors non, mais on a une
+conversation sur Twitter, justement.
+[00:05:54] Yann avait rebondi et
+justement, il avait expliqué.
+[00:05:56] C'est peut-être un peu le plus dur à
+trouver des Amiga aujourd'hui, non ?
+[00:05:59] Moins que des BeBox, je peux te dire.
+Celle là...
+[00:06:01] Tu peux trouver des émulateurs et tout ça.
+[00:06:04] Mais tu peux en acheter aussi.
+[00:06:05] Et Léon, en trois semaines,
+a écrit un tablet-list
+[00:06:09] en C, que j'ai utilisé
+comme front-end.
+[00:06:12] Ensuite, je suis parti faire
+mon post-doc à Toronto.
+[00:06:15] Et en fait, on a utilisé
+ce système-là, qui
+[00:06:17] au début s'appelait SN,
+Simulateur Neuronal,
+[00:06:20] qui ensuite s'est appelé Lush,
+quand on l'a open-sourcé en 2002.
+[00:06:23] Et je l'ai utilisé dans toute
+ma recherche avec mes
+[00:06:26] étudiants jusqu'en 2011,
+où là, on est passé à Torch.
+[00:06:29] À Lua, du coup.
+[00:06:31] Donc, il était basé sur Lua et ensuite,
+PyTorch, mais c'était bien plus tard.
+[00:06:36] Donc, il y a eu une grande longévité.
+[00:06:37] Il y a eu des versions successives.
+[00:06:40] C'était quoi qu'on suit ?
+[00:06:41] C'était écrit sur la rétropropagation,
+les réseaux multicouches, etc.
+[00:06:45] justement, la rétropropagation du
+gradient, c'est un peu la fondation
+[00:06:49] de comment aujourd'hui,
+le moteur d'apprentissage
+[00:06:51] des réseaux de neurones
+est un peu basé là-dessus.
+[00:06:53] Déjà, à l'époque, ta thèse, c'est le
+cœur des réseaux de neurones dessus.
+[00:06:58] Donc, c'est quoi ?
+C'est 87, fin de la thèse ?
+[00:07:01] Pour les quelques Padawans qui ne
+connaissent pas encore... T'étais né ?
+[00:07:04] Tout juste, tout juste, tout juste.
+[00:07:07] Mais ensuite, tu vas
+au Bell Labs, c'est ça ?
+[00:07:09] Non, d'abord, je fais un post-doc à
+l'Université de Toronto avec Jeff Hinton.
+[00:07:13] Ah oui, d'accord.
+[00:07:14] Non, et après, je suis
+allé au Bell Labs, fin 88.
+[00:07:17] D'accord, tu restes là à 15
+ans, c'est ça, à peu près ?
+[00:07:20] Donc, 12 ans à AT&T.
+[00:07:22] Donc, Bell Labs, c'est le
+labo de recherche de AT&T.
+[00:07:24] Ça a changé de nom par la suite parce que
+AT&T s'est coupé en morceaux, enfin bref,
+[00:07:28] mais à peu près une douzaine d'années.
+[00:07:30] Et c'est là que tu
+mûris vraiment et que tu
+[00:07:32] développes les réseaux de
+neurones convolutifs, quoi ?
+[00:07:34] Vraiment, c'est l'année ?
+[00:07:35] Oui, oui.
+Enfin, j'avais commencé déjà à Toronto.
+[00:07:37] Et même dans ma thèse, en fait, j'avais des
+réseaux avec connexion locale et tout ça.
+[00:07:42] Donc, c'était déjà un petit peu là-dedans.
+[00:07:43] Mais oui, c'est là qu'on
+l'avait fait marcher, en fait.
+[00:07:46] Et puis, Léon, de son côté,
+faisait une thèse en France.
+[00:07:50] Et lui, il a fait marcher ça pour
+la reconnaissance de la parole.
+[00:07:53] Il a travaillé aussi sur
+les réseaux convolutifs.
+[00:07:56] Et on a fini par faire des produits, en
+fait, qui utilisaient les réseaux convolutifs
+[00:08:03] pour la lecture de chèques,
+des choses comme ça.
+[00:08:05] Les applications... Oui,
+pour les lettres, les adresses.
+[00:08:09] Oui, les adresses, ça n'a
+jamais été un truc commercial.
+[00:08:12] C'était un prototype.
+[00:08:12] Ah oui ? Ah d'accord.
+[00:08:13] Mais les applications
+commerciales, la principale,
+[00:08:16] c'était pour les lectures de
+montants sur les chèques
+[00:08:18] et des choses comme
+ça, documents financiers.
+[00:08:21] Oui, les reportages sur
+toi, vraiment, où on fait
+[00:08:23] la reconnaissance de signes
+alphanumériques et tout.
+[00:08:25] C'est vraiment ça pour les chèques.
+[00:08:27] Et ça, ça a eu une vie
+commerciale entre le
+[00:08:30] milieu des années 90 et
+début des années 2000.
+[00:08:34] Mais je n'étais plus impliqué dedans.
+[00:08:35] Parce qu'à partir de 1996,
+en fait, AT&T s'est séparé.
+[00:08:40] Et puis, c'était les premières
+années de l'Internet.
+[00:08:44] Et la partie d'AT&T qui
+commercialisait ces systèmes
+[00:08:46] de lecture de chèques, en
+fait, était séparée de nous.
+[00:08:49] Et les brevets leur appartenaient à eux.
+[00:08:53] Et c'était où, physiquement ?
+[00:08:56] Dans le New Jersey.
+[00:08:57] Et donc, tu es resté
+dans le New Jersey,
+[00:08:59] 2003-2013, c'est ça, New
+York University, NYU ?
+[00:09:02] J'ai fait un petit passage
+de 18 mois au NEC Research
+[00:09:06] Institute, dans la grosse
+compagnie japonaise, NEC.
+[00:09:10] Et puis, ce labo-là a un peu périclité.
+[00:09:12] Donc, je suis assez vite parti et je
+suis devenu prof à NYU en 2003.
+[00:09:17] Et dix ans plus tard,
+2013, je rejoins Facebook.
+[00:09:22] Mais à temps partiel,
+j'étais toujours prof.
+[00:09:23] Je suis toujours prof à NYU.
+[00:09:26] D'ailleurs, c'est assez intéressant parce
+que le monde de la recherche académique
+[00:09:29] et le monde de la recherche
+dans l'entreprise sont assez liés.
+[00:09:31] En tout cas, et moi, des fois, je me dis,
+est-ce que c'est le monde, l'open source,
+[00:09:36] ou en tout cas, le libre de la partage
+d'informations, de la recherche,
+[00:09:39] est-ce que ce n'est pas ça qui
+pousse, qui oblige parfois les entreprises
+[00:09:41] à garder un pied dans les publications
+ou dans ce genre de choses ?
+[00:09:45] Non, en fait, ce qui pousse en
+grande partie… Non, la directe, la barre.
+[00:09:50] Ce qui pousse en grande partie les boîtes
+à avoir des relations avec l'université,
+[00:09:53] en tout cas aux États-Unis,
+c'est l'accès au talent.
+[00:09:56] C'est-à-dire qu'ils veulent avoir
+un pipeline, tu vois, de stagiaires,
+[00:09:59] avoir une relation avec des profs qui
+travaillent sur des sujets qui les intéressent,
+[00:10:04] parce que tu es un bon étudiant
+qui pourrait venir bosser chez nous,
+[00:10:06] nous apprendre comment
+utiliser tes méthodes, etc.
+[00:10:09] Donc, c'est une grande
+raison, en fait, de la relation.
+[00:10:13] Et puis aux États-Unis, les
+étudiants en doctorat, par exemple,
+[00:10:19] donc il n'y a pas l'équivalent
+des chiffres qu'il y a en France
+[00:10:22] où les étudiants en doctorat peuvent
+faire ça en résidence, en industrie.
+[00:10:25] Il n'y a pas ça aux États-Unis.
+[00:10:26] Mais par contre, les trois mois d'été,
+[00:10:29] les étudiants peuvent
+faire ce qu'ils veulent.
+[00:10:30] Donc, ils ne sont pas liés à l'université.
+[00:10:33] Et la plupart vont faire
+des stages en industrie.
+[00:10:37] Et donc, c'est un peu les abeilles
+butineuses de la technologie américaine
+[00:10:40] parce qu'il faut circuler
+les idées, les techniques.
+[00:10:43] Et un des trucs sur
+lesquels aussi tu es connu,
+[00:10:45] c'est toi qui as créé le Lab Le
+Faire, Facebook AI Research.
+[00:10:50] Tu essaies de faire l'accent américain, là.
+[00:10:52] Mais non, et en fait,
+honnêtement, aujourd'hui,
+[00:10:55] je ne sais pas, la moitié de l'écosystème,
+[00:10:57] enfin une bonne partie de
+l'écosystème français dans l'IA
+[00:11:00] sont des issus de fer.
+[00:11:00] En tout cas, il y a une
+mafia, clairement, de fer.
+[00:11:03] Alors, il y a pas mal de chercheurs
+et d'ingénieurs qui sont passés par fer,
+[00:11:07] qui ensuite sont allés
+fonder des boîtes, etc.
+[00:11:10] ou ont commencé à
+travailler dans d'autres labos.
+[00:11:14] Mais il y a aussi le fait que fer en vitesse
+de croisière jusqu'à l'année dernière.
+[00:11:20] avait à peu près une quarantaine
+de doctorants en résidence.
+[00:11:24] Donc, le doctorat étant durant trois ans,
+[00:11:28] ça veut dire qu'il y avait une
+douzaine par an qui sortaient,
+[00:11:32] qui avaient fait leur doctorat à fer,
+[00:11:34] avec accès aux
+moyens de calcul, etc.,
+[00:11:37] avec accès aux meilleurs
+chercheurs du domaine et tout.
+[00:11:40] Et donc, tous ces gens, bien sûr, ont
+complètement essaimé l'écosystème.
+[00:11:44] Je pense que la création
+de FAIR Paris en 2015.
+[00:11:48] a eu un énorme effet
+sur l'écosystème français,
+[00:11:52] enfin parisien en particulier,
+[00:11:53] français en général et européen, en fait.
+[00:11:55] Donc, ça a donné des idées
+aux jeunes étudiants de talent
+[00:12:01] que, en fait, faire un doctorat en IA,
+[00:12:04] c'est le truc le plus cool
+qu'ils pourraient imaginer.
+[00:12:07] Il y a 15 ans, le truc le
+plus cool que faisaient
+[00:12:09] les jeunes étudiants
+qui sortaient de l'école,
+[00:12:12] c'est de faire les finances.
+[00:12:14] Et ça a changé.
+[00:12:14] Ce n'est plus les finances
+maintenant, c'est l'IA.
+[00:12:16] On avait reçu Neil Zeghidour qui nous
+disaient qu'ils voulaient faire une thèse
+[00:12:19] et qu'en gros, ils n'avaient
+pas été forcément pris,
+[00:12:21] mais qu'on lui avait dit, écoute, il y a
+cette thèse... Non, non, c'est l'inverse.
+[00:12:24] Ils voulaient faire une thèse sur
+les réseaux de neurones, à l'époque,
+[00:12:26] et il y avait tellement peu, ce
+n'était pas encore revenu à Hype,
+[00:12:29] qu'ils lui ont dit, bon, écoute,
+si vraiment ça t'intéresse, vas-y.
+[00:12:32] Puis finalement, en fait, c'était...
+Toi, tu avais vu ça il y a 40 ans, mais...
+[00:12:36] Oui, non, mais c'est vrai
+qu'il y a eu une période phase
+[00:12:39] pour la zone neurone entre la fin
+des années 80 et milieu des années 90.
+[00:12:42] Puis ensuite, tout le
+monde s'en est désintéressé.
+[00:12:45] C'est devenu un peu tabou.
+[00:12:46] Et ça s'est un peu réveillé
+à la fin des années 2000
+[00:12:49] à cause du bataille médiatique qu'on
+a fait avec Yoshua Bengio et Geoffrey Hinton.
+[00:12:54] Le deep learning, quoi.
+[00:12:55] On a renommé cette deep learning et puis
+on a surtout proposé de nouvelles méthodes.
+[00:12:59] Puis on a fini par le faire marcher aussi.
+[00:13:00] Et donc, ça a fini de convaincre les communautés
+au départ reconnaissance de la parole,
+[00:13:05] ensuite, reconnaissance d'images, bien sûr.
+[00:13:08] Et puis, troisièmement,
+[00:13:10] le compréhension de la
+langue naturelle, quoi, NLP,
+[00:13:12] que le deep learning, c'était
+vraiment quelque chose qui marchait.
+[00:13:17] Donc, ça a révolutionné ces trois domaines.
+[00:13:22] Mais c'est vrai qu'en France,
+dans le milieu universitaire, en 2015,
+[00:13:26] il n'y avait pratiquement personne
+qui en faisait dans les universités.
+[00:13:30] Ils étaient encore... Les universitaires
+sont un petit peu conservateurs.
+[00:13:33] Et puis, en France, on aime
+bien les maths et le deep learning,
+[00:13:35] ce n'est pas facile pour
+faire des maths, quoi.
+[00:13:36] Ce n'est plus facile si on utilise les
+méthodes, genre les méthodes à noyaux,
+[00:13:39] les trucs bayesiens, tout ça.
+[00:13:40] On peut faire des belles maths.
+[00:13:41] Ça ne marche pas aussi bien, mais...
+Bon, on peut écrire des bouquins.
+[00:13:44] Mais c'est des belles maths, quoi.
+[00:13:45] Mais c'est des belles maths.
+[00:13:45] Comment ça se fait que ça
+soit passé un peu en désuétude,
+[00:13:48] mais qu'il y a eu moins d'intérêt à
+partir du début des années 2000 ?
+[00:13:53] Non, c'est plutôt milieu des années 90.
+[00:13:54] Milieu des années 90, c'est dû à quoi ?
+[00:13:55] Ça commençait à baisser en 96.
+[00:13:57] Parce que c'était trop compliqué ?
+[00:13:59] Ça demandait trop de puissance ?
+[00:14:00] Il y a plein de raisons.
+[00:14:02] Je ne suis pas le mieux placé pour analyser
+ça, parce que j'étais en plein milieu,
+[00:14:06] mais je pense qu'il y a
+une combinaison de raisons.
+[00:14:09] La première, c'est que
+c'est effectivement compliqué
+[00:14:11] et il n'y avait pas d'outils
+logiciels, portables, etc.,
+[00:14:16] que les gens utilisaient.
+[00:14:17] Tous les gens utilisaient des plateformes
+informatiques complètement différentes.
+[00:14:23] Tu ne pouvais pas faire du réseau de
+neurone sur des PC, ce n'est pas possible.
+[00:14:28] C'était soit des stations de travail Sun,
+[00:14:29] soit Silicon Graphics,
+[00:14:31] soit des trucs comme
+ça, propriétaires.
+[00:14:33] Il y a IRIX, AIX, HPUX,
+tous ces trucs, etc.
+[00:14:38] Donc nous, on était sous Sun, on
+est passé à Silicon Graphics après,
+[00:14:41] parce qu'ils avaient une
+meilleure performance sur le temps.
+[00:14:44] Et il n'y avait pas le logiciel,
+il n'y avait pas Python,
+[00:14:45] il n'y avait pas tous ces machins open
+source qu'on peut utiliser maintenant.
+[00:14:49] Et seul outil open source
+qu'il y avait, c'est des trucs
+[00:14:50] genre GCC, Emacs et autres,
+mais pas vraiment pour ça.
+[00:14:54] Donc, en fait, nous,
+avec Léon, on avait écrit
+[00:14:56] un système complet
+avec un interpreeéteur LISP,
+[00:14:59] tout au tard avec un
+compilateur LISP et tout ça.
+[00:15:02] Mais on ne pouvait pas
+vraiment échanger nos logiciels.
+[00:15:05] Il n'y avait pas de plateforme,
+[00:15:08] il n'y avait pas SourceForge,
+il n'y avait pas GitHub,
+il n'y avait pas Internet.
+[00:15:10] C'est arrivé plus tard.
+[00:15:14] Donc, en fait, chaque
+personne devait investir
+[00:15:18] six mois, un an à
+réaliser une plateforme
+[00:15:21] logicielle pour faire marcher
+les réseaux neurones.
+[00:15:23] La plupart des gens faisaient des bêtises,
+[00:15:25] parce que c'est très
+facile de faire des bêtises
+[00:15:27] quand on implémente la
+backprop pour la première fois,
+[00:15:29] on fait une heure de signe ou un truc.
+[00:15:32] Donc, c'était un gros
+investissement pour les gens.
+[00:15:34] Et donc, la plupart des gens
+ne voulaient pas faire ça.
+[00:15:38] Donc, qu'est-ce qu'ils faisaient ?
+[00:15:39] Ils utilisaient MATLAB
+et puis ils faisaient un truc
+[00:15:41] simple, mais faire du réseau
+neurone avec MATLAB,
+[00:15:44] à l'époque, ce n'était
+pas vraiment possible.
+[00:15:45] Il n'y avait vraiment pas les outils.
+[00:15:48] Sauf pour les gens qui
+investissaient le temps pour les outils.
+[00:15:51] Ce qu'on a fait avec Léon,
+c'est ça qui nous donnait des
+[00:15:52] super pouvoirs, c'est qu'on
+faisait nos propres outils.
+[00:15:54] D'accord.
+[00:15:55] Et ce qui nous a permis de
+faire des réseaux convolutifs,
+[00:15:59] voir comment ça marchait.
+[00:16:01] Tout un bibliothèque graphique
+et tout ça, de visualisation et tout,
+[00:16:04] qui était en fait plutôt plus
+puissante que ce qu'on a aujourd'hui.
+[00:16:06] D'ailleurs, c'est incroyable.
+[00:16:09] Et donc, ça fait qu'il n'y
+avait pas la communication
+[00:16:13] qu'il y a maintenant,
+qui est instantanée,
+[00:16:15] où tu télécharges le dernier
+code qui est associé au
+[00:16:18] papier et tu peux faire
+tourner le dernier réseau.
+[00:16:22] Là, il fallait passer six mois, un an,
+[00:16:24] à implémenter un truc.
+[00:16:26] Donc, il fallait vraiment y croire.
+[00:16:28] Ça veut dire que vous aviez les publis.
+[00:16:30] et vous réimplémentiez
+cleanroom les papiers.
+[00:16:34] Il y a des gens qui voulaient
+réimplémenter des réseaux convolutifs.
+[00:16:37] Il n'y en avait pas beaucoup.
+[00:16:40] Et il y avait cette légende que,
+[00:16:42] tu vois, j'étais plus ou moins
+seul à savoir les faire marcher,
+[00:16:44] ce qui était complètement faux.
+[00:16:45] Mais ce n'était pas si compliqué que ça.
+[00:16:47] Mais c'est vrai que ça
+demandait des outils.
+[00:16:49] En même temps, c'est le nom.
+[00:16:50] Yann le qu'un.
+[00:16:51] Tu vois, on croit qu'il y en a qu'un.
+[00:16:52] Il y en a qu'un.
+[00:16:53] Mais ça veut dire que tu avais quand
+même des gens au-dessus de toi,
+[00:16:57] à la direction
+de Bell Labs, etc.,
+[00:16:59] qui y croyaient, quoi,
+et qui n'avaient pas peur
+[00:17:01] de mettre les moyens,
+le temps, pour tout ça ?
+[00:17:04] La manière dont opérait Bell Labs.
+[00:17:05] Donc, le directeur du labo, un
+gars qui s'appelle Larry Jackel,
+[00:17:10] qui avait créé le groupe en 1985, je crois,
+[00:17:13] basé sur les réseaux de neurones.
+[00:17:17] En fait, c'est un physicien, lui, de base.
+[00:17:18] Et puis, il avait un nouveau département,
+[00:17:21] donc il se demandait quoi faire.
+[00:17:22] Parce qu'à Bell Labs,
+[00:17:24] on embauchait les gens
+intelligents, on leur donnait
+[00:17:26] les moyens de réussir,
+et on leur foutait la paix.
+[00:17:28] OK.
+[00:17:29] C'est cool, ça.
+[00:17:30] S'il demandait des ressources,
+évidemment, il posait des questions.
+[00:17:32] Mais en gros,
+[00:17:34] on laissait les gens un peu
+travailler sur ce qu'ils voulaient.
+[00:17:37] Donc, lui est allé à
+droite à gauche et a demandé
+[00:17:39] sur quoi j'aurais bossé,
+c'est quoi le truc cool.
+[00:17:41] Et il a rencontré John Hopfield,
+[00:17:43] qui était prof à Princeton,
+[00:17:44] mais qui avait un emploi
+à temps partiel à Bell Labs.
+[00:17:48] Il était entre Princeton et Caltech.
+[00:17:50] Et il lui a demandé
+sur quoi j'aurais bossé.
+[00:17:52] Et John Hopfield lui a dit.
+[00:17:54] qu'il était un physicien,
+[00:17:55] qu'il travaille sur du hardware
+pour les réseaux de neurones,
+[00:17:58] des chips spéciaux pour
+faire des réseaux de neurones.
+[00:18:00] Ça ne date pas d'hier, le concept.
+[00:18:02] John Hopfield est l'auréat du prix Nobel en
+physique avec Geoffrey Hinton il y a deux ans
+[00:18:08] pour ce qu'on appelle les réseaux de Hopfield
+et Geoffrey pour les machines de Boltzmann.
+[00:18:15] C'est un biophysicien au départ.
+[00:18:17] Et donc Larry s'est lancé dans ce truc-là.
+[00:18:21] Il a embauché quelques personnes.
+[00:18:22] Et puis moi, je suis
+arrivé là-dedans en 88.
+[00:18:26] Et puis j'ai fait marcher les
+réseaux convolutifs assez rapidement
+[00:18:28] parce que j'avais déjà
+travaillé là-dessus à Toronto.
+[00:18:30] Eux avaient des bases données de caractère.
+[00:18:33] Et donc en deux mois, j'étais là.
+[00:18:35] J'ai battu un peu tous les
+records de performance
+[00:18:38] sur les trucs, les
+machins de caractère.
+[00:18:41] Et il y a un truc, une histoire rigolote,
+[00:18:45] c'est qu'avant que... Quand
+j'étais encore post-doc à Toronto,
+[00:18:50] Larry Jackel me demande «
+Écoute, tu vas arriver en octobre,
+[00:18:53] on voudrait bien commander
+un ordinateur pour toi
+[00:18:56] pour que tu puisses bosser quand
+t'arrives, qu'il soit là quand tu arrives.
+[00:19:00] « Qu'est-ce que tu
+utilises en ce moment ? »
+[00:19:01] Je dis « On utilise un Sun 4,
+[00:19:03] il y en a un qui vient d'arriver à Toronto,
+[00:19:05] c'est génial, tout ça, ça fait
+un méga flop, c'est hallucinant. »
+[00:19:08] Il me dit « Ok ».
+[00:19:13] Et puis, c'était un Sun 4
+[00:19:15] qui était le serveur un peu central
+de tout le département informatique.
+[00:19:19] Ah, c'est-à-dire que tout le
+monde c'était un mainframe ?
+[00:19:21] Ce n'était pas un mainframe,
+[00:19:22] c'est ce qu'on appelait un mini-ordinateur.
+[00:19:24] C'est un mini-ordinateur.
+[00:19:25] Ah, mais tu veux dire tout
+le monde allait dessus ?
+[00:19:26] Tout le monde se aurait dessus.
+[00:19:27] Tu avais 30 ou 40 étudiants en
+doctorat qui se connectaient à ce truc-là.
+[00:19:31] Tout le monde ne l'utilisait pas
+pour les réseaux de neurones,
+[00:19:34] mais c'était pas tellement...
+C'était en timeshare ?
+[00:19:36] C'était un système
+unique, tu te connectes.
+[00:19:40] Donc, c'est la suite que je bossais.
+[00:19:41] J'avais aussi une station de travail
+Sun, mais Sun 3 avec un 68000.
+[00:19:46] Incroyable.
+[00:19:47] Donc, je lui ai dit « Bon, Sun 4,
+c'est le premier avec les Sparc. »
+[00:19:50] les processeurs Sparc de Sun
+[00:19:51] Et j'arrive à Bell Labs.
+[00:19:54] et il y a un Sun 4,
+[00:19:55] mais juste pour moi !
+[00:19:59] Ça veut dire beaucoup de choses.
+[00:20:00] Ça veut dire beaucoup de
+choses, les moyens qu'on met.
+[00:20:02] Alors bon, je suis un peu l'égard
+carquillé et puis je regarde Larry
+[00:20:05] et puis il me dit en souriant
+« Tu sais, à Bell Labs,
+[00:20:09] tu ne deviens pas célèbre
+en économisant des sous. »
+[00:20:13] Il y a beaucoup à apprendre de ça.
+[00:20:15] « You don't get famous
+by saving money. »
+[00:20:17] Ah, ouais d'accord.
+[00:20:18] C'est hyper intéressant.
+[00:20:19] Alors, si on revient un
+peu pour retourner un peu
+[00:20:22] plus contemporain,
+[00:20:23] mais donc 2013-2023, c'est.
+[00:20:25] 2025, non ?
+..
+[00:20:25] 2025, c'est l'ère chez Meta.
+[00:20:27] Tu reçois le prix Turing en 2018
+[00:20:29] qui est la médaille
+Fields ou le prix Nobel
+[00:20:31] de l'informatique, disons
+ça comme ça, quoi.
+[00:20:33] Voilà.
+[00:20:34] Mais donc,
+[00:20:35] à ce moment-là, les World Models, il
+commence déjà d'y avoir deux hypothèses
+[00:20:39] entre les LLMs et
+les World Models.
+[00:20:40] Ça te démarre, non ?
+[00:20:41] Oui, d'une certaine manière.
+[00:20:43] Moi, par exemple, j'ai
+donné un keynote à NIPS.
+[00:20:46] Ça s'appelait encore
+NIPS à l'époque,
+[00:20:47] pas encore NeurIPS, en 2016.
+[00:20:51] mon gros message de la
+fin du speech c'était
+[00:20:55] Le futur de l'IA
+c'est les World Models
+[00:20:57] So, learning predictive models
+of the world I think is the ticket
+[00:21:01] And then learning actions
+and then optimizing
+[00:21:05]  intrinsic objective functions
+ is really the path forward for
+[00:21:09] making progress in AI.
+[00:21:12] C'est des systèmes qui
+sont capables de prédire
+[00:21:15] quel va être l'effet d'une
+action sur le monde, etc.,
+[00:21:18] qu'on peut apprendre de manière
+autosupervisée et puis qu'on peut piloter
+[00:21:22] en leur donnant
+un objectif, etc.
+[00:21:24] Donc, j'avais cette
+idée depuis longtemps.
+[00:21:26] Ça date même pas de
+2016, ça date d'avant.
+[00:21:28] Mais disons, j'ai commencé à en parler
+publiquement, si tu veux, à cette époque-là.
+[00:21:31] Mais les recherches n'étaient
+pas abouties à... Si tu veux,
+[00:21:37] on ne pouvait pas vraiment
+les faire ça dans des articles
+[00:21:39] parce que c'était
+encore qu'une idée.
+[00:21:41] Et puis ensuite,
+[00:21:43] pendant plusieurs années,
+[00:21:44] j'ai eu des projets de recherche
+aussi bien à Meta qu'à NYU,
+[00:21:48] à Meta pour
+entraîner des modèles,
+[00:21:51] ce qui aurait pu être
+des World Models
+[00:21:53] en faisant la prédiction vidéo.
+[00:21:56] En fait, ça n'a jamais marché.
+[00:21:58] Donc, on a essayé de faire marcher
+ça jusqu'à, je ne sais pas, 2021,
+[00:22:03] un truc comme ça.
+[00:22:04] Des modèles génératifs
+pour faire la prédiction vidéo.
+[00:22:07] Ça n'a jamais bien marché
+[00:22:08] pour,
+[00:22:09] en tant que modèle
+du monde, en fait,
+[00:22:11] pour prédire ce
+qui va se passer.
+[00:22:13] Peut-être pour faire des
+générations de vidéos,
+[00:22:15] mais même à l'époque, ça ne
+marchait pas parce qu'on n'avait pas
+[00:22:16] les modèles de
+diffusion ni tout ça.
+[00:22:19] C'est pourquoi,
+[00:22:19] selon toi, parce que c'est la mauvaise
+représentation du monde, tout simplement ?
+[00:22:22] Non,
+[00:22:23] c'est le fait que la plupart de l'information
+dans une vidéo n'est pas prédictible.
+[00:22:29] Le gros de l'information dans
+une vidéo n'est pas prédictible.
+[00:22:32] Si je prends,
+[00:22:34] là, les gens qui nous regardent, ils
+voient une petite partie de la pièce,
+[00:22:37] ils ont peut-être une idée vague de
+l'environnement si tu tournes la caméra,
+[00:22:42] mais vous ne pouvez pas prédire les
+détails, vous ne pouvez pas dire que,
+[00:22:45] hors du champ de la caméra,
+[00:22:46] là, il y a un jeu vidéo qui est en train
+de... des petits dinosaures qui dansent.
+[00:22:50] Il y a un tiranosaure, etc.
+[00:22:51] Il y a toutes les
+gens avec la régie ici.
+[00:22:53] Il n'y a aucun moyen que vous puissiez
+prédire tous les détails au niveau du pixel
+[00:22:57] de ce qu'il y a dans la vidéo si
+la caméra commence à tourner.
+[00:23:00] Qui aurait pu prédire ?
+[00:23:01] La majeure partie de loin de
+l'information qu'il y a dans une vidéo
+[00:23:04] ou dans n'importe quel
+signal du monde réel
+[00:23:08] est imprédictible.
+[00:23:09] Donc, si on essaie d'entraîner
+[00:23:10] un modèle génératif à halluciner
+ce qui n'est pas prédictible,
+[00:23:15] il ne marche pas
+très bien à la fin.
+[00:23:17] Et donc, l'idée cruciale
+[00:23:19] sur laquelle on travaille pour les
+world models qui s'appelle JEPA,
+[00:23:22] Joint Intermediate
+Predictive Architecture,
+[00:23:24] en français,
+[00:23:26] architecture prédictive
+[00:23:27] d'enchassement joint.
+[00:23:29] C'est joli.
+[00:23:30] Enchassement.
+[00:23:31] Qu'est-ce que tu
+fais, j'enchasse ?
+[00:23:33] Non, c'est beau.
+[00:23:33] C'est beau, c'est beau.
+[00:23:36] Donc, l'idée de ça,
+[00:23:37] c'est qu'on entraîne un système à
+trouver une représentation abstraite
+[00:23:41] du signal d'entrée,
+[00:23:43] disons,
+[00:23:46] la vidéo que l'information
+qu'on peut prédire et qui
+[00:23:48] élimine tous les trucs
+qu'on ne peut pas prédire.
+[00:23:51] Et ça, c'est absolument crucial
+pour tout un tas de raisons.
+[00:23:53] On pourra revenir là-dessus si tu veux,
+mais un peu technique ou philosophique.
+[00:23:58] Donc, c'est l'idée de JEPA,
+[00:23:59] c'est rien d'autre.
+[00:24:00] Donc, ça remplace une architecture
+générative qui prédit tout, en fait, tout.
+[00:24:05] Et pour des tokens discrets,
+ça marche parce que c'est facile
+[00:24:09] de gérer l'incertitude
+dans la prévision.
+[00:24:11] Tout l'espace est fini.
+[00:24:13] Tu n'as qu'un nombre
+fini de tokens, tu peux
+[00:24:15] prédire une probabilité
+pour chaque token possible
+[00:24:18] et puis ensuite,
+[00:24:19] par prédiction autorégressive,
+[00:24:20] avoir une estimation pas trop bête
+d'une probabilité d'une séquence.
+[00:24:24] C'est comme ça que
+marchent les LLM.
+[00:24:26] Mais si c'est un
+monde continu et bruité,
+[00:24:29] ça ne marche pas du
+tout, mais alors pas du tout.
+[00:24:31] Donc,
+[00:24:31] ça veut dire qu'on ne peut pas utiliser
+d'IA générative pour le monde réel.
+[00:24:36] Alors, quand je dis à tout le
+monde abandonner l'IA générative,
+[00:24:39] je ne me fais pas
+avec des amis, disons.
+[00:24:45] Mais c'est un objectif,
+[00:24:46] abandonner l'IA générative
+[00:24:47] pour prédire
+[00:24:49] pour des modèles du monde
+ou une intelligence de type humaine.
+[00:24:52] Voilà,
+[00:24:53] si on veut des systèmes qui comprennent
+le monde réel, le monde physique,
+[00:24:57] qui est beaucoup plus compliqué
+avec la langue ou que le code,
+[00:25:01] il faut effectivement des
+modèles non génératifs.
+[00:25:03] Est-ce que tu peux
+expliquer en, je ne sais pas,
+[00:25:05] 30 secondes vraiment
+pour nos auditeurs,
+[00:25:08] c'est quoi un world
+model et c'est quoi,
+[00:25:10] enfin,
+[00:25:10] qu'est-ce qui n'est
+pas un world model ?
+[00:25:12] Bonne question.
+[00:25:12] En fait, quand les gens, tu
+leur parles de machine learning,
+[00:25:16] d'IA,
+[00:25:17] de générative, diffusion,
+[00:25:18] et puis,
+[00:25:18] world model, c'est quoi ?
+[00:25:19] En quoi c'est différent
+et en quoi c'est similaire ?
+[00:25:22] Ouais,
+[00:25:23] alors,
+[00:25:25] world model,
+[00:25:25] c'est en train de devenir
+un espèce de buzzword.
+[00:25:28] C'est bien le problème.
+[00:25:29] C'est pour ça que si tu peux définir,
+c'est quand même vachement mieux.
+[00:25:31] Et il y a plein de gens qui
+veulent dire des choses différentes
+[00:25:35] par la phrase world model.
+[00:25:39] Et en fait, il y a plein de
+boîtes qui disent qu'ils en font,
+[00:25:41] mais en fait,
+qu'ils en font pas.
+[00:25:42] En fait, c'est un peu
+la blague habituelle.
+[00:25:45] Bon, on est en français, donc on
+peut dire des blagues de mauvais goût.
+[00:25:48] Surtout, surtout.
+[00:25:51] Ça reste en France.
+[00:25:52] Ouais.
+[00:25:54] World model,
+[00:25:55] c'est comme
+[00:25:55] le sexe chez les adolescents.
+[00:25:58] Le teenage sexe.
+[00:25:59] Le teenage sexe,
+c'est-à-dire que.
+[00:26:02] tout le monde en parle,
+personne ne le fait.
+[00:26:04] C'est plus compliqué que ça.
+[00:26:05] Ah oui.
+[00:26:07] Tout le monde en parle,
+[00:26:08] tout le monde dit qu'il le fait.
+[00:26:09] Ah oui.
+[00:26:10] Mais en fait,
+[00:26:11] personne ne sait ce que
+c'est et personne ne le fait.
+[00:26:13] Ah oui, il y a différents
+niveaux de profondeur.
+[00:26:15] "Ça reste en France !"
+[00:26:16] Donc c'est quoi ?
+[00:26:17] Donc c'est quoi ?
+[00:26:18] Alors,
+[00:26:20] étant donné l'état du
+monde à l'instant T.
+[00:26:23] et étant donné une action
+que j'imagine prendre,
+[00:26:26] puis-je prédire
+[00:26:27] l'état du monde à l'instant
+T plus 1 après que j'ai.
+[00:26:30] exécuté cette action.
+[00:26:32] Donc ça veut dire que
+c'est de la physique
+[00:26:33] potentiellement ?
+[00:26:34] Ça veut dire comprendre la 3D ?
+[00:26:36] Comprendre...
+Non, pas forcément.
+[00:26:38] Ça peut être n'importe quoi parce
+que ce n'est pas forcément de la 3D.
+[00:26:40] C'est abstrait en fait.
+[00:26:41] C'est complètement abstrait.
+[00:26:42] Si on joue à un jeu vidéo 2D de plateforme
+comme il y a ici, c'est pas de la 3D.
+[00:26:46] Un grand jeu.
+[00:26:47] Un grand jeu.
+[00:26:50] Ce n'est pas de la 3D.
+[00:26:51] Mais on se construit aussi... Donc
+ça peut être... Est-ce qu'on peut dire
+[00:26:54] que c'est le passage
+de la corrélation
+[00:26:56] à la causalité ?
+[00:26:58] On peut,
+[00:26:59] mais il n'y a pas vraiment de méthode très
+sophistiquée pour établir la causalité.
+[00:27:05] C'est juste état,
+[00:27:06] action, état suivant.
+[00:27:07] Ça ne veut pas dire que j'ai
+fait un moteur de jeu vidéo.
+[00:27:09] Non.
+[00:27:09] Alors pas du tout, pas du tout, parce
+qu'on ne va pas produire des pixels.
+[00:27:13] On va... Tu vas produire une
+représentation abstraite du monde.
+[00:27:15] Une représentation
+abstraite du monde.
+[00:27:17] Après, tu dois,
+entre guillemets,
+[00:27:24] si tu veux faire des
+pixels ou de la vitesse
+[00:27:26] ou un courant électrique
+ou n'importe quoi.
+[00:27:28] Il n'y a pas du tout de token,
+[00:27:30] il n'y a pas de
+discretisation n'y a du tout.
+[00:27:33] Et ce n'est pas quelque chose...
+On a un world model dans la tête,
+[00:27:36] mais c'est le cas aussi de notre
+chat ou même d'un rat parisien.
+[00:27:43] Mais du coup,
+[00:27:44] une question que je me pose,
+[00:27:45] c'est que tu dois du
+coup... Il faut le créer,
+[00:27:49] ce modèle abstrait
+dans l'espace latent.
+[00:27:52] Oui.
+[00:27:52] Et donc, tu as un sujet
+quand même de... Alors,
+[00:27:56] dans les LLM, on appelle ça
+la tokenisation, mais finalement,
+[00:27:58] tu as un sujet de transformation
+et du coup, d'interprétation.
+[00:28:03] Peut-être d'abord d'acquisition.
+[00:28:05] puis de couches successives d'interprétation
+pour finir un espace latent.
+[00:28:09] Oui.
+[00:28:10] Sur lequel, après,
+tu peux travailler.
+[00:28:12] Sur lequel tu peux faire... Avec
+lequel tu peux faire des prédictions.
+[00:28:14] Et surtout,
+[00:28:14] en plus,
+[00:28:15] j'imagine qu'il y a un
+nombre infini, mais en
+[00:28:17] tout cas un nombre
+important de chemins entre.
+[00:28:21] ..
+[00:28:21] si je dis que je prends
+la tasse et que je vais
+[00:28:23] l'amener là, je peux
+faire ça, je peux faire ça.
+[00:28:26] Il y a une distribution
+de probabilités.
+[00:28:29] Non, ce n'est pas des
+probabilités, forcément.
+[00:28:30] Même pas ?
+[00:28:30] Non, pas du tout.
+[00:28:32] Non, mais par contre,
+[00:28:33] c'est la physique intuitive
+qu'on apprend quand on
+[00:28:36] est bébé, que tous les
+animaux apprennent aussi.
+[00:28:39] Ils ont tous un role model aussi dans la
+tête qui leur donne la capacité de planifier.
+[00:28:43] et qui permet de nous dire
+si je pousse sur ce verre,
+[00:28:47] à la base, il va glisser.
+[00:28:48] Si je pousse en haut,
+[00:28:49] il va peut-être glisser, peut-être
+basculer, je ne sais pas,
+[00:28:52] ça dépend de
+la friction du truc.
+[00:28:54] Si je pousse, avec la même force
+sur la table, elle ne va pas bouger.
+[00:28:57] Il y a tout un tas, en fait, on apprend
+une quantité de connaissances,
+[00:29:01] de compréhension du
+fonctionnement du monde
+[00:29:03] dans les premiers mois de la
+vie qui est absolument incroyable.
+[00:29:06] et c'est ce qui
+nous permet à la fin,
+[00:29:09] quand on arrive à
+l'âge de 4 ou 5 ans,
+[00:29:14] d'accomplir tout un tas de tâches qui
+seraient hyper complexes pour un robot
+[00:29:17] que la plupart des robots ne sont
+pas du tout capables d'exécuter,
+[00:29:21] encore moins d'exécuter sans
+être entraîné explicitement à les faire
+[00:29:26] et puis qui permet à un gamin de 10 ans
+de se comporter quasiment comme un adulte
+[00:29:30] dans tout un tas de situations ou un
+adolescent de 17 ans d'apprendre à conduire
+[00:29:35] en une quinzaine
+d'heures de pratiques.
+[00:29:37] On ne sait pas faire ça.
+[00:29:38] C'est ton compte.
+[00:29:38] Il prend à chaque fois, tu lui
+donnes tout et il le fait tomber
+[00:29:41] pendant quelques mois de sa vie.
+[00:29:42] C'est pour voir.
+[00:29:43] Il entraîne son modèle
+de représentation.
+[00:29:45] Ou ton chat,
+[00:29:46] il prend le verre et il fait
+tomber ton verre une fois.
+[00:29:50] Ça, c'est juste pour faire qu'il
+n'y ait pas un verre de modèle.
+[00:29:52] C'est juste pour
+savoir qu'il est le patron.
+[00:29:54] Du coup, ça veut dire qu'il
+y a une forme associée à ça
+[00:29:58] qui est un peu d'empirisme
+[00:30:02] et plutôt que
+[00:30:04] de théorisation ou de
+découverte des règles mais de
+[00:30:09] manière complètement
+abstraite, pas du tout quantifiable.
+[00:30:14] Non, mais surtout qu'un rat
+ou un chat est capable de faire.
+[00:30:17] Donc, ce n'est pas
+[00:30:18] comprendre la physique
+en écrivant des équations.
+[00:30:20] C'est ça.
+[00:30:20] C'est comprendre
+la physique intuitive
+[00:30:23] par expérience,
+[00:30:24] par observation et en fait, c'est beaucoup
+plus complexe mais ça permet de modéliser
+[00:30:29] des phénomènes beaucoup
+plus complexes que ce
+[00:30:31] qu'on peut modéliser
+en écrivant des équations.
+[00:30:34] Par exemple,
+[00:30:35] il y a certains cas
+[00:30:38] où je pourrais écrire des équations
+mais c'est complètement inutile.
+[00:30:43] Par exemple,
+[00:30:44] si je voudrais prédire ce qui va se
+passer entre nous dans une minute,
+[00:30:50] ce que je pourrais faire,
+[00:30:51] c'est mesurer la fonction d'onde de l'univers
+dans un kilomètre cube autour de nous
+[00:30:55] et ensuite faire une grosse
+simulation quantique de tous les états
+[00:31:00] de tous les électrons
+de toute la théorie
+[00:31:03] quantique des champs
+machin tous les spins tout ça
+[00:31:06] ça simulerait nos
+cerveaux et ça fait l'intérêt
+[00:31:08] de prédire ce qu'on va
+raconter dans une minute.
+[00:31:11] Des bêtises quoi.
+[00:31:12] Et ça marcherait.
+[00:31:13] Et alors ça marcherait
+mais c'est une fois.
+[00:31:15] C'est pas possible parce qu'on ne peut
+pas mesurer d'abord la fonction d'onde
+[00:31:18] de l'univers deuxièmement en fait ça ne
+ferait pas une prédiction exacte parce que.
+[00:31:24] ce cube de l'univers est en interaction
+avec le reste de la galaxie et même du reste
+[00:31:28] de l'univers à cause d'intriguements
+donc ça ne serait pas possible en fait
+[00:31:33] il y aurait des phénomènes
+imprédictibles qui se passeraient
+[00:31:35] donc très vite la simulation
+divergerait de la réalité à cause du fait
+[00:31:40] qu'on ne peut pas modéliser tout ça et puis
+bon il faudrait un ordinateur quantique
+[00:31:43] la tête de la galaxie pour
+faire ça donc c'est pas la peine.
+[00:31:47] Bon alors qu'est-ce qu'on
+fait on invente des abstractions
+[00:31:50] l'abstraction qui est au-dessus
+de la théorie quantique
+[00:31:52] des champs c'est la théorie
+des particules élémentaires
+[00:31:55] ou la théorie atomique.
+[00:31:57] ou la chimie les molécules etc.
+[00:32:01] la biochimie peut-être mais même
+ça on ne va pas simuler nos cerveaux
+[00:32:05] avec la biochimie c'est pas
+possible on ne sait pas le faire
+[00:32:07] et ça serait trop compliqué
+donc au-dessus de ça il y
+[00:32:10] a quoi les organelles dans
+les cellules les cellules.
+[00:32:14] les organes les organismes et
+puis en fait le bon niveau pour simuler
+[00:32:18] ce qui va se passer peut-être
+prédire un petit peu ce
+[00:32:20] qui va se passer dans une
+minute c'est la psychologie.
+[00:32:23] et qui est un niveau de description
+de l'univers enfin de la réalité qui est
+[00:32:28] plus dense en information peut-être
+qui est beaucoup plus abstrait
+[00:32:32] donc qui ne contient pas tous les détails
+du mouvement de toutes les molécules
+[00:32:36] mais qui par contre permet de
+faire des prédictions à plus long terme
+[00:32:40] mais ça veut dire que
+quand je fais un world model il
+[00:32:41] faut que je réfléchisse à
+quel niveau d'abstraction
+[00:32:44] sur lequel je vais travailler c'est-à-dire
+que donc en fait c'est-à-dire que c'est pas
+[00:32:48] je vais prendre je fais
+du world model donc je
+[00:32:51] prends trois quatre
+dimensions l'espace-temps etc.
+[00:32:54] donc là je choisis une abstraction qui va
+être en fait non c'est plus compliqué que ça
+[00:32:59] parce qu'il faut que le système non
+seulement choisisse le niveau d'abstraction
+[00:33:02] mais apprenne la bonne
+représentation d'accord ah oui
+[00:33:06] donc tout le génie tout le choix c'est
+là-dessus c'est-à-dire c'est apprendre
+[00:33:12] des représentations du monde qui permet de
+faire des prédictions il y a des milliers
+[00:33:15] de types de world
+model c'est possible plein
+[00:33:17] plein plein mais en
+fait quand on réfléchit
+[00:33:19] c'est c'est la base du deep learning
+le deep learning tout le problème
+[00:33:24] du deep learning et ce qui m'obsède depuis
+45 ans c'est c'est c'est comment trouver
+[00:33:30] des bonnes
+représentations du monde
+[00:33:31] qui permet de faire
+des prédictions alors
+[00:33:33] jusqu'à présent on savait faire ça pour
+la perception très bien le deep learning
+[00:33:37] on empile les couches on entraîne un truc
+à reconnaître des images de la parole etc
+[00:33:42] ou prédire le next token dans un texte
+ça marche très bien parce que prédire
+[00:33:47] le token suivant c'est apprendre
+les classifications en fait donc
+[00:33:52] ça marche très bien pour ça
+[00:33:53] pour apprendre des
+représentations hiérarchiques pour
+[00:33:56] une tâche particulière
+apprendre une tâche supervisée
+[00:33:59] ou auto-supervisée
+dans le cas des LLM
+[00:34:02] mais comment faire ça de manière plus générale
+pour des modèles du monde dans lesquels
+[00:34:10] on ne veut pas simplement.
+[00:34:12] trouver une représentation
+qui permet de.
+[00:34:15] reconnaître des images ou quelque chose
+mais qui soit conditionnée sur les actions
+[00:34:19] donc qui permet de prédire ce qui
+va se faire et à la fin ça nous donne
+[00:34:21] une représentation abstraite non
+pas seulement d'observation du monde
+[00:34:24] mais aussi d'action le tout
+problème c'est comment agir
+[00:34:28] les gens parlent de système agentique
+en ce moment c'est aussi un gros buzzword
+[00:34:31] c'est un gros buzzword cette année passée
+et je ne comprends pas comment les gens
+[00:34:36] peuvent penser s'imaginer
+qu'ils vont construire
+[00:34:38] des systèmes agentiques
+qui vont marcher.
+[00:34:41] sans que ces systèmes aient la capacité de
+prédire les conséquences de leurs actions.
+[00:34:45] c'est complètement débile ça ne
+peut pas marcher c'est tout simplement
+[00:34:48] une hallucination
+collective alors si ça peut
+[00:34:51] marcher de la même
+manière qu'on peut prendre
+[00:34:55] un petit mec qui ne connaît rien à la
+cuisine et lui faire appliquer une recette
+[00:35:01] d'un grand chef je ne me sens pas visé
+du tout derrière la cuisine je me sens visé
+[00:35:05] tout d'un coup n'importe qui peut
+apprendre à faire une recette de cuisine
+[00:35:10] à condition de suivre la recette donc
+les systèmes agentiques à l'heure actuelle
+[00:35:14] sont entraînés à suivre
+des recettes mais en fait
+[00:35:16] quand ils font une
+bêtise ils ne le savent pas
+[00:35:18] et le petit mec il vient d'apprendre
+à faire une sauce compliquée
+[00:35:24] des fois ça ne marche
+pas il ne sait pas pourquoi.
+[00:35:26] c'est ça la fondamentalité
+c'est que le jeu
+[00:35:28] c'est d'avoir le plus
+de recettes possible.
+[00:35:31] mais sans vraiment comprendre l'interaction
+des ingrédients entre eux on sait juste
+[00:35:35] tu l'as bien aujourd'hui quand tu utilises
+Claude ou ChatGPT le nombre de fois
+[00:35:39] il te raconte un truc tu lui fais poser
+les questions après et tu te rends compte
+[00:35:41] qu'en fait il t'a raconté n'importe quoi
+et il se rend même compte lui-même.
+[00:35:45] il y a des grands débats tu sais sur
+les histoires d'en fait d'aller récupérer
+[00:35:53] de l'information pour entraîner des
+modèles de workflow d'entreprise
+[00:35:56] et que du coup c'est
+empiler les recettes
+[00:35:59] et puis somehow on a une fonction
+de moyenne au milieu et ça se passe
+[00:36:03] pas trop mal mais
+l'intelligence c'est pas ça
+[00:36:05] c'est le savoir c'est pas
+l'intelligence ça c'est le savoir voilà
+[00:36:09] donc c'est la reproduction d'un savoir
+comment dire procédural empirique empirique
+[00:36:16] mais qui existe déjà qui a été
+développé par quelqu'un d'autre
+[00:36:18] comme l'apprenti cuisinier
+qui applique la recette.
+[00:36:21] mais qui crée la recette.
+[00:36:25] et l'intelligence
+[00:36:27] c'est pas une collection
+de connaissances.
+[00:36:30] ou une accumulation de
+connaissances déclaratives
+[00:36:33] c'est même pas une collection de compétences
+sur lesquelles on a appris les recettes
+[00:36:38] c'est plutôt la capacité à
+inventer de nouvelles recettes
+[00:36:42] ou quand on fait face
+à un problème nouveau
+[00:36:44] à s'y adapter très vite comme apprendre
+à conduire en une quinzaine d'heures
+[00:36:47] où la première fois qu'on
+fait face à un problème
+[00:36:51] nouveau on peut grâce
+à notre world model
+[00:36:55] trouver une séquence d'action qui va
+accomplir la tâche juste une question
+[00:36:58] mais est-ce qu'il n'y a pas parce que
+je les vois venir dans les commentaires
+[00:37:01] est-ce qu'il n'y a pas on va dire un entre
+deux mais en tout cas pour évacuer le sujet
+[00:37:08] des perroquets stochastiques en fait
+tu vois de dans le pour l'exemple d'LLM
+[00:37:15] dans les tokens il y a une
+forme d'information qui.
+[00:37:18] à l'échelle
+[00:37:19] existe non plus sous forme discrète
+de tokens mais dans l'espace latent
+[00:37:22] c'est-à-dire que soit que ce soit
+des règles les patterns enfin tu vois
+[00:37:25] tout ce qu'on peut imaginer
+et donc l'interaction entre eux.
+[00:37:29] existe dans l'espace à temps
+[00:37:30] et que donc du coup tu vois c'est plus que
+on va dire le rabâchage de patterns mais
+[00:37:37] que à force à l'échelle somehow
+on arrive à étonner ça y est
+[00:37:42] somehow on arrive à.
+[00:37:44] il arrive à se dessiner si tu
+veux voilà une forme de règle oui
+[00:37:47] et que donc en fait tu vois
+l'interaction je ne sais pas moi
+[00:37:52] si on met du Sucre
+c'est plus sucré
+[00:37:55] ça n'apparaît
+[00:37:56] ça n'apparaît pas dans
+le texte précisément mais
+[00:37:58] dans l'espace latent
+ça finit par se dessiner
+[00:38:00] en tout cas se décrire quoi
+[00:38:02] et que donc du coup en fait
+[00:38:03] quand ça redescend.
+[00:38:05] bah du coup tu vois
+on arrive à retrouver une
+[00:38:08] forme d'intelligence
+quoi alors oui et non.
+[00:38:12] en sens que le problème du LLM c'est
+que la seule communication d'information
+[00:38:18] d'une étape de calcul à une autre
+c'est à Travers un token ah voilà discret
+[00:38:22] ça reste pas dans l'espace latent
+c'est 3 octets ouais d'accord ok
+[00:38:26] un token c'est 3 octets en gros
+[00:38:27] même pas donc donc
+tu produis un octet
+[00:38:32] tu fais tu déplaces ça dans le
+contexte d'entrée et donc l'information
+[00:38:38] qui est communiquée entre une
+étape de calcul et la suivante c'est.
+[00:38:42] un symbole qui est stockable dans 2
+ou 3 octets et si c'était l'espace latent
+[00:38:47] qu'on réinjectait alors il y a
+des gens pour que la discrétion
+[00:38:49] soit faite de manière asynchrone donc on va
+essayer de faire ça par exemple à mon avis
+[00:38:52] la meilleure correcte de faire ça c'est
+JEPA
+- Quelle chance!
+- C'est l'idée c'est l'idée
+[00:39:00] tu fais la prédiction
+dans l'espace latent.
+[00:39:02] et tu essaies jamais de reconstruire
+l'espace entré parce que si l'espace entré
+[00:39:06] est sur des données naturelles
+c'est pas possible d'accord
+[00:39:09] pour les tokens tu pourrais si
+tu es du texte des séquences
+[00:39:12] tu peux effectivement
+retourner dans l'espace original
+[00:39:15] alors il y a des modèles comme
+ça un peu bâtards entre les deux
+[00:39:17] qui essaient de faire la prédiction
+au niveau de la présentation
+[00:39:19] mais qui sont quand
+même entraînés
+[00:39:21] à la fin pour prédire les tokens donc tu as
+des modèles comme les state-space models
+[00:39:28] par exemple dans lequel la dynamique
+interne et linéaire ce qui est un peu limité
+[00:39:32] et puis des modèles
+comme coconut il y en a
+[00:39:34] deux ou trois comme ça dans lequel tu as
+un petit peu de prédiction dans un espace
+[00:39:39] non discret mais à la fin on discrétise
+quand même d'accord et à la fin
+[00:39:45] bon c'est un peu des LLM sinon l'autre
+méthode pour sortir un peu du carcan
+[00:39:49] de la prédiction auto-aggressive
+de symboles c'est tu te débrouilles
+[00:39:54] pour que ton système produise plein de
+séquences de symboles possibles et puis ensuite
+[00:39:58] tu en as un deuxième qui les
+évalue et qui te sort la meilleure
+[00:40:04] c'est un peu comme ça que marche le système
+de génération de code mais c'est une forme
+[00:40:06] de quantisation du coup parce que tu
+quantises l'espace latent non c'est une forme
+[00:40:09] de raisonnement c'est une forme de
+recherche d'accord le raisonnement
+[00:40:13] c'est un autre sujet complètement
+différent mais le raisonnement.
+[00:40:16] ne peut pas être ne peut
+pas se faire par prédiction
+[00:40:18] auto-reggressive c'est à
+dire quand on raisonne
+[00:40:21] on le fait pas en produisant des mots les
+uns après les autres on réfléchit on interne
+[00:40:27] dans notre espace latent ça reste dans
+l'espace latent ça reste dans l'espace latent
+[00:40:30] on manipule des modèles mentaux
+etc donc par exemple je suis sûr qu'il y a
+[00:40:34] plein de geeks qui nous regardent mais
+bon c'est un niveau de maths de terminale
+[00:40:37] ça va je vous dis je
+pose la question donne
+[00:40:40] moi une famille de trois
+vecteurs dans le plan.
+[00:40:43] qui sont linéairement
+indépendants.
+[00:40:46] alors tu réfléchis.
+[00:40:48] c'est quoi ta réponse alors moi
+faut pas me demander moi je j'ai vu
+[00:40:52] trois vecteurs dans le
+plan en deux dimensions
+[00:40:55] ah en deux dimensions
+dans le plan dans le plan
+[00:40:57] qui sont linéairement indépendants
+donne moi une famille de trois vecteurs
+[00:41:00] indépendants non indépendants
+indépendants ah pardon on a bien fait
+[00:41:05] de ne pas trouver de
+solution oui vous avez bien fait
+[00:41:07] mais ce qui est intéressant
+c'est le processus mental
+[00:41:11] donc la plupart des gens
+[00:41:13] je sais pas si c'est le cas pour vous
+mais la plupart des gens certainement
+[00:41:15] beaucoup de gens qui nous écoutent on
+se représente une espèce d'image mentale
+[00:41:20] de la situation ah bah oui et puis
+on se dit là là et puis tous les autres
+[00:41:24] en fait c'est une combinaison des deux
+autres bah oui donc c'est pas possible
+[00:41:27] t'as hésité à répondre mais
+t'avais la réponse déjà à
+[00:41:29] cause de cette image mentale
+on manipule l'image mentale
+[00:41:33] d'accord
+[00:41:34] il y a bien sûr une autre manière de
+faire ça qui est de dire ah mais nous
+[00:41:37] il y a un théorème qui te
+dit que tu peux pas avoir
+[00:41:39] plus de n vecteurs en dimension
+n qui sont indépendants.
+[00:41:42] mais personne fait ça tout le
+monde commence par l'image mentale
+[00:41:46] donc c'est cette histoire
+de modèle mental du monde
+[00:41:50] qui est importante
+alors maintenant
+[00:41:52] en maths en particulier et
+aussi pour l'écriture de code
+[00:41:55] et peut-être pour le texte
+légaux je sais pas quoi
+[00:42:00] une grande partie du raisonnement peut
+être fait dans le domaine des symboles
+[00:42:04] quand on fait des maths on fait des
+dérivations on manipule les symboles
+[00:42:07] et une partie du
+raisonnement qui en fait
+[00:42:09] résulte de la manipulation de symboles
+quand on écrit du code très souvent
+[00:42:12] on commence à écrire le code et puis
+ça nous éclaire sur la formulation en fait
+[00:42:16] les abstractions qu'il
+faut utiliser etc donc
+[00:42:20] ce sont des domaines
+le code et les maths
+[00:42:23] dans lequel la manipulation
+de symboles est le substrat
+[00:42:26] du raisonnement en tout cas un
+substrat possible du raisonnement pas tout
+[00:42:29] ce sont les deux applications pour les LLM
+je crois vraiment bien oui alors du coup
+[00:42:34] moi j'ai une question parce qu'il y
+a un an un an et demi maintenant
+[00:42:38] t'en avais parlé aussi
+mais je parlais beaucoup tu
+[00:42:42] sais des raisonnements
+justement en espace latent
+[00:42:44] et j'avais dit je pense
+que le truc dans un an ou
+[00:42:47] deux ans ça va être dans
+le cas des LLM en tout cas
+[00:42:50] que le reasoning va se
+faire en espace latent on
+[00:42:52] est un an et demi après
+il se fait toujours en token
+[00:42:53] et deuxièmement les raisonnements basés sur
+l'énergie donc du coup l'idée de minimiser
+[00:42:59] en fait l'énergie mais tout en restant
+dans l'espace latent alors moi j'ai essayé
+[00:43:02] avec ZML de réinjecter l'espace
+latent ça marche pas du tout
+[00:43:05] mais du coup à ton avis
+[00:43:07] là puisqu'on est là dessus
+[00:43:09] pourquoi c'est pas quelque chose qui
+est poussé parce que ça pourrait être
+[00:43:13] de mon point de vue ça pourrait être un
+win enfin en tout cas un gain incrémental
+[00:43:17] on resterait quand même dans le monde
+des LLM où tout le monde est content
+[00:43:21] mais on aurait quand même des raisonnements
+plus intéressants parce que là aujourd'hui
+[00:43:25] c'est vraiment brut forcé
+- la vraie question c'est comment
+faire marcher, c'est à dire le truc
+[00:43:32] qui a vraiment un peu surpris tout le
+monde après les Transformers
+[00:43:38] c'est quelles architectures utiliser
+qui vont vraiment marcher au début
+[00:43:42] c'était des architectures
+encodeur-décodeur à la BERT.
+[00:43:46] où tu prends un bout de texte
+tu fais passer dans un encodeur
+[00:43:49] avant ça tu masques
+certains mots
+[00:43:55] du texte et puis tu entraînes un gros
+réseau neurone encodeur-décodeur.
+[00:43:59] dans lequel le décodeur est autorégressif
+après dire les mots qui manquent
+[00:44:03] et puis finalement on s'est
+aperçu que pour vraiment
+[00:44:06] passer à l'échelle et
+faire marcher un truc bien
+[00:44:08] il fallait enlever l'encodeur et
+juste entraîner un décodeur.
+[00:44:12] et ce décodeur tu ne l'entraînes pas
+en prenant une séquence de symboles
+[00:44:16] et en enlevant en
+masquant des entrées
+[00:44:18] tu construis l'architecture
+de manière à ce
+[00:44:20] qu'elle soit strictement
+causale c'est-à-dire que
+[00:44:24] pour prédire une sortie tu ne peux pas
+regarder le token d'entrée correspondante
+[00:44:28] tu ne peux regarder que
+ceux qui sont à sa gauche.
+[00:44:31] donc l'architecture
+du système elle-même
+[00:44:33] fait qu'il y a une espèce de masquage
+implicite que quand tu lui donnes une séquence
+[00:44:38] il ne peut regarder que la première
+moitié de la séquence pour prédire un token
+[00:44:41] et en fait donc ça
+c'est l'architecture GPT.
+[00:44:45] et tu entraînes
+simplement ce truc
+[00:44:47] à reproduire son entrée
+sur sa sortie d'accord.
+[00:44:52] c'est un auto-encodeur
+en fait un GPT d'accord
+[00:44:55] ok qui ne se dit pas mais
+c'est un auto-encodeur
+[00:44:58] et dans les world models tu as
+aussi des différentes architectures
+[00:45:01] qui ont des encodeurs il y en a qui
+n'ont pas d'encodeurs alors dans les
+[00:45:04] la manière correcte de
+faire des world models
+[00:45:07] c'est la même chose c'est-à-dire
+[00:45:08] tu prédis une c'est pas un
+token mais un vecteur quoi
+[00:45:14] ok à partir de de ce qui précède mais
+tu fais ça dans un espace d'implantation
+[00:45:19] c'est-à-dire qu'il y a
+d'abord une couche
+[00:45:21] qui prend la séquence
+[00:45:22] qui l'encode et ensuite c'est cette
+séquence que tu fais passer par un truc
+[00:45:26] un peu à la GPT enfin qui est
+en tout cas strictement causal
+[00:45:29] que tu peux entraîner ça veut dire
+que cette séquence devient un vecteur.
+[00:45:32] c'est pas une succession de
+vecteurs comme dans le cas d'un LLM
+[00:45:34] alors c'est une succession de vecteurs
+mais pas une succession de tokens
+[00:45:37] ah oui d'accord.
+[00:45:39] t'as pas besoin de tokeniser tu peux prendre
+la vidéo et donc aussi donc t'as le même
+[00:45:43] tu fais un encodeur tu retravailles
+dessus t'as un encodeur qui te produit
+[00:45:47] une séquence si l'entrée est une
+séquence ça produit une séquence aussi.
+[00:45:52] de représentation
+[00:45:54] de chaque entrée qui chacune
+d'ailleurs peut prendre plusieurs entrées
+[00:45:57] une fenêtre donc si tu
+donnes de la vidéo par exemple
+[00:46:00] ton encodeur peut
+prendre je sais pas 16 ou 64
+[00:46:05] trames d'entrée et te produire une
+représentation pour ça qui est pas forcément
+[00:46:11] un vecteur qui elle-même peut être un
+torseur d'accord ok voilà et ça c'est un.
+[00:46:18] c'est un un objet
+dans la séquence.
+[00:46:24] et cette séquence tu entraînes
+[00:46:27] une architecture qu'on appelle un
+prédicteur qui est strictement causal
+[00:46:31] à reproduire simplement l'entrée sur sa
+sortie parce que justement dans le papier
+[00:46:35] le world model que tu as
+publié c'était quoi c'était en 2025
+[00:46:39] justement tu parles un peu de ça en
+fait donc si on comprend bien le papier
+[00:46:43] il y a un espace latent
+[00:46:44] il y a une analyse de la situation et
+ça tord un peu ou ça fait une projection
+[00:46:48] de l'espace latent sous un sous-espace
+latent un peu les poids sont un peu
+[00:46:51] sont un peu modifiés
+ou en tout cas projetés
+[00:46:55] et là c'est drôle parce
+qu'il y a une fonction
+[00:46:57] une fonction gaussienne
+que vous appliquez
+[00:46:58] moi je retrouvais
+la fonction d'onde
+[00:47:00] tu vois la fonction d'onde en physique je
+me suis dit mais est-ce qu'il y a un lien
+[00:47:03] ou absolument pas non il n'y a pas
+lien avec la physique de ce côté là
+[00:47:06] enfin pas avec les
+fonctions d'onde pas avec
+[00:47:08] la mécanique quantique
+en tout cas pas encore
+[00:47:10] mais bientôt pas encore pas encore là dans
+la vidéo il y a le tien elle transforme
+[00:47:17] les world models en quantiques et là dans
+un an il va accepter son prix Nobel et tout
+[00:47:24] je vous remercie Mehdi Mejari parce que donc
+non pas de quantique ok voilà le problème
+[00:47:30] voilà le problème qu'il faut
+résoudre quand on entraîne un JEPA
+[00:47:32] et c'est un argument que les gens utilisent
+contre cette idée de JEPA d'accord
+[00:47:37] c'est que il peut y avoir ce qu'on
+appelle en bon français un collapse
+[00:47:41] ok
+[00:47:42] le problème est le suivant
+[00:47:45] on prend disons une partie
+d'une vidéo qu'on encode
+[00:47:48] et puis la deuxième partie
+de la vidéo qu'on encode
+[00:47:51] et puis on essaie d'entraîner un
+prédicteur à prédire la représentation
+[00:47:54] de la deuxième
+partie en fonction de la
+[00:47:56] représentation de la
+première partie le truc peut très
+[00:47:58] facilement
+[00:48:00] si on l'entraîne à minimiser
+l'erreur de prédiction.
+[00:48:02] il peut décider d'ignorer l'entrée
+complètement et de produire des représentations
+[00:48:06] constantes qui ne
+dépendent pas de l'entrée et
+[00:48:09] donc là le problème
+de prédiction est trivial
+[00:48:11] et donc le truc revient et te dit ton
+erreur de prédiction elle est à zéro
+[00:48:17] tu as bien réussi mais en fait il ne
+marche pas parce que c'est un collapse
+[00:48:22] tu as trouvé une bonne traduction c'est un
+effondrement un effondrement c'est pour ça
+[00:48:27] que vous envoyez une gaussienne
+un peu pour créer différentes voies
+[00:48:31] de différentes probabilités alors c'est là
+qu'on commence à creuser dans la tranchée
+[00:48:35] de l'apprentissage auto-supervisé en
+joint embedding en chassement joint
+[00:48:41] et c'est un truc sur lequel
+mes premiers papiers
+[00:48:43] là-dessus datent de 1993
+donc tu vois c'est pas 93 ?
+[00:48:46] ouais ouais
+[00:48:47] ah la vache t'avais
+quel âge en 93
+[00:48:49] t'avais quel âge ou j'avais 9
+ans ok je t'explique au problème
+[00:48:55] c'est très simple on avait ce problème
+à AT&T des gens qui sont Venus
+[00:49:00] et qui se sont dit on voudrait
+bien stocker une signature.
+[00:49:03] de quelqu'un qui Signe sur une
+tablette mais sur la bande magnétique
+[00:49:08] d'une carte de crédit ils n'avaient pas de
+carte de puce à l'époque aux Etats-Unis.
+[00:49:12] et il y a 80 octets sur
+une bande magnétique
+[00:49:17] comment peut-on stocker la représentation
+d'une signature sur 80 octets alors
+[00:49:20] ah idée sympa on prend
+un réseau de neurones
+[00:49:23] un réseau convolutif où
+ils donnent la séquence
+[00:49:25] des points quelqu'un qui signe et puis
+c'est un réseau convolutif et puis à la fin.
+[00:49:31] on sort une sortie
+avec 80 sorties.
+[00:49:33] 80 valeurs un vecteur à 80
+dimensions qu'on va quantifier sur 8 bits
+[00:49:39] voilà donc
+[00:49:41] quelqu'un a fait une signature comment
+peut-on vérifier que cette signature
+[00:49:43] vient bien de cette personne on
+va entraîner ce réseau de neurones.
+[00:49:47] on ne sait pas a priori
+on n'a pas la collection
+[00:49:49] de toutes les signatures
+de tous les gens
+[00:49:51] donc il faut que ça marche pour n'importe
+quelle signature ce qu'on va faire
+[00:49:53] c'est qu'on va entraîner un réseau de
+neurones pour que quand on lui donne
+[00:49:55] deux signatures de
+la même personne
+[00:49:57] ça nous sort le même
+vecteur de 80 composantes.
+[00:50:00] et quand on donne une signature d'une
+personne et une signature d'une autre personne
+[00:50:04] ou une signature d'une autre
+personne qui essaie d'imiter la première
+[00:50:07] ça nous donne des vecteurs différents
+l'apprentissage est complètement trivial
+[00:50:11] maintenant on appelle ça
+l'apprentissage contrastif
+[00:50:14] mais ce que ça veut
+dire c'est tu mets deux
+[00:50:17] signatures si c'est deux
+signatures la même personne
+[00:50:20] tu as une fonction de
+coût qui dit attire tous
+[00:50:22] ces deux vecteurs
+l'un à l'autre d'accord.
+[00:50:25] si tu fais que ça
+[00:50:26] ça collapse d'un effondrement
+parce que le truc ignore
+[00:50:28] complètement l'entrée te
+produit un vecteur Constant.
+[00:50:32] donc tu as des
+exemples contrastifs
+[00:50:34] qui sont des signatures qui sont différentes
+nos séquelles sont différentes et là
+[00:50:40] tu repousses les deux
+vecteurs l'un de l'autre
+[00:50:42] d'accord tu les éloignes les
+uns des autres d'accord ok
+[00:50:46] donc ça c'est la production
+contractive c'est utilisé
+[00:50:47] absolument partout aujourd'hui
+pour dans les LLM les LLM
+[00:50:53] quand ils analysent
+une image en fait utilisent
+[00:50:58] la plupart d'entre eux pas tous
+[00:51:00] la plupart d'entre eux utilisent des des
+pipelines de perception qui sont entraînés
+[00:51:06] avec une méthode
+qui s'appelle clip.
+[00:51:09] qui est un truc qui a été proposé
+par par OpenAI il y a quelques années
+[00:51:14] mais c'est en fait ça c'est la même
+chose c'est à dire que tu montres une image
+[00:51:17] et au lieu de montrer une autre
+une autre image une signature.
+[00:51:22] tu montres une description textuelle
+de cette image et tu dis je vais avoir
+[00:51:28] un embedding du texte c'est un
+embedding de l'image si le texte
+[00:51:31] est une bonne description de l'image
+je les rapproche les uns des autres
+[00:51:34] et tu as des exemples contrastifs ou
+tu as une description d'une autre image.
+[00:51:39] et là tu les repousses c'est
+un peu piloté par la loss function
+[00:51:43] par la fonction de perte la fonction de
+perte qui a deux termes un terme attractif
+[00:51:48] et un terme répulsif qui dit les trucs
+dont je sais qu'ils sont identiques
+[00:51:52] sémantiquement je les rapproche
+et les trucs qui sont différents
+[00:51:55] je les repousse il y a plein de manières
+de faire ça ça me fait penser peut-être que
+[00:52:00] le côté contrastif ça me fait penser à ce
+que proposait Inton il y a quelques années
+[00:52:04] alors il y a un modèle
+qui s'appelle SimCLR
+[00:52:09] S-I-M-C-L-R qui est un truc
+contrastif et qui a été un des premiers.
+[00:52:16] réseaux convolutifs
+contrastifs en fait
+[00:52:20] qui donnait des performances
+raisonnables sur l'image nette
+[00:52:23] moi en fait j'avais essayé
+de raviver la méthode
+[00:52:27] de ce qu'on appelle
+ça les réseaux si à moi.
+[00:52:29] avec des méthodes contrastives
+aussi au milieu des années 2000
+[00:52:32] avec deux étudiants à moi Sumit Chopra et
+et Raia Hadsel et qui ont inspiré
+[00:52:37] pas mal de travaux
+après en fait le système de
+[00:52:40] reconnaissance de visage
+qui était utilisé par Facebook
+[00:52:42] jusqu'à ce qu'ils arrêtent de
+faire la reconnaissance de visage
+[00:52:46] en fait était affiné avec ce genre
+de méthode donc tu montres
+[00:52:51] deux images deux photos de la même
+personne les représentations sont attirées
+[00:52:56] et puis deux photos de gens
+différents tu les repousses il faut que
+[00:52:59] quand ça se ressemble ça converge et
+quand ça se ressemble pas ça diverge
+[00:53:01] sinon tu as des faux positifs tout le
+temps sinon des faux positifs tout le temps
+[00:53:04] où le truc collapse complètement
+donc CLIP, le C de CLIP, c'est contrastif
+[00:53:08] moi j'ai une question
+sur comment on entraîne
+[00:53:10] aujourd'hui les modèles
+c'est quoi c'est des vidéos
+[00:53:12] j'ai vu des data sets la Robocasa c'est
+des robots qui sont dans des cuisines en 3D
+[00:53:16] il y en a qui font
+avec des jeux vidéo
+[00:53:18] avec des moteurs Unreal, ou Atari même j'ai vu
+des trucs, Minecraft, il y en a qui essaient
+[00:53:22] d'entraîner les
+modèles avec Minecraft
+[00:53:23] il y a des vidéos réelles
+du monde physique c'est
+[00:53:25] comment on entraîne
+aujourd'hui un modèle du monde
+[00:53:27] à la sauce JEPA.
+[00:53:30] alors avant que je
+réponde à ces questions
+[00:53:31] tu vas me la rappeler
+dans une minute
+[00:53:33] il faut que je t'explique les
+alternatives aux méthodes contrastives
+[00:53:36] les méthodes
+d'entraînement de JEPA
+[00:53:38] ou de Joint Embedding donc de méthodes dans
+lesquelles il n'y a pas de reconstruction
+[00:53:41] dans lesquelles il faut trouver un espace
+de représentation dans lequel tu peux
+[00:53:46] faire des prédictions
+et éviter le collapse
+[00:53:48] donc j'ai parlé des
+méthodes contrastives
+[00:53:50] qui empêchent le collapse
+[00:53:50] mais en fait elles ne sont
+pas efficaces c'est à dire que
+[00:53:53] quand on essaie d'entraîner
+par méthode contrastive
+[00:53:55] des représentations
+un peu complètes
+[00:53:58] d'images ou de choses comme ça
+[00:54:00] en fait on n'arrive pas à ce que la
+représentation remplisse un peu l'espace complet
+[00:54:05] de représentation on a toujours des
+représentations un peu dégénérées
+[00:54:09] et puis ça nécessite énormément d'exemples
+contrastifs donc il y a une autre série
+[00:54:15] il y a deux autres
+catégories de méthodes.
+[00:54:18] une qui sont des méthodes
+qu'on appelle par distillation.
+[00:54:22] donc ils sont utilisés par des papiers
+qu'on a publiés qui s'appellent IJEPA VJEPA.
+[00:54:28] BYOL qui vient de DeepMind
+[00:54:30] et DINO qui vient
+de FAIR Paris.
+[00:54:33] donc ça c'est des
+méthodes par distillation
+[00:54:34] et puis il y en a eu d'autres avant,
+SimCLR etc.
+[00:54:38] Pas SimCLR pardon, MoCo.
+[00:54:41] Distillation... comme dans les LLMs ?
+[00:54:43] Alors distillation c'est...
+[00:54:45] la méthode de distillation c'est un truc un peu bizarre
+pareil tu as deux encodeurs donc tu prends
+[00:54:50] une entrée et une autre entrée qui peut
+être une version corrompue de la première
+[00:54:55] ou qui peut être un morceau différent
+de la vidéo etc tu les fais passer
+[00:55:00] par des encodeurs qui
+sont identiques au niveau
+[00:55:02] architecture et puis
+tu essaies de prédire
+[00:55:04] la représentation de
+l'entrée originale à partir
+[00:55:07] de celle qui a été corrompue
+ou transformée etc.
+[00:55:10] et donc DINO marche
+sur ce principe.
+[00:55:13] IJEPA aussi
+[00:55:15] et la manière dont on
+empêche le collapse
+[00:55:18] c'est qu'on ne
+rétropropage les gradients
+[00:55:21] que d'un côté
+c'est-à-dire qu'il y a
+[00:55:23] un côté où l'encodeur
+[00:55:24] ne reçoit pas le gradient
+[00:55:26] et ses poids ne sont pas
+mis à jour par gradient.
+[00:55:29] et les poids de cet
+encodeur en fait sont
+[00:55:31] une espèce de moyenne mobile
+sur le temps des poids de l'autre
+[00:55:36] qui lui est entraîné
+[00:55:38] et pour une raison
+mystérieuse ça ne collapse pas
+[00:55:40] pourquoi mystérieuse ?
+[00:55:41] mystérieuse parce qu'on n'a pas
+la théorie qui l'explique pas encore
+[00:55:43] ça marche mais on
+ne sait pas pourquoi
+[00:55:45] ça marche mais on ne sait pas pourquoi du
+vrai engineering comme on aime comme disent
+[00:55:49] si ce n'est pas cassé il ne faut pas
+toucher la théorie c'est if I ain't broke
+[00:55:54] don't fix it non non la recherche c'est
+on sait quoi mais ça ne marche pas
+[00:56:00] et du engineering c'est ça marche mais on
+ne sait pas pourquoi alors qu'ici on est là
+[00:56:04] ça ne marche pas ici ça ne marche
+pas on ne sait pas pourquoi alors il y a
+[00:56:08] un ou deux papiers théoriques qui
+essaient d'expliquer que la dynamique
+[00:56:11] d'apprentissage dans ce cas-là a des
+points fixes qui ne sont pas collapsés etc
+[00:56:15] mais bon c'est un peu
+ce qu'il y a broke et bon
+[00:56:17] il y a des inconvénients
+à utiliser ces méthodes
+[00:56:19] mais elles marchent et
+elles marchent à l'échelle
+[00:56:22] et donc les modèles de
+vidéo la VJEPA qu'on a entraîné
+[00:56:25] sur d'énormes quantités de
+données ça marche très bien.
+[00:56:28] mais ce n'est pas satisfaisant donc la
+méthode qu'on utilise dans le world model
+[00:56:33] qui est une méthode qui s'appelle SIGReg
+ça veut dire Sketched Isotropic
+Gaussian Regularization
+[00:56:41] et donc là tu
+vas nous le dire en français
+[00:56:42] ah oui ça c'est une question
+régulation alors attends
+[00:56:45] c'est quoi le premier
+régularisation par gaussienne
+[00:56:49] par gaussienne isotrope mais le
+sketch il n'y a pas de mot français dessiné
+[00:56:55] oui c'est par projection
+par projeté par par
+[00:57:00] par dessin projeté par
+projection intersection.
+[00:57:05] régularisation de gaussienne
+isotrope par par projection multiple ouais
+[00:57:10] genre ça comme ça allez
+ça c'est une exclusivité
+[00:57:15] pas mal non
+[00:57:16] c'est français totalement c'est
+tout nouveau ça dit à 10 secondes
+[00:57:19] c'est fraîchement sorti du
+four l'académie française vient
+[00:57:22] et d'ailleurs est sur le coup il faut
+qu'on appelle on appelle les québécois
+[00:57:24] on appelle l'office
+québécois la technologie
+[00:57:27] ça fait partie d'une
+classe de technique
+[00:57:29] en fait on en a découvert
+plusieurs et puis bien
+[00:57:32] sûr Jürgen Schmidhuber
+dit qu'il a inventé ça en 1990
+[00:57:34] mais en fait il y a des papiers
+qui datent des années 80
+[00:57:38] de Geoffrey Hinton et de Sue Becker
+qui sont un peu basés sur l'idée
+[00:57:41] qui est de dire si on a
+un truc comme ça qui
+[00:57:43] ne reconstruit pas
+donc qui peut collapser
+[00:57:45] on va essayer de maximiser la
+quantité d'informations qui sort
+[00:57:49] des encodeurs on va
+essayer de trouver une mesure
+[00:57:52] qui mesure la
+quantité d'informations.
+[00:57:54] alors il y a un gros problème avec ça c'est
+qu'on ne sait pas mesurer l'information
+[00:57:57] parce que pour mesurer
+l'information avec toutes les définitions
+[00:58:01] il faut connaître la
+distribution de probabilités
+[00:58:03] dans un espace continu
+de haute dimension
+[00:58:05] essayer de trouver une distribution
+de probabilités à partir d'échantillons
+[00:58:11] c'est un problème ultra compliqué
+qu'on ne sait absolument pas résoudre
+[00:58:14] qui est mathématiquement
+intractable qui est plus compliqué
+[00:58:17] que tout le machine learning
+donc ce n'est pas la peine.
+[00:58:19] donc on ne sait pas calculer l'information
+on ne peut faire que des approximations
+[00:58:22] et il y a un gros problème c'est que
+toutes les approximations qu'on peut faire
+[00:58:26] c'est estimer les quantités
+d'informations dans une série de vecteurs.
+[00:58:31] c'est que des surestimations.
+[00:58:34] c'est que des bandes
+supérieures pas inférieures
+[00:58:36] et on voudrait maximiser
+[00:58:37] si on veut maximiser quelque
+chose et qu'on a une bande inférieure
+[00:58:39] on pousse sur la bande
+inférieure ça pousse la quantité
+[00:58:43] mais si on n'a que des bandes supérieures
+et qu'on tire dessus on ne sait pas du tout
+[00:58:46] si ça va suivre alors
+on fait ça quand même
+[00:58:50] et on croise les doigts donc c'est aussi
+un peu l'engineering c'est ça que j'adore
+[00:58:54] mais il y a un peu des maths derrière
+quand même donc l'idée c'est comment
+[00:59:00] faire en sorte qu'on fait passer une quantité
+d'exemples dans l'encodeur et puis donc
+[00:59:06] ce qu'on va récupérer
+c'est une espèce de matrice
+[00:59:08] pour chaque exemple on a un vecteur de
+représentation et puis pour tous les exemples
+[00:59:12] qu'on a passés c'est une ligne donc on
+se retrouve avec une matrice chaque ligne
+[00:59:15] il y a une augmentation
+d'un vecteur
+[00:59:17] chaque colonne est une variable
+[00:59:19] pour tous les exemples d'accord
+comment maximiser l'information
+[00:59:24] qu'il y a dans cette matrice alors
+d'abord si toutes les valeurs sont égales
+[00:59:27] il n'y a pas d'information donc il
+faut s'assurer que par exemple
+[00:59:32] toutes les lignes soient
+différentes ça c'est
+[00:59:34] une méthode contrastive
+une méthode contrastive
+[00:59:36] tu dis voilà un exemple il y a un
+deuxième exemple il est différent
+[00:59:39] fais en sorte que les
+deux augmentations soient
+[00:59:41] différentes ça c'est
+une méthode contrastive
+[00:59:44] les méthodes un peu nouvelles
+comme Cy c'est plutôt un peu l'inverse
+[00:59:49] c'est-à-dire qu'on essaie de faire en
+sorte que les colonnes soient différentes.
+[00:59:52] c'est-à-dire que chaque variable.
+[00:59:55] véhicule une information
+différente d'accord
+[00:59:59] alors on a eu une première idée tu
+peux pas le faire ça avec des rotations
+[01:00:02] tout simplement alors tu peux
+faire ça en mesurant des corrélations
+[01:00:05] donc on avait deux méthodes en fait la
+première méthode qui m'a un peu moi allumé
+[01:00:09] qui m'a un peu convaincu
+que ces trucs-là pouvaient
+[01:00:12] marcher qu'on a appelé
+qu'on a appelé Barlow Twins
+[01:00:16] les jumeaux de Barlow d'accord
+Barlow c'est un un monstre de la
+[01:00:23] des neurosciences
+théoriques anglais
+[01:00:26] qui a basé beaucoup de ses théories sur les
+histoires de maximisation d'informations
+[01:00:30] efficacité du codage etc c'était un
+post-doc qui travaillait avec moi à Meta
+[01:00:36] qui s'appelait Stéphane
+Denis un français
+[01:00:37] qui est maintenant prof en
+Finlande et l'idée en fait de décorréler
+[01:00:44] les colonnes de cette matrice
+[01:00:46] on les rendant
+orthogonales les unosons.
+[01:00:49] donc ça a à voir avec rendre la
+matrice de covariance des données
+[01:00:54] donc tu prends cette matrice tu
+la prémultiplies par sa transposée
+[01:00:57] ça te donne une
+matrice de covariance
+[01:00:58] et tu te fais en sorte
+pour qu'elle soit diagonale
+[01:01:01] c'est-à-dire qu'il y a des
+1 sur la diagonale des 0
+[01:01:03] et ça fait des variables qui ont toute
+une variance 1 et qui sont décorrélées
+[01:01:08] maintenant décorrélées ça
+ne veut pas dire indépendant.
+[01:01:10] donc on a une deuxième méthode
+qui s'appelait VC regularization (VICReg)
+[01:01:14] variance covariance
+regularization qui est une méthode
+[01:01:17] simplifiée de Barlow
+Twins qui marche très bien
+[01:01:20] avec Adrian Bard qui est un ancien
+étudiant en doctorat résident à FAIR
+[01:01:28] co-supervisé par
+Jean Ponce et moi.
+[01:01:32] il n'a pas fini à Google lui depuis
+il est devenu chercheur à FAIR.
+[01:01:38] et là depuis quelques semaines il est à
+AmiLabs
+- Ah! Trop bien!
+- Google ils ont eu Bard
+[01:01:43] ils ont eu Bard c'est pour ça je me suis
+dit est-ce que c'est lui qu'a donné le nom ?
+[01:01:46] est-ce que ça veut dire
+que le travail sur les world
+[01:01:49] models c'est un travail
+un peu plus mathématique
+[01:01:51] que les modèles de transformers, de diffusion,
+LLM est-ce qu'il y a une dimension ?
+[01:01:57] diffusion il y a des maths aussi c'est
+plutôt la physique d'ailleurs la physique
+[01:02:01] mais est-ce que ça veut dire que là
+tu as une dimension mathématique
+[01:02:04] sur les espaces vectoriels un peu
+plus compliqués est-ce que ça veut
+[01:02:07] disons qu'il y a il y a tout spectre il y
+a des théories théorie il y a des maths
+[01:02:11] la théorie théorie qui
+n'est pas encore trop faite
+[01:02:14] enfin si c'est plutôt Randall
+Balestriero qui est le premier auteur de
+[01:02:18] pas LeWorldModel mais
+LeJEPA qui est le papier d'avant
+[01:02:23] qui lui est pas mal branché sur
+l'aspect de ça il est aussi français
+[01:02:27] il est prof à Brown
+[01:02:30] il est aussi affilié
+à AmiLabs et
+[01:02:32] donc il y a des maths et puis il y a
+effectivement l'ingénierie et du bricolage
+[01:02:39] et du tournevis et puis il arrive à faire
+marcher... Alors l'idée de SIGReg
+[01:02:46] c'est de dire on veut pas simplement décorréler
+les variables mais on veut les rendre
+[01:02:50] statistiquement indépendantes et
+là c'est beaucoup plus compliqué.
+[01:02:53] et on ne sait mesurer la dépendance
+statistique de deux variables enfin on ne sait
+[01:03:00] mesurer la dépendance
+statistique que de deux variables
+[01:03:03] d'accord
+[01:03:04] ou même que d'une.
+[01:03:07] en haute dimension
+c'est très compliqué.
+[01:03:10] alors cette idée j'avais une idée
+vague et puis Randall en fait a.
+[01:03:17] complètement a pris l'idée
+a couru à 100 km/h avec
+[01:03:25] c'est de dire
+[01:03:27] si on si on a une collection de
+points donc on peut voir cette matrice
+[01:03:31] comme une collection
+de points dans un espace.
+[01:03:34] comment faire en sorte de bouger ces points
+pour que à la fin il soit une distribution
+[01:03:42] gaussienne isotrope c'est à
+dire qu'elle soit gaussienne
+[01:03:45] dans toutes les directions
+avec la même variance
+[01:03:47] et il y a un théorème qui dit que si une
+si une une distribution est gaussienne
+[01:03:55] de cette manière là en
+fait c'est la distribution
+[01:03:57] qui a le plus de
+contenu informationnel
+[01:04:00] pour une variance donnée alors bon ça c'est
+pas un argument qui est très très fort
+[01:04:03] mais c'est intéressant
+quand même
+[01:04:05] et puis il y a un deuxième théorème qui
+est beaucoup plus intéressant qui dit que
+[01:04:09] si toutes les projections donc on prend les
+points on les projette selon une dimension
+[01:04:14] ce qu'on va obtenir c'est une
+distribution unidimensionnelle.
+[01:04:18] si toutes les projections donc
+toutes les distributions marginales
+[01:04:21] d'une distribution
+en haute dimension
+[01:04:24] dans toutes les directions
+[01:04:25] sont toutes gaussiennes.
+[01:04:27] la distribution jointe est
+gaussienne donc idée
+[01:04:30] on va faire plein de
+projections des points qu'on
+[01:04:33] a et on va faire en sorte
+de bouger les points
+[01:04:36] selon toutes ces directions pour que la
+distribution unidimensionnelle soit gaussienne
+[01:04:41] et ça on sait le faire
+c'est-à-dire qu'on sait calculer
+[01:04:43] en une dimension la distance
+[01:04:46] entre une distribution empirique
+qui est donnée par des points.
+[01:04:49] et une distribution idéale qui pourrait
+être gaussienne ou n'importe quoi.
+[01:04:52] on peut calculer une distance
+[01:04:54] et non seulement ça on
+peut calculer le gradient
+[01:04:56] de cette distance donc
+ça veut dire qu'on sait
+[01:04:58] dans quelle direction
+et de combien
+[01:04:59] bouger chaque point.
+[01:05:01] selon chaque projection de manière
+à ce que la distribution marginale
+[01:05:07] dans cette direction-là soit gaussienne
+et dans celle-là soit gaussienne aussi
+[01:05:10] et puis il y a un
+troisième théorème qui dit
+[01:05:12] bon en fait tu n'as pas besoin de projeter
+sur toutes les dimensions si ta fonction
+[01:05:17] est un petit peu rigide en
+fait tu n'as besoin que de
+[01:05:20] un subset tu n'as pas besoin d'un nombre
+de dimensions exponentielles en fonction
+[01:05:24] de la nombre de projections
+exponentielles en fonction de la dimension
+[01:05:28] et donc ça ça marche
+super bien et puis il
+[01:05:30] n'y a pas beaucoup de
+paramètres à ajuster etc
+[01:05:33] mais ce n'est pas
+parfait ce qui manque.
+[01:05:36] dans cette technique c'est
+[01:05:38] le fait que on lui
+donne a priori.
+[01:05:42] une dimension qu'il faut
+remplir avec les points.
+[01:05:45] et il n'y a aucune raison
+que la distribution d'entrée
+[01:05:48] en fait remplisse toutes ces dimensions
+donc il faudra une manière d'adapter
+[01:05:51] les dimensions automatiquement que le système
+automatiquement découvre les dimensions
+[01:05:56] intrinsèques de la variété qui
+contient toutes les données en entrée.
+[01:06:01] d'une part et puis d'autre part il se
+peut très bien qu'on ne puisse pas réduire
+[01:06:05] cette distribution à une gaussienne
+donc par exemple si je prends
+[01:06:09] des images
+[01:06:10] d'objets
+[01:06:11] selon tous les angles
+[01:06:12] possibles si je prends
+des photos à mégapixels
+[01:06:19] de cet objet sous tous les
+angles possibles ok donc
+[01:06:22] chaque image c'est un vecteur
+à un million de dimensions
+[01:06:25] c'est un point dans l'espace
+d'un million de dimensions.
+[01:06:29] la trajectoire suivie
+par par tous ces points
+[01:06:33] à mesure que je
+fais tourner l'objet.
+[01:06:36] c'est une trajectoire très compliquée
+dans cet espace à un million de dimensions.
+[01:06:39] mais topologiquement c'est un cercle
+c'est un cercle parce que tu es capable
+[01:06:42] de projeter orthogonalement sur
+chaque parce que tu sais que tu vas revenir
+[01:06:45] à ton point de départ parce qu'une fois
+que tu as tourné 360 degrés tu reviens
+[01:06:49] à ton point de départ on
+joue on joue d'accord on
+[01:06:52] joue sur alors c'est c'est
+élégant c'est élégant oui
+[01:06:55] c'est une trajectoire qui est horriblement
+tarabiscotée qui n'est pas du tout
+[01:06:59] un cercle mais c'est topologiquement
+assimilable à un cercle c'est à dire que
+[01:07:03] tu lui tires dessus sans rien
+casser et ça devient un cercle.
+[01:07:07] maintenant si je le
+fais tourner comme ça.
+[01:07:11] et comme ça.
+[01:07:13] ça va être un truc un peu compliqué ça
+va être une sphère en fait enfin ça reste
+[01:07:17] oui voilà c'est ça mais il y a une troisième
+dimension où je n'ai pas fait tourner
+[01:07:21] et donc ça veut dire que celle-là
+elle est ouverte donc ça va être un tube
+[01:07:23] un peu de cylindre
+en fait c'est un peu sur
+[01:07:26] ce thème qui était les
+papiers de 2005-2006
+[01:07:30] avec mes étudiants Sumit Chopra, Raia Hadsell.
+Raia Hadsell qui est directrice
+[01:07:33] de la recherche à
+DeepMind by the way
+[01:07:35] donc...
+elle a bien raté sa carrière
+[01:07:44] manifestement!
+non elle est incroyablement talentueuse.
+Donc en fait c'est des maths assez avancées
+[01:07:49] de dimension élevée mais on retombe
+sur des choses qu'on connaît avec des
+[01:07:52] pas des tricks mais avec des formes ou de la géométrie
+- Bah conceptuellement en tout cas
+[01:07:59] avec la géométrie
+- mais il y a des problèmes sur
+lesquels on travaille
+[01:08:05] en ce moment qui est comment
+modifier SIGReg et des choses similaires
+[01:08:09] pour que le système découvre automatiquement
+la topologie des données d'entrée.
+[01:08:13] et la dimension intrinsèque
+[01:08:15] on a quelques idées là-dessus on a des trucs
+qui marchent à moitié mais il y a encore
+[01:08:18] du boulot à faire c'est
+pas un problème résolu le
+[01:08:20] Le temps passe vite il nous
+reste trois petits points
+[01:08:22] Il y en a un: données d'entraînement.
+Aujourd'hui les données d'entraînement
+[01:08:25] on voit plein de vidéos on voit
+des entreprises qui obligent les gens
+[01:08:29] à mettre des casques
+pour s'enregistrer avec les
+[01:08:30] mains, on voit des gens
+qui génèrent des vidéos
+[01:08:33] de la vie de tous les
+jours des balles de tennis
+[01:08:35] qui tapent dans tous
+les sens on voit des labs
+[01:08:37] qui se font avec où il y a
+besoin on donne les X, Y, Z
+[01:08:41] avec la force en Newton
+pour vraiment nourrir
+[01:08:44] les modèles donc là
+vraiment très supervisé
+[01:08:46] on voit des jeux vidéo
+[01:08:47] de la 3D voilà aujourd'hui c'est
+quoi l'écosystème un peu de
+[01:08:50] et qu'est-ce qu'il faut pour les
+jeux pas modèles alors la raison
+[01:08:53] pour laquelle les gens utilisent des
+jeux vidéo pour entraîner des modèles
+[01:08:56] ça se fait beaucoup à
+DeepMind par exemple et
+[01:08:58] puis il y a eu d'autres
+gens qui croient à ça.
+[01:09:02] la raison pour laquelle ils utilisent
+des jeux vidéo c'est que les jeux vidéo.
+[01:09:07] les données étant
+synthétiques qui captulent dans
+[01:09:09] tout l'état du monde tu
+peux prédire des pixels.
+[01:09:13] c'est-à-dire qu'il n'y a il n'y a pas
+l'incertitude qu'il y a dans le monde réel
+[01:09:16] ou prédire des pixels c'est
+pas complètement débile.
+[01:09:19] et donc ça fait qu'on peut utiliser des
+modèles génératifs un peu classiques
+[01:09:23] pour entraîner des
+modèles du monde
+[01:09:25] par prédiction de pixels
+[01:09:26] mais ça ne marche pas pour la
+vraie vidéo mais est-ce que c'est pas
+[01:09:29] celui qui a perdu ses clés
+devant chez lui dans le noir
+[01:09:32] et qui va sous le réverbère parce que c'est
+éclairé et qu'il les cherche sur place
+[01:09:35] c'est un peu ça quand même c'est
+parce qu'ils fonctionnent en pixels
+[01:09:38] qu'ils génèrent des pixels voilà et ça ne
+marche que pour les jeux vidéo en gros.
+[01:09:42] donc c'est l'une des raisons pour lesquelles
+les gens se mettent sur les vidéos
+[01:09:45] ou sur des vidéos de simulation de robots
+enfin des trucs synthétiques parce que là
+[01:09:51] il n'y a pas toutes les textures impossibles
+et le bruit qu'il y a dans le monde réel
+[01:09:55] il n'y a pas aussi une histoire de
+capture de l'état du monde complet
+[01:09:59] parce que dans les jeux vidéo tu peux
+capturer le monde à l'unité de granularité
+[01:10:05] que tu veux ouais mais c'est pas un
+problème de capteur on a tous les capteurs
+[01:10:09] qu'on veut nous on n'apprend pas comme
+des jeux vidéo enfin la thèse c'est de dire
+[01:10:12] si on fait des modèles qui apprennent
+comme on apprend comme un chat apprend
+[01:10:15] comme un enfant apprend
+comme un adulte apprend
+[01:10:16] nous on n'a pas besoin de connaître tout
+l'état du monde est-ce que tu peux devenir
+[01:10:19] un bon jeu vidéo grâce à ça
+pour Elon ça pourrait être cool
+[01:10:22] il a besoin de payer des
+gens par exemple il y a un truc
+[01:10:27] c'est qu'à un moment donné
+tu dois quand même revenir
+[01:10:30] pas pour tout évidemment mais revenir
+quand même il y a une équation dans pas mal
+[01:10:33] tu vois tu apprends la physique
+en lançant une balle alors après
+[01:10:36] tu apprends dans la gueule comme ça tu
+l'offres combien mais tu reviens finalement
+[01:10:43] est-ce que tu
+reviens quelque part
+[01:10:45] à une équation une vraie équation mathématique
+ou quelque part on n'en a rien à foutre
+[01:10:48] en fait c'est ça le chat il ne comprend
+pas les équations le chat de Schrödinger
+[01:10:53] il comprend les équations mais pas
+les deux est-ce qu'il y a une équation
+[01:10:56] pour créer de la donnée pour justement
+injecter dans le modèle chaque gouttière
+[01:11:00] a un très très très bon modèle
+prédictif de sa propre dynamique.
+[01:11:05] il retombe sur ses pattes il ne
+connaît pas les Noël Newton.
+[01:11:09] enfin il ne les connaît
+pas mais il les connaît
+[01:11:11] c'est-à-dire qu'il a sa
+représentation mais il ne sait pas
+[01:11:13] c'est-à-dire que c'est la place qui dit je
+n'ai pas eu besoin de cette hypothèse voilà
+[01:11:16] exactement d'accord mais il n'a pas
+besoin d'écrire un petit nombre d'équations
+[01:11:21] qu'il peut intégrer etc
+par contre il a un modèle
+[01:11:24] il a un modèle phénoménologique de sa
+propre dynamique qui est incroyablement
+[01:11:27] plus compliqué que
+tout ce qu'on peut écrire
+[01:11:29] sur la dynamique d'un robot parce qu'il
+y a l'élasticité des tordons des muscles
+[01:11:32] des machins enfin c'est hallucinant complexité
+on ne sait pas le faire on sait écrire
+[01:11:36] les équations dynamiques
+d'un robot humanoïde
+[01:11:39] et c'est parce que toutes
+les articulations sont très stif
+[01:11:43] on connaît les caractéristiques de
+tous les actuateurs on a mis du bruit
+[01:11:45] bien sûr aussi et c'est
+comme ça toutes les démos
+[01:11:48] qu'on voit de robots
+humanoïdes qui font du kung fu
+[01:11:51] c'est parce qu'on peut écrire
+les équations de la dynamique
+[01:11:55] on ne connaît pas tous les coefficients
+donc on a juste ça par reinforcement learning ou par simulation
+[01:12:00] mais tout ça c'est pré-calculé et là
+on le voit derrière des vidéos de robots
+[01:12:05] qui font des démonstrations puis
+qui tapent des gens dans le public
+[01:12:07] parce qu'ils n'ont pas la personne
+ils n'ont qu'à pas voir public aussi
+[01:12:11] t'es mignon toi mais ça fait penser à
+le joueur d'échec Capablanca il disait
+[01:12:15] moi je calcule qu'un seul coup elle
+avance mais c'est toujours le meilleur coup
+[01:12:17] ça fait un peu pour ça ça veut dire
+que presque l'équation physique en fait
+[01:12:25] perd l'information puisque c'est une
+simplification voilà c'est ça d'accord
+[01:12:30] de toute façon oui j'ai envie de te dire
+c'est un modèle c'est un modèle du monde
+[01:12:33] oui mais là du coup ce qui est
+hyper intéressant c'est qu'en fait
+[01:12:35] c'est pas un modèle parce que quand on parle
+de modèle du monde il y a un côté un peu
+[01:12:38] tu sais enfin en tout
+cas je parle pour moi
+[01:12:40] émotionnellement d'objectivité quoi
+c'est à dire que tu modèles le monde
+[01:12:43] alors qu'en fait au contraire là tu
+prends l'exemple du chat comme tu dis
+[01:12:46] il modèle le monde dans son propre
+référentiel avec ses propres contraintes
+[01:12:50] l'élasticité la condition physique
+si il a une personne de confiture
+[01:12:54] attachée sur son dos finalement
+c'est très subjectif par exemple
+[01:12:56] j'ai deux hobbies.
+[01:12:59] un c'est la voile et l'autre c'est
+fabriquer des petits avions ok
+[01:13:03] et dans ces deux trucs là très vent
+quoi très faut pas qu'on te parle de Kyber
+[01:13:07] très aérien très aérien
+des expériences qu'on va
+[01:13:09] faire chez Kyber parce
+que quand tu fais la voile
+[01:13:13] en tout cas moi quand je fais
+la voile pour régler les voiles
+[01:13:17] j'ai une espèce de.
+[01:13:18] pseudo simulateur
+dans la tête du
+[01:13:20] l'écoulement de l'air derrière la voile si
+je borde trop il va y avoir des turbulences
+[01:13:24] derrière au-delà de 120 degrés ça
+marche pas machin machin enfin j'ai ça
+[01:13:29] un peu dans la tête c'est le problème
+il n'y a pas besoin il n'y a pas besoin
+[01:13:33] parce qu'il y a un modèle phénoménologique
+qu'on a dans la tête on sait qu'il faut
+[01:13:37] aborder le foc un petit peu
+un petit peu plus pour faire
+[01:13:41] coller les machins derrière
+la grande voile etc etc
+[01:13:44] on sait qu'il ne faut pas aller complètement
+en voie arrière avec un multicoque
+[01:13:48] parce qu'on va moins
+vite que si on va un petit
+[01:13:50] peu et qu'on garde
+le flot laminaire et tout
+[01:13:53] et c'est grâce à une
+espèce de modèle mental
+[01:13:56] pareil si je suis en train de construire
+un avion télécommandé je fais un profil
+[01:14:02] un profil d'elle c'est un peu à la louche
+je ne vais pas faire la simulation de fluide
+[01:14:08] sur le machin mais bon je sais à peu près
+quelles sont les caractéristiques et tout
+[01:14:11] mais c'est pareil il y a une espèce de
+simulation mentale de ce qui se passe
+[01:14:15] les modèles MuZero, PlaNet, Dreamer ils sont
+dans cette idée de tout simuler en avance
+[01:14:21] avec beaucoup de
+paramètres non ?
+[01:14:24] c'est pas un peu
+ça leur modèle ?
+[01:14:25] alors je vais y venir dans une
+seconde alors donc tout ça.
+[01:14:29] c'est grâce à un modèle
+phénoménologique
+[01:14:32] d'un phénomène très compliqué collectif
+qu'on pourrait en principe réduire
+[01:14:36] à quelques équations
+mais qui est hyper compliqué
+[01:14:38] donc ce que font les
+gens qui font chez Dassault
+[01:14:42] qui font les rafales et tout ça
+[01:14:44] ils font la simulation de fluide
+d'écoulement de fluide autour des avions
+[01:14:48] par ce qu'on appelle CFD
+Computation Fluid Dynamics
+[01:14:51] ça consiste à dire je prends un volume
+je découpe le volume en petits cubes
+[01:14:57] et dans chaque cube
+[01:14:58] je modélise l'état de l'air
+là-dedans par une vitesse.
+[01:15:02] une densité
+température viscosité etc
+[01:15:07] et ça c'est une abstraction parce
+qu'en fait le phénomène sous-jacent
+[01:15:11] c'est des molécules d'air qui se collent
+les unes contre les autres et qui se collent
+[01:15:14] sur l'avion donc en fait on
+oublie on abstrait complètement
+[01:15:19] on élimine les positions et
+vitesses des molécules d'air
+[01:15:22] ça sera trop compliqué à simuler de toute
+façon ça ne collerait pas à la réalité.
+[01:15:25] on fait une abstraction qui sont
+on découpe l'air en petits cubes
+[01:15:29] et ensuite on résout les
+équations de Navier-Stokes.
+[01:15:31] et ça c'est une représentation de la
+réalité qui est plus ou moins incorrecte
+[01:15:36] quand il y a des turbulences ce
+n'est pas forcément exactement correct
+[01:15:38] mais c'est suffisant mais à la fin ce
+qu'on veut ce n'est pas ça ce qu'on veut
+[01:15:41] c'est une portance une traînée
+d'ailleurs ma planète donc Daniel Jerafner
+[01:15:45] je connais depuis longtemps et il est parti
+d'Iman d'ailleurs il a sa boîte donc lui
+[01:15:51] il fait la prédiction dans un
+espace de représentation.
+[01:15:55] mais le problème à mon avis
+[01:15:57] qui n'est pas la bonne manière
+de le faire c'est qu'il entraîne
+[01:15:59] l'espace de représentation
+avec un auto-encodeur
+[01:16:02] avec un VAE en fait donc donc tu
+prends une trame d'entrée tu l'auto-encode
+[01:16:08] tu réalises l'information
+la représentation pour
+[01:16:12] que ton auto-encodeur
+colle à ce pas justement
+[01:16:15] et puis ensuite tu utilises
+l'encodeur pré-entraîné.
+[01:16:18] avec un prédicteur
+[01:16:21] pour faire un modèle du monde.
+[01:16:24] c'est la bonne direction mais c'est
+pas un JEPA pur parce qu'il fait pas
+[01:16:27] l'entraînement end-to-end.
+- Amilab donc c'est une boîte
+basée en France
+[01:16:29] une boîte internationale vous
+avez des bureaux
+- c'est une boîte globale globale
+[01:16:33] since day one comme
+on dit depuis le jour 1
+[01:16:36] mais alors il y a
+une question c'est de
+[01:16:38] pourquoi la France
+pourquoi Paris
+[01:16:40] voilà la question c'est est-ce que
+parce que c'est toi qui as entraîné
+[01:16:43] toute la génération
+avec le lab FAIR Meta
+[01:16:46] tu as vu qu'en France il y avait ce
+qu'il fallait puis tu t'es dit qu'en fait
+[01:16:49] il y a tout ce qu'il faut ici pour que ce
+soit prospère quelles étaient les raisons
+[01:16:53] on va dire rationnelles
+de faire Amilab ici ?
+[01:16:57] plusieurs raisons la première raison
+c'est qu'il y a beaucoup de talent
+[01:17:01] en Europe et en France
+en particulier ou de talent
+[01:17:04] ailleurs dans le monde
+qui serait tout à fait
+[01:17:07] prêt à venir à Paris il y a des pires
+conditions il y a pire parce que bon
+[01:17:10] une partie de l'équipe
+qui a travaillé sur
+[01:17:12] tous ces projets de JEPA
+etc qui est en France.
+[01:17:15] une autre qui est au Canada
+une autre qui est à New York.
+[01:17:19] donc l'ouverture
+de ces trois sites
+[01:17:23] Paris, New York, Montréal avait du
+sens à cause du fait que l'équipe était là.
+[01:17:30] on a aussi un labo à Singapour la
+raison du labo à Singapour c'est pour
+[01:17:34] d'abord on a des clients
+des investisseurs asiatiques
+[01:17:38] on veut pouvoir leur
+parler localement
+[01:17:41] il y a beaucoup de talent à Singapour
+beaucoup qui viennent de Chine
+[01:17:45] mais aussi beaucoup local et puis surtout
+avec les politiques d'immigration stupides
+[01:17:51] de l'administration Trump il y a pas mal
+de Chinois qui voudraient partir de Chine
+[01:17:55] mais qui peuvent plus aller aux Etats-Unis
+et Singapour c'est un bon endroit
+[01:17:58] pour les récupérer donc il y a pas mal
+de talent qu'on peut attirer à Singapour.
+[01:18:02] de talent chinois
+[01:18:03] il y a beaucoup
+[01:18:04] donc en fait c'est une
+question plus de talent
+[01:18:06] plus que d'investissement ou de fonds
+ensuite il y a une autre grosse raison.
+[01:18:11] ce qui est plus géopolitique
+qui est le fait qu'il y a
+[01:18:16] une grosse demande de la part
+d'industrie et de gouvernement.
+[01:18:20] pour un fournisseur de technologies d'IA de
+pointe qui ne soit ni américain ni chinois
+[01:18:27] et donc établir le siège
+de l'entreprise en France
+[01:18:32] relève un peu de ça
+[01:18:35] pour dire aux gens on
+est une boîte globale mais.
+[01:18:39] on n'est pas américain
+on n'est pas chinois.
+[01:18:41] on est À LA FRENCH
+[01:18:43] nos investisseurs
+[01:18:46] pour tout vous dire
+[01:18:47] à peu près 40% de nos
+investisseurs sont européens.
+[01:18:51] soit des fonds soit des partenaires
+industriels potentiels ou des family office
+[01:18:56] des choses comme
+ça très diversifiés
+[01:19:00] 33% est américain des fonds des family
+office donc il y a Jeff Bezos par exemple
+[01:19:05] et puis Greycroft
+qui est un fond
+[01:19:12] et puis et puis d'autres
+des family office etc
+[01:19:17] et 27% est asiatique
+avec un fond de Dubaï.
+[01:19:25] assez mineur et et donc ça vous
+donne une idée de la diversité
+[01:19:30] c'est la diversification des c'est
+tout ce qu'on défend c'est mondial
+[01:19:34] mais tech À LA FRENCH c'est
+mondial si il se dévoie on n'est pas
+[01:19:37] on n'est pas Franco-français on a
+une ambition complètement globale
+[01:19:41] mais on se repose sur
+les talents français et sur la
+[01:19:46] position de la France et de
+l'Europe plus généralement
+[01:19:49] comme non aligné par rapport au conflit
+américano-chinois ça s'appelle Ami Labs Ami
+[01:19:55] Ami ça se prononce en tout cas auto-aligné
+sans supervision c'est ça dernier mot
+[01:20:03] au vu de ce qui s'est passé avec
+les modèles qui se coupent et tout ça
+[01:20:06] toi tu es investi dans
+Tapestry tu es chief
+[01:20:07] scientific officer de
+Tapestry c'est quoi ?
+[01:20:10] c'est une fédération d'acteurs
+[01:20:12] pour une IA
+souveraine et fédérée
+[01:20:14] entre différents acteurs
+est-ce que tu peux
+[01:20:15] en dire quelques mots
+et puis on termine là ?
+[01:20:17] oui absolument c'est un
+sujet qui me tient à cœur qui
+[01:20:19] est un peu orthogonal à
+Ami Labs orthogonal tu vois ?
+[01:20:23] c'est Yann LeCun qui l'a dit là ça
+vient de lui parce qu'à chaque fois
+[01:20:25] moi j'ai deux mots c'est incarnation et
+orthogonal sauf que lui quand il utilise
+[01:20:27] c'est correct c'est pas grave
+c'est pas grave il faut juste
+[01:20:32] maintenant je pourrais dire comme le
+dit le grand Yann LeCun c'est orthogonal
+[01:20:35] c'est orthogonal oui c'est un effort un
+petit peu orthogonal mais pas complètement
+[01:20:41] qui consiste à
+dire il y a plein de.
+[01:20:45] plein de pays qui voudraient
+une espèce de souveraineté
+[01:20:48] dans l'IA
+[01:20:49] pour les LLM en particulier donc
+c'est plus orienté LLM ça va au-delà
+[01:20:53] mais pour l'instant
+c'est très LLM
+[01:20:56] tous les pays la France l'Allemagne
+enfin les pays européens l'Inde.
+[01:21:04] le Vietnam la Suisse.
+[01:21:07] les Emirats.
+[01:21:09] la Corée le Japon.
+[01:21:14] Kazakhstan tous ces
+pays voudraient bien.
+[01:21:18] une offre souveraine
+[01:21:20] d'IA
+[01:21:21] sans être dépendant de OpenAI,
+Anthropic, Google ou Meta.
+[01:21:26] ou des Chinois
+[01:21:28] donc pour l'instant il y a une grande
+partie de l'industrie qui commence à passer
+[01:21:32] au modèle chinois parce que c'est
+les meilleurs modèles Open Source
+[01:21:33] et on n'a pas besoin
+d'utiliser les serveurs chinois.
+[01:21:36] mais il y a quand même
+des hésitations à utiliser les
+[01:21:40] modèles chinois donc l'idée
+c'est d'avoir une fédération.
+[01:21:44] de groupes régionaux qui
+peuvent être universitaires, ONG.
+[01:21:49] ou gouvernement
+ou industrie privée.
+[01:21:53] qui contribuerait à entraîner un modèle
+global consensus sans échanger leurs données
+[01:22:00] c'est-à-dire qu'ils gardent la
+souveraineté sur leurs données.
+[01:22:04] ce qu'échangent les participants
+c'est des vecteurs de paramètres.
+[01:22:08] c'est-à-dire qu'une
+manière simple de faire ça
+[01:22:12] c'est chaque région
+[01:22:14] chaque participant
+[01:22:15] a son centre de
+calcul a ses données.
+[01:22:19] dans ses langues locales
+dans l'Inde il y en a déjà 300.
+[01:22:24] des langues il y a 22
+langues officielles mais si on
+[01:22:27] compte toutes les langues
+locales et les dialectes
+[01:22:31] on ne finit pas
+[01:22:32] bonjour le tokeniseur
+[01:22:33] ça serait bien de
+s'en passer en fait
+[01:22:36] l'Indonésie c'est pareil il y a
+300 dialectes je ne sais pas quoi
+[01:22:41] donc c'est un grand
+problème jamais.
+[01:22:45] les acteurs actuels ne vont
+entraîner leur LLM à parler
+[01:22:47] toutes ces langues jamais
+ils vont ajuster leur modèle
+[01:22:50] à comprendre les cultures
+les systèmes de valeurs etc.
+[01:22:55] de toutes les régions du monde
+[01:22:57] donc ces systèmes ne
+peuvent pas être alignés.
+[01:23:01] à tous les systèmes de
+valeurs les biais politiques etc.
+[01:23:04] de toutes les régions du monde
+la seule manière de faire ça.
+[01:23:07] c'est en fait de donner des modèles
+de fondation qui soient ouverts pour que
+[01:23:12] tout un chacun
+puisse les ajuster.
+[01:23:16] pour ses propres biais.
+[01:23:18] et ça c'est indispensable
+parce que à mon avis
+[01:23:20] tout le monde parle
+des dangers de l'IA etc.
+[01:23:22] donc il n'y a pas de danger
+de chômage de masse etc.
+[01:23:25] le gros danger de l'IA
+[01:23:27] c'est que très bientôt toutes nos
+informations toute l'information qu'on reçoit
+[01:23:34] va se faire par l'intermédiaire
+d'assistants d'IA.
+[01:23:37] et si ces assistants d'IA
+nous viennent de trois boîtes
+[01:23:40] sur la côte des Etats-Unis
+ou de trois ou quatre chinois.
+[01:23:45] c'est pas très bon pour la démocratie pour
+la diversité culturelle pour la culture
+[01:23:49] dont on a parlé plein de fois la
+multipolarisation du monde les équilibres
+[01:23:54] géostratégiques et surtout aussi
+s'ils introduisent des biais en fait
+[01:24:00] tu ne peux pas contrôler il y a
+forcément des biais tout système
+[01:24:03] est biaisé d'une manière particulière alors
+la question c'est est-ce que tout le monde
+[01:24:07] va être biaisé comme la Californie ce
+serait peut-être un moindre mal par rapport
+[01:24:12] à certains autres coins
+des Etats-Unis mais
+[01:24:15] est-ce que la solution ce
+ne serait pas plutôt d'avoir
+[01:24:19] des plateformes ouvertes
+et que tout un chacun puisse.
+[01:24:24] affiner le modèle.
+[01:24:26] pour ses propres biais ses propres systèmes
+tu as un métamodèle au milieu et tu le
+[01:24:31] fine-tune tu le customises en
+fonction de ta culture alors déjà
+[01:24:35] il y a un modèle de base qui est
+entraîné de manière distribuée c'est-à-dire
+[01:24:37] chaque personne a ses
+données son centre de calcul
+[01:24:40] et ce qu'ils échangent
+périodiquement c'est-à-dire ça peut être
+[01:24:43] toutes les millisecondes toutes
+les secondes ou toutes les heures
+[01:24:45] c'est un vecteur de paramètres
+[01:24:47] et l'entraînement global du
+système c'est un peu pas très différent
+[01:24:51] de ce qu'on appelle
+l'apprentissage fédéré
+[01:24:53] ou fédératif
+[01:24:55] c'est que périodiquement chaque
+acteur reçoit le paramètre moyen.
+[01:25:04] d'une certaine manière
+[01:25:05] et est régularisé pour essayer de
+se rapprocher de ce paramètre moyen
+[01:25:08] tout en étant entraîné sur ces
+données donc c'est une espèce
+[01:25:10] c'est comme des
+élastiques en fait
+[01:25:12] tu relis tous ces vecteurs de paramètres
+par des élastiques à leur moyenne
+[01:25:16] et donc ils ont une
+régularisation qui l'attire
+[01:25:18] vers le modèle consensus qui
+est la moyenne de tous ces trucs-là
+[01:25:22] donc ils ne
+s'éloignent jamais trop
+[01:25:24] du modèle c'est là que c'est eux
+aussi qui décident de s'en approcher
+[01:25:26] bon ils ont intérêt à s'en approcher
+ils ont intérêt à s'en approcher
+[01:25:29] mais ils ne sont pas obligés de s'en approcher
+parce qu'à la fin mais ils ont intérêt
+[01:25:31] c'est ça qui est chouette à
+la fin si ce truc-là converge
+[01:25:34] on a un modèle qui
+est un consensus global.
+[01:25:38] qui est similaire à s'il avait été
+entraîné sur toutes les données
+[01:25:40] sans que les données soient
+échangées d'accord donc chaque région
+[01:25:43] conserve sa souveraineté
+sur ces données.
+[01:25:45] échange un vecteur de paramètres
+et à la fin on a un modèle ouvert.
+[01:25:50] accessible à tout le monde
+[01:25:52] qui est une espèce de dépositaire de toute
+la connaissance humaine et bien écoute
+[01:25:55] franchement c'est un bel espoir pour une IA
+globale fédérée je trouve ça très chouette
+[01:25:59] parce qu'en plus c'est
+comment ça fonctionne par intérêt
+[01:26:04] et pas par c'est-à-dire que t'as
+tout intérêt à jouer le jeu voilà
+[01:26:07] tu vois
+[01:26:08] plutôt que ce qui est moi mon truc de
+cœur c'est des systèmes décentralisés
+[01:26:13] les systèmes décentralisés
+fonctionnent comme ça voilà.
+[01:26:15] alors on a fait un
+workshop de démarrage de
+[01:26:20] ce truc-là au début
+du mois de mai à Paris.
+[01:26:24] où on avait des participants
+européens suisses des émirats indiens.
+[01:26:31] japonais.
+[01:26:34] et puis parmi les
+américains aussi en fait
+[01:26:36] des boîtes comme Nvidia
+AMD etc eux ça les intéresse
+[01:26:39] du côté qu'ils aiment
+bien l'open source aussi
+[01:26:42] et donc il suffit de taper sur un
+moteur de recherche Project Tapestry.
+[01:26:49] et on trouve et on peut participer
+il y a un GitHub il y a du travail
+[01:26:55] qui a été commencé par IBM donc
+IBM est un grand participant à ce truc-là
+[01:26:58] eux ils sont très très favorables
+à des modèles open source.
+[01:27:02] et je pense ça va grandir c'est la
+voix du monde bah écoute franchement
+[01:27:09] c'est assez enthousiaste parce que là
+tout le monde se pose plein de questions
+[01:27:12] sur la souveraineté voilà tu participes
+c'est une approche qui est très élégante
+[01:27:14] t'es chef scientifique oui et j'ai j'ai
+commencé à à parler cette idée il y a
+[01:27:23] plusieurs années d'abord
+en interne à Facebook
+[01:27:26] enfin à Meta je ne
+sais pas aller très loin
+[01:27:29] à l'intérieur de Meta
+malheureusement
+[01:27:31] malgré le
+[01:27:33] à l'époque l'engouement de Meta pour l'open
+source ça n'avait pas vraiment démarré
+[01:27:38] donc depuis que j'ai quitté
+Meta en fait j'ai un peu
+[01:27:40] appuyé sur le champignon
+pour essayer de faire démarrer ça
+[01:27:42] et peut-être le seul truc qu'on n'a peut-être
+pas dit c'est que t'es le père de l'Yama
+[01:27:46] enfin de tous ces modèles par la main
+heureusement qu'on ne l'a pas dit alors
+[01:27:50] je dois dire quelque chose de
+très facile je n'ai jamais été impliqué
+[01:27:55] dans la recherche
+en LLM d'accord
+[01:27:57] je n'ai rien à voir avec les
+LLM qui ont été produits
+[01:27:59] par Meta et bien j'ai bien fait
+de mettre le pied dans le plat
+[01:28:02] parce que quand ces projets ont été démarrés
+je n'étais déjà plus directeur de fer
+[01:28:06] j'étais chief scientist ce qui veut
+dire que les gens pouvaient m'écouter
+[01:28:09] s'ils voulaient mais je n'étais pas
+leur boss donc bon et bien écoute
+[01:28:12] je n'ai aucune contribution
+technique à LLaMa par contre
+[01:28:17] je les encourageais etc
+LLaMa est un produit français
+[01:28:21] ça a été démarré par une équipe
+d'une douzaine de personnes à Paris
+[01:28:24] je suis sûr que vous
+êtes tous au courant vous
+[01:28:26] le connaissez beaucoup
+puis ensuite pour LLaMa 2
+[01:28:29] ça a été repris par l'entreprise donc
+il y a eu beaucoup qui s'est passé
+[01:28:32] non ma seule contribution à LLaMa ça a
+été de pousser à l'open sourcing de LLaMa 2
+[01:28:40] écoute c'était un
+grand et je me rappelle
+[01:28:42] et je me rappelle que c'est le
+CEO de HuggingFace Clément Delangue
+[01:28:47] qui avait fait un grand merci en disant
+que ça avait ouvert tout un mouvement
+[01:28:51] donc merci pour ce mouvement
+là là tu es je sais que derrière
+[01:28:53] on me crie dans l'oreillette
+qu'il faut absolument qu'on arrête
+[01:28:56] mais c'était un vrai plaisir Yann
+de t'avoir c'était le boss de fin
+[01:28:58] c'était le boss de fin pour
+la fin de l'épisode j'espère
+[01:29:00] que t'as passé à mon moment
+ouais ouais c'était très sympa
+[01:29:03] bah écoute c'est cool merci d'être venu
+je suis content qu'on ait pu aller dans le.
+[01:29:12] on va faire 3h ouais c'est ça
+oui bah et alors toi t'as fait 4h30
+[01:29:15] chez Lex Friedman
+- et bah écoute 7h
+- Amilab vous recrutez enfin voilà
+[01:29:20] vous recrutez des chercheurs
+vous recrutez le top mondial c'est ça ?
+[01:29:22] on recrute des chercheurs
+on recrute des ingénieurs.
+[01:29:25] bientôt probablement au début
+de l'année prochaine on va recruter
+[01:29:28] peut-être une catégorie différente d'ingénieurs
+parce qu'on va commencer à collaborer
+[01:29:33] avec des partenaires
+industriels qui pourraient utiliser
+[01:29:36] les techniques de JPA et
+One Model dans l'industrie.
+[01:29:40] donc là il va y avoir besoin de gens
+qui connaissent certaines industries
+[01:29:44] pour travailler avec ses partenaires et à
+long terme Total World Domination on va
+[01:29:49] World Model Domination c'était
+À LA FRENCH avec Yann LeCun
+[01:29:54] j'espère que vous avez
+apprécié on va mettre
+[01:29:55] plein d'annotations sur
+l'épisode c'est trop mieux
+[01:29:57] est-ce que nous on a tout compris ?
+[01:29:58] non non pas tout il faut qu'on
+tourne bosser voilà il y avait
+[01:30:01] quelques dimensions
+assez élevées il y a quelques
+[01:30:03] maths à retravailler
+haute dimensionnalité
+[01:30:04] merci Yann merci si vous ne voulez pas manquer
+nos prochains épisodes avec des invités
+[01:30:09] de la stature de Yann LeCun d'autres
+chercheurs d'autres entrepreneurs
+[01:30:12] d'autres visionnaires abonnez-vous
+à la chaîne À LA FRENCH likez l'épisode
+[01:30:16] commentez-le pour la faire monter
+dans l'algorithme annonce importante
+[01:30:26] quand on a annoncé la soirée à la
+French du 12 juin en moins de 24 heures
+[01:30:28] les 250 places ont été vendues
+alors on a passé une super soirée
+[01:30:32] mais des centaines de personnes n'ont pas
+pu venir et sont restées sur liste d'attente
+[01:30:34] et nous on n'aime pas la frustration alors
+on a décidé de remettre ça en plus grand
+[01:30:38] pour la conférence À LA FRENCH le 3
+décembre on vous donne rendez-vous
+[01:30:41] nous serons 1200 Venus de toute la
+France à célébrer la tech À LA FRENCH
+[01:30:45] et une certaine idée de la tech.
+On est une nation d'ingénieurs.
+On a inventé le Minitel
+[01:30:49] avant Internet, le TGV avant
+les Hyperloops, DivX, X264, VLC
+[01:30:53] avant le streaming
+sur Netflix. On va pas se
+[01:30:55] laisser dire comment
+on fait de la tech non ?
+[01:30:57] Allez! La conférence qui a une certaine
+idée de la tech ça sera le 3 décembre
+[01:31:00] une journée pour la communauté du show
+YouTube. Annonces, avant premières, invités rares,
+[01:31:04] des cadeaux, des jeux et attention ça va
+Frenchmaxxer.
+Ça va être la conférence tech
+[01:31:08] la plus incroyable à laquelle vous avez
+jamais assisté et on va célébrer ensemble
+[01:31:11] "une certaine idée de la tech".
+Vous pouvez aller sur alafrench.org
+[01:31:13] dès maintenant réservez
+vos places avec des tarifs réduits
+[01:31:16] pour ceux qui n'ont pas les moyens et
+des tarifs soutiens pour ceux qui peuvent
+[01:31:19] on se retrouve donc le 3 décembre
+en live
+[01:31:27] Le truc qui est intéressant
+[01:31:27] c'est pour le transfert parce que par
+exemple tu vois sur Cloud Run les machines
+[01:31:30] elles sont limitées à 6 gigabits en
+fait le bottleneck maintenant ça devient
+[01:31:33] loader le modèle c'est bien pour ça
+donc on fait du Xet là on essaie
+[01:31:37] avec HuggingFace.
+- Ouais mais tu vois, en AV1 et en APV
+[01:31:40] t'as un mode lossless en fonction
+du modèle ça peut être intéressant
+[01:31:43] après si t'arrives à j'ai mes deux gars
+de Trinity College qui sont là dessus
+[01:31:48] on en reparle dans 3 semaines ils ont
+au moins un résultat avant de t'embêter
+[01:31:51] en fait c'est une idée
+à la con donc j'aime bien
+[01:31:52] si ça marche là
+tu dis putain et les gars
+[01:31:55] ouais bah oui c'est inutile donc indispensable
+en même temps qui d'autre que Mr VLC
+[01:31:59] pour faire un truc comme
+ça bah oui c'est le Mister
+[01:32:02] c'est le jeu c'est le jeu
+c'est le jeu c'est le jeu.
