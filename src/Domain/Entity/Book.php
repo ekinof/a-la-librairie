@@ -10,6 +10,7 @@ use App\Domain\Trait\TimestampTrait;
 use App\Domain\Trait\UuidTrait;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Uid\Uuid;
+use Symfony\Component\Validator\Constraints as Assert;
 
 // The parentheses around the WHERE clause match what PostgreSQL returns, so that the schema
 // diff stays empty: https://github.com/doctrine/dbal/issues/3780
@@ -26,7 +27,13 @@ class Book implements IdentifiableInterface, TimestampableInterface
         private string $title,
         #[ORM\Column]
         private string $author,
+        // The Isbn constraint accepts hyphens: the regex keeps one form per book, so that the
+        // unique constraint on the column applies.
         #[ORM\Column(nullable: true)]
+        #[Assert\Sequentially([
+            new Assert\Regex('/^\d{13}$/', message: 'The ISBN must be 13 digits, without hyphens.'),
+            new Assert\Isbn(type: Assert\Isbn::ISBN_13),
+        ])]
         private ?string $isbn = null,
     ) {
         $this->id = Uuid::v7();
