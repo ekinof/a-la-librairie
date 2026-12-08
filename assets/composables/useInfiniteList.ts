@@ -4,6 +4,8 @@ import type { Page } from '@/types/page';
 /**
  * Loads the pages of a search one after the other, when the sentinel element comes into view.
  * Call reset() to start a new search: the answers to the requests of an older search are ignored.
+ * After an error, the next page loads only when loadMore() is called, such as by a button: loading
+ * it again at once would send requests in a loop, and keep the client over the rate limit of the API.
  */
 export function useInfiniteList<T>(loadPage: (page: number) => Promise<Page<T>>, sentinel: Ref<HTMLElement | null>) {
     const items = ref<T[]>([]) as Ref<T[]>;
@@ -34,7 +36,9 @@ export function useInfiniteList<T>(loadPage: (page: number) => Promise<Page<T>>,
         } finally {
             if (currentGeneration === generation) {
                 loading.value = false;
-                watchSentinelAgain();
+                if (error.value === null) {
+                    watchSentinelAgain();
+                }
             }
         }
     }
@@ -66,7 +70,7 @@ export function useInfiniteList<T>(loadPage: (page: number) => Promise<Page<T>>,
     onMounted(() => {
         observer = new IntersectionObserver(
             (entries) => {
-                if (entries.some((entry) => entry.isIntersecting)) {
+                if (error.value === null && entries.some((entry) => entry.isIntersecting)) {
                     loadMore();
                 }
             },

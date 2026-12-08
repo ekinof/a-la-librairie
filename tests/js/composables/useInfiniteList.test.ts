@@ -5,13 +5,16 @@ import { useInfiniteList } from '@/composables/useInfiniteList';
 import type { Page } from '@/types/page';
 
 let observerCallback: IntersectionObserverCallback;
+let observeCount = 0;
 
 class FakeIntersectionObserver {
     constructor(callback: IntersectionObserverCallback) {
         observerCallback = callback;
     }
 
-    observe(): void {}
+    observe(): void {
+        observeCount++;
+    }
 
     unobserve(): void {}
 
@@ -41,6 +44,7 @@ function page(pageNumber: number, items: string[], total: number): Page<string> 
 }
 
 beforeEach(() => {
+    observeCount = 0;
     vi.stubGlobal('IntersectionObserver', FakeIntersectionObserver);
 });
 
@@ -88,5 +92,29 @@ describe('useInfiniteList', () => {
 
         await vi.waitFor(() => expect(list.error.value).toBe('POST /api/episodes/search returned 429'));
         expect(list.loading.value).toBe(false);
+    });
+
+    // With a 429, loading the page again at once would keep the client over the rate limit.
+    it('does not load a failed page again until the user asks for it', async () => {
+        const loadPage = vi.fn()
+            .mockResolvedValueOnce(page(1, ['a', 'b'], 3))
+            .mockRejectedValueOnce(new Error('POST /api/episodes/search returned 429'))
+            .mockResolvedValueOnce(page(2, ['c'], 3));
+        const list = mountList(loadPage);
+
+        list.reset();
+        await vi.waitFor(() => expect(list.items.value).toEqual(['a', 'b']));
+        showSentinel();
+        await vi.waitFor(() => expect(list.error.value).not.toBeNull());
+        const observedAfterTheError = observeCount;
+        showSentinel();
+        await Promise.resolve();
+
+        expect(loadPage).toHaveBeenCalledTimes(2);
+        expect(observeCount).toBe(observedAfterTheError);
+
+        list.loadMore();
+        await vi.waitFor(() => expect(list.items.value).toEqual(['a', 'b', 'c']));
+        expect(list.error.value).toBeNull();
     });
 });
