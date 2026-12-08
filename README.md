@@ -74,11 +74,12 @@ Stop the containers with `make down`.
 | Run the tests in parallel | `make test` |
 | Run some tests | `make test c='--filter=Book'` |
 | Generate the code coverage report in `var/coverage/` | `make test.coverage` |
+| Run the front-end tests (Vitest, in `tests/js/`) | `make test.js` |
 | Run all the code checks | `make style.check` |
 | Fix the code style | `make style.fix` |
 | Add a PHP package | `make composer c='require vendor/package'` |
 | Add a JS package | `docker compose exec node npm install package` |
-| Check the TypeScript types | `docker compose exec node npm run type-check` |
+| Check the TypeScript types | `make style.js` |
 | Read the logs | `docker compose logs -f php` and `var/log/dev.log` |
 
 ParaTest runs the tests in 4 processes. Each process uses its own database,
@@ -102,29 +103,22 @@ See [Debugging with Xdebug](docs/xdebug.md) to configure the IDE.
 
 ### Continuous integration
 
-`.github/workflows/ci.yaml` runs 3 jobs on each pull request and on `main`:
+`.github/workflows/ci.yaml` runs on each push and pull request. The name of a
+back-end job starts with `Symfony:` and its id with `symfony-`. A front-end job
+uses `Vue:` and `vue-`.
 
-- **Doctrine schema**: migrates a test database, then runs `doctrine:schema:validate`.
-- **Static analysis**: `composer validate`, the Symfony linters (container, YAML,
-  Twig), PHPStan, PHP_CodeSniffer, PHP Mess Detector, Rector, PHPArkitect and
-  the TypeScript type check.
-- **Tests**: `make test.db`, then `make test`.
+- **Symfony: Build** builds the dev image and installs `vendor/` once. The other Symfony
+  jobs load them, with `.github/actions/start-app`.
+- **Symfony: Doctrine schema** migrates a test database, then runs `doctrine:schema:validate`.
+- **Symfony: Static analysis** runs `composer validate`, the Symfony linters
+  (container, YAML, Twig), PHPStan, PHP_CodeSniffer, PHP Mess Detector, Rector
+  and PHPArkitect.
+- **Symfony: Tests** runs `make test.db`, then `make test`.
+- **Vue: Static analysis** checks the TypeScript types and builds the front end.
+- **Vue: Tests** runs Vitest.
 
-Each job builds the dev image and starts the `php` and `database` services
-with `.github/actions/start-app`. Run the same commands locally before you push.
-
-### Dependencies and lock files
-
-Production installs the exact versions of `composer.lock` and `package-lock.json`.
-It never resolves versions again. So:
-
-- Add or update a dependency in development only, with `composer require`,
-  `composer update`, `npm install` or `npm update`.
-- Commit the lock file with the manifest: `composer.json` with `composer.lock`,
-  and `package.json` with `package-lock.json`. If `composer.json` changes
-  without `composer.lock`, the production build still installs the versions
-  of the old `composer.lock`.
-- Commit `symfony.lock` too, when a Flex recipe changes it.
+The Vue jobs run on the runner with Node.js 24, without Docker. Run the same
+commands locally before you push.
 
 ## Production
 

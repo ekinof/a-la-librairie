@@ -12,9 +12,54 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.head_ref || github.run_id }}
   cancel-in-progress: true
 
+# Naming: the id of a job starts with "symfony-" or "vue-", and its name with "Symfony: " or "Vue: ".
+# The Symfony jobs run in the php image of compose.override.yaml. The Vue jobs run on the runner, with Node.js.
 jobs:
-  schema:
-    name: Doctrine schema
+  # The image and vendor/ are built once, then the other Symfony jobs load them.
+  symfony-build:
+    name: "Symfony: Build"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+      - name: Build the php image
+        uses: docker/bake-action@v7
+        with:
+          pull: true
+          load: true
+          source: .
+          files: |
+            compose.yaml
+            compose.override.yaml
+          set: |
+            *.cache-from=type=gha,scope=${{ github.ref }}
+            *.cache-from=type=gha,scope=refs/heads/main
+            *.cache-to=type=gha,scope=${{ github.ref }},mode=max
+      - name: Cache vendor/
+        id: vendor
+        uses: actions/cache@v6
+        with:
+          path: vendor
+          key: vendor-${{ hashFiles('composer.lock') }}-${{ hashFiles('composer.json') }}
+      - name: Install the Composer dependencies
+        if: steps.vendor.outputs.cache-hit != 'true'
+        run: docker compose run --rm --no-deps -T php composer install --prefer-dist --no-progress --no-interaction
+      - name: Export the php image
+        run: docker save app-php-dev --output "$RUNNER_TEMP/php-dev-image.tar"
+      - name: Upload the php image
+        uses: actions/upload-artifact@v7
+        with:
+          name: php-dev-image
+          path: ${{ runner.temp }}/php-dev-image.tar
+          retention-days: 1
+
+  symfony-schema:
+    name: "Symfony: Doctrine schema"
+    needs: symfony-build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -23,13 +68,16 @@ jobs:
           persist-credentials: false
       - name: Start the app
         uses: ./.github/actions/start-app
+        with:
+          vendor-key: vendor-${{ hashFiles('composer.lock') }}-${{ hashFiles('composer.json') }}
       - name: Create and migrate the test database
         run: make test.db PROCESSES=0
       - name: Validate the mapping and the schema
         run: docker compose exec -T php bin/console --env=test doctrine:schema:validate
 
-  static:
-    name: Static analysis
+  symfony-static:
+    name: "Symfony: Static analysis"
+    needs: symfony-build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -38,6 +86,8 @@ jobs:
           persist-credentials: false
       - name: Start the app
         uses: ./.github/actions/start-app
+        with:
+          vendor-key: vendor-${{ hashFiles('composer.lock') }}-${{ hashFiles('composer.json') }}
       - name: Validate composer.json and composer.lock
         run: docker compose exec -T php composer validate --strict
       - name: Lint the container
@@ -56,13 +106,10 @@ jobs:
         run: make style.rector
       - name: PHPArkitect
         run: make style.arkitect
-      # The node service runs as UID 1000 by default, and the runner checks out the code as another user.
-      # env sets UID, which is a read-only variable in bash.
-      - name: Check the TypeScript types
-        run: env UID="$(id -u)" GID="$(id -g)" docker compose run --rm --no-deps node sh -c 'npm ci --no-audit --no-fund && npm run type-check'
 
-  tests:
-    name: Tests
+  symfony-tests:
+    name: "Symfony: Tests"
+    needs: symfony-build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -71,7 +118,47 @@ jobs:
           persist-credentials: false
       - name: Start the app
         uses: ./.github/actions/start-app
+        with:
+          vendor-key: vendor-${{ hashFiles('composer.lock') }}-${{ hashFiles('composer.json') }}
       - name: Create and migrate the test databases
         run: make test.db
       - name: Run the tests with ParaTest
         run: make test
+
+  vue-static:
+    name: "Vue: Static analysis"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install the npm dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Check the TypeScript types
+        run: npm run type-check
+      - name: Build the front end
+        run: npx vite build
+
+  vue-tests:
+    name: "Vue: Tests"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install the npm dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Run the tests with Vitest
+        run: npm test
