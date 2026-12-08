@@ -1,0 +1,27 @@
+when@dev: &dev
+    # See full configuration: https://symfony.com/bundles/ZenstruckFoundryBundle/current/index.html#full-default-bundle-configuration
+    zenstruck_foundry:
+        faker:
+            locale: fr_FR
+        persistence:
+            # Flush only once per call of `PersistentObjectFactory::create()`
+            flush_once: true
+        orm:
+            reset:
+                # Reset the database with migrations if the app has any, otherwise with the schema
+                mode: auto
+
+    # The factories and stories live in tests/ because Foundry is not installed in prod:
+    # https://github.com/zenstruck/foundry/issues/593
+    services:
+        _defaults:
+            autowire: true
+            autoconfigure: true
+
+        App\Tests\Foundry\Factory\:
+            resource: '%kernel.project_dir%/tests/Foundry/Factory/'
+
+        App\Tests\Foundry\Story\:
+            resource: '%kernel.project_dir%/tests/Foundry/Story/'
+
+when@test: *dev
