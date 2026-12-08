@@ -89,6 +89,7 @@ async function loadMore(): Promise<void> {
     }
     const current = generation;
     loadingMore.value = true;
+    error.value = null;
     try {
         const result = await searchEpisodes({ title: searched.value, page: page.value + 1, limit: LIMIT });
         if (current === generation) {
@@ -154,8 +155,9 @@ function onKeydown(event: KeyboardEvent): void {
         event.preventDefault();
         if (active.value === results.value.length - 1 && hasMore.value) {
             const count = results.value.length;
+            const current = generation;
             void loadMore().then(() => {
-                if (results.value.length > count) {
+                if (current === generation && results.value.length > count) {
                     active.value = count;
                 }
             });
@@ -168,6 +170,10 @@ function onKeydown(event: KeyboardEvent): void {
         active.value = Math.max(active.value - 1, 0);
     } else if (event.key === 'Enter') {
         event.preventDefault();
+        // The results are still the ones of the previous text until the new search answers.
+        if (searched.value !== text.value) {
+            return;
+        }
         const episode = results.value[active.value];
         if (episode) {
             router.push({ name: 'episode', params: { slug: episode.slug } });

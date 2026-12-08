@@ -1075,6 +1075,16 @@ button {
     color: var(--muted);
 }
 
+.site-footer__credits {
+    flex: 1 1 100%;
+    margin: 0;
+    font-size: 18px;
+}
+
+.site-footer__credits a {
+    color: var(--green);
+}
+
 @media (max-width: 640px) {
     .hero__title {
         font-size: 40px;

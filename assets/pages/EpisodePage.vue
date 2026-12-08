@@ -32,6 +32,9 @@ watch(
             episode.value = result;
             notFound.value = result === null;
         } catch (e) {
+            if (value !== slug.value) {
+                return;
+            }
             error.value = e instanceof Error ? e.message : String(e);
         }
     },

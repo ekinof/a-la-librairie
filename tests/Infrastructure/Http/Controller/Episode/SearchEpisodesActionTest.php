@@ -178,7 +178,10 @@ final class SearchEpisodesActionTest extends WebTestCase
         yield 'more than 50 items per page' => [['limit' => 51]];
         yield 'no item per page' => [['limit' => 0]];
         yield 'page 0' => [['page' => 0]];
+        yield 'page whose offset does not fit in an integer' => [['page' => 9_000_000_000_000_000_000]];
         yield 'title too short' => [['title' => 'a']];
+        yield 'title made of spaces' => [['title' => '  ']];
+        yield 'title of one letter between spaces' => [['title' => ' a ']];
         yield 'title too long' => [['title' => str_repeat('a', 256)]];
         yield 'date that is not a date' => [['dateFrom' => 'hier']];
         yield 'date with a time' => [['dateFrom' => '2025-10-01T10:00:00+00:00']];

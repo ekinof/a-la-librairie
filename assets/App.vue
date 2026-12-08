@@ -55,6 +55,11 @@ const episodesActive = computed(() => route.name === 'timeline' || route.name ==
                     <template #accent><span class="accent">{{ $t('site.accent') }}</span></template>
                 </i18n-t>
                 <span>{{ $t('site.tagline') }}</span>
+                <i18n-t keypath="site.credits" tag="p" class="site-footer__credits">
+                    <template #author>
+                        <a href="https://github.com/ekinof" rel="noopener noreferrer" target="_blank">@ekinof</a>
+                    </template>
+                </i18n-t>
             </div>
         </footer>
     </div>
