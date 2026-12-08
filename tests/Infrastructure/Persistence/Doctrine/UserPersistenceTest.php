@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace App\Tests\Infrastructure\Persistence\Doctrine;
 
 use App\Domain\Entity\User;
-use App\Domain\Enum\UserRole;
+use App\Domain\Enum\UserRoleEnum;
 use Doctrine\DBAL\Exception\UniqueConstraintViolationException;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Bundle\FrameworkBundle\Test\KernelTestCase;
@@ -33,7 +33,7 @@ final class UserPersistenceTest extends KernelTestCase
     public function testCreationSetsCreatedAtAndUpdatedAt(): void
     {
         self::mockTime('2026-12-08 10:00:00');
-        $user = new User('admin@example.com', 'hash', UserRole::Admin);
+        $user = new User('admin@example.com', 'hash', UserRoleEnum::ADMIN);
 
         $this->entityManager->persist($user);
         $this->entityManager->flush();
@@ -45,7 +45,7 @@ final class UserPersistenceTest extends KernelTestCase
     public function testAnUpdateChangesUpdatedAtOnly(): void
     {
         self::mockTime('2026-12-08 10:00:00');
-        $user = new User('admin@example.com', 'hash', UserRole::Admin);
+        $user = new User('admin@example.com', 'hash', UserRoleEnum::ADMIN);
         $this->entityManager->persist($user);
         $this->entityManager->flush();
 
@@ -62,10 +62,10 @@ final class UserPersistenceTest extends KernelTestCase
 
     public function testADeletedUserDoesNotBlockItsEmail(): void
     {
-        $deleted = new User('admin@example.com', 'hash', UserRole::Admin);
+        $deleted = new User('admin@example.com', 'hash', UserRoleEnum::ADMIN);
         $deleted->delete(new \DateTimeImmutable());
         $this->entityManager->persist($deleted);
-        $this->entityManager->persist(new User('admin@example.com', 'hash', UserRole::Admin));
+        $this->entityManager->persist(new User('admin@example.com', 'hash', UserRoleEnum::ADMIN));
 
         $this->entityManager->flush();
 
@@ -74,8 +74,8 @@ final class UserPersistenceTest extends KernelTestCase
 
     public function testTwoActiveUsersCannotShareAnEmail(): void
     {
-        $this->entityManager->persist(new User('admin@example.com', 'hash', UserRole::Admin));
-        $this->entityManager->persist(new User('admin@example.com', 'hash', UserRole::Admin));
+        $this->entityManager->persist(new User('admin@example.com', 'hash', UserRoleEnum::ADMIN));
+        $this->entityManager->persist(new User('admin@example.com', 'hash', UserRoleEnum::ADMIN));
 
         $this->expectException(UniqueConstraintViolationException::class);
 

@@ -6,7 +6,7 @@ namespace App\Domain\Entity;
 
 use App\Domain\Contract\Identifiable;
 use App\Domain\Contract\Timestampable;
-use App\Domain\Enum\UserRole;
+use App\Domain\Enum\UserRoleEnum;
 use App\Domain\Trait\TimestampTrait;
 use App\Domain\Trait\UuidTrait;
 use Doctrine\ORM\Mapping as ORM;
@@ -34,8 +34,8 @@ class User implements Identifiable, Timestampable, UserInterface, PasswordAuthen
         private string $email,
         #[ORM\Column]
         private string $password,
-        #[ORM\Column(enumType: UserRole::class)]
-        private UserRole $role,
+        #[ORM\Column(enumType: UserRoleEnum::class)]
+        private UserRoleEnum $role,
     ) {
         $this->id = Uuid::v7();
     }
@@ -61,7 +61,7 @@ class User implements Identifiable, Timestampable, UserInterface, PasswordAuthen
         return $this->password;
     }
 
-    public function getRole(): UserRole
+    public function getRole(): UserRoleEnum
     {
         return $this->role;
     }

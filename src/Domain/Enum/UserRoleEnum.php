@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 namespace App\Domain\Enum;
 
-enum UserRole: string
+enum UserRoleEnum: string
 {
-    case Admin = 'admin';
+    case ADMIN = 'admin';
 
     public function toSecurityRole(): string
     {
         return match ($this) {
-            self::Admin => 'ROLE_ADMIN',
+            self::ADMIN => 'ROLE_ADMIN',
         };
     }
 }
