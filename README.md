@@ -244,6 +244,35 @@ old schema.
 If the image looks stale after a build, build it again without the Docker cache:
 `dc build --pull --no-cache`.
 
+### Update the front end only
+
+When a deployment changes only `assets/`, `package.json` or `package-lock.json`,
+there is no migration to run and no PHP cache to clear.
+
+With Docker, the front end is in the image, so the image is built again:
+
+```console
+git pull --ff-only
+dc build
+dc up --detach --wait
+```
+
+Docker reuses the layer of the Composer dependencies. The build runs `npm ci`
+again only when `package.json` or `package-lock.json` changed, then
+`npm run build` and the last steps of the `Dockerfile`.
+
+Without Docker:
+
+```console
+git pull --ff-only
+npm ci
+npm run build
+```
+
+Then restart FrankenPHP: its workers keep `public/build/.vite/entrypoints.json`
+in memory, so they would still link the files of the old build. PHP-FPM reads
+the file on each request and needs no restart.
+
 ### Without Docker
 
 If you deploy on a server that runs PHP 8.5 and Node.js 24 directly, run the
