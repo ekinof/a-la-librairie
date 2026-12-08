@@ -1,0 +1,19 @@
+name: A la librairie
+description: PHPMD rules for the application code
+paths:
+  - "src/"
+cache-file: "var/.phpmd.result-cache.php"
+rules:
+  # Value objects use named constructors such as Isbn::fromString().
+  - ref: rulesets/cleancode.xml
+    exclude:
+      - StaticAccess
+  - ref: rulesets/codesize.xml
+  - ref: rulesets/design.xml
+  - ref: rulesets/naming.xml
+    exclude:
+      - ShortVariable
+  - ref: rulesets/naming.xml/ShortVariable
+    properties:
+      exceptions: "id"
+  - ref: rulesets/unusedcode.xml
