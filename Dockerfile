@@ -88,6 +88,18 @@ COPY --link frankenphp/conf.d/20-app.dev.ini $PHP_INI_DIR/app.conf.d/
 
 CMD [ "frankenphp", "run", "--config", "/etc/frankenphp/Caddyfile", "--watch" ]
 
+# Builder for the front-end assets of the prod image
+FROM node:24-alpine AS node_builder
+
+WORKDIR /app
+
+COPY --link package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
+
+COPY --link tsconfig.json vite.config.ts ./
+COPY --link assets assets
+RUN npm run build
+
 # Builder for the prod FrankenPHP image
 FROM frankenphp_base AS frankenphp_prod_builder
 
@@ -106,6 +118,7 @@ RUN composer install --no-cache --prefer-dist --no-dev --no-autoloader --no-scri
 
 # copy sources
 COPY --link --exclude=frankenphp/ . ./
+COPY --link --from=node_builder /app/public/build public/build
 
 RUN <<-EOF
 	mkdir -p var/cache var/log var/share

@@ -1,0 +1,17 @@
+body {
+    margin: 0 auto;
+    max-width: 60rem;
+    padding: 1rem;
+    font-family: system-ui, sans-serif;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.episode-card__meta {
+    color: #666;
+    margin-bottom: 0;
+}

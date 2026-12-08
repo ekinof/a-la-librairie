@@ -14,6 +14,8 @@ use Symfony\Component\Security\Core\User\PasswordAuthenticatedUserInterface;
 use Symfony\Component\Security\Core\User\UserInterface;
 use Symfony\Component\Uid\Uuid;
 
+// TODO: no feature uses this entity yet. The firewall has no login method:
+// add one when a page of the app needs a logged-in user.
 // "user" is a reserved word in PostgreSQL.
 // The parentheses around the WHERE clause match what PostgreSQL returns, so that the schema
 // diff stays empty: https://github.com/doctrine/dbal/issues/3780

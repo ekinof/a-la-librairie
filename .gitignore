@@ -20,3 +20,8 @@
 
 # YouTube cookies for .claude/scripts/fetch_transcripts.py: they give access to the account.
 *cookies*.txt
+
+###> pentatrion/vite-bundle ###
+/node_modules/
+/public/build/
+###< pentatrion/vite-bundle ###

@@ -54,6 +54,8 @@
 
 	@phpRoute {
 		not path /.well-known/mercure*
+		# Vite files: built in public/build/ in prod, forwarded to the node container in dev.
+		not path /build/*
 		not file {path}
 	}
 	rewrite @phpRoute index.php
