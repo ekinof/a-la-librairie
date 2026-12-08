@@ -1,5 +1,6 @@
-// The French texts of the interface. The git vocabulary is translated (tag: étiquette, merge: fusion,
-// commit: validation), but the shell commands and the git names (main, HEAD, ep-s01e04) stay in English.
+// The French texts of the interface. The git vocabulary is translated (tag: étiquette, merge: fusion),
+// except commit, which French developers use as is. The shell commands and the git names (main, HEAD,
+// ep-s01e04) stay in English.
 // The keys of this object are the schema of the messages: see assets/i18n/index.ts.
 export default {
     site: {
@@ -37,8 +38,8 @@ export default {
         title: 'Le journal des épisodes',
         lead:
             "La ligne verte, c'est l'émission. Chaque épisode est une étiquette. S'il parle de livres, une branche est ouverte, "
-            + "chaque livre y devient une validation, puis la branche est fusionnée et l'étiquette posée sur la validation de fusion. "
-            + "Sans livre, l'étiquette est posée sur main telle quelle, sans nouvelle validation.",
+            + "chaque livre y devient un commit, puis la branche est fusionnée et l'étiquette posée sur le commit de fusion. "
+            + "Sans livre, l'étiquette est posée sur main telle quelle, sans nouveau commit.",
         legend: {
             main: "main · l'émission",
             branch: "branche d'épisode",
@@ -47,7 +48,7 @@ export default {
         count: '{episodes}/{total} épisodes · {books} livres',
         loadMore: 'Charger les épisodes précédents',
         empty: 'Aucun épisode.',
-        firstEpisode: '■ validation initiale · premier épisode',
+        firstEpisode: '■ commit initial · premier épisode',
         merged: "Fusion de la branche '{branch}' · {date}",
         tagOnly: 'étiquette seule sur main · aucun livre · {date}',
     },
