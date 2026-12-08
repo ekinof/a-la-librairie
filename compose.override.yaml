@@ -43,6 +43,7 @@ services:
 
 ###> doctrine/doctrine-bundle ###
   database:
+    # Only this machine can reach the database: its password is the default one.
     ports:
-      - "5432"
+      - "127.0.0.1::5432"
 ###< doctrine/doctrine-bundle ###
