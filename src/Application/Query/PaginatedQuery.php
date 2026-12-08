@@ -11,6 +11,9 @@ abstract readonly class PaginatedQuery
 {
     public const int MAX_LIMIT = 50;
 
+    // Far more pages than the app has, and small enough for offset() to stay an integer.
+    public const int MAX_PAGE = 1_000_000;
+
     public function __construct(
         public int $page = 1,
         public int $limit = self::MAX_LIMIT,

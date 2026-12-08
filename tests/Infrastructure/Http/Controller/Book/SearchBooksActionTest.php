@@ -140,6 +140,7 @@ final class SearchBooksActionTest extends WebTestCase
     {
         yield 'more than 50 items per page' => [['limit' => 51]];
         yield 'page 0' => [['page' => 0]];
+        yield 'page whose offset does not fit in an integer' => [['page' => 9_000_000_000_000_000_000]];
     }
 
     private function createBook(string $title, string $author, ?string $isbn = null): Book
