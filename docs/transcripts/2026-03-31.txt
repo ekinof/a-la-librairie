@@ -1,0 +1,2909 @@
+Notre Civilisation est-elle techniquement soutenable? Chiffres et Hypothèses ft Philiippe Bihouix
+https://www.youtube.com/watch?v=xHdZaufZrVI
+
+[00:00:00] Bienvenue dans la French. Dans cet
+[00:00:01] épisode, on va parler d'un sujet que
+[00:00:03] vous avez beaucoup demandé dans les
+[00:00:03] commentaires parce qu'on parle beaucoup
+[00:00:05] d'IA, de technologie, de d'expansion, de
+[00:00:08] data center dans l'espace. On s'est
+[00:00:09] beaucoup amusé sur ces explorations-là
+[00:00:11] et beaucoup ont dit mais elles sont où
+[00:00:13] les limites ? Euh, comment on fait euh
+[00:00:14] quand on va arriver à cours d'énergie,
+[00:00:16] de matériaux ? Et ben, c'est pour ça
+[00:00:17] qu'on a décidé de faire un épisode dédié
+[00:00:19] sur le sujet avec un invité de marque
+[00:00:21] qu'on va vous présenter tout de suite.
+[00:00:22] C'est parti dans la French.
+[00:00:40] Et ben pour cet épisode, on a invité
+[00:00:41] l'un des pionniers du sur l'aspect fin
+[00:00:44] des matériaux et spécialement fin des
+[00:00:45] métaux hein qui est connu pour écrit
+[00:00:47] plusieurs livres sur les métaux et sur
+[00:00:49] les l'enjeu qui est lié notamment qui
+[00:00:51] vient de sortir une BD qui s'appelle
+[00:00:52] ressources un défi pour l'humanité et
+[00:00:54] cette personne c'est Philippe Bwix.
+[00:01:01] Philippe bienvenue,
+[00:01:02] merci pour votre invitation.
+[00:01:03] Merci d'être là toujours avec Steve et
+[00:01:04] toujours avec JB.
+[00:01:06] Très content.
+[00:01:06] Toi Steve avec tout l'aspect inférence
+[00:01:08] accélération hardware. Le hardware c'est
+[00:01:10] important quoi.
+[00:01:10] Ah ben bien sûr. Puis on se rend compte
+[00:01:12] en plus que la chaîne est infinie, tu
+[00:01:14] peux toujours redescendre et en
+[00:01:16] particulier il y a un sujet qui revient
+[00:01:19] beaucoup. Alors un petit un peu par
+[00:01:20] rebond, tu sais, c'est quand tu parles
+[00:01:21] de tous les sujets dans l'IA de oui mais
+[00:01:24] la souveraineté machin truc, est-ce
+[00:01:26] qu'on est souverain ? Et tu peux
+[00:01:27] toujours redescendre d'un niveau et d'un
+[00:01:29] niveau et puis à la fin tu dis mais bon
+[00:01:30] à un moment donné euh
+[00:01:31] tu n'es jamais souvent jamais
+[00:01:33] complètement souverain.
+[00:01:34] Et donc c'est passionnant et hyper
+[00:01:35] content. En plus bah j'ai acheté la BD
+[00:01:38] du coup c'est le bel objet hein, je dois
+[00:01:40] dire
+[00:01:40] franchement sincèrement les dessins
+[00:01:42] je l'ai reçu. J'étais là ah quand même.
+[00:01:46] Qui te l'a acheté ? Oui, bon c'est
+[00:01:48] encore autre chose. Ben non, quand je
+[00:01:50] l'ai reçu et ben j'étais content.
+[00:01:52] Non, franchement les les dessins sont
+[00:01:53] très jolis. Ça fait un peu rétro
+[00:01:55] futuriste. Moi, j'ai retrouvé un petit
+[00:01:56] côté un peu interstellar un peu tu vois
+[00:01:58] euh enthousiaste mais avec un petit les
+[00:02:01] côtés sombres en même temps. Enfin
+[00:02:02] vraiment c'est une belle rêve, ça mar
+[00:02:03] hein.
+[00:02:04] Non mais franchement c'est [rires] je
+[00:02:06] Non mais ce qui est cool c'est que ça
+[00:02:07] fait quand même euh ça fait quand même
+[00:02:09] quelques années qu'on a des des BD
+[00:02:11] d'explications sur des sujets un peu
+[00:02:13] sérieux et qui sont de très bonne
+[00:02:16] qualité. visuel. C'est qu'en fait il y a
+[00:02:18] eu des premiers où c'était vraiment euh
+[00:02:21] franchement c'était illisible quoi.
+[00:02:22] C'était un sujet un peu euh un peu
+[00:02:25] compliqué et puis petit à petit ça donc
+[00:02:27] il y a eu les BD sur l'économie en fait
+[00:02:28] qui sont sortis qui ont été pas mal qui
+[00:02:30] ont et qui ont lancé et puis maintenant
+[00:02:31] tu as des vrais BD sur des sujets
+[00:02:33] sérieux tout ayant un peu le le dessin
+[00:02:36] et qui sont d'une qualité graphique. Moi
+[00:02:37] qui suis un fan de BD c'est absolument
+[00:02:38] génial. Ben la semaine dernière, on
+[00:02:39] recevait un entrepreneur qui avait
+[00:02:41] réussi dans le monde de l'open source et
+[00:02:42] dans le monde des systèmes
+[00:02:43] d'exploitation
+[00:02:44] en faisant des interfaces plus faciles
+[00:02:46] d'accès hein. Gael Duval, voilà, euh
+[00:02:49] pour l'épisode de la semaine dernière et
+[00:02:50] ben j'ai l'impression que un outil comme
+[00:02:52] ça parce que moi j'avais lu l'âge des
+[00:02:53] technologies euh l'âge des lotch l'âge
+[00:02:55] des lotch pour une civilisation
+[00:02:56] technologiquement soutenable
+[00:02:57] techniquement soutenable. Alors c'est
+[00:02:59] top hein. Moi j'ai beaucoup aimé. tu un
+[00:03:00] peu vieillli sur certains aspects mais
+[00:03:02] bon voilà ça c'est
+[00:03:03] ouais comme tout s'oxyde
+[00:03:05] tampous c'est Dax frérom voilà le le
+[00:03:06] temps d'voreur de toute chos
+[00:03:07] voilà c'est ça mais là en plus elle est
+[00:03:09] super agréable quoi. Mais elle est venue
+[00:03:11] comment enfin ça s'est passé comment
+[00:03:13] cette histoire de BD ? Alors moi je ça
+[00:03:15] se passe comme dans la BD, on le raconte
+[00:03:17] en fait notre notre rencontre un peu par
+[00:03:19] hasard dans une rue de Bordeaux, ça fait
+[00:03:21] vraiment hyper téléphoné en se disant
+[00:03:22] après le monde sans fin et tout, il se
+[00:03:24] rencontre dans la rue en fait, c'est une
+[00:03:25] commande d'éditeur. Non non pas du tout,
+[00:03:26] on s'est vraiment rencontré dans la rue,
+[00:03:27] c'est un peu dingue. Donc il est
+[00:03:28] bordelait comme moi et en fait bon
+[00:03:32] c'était un peu en sortie de Covid.
+[00:03:33] Vincent, lui bah il est un peu écolo. Il
+[00:03:35] mangeait des podcasts et des voilà des
+[00:03:38] trucs sur des contenus sur les limites
+[00:03:39] planétaires, je sais pas quoi. Et donc
+[00:03:40] il était tombé sur mes travaux. Et donc
+[00:03:42] il m'a reconnu dans la rue, il est venu
+[00:03:43] me voir et puis euh moi ça faisait
+[00:03:45] longtemps que j'avais envie de faire
+[00:03:46] quelque chose. Depuis les années 2015,
+[00:03:49] je sentais bien qu'on pouvait faire
+[00:03:50] qu'il y avait matière à à raconter des
+[00:03:52] choses. Et puis bon, il se trouve que la
+[00:03:53] le monde de la BD est pas est pas si
+[00:03:55] simple et pour y rentrer. Voilà. Donc
+[00:03:58] bah dans le dans la production de BD, la
+[00:04:00] ressource rare c'est pas le scénariste,
+[00:04:02] c'est le dessinateur ou la dessinatrice,
+[00:04:04] c'est clair. Donc c'est pas tombé voilà
+[00:04:06] dans l'oreille d'un sour, je me suis dit
+[00:04:07] quand même, il y a peut-être un truc à
+[00:04:08] faire avec lui un de ses jours et puis
+[00:04:10] ça nous a pris quand même un peu de
+[00:04:11] temps, un ou 2 ans avant de se dire
+[00:04:13] qu'on allait faire quelque chose. Puis
+[00:04:14] lui, il avait ses propres projets plutôt
+[00:04:16] dans la SF avec Negaliod. Voilà, un
+[00:04:18] univers très amubus un petit peu post,
+[00:04:21] on sait pas trop ce que c'est
+[00:04:21] exactement, postapocalyptique ou
+[00:04:24] poste quelque chose. Voilà. Et euh et
+[00:04:26] puis voilà, très très vite, on s'est
+[00:04:28] retrouvé et et en essayant de mixer son
+[00:04:30] cet univers SF en partant d'un espèce de
+[00:04:32] de monde imaginé par Jeff Bessos euh
+[00:04:36] parce que voilà, ils sont tous un peu
+[00:04:38] dans l'inflation de d'annonce. Donc euh
+[00:04:40] ils sont pas juste à dire "On va aller
+[00:04:41] planter une fléchette sur la Lune",
+[00:04:43] hein. Ils sont vraiment dans l'idée de
+[00:04:45] dire "On va avoir des stations
+[00:04:46] spatiales, on va faire de la conquête et
+[00:04:48] cetera." Il y a une petite rivalité
+[00:04:49] assez drôle avec Musk he parce que
+[00:04:50] finalement Musk il dit "Bah voilà, il
+[00:04:51] faut aller sur Mars, on va faire la
+[00:04:53] planète B." Et Bessos en fait, il dit
+[00:04:55] "Ben non, c'est idiot d'aller sur Mars
+[00:04:56] parce que c'est c'est loin d'abord et
+[00:04:58] puis il faut lutter contre la gravité de
+[00:05:00] la planète. À chaque fois que tu
+[00:05:01] atterri, que tu décolles, faut mieux
+[00:05:02] aller en fait rester dans l'espace dans
+[00:05:05] des grandes stations orbitales." Et il
+[00:05:06] reprend en fait l'idée d'un d'un grec
+[00:05:09] qu'il a eu comme prof en fait à
+[00:05:10] Princeton dans les années 70 et et donc
+[00:05:13] on démarre avec ce monde imaginé par
+[00:05:15] Bessos. On est 1000 ans plus tard donc
+[00:05:18] en dans les début des années 3000 et et
+[00:05:20] on est pilote voilà dans ce dans ce
+[00:05:21] monde là. Puis vraiment très vite en
+[00:05:24] réalité on va aller vers un vers un truc
+[00:05:25] un petit peu moins romancé hein qui est
+[00:05:28] plutôt voilà qui est plutôt une une
+[00:05:29] grande conférence dessinée un dialogue
+[00:05:32] enfin tout assez classiquement je vais
+[00:05:34] on va se raconter des choses puis il
+[00:05:35] fait un peu plus le naïf que moi puis il
+[00:05:36] devient de moins en moins naïf avant
+[00:05:37] voilà là c'est pas le l'originalité du
+[00:05:39] scénario est est limitée voilà mais on
+[00:05:42] essaie de raconter cette grande fresque
+[00:05:43] sur les ressources et je dire ben non ce
+[00:05:44] monde là bah non il va peut-être pas
+[00:05:46] exister en fait et d'ailleurs ça peut se
+[00:05:48] poser la question de dire pourquoi ils
+[00:05:49] nous vendent ce rêve là en fait ce rêve
+[00:05:51] cornucopien de la corne d'abondance
+[00:05:54] cette idée de de l'abondance par la
+[00:05:56] technologie que grâce au fait que on va
+[00:05:57] avoir des super batteries, des super
+[00:06:00] calculateur, des robots, des machins des
+[00:06:02] trucs et bien qu'on va aller vers un
+[00:06:04] monde incroyable où on sera tous un peu
+[00:06:06] oisif mais ça part tu vois, on fera des
+[00:06:08] activités culturelles, amicales, je sais
+[00:06:10] pas quoi avec des voilà des robots
+[00:06:12] autour de nous qui bossent et et voilà
+[00:06:14] et ce que disent aujourd'hui d'ailleurs
+[00:06:15] depuis que la BD est sortie, enfin à
+[00:06:16] chaque semaine, il y a pas une semaine
+[00:06:18] qui passe sans que Samaltman Elon Musk
+[00:06:21] musque ou euh ou d'autres voilà raconte
+[00:06:25] ce qui va se passer et puis c'est
+[00:06:26] toujours avec des échéances de plus en
+[00:06:27] plus raccourci. Tu vois c'est avant
+[00:06:29] c'était dans dans les années 50 il y
+[00:06:31] avait les mêmes prévisions he ces idées
+[00:06:33] de de dire qu'on allait tous avoir des
+[00:06:34] voitures volantes avec l'énergie
+[00:06:37] nucléaire gratuite et puis des jets
+[00:06:39] hypersoniques. Les pauvres allaient se
+[00:06:41] déplacer en avion hypersonique
+[00:06:43] et les richeux ils auraient leur avion
+[00:06:44] personnel quoi. Ça c'est dans les
+[00:06:45] rapports officiels des des
+[00:06:47] prospectivistes des années 50. Il
+[00:06:48] projetaient ça pour l'an 2000. Donc
+[00:06:50] c'était bon, c'était raisonnable si je
+[00:06:51] puis dire 50 ans plus tard. Aujourd'hui,
+[00:06:53] on projette
+[00:06:54] les transformations de façon fulgurante
+[00:06:56] en disant c'est pour dans 18 mois. Enfin
+[00:06:58] c'est c'est les les promesses sont
+[00:06:59] adaptées au monde de la de la nous
+[00:07:02] n'avons plus de médecins après-demain,
+[00:07:03] plus d'avocats dans la semaine
+[00:07:05] prochaine, plus de Mais toi Steve,
+[00:07:07] j'aime bien, tu as un discours, j'aime
+[00:07:08] bien sur les annonces, tu vois. Euh
+[00:07:10] oui, c'est on peut c'est gratuit quoi.
+[00:07:13] Il y a pas de conséquence. [rires]
+[00:07:16] Enfin le le truc c'est c'est toujours un
+[00:07:19] un débat intéressant parce que je trouve
+[00:07:22] qu'il est toujours tu vois le bon moi je
+[00:07:25] suis un geek tu vois je suis un amateur
+[00:07:27] de science-fiction j'ai grandi avec ça
+[00:07:29] tu vois je jouais à Elite Dangerous tu
+[00:07:31] vois donc tu vois tu vas dans des
+[00:07:32] stations spatiales et tout donc moi je
+[00:07:34] suis vendu à la cause si tu veux mais il
+[00:07:37] y a toujours un truc qui m'a toujours un
+[00:07:37] peu dérangé c'est cette forme de un
+[00:07:39] petit peu c'est pas du défétisme de
+[00:07:42] presque mais quasi fatalisme que les
+[00:07:43] choses s'améliorent par magie
+[00:07:45] Tu vois, c'est un peu la force de
+[00:07:46] l'univers, tu vois. Puis après, tu te
+[00:07:48] mets derrière le tu vois la
+[00:07:50] métaphoriquement bien sûr la pioche et
+[00:07:52] tu dis bah non les choses elles
+[00:07:54] s'améliorent parce que je à mon
+[00:07:55] quotidien je contribue à les améliorer.
+[00:07:57] en il y a il y a plein de de débats et
+[00:08:00] donc si tu veux j'ai toujours eu cette
+[00:08:02] petite
+[00:08:04] arrièregoût de bah d'un côté OK
+[00:08:06] peut-être que la physique l'autorise
+[00:08:07] l'autorise pas mais de l'autre j'ai
+[00:08:10] jamais aimé si tu veux ce côté euh euh
+[00:08:13] on va dire rouleau compresseur du de les
+[00:08:16] choses s'amélioront par
+[00:08:18] par le Saint-Esprit tu vois c'est
+[00:08:20] toujours des gens qui les améliorent les
+[00:08:21] choses quoi. Et et c'est ça qui m'a
+[00:08:23] toujours dérangé un peu dans ce dans ce
+[00:08:24] dans cette vision du monde si tu veux.
+[00:08:27] Bah parce que en fait c'est bah non si
+[00:08:29] on le fait pas ça se passe pas tu vois.
+[00:08:31] Donc
+[00:08:31] pu c'est des annonces qui vont contre la
+[00:08:33] physique pour beaucoup enfin tu vois
+[00:08:35] contre bah certaines et puis après tuas
+[00:08:37] tu as des sujets bien sûr de un moment
+[00:08:39] donné dans ce cas-là tout est relatif
+[00:08:40] quoi. Mais
+[00:08:42] il y a un grand scientifique qui a dit
+[00:08:43] ça hein.
+[00:08:43] Et toi JB les annonces tuas avec tu as
+[00:08:45] jamais voulu faire des annonces tout va
+[00:08:47] changer demain ? Non, moi je suis
+[00:08:49] quelqu'un je suis quelqu'un de très
+[00:08:50] optimiste. Donc moi, tu vois, j'aime
+[00:08:51] bien le croire au euh au progrès, mais
+[00:08:55] moi euh j'ai une j'ai une vision euh du
+[00:08:58] progrès qui est euh euh
+[00:09:02] assez peu capitalistique. Alors, le
+[00:09:03] problème, c'est que là, en fait, on a
+[00:09:05] une on a un mélange assez foireux entre
+[00:09:09] euh des hyper capitalistiques et des
+[00:09:12] annonces du progrès. C'est-à-dire que
+[00:09:15] grosso modo, le seul progrès pour eux,
+[00:09:17] c'est qu'ils s'enrichissent, tu vois. Et
+[00:09:18] et c'est c'est assez dommage et c'est
+[00:09:19] justement euh euh là où je suis pas
+[00:09:21] complètement d'accord, il y a quand même
+[00:09:22] quelques auteurs de science-fiction qui
+[00:09:23] adressent ce problème. Euh
+[00:09:25] Ah non, oui, non, je dis pas
+[00:09:25] qu'iladresse pas, j'ai envie que ça
+[00:09:27] marche hein,
+[00:09:28] notamment. Euh moi j'aime beaucoup
+[00:09:29] Azimov, je suis je suis un grand fan
+[00:09:30] d'Azimof et il a écrit quelques trucs où
+[00:09:32] il te rappelle il te rappelle la limite
+[00:09:34] les limites et c'est assez rigolo parce
+[00:09:36] que les limites qui te donnent c'est bah
+[00:09:38] donc
+[00:09:39] la vitesse de la lumière et surtout la
+[00:09:41] seconde loi de la thermodynamique hein
+[00:09:43] sur l'entropie. Et donc ça c'est très
+[00:09:45] très important de comprendre ce système
+[00:09:47] euh qui est euh en fait qui sous-jacent
+[00:09:49] qui est c'est quoi les vraies limites ?
+[00:09:51] parce que en fait tout le reste quand tu
+[00:09:52] regardes le modèle le modèle standard en
+[00:09:54] physique finalement il y a pas beaucoup
+[00:09:56] de limites. Il y a beaucoup de
+[00:09:57] constantes mais il y a pas beaucoup de
+[00:09:58] trucs où en fait tu ne peux pas aller
+[00:10:00] au-delà mais tu en as quand même
+[00:10:01] quelques-unes. Et justement sur bah
+[00:10:03] d'abord le temps finalement qui qui va
+[00:10:05] que dans une seule direction, ce qui est
+[00:10:07] un truc qui est quand même assez gênant
+[00:10:11] que tu retrouves aussi sur finalement la
+[00:10:14] vitesse de la lumière, la partie
+[00:10:16] finalement qui c'est qui devient
+[00:10:18] l'augmentation de l'entreprise avec le
+[00:10:19] temps et que tu peux pas revenir en
+[00:10:21] arrière en entropie. Et quand et quand
+[00:10:23] tu regardes un petit peu dans les lois
+[00:10:24] fondamentales, tout ce qui est
+[00:10:25] dissymétrie, force faible et cetera.
+[00:10:29] Mais donc ça c'est hyper intéressant
+[00:10:31] mais c'est vrai que c'est trop abstrait
+[00:10:33] qu'en fait et et ça tu le regardes
+[00:10:35] notamment dans les dans les auteur de
+[00:10:37] science-fiction, tu as Star Wars le
+[00:10:39] space opéra quand on a quand on a fini
+[00:10:42] et quand on a conquis l'univers
+[00:10:45] ou avec Azimov avec son la fin des temps
+[00:10:47] où il t'explique que de toute façon ça
+[00:10:48] prend N mais de toute façon on va tout
+[00:10:49] conquérir le mais lui là il te montre la
+[00:10:52] limite mais il te dit que ça va arriver
+[00:10:53] et puis on a tu vois les les premières
+[00:10:56] stations et tout ce qui qui est midle
+[00:10:59] science-fiction, c'est absolument pas
+[00:11:01] adressé. Le seul qui adresse ça à peu
+[00:11:02] près correctement, c'est c'est le c'est
+[00:11:04] The Z expense où justement en fait on a
+[00:11:06] conquis le système solaire parce qu'en
+[00:11:07] fait tu te rends compte que conquérir le
+[00:11:09] système solaire
+[00:11:10] c'est dans l'ordre du faisable.
+[00:11:12] Laisse-moi laisse-moi 2 minutes.
+[00:11:14] Laisse-moi de [rires]
+[00:11:15] C'est l'ordre du faisable. Mais au-delà,
+[00:11:17] ouais,
+[00:11:18] Alpha du Sentor, c'est loin
+[00:11:19] et franchement et c'est la plus proche
+[00:11:21] et tu regardes en fait même et donc là
+[00:11:23] on est on est limité en fait par déjà
+[00:11:25] des limitations physiques et ensuite
+[00:11:28] quand tu te regardes juste pour
+[00:11:30] conquérir l'espace parce que c'est
+[00:11:31] souvent la science-fiction ça part par
+[00:11:32] là bah il faut quand même envoyer les
+[00:11:34] choses dans l'espace et là tu te rends
+[00:11:35] compte que ben il faut quand même juste
+[00:11:37] pour avoir lancé des fusées il y a du
+[00:11:39] carburant, il y a du comburant, ça vient
+[00:11:40] d'où ? Et donc là en fait, c'est ça qui
+[00:11:42] commence à être intéressant quand tu as
+[00:11:43] conquis l'espace, tu as plus de problème
+[00:11:44] parce que tu as des tu as des tu as des
+[00:11:46] planètes usines ou des planètes mines
+[00:11:48] que tu peux miner à l'infini avec des
+[00:11:50] robots. Mais comment on y arrive ? Ça
+[00:11:51] c'est
+[00:11:52] c'est ce que Bezos dit dans sa vidéo he
+[00:11:53] queon aura des planètes on on trouvera
+[00:11:55] les ressources sur le chemin.
+[00:11:56] Alors Bezos lui il est il rentre pas
+[00:11:59] trop dans le détail de savoir comment on
+[00:12:00] envoie tout ça dans l'espace au départ.
+[00:12:02] Lui, il est plutôt donc lui il est il
+[00:12:04] est dans la battle, il a lancé, il a
+[00:12:06] fondé Blue Origin, il consacre un peu
+[00:12:08] plus de temps peut-être maintenant que
+[00:12:09] Amazon Web Services et et autres. Et
+[00:12:12] donc lui, il est plutôt sur le fait, on
+[00:12:13] va abattre par de l'industrialisation,
+[00:12:15] on va abattre les coûts de lancement.
+[00:12:17] Mais abattre les coûts de lancement au
+[00:12:18] point d'envoyer des usines dans
+[00:12:20] l'espace, mais c'est ce qu'il dit, hein.
+[00:12:21] Il dit la la planète, on va la protéger,
+[00:12:23] ça va devenir un endroit génial pour la
+[00:12:26] faune, la flore, la biodiversité. Je
+[00:12:28] sais pas s'il emplo ce mot là, mais en
+[00:12:29] gros voilà quoi.
+[00:12:30] Ouais, c'est génial. Voilà, c'est on est
+[00:12:32] c'est l'Eden quoi quelque part et on
+[00:12:33] envoie toutes les toutes les les
+[00:12:36] industries polluantes dans l'espace, pas
+[00:12:37] juste les data center vraiment tout
+[00:12:39] quoi. Alors je me dis mais comment on va
+[00:12:40] faire pour envoyer des hauts fourneaux
+[00:12:42] des des
+[00:12:44] laminoir des ciment enfin il pose pas
+[00:12:46] cette question là. Mais alors
+[00:12:47] effectivement dans la science-fiction la
+[00:12:48] plus récente je dirais enfin par exemple
+[00:12:50] j'ai j'ai j'ai découvert comme beaucoup
+[00:12:53] Sing voilà qui qui est assez incroyable
+[00:12:56] parce que je trouve qu'il projette il
+[00:12:57] arrive à projeter des choses dans le
+[00:12:58] temps long. Par exemple, il y a il y a
+[00:13:00] il y a une toute petite nouvelle qui
+[00:13:01] s'appelle Wondering Earth où il il
+[00:13:02] décide de déplacer la planète. Alors, il
+[00:13:04] faut inventer, il y a deux trucs à
+[00:13:05] inventer assez vite, c'est la fusion
+[00:13:06] nucléaire mais en version plus hein, pas
+[00:13:08] juste de terrium tricium quoi. C'est
+[00:13:10] vraiment je mets tout dedans quoi. Du
+[00:13:12] fer, du silicium, des machins, de
+[00:13:13] l'oxygène et tout. Je brûle tout.
+[00:13:15] La fusion nucléaire dans 25 ans depuis
+[00:13:17] 70 ans.
+[00:13:18] Attends, attends que Samemagne il lise
+[00:13:19] un truc dessus, tu vas voir
+[00:13:20] pour avoir des bons vieux pour avoir des
+[00:13:21] bons vieux réacteurs qui peuvent bouger
+[00:13:23] la planète. Et puis le deuxième truc
+[00:13:24] dont dont on a besoin, c'est temps. Et
+[00:13:26] ling en fait, il a des trucs où il est
+[00:13:27] il est capable de c'est ça qui m'a moi
+[00:13:29] m'a fasciné dans son approche et de dire
+[00:13:31] je déplace la la je déplace la planète
+[00:13:32] pour aller m'installer sur une étoile à
+[00:13:34] côté et bon j'accélère un peu mais
+[00:13:36] évidemment pas la vitesse de la lumière.
+[00:13:37] Donc comme il y a 4 années de lumière
+[00:13:38] pour y aller, je vais mettre 80000 ans
+[00:13:40] quoi le temps d'accélérer et de freiner
+[00:13:41] et 80000 ans et je trouve ça génial de
+[00:13:43] d'imaginer alors il du coup il y a une
+[00:13:44] espèce d'humanité qui est terrée sous
+[00:13:46] terre avec des générations 80000 ans de
+[00:13:49] génération qui vont succéder. Donc ça
+[00:13:50] fait quoi ? 4000 générations peut-être
+[00:13:51] qui vont se succéder. et qui doivent
+[00:13:54] évidemment garder l'ensemble des
+[00:13:55] compétences techniques de une cohésion
+[00:13:58] sociale pour être capable de faire
+[00:14:00] l'atterrissage et puis freiner et
+[00:14:02] s'installer autour d'une autre étoile.
+[00:14:03] C'est un peu dingot. Voilà. Mais alors
+[00:14:04] pourquoi je disais ça ? Parce qu'en
+[00:14:05] général ce qu'ils invent c'est
+[00:14:07] l'ascenseur spatial. C'est ça le truc
+[00:14:09] très pratique. D'ailleurs, il y a des
+[00:14:10] gens qui bossent dessus. Je crois qu'au
+[00:14:11] CNRS et tout il y a ils doivent pas être
+[00:14:13] très nombreux parce que bon
+[00:14:14] c'est un peu pieux là enfin dire parce
+[00:14:16] que ça évidemment voilà là alors
+[00:14:18] évidemment faut les câbles qui vont bien
+[00:14:21] parce que parce que les câbles il ils
+[00:14:23] s'effondrent sous leur propre poids bah
+[00:14:25] juste en câble
+[00:14:25] bien sûr à date. Oui bien sûr mais
+[00:14:28] imaginons des nanos machin truc de je
+[00:14:30] sais pas quoi. hein, qui aurait des je
+[00:14:32] sais pas quel truc de en mégapascal
+[00:14:35] de résistance, que sais-je ?
+[00:14:37] Effectivement, c'est c'est l'idée de
+[00:14:39] dire voilà à ce momentl à ce moment-là,
+[00:14:40] une fois que j'ai installé le truc, au
+[00:14:42] début, je galère évidemment pour pour
+[00:14:43] monter la moitié du câble et puis
+[00:14:44] j'imagine qu'il faut voilà un moment
+[00:14:46] raboute. Donc déjà celui qui raboute à
+[00:14:48] 12 km d'altitude, il est il est il est
+[00:14:50] carré hein. Mais et puis une fois que
+[00:14:51] j'ai installé ça, bah voilà, j'ai de
+[00:14:52] l'énergie évidemment pour monter,
+[00:14:53] descendre le truc, faut que je lutte
+[00:14:54] contre l'énergie potentielle mais je
+[00:14:56] suis plus en train de de brûler cette
+[00:14:58] énergie chimique un peu dingue
+[00:15:00] aujourd'hui entre le rapport de ce que
+[00:15:01] j'ai dans les réservoirs, de ma fusée,
+[00:15:03] de mon lanceur et puis les quelques
+[00:15:05] kilos que j'arrive à envoyer quoi. Parce
+[00:15:06] que JB, toi tu parlais des limites et
+[00:15:07] toi au début de la BD, tu commences par
+[00:15:09] ce fameux débat entre ceux qui pensent
+[00:15:11] qu'il y a des limites. On atteindra des
+[00:15:12] limites. Un jour ou l'autre on atteindra
+[00:15:14] des limites, quoi. C'est comme au
+[00:15:15] cirque, la balle tombe, tu vois. Un jour
+[00:15:17] ou l'autre la balle tombe, tu vois. Peux
+[00:15:19] pas jongler à l'éternité. Un jour ou
+[00:15:20] l'autre, la balle tombe. Et il y a les
+[00:15:21] cornucopiens, ceux qui pensent qu'au
+[00:15:23] contraire, on peut toujours trouver de
+[00:15:24] l'abondance. On peut toujours repousser
+[00:15:26] quoi même vers l'abondance. Mais du
+[00:15:27] coup, il y a il y a un truc que je pense
+[00:15:29] là parce que tu parlais de enfin de BOS
+[00:15:32] mais en fait ce que décrit Bezos, c'est
+[00:15:34] exactement le scénario de The Expense.
+[00:15:37] Exp, c'est des donc les en gros le bord
+[00:15:40] de la de la de la galaxie quoi qui eux
+[00:15:43] eux c'est eux qui vont au charbon hein
+[00:15:45] pour faire simple et à un moment donné
+[00:15:47] c'est des sous c'est des sous citoyens
+[00:15:49] quoi et donc il se rebellent alors c'est
+[00:15:51] tout le machin h
+[00:15:52] mais ce que je trouve intéressant enfin
+[00:15:55] c'est que en fait on là on prend un un
+[00:15:56] un angle on va dire ingénierie pour
+[00:15:59] faire faire pour faire large sur bah le
+[00:16:01] comment le machin machin mais ce que je
+[00:16:03] constate aussi que c'est dans la
+[00:16:04] science-fiction by and large comme on
+[00:16:06] dit en tout cas en grande partie euh en
+[00:16:08] fait la partie commence c'est un peu
+[00:16:11] c'est là et on va on va s'intéresser par
+[00:16:13] contre aux externalité souvent social
+[00:16:16] bien sûr
+[00:16:16] tu vois Z expense c'est la rébellion des
+[00:16:18] enfin c'est pas ça Star Wars c'est un
+[00:16:20] sujet de libre échange tu vois et G
+[00:16:23] Wales là le tab machine tu vois tu as
+[00:16:25] les Morlocks et les élois les élois
+[00:16:26] quiessus et les Morlocks qui sont en bas
+[00:16:28] en train de travailler pour eux il y a
+[00:16:29] toujours ce
+[00:16:29] c'est vrai qu'on parle pas trop des
+[00:16:31] limitations physiques matérielles quoi
+[00:16:33] de matériaux un peu que c'est c'est fait
+[00:16:35] de toute façon on a fusion nucléaire, il
+[00:16:36] y a pas de problème d'énergie. Allez,
+[00:16:37] hop, ça c'est passé. Du
+[00:16:38] coup, c'est intéressant parce que c'est
+[00:16:39] intéressant parce que parce que du coup,
+[00:16:40] on débat beaucoup du comment
+[00:16:42] on débat beaucoup du est-ce qu'on pourra
+[00:16:44] faire là un ascenseur ou comment il
+[00:16:46] s'appelle alter de carbone, c'est
+[00:16:47] pareil, tu vois, tu as du coup ceux qui
+[00:16:49] sont tu sais au-dessus des nuages et
+[00:16:50] puis ce machin et puis transfèrent la le
+[00:16:52] comment le la conscience et puis du coup
+[00:16:54] le rapport qu'on a au corps et cetera.
+[00:16:56] Mais à la fin en fait ça l'histoire même
+[00:16:58] tourne autour du fait que tout ça ça
+[00:17:00] sauve pas des choses finalement assez
+[00:17:02] simples, tu vois, assez assez basique de
+[00:17:04] bah ouais mais en fait le gars qui va
+[00:17:06] revisser le câble à 12000 à 12 km
+[00:17:09] généralement c'est pas le mieux payé du
+[00:17:11] monde tu vois et peut-être qu'il en a
+[00:17:13] marre de d'aller creuser le le les
+[00:17:15] minerais sur l'astéroïde tu vois
+[00:17:17] parce que tu disais même avec la fusion
+[00:17:18] sera compliqué en fait.
+[00:17:19] Oui. Alors parce que c'est la puissance
+[00:17:20] de l'exponentiel. C'estàd que il y a
+[00:17:22] cette idée de de dire quoi si on fait 2
+[00:17:24] % de 2 % de croissance par an de
+[00:17:26] consommation d'énergie, on a fait un peu
+[00:17:27] plus ces dernières décennies ou même ces
+[00:17:29] derniers siècles, peut-être 2 3 4 % mais
+[00:17:32] prenons deux pour faire simple. Bah 2 %
+[00:17:34] par an c'est 35 ans un doublement. Donc
+[00:17:37] on fait x 2 x 2 x 2 x 2 et en fait ça
+[00:17:40] nous emmène assez vite hein. C'estàdire
+[00:17:41] que aujourd'hui la puissance la
+[00:17:43] puissance appelée de de l'humanité à
+[00:17:45] date c'est de l'ordre de 20 TW 20 TW de
+[00:17:47] puissance instantanée. Donc ça fait
+[00:17:49] 180000 TWh quand je quand je multiplie
+[00:17:52] ça à l'année. Bon alors il y a des
+[00:17:54] histoires d'énergie primaire, de taux de
+[00:17:55] conversion et tout oublion ça fait mal à
+[00:17:56] la tête. Mais
+[00:17:57] là tu parles en énergie primaire ou en
+[00:17:58] énergie
+[00:17:59] ? Là c'est en primaire. Ouais. Donc on
+[00:18:00] pourrait imaginer qu'il faudrait moins
+[00:18:02] si on était que avec un solaire et tout
+[00:18:03] mais voilà
+[00:18:05] donc 20 terw donc 20 milliards de de
+[00:18:09] kilow
+[00:18:09] 20 milliards de kilard
+[00:18:11] 10^ 12 pour les amateurs. Donc ça euh
+[00:18:15] voilà si je fais j'applique 2 % de
+[00:18:18] croissance sur ce tru-là dans à peu près
+[00:18:21] 4 siècles, un peu plus de 4 siècles, ça
+[00:18:23] il me faut à peu près l'énergie solaire
+[00:18:26] incidente qui arrive sur la planète
+[00:18:27] Terre. Donc, imaginons qu'on est passé
+[00:18:30] euh à un monde 100 % solaire et puis
+[00:18:32] derrière avec de l'hydrogène, du machin,
+[00:18:33] des trucs, le vent et cetera,
+[00:18:36] l'hydraulique, tout est un dérivé de
+[00:18:37] l'énergie solaire.
+[00:18:38] Dans qu siècle, il faut avoir
+[00:18:39] en 4 siècles, tu couvres tu couvres de
+[00:18:41] panneaux solaires à rendement 100 %
+[00:18:43] l'intégralité de la terre.
+[00:18:45] Rendement 100 % évid
+[00:18:48] tu tu manges tout. Voilà, dans 4
+[00:18:50] siècles,
+[00:18:51] tu continues à ton exponentiel. Tu
+[00:18:52] montes, tu montes, tu montes. Dans 1500
+[00:18:54] ans à partir d'aujourd'hui, il te faut
+[00:18:56] la puissance de l'étoile solaire. Bah,
+[00:18:59] c'est-à-dire qu'il faut faire ce [rires]
+[00:19:01] qu'on appelle une spare bien sûr. Don
+[00:19:04] c'est saisiut comme ça,
+[00:19:05] dont s'est saisi la science-fiction
+[00:19:06] évidemment, mais vous savez que Dyson en
+[00:19:07] fait qui est un scientifique loin d'être
+[00:19:09] complètement stupide, en fait, c'est
+[00:19:10] lui, il avait inventé ça non pas pour
+[00:19:12] faire de l'ASF mais parce que à l'époque
+[00:19:14] ils étaient fascinés par la c'était le
+[00:19:15] programme CTI, donc la recherche des de
+[00:19:17] la vie extraterrestre. Et en fait ce que
+[00:19:20] disait Dyson, c'est qu'en fait il
+[00:19:21] fallait arrêter de chercher dans les
+[00:19:23] radiofréquences et qu' fallait chercher
+[00:19:24] dans les infrarouges parce que une parce
+[00:19:27] qu'en fait une civilisation qui aurait
+[00:19:29] été assez avancée pour utiliser toute
+[00:19:31] l'énergie de son étoile en fait ferait
+[00:19:33] disparaître son son étoile et en fait
+[00:19:35] aurait on verrait quand même par contre
+[00:19:37] une dissipation d'énergie
+[00:19:38] du coup parce que je soumets ouais
+[00:19:41] pardon
+[00:19:41] pardon écard chef juste pour faire qui
+[00:19:43] était lui soviétique disait la même
+[00:19:44] chose c'est lui lui ce qu' a inventé
+[00:19:46] c'est la notion de de degré civil ation
+[00:19:48] d'échelle de carte chef maintenant qui
+[00:19:49] est resté avec l'idée de dire échelle 1,
+[00:19:52] j'utilise toute l'énergie qui arrive sur
+[00:19:54] une planète, échelle 2, j'utilise toute
+[00:19:56] une étoile donc la sphère de système
+[00:19:58] solaire
+[00:19:58] et l'échelle 3, c'est la galaxie. Voilà
+[00:20:00] et donc ce qu'il faut juste se rendre
+[00:20:01] compte c'est que il ne faut que 1500 ans
+[00:20:04] pour atteindre les 2 % de croissance.
+[00:20:06] Donc même avec la fusion nucléaire, on
+[00:20:08] va pas faire des réacteurs à fusion
+[00:20:10] nucléaire qui font la taille de l'étoile
+[00:20:11] solaire. Enfin, je veux dire, on a
+[00:20:12] l'étoile solaire et dans 1500 ans, on a
+[00:20:14] tout. 4 ans plus tard, non 35 ans plus
+[00:20:16] tard, il me faut deux étoiles. Donc
+[00:20:18] c'est à 4 années. Voilà, il faut que
+[00:20:19] j'aille très très vite sur [rires]
+[00:20:21] et je continue et je continue et je
+[00:20:23] continue 4 étoiles, 8 étoiles et cetera.
+[00:20:25] Et à ce moment-là, on s'aperçoit que en
+[00:20:27] moins de 3000 ans, il faut effectivement
+[00:20:29] l'énergie des 100 à 200 milliards
+[00:20:31] d'étoiles de la de la Voie lactée. Je
+[00:20:33] dis 100 à 200 milliards parce que on
+[00:20:35] sait pas exactement combien il y en a.
+[00:20:36] On s'en fout un peu parce qu'en 35 de
+[00:20:37] toute façon je passe 200 à 200 milliards
+[00:20:39] que je [rires] donc je peux dire réussi
+[00:20:41] à 300 milliards je suis à quelques di
+[00:20:43] Ouais je suis à quelqu le problème c'est
+[00:20:45] le premier milliard d'étoil
+[00:20:47] exactement faire son premier faire son
+[00:20:50] premier milliard mais après ça
+[00:20:51] les banques te suivent il y a pas de
+[00:20:53] souci tout marche bien et puis c'est toi
+[00:20:55] qui voilà on connaît le on connait le
+[00:20:57] truc 3000 années pour
+[00:21:00] l'énergie de la Voie lactée sachant que
+[00:21:02] la Voie lactée elle fait 100000 à 120000
+[00:21:03] années lumière
+[00:21:05] de diamètre Ce qui fait que il faut
+[00:21:07] inventer la la la limite dont tu parlais
+[00:21:09] tout à l'heure du saut dans dans
+[00:21:10] l'hyperespace, il faut l'inventer parce
+[00:21:11] que sinon ça ne marche pas. Donc en fait
+[00:21:13] pour moi c'est assez simple, c'est que
+[00:21:14] la croissance de toute façon la
+[00:21:16] croissance de consommation d'énergie ou
+[00:21:18] de consommation de matière s'arrêtera
+[00:21:19] forcément
+[00:21:20] 3000 ans dans le futur enfin si tu fais
+[00:21:21] 3000 ans dans le passé
+[00:21:22] c'est l'histoire de pas si loin que ça
+[00:21:27] du haut de ces pyramides 3000 ans 3000
+[00:21:29] ans d'histoire vous contemple tu vois
+[00:21:30] 3000 ans c'était tu vois
+[00:21:32] et puis tu [raclement de gorge] pourrais
+[00:21:32] même dire je sais pas colbert plant des
+[00:21:35] forêts de chaînes pour que dans quelques
+[00:21:37] siècles il y ait des des des chaînes qui
+[00:21:40] ont tr siècles pour faire des bateau en
+[00:21:42] disant il faut que je pense ce temps
+[00:21:43] long. Bah voilà 400 ans enfin là on n
+[00:21:45] plus du tout dans ce on est dans le
+[00:21:46] temps de la sicone vallée on est à 18
+[00:21:48] mois quoi.
+[00:21:48] Il y avait un checkpoint ce qui était à
+[00:21:49] 1000 ans parce qu'il y avait un chiffre.
+[00:21:50] Là tu parles en étoile tu sais tellement
+[00:21:52] c'est des sommes fortes tu parles en
+[00:21:53] étoile mais euh ouais euh 2 % à la
+[00:21:56] puissance 1000 enfin tu vois c'est 398
+[00:21:58] millions. Voilà tu vois 1000 ans tu vois
+[00:22:01] 398 millions de notre consommation
+[00:22:03] énergétique actuelle. Voilà, il y a une
+[00:22:04] limite fait beaucoup de GPU hein.
+[00:22:06] [rires] Ça fait beaucoup de GPU. Bah à
+[00:22:09] la vitesse où euh Nvidia nous nouvelle
+[00:22:12] génération qui consomme
+[00:22:14] en Europe, on aura jamais les gars c'est
+[00:22:16] foutu hein. Tu veux que je te dise ?
+[00:22:18] [rires]
+[00:22:18] Alors après les les économistes se
+[00:22:19] laissent pas faire hein parce que les
+[00:22:20] économistes ils disent "Oui mais je m'en
+[00:22:22] fiche de ta consommation énergétique ou
+[00:22:24] de ta consommation." Ce qu'on va faire,
+[00:22:26] c'est de l'économie dématérialisée.
+[00:22:28] Enfin, on va baisser l'intensité matière
+[00:22:30] et l'intensité énergétique de chaque
+[00:22:32] euro ou dollar de PIB. Et donc, on peut
+[00:22:34] continuer la croissance. Mais c'est là
+[00:22:36] que moi je suis qu'ingénieur, je suis
+[00:22:37] pas économiste et que je me dis mais
+[00:22:39] quand même, je veux bien queon puisse
+[00:22:41] oui avoir des trucs 10 fois plus
+[00:22:42] efficaces, 100 fois plus efficace, créer
+[00:22:44] un
+[00:22:44] Mais l'exponentiel, elle est plus forte
+[00:22:45] que le quoi. Bah oui, à un moment de
+[00:22:47] dire j'ai une voiture ou je sais pas ou
+[00:22:50] n'importe quel service financier,
+[00:22:52] informatique, que sais-je, numérique qui
+[00:22:54] serait 400 millions de fois moins
+[00:22:56] intense qu'aujourd'hui tout. Ouais. et
+[00:22:59] en continuant à inventer des besoins
+[00:23:00] pour ça. C'est voilà aujourd'hui ça ça
+[00:23:03] reste un peu de la science fiction et
+[00:23:04] tes limites, elles sont sur l'énergie,
+[00:23:05] elles sont sur les matériaux, elles se
+[00:23:07] retrouvent partout. Alors, je pense que
+[00:23:09] alors l'énergie, voilà, c'est le plus
+[00:23:10] c'est le plus facile à faire parce que
+[00:23:11] tu voilà, tuas comme ça, tu as l'étoile
+[00:23:13] machin, mais en fait, tu peux faire le
+[00:23:15] même calcul avec par exemple euh je sais
+[00:23:18] pas tu en quelques siècles euh si tu euh
+[00:23:21] consommes autant d'acier, euh voilà la
+[00:23:23] croissance de la consommation d'acier
+[00:23:25] des dernières décennies, en quelques
+[00:23:26] siècles, tu sèches toute la ceinture
+[00:23:28] d'astéroïde, tu peux prendre le cuivre
+[00:23:30] et tu fais la même chose. Tu peux sécher
+[00:23:32] l'intégralité du cuivre sur 3 km
+[00:23:34] d'épaisseur. C'est pas très dur en fait.
+[00:23:36] Avec l'exponentiel, tu fais ce que tu
+[00:23:37] veux évidemment parce que c'est
+[00:23:38] tellement puissant aujourd'hui. Le
+[00:23:40] rythme d'extraction au rythme
+[00:23:42] d'extraction du cuivre actuel, c'est à
+[00:23:44] peu près un peu plus de 20 millions de
+[00:23:45] tonnes pour fixer l'ordur.
+[00:23:47] 20 million de tonnes par an. Ouais,
+[00:23:49] c'est pas beaucoup hein. On a extrait
+[00:23:50] pas beaucoup.
+[00:23:51] Non mais je veux dire pas beaucoup dans
+[00:23:53] mon garage pour le miner de fer. Pour le
+[00:23:54] mineret de faire c'est 3 milliards tu
+[00:23:55] vois de tonnes hein. Donc ça on a on a
+[00:23:58] une demionne presque chacun.
+[00:23:59] Attends l'extraction de fer, c'est 3
+[00:24:01] milliards de tonnes par an. Mais si si
+[00:24:03] tu veux une voiture de 2 tonnes tous les
+[00:24:04] ans, ben tu vois faut
+[00:24:06] et puis les bâtiments
+[00:24:08] c'est mar
+[00:24:10] compte mais tu veux que je te dise avec
+[00:24:12] les tu sais l'histoire en ce moment de
+[00:24:15] bah dans l'informatique dans l'IA et
+[00:24:16] tout tu sais on ça y est on est tu vois
+[00:24:18] les prix commencent à monter mais mais
+[00:24:19] j'ai envie de te dire c'est le second
+[00:24:20] effet parce que le premier effet c'est
+[00:24:21] que tu peux juste plus acheter par
+[00:24:23] exemple de de RAM
+[00:24:24] oui
+[00:24:24] tu vois tu as déjà une coule acheter de
+[00:24:26] RAM parce que bah d'un coup bah oui ben
+[00:24:27] l'autre il s'est pris genre quand il y a
+[00:24:30] eu je sais plus la l'usine de je crois
+[00:24:31] que C'est Samsung qui a cramé,
+[00:24:33] il me semble ou de micron, je sais plus.
+[00:24:35] Pendant un an, il y avait plus de drame,
+[00:24:37] tu vois. Ça ça rappelle il y a eu des
+[00:24:40] inondations aussi.
+[00:24:41] Ouais, mais tu vois, il y a une forme de
+[00:24:43] Ah merde. Ah mais en fait,
+[00:24:44] on se rend compte que c'est physique la
+[00:24:46] dématérialisation, [rires]
+[00:24:46] on se rend compte que c'est physique
+[00:24:47] quoi.
+[00:24:48] À quel moment à partir de quel moment on
+[00:24:50] a commencé à vraiment se poser ces
+[00:24:51] questions ?
+[00:24:53] Assez tôt. C'est début de la BD. Début
+[00:24:55] de la BD les années 60, c'est avant mais
+[00:24:57] avant c'est plutôt les années 50. C'est
+[00:24:59] juste la sortie de la Seconde Guerre
+[00:25:00] mondiale. Bon, c'est vraiment il y a
+[00:25:02] vraiment eu des des des rapports, des
+[00:25:04] bouquins qui ont été écrits. C'est c'est
+[00:25:05] plutôt des gens qui étaient des des
+[00:25:07] biologiste d'ailleurs de ce monde de
+[00:25:08] formation. Un gars qui s'appelait
+[00:25:09] William William Vog qui était
+[00:25:11] spécialiste des corps mornitologue. Il
+[00:25:13] avait bossé en Amérique du Sud. Un
+[00:25:14] ornitologue autodire.
+[00:25:15] Là, j'ai pas compris qu'on est passé
+[00:25:16] vers [rires]
+[00:25:17] métal au cor. Si si si, tu vas voir.
+[00:25:19] Bah, Amérique du Sud, l'Amérique du Sud,
+[00:25:21] tu es jamais loin du métal, hein, parce
+[00:25:22] que c'est un voilà, il se passe des
+[00:25:24] choses là-bas euh en cuivre, en lithium
+[00:25:26] et autres. Donc il y avait aussi William
+[00:25:31] pardon Ferfield Osborne. Lui c'était
+[00:25:34] c'était le fils ou le neveu je sais plus
+[00:25:36] d'un célèbre paleéontologue américain.
+[00:25:38] Il était président de la New York
+[00:25:40] Zoological Society pardon. Donc voilà
+[00:25:42] plutôt des figures de la biologie de la
+[00:25:44] conservation.
+[00:25:44] Des gens proches de la nature aussi.
+[00:25:45] Enfin
+[00:25:45] très proches de voilà de des sciences
+[00:25:47] dures de la nature on pourrait dire. Et
+[00:25:48] ces gens-là en fait se s'autoéclareent
+[00:25:51] néomaltusien.
+[00:25:53] D'accord. Donc il se réclame de la
+[00:25:55] pensée de Maltus en disant voilà parce
+[00:25:58] que finalement la pensée des limites,
+[00:25:59] elle démarre avec Maltus à la fin du à
+[00:26:01] la fin du 18e plutôt sur la question des
+[00:26:03] matières agricoles. l'idée de dire j'ai
+[00:26:05] une progression exponentielle
+[00:26:06] géométrique de de la population et les
+[00:26:09] rendements eux ne vont monter peut-être
+[00:26:10] que de façon linéaire et encore un
+[00:26:12] moment ça aura une limite et et donc il
+[00:26:14] dit bah ça va cogner et évidemment ça ne
+[00:26:16] cogne pas parce que entre-temps on
+[00:26:18] découvre le rôle des engrais
+[00:26:21] NKP et cetera et puis que on progresse
+[00:26:23] dans plein de choses et notamment les
+[00:26:25] les la sélection des variétés et cetera
+[00:26:27] donc ça fait qu'il y aura il y aura des
+[00:26:28] famines terribles au 19e siècle mais pas
+[00:26:30] la grande famine globale qui imaginait
+[00:26:32] pouvait imaginer maltus
+[00:26:33] Mais il y a des pays où on quand même on
+[00:26:35] vivait pas très bien mais bon peu
+[00:26:37] importe. Mais donc ils se réclament de
+[00:26:38] ça et en fait leur idée c'est que voilà
+[00:26:40] c'est c'est un moment où il y a bah
+[00:26:42] c'est quoi Fleming ou je sais plus la la
+[00:26:44] l'invention de des antibiotiques. Voilà
+[00:26:47] ça doit être dans les années 30. Donc
+[00:26:49] voilà donc on va avoir une poussée
+[00:26:51] démographique assez importante dans les
+[00:26:52] années. On sait déjà les démographes
+[00:26:54] savent que dans les années 50 60 bah par
+[00:26:56] l'effet d'inertie il va y avoir une une
+[00:26:58] vraie augmentation de la population. Il
+[00:27:00] y a aussi ce qu'on va bientôt appeler le
+[00:27:02] développement. C'est c'est Harry Truman
+[00:27:04] qui en 1950, je crois va dire "On va
+[00:27:07] mettre le au service de du du bien du
+[00:27:10] bienfait de l'humanité le l'énergie et
+[00:27:12] cetera, les progrès techniques qu'on a
+[00:27:14] fait. On ça va être on va appeler ça le
+[00:27:15] développement. Et donc le développement,
+[00:27:18] on consomme plus par personne avec plus
+[00:27:20] de personnes et bien tu mets les deux
+[00:27:21] ensemble et ils vont dire ça va pas bien
+[00:27:22] se passer." Voilà. Et très vite,
+[00:27:25] donc dès les 50,
+[00:27:26] tu es en ces deux bouquins là, il y en a
+[00:27:28] un qui s'appelle Road to Survival. Euh
+[00:27:30] donc en en français, ça avait été
+[00:27:31] traduit par La F du monde FIM. Et
+[00:27:33] l'autre c'était euh Plunder Planet,
+[00:27:35] planète au pillage. Donc tu vois, ça
+[00:27:37] porte bien, c'est c'est ma stock dans le
+[00:27:39] titre, ça disent que des millions
+[00:27:41] d'exemplaires vendus en 1948, donc en 48
+[00:27:44] le marché mondial bah en est moins et
+[00:27:46] puis les lecteurs sont peut-être moins
+[00:27:47] nombreux et les processus de traduction
+[00:27:49] aussi. Donc c'est vraiment des
+[00:27:50] bestsellers et qui vont vraiment lancer
+[00:27:51] l'alerte et ils vont lancer ce débat et
+[00:27:54] très vite en face en fait des gens qui
+[00:27:55] sont plutôt issus des sciences sociales,
+[00:27:59] on va dire donc des économistes, des
+[00:28:02] prospectivistes, des futurologues. Le
+[00:28:04] métier est inventé au littéralement à la
+[00:28:07] fin des années 40, début des années 50.
+[00:28:08] C'est l'armée de l'air des États-Unis
+[00:28:09] qui va sponsoriser enfin subventionner
+[00:28:12] la Rand Corporation et en disant il faut
+[00:28:14] qu'on pense le monde avec maintenant
+[00:28:16] c'est le monde de la bombe atomique de
+[00:28:19] du radar de la fusée de je sais pas
+[00:28:20] quoi. Il faut qu'on ait les moyens de
+[00:28:22] penser la prospective et ce qui va se
+[00:28:24] passer. Et c'est ces gens-là qui vont en
+[00:28:26] fait dire mais catastrophe les écolo
+[00:28:29] nous refont. Il parle pas comme ça mais
+[00:28:31] je je
+[00:28:33] [rires] le remets à l'équilibre pour
+[00:28:35] faire voilà je fais un légè anachronisme
+[00:28:36] mais mais voilà il se il se déclar pas
+[00:28:38] forcément écologiste encore à ce
+[00:28:39] momentlà mais ils disent et bien patatra
+[00:28:41] devinez quoi ? Ils font exactement la
+[00:28:44] même erreur que Maltus, c'est que ces
+[00:28:45] gens-là en fait négligent le progrès
+[00:28:47] technologique. Et au contraire, on va
+[00:28:49] pas aller vers vers la pénurie, mais on
+[00:28:52] va aller vers l'abondance parce que on
+[00:28:53] va être capable de faire de la de la
+[00:28:55] dématérialisation, parce qu'on va être
+[00:28:56] capable de faire de l'efficacité
+[00:28:58] énergétique, de l'efficacité matière. un
+[00:29:00] gars par exemple comme Buck Buckmister
+[00:29:02] Fuller célèbre qui a donné le le Fulen
+[00:29:04] d'ailleurs le C60 là des nanau de tubes
+[00:29:06] de carbone. Donc euh c'est un gars qui
+[00:29:08] voilà qui explique que en fait on va
+[00:29:10] consommer on passe du câble de cuivre du
+[00:29:13] télégraphe quelque part à la radio euh à
+[00:29:15] l'onde radio et donc on va économiser le
+[00:29:17] cuivre et donc on va être capable de
+[00:29:18] transporter plus d'informations
+[00:29:20] et tous ces débats c'est le long des
+[00:29:23] années 50 60 70. Est-ce qu'il y a un
+[00:29:26] moment où ça se calme un petit peu
+[00:29:28] vers la vers le début des années 70 ?
+[00:29:30] Mais j'imagine le choc pétrolier fait
+[00:29:31] que ça relance.
+[00:29:32] Alors donc le le le débat il est
+[00:29:35] vraiment hyper prent dans les années 50
+[00:29:37] 60. En 1968, il y a un gars qui
+[00:29:38] s'appelle Paul Herlich qui est mort
+[00:29:41] voilà il y a 2 semaines à 93 ans et donc
+[00:29:43] qui est lui aussi un biologiste, c'est
+[00:29:45] un spécialiste des papillons à l'origine
+[00:29:46] et qui va écrire The population bomb
+[00:29:49] papillon tu vois même c'est intéressant
+[00:29:51] de la vent exactement donc ils sont
+[00:29:54] ancrés dans le truc et donc ils vont il
+[00:29:56] va écrire exactement le même la même
+[00:29:58] chose d'une certaine manière en disant
+[00:29:59] on est trop nombreux ça va mal se passer
+[00:30:01] et toujours des réponses et puis
+[00:30:02] évidemment en fait le le l'acmé de de
+[00:30:04] cette de ce débat ça va être 1972 12 le
+[00:30:07] rapport au club de Rome de l'équipe
+[00:30:09] Midows Limits to Gros
+[00:30:10] ou voilà Limits to Gross où les époux
+[00:30:12] Midows plus avec Jeff Forester. Je
+[00:30:15] Forester, c'est un spécialiste de la
+[00:30:16] dynamique des systèmes et ils vont faire
+[00:30:18] tourner quelque part les premiers ordis
+[00:30:19] de euh de de voilàulation de
+[00:30:24] de simulation d'un système terre quoi
+[00:30:25] quelque part voilà en essayant de de
+[00:30:27] lier des équations et de faire de la
+[00:30:29] diméque des systèmes et de montrer
+[00:30:30] finalement et ben que cette croissance
+[00:30:32] infinie elle se heurte à un moment
+[00:30:34] quelque chose soit à des limites de
+[00:30:35] pollution trop de pollution engendrée.
+[00:30:38] C'est d'ailleurs ce qu'on est un peu en
+[00:30:39] train de découvrir en ce moment
+[00:30:40] peut-être on y reviendra. Peut-être
+[00:30:41] qu'on est rattrapé plus vite par la
+[00:30:42] pollution que par que par voilà que par
+[00:30:45] les ressources
+[00:30:47] et évidemment là ça va être vraiment un
+[00:30:48] succès encore plus grand. Je crois que
+[00:30:50] aujourd'hui il y a peut-être 25 ou 30
+[00:30:51] millions de qui ont été vendus mais à
+[00:30:53] l'époque c'est déjà 10 15 millions avec
+[00:30:55] une tournée mondiale. Non le the limit
+[00:30:57] to gross limits. Ouais une rédition là
+[00:30:59] il y a un an ou de
+[00:31:00] oui. Il y a le il y a même après il y a
+[00:31:01] eu le le 10 years update le 20 years
+[00:31:03] update le 30 years update pour vérifier
+[00:31:05] comment on est sur la courbe et tout.
+[00:31:07] Aujourd'hui,
+[00:31:09] je pense que si on faisait si on
+[00:31:10] modélisait le système terre et
+[00:31:11] effectivement pas juste la question de
+[00:31:13] ressources et puis industrie qui est
+[00:31:14] juste une une variable ou ou 10
+[00:31:17] variables, voilà pour prendre toute la
+[00:31:19] subtilité de dire toute la couche de
+[00:31:20] valeur ajoutée pour fabriquer à la fin
+[00:31:22] une carte Nvidia,
+[00:31:23] je pense que voilà, on saurait on
+[00:31:25] saurait un peu différemment.
+[00:31:26] Je pense qu'il faut faire un data center
+[00:31:27] de 5 GW pour faire tourner le modèle.
+[00:31:29] Mais cela dit, il y a il y a plus
+[00:31:31] aujourd'hui de modèle de prospective.
+[00:31:33] Enfin,
+[00:31:35] bah je pense parce que ça intéresse pas.
+[00:31:36] Ouais, je pense. Et pu oui, peut-être
+[00:31:38] effectivement peut-être rien que le le
+[00:31:39] paramétrer et le tester. Alors si tu les
+[00:31:42] as bien sûr en au niveau climatique
+[00:31:44] hein, où tu et tu fais du back casting,
+[00:31:46] enfin et tu vérifies que ton modèle
+[00:31:47] fonctionne en rend compte que
+[00:31:50] et puis bah on est dépassé en fait par
+[00:31:52] le modèle. Juste pour finir sur le truc
+[00:31:54] pardon du débat, c'est donc 72 grand
+[00:31:56] débat. Il y a un gars qui s'appelle
+[00:31:58] William Nordous qui aura le prix Nobel
+[00:32:00] d'économie bien plus tard en 2018 je
+[00:32:03] crois pour d'autres travaux qui
+[00:32:05] bien plus tard. bien bien plus tard et
+[00:32:06] pour euh pour la des histoires de
+[00:32:08] finances carbone donc rien à voir mais
+[00:32:09] qui va défoncer le rapport en disant
+[00:32:11] mais encore une fois ils sont plantés,
+[00:32:12] ils ont négligé le progrès technologique
+[00:32:14] et il va mettre dans ses équations un
+[00:32:16] truc qu'il appelle la backstop
+[00:32:17] technology, donc la la technologie filet
+[00:32:19] de sécurité et en fait c'est un truc qui
+[00:32:21] fournit une énergie infinie qui puisse
+[00:32:23] dans des réserves infinies et qui est
+[00:32:24] totalement propre et avec ça c'est cool
+[00:32:27] on peut continuer la croissance
+[00:32:28] évidemment ce trucl faut pas se moquer
+[00:32:30] parce que c'est la fusion nucléaire
+[00:32:32] auquelle tout le monde pense dans les
+[00:32:33] années 70 et donc c'est vraiment un
+[00:32:35] débat très important l'année 70 et je
+[00:32:36] pense qu'on a même reculé parce qu'en
+[00:32:37] fait à l'époque il y a vraiment ces ces
+[00:32:39] ces réflexions, ces envies de savoir
+[00:32:41] vers où va le monde et cetera, y compris
+[00:32:43] aux États-Unis, enfin un petit peu
+[00:32:44] partout et ça continue jusqu'au début
+[00:32:46] des années 80. Il y a un truc fabuleux
+[00:32:48] qui s'appelle, vous pouvez aller voir
+[00:32:49] sur internet, c'est le le paris entre un
+[00:32:52] cornucopien
+[00:32:53] célèbre qui s'appelle Julian Simon qui
+[00:32:56] était un économiste lui aussi et lui
+[00:32:58] disait "Plus on sera nombreux, plus on
+[00:32:59] sera heureux, plus on aura à consommer
+[00:33:01] parce qu'en fait et bien on aura plus de
+[00:33:04] chercheurs d'inventeurs de donc en fait
+[00:33:06] si on est 1000 fois plus nombreux, on a
+[00:33:07] 1000 Mozart, on a 1stein, on a tu vois
+[00:33:10] mais totalement qui qui qui stigmatisait
+[00:33:14] les anti qui qui [rires] stigmatisaient
+[00:33:16] les antinatanistes. qui étaient les
+[00:33:17] néaltusiens en fait en disant mais qui
+[00:33:18] êtes-vous pour empêcher un nouveau
+[00:33:19] Mozart de naître quoi et Jeff Bessos
+[00:33:21] reprend ça aujourd'hui en disant mais
+[00:33:23] oui imparable évidemment
+[00:33:25] alors où est Mozart aujourd'hui bon faut
+[00:33:26] voir faut discuter au Michel mais c'est
+[00:33:27] n'importe quoi
+[00:33:28] et oui
+[00:33:29] et le et donc Simon lui dit mais en fait
+[00:33:32] moi je suis économiste et tout et on va
+[00:33:33] vers l'abondance je peux vous le
+[00:33:34] démontrer et il dit mais prenez-moi
+[00:33:37] n'importe quelle ressource prenez-moi
+[00:33:39] n'importe quel terme dans l'avenir et je
+[00:33:41] vous parie moi que le prix de cette
+[00:33:43] ressource a baissé et donc en science
+[00:33:44] économique et bien si le prix baisse Et
+[00:33:46] ben c'est que on va plutôt vers
+[00:33:48] l'abondance que la pénurie quand il y a
+[00:33:49] pénurie
+[00:33:50] ce qui est pas idiot du tout. Et il y a
+[00:33:51] un gars qui va relever le défi qui va
+[00:33:53] dire "Ouais ouais OK, je parie avec toi.
+[00:33:55] C'est qui ? Paul Erlich voilà qui va
+[00:33:57] dire et il va choisir en fait cinq ils
+[00:34:00] vont prendre virtuellement bien sûr 200
+[00:34:02] dollars de cinq métaux différents.
+[00:34:04] Erlich les choisit il prend des métaux
+[00:34:06] qui sont un peu difficiles à substituer
+[00:34:08] un peu pénible. Il fait son Philip Bix
+[00:34:09] de l'époque. Ouais. Voilà. [rires] Il y
+[00:34:11] a le Ten, il y a le cuivre, il y a le
+[00:34:12] nickel, il y a l'éteint pour la soudure,
+[00:34:14] le chrome pour qui sert pour la
+[00:34:16] évidemment pour lutter contre la
+[00:34:18] corrosion, pour faire des aciers inox.
+[00:34:19] Bon voilà, ils prennent ses cinq métaux
+[00:34:20] et là patatra 1990 donc 10 ans plus tard
+[00:34:24] parce qu'ils prennent ce ce truc en 1980
+[00:34:26] et ben hélas Herlich en fait c'est sa
+[00:34:28] femme d'ailleurs, c'est Anne Erlich. Il
+[00:34:30] y a la photo du chèque qui est
+[00:34:31] disponible sur internet hyper
+[00:34:32] facilement. Vous trouverez donc sur le
+[00:34:34] compte commun d'Anner Airlich et de et
+[00:34:36] et de Paul Airlich. il envoie à Simon
+[00:34:39] 576 dollars 07. Il perd son pari à la
+[00:34:42] fois en dollar courant, en dollar
+[00:34:44] constant en tenant compte de
+[00:34:46] l'inflation. Dans les deux cas, en fait
+[00:34:47] le prix de ces cinq ressources a baissé.
+[00:34:49] Donc voilà, quelque part les
+[00:34:52] cornucopiens gagnent la manche quoi.
+[00:34:53] Enfin ou la la bataille,
+[00:34:55] il ressigne pour 10 ans ou pas ?
+[00:34:56] Il ressignne pas parce que Simon va
+[00:34:58] décéder peu après. Euh et je crois que
+[00:35:02] effectivement Herlich a reproposé, il y
+[00:35:03] a eu des repropositions un peu de débat
+[00:35:05] mais en fait à ce moment-là en fait le
+[00:35:06] soufflet est retombé. C'est-à-dire que
+[00:35:08] ça n'intéresse personne ce chèque de 176
+[00:35:10] dollars n'intéresse plus personne. On
+[00:35:11] est en 1990, qu'est-ce qui se passe ?
+[00:35:13] C'est la fin de l'histoire.
+[00:35:14] Fin Ouais. Là, c'est la chute
+[00:35:16] chute. Voilà, c'est la chute de de de de
+[00:35:18] du com donc de des pays de l'Est, de
+[00:35:20] l'URSS qui va tomber juste derrière. Et
+[00:35:22] en fait, il y a eu il y a il y a eu
+[00:35:24] vraiment un Ouais. un collapse
+[00:35:25] économique, on pourrait dire, de la de
+[00:35:27] la demande et donc aussi de la demande
+[00:35:29] de métau et de de matière première dans
+[00:35:31] les pays de l'Est qui représentent une
+[00:35:33] importante quand même économie. Il y a
+[00:35:35] en même temps les États-Unis et la la
+[00:35:39] Russie enfin l'URSS qui se mettent à
+[00:35:42] revendre leur stock stratégique de métau
+[00:35:44] qu'ils avaient constitué pour faire la
+[00:35:45] trème guerre mondiale. Et donc en fait
+[00:35:47] les prix vont vont rester hyper bas
+[00:35:49] pendant toutes les années 90 sur les
+[00:35:50] années 2000. Donc le débat disparaît
+[00:35:51] complètement. Et si on reprend Et si on
+[00:35:54] reprend justement ces cinq métaux euh et
+[00:35:58] on le fait là en 2025 ou 2026,
+[00:35:59] ah j'ai pas fait Paris ou pas sur le
+[00:36:02] Je pense que ça a pas monté beaucoup, ça
+[00:36:04] a pas monté particulièrement parce qu'en
+[00:36:06] fait il y a eu des gains de productivité
+[00:36:08] phénoménaux dans la capacité euh
+[00:36:10] donc il y a pas de problème. Donc il y a
+[00:36:11] l'abondance infini ça.
+[00:36:12] Pour l'instant ça continue. C'est même
+[00:36:13] mieux que ça. Je crois que c'est le Cato
+[00:36:15] Institute, mais faudrait vérifier. Donc
+[00:36:17] qui est une officine à Washington un peu
+[00:36:19] très je sais pas comment dire libéral
+[00:36:21] mais au sens américain du terme enfin
+[00:36:23] quasi libertaire. Enfin, faut surtout
+[00:36:25] que l'État fasse pas trop de trucs et
+[00:36:27] tout qui suit en fait qui qui publie
+[00:36:29] chaque année un le Simon Abundance
+[00:36:32] Index. Donc c'est vraiment l'hommage
+[00:36:35] l'hommage à à Simon et qui porte son nom
+[00:36:38] et qui suit le prix de des matières
+[00:36:40] premières pour vérifier qu'on va vers
+[00:36:41] l'abondance et pas vers la pénurie.
+[00:36:42] J'avais l'impression que aujourd'hui le
+[00:36:43] cuivre ça coûtait vachement plus cher
+[00:36:44] qu'avant.
+[00:36:45] Oui. Alors en fait il y a des couches il
+[00:36:47] y a quand même des couches spéculatives
+[00:36:48] un peu hallucinantes. Le cuivre il se
+[00:36:50] balade entre enfin je sais pas si on
+[00:36:52] j'ai plus les chiffres exactement en
+[00:36:53] tête, j'ai pas révisé mais les deux
+[00:36:55] dernières décennies, il s'est peut-être
+[00:36:56] baladé entre 2000 et 10000 dollars la
+[00:36:58] tonne. Donc il y a il y a avec des
+[00:37:00] effets de de flèches et cetera. J'ai
+[00:37:02] l'impression maintenant les gens vont
+[00:37:03] voler les catéenaires SCF donc c'est que
+[00:37:06] il y a une
+[00:37:06] Non mais parce que ça coûte cher.
+[00:37:07] Oui B parce que tu as aussi inventé la
+[00:37:08] disqueuse avec [rires] avec voler aussi
+[00:37:12] facile de voler aussi a il doit y avoir
+[00:37:14] un peu de tout ça voilà et puis mais si
+[00:37:16] on reprend Maltus a eu Maltus a eu tort
+[00:37:19] en disant que l'agriculture les
+[00:37:21] ressources allait parce qu'il a il avait
+[00:37:22] pas anticipé enfin il connaissait la
+[00:37:24] courbe exponentielle mais il avait pas
+[00:37:25] anticipé les progrès techniques. Moi je
+[00:37:28] reprends aussi
+[00:37:28] surtout il était surtout peut-être qu'il
+[00:37:29] était
+[00:37:31] maltusien.
+[00:37:32] Non, [rires]
+[00:37:34] c'est c'est un truc que tu dis dans dans
+[00:37:37] ton livre, c'est il le fait à on va dire
+[00:37:40] à progrès constant quoi.
+[00:37:41] Mais bien sûr, mais le problème c'est
+[00:37:42] qu'en fait chacun
+[00:37:43] une projection d'un état passé vers le
+[00:37:45] futur.
+[00:37:45] Mais chacun dit vous ne comprenez pas la
+[00:37:47] fonction exponentielle à l'autre, tu
+[00:37:48] vois. Oui oui oui oui la combinaison des
+[00:37:52] deux en progrès technique et et
+[00:37:55] l'augmentation de volume.
+[00:37:56] Non mais c'est exactement ça et puis tu
+[00:37:57] sais c'est le fameux truc de Paris et
+[00:37:59] Londres sont couverts de crtin de cheval
+[00:38:01] si on cro l'augmentation de cheval
+[00:38:03] onente la voiture là. Airlik airlic
+[00:38:05] versus Simon au fond les ressources
+[00:38:07] n'augmentent pas. Moi ça me rappelle un
+[00:38:09] peu le la phrase de quelqu'un qui c'est
+[00:38:10] comme si quelqu'un disait bah je serai
+[00:38:12] vivant dans 10 minutes. Je serai vivant
+[00:38:13] dans 10 minutes. Est-ce que tu prends le
+[00:38:14] paris ? Est-ce que tu prends le paris ?
+[00:38:15] Bah oui en fait il y a de grandes
+[00:38:16] chances que ça a lieu, tu vois. Donc il
+[00:38:17] a gagné
+[00:38:18] mais à la fin à la fin euh on sait queil
+[00:38:21] y a une fin et ça rappelle c'est Warren
+[00:38:23] Buffet qui parlait un jeune, il y a un
+[00:38:24] jeune qui lui disait "Ah j'aimerais bien
+[00:38:25] être riche comme vous." Il disait "Bah
+[00:38:27] tu sais ce que je te propose ? J'ai 91
+[00:38:29] ans, je suis je suis j'ai 300 milliards,
+[00:38:32] on échange. Tu je te donne 300 milliards
+[00:38:35] demain, mais on échange nos vies. 91
+[00:38:36] ans, toi 20 ans." Et ben et dit "Tu
+[00:38:39] vois, tu le prends pas parce que tu même
+[00:38:40] si tu as conscience de la puissance
+[00:38:42] enfin de l'histoire d'argent, tu as
+[00:38:44] conscience qu'il y a une fin, tu vois ?
+[00:38:45] tu as conscience qu' une famille, tu
+[00:38:46] prendrais pas la plus grande richesse du
+[00:38:48] monde. Et moi, j'ai un peu c'est un peu
+[00:38:49] ce débat là, tu vois. En fait, ils
+[00:38:50] savent qu'à 10 20 ans, ils ont raison
+[00:38:54] mais ils ont tort au long terme, tu
+[00:38:55] vois. À long terme, on est tous morts.
+[00:38:56] C'est un peu comme en finance, quoi, tu
+[00:38:57] vois.
+[00:38:58] Ouais. Et après, c'est difficile parce
+[00:38:59] que tu as tu as envie de en fait à
+[00:39:02] chaque fois c'est des c'est des
+[00:39:03] révolutions au sens, tu vois voilà que
+[00:39:06] ce soit agriculture ou l'énergie
+[00:39:08] nucléaire ou la pénicilline, tu vois,
+[00:39:11] c'est des choses qui quand même changent
+[00:39:12] fondamentalement
+[00:39:14] euh les choses. Par contre, c'est vrai
+[00:39:16] que moi mon petit point de vue, j'ai
+[00:39:18] l'impression que souvent c'est à chaque
+[00:39:19] fois il était moins une. On n'est pas
+[00:39:21] passé loin du truc mais on est passé
+[00:39:23] quand même. L'innovation vient de la
+[00:39:25] contrainte hein. C'est oui, je connais
+[00:39:27] personne. Il y a un gars qui dit ça dans
+[00:39:28] le dans un podcast. Non, mais par
+[00:39:29] contre, il y a il y a il y a un truc qui
+[00:39:31] ce qui est ce qui est vrai, c'est que
+[00:39:33] c'est quand même euh tu sais, c'est ce
+[00:39:34] que disent euh souvent les gens qui font
+[00:39:36] des algorithmes pour faire du trading
+[00:39:37] par exemple. H
+[00:39:38] il dit "Tu peux pas prédire la
+[00:39:39] performance future avec la performance
+[00:39:41] passée."
+[00:39:41] C'est vrai.
+[00:39:42] Mais c'est quand même très humain si tu
+[00:39:43] veux de dire bah
+[00:39:46] ce on va dire ce camp pour faire simple
+[00:39:47] hein, parce que c'est pas ça mais bon,
+[00:39:49] c'est planté cinq fois. la 6e on va
+[00:39:52] peut-être commencer par sauf que sauf
+[00:39:54] que là si tu reprends je vais te prendre
+[00:39:56] l'inverse c'est que tu te rends bien
+[00:39:58] compte que par exemple au dans le
+[00:40:00] quotidien là nous on a on a des limites
+[00:40:03] c'estàd que tu sens bien que
+[00:40:05] non JB [rires]
+[00:40:06] mais si carrément regarde regarde
+[00:40:07] regarde ça c'est le ça c'est le mindset
+[00:40:10] pour ça c'est ce que m'a dit [rires] un
+[00:40:11] californien il m'a dit tu es pas un
+[00:40:12] believer ou
+[00:40:14] tu es pas un justement prenons très bien
+[00:40:16] c'est pas limite si tu crois c'est un
+[00:40:18] bon exemple c'est un bon exemple aux
+[00:40:20] États-Unis quand tu regardes et
+[00:40:21] d'ailleurs c'est vrai dans quasiment
+[00:40:23] toutes les grandes villes occidentales
+[00:40:25] le prix du logement tu vois qui est
+[00:40:27] quand même un c'est augmenté énormément
+[00:40:29] c'estàd que quand tu compares notre
+[00:40:31] génération par rapport à notre
+[00:40:32] génération de nos parents c'estàd qu'en
+[00:40:34] fait le prix de l'immobilier a explosé
+[00:40:36] par rapport à toutes les courbes de
+[00:40:40] salaire de prix et cetera ça et il y a
+[00:40:42] bien un problème de d'espace et de
+[00:40:44] ressources là dernièrement je suis
+[00:40:45] désolé regarde le prix des cartes
+[00:40:47] graphiqu la RAM les SSD euh en tu Il y a
+[00:40:50] quand même
+[00:40:50] Non mais les logements je m'en foutais.
+[00:40:52] Alors les cartes graphiques les gars en
+[00:40:53] [rires] fait c'est peut-être l'argent
+[00:40:55] qui perd de la valeur. Mais bon on c'est
+[00:40:56] un autre sujet.
+[00:40:58] Là il y va
+[00:40:59] peut-être mais ce que ça veut dire quand
+[00:41:00] même c'est que dans notre quotidien et
+[00:41:02] là on en parle enfin le sujet de
+[00:41:04] l'inflation le sujet
+[00:41:07] le sujet qui est arrivé quand même
+[00:41:08] dernièrement sur le le coût de la vie
+[00:41:11] euh tu te rends bien compte que c'est si
+[00:41:12] c'est aussi s'il y avait autant
+[00:41:13] d'amendance en fait tout baisserait.
+[00:41:15] Alors là, tu as quand même l'impression
+[00:41:16] que tout monte et tu tu as une une
+[00:41:19] difficulté économique de énormément de
+[00:41:20] gens dans les dans les classes notamment
+[00:41:22] moyennes occidental. C'est donc il y a
+[00:41:24] on commence à ressentir faire l'argument
+[00:41:26] du circonstantiel versus le structurel.
+[00:41:28] Jeis dire c'estàd que par exemple sur
+[00:41:30] effectivement les cartes que ça soit les
+[00:41:31] cartes mémoire par exemple en fait tu tu
+[00:41:33] es dans un goulot d'étranglement
+[00:41:34] industriel puis un moment s'il y a
+[00:41:36] vraiment une demande bah tu as des gens
+[00:41:37] qui vont investir qui vont rajouter des
+[00:41:40] usines des trucs idem dans l'aspect
+[00:41:41] minier en fait les géologues ils disent
+[00:41:43] assez rarement il y en a mais ils sont
+[00:41:45] pas nombreux ouh là là on va avoir un
+[00:41:46] problème de cuivre un problème de nickel
+[00:41:48] un problème de col dis-moi un milliard
+[00:41:50] de dollars
+[00:41:51] c'est à peu près ce qu'il faut investir
+[00:41:52] pour ouvrir une nouvelle mine. Enfin bon
+[00:41:54] 500 millions et laisse-moi 10 ans parce
+[00:41:57] que au fait entre le moment où j'explore
+[00:41:58] un peu et le moment où je peux vraiment
+[00:41:59] avoir un truc avec tous les
+[00:42:00] infrastructures et cetera installé, tu
+[00:42:02] vois le Groenland il est pas encore à
+[00:42:03] fournir les terres rares quoi. Donc
+[00:42:05] c'est cette idée-là et d'ailleurs il y a
+[00:42:06] des mines de terres rares qui ouvrent un
+[00:42:07] peu partout dans le monde aujourd'hui.
+[00:42:08] C'était pas rare les mines de terr
+[00:42:10] qui sont non elles sont pas
+[00:42:10] particulièrement rares effectivement un
+[00:42:12] épisode.
+[00:42:14] Ce qui est compliqué c'est effectivement
+[00:42:15] de de de de ça mais ils sont mais il y
+[00:42:17] en a quand même pas partout par contre.
+[00:42:18] C'estàd que c'est c'est vrai pour à peu
+[00:42:19] près tous les métaux sauf des métau très
+[00:42:21] abondant peut-être comme le fer ou autre
+[00:42:22] et encore même le mineret fer. On va
+[00:42:24] chercher des minerais qui sont de grande
+[00:42:26] qualité de de très grande concentration
+[00:42:28] de pureté
+[00:42:30] en Guinée en Australie au Brésil en
+[00:42:32] Ukraine. Ça les a ça les a peut-être
+[00:42:34] sauvé d'ailleurs d'avoir des terres.
+[00:42:35] Mais voilà il y a quand même des des des
+[00:42:37] métaux qui sont quand même moins bien
+[00:42:38] répartis que d'autres. Voilà. Si tu veux
+[00:42:40] faire de l'énergie avec du platine,
+[00:42:42] d'hydrogène, électrolyseur, puis la
+[00:42:44] compulsible, bah faut être copain avec
+[00:42:45] les Africains du Sud. Avecré ou avec les
+[00:42:48] ou avec
+[00:42:48] Ça veut dire quoi la pureté d'un d'un
+[00:42:50] métal ? Ça veut dire que quand tu prends
+[00:42:54] un métal dans la terre, en fait, il y a
+[00:42:55] quasi 80 % de métal, 90 % de métal.
+[00:42:58] C'est comme le le pétrole, le pétrole
+[00:42:59] vénézuélien, il est nul parce que en
+[00:43:01] fait il faut le raffiner énormément.
+[00:43:03] Enfin, ça veut dire
+[00:43:05] c'est un peu différence parce que c'est
+[00:43:06] un extra lourd. Donc effectivement, il a
+[00:43:07] pas tu vas pas réussir en distant à
+[00:43:09] avoir les mêmes choses. Donc c'est super
+[00:43:10] pour faire de l'asphalt pour les routes
+[00:43:11] et puis pour faire du carburant. Pour
+[00:43:14] les voitures, ça sera un peu différent.
+[00:43:16] Pour les métaux, alors tu as minerais,
+[00:43:18] métau donc je sais pas. Alors minerais,
+[00:43:20] on parle pas de de on parle pas de de
+[00:43:22] pureté de minerais ou de on parle d'une
+[00:43:24] concentration en métal dans le minerais.
+[00:43:26] D'accord. Donc on va dire typiquement
+[00:43:28] bah un excellent minerais de fer, il est
+[00:43:30] à 60 % de fer contenu. En fait c'est de
+[00:43:33] l'oxyde de fer de l'oxygène
+[00:43:35] l'oxyde de fer pur. Voilà.
+[00:43:37] 3
+[00:43:37] 1
+[00:43:38] Oxyde de FR3 euh
+[00:43:39] euh FE2 O3 ou bien ouais essentiellement
+[00:43:41] c'est de l'hématite avec un H pour les
+[00:43:43] amateurs.
+[00:43:44] Bon euh si tu prends le minerai
+[00:43:46] d'aluminium euh c'est de la boxite c'est
+[00:43:48] plutôt 20 % le contenu en aluminium.
+[00:43:50] Voilà il y a d'autres trucs dedans. Il y
+[00:43:52] a un peu voilà du fer, de la séis
+[00:43:53] et les terres rares.
+[00:43:55] Les terres rares, on est à souvent à
+[00:43:56] quelques pourc tous les oxydes.
+[00:43:59] Donc ça va, c'est pas un truc de tu
+[00:44:00] remues pas le le ciel entier. et l'or
+[00:44:04] qui est euh ou le platine qui sont
+[00:44:06] précieux, pas pour rien, ils sont
+[00:44:07] précieux parce que quand même ils sont
+[00:44:08] plus rares sur la planète. En vrai,
+[00:44:09] c'est parce qu'ils ont rejoint, ils sont
+[00:44:11] cidérophiles, donc ils ont rejoint, ils
+[00:44:13] aiment le faire, donc ils ont rejoint le
+[00:44:14] la le le noyau de la planète. Voilà. Et
+[00:44:17] donc, il y en a moins dans la croûte là
+[00:44:18] où on peut aller le chercher. Voilà,
+[00:44:19] c'est pour la petite histoire, mais ils
+[00:44:20] sont pas moins abondants dans l'univers
+[00:44:22] que d'autres. Pas tant que ça. Donc bah
+[00:44:24] là, c'est 1 g par tonne. Donc c'est
+[00:44:27] 0,00, je sais pas combien. Donc ça veut
+[00:44:29] dire quoi ? Ça veut dire que pour
+[00:44:30] récupérer 30 mg, ça fait pas beaucoup 30
+[00:44:34] mg dans un microprocesseur et dans les
+[00:44:36] quelques contacteurs et je sais pas quoi
+[00:44:38] d'un smartphone et ben il faut que tu
+[00:44:39] all chercher 30 kg 30 kg
+[00:44:41] parce que 30 mg 1 g 1 tonn 1 mg 1 kg
+[00:44:44] donc il faut 30 kg de de de de voilà de
+[00:44:48] de de minera d'or
+[00:44:50] en moyenne. Les deux plus grands euh
+[00:44:54] pourvoyeurs de résidumier au monde c'est
+[00:44:56] le cuivre
+[00:44:58] et l'or. de cuivre parce que les 20
+[00:45:00] millions de tonnes dont je parlais tout
+[00:45:01] à l'heure et bien c'est une
+[00:45:02] concentration qui est à peu près à 0,5
+[00:45:04] 08 en moyenne maintenant dans le monde.
+[00:45:06] Donc il faut mé par 200 donc ça fait 4
+[00:45:08] milliards de tonnes de de voilà
+[00:45:10] d'origine est nul. Il suffit de trouver
+[00:45:12] la bonne comète et de l'attraper celle
+[00:45:13] qui est en Google.
+[00:45:16] Ouais ouais un petit peu sur certains
+[00:45:17] trucs. Il y aura pas forcément tous les
+[00:45:18] métaux dedans et tout mais d'où l'idée
+[00:45:19] d'effectivement d'astéroïde mining et
+[00:45:20] autres. Bon qui c'est le Luxembourg qui
+[00:45:22] est spécialiste parce que je sais pas
+[00:45:23] quoi. Ils font de l'optimisation fiscale
+[00:45:24] en disant qu'ils vont être devenir
+[00:45:26] champion de ça. Bon on verra bien. Mais
+[00:45:28] donc voilà. Alors ça c'est le minerai.
+[00:45:29] D'accord ? Donc effectivement ce qui se
+[00:45:30] passe sur le minerais c'est que pas pour
+[00:45:32] les métaux abondants comme le fer ou
+[00:45:36] ou l'aluminium mais pour un certain
+[00:45:38] nombre de métaux d cuivre nickel et
+[00:45:40] cetera, en fait la la qualité des
+[00:45:42] minerais est en baisse. La teneur
+[00:45:44] métallique des minerais est en baisse.
+[00:45:45] Donc ça veut dire qu'il faut on a pris
+[00:45:47] ce qui était de qualité pas complètement
+[00:45:49] idiot et que du coup on extrait là où
+[00:45:50] c'est le plus riche là où ça été
+[00:45:51] concentré par
+[00:45:52] c'est toi qui a fait le chiffre là de un
+[00:45:53] téléphone dans la poche c'est 70 kg de
+[00:45:55] minerais. C'est ça.
+[00:45:56] Alors pas fait forcément ce calcul là.
+[00:45:57] C'est un truc ça c'est le sac à dos
+[00:45:59] écologique. Ça fait par Alors, il y a
+[00:46:00] pas que les minerais là-dedans. Oui,
+[00:46:02] effectivement là, je pense que alors ça
+[00:46:03] dépend déjà c'est des
+[00:46:04] technopropriétaires. Donc pour savoir
+[00:46:06] s'il y a 35 mg d'or, 30 28 le temps de
+[00:46:08] commencer à essayer de savoir déjà raté.
+[00:46:11] Mais l'ordre de grandeur, les l'ordre de
+[00:46:12] grandeur, c'est qu'effectivement euh
+[00:46:14] pour un smartphone euh euh peut-être oui
+[00:46:17] de de de allez 100 150 g, je sais pas ou
+[00:46:20] 200 g, tu vas avoir 100 150 kg de
+[00:46:23] matière mobilisée. Dans ces matières, il
+[00:46:25] y a effectivement les minerais, donc les
+[00:46:27] résidus miniers de de la partie non
+[00:46:29] métallique que tu as pas utilisé et puis
+[00:46:32] euh les énergies fossiles que tu as
+[00:46:34] mobilisé euh faire
+[00:46:36] pour alors Ouais. ou exactement. Bah
+[00:46:38] tiens pour fabriquer ça là, on en parle.
+[00:46:40] Je sais pas c'est c'est du silicium
+[00:46:41] métal. Bon ben voilà, il faut à un
+[00:46:42] moment bah il faut enlever l'oxyde du
+[00:46:44] silicium. En fait, on parle du quartz,
+[00:46:46] c'est de l'oxyde voilà de c'est de
+[00:46:47] l'oxyde de silicium et pour le
+[00:46:49] transformer en silicium et ben on a rien
+[00:46:51] trouvé tellement mieux à date que de
+[00:46:53] l'accrocher avec du carbone. D'accord.
+[00:46:55] Et comme ça ça fait CO2 qui part d'un
+[00:46:57] côté et puis le la partie métallique ser
+[00:46:59] de l'autre ça marche que tu concentres
+[00:47:01] et ça et après oui alors ça donne si tu
+[00:47:04] pars de quartz pur, tu vas obtenir du
+[00:47:06] silicium quasi pur. Là c'est peut-être
+[00:47:07] 98 %. Et alors ensuite, il y a des des
+[00:47:10] questions de pureté de pureté de de
+[00:47:13] métaux ou de on parle aussi de pureté
+[00:47:16] d'aliage, ce qui est un peu bizarre
+[00:47:17] parce qu'un alliage, c'est un mélange
+[00:47:18] par définition mais c'est en fait et
+[00:47:19] bien finalement le le degré de voilà
+[00:47:22] d'incertitude que tu vas avoir sur des
+[00:47:23] éléments trac d'autres trucs
+[00:47:25] indésirables et qui peuvent voilà venir
+[00:47:28] un peu impacter ta performance. Et donc
+[00:47:30] pour des silicium par exemple, bah soit
+[00:47:31] tu utilises ça sous forme de féroilicium
+[00:47:34] pour des alliages euh que tu vas mettre
+[00:47:35] ça avec de l'aluminium euh par exemple
+[00:47:37] dans des dans l'aéronautique, des trucs
+[00:47:39] comme ça. Bon là tu as pas besoin d'une
+[00:47:40] voilà 98 99 % c'est très bien. Puis
+[00:47:43] quand tu vas faire du silicium
+[00:47:44] photovoltaïque et ben là il te faut
+[00:47:46] alors je sais plus c'est du 6 je crois 6
+[00:47:49] ou 7 donc ça veut dire 99,999
+[00:47:51] cette fois. Et puis quand tu vas faire
+[00:47:53] du silicium électronique, là c'est 11 ou
+[00:47:55] 12 fois, je sais pas, faudra faire du
+[00:47:57] fact checking, je vais me tromper. Mais
+[00:47:58] et donc pour faire ça et ben là, il y a
+[00:48:00] un énorme boulot. Il y a un énorme
+[00:48:02] boulot puis faut lutter contre
+[00:48:03] l'entropie. Faire pour faire un wafer de
+[00:48:05] de de CPU ou de GPU, il faut avoir
+[00:48:09] Ah, il faut s'accrocher. Ouais, c'est
+[00:48:11] c'est beaucoup des de produits
+[00:48:12] chimiques, c'est beaucoup d'énergie. On
+[00:48:14] va rechauffer, refroidir pour extraire
+[00:48:16] des les les impuretés.
+[00:48:18] faire des lingots,
+[00:48:19] on va utiliser des des des gaz pour
+[00:48:21] déposer des trucs ensuite sur le sur le
+[00:48:23] sur les sur les wfers, sur le substrat.
+[00:48:25] Donc là, il y a plein de choses qui vont
+[00:48:26] être mis en œuvre. Et donc effectivement
+[00:48:28] l'équivalent énergie en en pétrole, en
+[00:48:31] fiou lourd, en charbon et cetera qu'on
+[00:48:33] utilisé dans tous les dans tout le
+[00:48:35] process pour transformer des produits
+[00:48:37] chimiques et cetera, et bien ça
+[00:48:38] représente le reste des kilogrammes des
+[00:48:40] des 100 ou 150 kg de du sac à dos
+[00:48:42] écologique du smartphone.
+[00:48:43] Parce que moi, j'ai vu une photo
+[00:48:44] récemment et je me suis soupçonné pas,
+[00:48:46] mais tu sais, on pense que le lor c'est
+[00:48:48] encore des pépites qu'on va graver puis
+[00:48:49] on prend des minerais, on casse en
+[00:48:50] petits morceau et on trouve les pépites
+[00:48:52] et voilà. En fait, c'est devenu chimique
+[00:48:53] maintenant. En fait, on broie tout et
+[00:48:55] puis on l'extrait, on broie strictement
+[00:48:58] tout. C'est des produits chimiques pour
+[00:48:59] verre en faire en sorte de séparer les
+[00:49:01] différents métaux
+[00:49:01] et la machine qui broie, enfin le je
+[00:49:03] sais pas comment elle s'appelle, c'est
+[00:49:04] incroyable.
+[00:49:06] Comment un grinder.
+[00:49:07] Ouais, le grinder ou le grinder machin.
+[00:49:08] Tu vois la photo comme ça, tu fais "Oh,
+[00:49:09] OK, c'est une machine." Et après on te
+[00:49:11] montre un tout petit truc [rires] à
+[00:49:12] côté, c'est un camion 35 tonnes. La
+[00:49:14] machine, elle est mais gigantesque.
+[00:49:16] Ah oui oui oui, je oui oui, je
+[00:49:19] c'est c'est les camions dans les trucs
+[00:49:20] d'Australie là, les trucs comme ça. Et
+[00:49:22] tu as l'impression que c'est Ouais,
+[00:49:23] c'est un camion ben en fait. Le camion
+[00:49:24] ben il fait 100 m de large à côté. Pas
+[00:49:27] tout à fait mais c'est assez oui le pneu
+[00:49:29] euh dépasse la hauteur des trucs euh
+[00:49:31] mais en fait oui c'est 400 tonnes de
+[00:49:32] charge utile. 350 à 400 tonnes de charge
+[00:49:34] utile. Donc
+[00:49:35] donc le truc en tout à charge fait 550
+[00:49:37] tonnes un truc comme ça. Donc
+[00:49:38] effectivement c'est une belle b c'est
+[00:49:40] énorme et tu voisas un petit camion et
+[00:49:41] tuas ça à côté tu fais c'est quoi ça
+[00:49:43] c'est le camion tu fais ah mince donc on
+[00:49:45] se rend pas compte un peu de c là mais
+[00:49:47] en fait là aujourd'hui parce que
+[00:49:48] l'aspect matériaux il y a énormément de
+[00:49:49] promesses qui sont faites sur la
+[00:49:50] construction de data center
+[00:49:52] sur les voitures électriques que on va
+[00:49:54] tout électri en Chine là il y a
+[00:49:56] énormément de constructeurs Tesla le
+[00:49:58] premier avait relancé la la mode un peu
+[00:49:59] dessus enfin aujourd'hui est-ce que
+[00:50:02] c'est faisable tout ça ces promesses
+[00:50:04] est-ce que enfin tu vois en l'état
+[00:50:06] actuel des connaissances et des process
+[00:50:08] parce que peut-être qu'on va trouver un
+[00:50:09] truc demain qui va changer mais là en
+[00:50:10] fait on on ment aux gens ou est-ce que
+[00:50:13] alors ça en fait oui alors
+[00:50:15] il est en train de faire son son c un on
+[00:50:19] peut on peut
+[00:50:20] ça c'est le joue pour
+[00:50:23] mais pour l'instant j'en sais rien non
+[00:50:24] mais ce que je veux dire quand quand tu
+[00:50:25] sais quand pourquoi je dis ça c'est 1847
+[00:50:29] 1852 la la grande folie des chemins de
+[00:50:31] fer en Angleterre ils avaient promis des
+[00:50:34] des milliers de kilomètres de chemin de
+[00:50:35] fer. problème, c'est qu'ils avaient le
+[00:50:37] capital a jamais été délivré. Il y a 40
+[00:50:39] % qui a jamais été fait parce qu'ils
+[00:50:41] étaient même pas capables d'avoir
+[00:50:43] l'industrie de faire pour le faire, tu
+[00:50:45] vois.
+[00:50:46] Donc ce que je veux dire là quand ils
+[00:50:47] promettent des autant de data center,
+[00:50:49] est-ce que tu vois
+[00:50:50] moi je pense que c'est un peu la même
+[00:50:50] chose. Oui, il y a un phénomène de bull
+[00:50:52] de toute façon lié aux effets d'annonce.
+[00:50:54] On a débarré làdessus. Voilà, c'est donc
+[00:50:57] [rires]
+[00:50:57] des data center qui font plusieurs gigw
+[00:50:59] de puissance. Bon, ça commence à voilà
+[00:51:02] en France la le total je crois installé
+[00:51:05] de puissance c'est 100 c'est 100 GW quoi
+[00:51:06] à peu près hein. Donc 50 et quelques de
+[00:51:08] nucléaire et puis le reste 60
+[00:51:12] réacteurs mais ils sont pas tous 1 GW.
+[00:51:14] Il y en a des 900 et des 900 MW et 1,3.
+[00:51:17] Mais voilà, c'est c'est ça commence à se
+[00:51:19] voir quoi, hein. Donc je veux dire,
+[00:51:20] c'est ça va être quand même difficile de
+[00:51:21] faire tout ça déjà. Rien que d'un point
+[00:51:23] de vue énergétique, rien que de se dire
+[00:51:25] le temps de tirer les câbles pour aller
+[00:51:26] connecter et d'avoir de quoi produire
+[00:51:27] derrière et même avec de la puissance
+[00:51:29] solaire, je sais pas quoi. Parce que
+[00:51:31] aujourd'hui, c'est ça qu'il disent hein,
+[00:51:32] c'est que c'est pas grave, on va faire
+[00:51:33] du solaire avec des batteries derrière
+[00:51:35] hein. Et c'est ça, elles arrivent hein,
+[00:51:37] elles sont au Californie, elles sont au
+[00:51:38] les rac de batterie sont là. Donc data
+[00:51:40] center, appareil mobile ou batterie,
+[00:51:42] c'est quoi les métaux qui sont en jeu
+[00:51:44] éliminerai ? tu as plein de de de choses
+[00:51:45] différentes. Alors pour les les
+[00:51:46] batteries euh on va dire que c'est euh
+[00:51:49] typiquement le lithium et puis d'autres
+[00:51:52] métaux de la cathode ça dont le mix peut
+[00:51:54] varier qui peut être nickel, cobalt euh
+[00:51:59] manganèise, voilà essentiellement euh tu
+[00:52:02] as tu as aussi du graphite. Donc ça
+[00:52:03] c'est voilà, c'est du carbone pur mais
+[00:52:05] sous une forme voilà qu'il faut aussi
+[00:52:06] aller chercher, qu'il faut aussi aller
+[00:52:07] miner pour des différentes raisons. on
+[00:52:09] va pas le produire à partir de de suit
+[00:52:11] de cheminé euh encore pour des histoires
+[00:52:13] de pureté et tout ça. Euh bon voilà, ça
+[00:52:16] c'est la c'est c'est la base et
+[00:52:18] effectivement je pense que la limite euh
+[00:52:23] en en ressources elle vient sans doute
+[00:52:25] plus de gros usages comme ça. Enfin,
+[00:52:27] c'est plus la c'est sans doute plus les
+[00:52:29] voitures que le numérique par exemple,
+[00:52:30] même si effectivement ça va être assez
+[00:52:31] massif ce qu'il y a dans des cartes et
+[00:52:33] cetera, mais
+[00:52:34] les voitures parce que les batteries
+[00:52:35] parce qu'en fait en poids si tu veux,
+[00:52:37] c'estd que le quand tu regardes ce qui a
+[00:52:38] la progression quand même effectivement
+[00:52:41] hallucinante de l'extraction des
+[00:52:42] ressources aujourd'hui le métabolisme de
+[00:52:44] l'humanité c'est
+[00:52:46] à peu près 110 milliards de tonnes.
+[00:52:48] C'est 100 c'est 106 en 2023
+[00:52:50] 110 milliards de tonnes. On est 8
+[00:52:51] milliards.
+[00:52:51] Ça fait 13 tonnes. Ouais. 12 13 tonnes
+[00:52:54] par personne. Voilà.
+[00:52:56] par personne par an.
+[00:52:57] Ouais,
+[00:52:57] il y a un bon régime à faire là.
+[00:52:58] Bon, alors tu Ouais. Alors moi qui ess
+[00:53:00] de perdre 5 kg tu
+[00:53:02] alors il y a 13 ton enlever aussi
+[00:53:03] [rires]
+[00:53:05] on est ah c'est pas 13 tonnes de méoc
+[00:53:06] c'est c'est tout inclus donc c'est le
+[00:53:08] blé et les résidus de blé c'est le sable
+[00:53:12] les granulas pour faire les routes pour
+[00:53:14] faire les maison c'est les métaux
+[00:53:15] effectivement et puis d'autres voilà
+[00:53:19] les énergies fossiles voilà en gros et
+[00:53:21] quand tu fais tout ça vo donc ça c'est
+[00:53:22] ça a triplé en 30 40 anoubler
+[00:53:26] peut-être à nouveaux on sait pas trop ça
+[00:53:28] dépend des taux de croissance et de
+[00:53:29] plein de choses. Bon, cette extraction
+[00:53:32] massive
+[00:53:34] euh elle n'est pas liée à à la
+[00:53:36] numérisation du monde, elle est d'abord
+[00:53:38] liée à l'urbanisation du monde. C'est ça
+[00:53:42] les gros volumes d'abord auquel s'ajoute
+[00:53:44] la motorisation du monde.
+[00:53:46] Donc faire des maisons, faire des
+[00:53:48] voitures,
+[00:53:48] voilà, auquel et auquel s'ajoute ensuite
+[00:53:51] la numérisation effectivement du monde.
+[00:53:53] C'est si je prends par métal comme le
+[00:53:54] nickel, moi quand j'ai commencé à
+[00:53:56] m'intéresser à à tous ces trucs il y a
+[00:53:57] une vingtaine d'années, alors évidemment
+[00:53:59] les chiffres sont plus il faut toujours
+[00:54:00] les mettre à jour parce qu'avec à une
+[00:54:01] croissance de 3 4 5 % par an, tu tu
+[00:54:03] perds vites le pied avec l'exponentiel.
+[00:54:05] Bon quand j'ai commencé à m'intéresser à
+[00:54:07] ça, le nickel c'était 1 million de
+[00:54:08] tonnes à comparé au vin du cuivre tout à
+[00:54:10] l'heure. 1 million de tonnes par an
+[00:54:12] c'est la production annuelle.
+[00:54:13] Aujourd'hui, c'est la production de
+[00:54:14] l'Indonésie.
+[00:54:15] Ah oui [rires]
+[00:54:17] et la production totale de nickel c'est
+[00:54:19] 3 millions de tonnes. Et quand tu
+[00:54:20] regardes où où va ce nickel aujourd'hui,
+[00:54:23] il va pas dans les batteries. Il y va un
+[00:54:25] peu bien sûr et puis on anticipe une
+[00:54:27] très forte progression mais pour
+[00:54:28] l'instant c'est il va dans l'inox. Et
+[00:54:30] l'inox ça sert à faire à quoi ? Ça sert
+[00:54:32] à faire des des rampes des sereries, ça
+[00:54:34] sert à faire de l'agroalimentaire, ça
+[00:54:36] sert à faire des usines chimiques, ça
+[00:54:38] sert à faire voilà, c'est c'est vraiment
+[00:54:40] cette ce développement du monde qui
+[00:54:42] pousse le truc. Donc pourquoi je je mets
+[00:54:43] cette intro ? parce qu'évidemment je je
+[00:54:44] prêche pas pour ma chapelle en disant ça
+[00:54:46] parce qu'évidemment je dis le numérique
+[00:54:47] attention la matérialité du numérique et
+[00:54:49] tout c'est terrible. C'est quand même
+[00:54:50] que voilà quand on prend des métaux très
+[00:54:52] emblématiques du numérique, allez j'en
+[00:54:54] prends un comme ça au hasard, le tental,
+[00:54:56] j'aime bien moi le tantal parce que
+[00:54:57] d'abord c'est ça c'est lié au coltan le
+[00:55:00] le le le le donc Colombo tantalite c'est
+[00:55:03] le miner deum et de Tal c'est un des
+[00:55:05] minerais de sang c'est un des minerais
+[00:55:07] de conflit de l'Afrique de l'Afrique des
+[00:55:09] grands c'est con quoi c'est Brésil
+[00:55:14] Républ
+[00:55:16] de la RDC donc voilà donc avec des des
+[00:55:19] des pays pays comme le Rwanda qui sont
+[00:55:21] exportateurs de tental mais ils ont pas
+[00:55:22] de mine. Enfin bon voilà ce genre de
+[00:55:23] truc là sympa.
+[00:55:24] Tiens c'est drôle.
+[00:55:24] Oui c'est
+[00:55:25] bizarre tiens la Suisse elle vend du
+[00:55:27] chocolat là ou pas de cacao hein.
+[00:55:28] Voilà voilà donc le tental c'est un
+[00:55:29] c'est un voilà il est utilisé notamment
+[00:55:31] dans dans les dans les
+[00:55:33] microcondensateurs donc voilà pour les
+[00:55:35] petites les petits cylindres quoi qu'on
+[00:55:37] a sur les cartes électroniques pour
+[00:55:38] charger décharger un peu de voilà. Bon,
+[00:55:40] c'est très efficace en fait parce que ça
+[00:55:42] a permis de miniaturiser. C'est une
+[00:55:44] histoire de performance tout ça. Avant
+[00:55:46] dans les années 70 du temps de Midos et
+[00:55:48] DJ Forester, les les les condensateurs,
+[00:55:51] ils étaient au papier buvard et à
+[00:55:52] l'aluminium.
+[00:55:53] Ouais.
+[00:55:54] C'est vachement plus disponible mais ils
+[00:55:56] étaient un peu plus gros et donc le
+[00:55:58] smartphone ferait la taille d'une brique
+[00:56:00] quoi. Donc ça serait pas très pratique.
+[00:56:01] 3310 quoi.
+[00:56:02] Voilà. Bon. Ah non mais oui de bon voilà
+[00:56:05] 3310 il est déjà avec la nano
+[00:56:07] électronique quoi quelque part. Mais
+[00:56:08] donc le tental n'est pas utilisé que de
+[00:56:11] que que dans les microcondensateurs, il
+[00:56:12] est aussi utilisé dans des alliages
+[00:56:14] aéronautiques, dans l'armement, voilà,
+[00:56:16] il y a plein d'autres usages. Donc il y
+[00:56:18] a c'est assez rare d'avoir des métaux
+[00:56:20] qui sont vraiment complètement exclusifs
+[00:56:23] ou emblématique des nouvelles
+[00:56:24] technologies. Il y en a le Galium, enfin
+[00:56:25] tout ce qui est un peu optoélectronique,
+[00:56:27] Indium, Galium,
+[00:56:29] Germanium. Voilà, ça là on le trouve
+[00:56:32] effectivement dans les produits WiFi,
+[00:56:33] dans les dans les fibres optiques et
+[00:56:35] cetera, dans les cartes électroniques.
+[00:56:36] Il y a un peu une partie des terres
+[00:56:38] rares effectivement qui va servir plutôt
+[00:56:39] dans les écrans, les lumineophores pour
+[00:56:41] faire les couleurs rouge, bleu. Donc là,
+[00:56:43] on va trouver l'itrium, le gasolinium,
+[00:56:46] le le ropium, des choses comme ça. Il y
+[00:56:48] a différents mix d'oxydes. Encore une
+[00:56:50] fois, les industriels ont chacun un peu
+[00:56:51] leur petites recettes et puis jouent
+[00:56:53] aussi avec les prix parce qu'évidemment
+[00:56:54] tout ça en fonction de des restrictions
+[00:56:56] d'exportation et tout, ça ça peut ça
+[00:56:58] peut jouer. Voilà. Donc en fait du coup
+[00:57:02] la la un moment la question de dire ou
+[00:57:04] là là il va pas y avoir un moment assez
+[00:57:06] de je sais pas quoi de germanium pour
+[00:57:07] toutes les cartes wifi du monde ou je
+[00:57:09] sais pas en fait en réalité voilà c'est
+[00:57:11] ça il va y avoir un jeu complet avec
+[00:57:13] plein d'usages différents.
+[00:57:15] le gadolinium qui sert à faire voilà une
+[00:57:17] couleur verte je crois de mémoire ça
+[00:57:20] c'est aussi un produit de contraste
+[00:57:22] quand tu passes un IRM à l'hôpital
+[00:57:24] donc
+[00:57:25] est-ce qu'il veut la santé ou
+[00:57:26] est-ce que quand on t'arbitre ou pas un
+[00:57:28] moment alors il y a aussi des substituts
+[00:57:30] au au gadinium même en produit de
+[00:57:31] contraste parce qu'il y a des gens qui
+[00:57:32] sont allergiques. Bon, pas tou on peut
+[00:57:34] toujours essayer d'un peu de de jouer
+[00:57:35] là-dessus, mais ce que je veux dire,
+[00:57:37] c'est que le le la contrainte, elle est
+[00:57:39] pas forcément
+[00:57:41] juste matériel en disant on va tomber en
+[00:57:43] panne de tel métal. La vraie limite, la
+[00:57:45] question c'est qu'est-ce que tu es prêt
+[00:57:47] à engendrer comme dégâts ?
+[00:57:50] Comme dégâts
+[00:57:50] comme dégâts environnementaux ? Parce
+[00:57:52] qu'en fait la question c'est plus tu
+[00:57:54] extrait, il y a pas plus il y a pas
+[00:57:56] d'activité plus horrible d'un point de
+[00:57:58] vue environnemental que l'extraction
+[00:58:01] minière, la minérallurgie, c'est-à-dire
+[00:58:03] le traitement des minerais et la
+[00:58:05] métallurgie.
+[00:58:05] Pourquoi ?
+[00:58:06] Parce que parce qu'il va falloir bah des
+[00:58:09] produits chimiques pour concentrer le
+[00:58:11] minerai, il va falloir de l'énergie et
+[00:58:13] souvent de l'énergie fossile pour pour
+[00:58:16] Si j'ai la fusion nucléaire, je peux pas
+[00:58:17] tout découper et c'est gratuit. mais tu
+[00:58:20] l'as pas dans les 30 40 50 prochaines
+[00:58:22] années. Donc la poussée phénoménale
+[00:58:24] d'extraction qui est en train de se
+[00:58:26] présenter parce que l'exponentiel est
+[00:58:27] ainsi fait que dans les 30 prochaines
+[00:58:29] années, on va extraire plus de chacun
+[00:58:31] des métaux de toute la table de MLF que
+[00:58:33] pendant toute l'histoire de l'humanité.
+[00:58:35] Ouais. toute la période qui a précédé à
+[00:58:37] cette poussée extractiviste, voilà, elle
+[00:58:38] va être faite avec des énergies
+[00:58:40] fossiles, elle va être faite avec des
+[00:58:41] produits chimiques dégueulasses parce
+[00:58:42] que tu as une inertie
+[00:58:44] qui fait que est-ce que ce que tu es en
+[00:58:45] train de nous dire c'est que par exemple
+[00:58:47] on dit qu' la Chine a toutes les ter
+[00:58:49] parce que c'est eux qui ont accepté
+[00:58:50] d'avoir la plus de pollution. Ah oui, en
+[00:58:52] en parti alors il y a il y a il y a il y
+[00:58:54] a un mix, il y a il y a des inégalités
+[00:58:55] géologiques. Donc oui, ils ont quand
+[00:58:57] même des voilà et notamment les terres
+[00:59:00] lourdes parce que souvent les terrares
+[00:59:01] légères, elles sont un peu mieux pour
+[00:59:03] des raisons géologiques qui m'échappent,
+[00:59:04] mais voilà, il y a pas de toutes les
+[00:59:06] terres rares euh dans toutes les mines
+[00:59:08] de terre rare. Donc ils sont ils ont
+[00:59:10] quand même un peu une un petit scandale
+[00:59:12] géologique. Mais oui, en en partie bien
+[00:59:14] sûr, ils ont accepté et d'ailleurs ils
+[00:59:16] raffinent des minerais concentrés euh
+[00:59:19] d'autres parties du monde. de cobalt,
+[00:59:21] ils ont pas de quasiment pas de
+[00:59:22] production minière de cobalt mais ils
+[00:59:24] raffinent 70 % du cobalt mondial. Donc
+[00:59:26] oui, bien sûr qu'ils ont accepté d'être
+[00:59:28] non seulement usine du monde, mais aussi
+[00:59:30] métallurgiste du monde
+[00:59:31] parce que la question c'est est-ce qu'on
+[00:59:33] va pas aller un peu comme tu sais je pas
+[00:59:34] dire comme les criquets mais euh on se
+[00:59:36] comporte un peu comme ça mais en fait on
+[00:59:38] prend une techno, retour à la bio,
+[00:59:39] on voit entre toujours retour à la bio,
+[00:59:41] on on va jusqu'au bout de la ressource,
+[00:59:43] le mur il arrive mais on s'en fout quand
+[00:59:44] on voit arriver le mur, on arrête tout
+[00:59:46] et puis on prend une solution de
+[00:59:47] substitution et on va épuiser toutes les
+[00:59:49] solutions de substitution. C'est
+[00:59:50] peut-être pour ça qu'on touche jamais le
+[00:59:51] mur en fait. À date, on n'a pas touché
+[00:59:52] le mur pour pas mal de raisons. D'abord
+[00:59:54] parce qu'il y a eu des progrès
+[00:59:54] technologiques qui permettent
+[00:59:56] effectivement d'aller chercher les
+[00:59:57] choses qu'on savait pas aller chercher
+[00:59:58] avant. On récupère même aujourd'hui des
+[00:59:59] résidus miniers du 20e siècle pour le
+[01:00:02] retraiter parce que maintenant les
+[01:00:03] concentrations et les capacités euh
+[01:00:06] permettent d'aller lécher par rapport à
+[01:00:07] l'yd
+[01:00:08] alors c'est pas du recyclage. Alors non
+[01:00:10] parce que tu
+[01:00:11] c'est une double extraction. Ouais,
+[01:00:12] c'est une deuxième lame d'extraction en
+[01:00:14] disant je peux aller rechercher un truc
+[01:00:15] qui m'intéressait pas à l'époque. Sais
+[01:00:17] tous les petits métaux en fait la
+[01:00:18] vingtaine trentaine de métaux
+[01:00:19] technologiques
+[01:00:20] euh c'était des éléments trac, c'était
+[01:00:22] des impuretés des grands métaux hein
+[01:00:24] jusque il y a 30 40 ans. C'était que
+[01:00:25] dans quelques labos du Cerne et je sais
+[01:00:27] pas où c'est un résidu de l'int de des
+[01:00:30] mines de zing zing et plomb. Ouais, des
+[01:00:32] min plutôt zing que plomb mais voilà le
+[01:00:35] plomb et les zing sont souvent ensemble
+[01:00:36] donc ouais c'est ça
+[01:00:38] et le Galium c'est un résidu de la
+[01:00:39] boxite. que c'est c'est extrait de
+[01:00:41] parce que moi j'ai une question sur le
+[01:00:42] côté un peu tu sais c'est Jean Covici
+[01:00:44] qui dit la sobriété c'est enfin la
+[01:00:45] pauvreté c'est la sobriété subie et
+[01:00:47] qu'au fond mais je prends juste un
+[01:00:49] exemple parce que toi tu fais le chiffre
+[01:00:50] avec les les la quantité d'énergie tu
+[01:00:53] vois 2 % par an mais moi j'ai juste
+[01:00:55] regardé la quantité de de données
+[01:00:56] aujourd'hui on produit stock et copie 20
+[01:00:59] % de données supérieures à l'année
+[01:01:01] précédente tu
+[01:01:02] 20 %
+[01:01:02] 20 % à peu prè 20%
+[01:01:04] ou donc tous les 13 ans on fait x 10 à
+[01:01:06] peu près. En gros, le calcul si tu le
+[01:01:08] pousses au bout l'exponentiel he en 350
+[01:01:10] ans 400 ans, il faut un bit par atome.
+[01:01:13] Ouais. Donc donc ça peut plus marcher.
+[01:01:14] Ouais.
+[01:01:15] Comment ça ça peut plus marcher ? On
+[01:01:16] fera des bits dans Non. Ah ouais. Tiens
+[01:01:18] mais tu vois faut un bit par et et juste
+[01:01:20] la blague, il y a quelqu'un qui a
+[01:01:21] proposé quand il a vu le chiffre, il a
+[01:01:22] proposé pfs fs génial. Tu vois que tu
+[01:01:26] l'idé
+[01:01:27] donc pi c'est ce c'est ce qu'on appelle
+[01:01:28] en mathématique un nombre univers qui
+[01:01:30] potentiellement contient tous les
+[01:01:31] nombres. Donc
+[01:01:32] ta photo de vacances raison,
+[01:01:34] elle existe
+[01:01:36] en BMP tout ça existe
+[01:01:39] platé tout
+[01:01:40] quelque part d'empire il existe une
+[01:01:42] chaîne de caractère qui représente
+[01:01:43] l'actif numérique que tu as voilà
+[01:01:46] faut juste le trouver faut juste le
+[01:01:47] trouver juste
+[01:01:47] faut juste faut juste le trouver
+[01:01:49] c'est la bibliothèque de Borges en fait
+[01:01:50] chosou
+[01:01:51] ou c'est un peu c'est un peu l'idée.
+[01:01:52] Après peut-être en en terme de technique
+[01:01:54] donc mais donc l'idée est dit zéro
+[01:01:56] stockage zéro c'est comme le truc que je
+[01:01:58] dis je dis juste à quel endroit je
+[01:02:00] démarque c'est
+[01:02:01] Ouais tu dis juste à quel octail tu te
+[01:02:02] démarres et dans lequel tu as la chaîne
+[01:02:03] de caractère qui fait que tu as la
+[01:02:04] photo, ton film ton film de vacances
+[01:02:06] tout ça en attendant il y avait l'ADN
+[01:02:08] qui est assez pratique.
+[01:02:09] Alors ça peut être aussi d'ailleurs en
+[01:02:11] France qui fait ça. Ouais mais sauf que
+[01:02:12] si tu en auras besoin un par atome, tu
+[01:02:14] es pas sorti de l'an mais mais en fait
+[01:02:15] si tu veux c'est que la taille de
+[01:02:16] l'index serait plus grosse que le le le
+[01:02:19] registre c'est c'est un peu tu sais
+[01:02:21] quand tu dis une armée infinie de de
+[01:02:24] singes qui tapent sur une machine à
+[01:02:25] écrire de façon infinie vont être
+[01:02:27] capable de tout réécrire Shakespeare
+[01:02:29] mais bon [raclement de gorge] au bout de
+[01:02:30] combien de temps quoi voilà donc si tu
+[01:02:31] veux c'est un peu l'idée
+[01:02:33] c'est un peu l'idée mais j'aimais bien
+[01:02:34] l'idée beauté mathématique de dire mais
+[01:02:36] en fait pi contient déjà toute
+[01:02:38] l'information de l'universa je heurte
+[01:02:39] une limite potentielle je suis alerté me
+[01:02:42] dit la science économique d'ailleurs par
+[01:02:43] le fait que il y a une tension entre
+[01:02:44] l'offre et la demande, le prix monte et
+[01:02:45] je sais pas quoi et donc ça génère de la
+[01:02:46] substitution et il y a des phénomènes
+[01:02:48] comme ça mais et
+[01:02:49] moi je crois qu'il y a quand même une
+[01:02:50] grosse grosse limite. Moi c'est moi ce
+[01:02:52] qui me passionne c'est c'est plutôt les
+[01:02:53] métaux parce qu'il y a aussi plein
+[01:02:54] d'autres types de ressources mais non
+[01:02:56] non non métalliqu mais dans les métaux
+[01:02:58] en fait il il y a quand même un moment
+[01:02:59] ça ça ça fonctionne pas parce que et ben
+[01:03:02] on n pas trouvé tellement de substitut à
+[01:03:05] un certain nombre de trucs quoi.
+[01:03:05] Si on est moins nombreux sur la planète
+[01:03:07] tu peux consommer plus. Bah c'est de
+[01:03:08] population bomb, c'est tu peux chacun
+[01:03:11] peut avoir un hélico peut-être sauf que
+[01:03:13] qui fabrique euh [rires] voilà pour Non
+[01:03:16] mais juste pour info, non mais c'est
+[01:03:17] extrêmement pertinent pas pour les
+[01:03:19] raisons croyez c'est extrêmement
+[01:03:20] pertinent parce que Peter Zan qui un des
+[01:03:21] futurologues qui fait le buzz un peu
+[01:03:23] avec ses livres prédit une stabilisation
+[01:03:25] du nombre de habitants sur terre
+[01:03:27] et que ça va pas être l'explosion
+[01:03:28] prévile déjà voilà
+[01:03:30] non mais après c'est comme tout tu
+[01:03:31] évolues en fait jusqu'à ce que la
+[01:03:33] contrainte
+[01:03:35] pousse en l'autre sens je veux dire on
+[01:03:36] consomme plus de data si les réseaux
+[01:03:38] avaient pas bougé
+[01:03:40] euh bah on aurait des meilleurs
+[01:03:41] compresseurs, tu vois. Euh et maintenant
+[01:03:43] le réseau était resté à ISO réseau débit
+[01:03:46] par exemple pas 3G machin
+[01:03:48] euh il y a des usages qui n'auraient pas
+[01:03:50] existé mais à la fin c'est quand même
+[01:03:52] c'est quand même l'absence entre
+[01:03:53] guillemets, on va dire
+[01:03:54] un réinvestissement l'absence de
+[01:03:56] contrainte qui fait qu'on bah il y a pas
+[01:03:57] de vide quoi. ou mais tu pourrais te
+[01:03:58] dire que de toute façon l'univers est
+[01:03:59] infini donc en fait bah juste on va on
+[01:04:02] va être à humanité constante en nombre
+[01:04:04] de people constante on va se spread tu
+[01:04:06] vois dans justement dans un des azimov
+[01:04:09] qui qui est absolument un des meilleurs
+[01:04:11] azimov c'est une histoire de meurtre sur
+[01:04:13] une planète où ils sont 50 dans la
+[01:04:15] planète tu [rires] vois ils sont 50 sur
+[01:04:16] une planète
+[01:04:18] et et
+[01:04:19] qui lance le lave-vaisselle parce que ça
+[01:04:21] c'est [rires] tu vois
+[01:04:23] d'accord ok d'accord ça fait ça fait
+[01:04:25] partie justement
+[01:04:25] c'est chiant parce que tous les jours ah
+[01:04:27] encore toi
+[01:04:28] D'ailleurs, ça fait partie du cycle des
+[01:04:29] robots, hein, mais c'est c'est de
+[01:04:30] Azimof. Et c'est très très rigolo parce
+[01:04:32] que justement, il te dit "Bah en fait,
+[01:04:35] bah la bouffe, elle est fait par des
+[01:04:36] robots." Enfin, il y a rien en fait. Il
+[01:04:37] y a les 50 gars, ils ont chacun un 50e
+[01:04:40] de planète gigante.
+[01:04:42] Et ben justement, c'est exactement, il y
+[01:04:44] a un vrai problème de misanthropie et
+[01:04:45] justement bah de qui a été capable de de
+[01:04:47] de faire un meurtre. Euh je vous raconte
+[01:04:49] pas mais lis
+[01:04:49] Ah oui ben bah oui du coup
+[01:04:50] mais tu vois et justement il arrive en
+[01:04:52] disant bah quand tu peux plus faire
+[01:04:54] augmenter les ressources en fait tu tu
+[01:04:56] tu décrois la population par ressource
+[01:04:58] tu vois. Donc comme ça on
+[01:04:59] mais c'est intéressant parce que tu vois
+[01:05:00] il y a il y a un truc quand même c'est
+[01:05:01] il y a euh les on va dire les les
+[01:05:04] progrès, on va dire euh al pas le avec
+[01:05:07] un grand P mais en tout cas les progrès
+[01:05:08] voilà d'ingénierie de voilà on va dire
+[01:05:12] le sens de la flèche quoi, tu vois. Mais
+[01:05:13] encore une fois qui est pas
+[01:05:15] enfin qui est pas gratuit quoi il est il
+[01:05:17] est gagné. Euh mais après à un moment
+[01:05:19] donné comme on se automate tu vois et et
+[01:05:22] là c'est compliqué. On le voit déjà dans
+[01:05:25] l'IA avec des choses qui sont enfin je
+[01:05:26] te parle dans mon domaine donc c'està
+[01:05:28] dire tu vois l'ingénierie où en fait il
+[01:05:30] y a des choses où là clairement le
+[01:05:31] facteur limitant c'est la vitesse des
+[01:05:32] électrons
+[01:05:33] h
+[01:05:33] donc tu vois c'est pas un nouvel
+[01:05:36] technologie machin c'est une nouvelle
+[01:05:37] façon de faire qu'il va falloir
+[01:05:38] inventer.
+[01:05:38] Tu es pas un bver
+[01:05:41] c'est hallucinant. Une des premières
+[01:05:42] questions que j'ai sur Keyber, c'est
+[01:05:45] c'est quoi la latence que tu peux avoir
+[01:05:47] euh entre Paris et [rires]
+[01:05:50] et non là c'était et Bingalor c'était
+[01:05:52] New York et Bingalor. Je dis bah voilà
+[01:05:54] en local on est capable de faire on est
+[01:05:56] capable de faire mais à un moment tu
+[01:05:57] vois
+[01:05:57] la vitesse de la lumière tu
+[01:05:59] bah non plutôt de tiers de vitesse de la
+[01:06:00] lumière parce que quand même dans les
+[01:06:01] fibres optiques vit
+[01:06:04] alless de la lumière
+[01:06:05] ils ont tiré des câbles spécifiques
+[01:06:07] dans dans l'océan Atlantique pour du
+[01:06:10] high frequency trading ou
+[01:06:11] pour gagner quelques milles mais un
+[01:06:13] moment mec tu es limité par
+[01:06:15] mais tu sais qu'il s'installait à côté
+[01:06:17] des centres justement parce qu'un moment
+[01:06:19] donné mais là typiquement c'est hyper
+[01:06:20] intéressant le New York Bangalore par
+[01:06:23] exemple exemple bah quoi que tu fasses
+[01:06:26] ça sera au max la vitesse de la lumière
+[01:06:28] Paris si neige crois de noir c'était 250
+[01:06:30] mseondes à la vitesse de la lumière
+[01:06:33] donc tu sais c'était la phras
+[01:06:36] sauf que tu peux dire on va faire de
+[01:06:37] l'intrication quantique non
+[01:06:38] ouais
+[01:06:39] ah [rires]
+[01:06:40] oui non mais bien sûr
+[01:06:42] bien sûr mais là tu vois en fait ce qui
+[01:06:44] est intéressant moi ce qui m'intéresse
+[01:06:45] dans cette histoire c'est que on n plus
+[01:06:47] du coup c'est un peu mon antidote si tu
+[01:06:48] veux quand quand je quand je lis des
+[01:06:50] choses et tout c'est que euh souvent on
+[01:06:53] va dire les précepts de la de la de la
+[01:06:55] physique, ils ont été étudiés bah voilà
+[01:06:57] par la science quoi. Moi le dans le cas
+[01:06:59] mon ma confrontation, on va dire avec la
+[01:07:01] limite fondamentale des matériaux,
+[01:07:03] c'était sur le cas du plutonium alors
+[01:07:04] 238 je crois ou 239, un des deux
+[01:07:08] que je considère être le j'appelle ça
+[01:07:10] moi le le god matériel quoi parce que tu
+[01:07:12] vois il a les propriétés parfaites pour
+[01:07:13] un pour faire bon bref des des
+[01:07:16] générateurs à radio isotope
+[01:07:18] et j'étais voilà problème réglé tu mets
+[01:07:21] ça toc ça chauffe ça chauffe garantie tu
+[01:07:23] fais des RTG ça s'appelle ceux qui iront
+[01:07:25] voir RTG euh et puis je regarde Regardez
+[01:07:28] la production totale des États-Unis au
+[01:07:30] sommet du programme nucléaire, c'était
+[01:07:32] quelque chose comme 10 kg ou 50 [rires]
+[01:07:34] kg par an.
+[01:07:36] Ah merde.
+[01:07:37] Ah dommage. Je crois que je crois que a
+[01:07:39] créé un peu d'or à partir du plomb il y
+[01:07:40] a pas trop
+[01:07:41] les alimistes pensaient créer le plomb.
+[01:07:42] Ils ont réussi alors sauf que je crois
+[01:07:43] que c'est du coup c'était un radioactif
+[01:07:45] donc il s'est immédiatement [rires]
+[01:07:47] il a répété. Mais ouis.
+[01:07:48] Justement une dernière question mais moi
+[01:07:50] c'est JBIB quand tu disais oui les gens
+[01:07:52] ils pensent que on il te demandent
+[01:07:53] d'aller plus vite que la lumière. Tu
+[01:07:54] sais, c'est Einstein qui disait il y a
+[01:07:55] deux choses infinies c'est
+[01:07:58] l'univers la connerie humaine et encore
+[01:08:00] l'univers. Je suis pas complètement sûr
+[01:08:01] quoi mais voilà c'est un peu ça
+[01:08:03] mais c'est même pas c'est même pas je
+[01:08:04] suis pas d'accord c'est pas de la
+[01:08:05] connerie en fait c'est pas ça c'est
+[01:08:07] Einstein il a il a fait il a fait plus
+[01:08:09] de citation que que de possible
+[01:08:11] c'est très compliqué à comprendre la
+[01:08:13] vitesse de lumière dire que en fait
+[01:08:14] oui oui c'est très très gênant tu vois
+[01:08:16] moi moi je me suis fait je me suis fait
+[01:08:19] 2 jours de cours sur la relativité
+[01:08:22] restreinte puis général la restreinte
+[01:08:23] franchement ça va franchement ça va
+[01:08:26] c'est des maths mais quand tu arrives
+[01:08:27] dans le truc général et en fait tu tu
+[01:08:29] mais tu dis mais non mais c'est pas vrai
+[01:08:30] c'est pas possible en fait toi quand tu
+[01:08:32] as cette courbure
+[01:08:34] qui est pas vraiment une courbure
+[01:08:35] d'ailleurs et quand on t'explique
+[01:08:37] comment ça marche un trou noir et tu
+[01:08:38] fais non c'est pas possible et là tu
+[01:08:40] recommences et et franchement ce qui
+[01:08:42] intéressant c'est que ça part de de
+[01:08:43] d'expérience pensées qui sont plutôt
+[01:08:44] simples hyper simple
+[01:08:45] c'est que quand tu quand tu es sur le
+[01:08:47] cheval de la vitesse de la lumière et
+[01:08:48] ben la vitesse de la lumière va à la
+[01:08:50] vitesse de la lumière et donc là il faut
+[01:08:51] il faut équation on fera un épisode
+[01:08:54] dédié à la relativité générale. Der une
+[01:08:56] dernière question. Si on devait
+[01:08:57] redémarrer la stack matériaux, si on
+[01:09:00] devait repartir au lieu de partir parce
+[01:09:01] que toi un peu il y a cette idée, on a
+[01:09:03] fait des matériaux trop complexes, trop
+[01:09:05] mélangés, qu'on peut pas recycler. Tu
+[01:09:06] vois, il y a un peu cet aspect là, ce
+[01:09:07] que tu décris dans la BD.
+[01:09:09] Euh et donc ce qui fait que c'est pas
+[01:09:10] recyclable. Et donc pour gagner quelques
+[01:09:11] pourcent, on a tout foutu en l'air. On
+[01:09:13] doit jeter le truc. En tout cas, c'est
+[01:09:15] pas recyclable. Si on devait euh
+[01:09:17] reimaginer un plan de 30 ou 40 ans en
+[01:09:19] l'état des connaissances et des actuels,
+[01:09:21] c'est quels sont les les les comment
+[01:09:24] dire les voies industrielles ou les
+[01:09:25] voies matériaux euh à prendre, ce serait
+[01:09:28] quoi ?
+[01:09:28] Bah c'est ça qui est fabuleux, c'est
+[01:09:29] qu'en fait on aurait tous les moyens
+[01:09:30] techniques de faire un abattement
+[01:09:32] incroyable de nos besoins. Euh allez
+[01:09:35] juste un exemple parce que
+[01:09:36] Ouais. Quel ordre ? Ouais.
+[01:09:38] Ah je moi je pense c'est facteur 10 même
+[01:09:41] peut-être plus. Regarde par exemple tout
+[01:09:42] à l'heure on disait "Est-ce qu'il va y
+[01:09:43] avoir assez de cobalt de nickel ?
+[01:09:46] de de lithium dans les batteries de
+[01:09:47] voiture. Bah d'abord, j'en construis
+[01:09:48] combien ? Autant qu'aujourd'hui ou pas ?
+[01:09:50] Parce que est-ce qu'elles durent la même
+[01:09:52] durée seulement 10 ans ou est-ce
+[01:09:54] qu'elles peuvent durer plus ? Un moteur
+[01:09:55] électrique, c'est inusable par rapport
+[01:09:56] au moteur thermique. Est-ce qu'on peut
+[01:09:58] les partager ces voitures ou est-ce
+[01:09:59] qu'on les partage pas ? Elles font quel
+[01:10:01] poids ? Elles ont quelle autonomie ? En
+[01:10:03] faisant ça, tu abat, tu abat. Mais tuas
+[01:10:05] tu as littéralement un facteur au moins
+[01:10:06] 10 juste entre la voiture qui fait 2
+[01:10:08] tonnes et la voiture qui fait 800 kg et
+[01:10:10] celle qui peut rouler 500 km avant de se
+[01:10:12] recharger et celle qui peut se recharger
+[01:10:13] seulement en qui a besoin de se
+[01:10:15] recharger tous les 150 km. Donc le
+[01:10:17] quotidien entre les deux, c'est pas très
+[01:10:19] dur. L'ingénieur, il sait hein, c'est
+[01:10:20] proportionnel au poids à peu près puis
+[01:10:22] au nombre de kilomètres que tu peux
+[01:10:23] faire. Donc c'est tu as un facteur 10.
+[01:10:24] Et puis une voiture, elle est utile que
+[01:10:25] entre
+[01:10:26] et puis après est-ce que tu la partages
+[01:10:28] et combien de temps elle dure ? Donc en
+[01:10:29] fait tu asas tuasas tu as un empilement
+[01:10:30] possible comme ça. Regarde sur la juste
+[01:10:32] sur le sur les télécom par absence de
+[01:10:35] contrainte c'est que tu le fais parce
+[01:10:36] que l'instant parce qu'il y a un marché
+[01:10:38] pour ça et que les gens sont regarde
+[01:10:40] regarde regarde par exemple l'industrie
+[01:10:42] l'industrie de de des télécomz
+[01:10:45] marrant parce que chacun a son réseau.
+[01:10:47] On a organisé la concurrence comme ça.
+[01:10:49] Super. C'est grâce à la loi de mour he
+[01:10:50] ça coûte pas cher en fait tous ces
+[01:10:51] produits de plus en plus. C'est la seule
+[01:10:53] industrie de réseau qui se permet
+[01:10:54] d'avoir plusieurs réseaux parallèles. Tu
+[01:10:56] as pas plusieurs tuyaux d'eau qui
+[01:10:57] rentrent chez toi pour choisir ton
+[01:10:58] prestateur. Tu as pas plusieurs
+[01:11:00] plusieurs trucs de train d'autoroute,
+[01:11:02] d'électricité, des égouts. C'est le
+[01:11:04] seul. On s'est permis parce que c'était
+[01:11:07] quelque part cher parce qu'on a fait
+[01:11:09] parce qu'on pouvait dire on en étale
+[01:11:11] partout, on y va, on installe. Tu
+[01:11:12] pourrais avoir un unique réseau d'accès
+[01:11:13] télécom mutualisé sur lequel tous les
+[01:11:15] opérateurs montraient le communiste ?
+[01:11:19] [rires]
+[01:11:19] Pas du tout parce que c'est la question
+[01:11:21] ra sans le communisme c'est probablement
+[01:11:23] que c'est probablement que ça ça se
+[01:11:24] ferait si on était contraint à le faire
+[01:11:26] enfin contraint au sens pas
+[01:11:28] mais paron physique
+[01:11:30] techniquement tu peux le faire je pense.
+[01:11:31] Alors après checké par les gens qui
+[01:11:33] bossent chez Orange et machin mais moi
+[01:11:34] j'ai discuté avec des gens de ces
+[01:11:36] opérateurs là qui étaient d'ailleurs
+[01:11:37] mari de l'empilement 2G 3G 4G 5G parce
+[01:11:40] que tu ne substitu pas tu empiles
+[01:11:41] toujours. Ça c'est l'histoire du monde
+[01:11:42] he
+[01:11:43] après la 2G la 3G à quoi ça sert
+[01:11:44] aujourd'hui ? Attention, attends, elle
+[01:11:47] est en train d'être décommissionné he
+[01:11:48] Ouais. Ouais. Plus peut-être la 3G avant
+[01:11:51] la 2G d'ailleurs parce que la 2G il a
+[01:11:52] les ascenseurs et plein de trucs comme
+[01:11:53] ça qui sont ils sont très embêté pour
+[01:11:55] pour démonter enfin pour remplacer en
+[01:11:58] fait.
+[01:11:59] Euh mais alors oui donc c'est un exemple
+[01:12:01] de de voilà de de sobriété si tu veux de
+[01:12:02] dire tu peux empiler. Donc je pense que
+[01:12:03] le facteur 10 moi j'ai aucun souci avec
+[01:12:05] ça mais peut-être plus que ça. Qu'est-ce
+[01:12:07] qu'il faut faire ? Des objets moins
+[01:12:08] complexes plus réparables. En fait une
+[01:12:11] fois que tu as extrait ta ressource ça
+[01:12:12] va mal se passer en fin de vie. Ça va
+[01:12:15] être terrible. Pourquoi ? Parce qu'en
+[01:12:16] fait tout est utilisé enfin il y a
+[01:12:19] beaucoup de choses qui sont utilisées
+[01:12:19] sous forme d'alliage, de mélange en
+[01:12:21] toute petite quantité. Et là, tu as des
+[01:12:23] milliers d'allages différents, mais tu
+[01:12:25] peux pas avoir des milliers de d'usines
+[01:12:26] métallurgiques pour recycler
+[01:12:27] correctement chaque truc différent. Donc
+[01:12:28] tu perds les ressources, c'estàd
+[01:12:30] qu'elles sont mélangées avec des aciers
+[01:12:32] de bas de gamme et qui elles vont être
+[01:12:33] capturées pour toujours dans des ronds à
+[01:12:35] béton, dans du ferraillage de bâtiments.
+[01:12:37] Ton Indium, ton éodîm dont on parlait
+[01:12:39] tout à l'heure, tes petits câbles de
+[01:12:41] cuivre de ta voiture en fait la voiture
+[01:12:43] va être broyée, on va passer tout ça au
+[01:12:45] four électrique et en fait ça va rester
+[01:12:47] dans l'acier parce qu'on va pas on a on
+[01:12:49] a aucune pertinence économique et
+[01:12:50] technique à essayer de réextraire le
+[01:12:52] truc. Donc en fait même pour un
+[01:12:55] smartphone c'est pareil, on va broyer la
+[01:12:56] carte électronique, on va broyer
+[01:12:58] l'écran.
+[01:12:59] Si on récupère des métaux précieux,
+[01:13:01] palladium or,
+[01:13:01] mais on récupère parce qu'on a pas le
+[01:13:03] choix ou parce que c'est parce que c'est
+[01:13:05] rentable.
+[01:13:05] Voilà, c'est ça
+[01:13:06] parce que on va retrouver parce qu'on va
+[01:13:07] être capable de l'extraire à un prix qui
+[01:13:09] va être vendable sur le marché avec le
+[01:13:11] même degré de pureté. Et donc en fait ça
+[01:13:13] concerne peut-être allez 5 10 15 métau
+[01:13:16] sur les 40 que contient le smartphone.
+[01:13:17] Donc en fait le gâi, il est phénoménal.
+[01:13:19] Donc ce qu'il faut faire, c'est non
+[01:13:21] seulement essayer d'incorporer des
+[01:13:22] choses moins complexes, mais surtout que
+[01:13:24] ces choses soient le plus réparable
+[01:13:25] possible. Donc ça veut dire des
+[01:13:27] questions de modularité, de standard. Tu
+[01:13:29] as des pièces, tu as des composants, tu
+[01:13:30] as des trucs qui s'usent, tu en as
+[01:13:32] d'autres qui suusent pas. On peut faire
+[01:13:33] du remanufacturing, c'est-à-dire de
+[01:13:34] réincorporer des composants qui suusent
+[01:13:36] pas dans des produits neufs et cetera et
+[01:13:38] cetera. Donc c'est ça l'idée. Et là, je
+[01:13:39] pense qu'effectivement même dans le
+[01:13:40] domaine électronique, tu peux jouer au
+[01:13:42] Lego. Alors évidemment, pas en disant je
+[01:13:45] continue la loi de mour et je change mon
+[01:13:47] truc tous les 2 ans, ça marche pas. Mais
+[01:13:48] s'il fallait voilà réfléchir à une
+[01:13:50] logique de d'ingénierie de ou de
+[01:13:52] rétro-ingénierie sur ça, en fait, on
+[01:13:53] aurait des moyens de se faire est-ce que
+[01:13:55] est-ce que tu comptes tu comptes parce
+[01:13:56] que moi mon expérience euh en tant que
+[01:13:58] on va dire geek euh voilà de de
+[01:13:59] l'informatique quoi, c'est que tu as
+[01:14:01] quand même il y a quand même une phase
+[01:14:02] de stabilisation ou en tout cas d'arrêt
+[01:14:05] euh de l'accélération ou de grand
+[01:14:08] ralentissement de l'accélération. Et là
+[01:14:09] en ce moment par exemple, on le vit avec
+[01:14:10] les smartphones. Euh moi, il était une
+[01:14:13] époque où j'achetais un smartphone tous
+[01:14:14] les ans.
+[01:14:21] Il y avait des des progrès, on était
+[01:14:23] dans le truc à chaque fois de je sais
+[01:14:25] pas quoi
+[01:14:25] les ordis dans les années 90. Si tu
+[01:14:27] avais pas l'ordi d'un an déjà, c tu
+[01:14:28] étais déjà enfin tu pouvais rien faire.
+[01:14:30] Aujourd'hui, j'ai un iPhone, je sais pas
+[01:14:31] quel âge il a d'ailleurs tu vois. Je
+[01:14:32] sais même pas à quel âge il a et j'ai
+[01:14:33] pas la pression de le changer. J'ai même
+[01:14:35] pas l'envie ça.
+[01:14:36] Et donc parce que on a atteint la phase
+[01:14:39] du goodinof. Euh les réseaux mobiles euh
+[01:14:42] en tant le réseau, on va dire entre le
+[01:14:44] 4G et la 5G, je l'ai moins senti que
+[01:14:47] qu'entre la 3 et la s
+[01:14:48] contre la 3 et la 4
+[01:14:49] malgré les promesses un peu hein quand
+[01:14:50] même.
+[01:14:51] Oui, bien sûr. Mais mais pourtant tu
+[01:14:52] vois moi je suis partie prenante du
+[01:14:53] truc, tu vois, je je réinvestis les les
+[01:14:56] gains les gains qu'on donne mais en tant
+[01:14:57] qu'utilisateur, c'est vrai que
+[01:14:59] il y a une forme de je veux dire
+[01:15:00] stabilisation ou en tout cas de
+[01:15:01] ralentissement de l'accélération parce
+[01:15:03] qu'on on rentre dans la phase du good
+[01:15:05] enough. Ouais, mais sauf que là, tu as
+[01:15:06] Lia et tu as une nouvelle accélération,
+[01:15:07] quoi.
+[01:15:08] Mais parce qu'on est dans on est dans la
+[01:15:09] phase d'accélération sur ce domaine là.
+[01:15:11] Mais euh mais qui finira, tu vois, on a
+[01:15:14] déjà des trucs, des prémisses par
+[01:15:15] exemple dans les dans les dans les
+[01:15:16] modèles DI où quand tu regardes, tu
+[01:15:19] vois, on parle tous de modèles
+[01:15:20] frontières mod et cetera. Si tu prends
+[01:15:23] les vraies stats de vrais modèles
+[01:15:24] déployés, probablement le numéro 1 ou 2
+[01:15:28] ou 3 en tout cas dans le top 3, c'est
+[01:15:29] Lama 3.1 8B qui est un modèle qui a 2
+[01:15:32] ans déjà. Ouais.
+[01:15:33] pour tout un tas de raisons. Non mais
+[01:15:35] bien sûr mais dans tu imagines, il a 2
+[01:15:36] ans le modèle dans dans ce domaineel.
+[01:15:39] Euh mais donc il y a quand même un un
+[01:15:41] goodinf. Et est-ce que finalement euh
+[01:15:44] bah du coup dans dans l'ora du coup euh
+[01:15:47] on parlait l'autre l'autre jour avec
+[01:15:48] voilà Gaë euh sur les téléphones où il a
+[01:15:51] fait installer Line JOS sur un téléphone
+[01:15:52] de 2013 et le téléphone il reprend vie.
+[01:15:55] Alors bon là c'est un cas voilà il a tu
+[01:15:56] lutes contre l'obsolence systémique
+[01:15:58] entre le hardware et le software
+[01:15:59] mais parce qu'en fait à un moment donné
+[01:16:00] si tu veuxas tuas ça devient plus un
+[01:16:02] comment dirais-je quelque chose que tu
+[01:16:03] fais activement c'est quelque chose qui
+[01:16:05] est parce que bah en fait ça va ça y est
+[01:16:07] tu vois on a atteint le web est un très
+[01:16:08] bon exemple le les ordis on va dire des
+[01:16:11] allez jusqu'à peut-être les années 2010
+[01:16:13] il y avait quand même un gap machin et
+[01:16:15] puis à partir de 2010
+[01:16:16] h
+[01:16:17] bon bah tu fais quoi avec ton ordi ?
+[01:16:18] Ben, je fais du traitement de texte. Ah
+[01:16:19] bon ? Bah tu as pas besoin du dernier
+[01:16:22] j'ai Force machin truc,
+[01:16:23] ce qui a été le cas 10 ans avant, tu
+[01:16:25] vois.
+[01:16:25] Et et donc je me demande voilà si on va
+[01:16:27] peut-être on trouvera évidemment un
+[01:16:28] autre truc sur lequel réinvestir hein.
+[01:16:30] Mais euh mais mais c'est vrai que tu
+[01:16:31] vois quand la 6G va sortir, tu vois,
+[01:16:34] bientôt.
+[01:16:35] Oui, mais tu vois, je me demande si je
+[01:16:36] verrais euh
+[01:16:38] les gens vont se possibiliter. Bah déjà,
+[01:16:39] je connais plein de gens si tu veux, ils
+[01:16:40] découvrent que ils sont pas en wifi
+[01:16:43] parce qu'ils ont même pas remarqué, tu
+[01:16:44] vois, parce qu'ils ils ont ils
+[01:16:46] sententent plus la contrainte, tu vois.
+[01:16:47] La vidéo c'est un très bon exemple.
+[01:16:49] Tu vois le H264, le H265, tu vois,
+[01:16:52] ça change, les gens voient même pas.
+[01:16:53] Mais mais tu vois les gens ils font du
+[01:16:54] H26 4 encore aujourd'hui c'est un codec
+[01:16:56] qui a je sais pas 15 ans 20 ans. Euh
+[01:16:59] mais parce que c'est good en fait, tu
+[01:17:00] vois les tuyau
+[01:17:01] ou mais tu as quand même des arguments
+[01:17:02] marketing quand tu vas euh acheter ton
+[01:17:04] nouveau smartphone ou euh le nombre de
+[01:17:06] pixels par cm²,
+[01:17:08] le nombre de couleurs et le nombre
+[01:17:10] d'images par seconde, chacune des
+[01:17:12] paramètres est supérieur aux capacités
+[01:17:13] de l'œil et du cerveau humain. Et
+[01:17:15] pourtant, c'est un argument marketing
+[01:17:16] quoi. Ouais. 8K 16, j'ai l'impression
+[01:17:18] qu' dans le cas des smartphones, je
+[01:17:19] trouve ça hyper intéressant, euh ça fait
+[01:17:21] plus trop mouche en fait quoi, tu vois.
+[01:17:25] Un milliard de case aussi assez tu vois.
+[01:17:28] 1 milliards de pixels à un moment au
+[01:17:30] bout de
+[01:17:30] Non mais c'est comme tu vois l'argument
+[01:17:31] de la tu sais est-ce qu'on mange est-ce
+[01:17:32] que tu manges de la viande ? Tu vois le
+[01:17:34] le prix on va dire horizontal de la
+[01:17:36] viande. Est-ce que je mange de la viande
+[01:17:38] tous les jours ? Peut-être imaginons que
+[01:17:39] je mange de la viande tous les jours,
+[01:17:41] mais je vais manger de la viande aller
+[01:17:42] au max trois fois par jour. Je vais pas
+[01:17:43] la manger 12 fois par jour, tu vois. Et
+[01:17:45] donc il y a il y a une stabilisation qui
+[01:17:48] va qui va arriver. Et donc je suis
+[01:17:49] curieux voilà de de
+[01:17:50] moi je suis très mauvais là-dessus mais
+[01:17:51] je me dis que euh en fait pour ces
+[01:17:54] questions de sobriété faut aller
+[01:17:55] chercher des cénééfices. C'est un peu
+[01:17:57] comme les vélos quoi. Tu fais pas du
+[01:17:58] vélo juste pour sauver la planète. Fais
+[01:18:00] du vélo parce que ça peut être cool
+[01:18:01] aussi quand il fait beau, parce que
+[01:18:02] c'est sympa, que c'est plus rapide, que
+[01:18:04] ça te maintient en meilleure santé à
+[01:18:05] condition de pas croiser un scooter et
+[01:18:07] cetera. Bon [rires] mais donc il y a il
+[01:18:09] y a des cobénéfices. Il faut aller
+[01:18:10] chercher des cobénéfices à cette soé les
+[01:18:12] automobilistes là.
+[01:18:13] Il faut y en avoir tu vois la question
+[01:18:14] aujourd'hui quand même les grands sujets
+[01:18:15] bah de souveraineté. Donc euh si tu
+[01:18:17] bosses avec je sais pas quoi des syst
+[01:18:19] des trucs ouverts euh des Linux, des
+[01:18:21] machins qui consomment moins aussi de
+[01:18:22] besoins de hardware. Bah tu es aussi ton
+[01:18:24] truc peut tenir plus longtemps, mais tu
+[01:18:25] es aussi un peu plus indépendant de si
+[01:18:27] le jour où on nous dit euh you are with
+[01:18:29] us or against us, est-ce que je vous
+[01:18:31] coupe la chic ? On se retrouve pas tous
+[01:18:33] plantés avec des hôpitaux qui marchent
+[01:18:34] pas et cetera. Donc euh il je pense que
+[01:18:38] effectivement dans cette idée de de
+[01:18:40] faire durer, on va dire c'est c'est un
+[01:18:42] moment un peu étrange, c'est depuis les
+[01:18:43] années 30 hein, cette question de un peu
+[01:18:45] d'obsissance enfin c'est la obsolissance
+[01:18:46] programmée, c'est pas que programmé mais
+[01:18:48] voilà c'est Bernard London l'idée de la
+[01:18:50] la grande crise des années 30, une
+[01:18:52] poussée de machinisme incroyable des
+[01:18:54] années 20 aux années 30 avec voilà la
+[01:18:56] machine qui va mettre des millions
+[01:18:58] d'ouvriers dans le monde
+[01:19:00] dehors parce que on produit beaucoup
+[01:19:01] plus et c'est vraiment voilà c'est dans
+[01:19:03] le fordisme qui qui a inventé aussi Et
+[01:19:06] et en fait, il y a cette idée de dire il
+[01:19:07] faut qu'on consomme, donc faut qu'on
+[01:19:08] jette quoi. Et donc en fait, on est
+[01:19:09] rentré dans ce monde là, mais il y a eu
+[01:19:11] un monde qui est pas si lointain où tu
+[01:19:12] avais l'ouvrier qui transmettait ses
+[01:19:14] outils à la génération suivante quoi, tu
+[01:19:15] vois, qui était fier de ça ou même il y
+[01:19:17] a même des endroits où aujourd'hui d'un
+[01:19:19] point de vue technique, on est dans
+[01:19:20] cette logique là. On peut être fier de
+[01:19:22] de de retaper une maison et de la
+[01:19:24] passer. On peut être les les tramois,
+[01:19:26] ils durent 40 ans, ils durent pas 5 ans.
+[01:19:28] Il y a un super livre que je conseille,
+[01:19:29] c'est Baptiste Montsinjon hométritus.
+[01:19:32] C'est un chercheur qui explique
+[01:19:33] l'histoire du déchet et comment en fait
+[01:19:34] en mettant la poubelle on a on a accepté
+[01:19:36] l'idée de déchets alors qu'avant on
+[01:19:38] jetait dans la rue. Mais donc on avait
+[01:19:40] on avait pas la même vision du du sujet.
+[01:19:42] Et il y a un autre écologiste que j'aime
+[01:19:44] bien, j'ai oublié son nom mais il disait
+[01:19:45] le recyclage. En France, on est très
+[01:19:46] recyclage parce qu'on nous a les
+[01:19:48] industries ont poussé à à à culpabiliser
+[01:19:51] le le citoyen ou le consommateur qui
+[01:19:53] jette pas. Alors qu'en fait avant le
+[01:19:54] recyclage, il y a donc il y a le il y a
+[01:19:55] le réemploi l'utilisé pour autre chose.
+[01:19:58] Il y a le désassemblage ou le reduce.
+[01:19:59] Ouais, le reduce, le réemploi, le
+[01:20:01] réassemblage,
+[01:20:02] c'est reduce, reuse, recycle.
+[01:20:05] Il y en a il y en a 7 ou h
+[01:20:07] le recyclage, le recyclage, c'est la fin
+[01:20:09] quoi. Le recyclage, c'est la fin fin du
+[01:20:11] du process. Ça devrait être la dernière
+[01:20:13] étape. Moi ben écoute, on arrive à la
+[01:20:15] fin. Moi, j'ai juste un truc, c'est
+[01:20:16] vraiment la dernière phrase, je sais pas
+[01:20:17] si tu m'autorises à la citer ou pas,
+[01:20:19] mais la dernière phrase de la BD parce
+[01:20:20] que franchement la BD, elle est vraiment
+[01:20:21] cool. On parle de
+[01:20:22] vraiment le bel objet. Je je le dis
+[01:20:24] parce que c'est le premier truc que je
+[01:20:24] me suis dit la vache.
+[01:20:25] Et c'est un vraiment un bel objet à lire
+[01:20:26] ou à offrir.
+[01:20:27] C'est mon anniversaire bientôt.
+[01:20:28] Donc c'est je crois que tu l'avais déjà.
+[01:20:29] J'ai déjà [rires]
+[01:20:31] et ben
+[01:20:31] il va offrir la sienne à sa sœur et une
+[01:20:34] grande chaîne.
+[01:20:34] C'est Thomas Mort là qui a fait le livre
+[01:20:36] Utopie justement et puis le dire je vais
+[01:20:37] pas le dire en latin mais je veux le
+[01:20:38] dire c'est je le souhaite plus que je ne
+[01:20:39] l'espère mais il y a quand même cette
+[01:20:41] idée de bah de de sirano de bergorerac
+[01:20:44] quoi tu vois.
+[01:20:45] Ah
+[01:20:46] c'est inutile.
+[01:20:47] C'est c'est bien plus beau lorsque c'est
+[01:20:48] inutile.
+[01:20:48] Mais qui se bat dans l'espoir du succès
+[01:20:50] ? C'est bien plus beau lorsque c'est
+[01:20:51] inutile. Alors là, je pense pas que ce
+[01:20:52] soit inutile parce que c'est le c'est
+[01:20:53] l'ensemble humain, mais ce que je veux
+[01:20:54] dire, on a aucune raison de pas le faire
+[01:20:56] et parfois on a on va souvent avoir des
+[01:20:58] dans les commentaires ou quoi que ce
+[01:20:59] soit ou des gens qui vont être pas
+[01:21:01] d'accord mais c'est un peu l'idée que
+[01:21:03] épisode pas mal.
+[01:21:04] Un truc que j'avais vu sur le mur qui
+[01:21:05] était marqué que ceux qui n'y croient
+[01:21:08] pas arrêtent d'emmerder ceux qui
+[01:21:09] essayent quoi. Voilà. Bah
+[01:21:11] ou ça c'est beau ça. J'aime beaucoup ça.
+[01:21:13] Moi je trouve ça chouette. Je te je te
+[01:21:15] dis moi je je vois le truc avec un un
+[01:21:17] œil un œil d'ingénieur, je le vois comme
+[01:21:20] un problème d'optimisation. Exactement.
+[01:21:23] Et surtout euh ça ça fait partie des des
+[01:21:28] on en fait on oublie vachement, tu vois,
+[01:21:29] l'impact ce qu'on appelle du codesign.
+[01:21:31] C'est-à-dire quand tu vas designer
+[01:21:34] quelque chose euh des unknown unknowns
+[01:21:36] comme on dit, si tu as conscience donc
+[01:21:39] tu modélises et ben tu tiens compte des
+[01:21:41] contraintes dès la dès la conception.
+[01:21:43] dès l'imagination dès le bah voilà mon
+[01:21:46] plutonium qu'il y en a que 10 kg de
+[01:21:48] toutes les États-Unis par an, tu vois.
+[01:21:49] Donc en fait c'est mort. Et c'est ça que
+[01:21:50] j'aime bien en fait dans ce que tu
+[01:21:52] décris, c'est que bah moi ça me fait
+[01:21:54] réfléchir à tiens,
+[01:21:56] qu'est-ce que la physique autorise ?
+[01:21:58] Qu'est-ce qui est du pour moi en tout
+[01:21:59] cas en tant qu'ingénieur du confort ?
+[01:22:01] Euh tant pis, je fais une croix. la
+[01:22:03] dette technique. Et justement Steve, tu
+[01:22:04] parles de dette technique. Donc je vous
+[01:22:06] invite vraiment à aller regarder
+[01:22:07] l'épisode qu'on avait fait dédié à la
+[01:22:08] dette technique et les similarités qu'il
+[01:22:10] y a avec ben la dette environnementale
+[01:22:12] et et la dette matériaux que que l'on
+[01:22:14] vit actuellement.
+[01:22:14] En fait, tout ce qu'on a parlé de la
+[01:22:16] dette technique, on peut l'appliquer à
+[01:22:17] ça. C'est une forme de dette
+[01:22:18] et puis on dira, on verra plus tard
+[01:22:20] et puis peut-être qu'on voit maintenant
+[01:22:21] et puis encore une fois dès qu'on est
+[01:22:23] soumis à la contrainte, alors évidemment
+[01:22:25] il y a des ordres de grandeur he
+[01:22:26] toujours mais dès qu'on est soumis à la
+[01:22:27] contrainte comme je dis souvent la la
+[01:22:29] contrainte est la merde de la créativité
+[01:22:30] le r de la planète le tu vois le reboot.
+[01:22:33] Ah, il est compliqué, tu vois. Moi moi
+[01:22:35] je le vois pas exactement comme ça. Moi
+[01:22:36] ce que je vois quand même pas mal, c'est
+[01:22:37] on a recherché la complexité. Quand tu
+[01:22:39] regardes entre les années 60 et les
+[01:22:42] années 2020, c'est que on fait plus
+[01:22:45] compliqué, on fait toujours plus
+[01:22:46] compliqué. On et c'est pas grave,
+[01:22:49] l'informatique, le progrès fait que euh
+[01:22:52] tu regardes et c'est vrai dans tous les
+[01:22:54] domaines,
+[01:22:55] la fonctionnement de l'État, les lois et
+[01:22:59] plein d'autres choses. Et en fait, je
+[01:23:01] pense qu'on va arriver sur un une
+[01:23:03] recherche de de simplicité et donc
+[01:23:06] d'optimisation. Et ça pour moi ça
+[01:23:08] m'intéresse beaucoup plus parce que
+[01:23:10] le simple c'est c'est l'ultime
+[01:23:12] sophistiquation et ça on va y arriver et
+[01:23:15] en tant qu'un je trouve que c'est
+[01:23:16] beaucoup plus intéressant d'optimiser
+[01:23:19] que de faire un truc génial un ERP quoi.
+[01:23:21] Mais tu sais dans dans l'IA moi j'avais
+[01:23:23] fini par le modéliser en disant que la
+[01:23:26] question fondamentale à laquelle moi
+[01:23:28] j'arrivais c'était est-ce que trop d'une
+[01:23:31] bonne chose ça existe ? C'est une
+[01:23:32] réponse, je demande pas de réponse à
+[01:23:34] chacun, mais c'est une réponse qu'on a
+[01:23:37] en général, tu vois. Est-ce que du trop
+[01:23:39] d'une bonne chose ça existe ? Et pour
+[01:23:41] moi, c'est un peu ça si tu veux, c'est
+[01:23:42] que est-ce [raclement de gorge] que tu
+[01:23:42] considères que si tu considères que oui,
+[01:23:46] alors tu as une tendance un petit peu
+[01:23:47] voilà à la simplification. Je suis
+[01:23:49] désolé de d'avoir écrit une lettre
+[01:23:51] longue, j'avais pas le temps de vous en
+[01:23:52] écrire une courte.
+[01:23:53] Euh et si tu considères que non, alors
+[01:23:55] tu as plutôt une capillarité, on va
+[01:23:58] dire, une vers euh bah pas je vais pas
+[01:24:01] dire l'empilement parce que je vais pas
+[01:24:02] être négatif, mais en tout cas vers le
+[01:24:04] rajout, le l'inflationniste
+[01:24:08] en complexité mais c'est pas forcément
+[01:24:10] négatif, tu vois, mais c'est un peu le
+[01:24:13] la lessismore un peu de là-dessus et je
+[01:24:14] vous permet le principe du rasoir d'Ocam
+[01:24:17] aussi. Rasoir, ouais, ça c'est sympa.
+[01:24:19] Mais moi je me permettrai une citation,
+[01:24:20] on finit là-dessus si ça vous va mais
+[01:24:22] c'est Nicolas Boila donc un un penseur
+[01:24:24] philosophe penseur
+[01:24:26] du 17e qui était "Àtez-vous lentement et
+[01:24:28] sans perdre courage 20 fois sur le
+[01:24:30] métier, remettez votre ouvrage,
+[01:24:32] polissez-le et le repolissez ajoutez
+[01:24:34] parfois mais souvent effacé".
+[01:24:36] Oh
+[01:24:37] c'était c'est ça. Voilà. Allez on finit
+[01:24:38] là-dessus. Merci Philippe, franchement,
+[01:24:40] c'était co on a pris le temps qu'il faut
+[01:24:43] pouradresser maximum de sujets. Voilà.
+[01:24:46] Et puis ben voilà, je vous invite dans
+[01:24:47] les commentaires à mettre vos ressources
+[01:24:48] qui vous pensez qui dans 10 ans refaire
+[01:24:50] en l'honneur d'Elrich et de sa mort.
+[01:24:52] Il y a quelques il a quelques jours. On
+[01:24:54] fait un paris sur les ressources que
+[01:24:55] vous pensez qu'il ne vont qui vont
+[01:24:56] baisser de prix euh d'ici 10 ans. Voilà,
+[01:24:59] on va voir si et puis on revient 10 ans
+[01:25:00] dans les commentaires. Vous savez les
+[01:25:01] commentaires où ils disent 2034 toujours
+[01:25:03] là. Voilà, [rires]
+[01:25:05] tu vois. Voilà, on va faire ça. Bah
+[01:25:08] écoutez franchement et super B en tout
+[01:25:10] objet. Bravo.
+[01:25:11] Merci et puis à la semaine prochaine.
+[01:25:13] N'hésitez pas à vous abonner, n'hésitez
+[01:25:15] pas à liker si vous avez aimé, à
+[01:25:16] partager évidemment. C'était à la French
+[01:25:19] l'émission avec une certaine idée de la
+[01:25:20] tech. Allez, à plus tard. Salut.
+[01:25:22] Salut.
+[01:25:22] Et tu as des terres rares dans les
+[01:25:23] panneaux Voltaire ? Non, c'est vraiment
+[01:25:25] plus pour les batteries hein.
+[01:25:26] Non, même pas. C'est les écrans.
+[01:25:27] Les terres rares, c'est plein de trucs
+[01:25:29] différents mais ou sont pas
+[01:25:30] particulièrement c'est 1000 trucs
+[01:25:31] différents mais on va dire que dans le
+[01:25:32] domaine électronique tu as effectivement
+[01:25:33] les luminoportes donc
+[01:25:35] triom herbium Europium.
+[01:25:36] Voilà
+[01:25:37] on dirait une ordonnance.
+[01:25:38] Lili becta bien chez notre oncle
+[01:25:40] Ferdinand Nestor et Napoléon mangea
+[01:25:42] allègrement six poublets sans claquer
+[01:25:44] des articulation. Ça c'est la table de M
+[01:25:46] des C'est comme ça que j'ai prise hein.

@@ -1,0 +1,2573 @@
+DataCenters dans l'Espace : toutes les réponses techniques, économiques et écologiques!
+https://www.youtube.com/watch?v=r6HIxQakESo
+
+[00:00:00] Bienvenue sur à la French. Dans cet
+[00:00:01] épisode, on va parler d'un sujet que
+[00:00:03] vous avez beaucoup demandé qui est les
+[00:00:05] data centers dans l'espace. Alors, on
+[00:00:08] connaît tous les data centers euh sur
+[00:00:09] terre euh et euh les contraintes qui
+[00:00:12] peuvent être liées environnementales,
+[00:00:13] les contraintes de pour trouver le
+[00:00:15] terrain pour le faire de raccordement au
+[00:00:16] réseau. Alors que dans l'espace, on a
+[00:00:18] toute la place possible, une énergie
+[00:00:20] infinie et l'espace est froid. Donc, on
+[00:00:21] pourrait ne pas avoir à utiliser d'eau
+[00:00:25] d'électricité pour les refroidir, mais
+[00:00:27] c'est plus compliqué.
+[00:00:44] Ben justement Steve, moi je voulais une
+[00:00:46] question. Toi, qu'est-ce que tu aimerais
+[00:00:47] comprendre à la fin de cet épisode sur
+[00:00:49] les data center dans l'espace ? deux
+[00:00:50] trucs. Le premier c'est le sujet
+[00:00:53] du refroidissement et le deuxième c'est
+[00:00:55] le sujet de l'énergie au sens parosition
+[00:00:58] à l'énergie nucléaire.
+[00:00:59] Donc tes deux sujets, c'est de l'énergie
+[00:01:00] quoi. Comment on la dissipe et comment
+[00:01:02] comment fait ça làhaut quoi
+[00:01:03] ? Voilà. C'est pas tant le sujet pelo de
+[00:01:05] machin.
+[00:01:05] Et toi JB ?
+[00:01:06] Moi ce qui m'intéresse c'est là
+[00:01:08] aujourd'hui on parle de RAC qui vont
+[00:01:09] faire 200 kW. euh comment tu es capable
+[00:01:12] de vraiment emmener des gigaw dans dans
+[00:01:14] l'espace alors que les panneaux solaires
+[00:01:15] pour moi euh c'est de l'ordre du 200 kW
+[00:01:17] aujourd'hui quoi. Donc tu as quoi faire
+[00:01:19] tourner un RAC et le deuxième truc qui
+[00:01:20] m'intéresse c'est est-ce qu'on construit
+[00:01:21] en bas et on envoie ou est-ce qu'on fait
+[00:01:23] des vraies usines euh autonomes dans
+[00:01:25] l'espace pour construire des data
+[00:01:26] centers ? C'est les deux trucs qui
+[00:01:27] m'amusent.
+[00:01:28] Et ben écoute moi je vois de la de la
+[00:01:30] supply chain, je vois de l'orchestration
+[00:01:31] et encore de l'énergie. Et pour ça, on a
+[00:01:33] invité l'ingénieur le plus pertinent sur
+[00:01:36] le sujet de tout l'univers observable.
+[00:01:38] Bah c'est Damien Dumestier.
+[00:01:44] Bienvenue Damien.
+[00:01:45] Bah merci de m'avoir invité.
+[00:01:46] Ben écoute, bah on était obligé parce
+[00:01:48] que bah tu es la référence sur le sujet
+[00:01:51] notamment parce que tu as piloté l'étude
+[00:01:53] à Sund. C'est bien ça.
+[00:01:54] C'est ça. Donc on c'est une étude qu'on
+[00:01:56] a fait pour la Commission européenne et
+[00:01:58] qui avait bah pour vocation à voir à
+[00:02:01] étudier la faisabilité technique,
+[00:02:03] économique et environnementale de
+[00:02:05] d'envoyer des data center dans l'espace.
+[00:02:06] C'est une étude qui a duré combien de
+[00:02:07] temps ? Combien de personnages ? C'est 2
+[00:02:09] ans 2 ans on est à un consortium de 11
+[00:02:12] 11 partenaires donc de différents pays.
+[00:02:15] Pas que du spatial parce que c'est pas
+[00:02:17] c'est pas un sujet que spatial. Donc du
+[00:02:19] spatial, des data center, du service,
+[00:02:22] des lanceurs, de l'environnemental,
+[00:02:25] enfin voilà. Il
+[00:02:25] av des militaire aussi. Il y avait du
+[00:02:26] militaire aussi.
+[00:02:27] Pas dans l'étude. Pas dans pas dans
+[00:02:28] l'été. Et
+[00:02:29] et pourquoi la Commission européenne et
+[00:02:30] qui a la Commission européenne s'est
+[00:02:31] posé cette question ?
+[00:02:32] En fait, c'est pas vraiment la
+[00:02:33] Commission européenne en tant que telle
+[00:02:35] qui s'est posé la question. C'est plus
+[00:02:36] on est allé voir la Commission
+[00:02:37] européenne en leur proposant cette idée
+[00:02:39] alors qui est pas nouvelle hein, ça fait
+[00:02:41] plusieurs dizaines d'années qu'on y
+[00:02:42] pense surtout avec les besoins croissant
+[00:02:44] Data Center mais avant c'était
+[00:02:46] techniquement infaisable. Et là
+[00:02:48] dernièrement, notamment avec SpaceX et
+[00:02:51] l'accès à l'espace qui s'est
+[00:02:52] démocratisé, on s'est rendu compte que
+[00:02:54] bah le sujet revenait sur le devant de
+[00:02:55] la scène et que c'était intéressant d'y
+[00:02:57] réfléchir. Donc on est allé voir la
+[00:02:59] Commission européenne pour proposer
+[00:03:00] cette idée pour avoir un financement,
+[00:03:03] une subvention, faire de la RED sur le
+[00:03:04] sujet et donc on a pu mener cette étude
+[00:03:06] à de 2024 à 2000 2026. Elle est toute
+[00:03:10] fraîche quoi. Elle sort euh tout juste
+[00:03:12] de la semente quoi. Oui oui oui. On a
+[00:03:14] quand je dis 2026F 2000, on va dire
+[00:03:16] plutôt mi-2025, on a vraiment tout
+[00:03:18] terminé et là on a fini cette étude et
+[00:03:21] bah on voit que d'autres acteurs se sont
+[00:03:23] positionnés. Donc bon, on a Elon Musk
+[00:03:26] ses annonces mais avant ça, il y avait
+[00:03:28] une start-up américaine qui s'appelle
+[00:03:29] Starcloud qui avait lancé le sujet. En
+[00:03:31] France, on a des en France, en Europe,
+[00:03:33] on plutôt on a des entreprises comme
+[00:03:35] Axium. Tales est en train de ressortir
+[00:03:39] le sujet parce qu'il l'avait posé un peu
+[00:03:40] sur sur la table et même l'agence
+[00:03:42] spatiale européenne les a c'est ce
+[00:03:45] s'intéresse au sujet puisque bah il y a
+[00:03:47] des besoins grandissants à cause de l'IA
+[00:03:49] sur les data center donc le sujet
+[00:03:51] devient une préoccupation. Il y avait
+[00:03:53] même Jeff Bezos qui avait dit euh
+[00:03:54] pareil, enfin, ils ont tous cette
+[00:03:55] réponse-là, mais c'est en 2019, je
+[00:03:57] crois, la première fois qu'il le dit
+[00:03:58] quand avec Blue Origine. Mais euh mais
+[00:04:00] euh récemment, il a dit "Ben écoutez,
+[00:04:01] vous voulez vous nous embêtez à les
+[00:04:02] faire ici, vous nous posez des questions
+[00:04:04] sur l'énergie, sur est-ce que c'est
+[00:04:05] possible ou pas ? En gros, euh en gros,
+[00:04:07] vous nous emmerdez, on va aller là-haut,
+[00:04:09] on le fera, on sera tranquille et puis
+[00:04:10] il clame tous que ça sera ça a des
+[00:04:13] avantages de le faire là-haut. Alors, on
+[00:04:14] va voir si ces avantages sont réels ou
+[00:04:16] pas supposés. On va voir est-ce que ces
+[00:04:18] avantages sont chiffrés, est-ce que
+[00:04:20] c'est faisable ou est-ce que c'est
+[00:04:21] encore une promesse euh dessus ? Mais
+[00:04:23] moi, j'avais une question d'abord sur
+[00:04:24] les data center sur terre. En fait,
+[00:04:26] c'est quoi le problème ? C'est quoi le
+[00:04:28] problème avec les data center ?
+[00:04:28] Bah, en fait aujourd'hui, tu commences à
+[00:04:31] avoir des data center notamment pour
+[00:04:32] l'IA, qui sont énormes en terme de
+[00:04:35] densité et euh énergétique. Tu vois, tu
+[00:04:38] parles de data center, euh on parle
+[00:04:40] maintenant de gigaw. Euh un truc un peu
+[00:04:43] rigolo, j'en ai déjà parlé euh je sais
+[00:04:44] plus quand, mais euh aujourd'hui rien
+[00:04:46] que la l'essence qu'il faut pour faire
+[00:04:48] tourner les générateurs euh pour des
+[00:04:50] data center d'IA, ça classe
+[00:04:52] automatiquement le site en CVZO. C'est
+[00:04:54] en D'accord. Donc
+[00:04:55] parce qu'en fait, tu te rends compte que
+[00:04:56] aujourd'hui en fait un data center, euh
+[00:04:59] il y a beaucoup de chimie maintenant
+[00:05:01] pour le refroidissement, l'eau apporter
+[00:05:03] beaucoup d'électricité. Bah, tu vois euh
+[00:05:05] avant un data center moyen c'était 15
+[00:05:08] MW. 15 MW c'est une blague aujourd'hui
+[00:05:10] quand tu parles euh les GFctory, tu
+[00:05:11] parles de 400 MW, 1 GW, donc une tranche
+[00:05:14] nucléaire pour un data center. Donc là,
+[00:05:16] on tu es en train de te dire comment
+[00:05:17] j'apporte de l'électricité. Euh il faut
+[00:05:19] quasiment que tu me mettes une centrale
+[00:05:21] nucléaire au cul d'un data center, ça
+[00:05:23] devient très compliqué. Et puis après,
+[00:05:24] tu as euh bah euh quand ça shutdown
+[00:05:27] parce que tu as un problème électrique,
+[00:05:28] bah il te faut maintenant donc des
+[00:05:29] générateurs et en fait tu te rends
+[00:05:31] compte queil y a énormément d'ingénierie
+[00:05:33] dans le data center. Résultat plus
+[00:05:34] personne ne le veut. Tu vois c'est le
+[00:05:35] classique not in by backyard les gens
+[00:05:38] mais ouais mais en fait tu personne ne
+[00:05:39] le veut
+[00:05:40] pas dans mon jardin quoi. Not in my
+[00:05:41] backyard. En gros, tout le monde veut
+[00:05:42] des data center mais pas chez soi quoi.
+[00:05:43] Et et par exemple en France maintenant,
+[00:05:45] tu te poses la question les nouveaux
+[00:05:46] data center notamment pour les Giga
+[00:05:48] Factory. En fait, tu prends les anciens
+[00:05:49] industriel qui sont en fait des anciens
+[00:05:51] trucs justement qui ont déjà été CVSO
+[00:05:54] qui sont déjà loin mais qui sont déjà
+[00:05:55] sur des lignes électriques. Donc en
+[00:05:56] fait, tu as un problème
+[00:05:57] d'approvisionnement de l'électricité, tu
+[00:05:59] as un problème d'énergie, tu as un
+[00:06:00] problème de chimie, tu as un problème de
+[00:06:01] finalement un peu de dangerosité
+[00:06:04] et puis bah
+[00:06:07] les gens ils en volent pas à côté de
+[00:06:08] chez eux mais ils veulent bien la taxe
+[00:06:09] professionnelle. Toi en gros ce que tu
+[00:06:11] veux dire c'est qu'on avait des data
+[00:06:11] center de taille raisonnable mais là on
+[00:06:14] doit faire des data center entre 10 et
+[00:06:16] 20 fois plus gros pour l'IA. C'est ça
+[00:06:18] qui est important c'est qu'ils sont pas
+[00:06:19] plus gros.
+[00:06:20] Oui. Quand plus
+[00:06:20] grossité qui explosé plus gros en terme
+[00:06:23] de consommation en fait les gens ne se
+[00:06:25] rendent pas compte mais quand moi j'ai
+[00:06:27] commencé à faire du hosting les racs
+[00:06:29] c'était 6 kW tu vois 6 kW. Aujourd'hui
+[00:06:32] quelle taille de RAC ?
+[00:06:33] 42. Oui oui mais c'était tout petit
+[00:06:35] quoi. Aujourd'hui
+[00:06:37] un RAC classique c'est 30 kW.
+[00:06:40] Et mais maintenant en fait avec la
+[00:06:41] génération une des H100 en fait ce que
+[00:06:44] tu ce que tu fais c'est que les 30 kW
+[00:06:45] ben c'est 30 GP
+[00:06:47] et donc c'est c'est tout petit. Donc en
+[00:06:49] fait tu vois maintenant des salles qui
+[00:06:51] étaient grandes en fait tu as tu asas tu
+[00:06:53] as juste quatre serveurs et il y a rien
+[00:06:56] d'autre dans le RAC. On dans les
+[00:06:57] Blackwell, on est censé atteindre 140 kW
+[00:07:00] par rac, voir euh là, j'étais chez euh
+[00:07:04] euh Qualcom il y a pas longtemps, on
+[00:07:06] parle de 240 kW par RAC et et là tu
+[00:07:09] commences à avoir un problème. Déjà tes
+[00:07:10] sections de câbles euh sont énormes et
+[00:07:13] NVA te dit "Prépare-toi à 600 kW par
+[00:07:15] RAC." Donc, tu vas arriver et c'est
+[00:07:16] clair que dans les 5 prochaines années,
+[00:07:19] tu as 1 MW par rac. Avant 1 MW, c'était
+[00:07:21] une salle complète. Donc en fait, tu as
+[00:07:23] une densité qui est venue très très
+[00:07:24] forte. C'est très compliqué d'amener
+[00:07:26] l'électricité. Et c'est très compliqué
+[00:07:28] de sortir la chaleur parce que là en
+[00:07:29] fait il faut le comprendre un ordinateur
+[00:07:32] ça produit un peu de rayonnement mais ça
+[00:07:33] produit surtout de la chaleur et ça te
+[00:07:35] fait des trucs utiles mais grosso modo
+[00:07:36] tu as énormément de d'énergie à
+[00:07:38] ressortir. Et ce que tu disais c'est
+[00:07:39] qu'aujourd'hui avec les data center qui
+[00:07:40] grossissent l'impact énergétique est
+[00:07:41] plus grand donc les backup sont plus
+[00:07:43] grands en terme de si un jour ça coupe
+[00:07:45] l'électricité qu'il faut le remplir et
+[00:07:46] ce que tu disais c'est que maintenant il
+[00:07:47] faudrait tellement de d'essence entre
+[00:07:50] guillemets
+[00:07:50] mais c'est déjà le cas en fait c'est un
+[00:07:52] des problèmes par exemple sur les les
+[00:07:53] giga factory. Il y a il y a quelqu'un il
+[00:07:55] y a des gens qui sont en train de
+[00:07:56] regarder si on peut pas faire une
+[00:07:57] exception à ces vaisseaux pour juste
+[00:07:59] stocker juste de l'essence pour faire
+[00:08:02] tourner les les générateurs parce que 2
+[00:08:05] he en fait quand tu as il faut que tu te
+[00:08:06] prépares à 8h de down à peu près et donc
+[00:08:10] 8h de down quand tu consommes des
+[00:08:12] centaines de m ça fait beaucoup beaucoup
+[00:08:13] d'énergie
+[00:08:14] et czo c'est la réglementation sur en
+[00:08:16] gros les sur voilà ZDF sur les produits
+[00:08:19] chimiques, comment gérer la dangerosité
+[00:08:21] et le le stockage des produits chimiques
+[00:08:23] et donc les data center aujourd'hui sont
+[00:08:24] des usines chimiques en fait.
+[00:08:26] Mais en fait c'est ça les gens ont un
+[00:08:28] peu rigolé quand les gens ont parlé de
+[00:08:30] d'IA Factory mais c'est un vrai sujet en
+[00:08:32] fait. L'IA Factory c'est vraiment une
+[00:08:33] usine parce que maintenant ça se conçoit
+[00:08:35] comme une usine.
+[00:08:38] C'est sûr que ce qu'on sort c'est de la
+[00:08:39] c'est de la donnée mais en vrai il y a
+[00:08:40] vraiment plein de problématiques qui
+[00:08:42] sont vraiment des problèmes d'usine et
+[00:08:44] donc bah comme toute implémentation
+[00:08:45] d'usine, on se pose des questions.
+[00:08:47] Voilà, c'est c'est embêtant. Ensuite, tu
+[00:08:49] as donc tu as un problème d'énergie, tu
+[00:08:51] as un problème un peu de chimie, tu as
+[00:08:52] un problème de dissipation et puis tu as
+[00:08:54] un problème de reach de de de réseau en
+[00:08:56] fait. Et donc quand tu te dis bah
+[00:08:58] [ __ ] si je fais un truc dans
+[00:08:59] l'espace, personne me fait chier, je
+[00:09:00] fais ce que je veux et je peux euh je
+[00:09:02] peux joindre n'importe qui partout.
+[00:09:03] Parce que justement Damien, il y a un
+[00:09:05] enjeu sur les data center, il y a aussi
+[00:09:06] un enjeu, on va dire politique euh
+[00:09:08] ici-bas sur terre parce que ce que
+[00:09:10] disait personne not in my backard, pas
+[00:09:11] dans mon jardin, en fait, il y a aussi
+[00:09:13] beaucoup de c'est complexe de de trouver
+[00:09:16] les lieux, d'avoir les autorisations. Il
+[00:09:18] y a des associations qui veulent pas que
+[00:09:19] les data centers s'installent chez eux.
+[00:09:21] Vous avez étudié ce cet aspect-là ? Al,
+[00:09:22] on on l'a regardé après, on l'a regardé
+[00:09:24] surtout sur l'aspect, on va dire
+[00:09:25] environnemental et c'est là où c'est un
+[00:09:27] point important. Alors quand je dis
+[00:09:28] environnemental, c'est aussi et ça
+[00:09:29] rejoint un peu consommation d'énergie,
+[00:09:31] mais on parle beaucoup de l'électricité,
+[00:09:32] on parle beaucoup moins de l'eau. Et il
+[00:09:35] y a quelques années, Microsoft a eu un
+[00:09:37] énorme scandale au Pays-Bas parce qu'ils
+[00:09:39] ont consommé 8 fois plus d'eau. Ils ont
+[00:09:41] consommé sur un an 800 m³ d'eau.
+[00:09:44] Ils avaient soif quoi.
+[00:09:46] Alors qu'ils avaient prévu d'en
+[00:09:47] consommer moins de 10000. Euh ils
+[00:09:49] avaient ils ont prévu alors c'était
+[00:09:51] Google qui avait prévu un centre de
+[00:09:52] données en Colombie, enfin en Amérique
+[00:09:54] du Sud. C'est pareil qui voulait
+[00:09:55] refroidir par l'eau, sauf que le pays à
+[00:09:57] ce moment-là était en pénurie, en
+[00:09:59] sécheresse. Euh voilà, donc ça, il y a
+[00:10:03] eu de gros mouvements et donc ils sont
+[00:10:04] revenus, ils ont dit "On va le faire par
+[00:10:05] l'air." Le problème d'un centre de
+[00:10:07] données, c'est que il a ce qu'on appelle
+[00:10:09] une efficacité énergétique, ce qu'on
+[00:10:10] appelle le PUE qui détermine en gros si
+[00:10:13] on met 1 kW, enfin si on veut faire
+[00:10:16] fonctionner 1 kW d'utile, combien on
+[00:10:18] doit consommer d'énergie ? Et en gros,
+[00:10:20] le ratio entre les deux, bah c'est
+[00:10:21] l'énergie qu'on va dépenser pour le
+[00:10:23] refroidir. Et donc euh en Europe, on est
+[00:10:25] plutôt bien placé. On a des PUE qu'on
+[00:10:27] qui sont aux alentours de 1 2 1,2. Donc
+[00:10:30] on utilise 20 % de l'énergie juste pour
+[00:10:31] le refroidir. Dans d'autres pays, c'est
+[00:10:34] 80 % qu'on utilise Moi, j'étais en j'ai
+[00:10:36] fait une mission euh justement en Arabie
+[00:10:39] Saoudite il y a quelques années pour un
+[00:10:43] truc gouvernemental et en fait
+[00:10:44] effectivement là tu es à un tu es tu
+[00:10:46] consommes quasiment deux fois plus juste
+[00:10:47] pour le refroidissement. C'est c'est
+[00:10:49] monstrueux en fait parce que eux ben
+[00:10:50] en fait c'est un frigo, c'est pas un
+[00:10:51] data center ton truc. Tu consommes juste
+[00:10:53] pour la C'est quoi ? Attends, c'est quoi
+[00:10:55] la différence entre un Data Center et un
+[00:10:56] frigo ? Non mais il y a un frigo
+[00:10:58] connecté. Alors là il y en a plus.
+[00:10:59] Littéralement littéralement aucune
+[00:11:01] différence.
+[00:11:01] Aucune différence.
+[00:11:02] Ça c'est la même chose. The same
+[00:11:04] picture.
+[00:11:06] En gros ça représente quoi 1 MW quoi ? 1
+[00:11:08] MW c'est quoi ? C'est c'est Est-ce qu'on
+[00:11:10] a une petite idée comme ça ? On peut
+[00:11:11] donner quelques représentations ?
+[00:11:13] Peut-être qu'on peut parler de la la
+[00:11:14] production
+[00:11:16] nucléaire. parle du parc nué
+[00:11:18] le parc nucléaire français c'est de
+[00:11:20] mémoire c'est 59 réacteurs de 900 MW et
+[00:11:23] de l'ordre de 50 à 60 GW et ça c'est 60
+[00:11:28] ans de programme nucléaire français pour
+[00:11:31] un pays entier avec du SPER puisque
+[00:11:33] c'est 60 GW de conso.
+[00:11:35] Alors ça c'est mais ça c'est que le
+[00:11:36] nucléaire hein, c'est pas l'énergie,
+[00:11:38] c'est pas le c'est pas l'essence pas
+[00:11:40] électrique. Si tu parles du nucléaire,
+[00:11:42] si tu prends le dernier réacteur
+[00:11:43] nucléaire qui est le PR de Flamville, il
+[00:11:45] a mis je crois, une vingtaine d'années à
+[00:11:46] sortir pour sortir un des réacteurs,
+[00:11:49] c'est 1 GW. On se rend compte quand même
+[00:11:51] le temps qu'il faut pour produire, enfin
+[00:11:54] pour installer cette capacité de
+[00:11:55] production. Après, on va nous dire alors
+[00:11:58] on a raison, on peut utiliser des
+[00:11:59] panneaux solaires. Le problème des
+[00:12:00] panneaux solaires, c'est que pour faire
+[00:12:02] 1 GW de panneaux solaires de façon
+[00:12:03] continue, un centre de données, il va
+[00:12:05] pas fonctionner que quand il y a du
+[00:12:06] soleil. Il te faut en fait 6 GW de
+[00:12:08] production pour stocker pour pour
+[00:12:11] anticiper parce que il y a il y a la
+[00:12:13] nuit, il y a les nuages, il y a les
+[00:12:14] intempéri, il y a l'indisponibilité.
+[00:12:16] Pareil l'évolien bah tu es limité par du
+[00:12:19] vent quand il y en a quand il y en a
+[00:12:21] pas. Donc faut le stocker et il faut des
+[00:12:22] backup à chaque fois. Donc c'est là où
+[00:12:26] je je reviens sur mon sujet mais c'est
+[00:12:27] là où on s'est dit bah en fait envoyer
+[00:12:29] dans l'espace l'avantage c'est qu'on et
+[00:12:30] on en parlera. On a une illumination
+[00:12:33] solaire constante et permanente.
+[00:12:35] C'est quoi le plus gros panneau solaire
+[00:12:37] qu'on a mis dans l'espace pour le moment
+[00:12:38] ?
+[00:12:38] Aujourd'hui, c'est la station spatiale
+[00:12:40] internationale, donc l'ISS.
+[00:12:41] Ouais.
+[00:12:42] Qui produit 150 kW,
+[00:12:44] un RAC quoi. Un peu de
+[00:12:46] 150 kW pour 6e de RAC.
+[00:12:49] Après le but de la station spatiale
+[00:12:51] internationale,
+[00:12:52] c'est pas de faire de l'électricité,
+[00:12:52] c'est pas de faire de l'électricité pour
+[00:12:54] faire tourner, c'est d'abriter des
+[00:12:56] humains dans l'espace. Mais tu as quand
+[00:12:57] même un sujet euh tu as quand même un
+[00:12:58] sujet de surface du coup parce que enfin
+[00:13:01] le l'énergie solaire elle est quand même
+[00:13:03] puissante mais quand même assez diffuse.
+[00:13:04] Oui oui. Un panneau solaire c'est 300 W
+[00:13:07] par mètre carr 400 W par mètre carr de
+[00:13:09] de génération
+[00:13:09] si tendait. C'est-à-dire s'il est
+[00:13:11] constamment illuminé et cetera à peu
+[00:13:12] près.
+[00:13:12] Voilà c'est
+[00:13:13] OK 300 W par mètre carré
+[00:13:16] pour atteindre le gigaw. H
+[00:13:18] 300 on va en sacrifier du parking he
+[00:13:20] pour faire
+[00:13:22] Non mais dans l'espace du coup on Mais
+[00:13:24] tu as de l'espace tu as de l'espace dans
+[00:13:25] l'espace non. Enfin là la surface quand
+[00:13:28] même hein. Euh
+[00:13:28] tu dis que c'est 1 kW par m² à peu près.
+[00:13:32] OK ton ordre de grandeur c'est ça. Donc
+[00:13:34] ça veut dire que pour 1 MW il te faut
+[00:13:35] 1000.
+[00:13:36] Ouais en
+[00:13:37] donc te fait 3000. Donc il te faut 3000
+[00:13:39] m². J'ai de la place c'est pas grand
+[00:13:40] chose 3000 m²
+[00:13:42] pour 1 MW c'est-à-dire deux racs
+[00:13:45] trois.
+[00:13:47] Allez pour vous, pour toi.
+[00:13:49] Non non, c'est c'est une surface énorme.
+[00:13:50] Alors c'est pour ça qu'il y a plusieurs
+[00:13:52] il y a plusieurs solutions et là c'est
+[00:13:53] on peut venir il y a l'annonce d'on Musk
+[00:13:55] qui dit "On va faire 1 million de
+[00:13:56] satellites. Un million de satellites
+[00:13:58] avec les derniers Starlink c'est ils
+[00:14:01] vont avoir 300 m² à peu près de surface
+[00:14:03] de panneau solaire. On peut avoir du
+[00:14:04] Starlink. On peut avoir donc j'ai parlé
+[00:14:06] tout à l'heure d'une start-up qui fait
+[00:14:07] qui est Starcloud. Eux ils veulent faire
+[00:14:09] des panneaux solaires de 4 km par 4 km.
+[00:14:11] C'est tout.
+[00:14:11] Quelque chose voilà quelque chose
+[00:14:13] d'énorme d'énorme dans l'espace.
+[00:14:16] trouvé dans les études, on avait dit en
+[00:14:18] fait on va pas faire trop petit, on va
+[00:14:19] pas faire trop gros, faire juste au
+[00:14:20] milieu. Mais juste au milieu, c'était
+[00:14:22] quand même une surface de plusieurs
+[00:14:24] centaines
+[00:14:26] Ouais. plusieurs milliers de mètres
+[00:14:28] carrés de surface à déployer.
+[00:14:29] Ça pèse combien un 1000 m² de panneau
+[00:14:32] solaire ?
+[00:14:33] C'est alors ça dépend si tu parles
+[00:14:34] aujourd'hui ou si tu parles plus tard.
+[00:14:35] Aujourd'hui,
+[00:14:36] il y a des technologies qui sont en
+[00:14:37] cours pour avoir
+[00:14:38] ça peut être très fin parce que la
+[00:14:40] différence aussi qu'on a par rapport
+[00:14:41] avec le sol, c'est qu'au sol bah tu dois
+[00:14:42] avoir quelque quelque chose qui est
+[00:14:44] tenu, qui tient la gravité qui et qui
+[00:14:46] tient les intempéries. Donc tu as du
+[00:14:48] verre, tu as tout pour protéger, tu as
+[00:14:49] l'infrastructure dans l'espace une fois
+[00:14:51] qu'il est déployé, il est déployé. Tu as
+[00:14:52] des panneaux, c'est des voiles, c'est
+[00:14:54] des voiles. Aujourd'hui, tu as des
+[00:14:55] panneaux solaires enroulables. Donc ça
+[00:14:56] ne pèse pas grandchose. C'est pas le
+[00:14:57] panneau solaire qui pèse lourd. Non non,
+[00:14:59] c'est tu peux le déployer, ça c'est pas
+[00:15:01] un problème. Alors 4 km par 4 km, il y a
+[00:15:03] d'autres choses qui vont rentrer en
+[00:15:04] compte, c'est que quand tu es à
+[00:15:06] plusieurs kilomètres de ton centre de
+[00:15:07] données, va falloir amener l'électricité
+[00:15:10] et là encore on parle de plusieurs MGW.
+[00:15:12] Donc tu te retrouves avec des câbles qui
+[00:15:14] sont énormes et qui sont lourds, qui
+[00:15:16] sont difficiles à déployer au lass quoi.
+[00:15:18] Au lassau comme ça.
+[00:15:20] Le toron, il est comme ça.
+[00:15:21] Tu as de la déperdition alors.
+[00:15:22] Oui, tu perds aussi. Donc faire trop
+[00:15:24] gros, c'est pas la bonne idée. Faire
+[00:15:25] trop petit pour le spatial, c'est pas
+[00:15:27] non plus la bonne idée. Pourquoi ? Parce
+[00:15:28] que bah tu vas devoir doubler, dupliquer
+[00:15:31] chaque chaque chose. C'est un satellite,
+[00:15:33] il lui faut un système de contrôle, il
+[00:15:35] faut un système thermique, il faut un
+[00:15:36] système de génération, il faut donc tu
+[00:15:39] vas il faut une structure tout ça et tu
+[00:15:40] vas le doubler ou tu le multiplier par
+[00:15:42] le nombre de satellites que tu as. Donc
+[00:15:44] le mieux c'est de dire bah en fait dans
+[00:15:45] un lancement on va mettre une seule
+[00:15:48] infrastructure qui va se déployer mais
+[00:15:50] qui est capable de tout faire. Et ça
+[00:15:51] comme ça, tu évites de doubler ou de
+[00:15:53] dupliquer tous les moyens.
+[00:15:54] Alors justement, on revient sur terre,
+[00:15:55] juste pour finir l'aspect data center
+[00:15:57] parce que sur terre euh il y a les murs,
+[00:15:59] enfin il y a la gravité comme tu dis.
+[00:16:00] L'enjeu c'est des gigas data center,
+[00:16:02] même si l'étude l'idée en part, elle
+[00:16:04] part sur des petits data center et puis
+[00:16:06] ensuite après ce qu'elle est un un un
+[00:16:09] data center d'un gw. Est-ce qu'on a une
+[00:16:10] idée du de des du poids quo moi j'ai lu
+[00:16:13] genre plusieurs centaines de milliers de
+[00:16:15] tonnes quoi. Tu vois,
+[00:16:16] tu as tu as le bâti
+[00:16:17] Ouais. le bâti, les fondations, les
+[00:16:19] systèmes pour refroidir et cetera parce
+[00:16:22] que en soit,
+[00:16:24] on va dire les le matériel informatique
+[00:16:26] que tu mets dedans, c'est pas ce qui est
+[00:16:28] le plus lourd, c'est tout ce qui va
+[00:16:29] autour qui est lourd. Et c'est ça. Et en
+[00:16:30] fait ça, on va pas l'envoyer dans
+[00:16:31] l'espace. On n pas envoyé besoin
+[00:16:33] d'envoyer le béton. Donc comparer
+[00:16:36] comparer comparer les deux mais au sol,
+[00:16:37] c'est sûr que bah il faut trouver le
+[00:16:38] terrain. Il faut trouver un terrain qui
+[00:16:40] est pas trop loin d'une source
+[00:16:41] d'énergie, il faut trouver un terrain
+[00:16:42] qui est pas trop loin non plus des
+[00:16:43] centres de communication. Moi, j'avais
+[00:16:44] discuté avec RTE donc qui qui fait la
+[00:16:48] distribution d'électricité et qui disait
+[00:16:50] "Mais c'est un gros problème pour nous
+[00:16:51] parce que tout le monde, les data
+[00:16:52] center, ils vont être ils veulent être
+[00:16:54] localisés là où il y a de la production,
+[00:16:55] donc à côté d'une centrale, mais à la
+[00:16:57] fois à côté des grandes villes parce que
+[00:16:58] c'est là où il y a le besoin. Bah sauf
+[00:17:00] qu'aujourd'hui, on n'est pas en train
+[00:17:01] d'installer des centrales ou des éoliens
+[00:17:03] ou des grands parcs de panneaux solaires
+[00:17:04] à l'intérieur des grandes villes. Donc,
+[00:17:06] tu as ces problèmes là qu'il faut qu'il
+[00:17:08] faut résoudre. Donc le l'endroit où tu
+[00:17:10] veux le mettre, le bâtis, c'est des gros
+[00:17:12] problèmes. Faut avoir de l'eau pour le
+[00:17:13] refroidir. Donc tout ça c'est des
+[00:17:14] canalisations. Faut faut l'arrivée
+[00:17:16] d'eau, faut l'évacuation.
+[00:17:18] Ça c'est très coûteux et très massif. Et
+[00:17:21] ça oui, ça pèse beaucoup. Mais tout ça,
+[00:17:23] on en a pas besoin dans l'espace.
+[00:17:24] Et ben justement, et c'est l'idée c'est
+[00:17:25] l'idée de se dire que certains ont dit
+[00:17:27] "Bah écoute, là-haut, il y a de
+[00:17:28] l'espace." Ahah. Euh il y a de il y a de
+[00:17:31] l'espace. Euh mais euh euh mais il y a
+[00:17:34] faudra emmener tout ça là-haut. Donc
+[00:17:36] vraiment, on arrive sur cette 2uxè
+[00:17:37] partie. sur bah comment on lance tout ça
+[00:17:40] quoi. Est-ce que c'est possible ?
+[00:17:42] Combien ça coûte ? Aujourd'hui, tu peux
+[00:17:44] nous faire un état de de des des tes
+[00:17:47] hypothèses entre guillemets sur sur le
+[00:17:49] lancement et comment on voir même voir
+[00:17:50] même des des milliers de ton dans
+[00:17:52] l'espace quoi,
+[00:17:52] des philosophies de euh est-ce qu'on
+[00:17:55] envoie tout, est-ce qu'on construit
+[00:17:57] là-haut, enfin, tu vois, des différentes
+[00:17:59] approches
+[00:18:00] quasi, je vais pas dire philosophiques,
+[00:18:01] mais en tout cas les euh
+[00:18:03] des façons de faire, quoi.
+[00:18:04] Donc un peu c'est un peu la question,
+[00:18:05] c'est quoi la bonne orbite pour les pour
+[00:18:08] un data center dans l'espace ? Donc en
+[00:18:10] fait tu as la bonne orbite, ça dépend ça
+[00:18:13] ce qu'on appelle la bonne et la mauvaise
+[00:18:14] orbite. Non non voilà, il y a la bonne
+[00:18:16] il y a la bonne et les mauvais chasseur
+[00:18:17] et le bon chasseur. Non non il y a
+[00:18:19] l'orbite, on va dire l'orbite qui serait
+[00:18:20] idéale, c'est orbite géostationnaire à
+[00:18:22] 36000 km. Pourquoi ? Parce que elle est
+[00:18:24] toujours euh elle est toujours en
+[00:18:26] visibilité du même point sur terre. Elle
+[00:18:27] tourne en même temps.
+[00:18:28] Elle tourne en même temps que la terre.
+[00:18:29] Voilà. tourne en même temps que la ter
+[00:18:30] la terre est ronde. Terdeur
+[00:18:33] tourne, elle tourne sur elle-même. Donc
+[00:18:35] en gros l'orbite à 36000 km, ça fait le
+[00:18:37] tour de la terre en 24 he donc au niveau
+[00:18:39] de l'équateur, tu es toujours en face.
+[00:18:41] Tu as un énorme avantage, c'est que tu
+[00:18:42] es en communication directe avec
+[00:18:44] mais ça coûte cher.
+[00:18:45] Ça coûte cher de l'envoyer. C'est
+[00:18:47] tuenvoies moins. En fait, c'est surtout
+[00:18:48] tu peux en moins envoyer cette altitude
+[00:18:51] et surtout bah ça met du les
+[00:18:53] communications sont plus longues à peu
+[00:18:55] près.
+[00:18:55] La latence c'est 200 msse en gros
+[00:18:57] aller-retour un peu plus 200 mond. fait
+[00:18:59] une crise cardiaque, hein.
+[00:19:00] Ah moi je je meurs mais en fait mais tu
+[00:19:02] le sais ton objectif c'est 20 25
+[00:19:04] msecondes de ton dat center. Donc il
+[00:19:06] faudrait 10 fois moins quoi.
+[00:19:07] Voilà 10 fois moins. Donc après tu as
+[00:19:09] les orbites plus basses qui sont celles
+[00:19:10] d'Elon Musk et de Starling. Donc quand
+[00:19:12] je dit Elon Musk c'est parce qu'il s'est
+[00:19:13] positionné dessus. On va parler on va en
+[00:19:15] parler parce que en gros c'est premier
+[00:19:17] arrivé premier servi quoi. Un peu c'est
+[00:19:18] un peu comme ça et en gros si tu es à
+[00:19:20] cette orbite là bah l'avantage c'est que
+[00:19:22] tu es beaucoup plus proche donc
+[00:19:23] communication plus rapide. Par contre tu
+[00:19:25] défiles donc ton satellite tu le vois tu
+[00:19:27] vois plus. Tu vois tu vois plus.
+[00:19:28] On me voit plus.
+[00:19:31] Elle va être même mifiée cette
+[00:19:32] émédiatement.
+[00:19:34] Je la vois.
+[00:19:35] Un autre désavantage sur les orbites
+[00:19:36] basses, c'est que tu passes en éclipse
+[00:19:39] de la terre. Donc c'est-à-dire que
+[00:19:40] tu ne vois plus le soleil pendant un
+[00:19:42] certain temps de ton orbite. Ça peut
+[00:19:44] être ça peut être la moitié, ça peut
+[00:19:46] être en fonction de l'altitude et
+[00:19:47] cetera. Donc bah pareil, tu es obligé de
+[00:19:49] générer de l'énergie et de pouvoir
+[00:19:50] consommer pendant la nuit. Donc d'avoir
+[00:19:52] des batteries qui est C'est de quel
+[00:19:54] ordre à peu près ? On va dire déjà sur
+[00:19:57] on va dire 24 heures, on est combien de
+[00:19:59] temps en éclipse de la terre et combien
+[00:20:02] de fois par jour ?
+[00:20:02] Ah bah en fonction des orbites que tu
+[00:20:04] choisis. Si tu choisis
+[00:20:05] non mais sur Starlink ils sont inclinés
+[00:20:07] donc en gros ils ont la moitié de leur
+[00:20:08] durée où ils sont en orbite où ils sont
+[00:20:10] en éclipse
+[00:20:10] ils font combien de révolution par jour
+[00:20:12] ?
+[00:20:12] C'est en fonction de l'altitude c'est 15
+[00:20:14] 16.
+[00:20:15] OK donc il y a la moitié du temps où tu
+[00:20:17] es dans le noir
+[00:20:19] 15 fois par jour.
+[00:20:20] C'est ça.
+[00:20:21] Ouais.
+[00:20:22] OS en gr
+[00:20:23] ça c'est quand même un point qu'on a
+[00:20:24] tendance un petit peu à oublier quand
+[00:20:26] même
+[00:20:26] parce que du coup il faudrait voilà
+[00:20:28] puisque là on parle qui a des batteries
+[00:20:29] sur chacun de il a des batteries
+[00:20:31] ok et il recharge sur la nuit ben voilà
+[00:20:33] il a des panneaux solaires qui sont
+[00:20:34] surdimensionnés pour le quand ils sont
+[00:20:36] en phase on va dire jour bah ils ont ils
+[00:20:39] emmagasinent de l'énergie en plus de la
+[00:20:41] consommer et la nuit il il libère cette
+[00:20:44] énergie
+[00:20:44] enfin la nuit la nuit pour le satellite.
+[00:20:45] La nuit pour le satellit
+[00:20:46] la nuit pour le satellite. Ouais c'est
+[00:20:47] ça.
+[00:20:47] OK. Du coup, ça veut dire que tu as
+[00:20:49] quand même un sujet du coup parce qu'on
+[00:20:51] c'est pas juste mais des panneaux
+[00:20:52] solaires, il y a quand même un sujet
+[00:20:53] stockage et là on parle sur des échelles
+[00:20:55] de puissance qui sont plus les mêmes.
+[00:20:57] Bah sur du Starlink quand il veut parler
+[00:20:59] de millions de satellites. Non non mais
+[00:21:01] la question Oui. Ah oui, il faut stocker
+[00:21:02] énormément et en plus ce que je disais
+[00:21:03] c'est que ça pèse énormément lourd. Tout
+[00:21:05] à l'heure on parle des panneaux solaires
+[00:21:06] mais ce qui est plus lourd dans un
+[00:21:08] satellite c'est pas les panneaux
+[00:21:08] solaires,
+[00:21:09] c'est la batterie.
+[00:21:09] C'est les batteries. C'est tous ces
+[00:21:10] systèmes là parce que encore
+[00:21:12] [ __ ] voiture c'est le plus sal et et
+[00:21:14] tu pourrais pas avoir des satellites qui
+[00:21:15] marchent que la moitié du temps ? Bah,
+[00:21:17] tu pourrais alors tu pourrais très bien
+[00:21:18] imaginer, tu n'utilises que ceux qui
+[00:21:20] sont euh et ça se fait, il y a des
+[00:21:22] satellites d'observation de la terre.
+[00:21:23] Bah quand ils sont la nuit, de toute
+[00:21:24] façon, il y avait rien à observer.
+[00:21:25] Il s'arrê
+[00:21:26] on les éteint entre guillemets, on les
+[00:21:27] met en standby et on attend.
+[00:21:29] Ah bah ouais.
+[00:21:30] Mais sinon, tu as une altitude qui est
+[00:21:31] un peu plus intéressante et que nous on
+[00:21:33] avait déterminé, c'était à aux alentours
+[00:21:35] de 1400 km. Mais à 1400 km, pourquoi ?
+[00:21:37] Tout simplement parce que quand tu es en
+[00:21:39] ce qu'on appelle une une orbite
+[00:21:41] héliosynchrone, tu es synchronisé avec
+[00:21:44] le soleil,
+[00:21:45] c'est beau.
+[00:21:46] On a même 6h 18h pour donner les
+[00:21:48] détails. Et en gros bah tu es tu fais
+[00:21:50] face au soleil. Ton orbite elle est
+[00:21:51] imaginons le soleil il est en face de
+[00:21:52] nous. Bah elle tourne comme ça tout le
+[00:21:54] temps
+[00:21:55] tourne au sol quoi. Tu vois
+[00:21:55] elle tourne voilà et elle est tout le
+[00:21:57] temps éclairée par le soleil. Et tout
+[00:21:59] 100 % du temps 100 toute l'année. Donc
+[00:22:01] donc c'est donc c'est deux fois une lo
+[00:22:04] trois fois presque
+[00:22:05] c'est pas 700 les Starlink rester 400
+[00:22:07] Starlink qui sont aux alentours de 4
+[00:22:08] entre 4 et
+[00:22:09] et donc c'est trois fois
+[00:22:10] trois qu fois Starlink
+[00:22:11] c'est ça c'est au-dessus c'est plus haut
+[00:22:13] en plus l'avantage c'est que c'est plus
+[00:22:14] haut que la majorité de la population
+[00:22:16] des satellites qu'on est aujourd'hui.
+[00:22:17] Donc tu as pas de déchet pas
+[00:22:18] tuas pas de problèm tu as moins de
+[00:22:19] débris tu as moins de risque de
+[00:22:21] collision et cetera.
+[00:22:22] C'est quoi le défaut de cet orbite ? tu
+[00:22:23] es un peu plus loin, tu es 400, tu es
+[00:22:25] trois fois plus loin. Donc en terme de
+[00:22:27] communication, on est voilà quel genre
+[00:22:29] de latence à peu près ?
+[00:22:31] On peut faire le calcul mais en gros tu
+[00:22:33] dois être à une 20 trentaine de
+[00:22:34] millisecondes à retour.
+[00:22:35] Juste bah ce qu'il disait à peu près
+[00:22:36] tu es dans la fenêtre
+[00:22:38] c'était Sat qui de mémoire dans leur
+[00:22:40] système
+[00:22:42] internet eux ils opéraient à 1200 km.
+[00:22:44] Oui, du coup moins de besoin de moins de
+[00:22:46] satellite puisque du coup ça défie pas
+[00:22:48] dans tous les sens
+[00:22:48] ça défile pas. Tu tu vois la terre de
+[00:22:50] plus loin donc tu as tu as une
+[00:22:52] couverture plus importante par rapport à
+[00:22:53] si plus tu es prêt bah plus tu vois
+[00:22:56] toujours.
+[00:22:56] Ouais
+[00:22:57] et voilà. Par contre il y a un autre
+[00:22:58] défaut c'est que c'est aussi défilant.
+[00:23:01] OK,
+[00:23:02] tu défiles moins vite mais tu défiles
+[00:23:03] alors moins vite
+[00:23:06] l'avant et pour contre pour compenser on
+[00:23:09] va dire ça bah il faut quand même en
+[00:23:10] mettre plusieurs. Alors Elon Musk
+[00:23:11] parlait d'un million en géostationnaire
+[00:23:13] tu en aurais besoin de un de
+[00:23:15] quelques-uns. Là on est plutôt sur
+[00:23:17] l'ordre de la centaine ou la millier de
+[00:23:19] de structures pour assurer en fait une
+[00:23:21] communication et avoir un système
+[00:23:23] global.
+[00:23:24] D'accord. Mais moi ça me fait penser un
+[00:23:26] peu à Avatar quand
+[00:23:28] il y a Non Messi dans Messi dans Avatar
+[00:23:31] ça me rappelle donc voilà donc ça me
+[00:23:32] rappelle Avatar quand il essaie de
+[00:23:33] chasser Torok Mctto et que bah justement
+[00:23:36] il dit il a il a jamais eu l'habitude
+[00:23:37] d'avoir quelqu'un audessus de lui parce
+[00:23:39] que c'est un prédateur donc on va passer
+[00:23:40] au-dessus et hop là ça va me permettre
+[00:23:41] de de l'apprivoiser bah tiens passer
+[00:23:43] audessus musque voilà moi moi ça me fait
+[00:23:44] kiffer mais
+[00:23:47] au-dessus des de ces orbites 1400
+[00:23:48] kmchone
+[00:23:50] et ça coûte combien d'envoyer 1 kilo
+[00:23:51] là-bas là
+[00:23:53] c'est quoi lesour
+[00:23:54] aujourd'hui On est dans
+[00:23:55] on va dire qu'aujourd'hui on enverrait
+[00:23:57] pareil si je reprends ce que je disais
+[00:23:58] tout à l'heure 100 millions pour envoyer
+[00:23:59] 20 tonnes en orbite très basse. Là on
+[00:24:01] serait entre 10 et 15 tonnes. On va dire
+[00:24:04] on perd pas tant que ça.
+[00:24:05] Pour pourquoi ça ? Parce que autant je
+[00:24:07] comprends bien le géostationnaire c'est
+[00:24:08] vraiment tu es obligé de faire des
+[00:24:10] révolutions supplémentaires. Pourquoi
+[00:24:11] c'est plus beaucoup plus coûteux que en
+[00:24:14] c'est tellement plus coûteux.
+[00:24:16] C'est pas plus c'est pas plus coûteux.
+[00:24:17] C'est le même prix, sauf que la masse
+[00:24:19] que tu emportes, en gros, tuas
+[00:24:22] l'accélération de ton lanceur est liée à
+[00:24:24] sa masse donc il va aller moins vite. Il
+[00:24:27] va mettre plus longtemps à atteindre sa
+[00:24:28] vitesse quand il est bien chargé. Donc
+[00:24:30] il peut monter moins haut. J'utilise
+[00:24:32] plus. Voilà.
+[00:24:32] Ah d'accord. Oui, parce que ça coûte
+[00:24:35] enfin son propre poids pour
+[00:24:36] alors du coup j'avais vu un sujet
+[00:24:39] peut-être aussi qui était lié aussi aux
+[00:24:41] altitudes qui était finalement le
+[00:24:42] frottement de l'atmosphère en
+[00:24:44] particulier avec Starlink où ils avaient
+[00:24:46] un problème, ils ils arrivaient pas à
+[00:24:48] envoyer assez de satellites pour
+[00:24:49] renouveler ceux qui bah du coup étaient
+[00:24:51] freinés et du coup finissait. Est-ce que
+[00:24:53] aussi il y a un sujet parce que là on
+[00:24:54] parle quand même de grosse structure
+[00:24:55] donc potentiellement avec les panneaux
+[00:24:57] solaires et tout de grosses prises au
+[00:25:00] vent solaires, aux particules, à
+[00:25:01] l'atmosphère, en tout cas au résiduel de
+[00:25:02] l'atmosphère.
+[00:25:03] Est-ce que aussi il y a des avantages
+[00:25:05] bah j'imagine en tout cas liés à
+[00:25:07] l'altitude
+[00:25:08] autre le fait d'êtreosynchrone qui est
+[00:25:10] que bah du coup ton drague en ton
+[00:25:13] frottement est moindre. Est-ce que
+[00:25:15] finalement on tombe dans le négligeable
+[00:25:16] ?
+[00:25:17] Est-ce que ça reste quand même un
+[00:25:18] problème important ? Est-ce que c'est un
+[00:25:20] un argument, on va dire suffisamment euh
+[00:25:23] important versus euh bah tout tu vois
+[00:25:26] les altitudes de lors de 4 à 500 km. Ça
+[00:25:28] c'est une vraie question pour moi, c'est
+[00:25:30] on te dit l'espace c'est à partir de
+[00:25:32] tant de kilomètres mais évidemment c'est
+[00:25:34] c'est a il y a pas une frontière avec
+[00:25:36] écrit ici l'espace. Si on est si tuas un
+[00:25:38] type il est là il est là
+[00:25:41] l'atmosphère elle doit bien être en
+[00:25:43] exponentiel des croissances
+[00:25:45] est-ce que c'est
+[00:25:46] Non mais le le le problème de frottement
+[00:25:48] atmosphérique tu l'as effectivement aux
+[00:25:50] alentours de 400 500 km même la station
+[00:25:52] spatiale ils sont obligés de la de la
+[00:25:54] réélever de temps en temps. Plus tu
+[00:25:56] t'éloignes, plus ça devient négligeable.
+[00:25:58] Et en gros audessous autour, on va dire
+[00:26:00] les les grands chiffres, mais voilà,
+[00:26:01] au-dessus de 600 700 800, il y a plus
+[00:26:04] grand chose. À 1400, il y a rien.
+[00:26:06] C'est l'espace. L'espace à 1400,
+[00:26:08] il y a c'est jamais c'est c'est
+[00:26:09] l'espace. Oui, c'est jamais vide à 100
+[00:26:11] %. Voilà, il y a toujours quelque chose.
+[00:26:13] Mais oui, tu peux considérer que c'est
+[00:26:15] vraiment négligeable et que ce que tu
+[00:26:17] vas dépenser pour comme énergie pour le
+[00:26:19] réélever, tu as largement le temps en
+[00:26:22] fait. Tu as largement le temps et ça
+[00:26:23] coûte pas grand chose. Par contre, tu as
+[00:26:24] plus de rayonnement. tu as plus de
+[00:26:26] rayonnement solaire, enfin tu as une tu
+[00:26:27] as une tu as une orbite qui t'offre une
+[00:26:30] exposition au soleil plus permanente, on
+[00:26:32] va dire.
+[00:26:32] Mais du coup, j'ai une j'ai une
+[00:26:33] question. Pourquoi avoir dans le cas par
+[00:26:35] exemple de de Starlink avoir fait le
+[00:26:38] choix du coup de ces orbites où là,
+[00:26:40] apparemment de ce que j'avais compris ce
+[00:26:42] que j'avais lu, c'était un problème
+[00:26:43] existentiel he pour Starlink que du coup
+[00:26:45] ce besoin de renouvellement de satellite
+[00:26:46] puisque bah du coup il brûle quoi. Euh
+[00:26:51] pourquoi avoir fait ce choix ? Parce que
+[00:26:52] ce que je comprends, si c'est un choix
+[00:26:54] de latence, bah 460 versus 600, on est
+[00:26:58] dans l'ordre du négligeable versus bah
+[00:27:01] crever quoi. Euh selon toi,
+[00:27:03] c'est le coûp c'est le coût encore une
+[00:27:05] fois, c'est la la capacité d'envoyer 60
+[00:27:08] satellites d'un coup
+[00:27:10] par rapport à en envoyer 30 et tu en
+[00:27:14] Ouais, c'est ça.
+[00:27:15] Entre pas entre 1400 et 500, mais disons
+[00:27:17] entre 450 et 750 quoi pour faire ça. Oui
+[00:27:20] oui, ça peut être ça peut
+[00:27:23] tu en envoies deux fois plus et sachant
+[00:27:24] que en plus dans dans leur vision
+[00:27:26] c'était bah on envoie 60, on sait que il
+[00:27:28] y en a 40 qui vont fonctionner, il y en
+[00:27:30] a 20 qui 10 qui vont peut-être tomber en
+[00:27:32] panne et voilà, on en a on en voit plus
+[00:27:34] qu'il faut et
+[00:27:34] OK,
+[00:27:35] c'était c'était ça la stratégie. Et en
+[00:27:37] plus, on se met plus bas que tout le
+[00:27:38] monde, donc on est gêné par personne.
+[00:27:40] Et des plus gros lanceurs, est-ce que ça
+[00:27:42] impacte le prix ou est-ce que ça impacte
+[00:27:43] la quantité que tu peux envoyer ?
+[00:27:44] Oui, oui, clairement. Aujourd'hui euh on
+[00:27:47] a vu avec euh déjà avec le SARSIP alors
+[00:27:50] qui est pas encore opérationnel mais il
+[00:27:52] y a cette mouvance d'aller vers quelque
+[00:27:53] chose qui est plus gros qui est
+[00:27:54] aujourd'hui on parle de 20 de 20 tonnes
+[00:27:56] à envoyer là on parle d'une centaine de
+[00:27:57] tonnes qu'on est capable d'envoyer et
+[00:28:00] cette capacitélà est très importante.
+[00:28:03] Même euh l'Europe commence à réfléchir
+[00:28:05] comment ça ça fait quelques années à ce
+[00:28:07] gros type de lance à ce type de gros
+[00:28:09] lanceur plutôt qui permettrait d'envoyer
+[00:28:10] beaucoup plus et donc au prix au kil
+[00:28:14] moins cher. Ça pesait combien la navette
+[00:28:15] spatiale ?
+[00:28:17] Oh, j'ai plus j'ai plus le chiffre en
+[00:28:18] tête. L'ISS, j'ai regardé c'était 450.
+[00:28:20] 450 tonnes mais on la navette. Ah la
+[00:28:23] navette, pardon. Pardon.
+[00:28:24] C'était gros quand même une navette.
+[00:28:25] Oui mais c'était pas rentable
+[00:28:26] ça. Je sais que c'est
+[00:28:27] ça jamais voilà ça a pas été rentable.
+[00:28:28] Et
+[00:28:29] en tout cas il faut quand même enfin moi
+[00:28:30] je quand même salue la navette parce que
+[00:28:32] en effet je pense c'était pas rentable
+[00:28:33] au lancement mais alors le soft power et
+[00:28:36] l'impact de la navette c'est difficile.
+[00:28:39] Je pense que pour l'économie américaine
+[00:28:40] c'est un net beneéfit. Rien que les
+[00:28:42] films d'Hollywood euh combien de gens
+[00:28:45] combien d'enfants ont grandi ? Moi le
+[00:28:46] premier hein. Ah
+[00:28:48] tu vois euh
+[00:28:50] ben non mais c'est mag il sauvent pas la
+[00:28:52] planète hein. Donc euh donc voilà. Non
+[00:28:55] mais donc tu disais juste pour revenir
+[00:28:56] sur les chiffres parce que c'est pour
+[00:28:57] que pour que les gens se se le
+[00:28:59] représentent bien 100 millions d'euros
+[00:29:02] 20 tonnes, ça fait 5000 € le kilo quoi
+[00:29:04] tu vois 5000 € le kil c'est une bonne
+[00:29:06] côte de wagu tu vois c'est c'est de
+[00:29:09] voilà. Alors, sachant, mais tu vois par
+[00:29:10] exemple, quand on voit ces chiffreslà,
+[00:29:11] je je
+[00:29:13] quand on voit ces chiffres, faut faire
+[00:29:14] très attention. Ça c'est les prix
+[00:29:15] publics, c'est combien le lanceur est
+[00:29:17] capable au maximum d'envoyer et quel est
+[00:29:19] le prix public hors subvention. Enfin,
+[00:29:21] voilà.
+[00:29:21] Ah parce qu'il y a des nég
+[00:29:22] Ah oui, entre le prix que SpaceX. Alors,
+[00:29:25] on prend toujours SpaceX, mais facture
+[00:29:26] un industriel privé pour essayer de
+[00:29:29] d'attaquer le marché et combien il
+[00:29:30] facture après au gouvernement américain
+[00:29:32] ? Un facteur 2. Scandales.
+[00:29:35] Ça va en fait, moi je m'attendais à
+[00:29:37] facteur 5 minimum. scandale parce qu'ils
+[00:29:39] estiment que c'est quasiment
+[00:29:40] subventionné en fait c'est enfin c'est
+[00:29:42] subventionné et parce que Elon Musk
+[00:29:44] entre autres a attaque beaucoup le
+[00:29:46] gouvernement les dépenses avec le Dodge
+[00:29:47] machin en fait SpaceX c'est hyper hyper
+[00:29:50] subventionné par ses commandes quoi. Tu
+[00:29:51] tu ferais l'argument que ce serait un
+[00:29:52] hypocrite ? Non je peux pas croire ça.
+[00:29:54] Je nous sommes une émission sérieuse.
+[00:29:56] Ça sera coupé. Ça sera coupé vous
+[00:29:58] inquiétez pas ça sera coupé. Et donc non
+[00:30:00] mais euh quand voilà donc il y a les
+[00:30:01] prix il y a les prix publics et il y a
+[00:30:03] la capacité. Et là ce qu'il faut faire
+[00:30:04] attention c'est que on peut envoyer 20
+[00:30:06] tonnes. Le lanceur est capable d'envoyer
+[00:30:09] 20 tonnes. Combien il envoie réellement
+[00:30:10] ? C'est des plus l'ordre de la moitié.
+[00:30:13] Pourquoi ? Parce que bah tu regardes
+[00:30:14] juste la forme du lanceur
+[00:30:15] charge utile quoi.
+[00:30:16] Le la forme du lanceur tu peux pas
+[00:30:18] mettre tu peux pas remplir un tu fais
+[00:30:20] pas ton camion de déménagement ou tu
+[00:30:22] fais une carte graphique une carte
+[00:30:23] graphique c'est tout petit quoi.
+[00:30:24] Oui mais tuenvois pas qu'une carte
+[00:30:25] graphique tu dois envoyer.
+[00:30:26] D'accord. Tu pourrais te dire que tu vas
+[00:30:27] construire tu vas construire ton data
+[00:30:29] center pour rentrer pile dans dans ta
+[00:30:31] pel
+[00:30:33] c'est encore quelque chose que nous on a
+[00:30:34] cherché à optimiser dans l'étude dans
+[00:30:37] Oui. C'est-à-dire que au lieu de faire
+[00:30:38] au lieu de faire un et on reviendra à la
+[00:30:40] question que tu posais tout à l'heure
+[00:30:41] euh au lieu de faire quelque chose des
+[00:30:43] satellites carrés comme on a l'habitude
+[00:30:45] de faire bon bah un carré dans un
+[00:30:46] cylindre cô de chantier
+[00:30:50] fait on fait encore des satellites
+[00:30:51] carrés alors que c'est un au prix du
+[00:30:53] kilo. Il y a pas un mec qui a
+[00:30:55] aujourd'hui. Tu as beaucoup d'espace
+[00:30:56] perdus. Après, un satellite, c'est quand
+[00:30:58] même un condensé de technologie et donc
+[00:31:00] en densité, c'est assz important. Mais
+[00:31:01] tu as aussi de de l'espace vide. Dans le
+[00:31:04] satellite, tu as de la place, tu as de
+[00:31:05] la place perdue et dans la coiffe encore
+[00:31:07] plus. Et donc nous, on s'est posé la
+[00:31:09] question comment remplir le mieux le le
+[00:31:11] cylindre. Alors, l'idéal c'est de mettre
+[00:31:14] des galettes. Il y en a qui ont qui ont
+[00:31:16] eu l'idée de mettre des des des panneaux
+[00:31:18] solaires, des satellites en forme de
+[00:31:19] galettes qui fitent. Tout à fait.
+[00:31:21] problème c'est que ça bah tu fais une
+[00:31:22] galette et après tu en fais rien. Nous
+[00:31:24] on a on avait déterminé des modules qui
+[00:31:25] sont une forme hexagonale et donc là tu
+[00:31:29] peux les embé
+[00:31:30] toi tu as ou dans dans les jeux de
+[00:31:32] société tuas des tuagon tu peux dans
+[00:31:37] les les billes là grave lax là je sais
+[00:31:38] pas quoi là c'est trop rigolo.
+[00:31:40] Voilà et ça tu peux vraiment tu te rends
+[00:31:41] compte que tu peux les agencer un peu
+[00:31:43] comme tu veux. alvéole.
+[00:31:44] Ouais. En mode alvéolle alvéolé, c'est
+[00:31:45] exactement ça. Et euh et donc là, on a
+[00:31:48] on avait réussi à dire bah voilà, on
+[00:31:49] peut en optimiser le placement. Alors,
+[00:31:51] il y a toujours le haut qui est
+[00:31:54] difficilement euh un cô de chantier, je
+[00:31:57] vous dis,
+[00:31:57] tu mets un cô de chantier, mais tu mets
+[00:31:58] quoi dans ton cône de chantier ? Non,
+[00:31:59] mais à un moment on s'était dit bah
+[00:31:59] voilà, on en reviendra de comment
+[00:32:01] tuassembl comment tu
+[00:32:02] satellite VLC statement.
+[00:32:05] Comment tuassembles tout ça en orbite ?
+[00:32:06] Et là, tu dis bah, il faut mettre un
+[00:32:07] robot. Est-ce qu'on objectif de cette
+[00:32:10] décennie, c'est d'envoyer en un Cups VLC
+[00:32:13] dans l'espace ? Franchement, est-ce que
+[00:32:16] tu vas refuser encore tu vois des
+[00:32:18] centaines de millions de dollars pour tu
+[00:32:22] vois pour pour
+[00:32:24] tu peux me donner des tunes mais
+[00:32:25] donne-moi la possibilité d'envoyer un
+[00:32:27] [ __ ] de satellite avec un VLC qui
+[00:32:29] tourne et qui diffuse avec directement
+[00:32:31] sur Twitch, sur YouTube en live avec
+[00:32:33] juste une caméra. Tuis le satellite le
+[00:32:34] plus nul. Comment ça va ? Tu fais pas un
+[00:32:36] multicast MPCTS,
+[00:32:38] rien du tout. Un truc que tu envoies et
+[00:32:40] juste avec les subscriptions sur YouTube
+[00:32:42] de de la de la caméra de Ouais, je pense
+[00:32:45] si pour ceux qui ont pas le conteste
+[00:32:46] quand même, il y a il y a un poste tous
+[00:32:47] les à peu près 3 à 6 mois, il y a un
+[00:32:50] message sur LinkedIn, Twitter ou un truc
+[00:32:51] comme ça qui dit avec une photo de JB
+[00:32:53] qui dit "Cet homme a refusé des dizaines
+[00:32:56] de millions de
+[00:32:58] il faut pas que tu me il faut pas que tu
+[00:33:00] me proposes de l'argent. Propose-moi des
+[00:33:01] trucs rigolos à faire." et un satellite
+[00:33:03] et avec un peu de chance le satellite
+[00:33:04] con VLC il voit la la Tesla d'Elmusk il
+[00:33:08] elle est encore là la Tesla de Elon Musk
+[00:33:09] ?
+[00:33:10] Techniquement oui. Techniquement
+[00:33:12] techniquement
+[00:33:12] un moment elle va retomber mais
+[00:33:13] elle va retomber à un moment.
+[00:33:15] Est-ce qu'on peut parler un peu de
+[00:33:15] refroidissement ? En fait, elle suit
+[00:33:16] l'action fait cela. En fait, tu vois,
+[00:33:18] c'est
+[00:33:19] donc on est à peu près à 5000 dollars
+[00:33:21] par le kilo potentiel, moitié utile.
+[00:33:23] Donc 10000 dollars par kilo. Et là, j'ai
+[00:33:25] pris le haut du truc. 10000 dollars par
+[00:33:27] kilo avec un starship, avec les
+[00:33:30] meilleures hypothèses de d'envoi,
+[00:33:33] d'optimisation
+[00:33:34] d'ici parce que d'ici 10 15 20 ans quoi,
+[00:33:37] on pense atteindre quel prix par kilo
+[00:33:39] utile ? Est-ce qu'on on fera un x 2 x 10
+[00:33:42] x 100 d'économie ? 20, on divisera. On
+[00:33:44] peut diviser par 10. C'est l'ob c'est
+[00:33:45] l'objectif. Alors aujourd'hui le
+[00:33:47] Starship il prévoit ça dépend les prix
+[00:33:49] publics mais en gros il dit à peu près
+[00:33:51] de l'ordre de 10 millions d'euros pour
+[00:33:52] envoyer 100 tonnes. Donc on envoie 10
+[00:33:55] fois plus et ça coûterait 10 fois moins.
+[00:33:56] Donc fo 100
+[00:33:57] on a un pratiquement même un facteur
+[00:33:58] 100. Donc c'est là et là ça commence à
+[00:34:01] être intéressant effectivement pour les
+[00:34:02] data center parce que aujourd'hui
+[00:34:04] envoyer euh je vais donner des ordres de
+[00:34:06] grandeur mais envoyer 1 MW dans un
+[00:34:09] lanceur style starship 100 tonnes. En
+[00:34:10] gros, on pourrait dire on pourrait
+[00:34:11] envoyer 1 MW et tu dis bah est-ce qu'on
+[00:34:14] est prêt à payer 100 millions pour 1 MW
+[00:34:16] ? Non. Par contre si on commence à
+[00:34:19] atteindre des prix qui sont de l'ordre
+[00:34:21] du million avec tout ce que ça peut
+[00:34:22] permettre d'économiser en électricité en
+[00:34:24] eau, en foncier et cetera.
+[00:34:26] Ouais. C'est le ça vaut le coup. Ouais.
+[00:34:27] Là, ça commence à être intéressant à à
+[00:34:29] ce prix-là. Mais pour ça, il faut deux
+[00:34:31] choses. Déjà, il faut trouver une
+[00:34:32] technologie, donc un starship ou
+[00:34:34] équivalent qui permet d'envoyer de
+[00:34:35] grosses charges en orbite qu' va falloir
+[00:34:37] assembler parce que tu envoies quelque
+[00:34:40] chose, oui, tu es capable d'envoyer 100
+[00:34:42] tonnes.
+[00:34:43] Soit tu es soit c'est plein de petits
+[00:34:44] satellites mais tu perds parce que tu es
+[00:34:45] obligé de de dupliquer les moyens, soit
+[00:34:48] tu envoies une structure qui est capable
+[00:34:49] d'être déployée assemblant en orbite. Et
+[00:34:51] ensuite un lanceur, c'est bien mais tu
+[00:34:54] atteindras jamais le l'économie
+[00:34:56] l'économie. Et le seul moyen d'y
+[00:34:58] arriver, c'est un facteur d'échelle.
+[00:35:00] C'est pas un lancement par an, 10
+[00:35:01] lancements par an,
+[00:35:02] c'est un par semaine.
+[00:35:03] Un par semaine, voir un tous les tr
+[00:35:05] jours. C'est plusieurs centaines de
+[00:35:06] lancements par an. Et donc ça veut dire
+[00:35:09] bah il faut aussi et c'est là où c'est
+[00:35:11] un peu le serpent qui se mort la queue
+[00:35:12] mais c'est un cercle ou un cercle
+[00:35:13] vertueux. C'est-à-dire que si tu veux
+[00:35:16] envoyer une grande capacité, il te faut
+[00:35:18] un lanceur de façon comme des petits
+[00:35:20] pains. Et pour avoir un lanceur qui est
+[00:35:22] comme des petits pains, bah il te faut
+[00:35:23] vouloir envoyer une grande capacité.
+[00:35:26] Donc c'est là où c'est cercle vertueux
+[00:35:27] logique d'entraînement quoi. Mais juste
+[00:35:28] donc juste sur le le cette partie là un
+[00:35:31] data center, on a dit que c'était
+[00:35:32] plusieurs centaines de milliers de
+[00:35:33] tonnes genre avec le béton ici.
+[00:35:35] C'est ça.
+[00:35:36] On peut estimer que c'est quoi 10 fois
+[00:35:37] moins là-haut si on prend que les que
+[00:35:39] les que la partie pour pour vraiment
+[00:35:41] pour donner un ordre d'idée. Nous on
+[00:35:43] avait estimé que 1 MW on arrivait à le
+[00:35:45] fiter à peu près dans 33 tonnes.
+[00:35:48] C'est rien. Oui, c'est c'est que des
+[00:35:49] panneaux solaires des des cartes je vais
+[00:35:53] déligrer beaucoup. Non, c'est que des
+[00:35:54] cartes des des panneaux solaires, des un
+[00:35:57] système spatial, on va dire, de
+[00:35:58] contrôle. Et après, c'est tout le
+[00:36:00] matériel informatique et de
+[00:36:01] communication.
+[00:36:02] 1 MW 33 tonnes, donc 1 GW 33000 tonnes.
+[00:36:05] Euh donc on y est. Et donc ce que je
+[00:36:07] veux dire, si on atteint des quelques
+[00:36:09] dollars ou dizaines dollars le kilo, ça
+[00:36:12] commence à faire du 33 du 33 milliards
+[00:36:15] jusqu'à 300 milliards quoi à peu près.
+[00:36:16] Si on reste sur si on est à 3000 tonnes
+[00:36:19] et qu'on est à 10 dollars le kilo,
+[00:36:21] tu vois, on est 33000 tonnes.
+[00:36:24] Ouais, c'est
+[00:36:26] donc c'est assez cher. Donc faut
+[00:36:28] vraiment atteindre ces objectifs là. Et
+[00:36:29] moi, j'avais lu que fallait plusieurs
+[00:36:32] milliers de lanceurs en fait ou au moins
+[00:36:34] centaines. Fallait plusieurs centaines
+[00:36:35] de lanceurs en parallèle. Non. Ou sinon
+[00:36:38] parce que sinon si tout le monde veut en
+[00:36:39] faire.
+[00:36:40] Ah non mais le problème c'est que tout
+[00:36:41] le monde pourra pas en faire. C'est ça
+[00:36:43] clairement déjà. Bon un lancement qu'on
+[00:36:45] voit aujourd'hui il faut alors non spéci
+[00:36:47] a quand même fait une centaine de
+[00:36:48] lancements sur l'année sur les années
+[00:36:50] précédentes. Donc c'est faisable de
+[00:36:52] faire des des centaines de lancements.
+[00:36:54] Après est-ce que c'est faisable d'en
+[00:36:55] faire plusieurs ? C'est là où ça va
+[00:36:58] commencer à être compliqué un moment il
+[00:37:00] va pas falloir saturer mais
+[00:37:02] ça pose la question du coup là là du
+[00:37:03] coup ça ça lève un point peut-être un
+[00:37:05] peu fondamental de l'histoire c'est que
+[00:37:07] s'il y a une ségrégation entre ceux qui
+[00:37:08] pourront et ceux qui pourront pas ça
+[00:37:10] rend encore plus on va dire avantageux
+[00:37:14] d'être de ceux qui peuvent en faire
+[00:37:15] quoi. C'est ça parce que ça devient un
+[00:37:17] un voilà un position aujourd'hui
+[00:37:19] aujourd'hui tu as qu'un seul lanceur qui
+[00:37:20] est enfin qu'un seul lanceur qui prévoit
+[00:37:22] de pouvoir faire ça. C'est euh c'est
+[00:37:24] SpaceX
+[00:37:25] parce que s'il faut 1000 lancements pour
+[00:37:26] faire un data center et que tu peux en
+[00:37:28] faire 100 par an, ça te fait 10 ans
+[00:37:29] donc et il y en a qu'un.
+[00:37:31] Donc ce que je veux dire ça va être au
+[00:37:32] pro qu'un. Il y a il y a il y a il y a
+[00:37:34] il y a un gros un gros data center
+[00:37:36] encore une fois on parle d'une grosse
+[00:37:37] capacité de d'équivalent de 1
+[00:37:39] G en 10 ans quoi.
+[00:37:40] Donc il faudrait si tu en veux 10 en 10
+[00:37:41] ans, il faut 1000 1000 lanceurs quoi.
+[00:37:44] C'est pas très gros quand même 1 GW en
+[00:37:45] tu vois aujourd'hui on parle de on parle
+[00:37:47] de data center qui sont 5 GW quoi.
+[00:37:50] Oui oui. Non mais alors c'est pas très
+[00:37:51] gros mais j'en reviens je reviens ce que
+[00:37:53] je disais tout à l'heure.
+[00:37:54] Combien de temps il a fallu pour pour
+[00:37:55] construire en France 1 GW
+[00:37:57] 1 GW de production d'énergie ? Ouais.
+[00:37:59] Après, tu enfin l'argument de la
+[00:38:02] construction, des moyens de production,
+[00:38:03] il est
+[00:38:04] parce que si tu si tu prends le Ouais.
+[00:38:06] Ouais. Mais si tu prends euh on va dire
+[00:38:08] l'ordre des possibles parce qu'en fait
+[00:38:10] on peut pas prendre enfin après euh j'ai
+[00:38:12] du mal avec l'argument de le PR2 parce
+[00:38:13] que on peut pas prendre
+[00:38:16] euh ça comme machin. Si on prend la la
+[00:38:18] distribution des moyens de la création
+[00:38:20] des moyens de production, le bas du
+[00:38:22] panier c'est 6 ans pour un pour un gigaw
+[00:38:25] chinois
+[00:38:27] dans la structure de création de
+[00:38:29] production d'un réseau électrique et
+[00:38:30] tout. Si tu es dans une structure de
+[00:38:31] création euh giga warped et tout. En
+[00:38:33] tout cas le bas du panier c'est 10 ans,
+[00:38:34] le haut c'est 15 20 ans. Euh bretel
+[00:38:37] machin ceinture mais en tout cas euh
+[00:38:40] l'ordre de grandeur c'est à peu près ça.
+[00:38:41] Donc
+[00:38:41] on est sur les mêmes ordres d'idées
+[00:38:42] quoi. Ce que dire s'il te faut 10 ans
+[00:38:43] pour faire une 5 à 15 ans pour faire une
+[00:38:45] centrale pour avoir les moyens et qu'il
+[00:38:46] te faut 5 à 15 ans pour envoyer le tout
+[00:38:48] dans l'espace
+[00:38:49] le plan c'est 59 réacteurs 55 pardon
+[00:38:52] réacteurs 59 je sais plus en 15 ans tu
+[00:38:56] vois donc de 900 MW. Oui mais c'était la
+[00:38:59] France général de Gux.
+[00:39:01] Il y a un sujet trou le lanceur
+[00:39:04] aujourd'hui il y en a qu'un.
+[00:39:05] Aujourd'hui, nous on pousse, alors moi
+[00:39:07] dans mon secteur, on pousse pour que
+[00:39:09] l'industrie enfin l'Europe se dote de
+[00:39:11] ces moyensl. Donc on pense au futur
+[00:39:14] d'Arian d'Arian 6 et de ce d'un futur
+[00:39:17] lanceur lourd réutilisable capable de
+[00:39:18] faire tout ça. Euh la Chine est aussi en
+[00:39:21] train de réfléchir sur ce type de
+[00:39:22] lanceur. Donc il y en aura un aux
+[00:39:25] États-Unis, il y en aura un sûrement en
+[00:39:27] Europe, il y en aura en Chine. Donc déjà
+[00:39:28] tu en auras trois, ça va créer et encore
+[00:39:30] une fois c'est un un cercle vertueux
+[00:39:33] encore une fois ou un effet
+[00:39:35] d'entraînement. C'est quand tu vas
+[00:39:37] commencer à pouvoir à faire un lancement
+[00:39:38] tous les 3 jours, en gros doubler ton
+[00:39:41] moyen de production pour en faire un
+[00:39:42] autre t tous les deux jours. Avoir un
+[00:39:45] deuxième spatioport, c'est pas
+[00:39:47] infaisable.
+[00:39:47] OK.
+[00:39:48] Donc maintenant, on est on a on a envoyé
+[00:39:49] tout ce qu'on voulait dans l'espace.
+[00:39:50] Quand tu dis il faut assembler, ça veut
+[00:39:52] dire quoi ? C'est veut dire qu'on fait
+[00:39:53] des usines dans l'espace, on a des mini
+[00:39:54] robots, on fait un truc sur la lune pour
+[00:39:56] fabriquer. Comment c'est quoi le
+[00:39:58] déploiement envoyé quelque chose dans
+[00:40:00] l'espace maintenant je veux le
+[00:40:01] transformer en data center.
+[00:40:02] Tu as un peu tout. Alors le la
+[00:40:04] fabrication en orbite aujourd'hui, on en
+[00:40:06] est au tout tout début mais mais voilà,
+[00:40:09] on a on a des études qui ont été faites
+[00:40:10] qui montre on a des
+[00:40:13] on prévoit des usines des usines en
+[00:40:15] orbite. C'estàd qu' tuenvoie juste le
+[00:40:17] les matériaux donc vraiment très
+[00:40:19] compacté et très très dense et tu as tu
+[00:40:22] fabriques en orbite ce dont tu as
+[00:40:23] besoin. Après tu peux pas tout
+[00:40:25] fabriquer.
+[00:40:28] Alors fabriquer en orbite, on a donc on
+[00:40:29] a assemblage de fabrication en orbite.
+[00:40:31] fabrication en orbite, on en est au tout
+[00:40:32] début. Au tout début, on est en train de
+[00:40:34] voir est-ce qu'on pourrait faire des
+[00:40:35] usines en orbite, est-ce qu'on pourrait
+[00:40:37] fabriquer directement les composants.
+[00:40:39] Alors après, on peut pas tout fabriquer.
+[00:40:40] On va pas fabriquer peut-être hein, mais
+[00:40:42] un GPU directement là où après il y a
+[00:40:45] des il y a quand même de des solutions
+[00:40:48] de pointe. Et encore une fois
+[00:40:49] maintenant, tout est robotisé au sol,
+[00:40:51] donc enfin grande partie est robotisé.
+[00:40:53] Donc tu pourrais très bien imaginer le
+[00:40:54] faire là-haut. tu as des conditions euh
+[00:40:57] des conditions qui sont différentes et
+[00:40:58] surtout bah il faut monter les robots,
+[00:41:00] faut avoir l'usine et ensuite
+[00:41:02] envoyer aussi envoyer le matériel mais
+[00:41:04] après il faut aussi dispatcher. Tu vas
+[00:41:05] avoir une usine à un endroit,
+[00:41:07] le transfert d'une orbite à une autre
+[00:41:09] dans l'espace, c'est très très coûteux
+[00:41:11] en énergie. C'est pas c'est pas tu as
+[00:41:14] ton usine, tu prends ton camion, voilà,
+[00:41:15] c'est
+[00:41:15] ou mais attends dans Golden il clique
+[00:41:16] dessus et puis ça change l'orbite comme
+[00:41:18] ça et ça change et ça changer changer
+[00:41:21] même d'une inclinaison de quelques prend
+[00:41:23] du temps. C'est énormément c'est
+[00:41:25] consommateur. On a quand même des choses
+[00:41:26] qui se déplacent à 27000 km/h quoi. Donc
+[00:41:29] tu dois bouger un tout petit peu. Oui
+[00:41:31] c'est vrai que c'est comme c'est comme
+[00:41:32] un pack beau mais ça t en plus tu
+[00:41:34] t'accroches à rien puisque là il faut de
+[00:41:37] l'énergie donc tu tu consommes tu
+[00:41:39] consommes énormément. Donc fabriquer en
+[00:41:41] orbite, on en est au début. Il y a des
+[00:41:43] études en cours de de fabrication en
+[00:41:45] orbite, de recyclage en orbite même. On
+[00:41:47] prend un satellite, on le démonte et on
+[00:41:48] en fait autre chose.
+[00:41:49] Trop bien. Des robots dans l'espace,
+[00:41:50] c'est mon rêve.
+[00:41:51] Par contre la l'assemblage en orbite, ça
+[00:41:53] on sait faire déjà. C'est-à-dire la
+[00:41:55] station spatiale, encore une fois, c'est
+[00:41:56] 450 tonnes qui ont été assemblées en
+[00:41:59] plusieurs années et aujourd'hui, on est
+[00:42:01] en train de développer des moyens
+[00:42:02] technologiques, des moyens des robots
+[00:42:04] qui sont capables de se déplacer sur la
+[00:42:06] sur une structure, d'aller récupérer un
+[00:42:07] élément et de l'accrocher. Donc en fait,
+[00:42:10] on peut très bien envoyer quelque chose
+[00:42:11] sous forme mécano. En pile tout, on a
+[00:42:14] une boîte de mécano, on envoie tout ça
+[00:42:15] et la hausse assemblée grâce à un robot.
+[00:42:17] Mais en fait mais toutes les boîtes Lego
+[00:42:18] mécano pour enfants en fait c'était ça
+[00:42:21] c'était ça le but tous les Legos que
+[00:42:23] j'ai acheté c'est l'investissement sur
+[00:42:24] le futur je te remercie
+[00:42:26] c'était le plan
+[00:42:28] donc est-ce qu'on est-ce qu'on a besoin
+[00:42:31] est-ce que il existe potentiellement
+[00:42:32] selon toi un besoin où finalement on a
+[00:42:36] un besoin d'assemblage par opposition à
+[00:42:39] une forme de de stratégie en essin où en
+[00:42:42] fait parce que du coup ça va être quoi
+[00:42:43] moi tu vois mon réflexe de tu vois de de
+[00:42:46] profan c'est C'est dire tu prends le
+[00:42:47] rac, tu lui mets les panneaux solaires,
+[00:42:49] tu l'envoies tel quel et puis après il
+[00:42:50] se il communique en laser avec les
+[00:42:52] autres. Vole petit R, vole.
+[00:42:54] Oh, tu fiche le bourdon. Bon, toi, vole
+[00:42:56] tes propres ailes,
+[00:42:57] petit. Ouais, mais tu vois, du coup,
+[00:42:58] justement pour pas avoir ce besoin
+[00:43:00] infrastructurel d'assemblage. Alors
+[00:43:02] après, bon, il y a peut-être des sujets
+[00:43:04] un peu plus machin, mais finalement
+[00:43:06] limiter ce besoin d'assemblage de
+[00:43:08] manière structurelle
+[00:43:10] et garder une côté un peu parce qu'il y
+[00:43:12] a aussi un côté plus c'est gros, enfin
+[00:43:14] plus le po des gros, plus bah il y a un
+[00:43:16] risque machin versus si je les perds,
+[00:43:18] enfin si je le perds, je perds tout ce
+[00:43:20] qu'il y a dedans. Moi je me dis tu fous
+[00:43:22] un racis.
+[00:43:23] Non mais tu tu as raison et c'est la
+[00:43:25] question c'est la question qu'on qu'on
+[00:43:26] se pose et ce que je disais tout à
+[00:43:28] l'heure c'est que si tu envoies un RAC
+[00:43:30] donc tu dis il faut mettre des panneaux
+[00:43:31] sola mais donc faut un système de
+[00:43:33] gestion d'énergie faut un système de
+[00:43:35] communication donc tu en mets un par rac
+[00:43:37] ça pèse he ça pèsf un système de
+[00:43:40] contrôle ton satellite tu l'envoies tu
+[00:43:42] l'envoies il doit quand même s'orienter
+[00:43:43] un petit peu vers la terre s'orienter
+[00:43:45] ses panneaux solaires vers vers le
+[00:43:46] soleil
+[00:43:47] c'est quoi selon vous ce que vous avez
+[00:43:49] modélisé on va dire le je pas dire la
+[00:43:51] surcharge Mais euh le le la proportion,
+[00:43:56] on va dire d'un système par exemple si
+[00:43:58] on parlait d'un RAC, parce que ce serait
+[00:44:00] quoi toute la partie satellitaire si je
+[00:44:02] puis dire, ce serait 10 % 20 % la
+[00:44:05] moitié. Et du coup, c'est quoi
+[00:44:07] finalement la Ouais. la roof line
+[00:44:08] d'amortissement de
+[00:44:09] si tu mets si tu mets que un RAC
+[00:44:11] aujourd'hui, un RAC c'est quoi en poids
+[00:44:13] ? On va dire une centaine de kilos
+[00:44:15] en 100 200 kg plus maintenant. Mais
+[00:44:17] ouais. Après c'est un énergétique du
+[00:44:19] coup mais ouais. Ah oui du coup. Ouais.
+[00:44:21] Oui, mais je veux dire par satellite.
+[00:44:22] Non, non, mais si tu prends si tu dis
+[00:44:24] j'en prends un RAC, on peut prendre cet
+[00:44:25] exemple. Si je prends un RAC, j'ai une
+[00:44:27] centaine de kilos, va falloir que je
+[00:44:28] produise centaines de kilow. Donc là, on
+[00:44:31] arrive aussi à des panneaux solaires qui
+[00:44:33] sont qui sont très grands et ensuite je
+[00:44:35] vais avoir le besoin de communication.
+[00:44:36] Et l'avantage dans un data center au
+[00:44:38] sol, c'est que tu as ton RAC et le RAC
+[00:44:39] d'à côté, si tu veux les relier, la
+[00:44:41] latence, elle est négligeable. Dans
+[00:44:42] l'espace, tu peux pas mettre de rac l'un
+[00:44:44] à côté de l'autre. h
+[00:44:45] tu prends une marge de sécurité parce
+[00:44:47] que déjà tu as les panneaux solaires et
+[00:44:48] ensuite tu veux pas queil y en ait un
+[00:44:49] qui parce que il se perturbe bene c'est
+[00:44:52] quoi la taille idéale
+[00:44:54] la taille la distance entre les deux la
+[00:44:56] taille
+[00:44:57] taille idéale la taille idéale
+[00:44:59] et en poids
+[00:44:59] en la taille idéale c'est de tout mettre
+[00:45:02] d'avoir la capacité de remplir ton
+[00:45:03] lanceur encore une fois parce que on
+[00:45:05] revient à la discussion faut remplir ton
+[00:45:07] lanceur et là la capacité c'est soit 100
+[00:45:09] tonnes mais 100 tonnes c'est l'idéal de
+[00:45:11] Starship mais en fait nous on était
+[00:45:12] arrivé à 33 tonnes. Pourquoi ? Parce que
+[00:45:15] tu as tous les panneaux solaires, ça
+[00:45:16] prend de la place, ça prend du volw
+[00:45:19] 1 MW ? Attends, mais tu tu veux dire
+[00:45:21] quand tu dis 33 ton t, c'est-à-dire
+[00:45:23] le mieux c'est pas parce que là on parle
+[00:45:24] de d'un amortissement du pelad, mais tu
+[00:45:27] peux avoir Xpload dans un dans dans un
+[00:45:30] lanceur. Toi ce que tu dis c'est en tout
+[00:45:32] cas ce que vous aviez conclu c'était que
+[00:45:34] il fallait idéalement quelque chose
+[00:45:36] d'extrêmement consolidé euh au-delà de
+[00:45:38] la charge. Dire 33 tonnes 33 tonnes mais
+[00:45:41] 33 tonnes de un truc 33 tonnes d'un seul
+[00:45:44] système qui a tout. Et pourquoi ? Et
+[00:45:46] c'est là où je reviens, c'est que tu
+[00:45:47] évites d'avoir deux systèmes enfin Nun
+[00:45:51] communication laser, N batterie, Nrôle
+[00:45:54] d'attitude, Nestion
+[00:45:56] thermique et cetera. Là, tu mets un seul
+[00:45:58] ou en tout cas tu mets plusieurs
+[00:46:00] modules, tu c'était un peu ça qu'on
+[00:46:02] avait parce que c'est pareil tout
+[00:46:03] centralisé à un endroit, bah tu as
+[00:46:05] énormément de d'énergie, de chaleur à
+[00:46:07] dissiper un peu partout. Donc nous on
+[00:46:09] avait fait des modules un peu plus
+[00:46:10] éclatés mais qui étaient relativement
+[00:46:11] proches. Donc tu as une seule structure
+[00:46:13] et il y avait plusieurs hexagones et à
+[00:46:15] chaque fois tu avais un cœur central
+[00:46:16] entouré de panneaux solaires et eux ils
+[00:46:17] communiquaient à une distance de
+[00:46:19] quelques dizaines de mètres. Donc en
+[00:46:20] gros dans l'espace en laser c'était de
+[00:46:22] la communication rapide. tu as des
+[00:46:24] moyens de communication qui sont très
+[00:46:26] petits parce que c'est une distance très
+[00:46:27] courte et après tu as des systèmes de
+[00:46:28] communication plus gros qui permettent
+[00:46:29] de communiquer avec les autres les
+[00:46:32] autres infrastructures. Donc tu
+[00:46:33] optimises, tu trouves le juste milieu
+[00:46:35] entre dupliquer tout sur une
+[00:46:37] infrastructure ou faire un énorme truc
+[00:46:39] tout seul mais qui est impossible à
+[00:46:41] gérer.
+[00:46:42] Et donc là ça veut dire que tu es à 1 MW
+[00:46:45] 3000 m² de panneau solaire. H
+[00:46:48] c'est ça le l'ordre de vendeur.
+[00:46:50] Euh et donc
+[00:46:53] et tuas quand même un parce que 1 MW
+[00:46:55] c'est quoi ? C'est Allez aujourd'hui 100
+[00:46:56] kW c'est diac.
+[00:46:58] Ouais mais ça
+[00:46:59] dira on est loin de 33 tonnes.
+[00:47:02] La proportion entre le GPU
+[00:47:07] c'est pouill en fait tu as intérêt à ce
+[00:47:08] que ton inférence et que ton chip il
+[00:47:10] soit vraiment vraiment efficace. Euh
+[00:47:14] attends cet après-midi puis j'ai réglé
+[00:47:15] ça.
+[00:47:15] Donc là on a on les a conçus sur terre.
+[00:47:19] On a on a dit que et on allait faire des
+[00:47:21] économie énergique, on allait avoir du
+[00:47:22] terrain dans l'espace. On les a lancé
+[00:47:24] donc les prix ont été divisés par 100
+[00:47:26] grâce au gros lanceurs. L'Europe qui a
+[00:47:27] sorti Arian 6 et qui aussi a fait ses
+[00:47:29] lanceurs, on les a assemblé dans
+[00:47:30] l'espace. Maintenant le run c'estàd
+[00:47:32] comment on opère et avec la question et
+[00:47:34] qui est le principal argument des Jeff
+[00:47:36] Bezos de tous quand on leur dit mais
+[00:47:38] pourquoi aller dans l'espace ? fait
+[00:47:39] parce que dans l'espace on va il fait
+[00:47:42] froid donc on va avoir ça va être on va
+[00:47:45] économiser énormément d'énergie pour
+[00:47:47] parce qu'on va on aura pas besoin de
+[00:47:48] refroidir la data center et là ce que tu
+[00:47:50] disais c'est qu'en fait c'est un sujet
+[00:47:51] refroidissement même là-haut quoi. Oui
+[00:47:52] oui, c'est un sujet. Alors l'espace
+[00:47:54] c'est pas froid mais c'est pas chaud
+[00:47:56] pour dire les choses comme sont. Donc en
+[00:47:58] fait l'espace on est illuminé par le
+[00:48:00] soleil donc on reçoit l'énergie du
+[00:48:02] soleil donc on va chauffer mais de
+[00:48:03] l'autre côté quand on regarde le reste
+[00:48:05] de l'espace il y a rien. Il y a pas de
+[00:48:07] il y a très peu de flux qui nous
+[00:48:08] arrivent. Donc là on est capable
+[00:48:10] d'émettre et c'est ce qu'on fait et
+[00:48:11] c'est le moyen dont refroidit les
+[00:48:12] satellites aujourd'hui c'est des
+[00:48:13] radiateurs et ça émit de l'infrarouge
+[00:48:16] vers l'espace froid et donc on se
+[00:48:17] débarrasse de cette énergie. Donc c'est
+[00:48:18] vraiment comme des radiateurs classiques
+[00:48:20] entre guillemets sauf que c'est de la
+[00:48:21] lumière infrarinouge. On fait des très
+[00:48:23] gros c'est des panneaux tu peux acheter
+[00:48:25] ça même chez le roi Merlin des panneaux
+[00:48:26] radiatifs chez toi on fait chauffer
+[00:48:28] quelque chose et ça a émet de
+[00:48:28] l'infrarouge et c'est ça que que tu
+[00:48:30] reçois et qui chauff sauf que là cette
+[00:48:31] fois on veut évacuer la ch quand même un
+[00:48:33] sujet que peut-être un petit peu qui est
+[00:48:36] des fois un peu contreintuitif c'est que
+[00:48:38] le refroidissement c'est un transfert
+[00:48:39] d'énergie donc c'est on va exciter
+[00:48:41] d'autres particules et s'il y a pas de
+[00:48:43] particules à exciter il faut bien qu'on
+[00:48:44] trouve un moyen de dissiper donc en
+[00:48:46] l'occurrence c'est l'inf
+[00:48:47] le vide est un isolant en terme de
+[00:48:49] matériaux le vide est un isolant donc la
+[00:48:51] seule chose que
+[00:48:51] on s'imagine pas la neige quoi.
+[00:48:52] C'est c'est quoi la température à 1400
+[00:48:55] km ? C'est 3 4 kelvin quoi.
+[00:48:57] L'espace 3, on te dit que oui, c'est de
+[00:48:58] l'ordre de 3 kelvin.
+[00:48:59] Oui, mais c'est pas mais c'est pas c'est
+[00:49:01] pas c'est tu c'est pas c'est pas tu
+[00:49:03] touches c'est froid, c'est plutôt c'est
+[00:49:05] tout en c'est
+[00:49:06] 3 Kelvin pour les auditeurs. 3 Kelvin
+[00:49:08] c'est moins 269°gr quoi pour vous donner
+[00:49:10] une idée. Mais c'est pas froid puisque
+[00:49:13] c'est un isolant.
+[00:49:14] Quelque part c'est froid sans être
+[00:49:15] froid.
+[00:49:16] C'est là où je dis que c'est pas froid
+[00:49:17] et mais c'est pas chaud c'est que c'est
+[00:49:19] l'avantage par rapport à la terre sur
+[00:49:20] terre.
+[00:49:21] en fonction de la on va dire une
+[00:49:23] vingtaine de degrés ambiant en bonne
+[00:49:26] saison. Là-haut, bah tu as pas ces 20
+[00:49:28] degrés. Donc déjà si tu aimé, tu vas pas
+[00:49:31] tu vas pas être en plutôt réchauffé par
+[00:49:33] les par l'environnement qui est
+[00:49:34] extérieur. Donc là toi tu émets, bah tu
+[00:49:36] peux émettre tout ce que tu veux. Donc
+[00:49:37] l'efficacité du refroidissement est
+[00:49:38] bonne.
+[00:49:39] C'est ça. C'est alors elle est bonne.
+[00:49:41] C'est-à-dire que tu as et on en a ce
+[00:49:42] qu'on utilise des radiateurs de la même
+[00:49:43] façon que tu as des panneaux solaires
+[00:49:44] qui collectent l'énergie du soleil et
+[00:49:46] qui sont capables de générer. Tu as des
+[00:49:47] panneaux des panneaux des radiateurs,
+[00:49:49] des panneaux rayonnants, tu leur mets de
+[00:49:52] de la puissance et eux ils vont rayonner
+[00:49:54] par rayonnement infrarouge vers l'espace
+[00:49:55] froid. Donc ça va être perdu dans
+[00:49:57] l'espace froid. Mais en fait c'est comme
+[00:49:58] le soleil. le soleil il est met s'il y a
+[00:50:01] pas si on est à côté de la terre bah ça
+[00:50:03] passe et c'est perdu dans les sensation
+[00:50:05] parce que dans parce que dans le vide
+[00:50:06] les rayons les rayonnements peuvent se
+[00:50:09] se propager même dans le vide et donc
+[00:50:11] l'idée d'avoir des rayonnements
+[00:50:12] radiatifs là dans dans le cas infrarouge
+[00:50:14] mais c'est que le rayonnement va pouvoir
+[00:50:16] s'échapper et donc les data center qu'
+[00:50:19] aurait chauffé donc c'est un je crois
+[00:50:20] que c'est vraiment comme sur terre il y
+[00:50:21] a un liquide
+[00:50:22] qui passe à côté
+[00:50:23] c'est l'hydrocooling alors on utilise
+[00:50:25] pas obligatoirement de l'eau mais voilà
+[00:50:26] c'est tu utilises des caloduc pour
+[00:50:29] cheminer la chaleur jusqu'à ton panneau
+[00:50:30] radiatif qui lui va émettre.
+[00:50:32] Alors attends, il y a un truc là du coup
+[00:50:33] que tu viens de le un petit point que tu
+[00:50:35] viens de lever. Ça veut dire que parce
+[00:50:36] que je parle dans les dans les
+[00:50:38] discussions qu'on peut avoir sur le
+[00:50:39] sujet en tout cas qu'on peut observer
+[00:50:40] sur le sujet, tu viens de lever un
+[00:50:42] point, c'est que il y a un côté
+[00:50:43] transport de la chaleur par exemple du
+[00:50:45] GPU
+[00:50:46] dans un liquide
+[00:50:46] jusqu'à voilà dans un liquide.
+[00:50:48] Oui.
+[00:50:49] Ça veut dire qu'on doit amener de l'eau
+[00:50:50] là-haut. Enfin doquer
+[00:50:52] un liquide. Mais c'est pas la même,
+[00:50:53] c'est pas la même eau que tu utilises
+[00:50:54] dans les data center au sûr. Mais en
+[00:50:56] tout cas, c'est pas la même e dans le
+[00:50:57] sens c'est pas, c'est pas une
+[00:50:58] consommation régulière, c'est une boucle
+[00:50:59] fer mais on utilise déjà il y a déjà
+[00:51:03] des cal y a des pompes, il y a de la
+[00:51:06] mécanique et donc d' risques de problèm
+[00:51:10] poid et la nouvelle série Netflix les
+[00:51:11] plombiers de l'espace. Bah du coup ou
+[00:51:13] est-ce que ça coûte moins cher d'envoyer
+[00:51:15] un plombier que quand il vient de
+[00:51:16] dépanner sur une mais le rendez-vous est
+[00:51:19] plus loin et
+[00:51:19] moi j'ai j'ai une question sur le sur le
+[00:51:21] côté voilà radiatif par opposition à
+[00:51:24] transfert de chaleur
+[00:51:27] à à des particules quoi en terme de
+[00:51:30] surface lâche pas efficacité mais en
+[00:51:32] tout cas en terme de comparaison comment
+[00:51:34] on peut comparer les deux parce que tu
+[00:51:36] vois tu sais il y a par exemple l'air
+[00:51:37] versus versus l'eau. qui a moins de
+[00:51:39] particules et du coup il faut plus de
+[00:51:41] surface pour émettre la même énergie.
+[00:51:44] Ouais. C'est c'est très compliqué. Alors
+[00:51:46] sur terre euh de de mémoire l'eau
+[00:51:50] consomme euh enfin l'eau pardon l'eau
+[00:51:53] est 1000 fois plus efficace que l'air en
+[00:51:56] terme de
+[00:51:58] euh de calor quoi
+[00:52:02] euh dans l'espace c'est différent.
+[00:52:04] Encore une fois, on parle de
+[00:52:05] rayonnement. Donc de la même façon que
+[00:52:06] tu as les panneaux solaires, encore une
+[00:52:08] fois, tu as les radiateurs et les
+[00:52:10] radiateurs. Bah en gros, on va dire que
+[00:52:12] un radiateur qui est chauffé à
+[00:52:13] température ambiante, il va émettre à
+[00:52:15] peu près 400 W par mètre carré 400 W de
+[00:52:19] production d'énergie et 400 W par mètre
+[00:52:21] carr, toi tu fais que utiliser
+[00:52:22] l'énergie. Donc en gros, tu transfères.
+[00:52:24] Donc si on faisait ce calcul simple, il
+[00:52:26] faudrait autant de radiateur que de
+[00:52:29] panneaux solaires.
+[00:52:30] Radiateur donc ça veut dire que j'ai
+[00:52:31] 3000 m² de panneaux solaire et 3000 m²
+[00:52:34] de panneau de radiateur.
+[00:52:35] Voilà
+[00:52:36] si on fait si on fait 100.
+[00:52:37] Ah ça commence
+[00:52:40] des petits x 2 qui se glissent discret.
+[00:52:42] Non non non non. Mais tout ça quand je
+[00:52:43] disais dans les 33 tonnes, dans les 33
+[00:52:44] tonnes, tu avais tu avais tu avais ça.
+[00:52:46] Sauf qu'il y a des solutions il y a des
+[00:52:48] solutions qui sont euh qui sont
+[00:52:50] ingénieus. C'est plus tu augmentes la
+[00:52:52] température d'un radiateur, plus ilimit.
+[00:52:56] Donc en fait si tu le fais chauffer,
+[00:52:57] est-ce que je peux mettre mon radiateur
+[00:52:59] derrière mon panneau solaire ?
+[00:53:00] Alors comme ça comme ça j'ai mon panneau
+[00:53:02] solaire d'un côté qui prend de l'autre
+[00:53:03] côté ça recrache. Et ben non en fait
+[00:53:06] c'est une bonne question. Non parce que
+[00:53:07] le problème c'est que ton radiateur va
+[00:53:08] chauffer et va faire chauffer ton
+[00:53:10] panneau solaire et ton panneau solaire
+[00:53:11] va perdre en efficacité
+[00:53:13] parce qu'il chauffe.
+[00:53:14] Alors tu mets un isolant entre les deux.
+[00:53:16] Tu mets un isolant. Le problème c'est
+[00:53:17] que l'isolant bah oui tu pourrais il va
+[00:53:19] faire chauffer ton mais ton radiateur il
+[00:53:22] il va quand même avoir qu'une seule face
+[00:53:23] sur laquelle il va émettre. Et donc
+[00:53:25] l'ingéniosité qu'on avait qu'on avait
+[00:53:27] trouvé c'est de dire bah tu as les
+[00:53:28] panneaux solaires qui sont selon un axe
+[00:53:30] vers le soleil. Donc tu as le panneau
+[00:53:32] solaire et les radiateurs tu les mets à
+[00:53:34] la perpendiculaire et là ils sont à
+[00:53:36] l'ombre du des panneaux solaires. Donc
+[00:53:38] ils ne reçoivent pas la chaleur et ils
+[00:53:40] mettent dans les deux directions.
+[00:53:41] Et tu as les deux faces comme ça là qui
+[00:53:43] c'est
+[00:53:43] et en plus et en plus bon voilà il y a
+[00:53:45] plein de de solutions où tu les fais
+[00:53:46] monter en température et
+[00:53:47] avec les ingénieurs spiaux attention
+[00:53:49] dans tous les films on l'a vu mais dès
+[00:53:50] qu'il y a un problème impossible à
+[00:53:51] résoudre faut faire rentrer ça dans ça
+[00:53:53] les mecs. Ce que j'aime bien c'est genre
+[00:53:55] bah vas-y metsle à 90°gr. Ouais c'est
+[00:53:57] bon.
+[00:53:58] Oh ! Ah non, mais c'est des choses c'est
+[00:54:00] des choses c'est des choses simples et
+[00:54:02] après ça permet de réduire énormément la
+[00:54:04] surface et donc de ne plus d'avoir
+[00:54:07] faut que ça se déplie comme ça quoi.
+[00:54:10] Ah oui alors du coup il y a des sujet
+[00:54:11] mécanique aussi déplié ou assemblé.
+[00:54:13] Mais oui après
+[00:54:14] et donc là tu mets plein de robots dans
+[00:54:15] l'espace
+[00:54:16] pas obligatoirement plein parce que tu
+[00:54:17] as pas besoin enfin ce que tu veux c'est
+[00:54:19] que ça s'assemble. Tu as pas besoin de
+[00:54:21] la référence j'ai pu
+[00:54:23] alors c ça marchera jamais dans l'espace
+[00:54:25] mais je veux dire non mais mais du coup
+[00:54:27] ouais tu as quand même un sujet tu peux
+[00:54:29] pas juste les les déployer là il y a
+[00:54:32] quand même un enfin tu vois je me dis
+[00:54:33] comment tu un peu les déploy aujourd'hui
+[00:54:35] il y en a il y en a déjà des radiateur
+[00:54:36] il y a déjà des systèmes qui se
+[00:54:37] déploient al c'est pas la même la même
+[00:54:39] dimension mais tu as déjà des systèmes
+[00:54:40] qui se déploient en différentes
+[00:54:42] configuration OK alors c'est bon ça
+[00:54:44] march
+[00:54:44] tu peux mais oui le mieux c'est de dire
+[00:54:46] d'essayer de les assembler pourquoi
+[00:54:47] parce que
+[00:54:48] tout ce qui
+[00:54:50] tout ce qui est jointure ou
+[00:54:54] enfin qui qui fait la liaison entre les
+[00:54:56] différents modules, bah ça a un ça un
+[00:54:58] poids et donc un coût et une complexité
+[00:55:01] et un risque aussi que ça marche pas.
+[00:55:03] Oui,
+[00:55:03] tu peux tu peux te retrouver avec un
+[00:55:04] panneau solaire si tu as tes 3000 m qui
+[00:55:06] se retrouvent déployé à moitié, bah tu
+[00:55:07] produis de beaucoup moins d'énergie, tu
+[00:55:09] dissipes moins, enfin voilà. Donc il
+[00:55:11] faut être sûr de pouvoir le déployer.
+[00:55:12] Donc c'est là où la robotique a tout son
+[00:55:14] intérêt, c'est de pouvoir dire bah je
+[00:55:16] vais assembler mon data center, j'ai un
+[00:55:18] robot qui est capable de faire
+[00:55:19] l'assemblage, de même faire de la
+[00:55:21] maintenance parce qu'on va y venir.
+[00:55:22] C'est-à-dire problème d'un gros problème
+[00:55:24] d'un centre de données dans l'espace,
+[00:55:25] c'est que bah il est dans l'espace. Donc
+[00:55:27] euh pour aller changer un GPU qui est
+[00:55:29] enfin un RAC qui est défectueux ou
+[00:55:31] reconnecter de choses, comment tu fais ?
+[00:55:33] Donc comme ça dernière étape la
+[00:55:34] maintenance. Donc maintenant qu'il opère
+[00:55:36] dans l'espace, on sait comment le
+[00:55:37] refroidir, on sait comment le faire
+[00:55:38] tourner. Euh il y a plein de questions
+[00:55:40] sur bah la durée de vie, comment est-ce
+[00:55:41] qu'on fait pour changer et vous avez
+[00:55:42] réfléchi à ces sujets.
+[00:55:43] Oui. Et en fait, on s'est rendu compte
+[00:55:45] déjà que euh de façon un peu native,
+[00:55:48] tous les nouveaux toutes les nouvelles
+[00:55:49] technologies déjà informatiques sont de
+[00:55:51] plus en plus compatibles avec le domaine
+[00:55:53] du spatial. On a des choses de plus en
+[00:55:54] plus miniaturisé, de plus en plus
+[00:55:56] résistants. Donc envoyer des centres de
+[00:55:59] données en espace ou du matériel
+[00:56:00] informatique pour utiliser un mot un mot
+[00:56:03] global mais envoyer du matériel
+[00:56:05] informatique dans l'espace ce n'est pas
+[00:56:07] quelque chose qui comme il y a 10 ans où
+[00:56:09] il fallait absolument qu'on envoie un
+[00:56:11] FPGA qui soit durci qui soit ce qu'on
+[00:56:13] appelle redondé donc qui ait des
+[00:56:14] sécurités pour pour tenir toutes les
+[00:56:17] radiations, tout l'environnement
+[00:56:18] spatial. Maintenant, on se rend compte
+[00:56:19] que bah envoyer un équipement presque
+[00:56:23] grand public
+[00:56:24] et et pourquoi ça a changé ?
+[00:56:26] Parce que les technologies ont évolué.
+[00:56:28] on est passé sur des technologies
+[00:56:29] beaucoup plus miniaturisées, beaucoup
+[00:56:31] moins sensibles, beaucoup plus, on va
+[00:56:33] dire, résistante aux radiation
+[00:56:36] par nature. Alors, c'est pas encore
+[00:56:37] c'est pas encore parfait, hein. C'est
+[00:56:38] demain si on envoie un GPU comme ça, il
+[00:56:42] va pas tenir très très longtemps. Quand
+[00:56:43] on voit les photos. Moi, j'aime bien les
+[00:56:45] vidéos de "Ah, regardez, on a envoyé un
+[00:56:46] iPhone dans l'espace et ça marche super
+[00:56:48] bien, c'est mieux qu'un satellite
+[00:56:49] d'observation". D'accord ? Ton image,
+[00:56:51] elle est belle, on va voir dans un an
+[00:56:53] parce qu'il faut se rappeler que les
+[00:56:53] satellites qu'on envoie aujourd'hui,
+[00:56:54] c'est des satellites qui durent 10 ans
+[00:56:56] 15 ans sans aucune intervention et qui
+[00:56:58] fournissent le même qualité la même
+[00:56:59] qualité du début à la fin. Et c'est ça
+[00:57:01] qu'on veut aussi même pour un centre de
+[00:57:02] données. On veut pas envoyer quelque
+[00:57:03] chose qui dans 6 mois fera
+[00:57:07] il y a plusieurs juges. Il y a plusieurs
+[00:57:08] juges. Tuas un sujet que du coup ce que
+[00:57:10] je comprends euh tu as un sujet ça
+[00:57:12] marche ou ça marche pas ou ça ça crache
+[00:57:14] ou un truc comme ça. Et tu as aussi un
+[00:57:16] sujet du coup de ce que je comprends à
+[00:57:17] travers ce que tu dis de dégradation
+[00:57:19] parce que bah le truc se fait rayonner
+[00:57:21] de machin et donc en fait bah le GPU il
+[00:57:24] crame ou la mémoire elle meurt ou un
+[00:57:25] truc comme ça. C'est pas juste un
+[00:57:27] problème d'opération. Mais
+[00:57:28] tu as les deux oui tu as les deux.
+[00:57:29] Voilà, tu as les deux déjà c'est la
+[00:57:30] durée de vie donc s'assurer qu'il durera
+[00:57:31] suffisamment longtemps et si jamais bah
+[00:57:33] il a un défaut on a tous on a tous fait
+[00:57:36] face à un ordinateur qui plante et
+[00:57:39] problème. Le problème en fait c'est pas
+[00:57:39] de l'envoyer dans l'espace c'est que de
+[00:57:41] rester dans l'espace de rester
+[00:57:43] fonctionnel en fait
+[00:57:44] parce que aujourd'hui on estime un data
+[00:57:46] center c'est quoi ça reste combien
+[00:57:48] d'années au au Alors
+[00:57:50] attention parce que maintenant il y a le
+[00:57:51] data center il y a ce qu'il y a dedans.
+[00:57:53] il peut rester assez longtemps mais
+[00:57:54] c'est vrai que
+[00:57:55] je te parle
+[00:57:56] aujourd'hui aujourd'hui le
+[00:57:57] renouvellement il est quand même assez
+[00:57:59] régulé hein un quand tu as des des
+[00:58:02] salles où tu as des machines de de 10
+[00:58:04] ans, tu vires tout en fait quasiment
+[00:58:06] parce que c'est assez rare que tu des là
+[00:58:08] pour les GPU on parle pas de 10 ans. On
+[00:58:10] parle de 2 ans
+[00:58:11] et et surtout là, il faut quand même le
+[00:58:12] dire, c'est que les GPU aujourd'hui, ça
+[00:58:14] casse énormément. C'est que franchement
+[00:58:16] pour en avoir opérer, tu as tu as vite 5
+[00:58:19] à 6 % qui sont off et que tu dois RMA,
+[00:58:22] que tu dois modifier, que tu dois
+[00:58:23] redémarrer, que tu dois changer, ça
+[00:58:25] casse quand même beaucoup. Mais ben mais
+[00:58:26] peut-être qu'on alors parce que moi
+[00:58:27] quelqu'un d'A Cent Hunter euh m'avait
+[00:58:28] dit un truc qui est pas le droit de dire
+[00:58:30] le nom de la boîte mais euh en fait ça
+[00:58:33] coûtait tellement pas cher de remplacer
+[00:58:35] un serveur, je parle après GPU hein,
+[00:58:37] mais de remplacer un serveur en fait il
+[00:58:39] est poussé à fond.
+[00:58:41] il savait qu'il y avait une limite où ça
+[00:58:42] allait casser ou ça cassait plus souvent
+[00:58:43] mais il est poussé à fond parce qu'il se
+[00:58:45] disait ça coûte moins cher d'aller le
+[00:58:46] remplacer avec un humain sur place
+[00:58:48] plutôt que de diminuer la consommation
+[00:58:50] moyenne et diminuer la charge. Ils
+[00:58:51] avaient fait une une logique de tradeof
+[00:58:54] mais là dans l'espace on peut pas on va
+[00:58:56] pas y aller. Donc il va falloir qu'on
+[00:58:57] soit raisonnable aussi. Nous on va pas
+[00:58:58] nous on va pas y aller. Après c'est là
+[00:59:00] où toute la beauté, on va dire et
+[00:59:03] l'ingéniosité du système, c'est que on a
+[00:59:05] un robot qui est là-haut et un robot de
+[00:59:07] ce style là, il est capable à la fois
+[00:59:09] d'aller prendre un panneau solaire qui
+[00:59:11] fait une dizaine de mètres de diamètre
+[00:59:14] et comme avec un bras, il est capable
+[00:59:15] d'aller retirer un alors pas un GPU mais
+[00:59:18] il peut aller retirer une carte ou
+[00:59:20] quelque chose comme ça,
+[00:59:22] un module. Et donc tout ça, on l'avait
+[00:59:23] réfléchi et on s'est dit oui. Et
+[00:59:25] l'avantage encore une fois c'est quand
+[00:59:26] même pour le faire, on peut on peut
+[00:59:28] aujourd'hui on saurait et il y a la
+[00:59:29] robotique en la robotique en orbite est
+[00:59:32] en train de d'avancer énormément. On
+[00:59:34] prévoit de pouvoir attraper un satellite
+[00:59:36] en orbite, de pouvoir le désorbiter, de
+[00:59:37] pouvoir le le reremplir de carburant et
+[00:59:40] cetera pour allonger les durées de vie.
+[00:59:42] On n'est pas très loin de pouvoir dire
+[00:59:43] bah on va changer un équipement. Par
+[00:59:45] contre, il faut quand même l'envoyer. Et
+[00:59:47] là, on revient encore une fois au
+[00:59:49] problème du lancement, mais qui n'est
+[00:59:50] pas un problème. C'est-à-dire que si on
+[00:59:51] est capable d'envo d'avoir 100 lanceur
+[00:59:53] par an, des milliers de lancements, en
+[00:59:55] fait, si on en rajoute un pour aller euh
+[00:59:57] faire le facteur Amazon, déposer euh
+[01:00:00] déposer une carte ou un module pour le
+[01:00:02] faire remplacer,
+[01:00:03] c'est faisable.
+[01:00:03] C'est toute une une organisation et une
+[01:00:05] infrastructure qui doit se mettre en
+[01:00:06] place. Mais encore une fois quand tu as
+[01:00:09] le marché
+[01:00:11] ce serait tu penses du champ du tu dit
+[01:00:13] du possible en tout cas de
+[01:00:14] l'envisageable de dire plutôt que de
+[01:00:16] dire bah voilà cette carte ou ce serveur
+[01:00:17] il a cramé je le désactive et je fais
+[01:00:20] autour de dire là on pourrait peut-être
+[01:00:22] pas aller au niveau de la carte mais en
+[01:00:23] tout cas on pourrait dire bah attends
+[01:00:26] j'en profite dans le lanceur là on a mis
+[01:00:27] 33 tonn on va mettre 33 tonnes 200 pour
+[01:00:31] aller au passage. Hop !
+[01:00:34] Alors, au passage, au passage, c'est
+[01:00:35] plus compliqué parce que encore une
+[01:00:36] fois, quand tu envoies un lanceur sur
+[01:00:38] une orbite, aller aller sur l'orbite d'à
+[01:00:41] côté ou même quelques centaines de
+[01:00:43] kilomètres derrière, ça coûte cher. Par
+[01:00:44] contre, dire, j'ai j'ai un véhicule qui
+[01:00:46] est capable encore une fois de faire le
+[01:00:47] facteur qui va passer, qui va larguer de
+[01:00:49] temps en temps.
+[01:00:50] Trop cool.
+[01:00:51] Vraiment vraiment comme le le livreur de
+[01:00:52] jour de journal de journaux. Hop ! Qui
+[01:00:54] va balancer ? J'exagère un peu mais
+[01:00:56] c'est c'est comme ça et qui est capable
+[01:00:57] et ça ça tu peux l'envisager. Alors
+[01:01:00] encore une fois c'est toute une
+[01:01:00] logistique à mettre en place
+[01:01:02] mais c'est largement c'est largement on
+[01:01:03] parle quand même de truc là dans le cas
+[01:01:05] de de GPU récent. Enfin euh chacun
+[01:01:08] pourra aller voir les les DOA enfin les
+[01:01:10] dead de on arrival euh de GPU. C'est
+[01:01:14] beaucoup hein. C'est pas genre c'est pas
+[01:01:16] de l'ordre du pourcent. C'est j'entends
+[01:01:18] des chiffres moi qui sont grands. Donc
+[01:01:19] du coup tu dis en plus tuembarques ça et
+[01:01:22] puis tu le mets en route et il crame
+[01:01:23] instantanément. Dit bah ça y est tu es
+[01:01:24] coincé avec la
+[01:01:25] après c'est c'est là où faut voir et il
+[01:01:27] faut réfléchir vraiment à l'ensemble de
+[01:01:30] de avoir la vision complète.
+[01:01:32] C'est-à-dire que quand tu envoies dans
+[01:01:33] l'espace tu as pas un problème. Alors tu
+[01:01:34] l'as envoyé le but c'est que tu
+[01:01:36] l'utilises au maximum mais tu l'as
+[01:01:37] envoyé. C'est pas comme au sol où tu as
+[01:01:39] ton infrastructure qui tourne, tu payes
+[01:01:42] du foncier, tu payes euh et là tu veux
+[01:01:44] rentabiliser au maximum. Donc tu as
+[01:01:46] construit tes murs et cetera. Là tu l'as
+[01:01:47] envoyé qui tourne à 100 % ou à 80 %, il
+[01:01:51] tourne, il te coûte plus rien. En gros,
+[01:01:53] il te fournit la donnée. Alors il t'a
+[01:01:55] coûté
+[01:01:56] c'est c'est c'est énormément
+[01:01:58] d'investissement au départ mais une fois
+[01:02:00] qu'il y est, il y est. Donc après
+[01:02:01] tu as beaucoup de capex, pas beaucoup
+[01:02:02] d'opex. Voilà
+[01:02:04] parce que parce que moi dans dans les
+[01:02:05] chiffres sur 1 GW dans l'espace, 1 GW
+[01:02:08] sur terre, c'est à peu près 1 milliard
+[01:02:10] par an de facture énergétique. J'avais
+[01:02:13] lu une estimation un peu comme ça entre
+[01:02:15] 700 millions et 1 milliard selon
+[01:02:17] prélectricité. Donc là-haut, on va
+[01:02:18] économiser un milliard par an
+[01:02:19] potentiellement sur 1 g 1 g dans
+[01:02:21] l'espace mais ça aura coûté cher de de
+[01:02:24] l'envoyer. Donc c'est est-ce qu'il a sur
+[01:02:25] vous avez fait un peu ces aspects ? On a
+[01:02:26] fait on a fait une analyse économique
+[01:02:28] pour savoir si c'était viable et c'est
+[01:02:30] là où on a déterminé que il fallait que
+[01:02:32] le prix des lanceurs soit divisé
+[01:02:33] pratiquement à au prix au kilo par un
+[01:02:35] facteur 100. Et après effectivement
+[01:02:38] encore une fois on a pris en compte tous
+[01:02:40] les aspects la consommation d'eau, le
+[01:02:41] bâti, le foncier et cetera et
+[01:02:44] non mais c'est elle y est hein, elle y
+[01:02:46] est. Tu tu dois construire un endroit et
+[01:02:48] euh et ça coûte. Donc tout ça tout ça ça
+[01:02:51] a été pris en compte. Et oui, c'est
+[01:02:52] viable. C'est viable. C'est bien, mais
+[01:02:53] il faut euh au moins diviser par 100,
+[01:02:55] ça voilà, ça c'est sûr. Mais encore une
+[01:02:57] fois, ce cette ce gain sur le lanceur,
+[01:03:01] il va y être parce qu'il y aura le
+[01:03:02] marché derrière. Et
+[01:03:03] et donc et donc ce que tu dis en fait,
+[01:03:04] c'est que c'est vraiment on a été limité
+[01:03:06] par la demande en fait et là il y a une
+[01:03:08] demande, il y a un marché potentiel et
+[01:03:10] donc ça va permettre de faire des gains
+[01:03:12] euh importants sur les les coups de
+[01:03:14] lancement qui sont les coû ch il y a la
+[01:03:15] demande et il y a comme j'ai dit le fait
+[01:03:17] que les technologies sont de plus en
+[01:03:18] plus résilientes à l'environnement
+[01:03:20] spatial et ça ça change quand même
+[01:03:21] énormément. On est passé avant à des
+[01:03:23] satellites, on va dire, je vais pas dire
+[01:03:25] analogiques, mais après c'était du
+[01:03:27] c'était des satellites qui étaient
+[01:03:29] dédiés avec des FPGA très durcis. Voilà,
+[01:03:31] c'était fait pour et aujourd'hui on est
+[01:03:34] en train de faire des satellites
+[01:03:35] beaucoup plus flexibles qui utilisent
+[01:03:37] des GPU, des CPU terrestres durcis ou
+[01:03:41] juste protégé. C'est-à-dire qu'on leur
+[01:03:42] met une cage de phadé ou un blindage
+[01:03:45] autour pour les protéger des des
+[01:03:47] rayonnements et et là on commence à
+[01:03:50] avoir des satellites qui sont de plus en
+[01:03:51] plus numériques, on va dire.
+[01:03:53] Voyageur qui ça fait quoi ? 50 ans
+[01:03:55] maintenant 55 ans voyageur c'est quoi
+[01:03:57] dedans ? C'est c'est du de l'analogique.
+[01:04:00] C'est ça que tu par
+[01:04:00] Ouioui c'est oui c'est de l'analogique.
+[01:04:01] Oui c'est ça a été dédié. et même les
+[01:04:04] satellites il y a pas si longtemps. Moi
+[01:04:06] les premiers satellites sur lesquels
+[01:04:07] j'ai travaillé, c'était encore en 2010,
+[01:04:10] on utilisait que du que des FPGA, on
+[01:04:13] utilisait pas de CPU, on utilisait pas
+[01:04:14] de GPU. Alors que on lui dit "Mais en
+[01:04:17] fait c'est simple ce que vous envoyez,
+[01:04:19] c'est quoi ? C'est un PC." Enfin, moi je
+[01:04:21] me rappelle le premier équipement sur
+[01:04:22] lequel j'ai travaillé, c'était c'était
+[01:04:25] les moins bon qu'une enfin c'était
+[01:04:26] l'équivalent d'une calculatrice
+[01:04:28] du Texas Instrument ou un truc comme ça.
+[01:04:30] C'est c'est rien. Bon, par contre, c'est
+[01:04:31] un truc qui dure 15 ans en orbite
+[01:04:33] géostationnaire à se prendre des
+[01:04:34] radiations tous les jours, des cycles
+[01:04:36] froids, chaud, froid en permanence. On
+[01:04:39] est et là on est passé vraiment sur bah
+[01:04:41] non maintenant on peut envoyer un PC
+[01:04:43] dans l'espace on va le durcir le
+[01:04:44] protéger mais c'est faisable
+[01:04:46] parce qu'en terme de coût Facebook là
+[01:04:48] enfin Meta vient d'annoncer le
+[01:04:49] potentiellement la construction d'un
+[01:04:51] giga data center enfin gig data center
+[01:04:53] d'un gw mais ils ont ils ont pas assez
+[01:04:55] de cash pour le sortir en tout cas ça
+[01:04:58] consommerait quasiment tout leur cash
+[01:04:59] tout leur argent alors ils ont fait un
+[01:05:01] montage financier on pourra mettre la
+[01:05:02] photo, qui est assez complexe avec des
+[01:05:04] véhicules d'investissement ou des
+[01:05:06] sociétés d'investissement près prennent
+[01:05:09] une garantie sur les loyers que Facebook
+[01:05:11] donne sur 30 ans, mais ils vont faire un
+[01:05:12] produit pour que ça soit le le marché
+[01:05:14] qui les finance, c'est 30 milliards
+[01:05:16] quoi. C'est 30 milliards de de dollars
+[01:05:18] pour 1 Go data center. Et Facebook
+[01:05:20] disait que enfin Meta maintenant disait
+[01:05:22] que ça consommait tellement de cash, ils
+[01:05:24] voulaient pas plomber leur système. Donc
+[01:05:26] même les géants ont du mal à lancer
+[01:05:28] là-dessus. Donc les économies d'énergie
+[01:05:30] sur le sur le long terme. En tout cas,
+[01:05:32] l'aspect économique est hyper hyper
+[01:05:33] hyper important quoi. Ah
+[01:05:34] oui,
+[01:05:35] Elon Musk avec qui fait le le Space X
+[01:05:38] vient de racheter XCAI dans un montage
+[01:05:39] financier qui lui qui lui appartient.
+[01:05:43] Attends, mais tu avais pas X qui avait
+[01:05:44] racheté son truc de qui X et maintenant
+[01:05:48] c'est SpaceX qui racheté. C'est X qui a
+[01:05:49] racheté X. Maintenant Space X vient de
+[01:05:52] racheter XR.
+[01:05:53] en fait
+[01:05:53] et après il va recréer une autre boîte
+[01:05:54] qui l'appellera X+ et il va racheter
+[01:05:57] Space X rappelle que X ça c'est enfin ça
+[01:05:59] c'est Twitter ça s'est racheté avec de
+[01:06:00] la dette hein
+[01:06:00] ouais non mais avec de la dette en fait
+[01:06:02] c'est jamais mais comme
+[01:06:04] comme Zuckerberg son data center ça va
+[01:06:05] être de l'investissement et de la dette
+[01:06:07] XI c'est de la dette donc si tu veux
+[01:06:09] voilà c'est ils font porter le risque au
+[01:06:11] marché bon ça c'est pour la petite
+[01:06:12] ingénierie financière ils sont ils sont
+[01:06:14] malins mais est-ce que sa thèse pour
+[01:06:17] justifier le rapprochement c'est de dire
+[01:06:19] j'aurais besoin de l'IA et de l'XCI pour
+[01:06:22] pour pour atteindre ce que je veux faire
+[01:06:24] et c'est bullshit ou c'est legit
+[01:06:27] d'utiliser de enfin est-ce qu'il y aura
+[01:06:29] besoin d'une AI d'une société d'AI pour
+[01:06:32] parce que j'ai l'impression que tu es en
+[01:06:33] train de dire que c'est déjà faisable en
+[01:06:34] fait.
+[01:06:35] C'est c'est déjà faisable avec les
+[01:06:36] technologies d'aujourd'hui. Oui. Après,
+[01:06:37] il faut les investissements nécessaires
+[01:06:40] pour faire ce pour faire ce lanceur et
+[01:06:42] cetera. Après, est-ce queil y a besoin
+[01:06:43] d'une technologie enfin d'intelligence
+[01:06:46] artificielle pour définir ce système là
+[01:06:47] ? Non. Donc euh
+[01:06:49] aujourd'hui comme beaucoup de choses
+[01:06:51] comme beaucoup de choses, on serait bien
+[01:06:53] accompagné de la part de Musk.
+[01:06:55] Je suis choqué.
+[01:06:56] Moi ce que je pense c'est que les lolis
+[01:06:59] euh de X que génère Grock serait mieux
+[01:07:01] fait dans l'espace. Bien sûr. Oui oui
+[01:07:03] ça c'est sûr.
+[01:07:03] Et est-ce qu'il y a un aspect qu'on a
+[01:07:04] oublié d'un aspect technique ou d'un
+[01:07:07] truc que vous avez une sorte de petite
+[01:07:08] anecdote ou un truc
+[01:07:09] ? Il y avait il y avait un point que tu
+[01:07:10] avais soulevé à la préparation qui
+[01:07:12] j'avais trouvé fascinant parce que
+[01:07:14] pareil, je découvrais dans lors de la
+[01:07:15] conversation, c'était le côté euh bah le
+[01:07:19] premier arrivé, premier servi
+[01:07:20] sur les orbites. Ouais.
+[01:07:21] Ouais. sur sur le cas des orbites et que
+[01:07:24] selon toi c'était pas inenvisageable en
+[01:07:25] tout cas pas débile que Starlink était
+[01:07:29] aussi un moyen d'être le premier
+[01:07:31] c'est-à-dire en fait on considérait les
+[01:07:33] satellites comme étant un consommable
+[01:07:36] sur la trajectoire du oui mais du coup
+[01:07:37] on est les premiers et après bah bon
+[01:07:39] courage pour nous détrôner
+[01:07:42] c'est ça alors c'est
+[01:07:44] en gros l'espace il appartient à
+[01:07:46] personne il appartient à tout le monde.
+[01:07:47] Et ce que quand on veut lancer un
+[01:07:49] satellite, ce qu'on fait, c'est qu'on
+[01:07:49] fait une demande pour pour envoyer un
+[01:07:52] satellite sur une orbite en envoyer
+[01:07:54] 1000, 1 million enfin voilà cette
+[01:07:56] demande elle est acceptée ou pas ? Et
+[01:07:58] une fois qu'on qu'on s'est positionné
+[01:07:59] dessus,
+[01:08:00] mais à qui accepte demande alors c'est
+[01:08:03] je sais plus le nom de de l'institut
+[01:08:05] mais tuas tu as tuas un organisme oui tu
+[01:08:08] as un organisme qui dépend de l'ONU
+[01:08:10] à la base à la base il fournit surtout
+[01:08:11] les fréquences. Il dit bah tel satellite
+[01:08:13] doit utiliser telle fréquence pour
+[01:08:14] éviter que des interférences. Mais
+[01:08:16] voilà, aujourd'hui tu veux lancer un
+[01:08:18] satellite, tu vas pas réserver une
+[01:08:20] position, tu vas te mettre sur une
+[01:08:22] orbite et utiliser une fréquence. Et
+[01:08:24] après toi de faire en sorte d'éviter
+[01:08:26] d'éviter les les copains ou de dire où
+[01:08:29] est-ce que tu vas et cetera. Mais c'est
+[01:08:30] le c'est le Far West quoi. Parce qu'on a
+[01:08:32] une chanscheuse française connue là,
+[01:08:33] Fatumakbé qui est
+[01:08:35] spécialiste sur le positionnement des
+[01:08:37] débris dans l'espace et la gestion des
+[01:08:39] orbites et euh et euh mais là c'est
+[01:08:42] enfin c'est le Far West en fait.
+[01:08:44] C'est il y a pas de loi quoi.
+[01:08:45] Non non, aujourd'hui aujourd'hui il y a
+[01:08:46] pas trop de régulation là-dessus et donc
+[01:08:50] effectivement c'est un peu premier
+[01:08:51] service celui qui a eu l'idée de se
+[01:08:52] mettre à un endroit et qui s'y est mis
+[01:08:54] parce que c'est pareil, tu peux pas
+[01:08:55] réserver indéfiniment mais tu déposes et
+[01:08:58] tu déposes ta demande et après tu dois
+[01:08:59] déployer dessus.
+[01:09:00] Est-ce que tu auras une taxe foncière
+[01:09:01] sur tes trajectoires à la réservation ?
+[01:09:03] Aujourd'hu il pas il y a pas de taxe
+[01:09:04] mais après voilà on peut se poser les
+[01:09:06] questions de oui quand tu occupes une
+[01:09:07] orbite et que tu peux provoquer des
+[01:09:10] collisions et cetera,
+[01:09:12] pas responsable tu payes un loyer à qui
+[01:09:14] mais c'est qui
+[01:09:15] est-ce que j'ai le droit d'envoyer un
+[01:09:16] satellite pour aller shooter les autres
+[01:09:18] satellites pour le récupér ça c'est
+[01:09:20] interdit par contre c'est un acte
+[01:09:22] d'agression après
+[01:09:23] c'est pas j'ai pas fait exprès
+[01:09:25] ce qui si ça une forme de une forme de
+[01:09:28] forme de con avec une forme de VC comme
+[01:09:30] ça
+[01:09:30] c'est quand même c'est quand même
+[01:09:31] fantastique parce que C'est c'est
+[01:09:33] complètement en fait tout ça c'est baqué
+[01:09:34] par la géopolitique.
+[01:09:36] En vrai, il y a pas de règles. Les
+[01:09:37] règles c'est c'est celui qui dit machin.
+[01:09:40] Fantastique.
+[01:09:41] Après le dernier point par contre dont
+[01:09:42] on a pas parlé, c'est qu'on qu'on a
+[01:09:45] regardé mais c'est tout ce qu'on parle
+[01:09:47] avec Sterling de la des pollutions
+[01:09:48] lumineuses et aussi de de la pollution
+[01:09:50] de débris. effectivement, tu mets que ça
+[01:09:53] soit un million de satellites, une
+[01:09:55] énorme infrastructure ou plusieurs
+[01:09:57] grandes infrastructures,
+[01:09:59] qu'en est-il de bah comment tu occupe
+[01:10:01] comment tu gères les risques de
+[01:10:02] collision, comment tu gères le la
+[01:10:06] pollution lumineuse ? Alors aujourd'hui,
+[01:10:08] c'est les astronomes qui sont les plus
+[01:10:09] perturbés, mais quand tu veux observer
+[01:10:11] l'espace volentin et que tu as une
+[01:10:12] structure qui réfléchit le soleil ou qui
+[01:10:14] te fait de l'ombre, bah c'est ça
+[01:10:16] perturbe.
+[01:10:16] Un million de satellites qui
+[01:10:17] potentiellement vont réfléchir le
+[01:10:19] soleil. Euh euh ouais c'est ça peut per
+[01:10:24] le vois on verra moins étoile on verra
+[01:10:27] moins étoile
+[01:10:27] on va dire à l'œil humain non c'est pas
+[01:10:29] fin de nous tu verras tu le vois
+[01:10:31] aujourd'hui hein si tu lèves euh si tu
+[01:10:33] lèves la tête la nuit tu vois les
+[01:10:34] satellites passer tu vois tu vois des
+[01:10:36] des points des points défilés euh ça va
+[01:10:39] pas trop nous gêner personnellement
+[01:10:41] 1 million quand même.
+[01:10:41] Vous voyez ce que ça fait déjà 1 million
+[01:10:43] c'est l'espace est immense. Mais quand
+[01:10:45] tu regardes des petits détails et que tu
+[01:10:46] as un point lumineux qui vient te
+[01:10:48] t'éblouir à ce moment-là, c'est c'est
+[01:10:50] embêtant. Et par rapport au risques de
+[01:10:52] collision, bah c'est pareil, tu envoies
+[01:10:54] plein de structures. Plus tu as de
+[01:10:55] structures, plus tu as des risques de
+[01:10:57] collision entre les satellite ou même un
+[01:11:00] choc avec une micrométéorite et à ce
+[01:11:02] moment-là ça peut faire un effet boule
+[01:11:05] de neige, un effet avalanche qui va tout
+[01:11:07] euh
+[01:11:08] comme dans le film Gravity quoi. Un
+[01:11:10] effet on voit fait des millions milliers
+[01:11:11] de débris qui ont tout
+[01:11:13] et donc on en vient à la fin de bah ce
+[01:11:15] que tu disais les satellites starling
+[01:11:16] qui sont très bas donc qui rentrent très
+[01:11:17] rapidement dans l'atmosphère. Si tu te
+[01:11:19] mets plus haut, il y a plus
+[01:11:21] comment tu gères ? Il faut gérer la fin
+[01:11:22] de vie. Et là, on parle de
+[01:11:24] de de structures immenses. Euh quand
+[01:11:26] elle rentre dans l'atmosphère, elles
+[01:11:27] vont pas obligatoirement se désintégrer
+[01:11:29] comme il faut. Alors bon, le risque de
+[01:11:30] tomber sur quelqu'un est minime, mais
+[01:11:33] voilà, c'est est-ce qu'on arrive à pas
+[01:11:34] zéro ?
+[01:11:35] Non, mais c'est le risque zéro existe
+[01:11:36] mais c'est vrai. Je rappelle quand Mir
+[01:11:38] parce que moi quand j'ai quand j'étais
+[01:11:39] petit, la station c'était Mir
+[01:11:41] et et la la descente de Mir, ça avait
+[01:11:43] été hyper calculé pour faire attention
+[01:11:45] que les débris ils descendent au bon
+[01:11:46] endroit et cetera. C'était un truc
+[01:11:48] vraiment,
+[01:11:49] c'est dans le cas où ça se passe bien.
+[01:11:50] Ouais. Mais quand on a 1 million euh
+[01:11:52] même 1 demi quart de pour où ça se passe
+[01:11:54] mal,
+[01:11:55] ça fait beaucoup de cas quand même hein.
+[01:11:56] Donc
+[01:11:57] même si tu en as un sur 1 million, enfin
+[01:11:58] dans les années 70 sur 1 million
+[01:12:00] dans les années 70 les batteries lithium
+[01:12:02] il y en avait une sur 1 million qui
+[01:12:03] explosait à la vraiment qui explosait
+[01:12:05] quoi et ça a empêché toute le les
+[01:12:07] téléphones portables de l'époque
+[01:12:09] aujourd'hui tu transform des batteries
+[01:12:10] dans les avions un sur un million quand
+[01:12:12] tu en met 100 si tu as 100 quelques
+[01:12:13] trucs qui explose un tous les tr jours.
+[01:12:14] Journal de 20h une tête arrachée à cause
+[01:12:17] d'un téléphone tu vois tu peux pas tu
+[01:12:18] peux pas faire ça quoi. que mais on se
+[01:12:19] rend pas compte des échelles en fait. On
+[01:12:21] se rend pas compte des échelles de
+[01:12:22] l'espace, on se rend pas compte des
+[01:12:23] enjeux. Ouais. Bah franchement c'était
+[01:12:24] hyper c'était hyper intéressant.
+[01:12:25] Merci hein. Génial.
+[01:12:26] Avec plaisir.
+[01:12:27] Mais donc pour résumer, c'est possible.
+[01:12:29] Il y a une voie tracée. Économiquement
+[01:12:32] ça serait ça serait viable. Après la le
+[01:12:35] la grande question que certains vont
+[01:12:36] poser dans les commentaires, c'est
+[01:12:37] est-ce que c'est souhaitable ? On n pas
+[01:12:38] répondu à la question exprès justement
+[01:12:40] pour que les gens se fassent leur idée
+[01:12:42] de mettre des datas sur dans l'espace.
+[01:12:43] Ça veut dire plus de consommation. Ça
+[01:12:45] veut dire voilà euh ça on n pas répondu
+[01:12:47] à la question mais justement pour que
+[01:12:48] chacun se fasse son avis. Donc hésitez
+[01:12:49] pas dans les commentaires à débattre sur
+[01:12:51] le sujet. Est-ce que il faut continuer
+[01:12:53] la marche en avant vers plus de data
+[01:12:54] center, plus de données ou est-ce que il
+[01:12:56] faut se raisonner ? Mais en tout cas,
+[01:12:58] quelle est la quelle est la limite ?
+[01:12:59] Est-ce que tu auras un dernier mot si
+[01:13:00] les gens veulent se renseigner un peu
+[01:13:01] plus sur la faisabilité des datas dans
+[01:13:04] l'espace ? Où est-ce qu'ils peuvent
+[01:13:05] trouver des infos ? Alors, on avait fait
+[01:13:06] euh dans le cadre de l'étude assan, on a
+[01:13:07] fait un site euh un site web pour un peu
+[01:13:10] expliquer les grandes les grandes lignes
+[01:13:11] du projet donc qui est ascend-horizon.
+[01:13:15] E eu arriver ass-horizon.eu
+[01:13:18] euh sur lequel il y a la plupart des
+[01:13:20] informations que dont dont j'ai parlé et
+[01:13:22] après bon, on espère qu'on va continuer
+[01:13:24] à travailler sur ce sujet.
+[01:13:25] L'étude a été publiée quand ?
+[01:13:27] Euh le rapport final euh le rapport
+[01:13:31] final, faut que je retrouve la date
+[01:13:33] exactement. Mais après c'est le problème
+[01:13:35] c'est que ça le problème c'est que ça a
+[01:13:36] été fait par un consortium encore une
+[01:13:37] fois de de 11 entreprises
+[01:13:39] et que il y a des informations assez
+[01:13:42] détaillées et donc ils sont protégés par
+[01:13:44] on va dire le secret euh secret
+[01:13:45] industriel. Tout n'est pas diffusable.
+[01:13:47] Le mieux c'est d'aller voir sur le site
+[01:13:48] web où là il y a vraiment toutes les
+[01:13:50] informations. Bah écoute hypé par date
+[01:13:51] dans l'espace.
+[01:13:52] Je suis chaud
+[01:13:53] chaud.
+[01:13:53] Je suis chaud d'aller construire des
+[01:13:54] robots dans l'espace. Ça fait des années
+[01:13:55] que j'ai envie de jouer. Donc
+[01:13:57] allez voir. Je vous avais vu la vidéo,
+[01:13:58] il y avait un lancement, je crois que
+[01:13:59] c'était Arian 6. Là, le décollage, la
+[01:14:02] vitesse d'accélération, ça m'a fumé.
+[01:14:05] Moi,
+[01:14:05] moi j'ai vu j'ai vu deux décollages à
+[01:14:08] Cap Canaveral et je dois avouer dont un
+[01:14:11] décollage de nuit enfin et et je dois
+[01:14:13] avouer que c'est bluffant quoi.
+[01:14:15] Mais tu imagines là avec ce que disent
+[01:14:16] Damien, il y en aura un tous les de
+[01:14:17] jours 3 jours.
+[01:14:18] Génial. En parallèle, moi j'ai qu'une
+[01:14:20] seule envie, franchement, c'est d'aller
+[01:14:21] voir un décollage à cours. C'est mon
+[01:14:23] c'est mon rêve. Je trouve une bonne
+[01:14:25] raison.
+[01:14:25] On envoie un message JB
+[01:14:29] et M et moi euh bien aller voir un
+[01:14:33] décollage courou. Donc s'il y en a
+[01:14:35] l'agence européenne de l'espace ou le
+[01:14:38] Kness ou n'importe qui voilà on est très
+[01:14:40] pour faire même on fera une spéciale un
+[01:14:43] direct.
+[01:14:43] Voilà, on fera un direct carrément un
+[01:14:45] direct streamé par Kyber.
+[01:14:46] Ouais ouais vendu
+[01:14:49] Ben écoutez c'était à la French. Merci
+[01:14:50] beaucoup Damien d'être venu. Je sais que
+[01:14:52] c'est des sujets voilà, c'est une étude
+[01:14:54] qui a été confidancée en grande partie
+[01:14:56] mais sur la partie publique. Merci
+[01:14:57] d'avoir partagé ces chiffres. Merci
+[01:14:58] d'avoir partagé aussi ben le on va dire
+[01:15:02] le le l'aspect ingénierie faisabilité
+[01:15:04] technique de voir voilà c'est un ché
+[01:15:06] possible. Est-ce qu'il est souhaitable ?
+[01:15:07] Voilà c'est c'est à vous de décider. Euh
+[01:15:10] et ben écoute tu là tu tu es basé à
+[01:15:12] Toulouse he
+[01:15:12] ouais
+[01:15:12] ouais. Là où bah le centre cité de
+[01:15:14] l'espace Ouais. la cité de l'espace.
+[01:15:17] Écoute bah Steve JB.
+[01:15:21] Allez au boulot
+[01:15:22] au boulot
+[01:15:22] au boulot. Allez c'est parti.
+[01:15:24] JB est-ce que tu avais jouer au jeu 1k2
+[01:15:26] ?
+[01:15:26] Non ça me dit rien. C'est quoi ?
+[01:15:28] C'est un jeu dans les années 90.
+[01:15:30] Ça me dit rien. C'était quel genre ?
+[01:15:31] C'était Point and Click Sims toi.
+[01:15:34] Moi j'ai joué à This World les premiers
+[01:15:36] jeux Dis.
+[01:15:36] Non mais les premiers jeux en ligne là
+[01:15:37] où tu avais des bases spatiales et tu
+[01:15:39] vois les massives multi online player tu
+[01:15:41] vois.
+[01:15:43] Ev,
+[01:15:44] j'adore. Le truc le plus rigolo de tous
+[01:15:46] ces trucs de Evon Line, c'est le mec qui
+[01:15:47] s'est mis à acheter tous les boulons. Tu
+[01:15:49] vois, tu as un tu as un boulon à la con
+[01:15:50] qui coûte rien mais dont tu as besoin
+[01:15:52] dans tous les vaisseaux. Et il a
+[01:15:53] récupéré toutes les supply de l'univers,
+[01:15:55] doucement et cetera sur 4 5 ans. Et à un
+[01:15:57] moment, il a fait au fait, c'est x 100
+[01:15:59] mais le prix. Et en fait, il est le seul
+[01:16:01] supplier, il avait défoncé la supply
+[01:16:02] cha. Il y a des mecs qui ont perdu leur
+[01:16:03] taf comme excuse pour un retard au
+[01:16:05] travail, il a dit j'avais une bataille
+[01:16:06] sur prudom. Il est pas je me faisais
+[01:16:09] attaquer sur Revonline, je pouvais pas
+[01:16:11] arriver à 9h.

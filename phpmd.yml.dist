@@ -2,6 +2,9 @@ name: A la librairie
 description: PHPMD rules for the application code
 paths:
   - "src/"
+# Doctrine generates the migrations.
+exclude-pattern:
+  - "src/Infrastructure/Persistence/Doctrine/Migrations/*"
 cache-file: "var/.phpmd.result-cache.php"
 rules:
   # Value objects use named constructors such as Isbn::fromString().

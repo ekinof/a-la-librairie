@@ -1,0 +1,2938 @@
+La révolution Deeptech : Quand l'IA réinvente la génétique, le climat et l'industrie
+https://www.youtube.com/watch?v=6aULoE_q5R0
+
+[00:00:00] Vous êtes dans la French et là, on est à
+[00:00:02] Station F.
+[00:00:07] Au Google Startup Day et on va [musique]
+[00:00:08] recevoir plusieurs startups qui sont en
+[00:00:10] train de changer le game dans leur
+[00:00:11] industrie et on va faire ça avec JB et
+[00:00:13] Steve à la French. C'est parti.
+[00:00:20] [musique]
+[00:00:26] [musique]
+[00:00:32] Vous êtes dans la French avec un épisode
+[00:00:33] dédié à des startups qui sont en train
+[00:00:35] de tout changer grâce à l'IA dans leur
+[00:00:36] domaine et aujourd'hui, on reçoit
+[00:00:38] Myriam. Bonjour Myriam.
+[00:00:40] Salut Myriam.
+[00:00:40] Bonjour Myriam.
+[00:00:41] Bonjour.
+[00:00:41] Comment ça ?
+[00:00:42] Moi, ça va super et ?
+[00:00:43] Ça ? L'événement se passe ?
+[00:00:45] Ouais, ben l'événement a l'air de bien
+[00:00:46] se passer. En tout cas, je me suis
+[00:00:47] arrivée un peu en retard mais euh
+[00:00:49] Bah entrepreneur, tu vois, toujours sur
+[00:00:51] le fil.
+[00:00:52] Toujours sur le fil.
+[00:00:52] Toujours le rush.
+[00:00:53] Et toi, tu fais Geoskin. Est-ce que tu
+[00:00:55] peux nous dire qu'est-ce que fait ?
+[00:00:57] Eh bien, Geoskin a la prétention et la
+[00:00:59] conviction que la peau a une météo et
+[00:01:02] nous la mesurons.
+[00:01:03] Donc la peau, la peau euh c'est ? C'est
+[00:01:06] Tu m'as c'est toi qui m'a appris que
+[00:01:06] c'était l'organe
+[00:01:08] Le plus large organe du corps.
+[00:01:09] Le plus large organe du corps.
+[00:01:10] la santé.
+[00:01:10] Oh la ! Ouais. Ah oui, parce que tu as
+[00:01:12] tu as une surface de peau.
+[00:01:14] Ah mais oui. Et donc, en gros, ce qui ce
+[00:01:15] qui se passe, c'est tous les gens qui
+[00:01:16] ont enfin des problèmes de peau ou même
+[00:01:19] qui ont pas encore problèmes de peau
+[00:01:21] qui est que avec Geoskin, vous faites
+[00:01:22] quoi pour ces ?
+[00:01:23] Alors, euh donc moi, je suis
+[00:01:25] climatologue.
+[00:01:25] OK.
+[00:01:26] Et donc mon métier, ça a toujours été de
+[00:01:28] regarder la Terre de l'espace et
+[00:01:30] d'essayer de de comprendre comment
+[00:01:32] différents écosystèmes vivants euh
+[00:01:34] réagissaient à des extrêmes climatiques.
+[00:01:36] Et je me suis rendu compte qu'en fait,
+[00:01:37] ce genre d'analyse, on pouvait les
+[00:01:38] appliquer à la peau parce que la
+[00:01:39] finalement, la peau c'est c'est un
+[00:01:40] système vivant et euh la peau, elle
+[00:01:42] encaisse beaucoup de choses à la
+[00:01:43] journée. On est en intérieur et donc euh
+[00:01:46] par exemple, vous vous êtes pris à une
+[00:01:47] multitude de pollutions. Au cours de la
+[00:01:49] journée, il y a eu les UV, il y a eu le
+[00:01:51] climat, il y a eu la température euh au
+[00:01:53] quotidien. Donc cette peau, elle
+[00:01:54] encaisse. Sauf qu'il y a rien pour
+[00:01:56] mesurer la peau aujourd'hui. On ne la
+[00:01:57] mesure pas à 360°. On ne prend pas ce
+[00:02:00] qu'elle encaisse de l'extérieur, donc
+[00:02:01] ses différentes variables
+[00:02:02] environnementales, mais également sur le
+[00:02:04] plan individuel, on arrive pas à mesurer
+[00:02:07] euh notre physiologie interne. Et donc
+[00:02:08] Géoskin a la prétention de mêler ces
+[00:02:11] deux mondes et de pouvoir vous dire
+[00:02:12] voilà comment votre peau se situe,
+[00:02:14] comment elle réagit, à ce qu'elle subit
+[00:02:16] au quotidien et être dans la prédiction
+[00:02:19] pour justement optimiser la santé de
+[00:02:20] votre peau.
+[00:02:21] Et donc ça ça veut dire que le matin euh
+[00:02:23] sur mon app ou sur je sais pas quoi, euh
+[00:02:25] ça me dit euh ta peau elle est comme ça,
+[00:02:27] elle est trop sèche, elle est trop
+[00:02:28] un brevet le mois dernier justement, on
+[00:02:30] a appelé le score le Skin Resilience
+[00:02:31] Index
+[00:02:32] OK.
+[00:02:32] qui permet de mesurer la capacité de la
+[00:02:34] peau à supporter ces deux charges et
+[00:02:36] environnementales et liées à votre
+[00:02:38] physiologie.
+[00:02:39] Et une fois que j'ai cette info, j'en
+[00:02:39] fais quoi ?
+[00:02:40] Bah cette info, déjà elle vous dit votre
+[00:02:42] peau ce qu'elle a mesuré. Ensuite, on
+[00:02:44] explique qu'est-ce qui fait que votre
+[00:02:45] score est c'est un score sur 100, donc
+[00:02:47] par exemple aujourd'hui vous êtes à
+[00:02:48] 62/100.
+[00:02:49] Ah mince, 60
+[00:02:50] Donc on va vous expliquer qu'est-ce qui
+[00:02:51] explique votre score de 62/100.
+[00:02:53] Peut-être que c'est la température,
+[00:02:55] peut-être que c'est la pollution,
+[00:02:57] peut-être que et on va vous donner aussi
+[00:02:58] des pourcentages, une probabilité que ça
+[00:03:00] soit telle et telle et telle variable.
+[00:03:01] Et une fois que j'ai ce score, j'en fais
+[00:03:02] ? Je peux je vais mettre une ?
+[00:03:04] des recommandations.
+[00:03:04] Je vais mettre une crème, je vais pas
+[00:03:05] mettre de crème et ?
+[00:03:06] On vous donne des recommandations à la
+[00:03:08] semaine pour vous dire comment optimiser
+[00:03:09] justement ce score euh au mieux. Donc ça
+[00:03:12] peut toucher à la skin care, ça peut
+[00:03:14] toucher à votre hygiène de vie, donc
+[00:03:15] notamment à votre nutrition.
+[00:03:17] La la fameuse hygiène de vie de
+[00:03:18] l'entrepreneur très très saine.
+[00:03:21] Bah en plus on le sait que nous les
+[00:03:22] études nous démontrent que le mode de
+[00:03:24] vie et l'environnement euh pèsent huit
+[00:03:26] fois plus que les prédispositions
+[00:03:28] génétiques dans euh dans la santé de la
+[00:03:30] peau, mais ça va même plus loin dans les
+[00:03:32] différences de mortalité. Donc euh c'est
+[00:03:34] à prendre en compte.
+[00:03:35] Moi j'ai une question du coup parce que
+[00:03:36] euh quand tu euh mesures la peau, est-ce
+[00:03:38] que tu le mesures
+[00:03:40] euh c'est-à-dire qu'il faut mesurer
+[00:03:41] toute la ?
+[00:03:42] On se concentre sur le visage.
+[00:03:44] Sur le visage, d'accord. Et du coup euh
+[00:03:47] j'ai une question un petit peu aussi euh
+[00:03:48] pour rebondir, c'est euh euh est-ce que
+[00:03:50] tu arrives en fait à travers la peau
+[00:03:52] donc c'est-à-dire je pour moi j'ai
+[00:03:54] vraiment deux aspects c'est-à-dire de
+[00:03:55] l'extérieur donc l'extérieur et la
+[00:03:56] partie ce qui ressort de ?
+[00:03:59] Est-ce que j'aime beaucoup ton analogie
+[00:04:01] du du climat parce que c'est un peu
+[00:04:03] ce qu'on fait enfin ça paraît évident en
+[00:04:05] fait avec le recul.
+[00:04:06] Euh
+[00:04:07] Qu'est-ce que tu arrives à mesurer euh
+[00:04:09] ce qui est de l'ordre par exemple voilà
+[00:04:10] de l'extérieur euh et donc on le voit à
+[00:04:13] travers la peau et du coup ça peut-être
+[00:04:15] des conséquences derrière qu'on qu'on
+[00:04:17] maîtrise pas et vice et vice-versa des
+[00:04:19] signaux intérieurs qui
+[00:04:21] on prête pas attention. L'exemple que je
+[00:04:23] vais prendre c'est la dermite
+[00:04:24] séborrhéique euh tu vois qui du coup est
+[00:04:26] une manifestation cutanée mais d'un
+[00:04:28] problème qui des fois est intestinal et
+[00:04:30] genre de trucs.
+[00:04:30] Exactement.
+[00:04:30] Le
+[00:04:33] stress
+[00:04:34] comment vous vous situez ? Euh est-ce
+[00:04:36] que vous faites les ? Et si c'est pas
+[00:04:37] les deux pourquoi l'un et pas ?
+[00:04:39] Alors nous on cible différentes
+[00:04:41] dimensions problématiques cutanées. On
+[00:04:42] va commencer petit dans un premier temps
+[00:04:44] mais effectivement l'ambition c'est de
+[00:04:45] pouvoir analyser différentes plurielles
+[00:04:49] les dimensions cutanées plurielles et
+[00:04:50] d'expliquer quelles sont les variables
+[00:04:52] qui expliquent ces dimensions.
+[00:04:54] Aujourd'hui le challenge pour GeoSkin
+[00:04:55] c'est que alors on sait quels sont les
+[00:04:58] facteurs mais de manière isolée qui vont
+[00:04:59] impacter la peau. Par exemple on sait
+[00:05:01] très bien à un certain degré de
+[00:05:03] température de humidité relative de
+[00:05:06] pollution d'UV et cetera qu'est-ce que
+[00:05:08] ça va ? Ça va impacter l'élasticité de
+[00:05:10] la peau. Ça va impacter le
+[00:05:11] vieillissement cutané. Donc on voit ça
+[00:05:13] mais il n'y a rien aujourd'hui dans la
+[00:05:14] science qui combine toutes les variables
+[00:05:17] qu'on veut analyser.
+[00:05:18] Donc nous c'est un gros défi pour nous
+[00:05:20] déjà
+[00:05:21] c'est pour ça qu'on qu'on va qu'on est
+[00:05:23] en train de de de construire
+[00:05:25] l'algorithme avec un institut de
+[00:05:26] recherche en intelligence artificielle
+[00:05:28] puisqu'on va avoir une architecture
+[00:05:29] multimodale qui va nous permettre un
+[00:05:31] d'analyser mais aussi on est backé par
+[00:05:33] une étude clinique. Donc l'étude
+[00:05:35] clinique aussi est innovante en ce sens
+[00:05:37] de prendre toutes ces variables et de
+[00:05:39] pouvoir vérifier et calibrer le modèle
+[00:05:41] le modèle qu'on est en train de
+[00:05:43] construire.
+[00:05:44] Parce que justement vous êtes un AI Lab
+[00:05:46] et ce que j'aime bien c'est que c'est
+[00:05:47] scientifiques, climatologues.
+[00:05:48] C'est ça.
+[00:05:49] Et moi ce que j'aime bien c'est que les
+[00:05:49] climatologues c'est des gens qui gèrent
+[00:05:51] énormément de variables, des équations
+[00:05:53] différentielles très complexes.
+[00:05:54] mais l'analogie est incroyable, j'ai
+[00:05:56] jamais pensé à ça.
+[00:05:57] Les
+[00:05:58] voilà, la météorologie de la peau quoi,
+[00:05:59] tu vois c'est
+[00:06:00] et
+[00:06:01] c'est un système vivant comme tu disais,
+[00:06:03] infiniment factoriel.
+[00:06:05] Qui n'est pas c'est le plus large organe
+[00:06:06] du corps et il est pas analysé à 360°.
+[00:06:09] On arrive à comprendre un moment, mais
+[00:06:11] même quand vous allez chez le médecin ou
+[00:06:12] la dermato, ils ont allez une dizaine de
+[00:06:14] minutes pour vous évaluer, mais ils ne
+[00:06:15] comprennent pas l'historique de ce qui
+[00:06:17] s'est passé les jours précédant votre
+[00:06:18] visite. Donc par exemple, vous prenez
+[00:06:20] euh vous prenez le cas de vous prenez le
+[00:06:23] cas de Sarah. Sarah elle habite à
+[00:06:24] Genève. Puis Sarah cet été elle est
+[00:06:26] partie en visite chez ses parents 3
+[00:06:27] semaines à Toulouse. La Gironde était en
+[00:06:29] feu tout l'été et sous canicule pendant
+[00:06:31] 3 mois. Donc Sarah elle a déjà des
+[00:06:33] prédispositions naturelles qui font que
+[00:06:36] par exemple durant sa phase menstruelle,
+[00:06:38] elle a de l'acné inflammatoire. On a
+[00:06:40] toujours traité ça de manière
+[00:06:41] ponctuelle, instantanée, spontanée.
+[00:06:43] Ouais.
+[00:06:43] Et puis
+[00:06:45] sauf que Sarah, nous on va lui
+[00:06:46] expliquer. On va lui dire "Bah Sarah,
+[00:06:47] elle s'est pris de la canicule, sa peau
+[00:06:49] a absorbé une masse
+[00:06:51] un seuil de canicule, elle a également
+[00:06:54] absorbé particules fines liées aux feux
+[00:06:56] de forêt qu'il y avait dans toute la
+[00:06:57] région pendant tout l'été.
+[00:06:58] Elle a son cycle menstruel qui favorise
+[00:07:01] cette acné inflammatoire et puis en plus
+[00:07:02] elle était en vacances, donc Sarah bah
+[00:07:04] elle dormait elle dormait quoi quelques
+[00:07:06] heures par nuit. Donc cet effet cumulé a
+[00:07:08] fait en sorte que Sarah le seuil de sa
+[00:07:10] peau, cette capacité de résilience face
+[00:07:13] à toutes ces charges a explosé. Et donc
+[00:07:15] nous on on a cette ambition là.
+[00:07:17] D'observer à 360° qu'est-ce qui explique
+[00:07:20] la peau. Donc on regarde cette cause et
+[00:07:21] donc on est dans cette ère de prévention
+[00:07:23] qu'on qu'on élabore de plus en plus dans
+[00:07:25] la santé et
+[00:07:27] c'est l'ambition de GeoSkin.
+[00:07:28] Avec notamment l'idée que des fois quand
+[00:07:30] tu as une rougeur, tu sais pas quoi
+[00:07:31] faire, alors tu vas demander à ChatGPT,
+[00:07:33] tu vas demander à qui tu peux, tu vas
+[00:07:34] mettre une crème qui va peut-être
+[00:07:36] doubler le truc.
+[00:07:36] mais c'est le truc genre voilà, je règle
+[00:07:38] la la la conséquence et c'est cause.
+[00:07:41] exactement.
+[00:07:41] Mais alors du coup comment tu ?
+[00:07:42] Ouais, c'est ça, tu mesures ?
+[00:07:43] Donc Geoskin, c'est c'est une
+[00:07:44] application euh et donc il y a trois
+[00:07:47] couches de récupération de la data. La
+[00:07:49] première couche, ça va être du
+[00:07:50] déclaratif. Donc tu vas te loader sur
+[00:07:52] l'application chaque matin, tu vas avoir
+[00:07:54] un journal de bord à remplir très court
+[00:07:56] qui vont nous permettre qui va nous
+[00:07:56] permettre de récupérer euh des
+[00:07:58] informations sur la journée passée
+[00:08:00] concernant ton hygiène de vie.
+[00:08:02] On aura déjà des informations concernant
+[00:08:04] euh bah euh ton historique de santé, euh
+[00:08:07] concernant ton ton profil euh
+[00:08:08] physiologique euh qui nous permettra
+[00:08:10] aussi d'ajuster. Donc on a du
+[00:08:11] déclaratif, on a de l'analyse photo qui
+[00:08:14] nous permet de dériver euh plusieurs
+[00:08:16] indications de la santé euh de ta peau
+[00:08:18] et on a les variables environnementales
+[00:08:20] qui sont géolocalisées. Donc première
+[00:08:22] couche, euh déclaratif, géolocalisé et
+[00:08:25] analyse photo. Donc on calcule le score
+[00:08:27] sur cette base-là. Donc ça sera un
+[00:08:29] abonnement mensuel. Ensuite, les
+[00:08:30] personnes auront l'option de rajouter
+[00:08:32] une analyse biologique. Donc tous les
+[00:08:34] mois, Sarah reçoit son kit euh sa box
+[00:08:37] euh personnalisée où elle réalisera son
+[00:08:39] son son analyse biologique. Donc nous,
+[00:08:41] cette analyse nous permettra de dériver
+[00:08:42] des biomarqueurs qui sont intéressants
+[00:08:44] pour justement nous indiquer euh bah
+[00:08:46] qu'est-ce qui se passe en terme de
+[00:08:47] physiologie
+[00:08:48] corréler derrière
+[00:08:49] qu'on rajoute à cette couche de
+[00:08:50] déclaratif, de géolocalisé euh et
+[00:08:53] d'analyse photo. Et à terme, et on est
+[00:08:56] déjà en R&D et on a déjà on est déjà en
+[00:08:58] train de travailler euh avec nos
+[00:08:59] partenaires euh notamment ingénieurs sur
+[00:09:02] le sujet, on a l'ambition euh de sortir
+[00:09:04] notre propre device.
+[00:09:06] Donc aujourd'hui, il y a multitude de
+[00:09:07] devices qui existent sur le marché qui
+[00:09:09] récupèrent des indicateurs.
+[00:09:10] Tu en as un ?
+[00:09:11] J'ai la Whoop.
+[00:09:11] La Whoop ? Non mais euh voilà, non mais
+[00:09:13] c'est important, tu vois.
+[00:09:14] Je suis une fan inconditionnelle de la
+[00:09:15] Du coup, ce serait
+[00:09:16] Will Ahmed, si tu me vois
+[00:09:18] Mais c'est quoi le device ?
+[00:09:20] Bah c'est des capteurs. Donc on a
+[00:09:21] différents types de capteurs qui
+[00:09:22] permettent de dériver des indicateurs
+[00:09:24] physiologiques. Donc les plus connus, on
+[00:09:25] a la Whoop, on a la Oura Ring euh qui
+[00:09:27] nous permet d'avoir des informations
+[00:09:29] concernant le sommeil, des informations
+[00:09:30] de de de physiologiques notamment sur
+[00:09:33] l'aspect cardiaque et cetera. Mais il y
+[00:09:35] a rien qui existe sur euh sur l'aspect
+[00:09:37] dermatologique.
+[00:09:38] Donc nous on est en train de de breveter
+[00:09:41] et on est en pleine phase R&D pour
+[00:09:42] justement
+[00:09:44] Je fais comme ça Maltman qui dit qu'il
+[00:09:45] va sortir un device et tu ne dis pas à
+[00:09:47] quoi ça va ressembler. Mais bon c'est
+[00:09:49] On crée le momentum, le mystère et puis
+[00:09:51] quand ça sortira
+[00:09:55] OK. Donc
+[00:09:57] donc tu disais l'équipe c'est
+[00:09:58] climatologue, chercheur
+[00:10:00] tech, scientifique, enfin ingénieur IA,
+[00:10:02] des médecins autour bah pour l'aspect un
+[00:10:04] peu
+[00:10:06] bah mais mais médical des choses euh et
+[00:10:08] euh donc les les prochaines étapes là
+[00:10:10] c'est c'est quoi pour euh ?
+[00:10:12] Pour Geoskin, c'est que janvier 2027,
+[00:10:14] l'application et l'algorithme euh
+[00:10:16] sortent
+[00:10:17] euh au grand public.
+[00:10:18] Parce que là vous avez déjà
+[00:10:19] 250 personnes qui sont dans la
+[00:10:21] communauté ?
+[00:10:21] on a déjà une communauté de 250
+[00:10:24] personnes qui nous permet de raffiner
+[00:10:25] justement euh euh les différentes
+[00:10:28] features euh que ce soit du produit, que
+[00:10:30] ce soit de l'algorithme, que ce soit du
+[00:10:32] besoin aussi marché. Donc aussi sur
+[00:10:33] l'aspect business. Euh donc janvier
+[00:10:35] 2027, l'application sera prête avec
+[00:10:37] l'algorithme et il pourra sortir au
+[00:10:38] grand public.
+[00:10:38] Du RLSF,
+[00:10:40] du reinforcement learning by skin
+[00:10:43] feedback.
+[00:10:45] C'est ça.
+[00:10:47] On fait le truc. Et ben écoute
+[00:10:48] franchement c'était c'était super cool
+[00:10:49] et euh est-ce que tu as est-ce que tu as
+[00:10:51] un petit coin en attendant Geoskin, en
+[00:10:53] attendant euh l'appli euh grand public,
+[00:10:55] le ? Est-ce que tu as un petit conseil
+[00:10:57] euh peau pour pour les gens euh que que
+[00:10:59] tu peux donner ou ou euh c'est ?
+[00:11:01] Ne mangez pas de produits
+[00:11:02] ultra-transformés.
+[00:11:03] Ah OK. Bah tu vois.
+[00:11:05] Moi j'ai un conseil j'ai un conseil un
+[00:11:07] truc
+[00:11:07] Les burgers ça pousse sur les ?
+[00:11:09] J'ai découvert un truc incroyable pour
+[00:11:10] pas avoir des coups de soleil, je
+[00:11:11] pourrais mettre de la crème.
+[00:11:13] Ah ouais là comment tu appelles ?
+[00:11:14] La crème. Tu sais tu mets de la crème
+[00:11:15] quand ça évite d'avoir ce que j'ai fait
+[00:11:17] de me brûler le nez comme la dernière
+[00:11:18] fois. C'est Ah je connais pas.
+[00:11:19] Votre crème elle protège des rayons UVA
+[00:11:21] ou ?
+[00:11:22] Mais j'en mets pas du tout tu veux dire
+[00:11:24] Mais c'est lui la crème de la crème.
+[00:11:26] Ah le crème de la
+[00:11:28] Non mais je vraiment dernier point, on
+[00:11:30] moi en en discutant avec toi, j'ai
+[00:11:32] découvert le nombre de variables
+[00:11:34] environnementales, des variables
+[00:11:35] personnelles. Évidemment qu'un dermato
+[00:11:37] il peut pas avoir toutes ces
+[00:11:38] variables-là pour suivre et pour te
+[00:11:39] donner la bonne recommandation en 10
+[00:11:40] minutes. Et déjà en plus
+[00:11:42] Non mais surtout tu as un bouton. Tu
+[00:11:44] prends un rendez-vous chez ton dermato,
+[00:11:45] tu arrives tu l'as jusqu'à la veille et
+[00:11:47] le jour où tu te lèves tu l'as plus le
+[00:11:48] bouton, tu vois. Parce que le
+[00:11:50] rendez-vous chez le dermato c'est dans
+[00:11:51] 12 semaines.
+[00:11:54] Et c'est faux parce que cette métrique
+[00:11:55] est partagée mondialement. Donc prendre
+[00:11:57] un avoir un rendez-vous dermato ça prend
+[00:11:59] des semaines à des mois.
+[00:12:00] Ah ouais d'accord. Donc là c'est le
+[00:12:01] dermato 24/24 7/7.
+[00:12:02] La mission de Geo Skin c'est que les
+[00:12:04] personnes puissent avoir une certaine
+[00:12:06] souveraineté et se réapproprier la leur
+[00:12:08] santé de manière générale mais ici en
+[00:12:09] l'occurrence la santé de leur peau. Euh
+[00:12:11] parce que on est
+[00:12:13] on est
+[00:12:14] l'information pullule de part et d'autre
+[00:12:15] mais on sait pas quoi en faire. Et c'est
+[00:12:17] justement ce qui ce qui c'est une des
+[00:12:20] problématiques d'ailleurs de notre de
+[00:12:21] notre communauté qui a été identifiée.
+[00:12:23] C'est que les personnes ne savent pas
+[00:12:24] quoi faire de leur peau. Ils achètent
+[00:12:26] des produits ici et là. D'ailleurs le
+[00:12:27] panier moyen dépensé en skin care est de
+[00:12:29] 250 euros à peu près par an. Euh mais
+[00:12:33] ils savent pas quoi en faire.
+[00:12:34] Euh l'information pullule mais avec Geo
+[00:12:36] Skin tu as pas une pullule pas quoi.
+[00:12:38] C'est un peu ça.
+[00:12:45] Merci beaucoup Myriam.
+[00:12:47] On se tient au courant dans la fraîche
+[00:12:48] on peut se revoir dans un an où est-ce
+[00:12:50] que vous en êtes et ça ça peut être
+[00:12:51] vraiment super cool. Merci à toi. Merci
+[00:12:53] beaucoup Myriam. Merci.
+[00:12:55] Et c'est reparti pour une deuxième
+[00:12:56] start-up pareil qui a une énorme
+[00:12:57] ambition de résoudre un grand problème à
+[00:12:59] l'échelle mondiale. Ça c'est Tikobio et
+[00:13:00] pour ça on reçoit Félix.
+[00:13:02] Salut Félix.
+[00:13:02] Salut Félix.
+[00:13:03] Salut Félix.
+[00:13:04] Tu vas ?
+[00:13:05] Ouais ?
+[00:13:05] Écoute jusqu'ici tout va bien. Jusqu'ici
+[00:13:07] tout va bien. Mais
+[00:13:09] ça ira encore mieux avec Tikobio.
+[00:13:10] On espère.
+[00:13:11] Alors parce que est-ce que tu peux nous
+[00:13:12] décrire ce que fait ?
+[00:13:13] Euh on est une des moult boîtes qui
+[00:13:15] essaie d'appliquer l'IA pour faire des
+[00:13:16] médicaments.
+[00:13:17] D'accord. L'IA pour faire des
+[00:13:18] médicaments.
+[00:13:19] Exactement. On travaille surtout sur
+[00:13:20] tout ce qui est thérapie génique où
+[00:13:21] parfois tu as pas de bol tu es né avec
+[00:13:22] des gènes qui sont pas si fous. Mais
+[00:13:24] maintenant grâce à la science on arrive
+[00:13:25] à corriger ça. Et à vivre relativement
+[00:13:27] bien.
+[00:13:27] Parce que sans gêne, il y a pas de
+[00:13:28] plaisir. Donc tu vois.
+[00:13:30] Oh là là là là.
+[00:13:30] Et puis
+[00:13:31] elle était même très gênante. Et puis
+[00:13:32] une être avec la gênance. La gênance.
+[00:13:34] Une être avec des gènes pas si fous. Bon
+[00:13:35] ben nous on connait bien à la French.
+[00:13:38] Bref, c'est un autre sujet. C'est une
+[00:13:39] longue histoire. Non, mais donc ouais,
+[00:13:41] donc thérapie génique, tu peux faire un
+[00:13:42] point sur maladie génétique versus
+[00:13:44] maladie du type cancer qui sont enfin
+[00:13:46] certaines sont génétiques. Mais c'est
+[00:13:48] quoi une maladie ?
+[00:13:49] Donc en général ce qu'on appelle les
+[00:13:50] enfin ce qu'on appelle maladie génétique
+[00:13:51] ou maladie monogénique, c'est quand euh
+[00:13:54] pas de bol, tu as un gène qui a une
+[00:13:55] petite mutation qui peut être
+[00:13:56] soit ce qu'on appelle récessif,
+[00:13:57] c'est-à-dire que tu as deux copies, tu
+[00:13:58] en as une qui marche bien, une qui
+[00:13:59] marche pas.
+[00:14:00] Celle qui marche celle qui marche bien
+[00:14:01] arrive à prendre le taf sur l'autre.
+[00:14:03] Parfois pas de bol, papa et maman ont
+[00:14:04] celle qui est pas pas si folle.
+[00:14:06] Donc quand ça t'arrive,
+[00:14:07] tu as une petite maladie qui est pas
+[00:14:08] incroyable.
+[00:14:09] Donc il y a eu beaucoup de progrès en
+[00:14:10] science pour être capable de corriger ce
+[00:14:12] genre de bêtises. Ce qui du coup fait
+[00:14:13] qu'ensuite on peut relativement bien
+[00:14:14] vivre. Bon, ça peut aussi être pas grave
+[00:14:16] genre
+[00:14:16] Euh c'est un problème d'ingénierie pour
+[00:14:18] corriger ça.
+[00:14:18] Donc donc c'est un gène ou enfin deux
+[00:14:20] expressions géniques, enfin en tout cas
+[00:14:22] deux deux gènes qui euh ben font qu'il y
+[00:14:24] a une maladie qui a qui a des impacts
+[00:14:25] sur la santé des gens. Mais donc
+[00:14:27] les qu'est-ce qui se passe en ? Pourquoi
+[00:14:29] les labos aujourd'hui enfin les labos
+[00:14:30] pourquoi les
+[00:14:31] les les sociétés pharmaceutiques le les
+[00:14:33] développent pas ces
+[00:14:34] ces ces ?
+[00:14:34] Ah ils le ?
+[00:14:35] Euh ils en font des très très bien, il y
+[00:14:37] a même eu beaucoup d'efforts
+[00:14:37] académiques. Nous on essaie juste de les
+[00:14:39] aider à le faire mieux.
+[00:14:40] OK.
+[00:14:40] Euh parce qu'actuellement c'est
+[00:14:42] Comment euh
+[00:14:43] En fait c'est
+[00:14:44] Pharma structurellement c'est assez
+[00:14:45] compliqué de développer une plateforme
+[00:14:47] qui est utile à tout parce que c'est une
+[00:14:48] grosse boîte. Ça marche genre chaque
+[00:14:49] équipe fait ses trucs dans son coin. Tu
+[00:14:51] peux bosser sur quasiment la même chose,
+[00:14:52] il y aura rien qui sera partagé entre
+[00:14:53] les deux. Donc c'est éteint, c'est
+[00:14:55] marrant, on a vu que ça c'est classe
+[00:14:56] thérapeutique.
+[00:14:57] C'est euh si vous avez vu les vaccins à
+[00:14:59] base d'ARN, tu dis "Tiens, c'est
+[00:15:00] vachement programmable." En fait ça
+[00:15:01] c'est le truc programmable original. On
+[00:15:03] s'est dit "Tiens, c'est sympa, peut-être
+[00:15:04] si on générait plein de données
+[00:15:05] là-dessus, on arriverait bien à
+[00:15:07] comprendre les mécanismes et faire
+[00:15:08] transformer ça en problème d'ingénierie
+[00:15:09] pour le faire un peu plus cool."
+[00:15:10] Euh honnêtement Pharma aurait dû le
+[00:15:11] faire. Genre moi quand j'ai vu ça, je me
+[00:15:13] suis dit "Mais c'est incroyable, c'est
+[00:15:13] débile, vous auriez dû le faire il y a
+[00:15:14] 20 ans." Bon ben je vais le faire hein,
+[00:15:16] cool.
+[00:15:16] Mais ils gagnent trop d'argent, ils ont
+[00:15:17] trop de ils
+[00:15:18] ils gagnent trop d'argent pour se
+[00:15:20] re-challenger. Et justement, c'est là où
+[00:15:21] les start-up elles apportent une autre
+[00:15:23] vision avec quelque chose de vraiment
+[00:15:24] puissant quoi.
+[00:15:25] Euh, en fait moi ma question c'est
+[00:15:26] comment ça marche en ?
+[00:15:27] Euh, comment ça marche en ? Tu veux dire
+[00:15:28] les thérapies géniques ou ce que nous on
+[00:15:29] fait en ?
+[00:15:30] tu fais.
+[00:15:30] Euh, ce que nous on fait en particulier
+[00:15:32] c'est euh, donc les thérapies géniques
+[00:15:34] qu'on utilise c'est ce qu'on s'appelle
+[00:15:35] de Si tu as regardé Spider-Man, il parle
+[00:15:36] d'ARN par interférence. Euh, c'est un
+[00:15:38] bout de petite séquence de 20 lettres,
+[00:15:40] enfin 20 à 30 lettres que tu mets dans
+[00:15:41] tes cellules qui vont interagir avec ton
+[00:15:43] ARN.
+[00:15:43] Donc au niveau de l'ARNm.
+[00:15:45] directement au niveau de l'ARN. Ça
+[00:15:46] s'accroche dessus et ça lui fait des
+[00:15:46] trucs.
+[00:15:47] Et donc les ça va transformer ça va te
+[00:15:49] ça va te permettre de fabriquer les
+[00:15:51] protéines que tu arrivais pas à ?
+[00:15:52] Alors ça c'est ce qu'on fait avec les ce
+[00:15:54] qu'on ça ça c'est un truc qui se fait
+[00:15:55] qui s'appelle des gene replacement
+[00:15:56] therapy où tu peux directement arriver
+[00:15:57] dans ton bon gène, il est cassé, tu sais
+[00:15:58] ? Je le fais rentrer et puis il fera le
+[00:15:59] truc.
+[00:16:00] OK.
+[00:16:00] Parfois tu as un gène qui est cassé mais
+[00:16:02] en fait ce que tu vas faire il pas il
+[00:16:04] fait pas son travail mais il fait un
+[00:16:05] travail pourri. Donc tu veux casser le
+[00:16:06] gène qui est présent.
+[00:16:08] OK, mais donc ça veut dire que en fait
+[00:16:09] tu as des thérapies qui vont au niveau
+[00:16:10] du de l'ADN, tu en as qui sont au niveau
+[00:16:13] de la transcriptase avec l'ARN euh m et
+[00:16:16] il y en a d'autres qui sont encore
+[00:16:17] après. Comment ça ?
+[00:16:18] Historiquement la plupart des
+[00:16:19] médicaments ce qu'on appelle les small
+[00:16:20] molecules ou c'est un truc genre comme
+[00:16:21] le paracétamol qui en général interagit
+[00:16:23] au niveau des protéines.
+[00:16:24] OK.
+[00:16:24] c'est pratique, les protéines ça se fait
+[00:16:26] à peu près tout.
+[00:16:26] Facilement, on sait les faire.
+[00:16:27] Ça fait à peu près 25 ans que on a s'est
+[00:16:29] dit "Tiens, l'ARN en fait c'est pas
+[00:16:30] mal."
+[00:16:30] Ouais, parce que c'est l'intermédiaire
+[00:16:31] entre
+[00:16:31] C'est ça. Et en fait l'avantage
+[00:16:34] C'est ça. Et surtout en fait
+[00:16:35] il y a des protéines c'est vraiment
+[00:16:37] galère de rentrer dedans pour leur faire
+[00:16:38] des trucs. L'ARN c'est de l'ARN, c'est
+[00:16:39] plus simple.
+[00:16:40] Et puis c'est avant le repliage.
+[00:16:41] C'est ça.
+[00:16:41] OK.
+[00:16:42] Donc en gros tu tu tu arrives juste à ce
+[00:16:43] moment-là parce que tu as des protéines
+[00:16:44] qu'on appelle undruggable où en fait en
+[00:16:46] gros la manière dont ça marche une
+[00:16:46] molécule c'est un peu un système de lock
+[00:16:48] and key. Tu rentres dedans et tu bloques
+[00:16:49] un truc.
+[00:16:50] Parfois c'est bien caché, tu arrives pas
+[00:16:52] à rentrer.
+[00:16:53] Donc là tu vas directement attaquer
+[00:16:54] l'ARN pour lui faire des trucs, soit le
+[00:16:55] corriger s'il a une bêtise, soit le
+[00:16:57] détruire s'il fait du pas bien.
+[00:16:58] D'accord.
+[00:16:59] Donc en gros ah oui, tu peux détruire.
+[00:17:00] Tu as des Tu as des thérapies géniques
+[00:17:01] de destruction d'ARN.
+[00:17:02] Ouais, c'est d'ailleurs le truc qui
+[00:17:03] marche le mieux.
+[00:17:04] Ah ouais, OK.
+[00:17:04] Euh, il y en a je crois que 7 ou 8 qui
+[00:17:06] sont approuvés. Euh, c'est dans
+[00:17:08] Spider-Man. Euh, il y en a il parle de
+[00:17:09] ARN interférence, c'est dans le dernier
+[00:17:10] Spider-Man. Je l'ai pas vu mais
+[00:17:11] Mais en fait tu vas tu vas tu vas aller
+[00:17:13] te loquer sur l'ARN mauvais et donc il
+[00:17:16] va plus pouvoir produire la protéine
+[00:17:17] mauvaise.
+[00:17:17] Ou alors tu peux te loquer dessus et lui
+[00:17:19] dire en fait c'est comme ça qu'il faut
+[00:17:20] faire, fais bien s'il te plaît.
+[00:17:21] D'accord.
+[00:17:22] Euh et en fait l'avantage de ça c'est
+[00:17:24] que vu que c'est directement au niveau
+[00:17:24] de l'ARN, ça ça se mesure très bien.
+[00:17:26] Ah oui, c'est sûr.
+[00:17:26] Donc on teste plein de plein de
+[00:17:27] séquences différentes pour nous, on
+[00:17:28] mesure comment est-ce que ça impacte
+[00:17:29] tous les ARN. Et ensuite tu donnes ça à
+[00:17:31] un homme pour ensuite c'est un problème
+[00:17:32] de machine learning supervisé tout bête
+[00:17:34] où tu es en mode bah j'ai mesuré tout ce
+[00:17:35] que ça fait, j'aimerais que ça fasse
+[00:17:36] plus de
+[00:17:36] vous faites tout le machine supervisé
+[00:17:38] pour ces cas.
+[00:17:39] C'est ça. Donc euh actuellement ce qu'on
+[00:17:40] est en train de faire c'est de monter un
+[00:17:41] labo pour générer toutes ces données-là
+[00:17:42] parce que faire repousser les cellules,
+[00:17:43] les traiter, mesurer.
+[00:17:45] Et ensuite avec ces données-là on va
+[00:17:46] pouvoir entraîner nos modèles pour
+[00:17:47] essayer de faire des médicaments.
+[00:17:48] Et donc attends et vous vous faites du
+[00:17:50] coup des médicaments, on est d'accord
+[00:17:51] ouais. Ça c'est ça voilà.
+[00:17:52] Donc ouais donc vous êtes
+[00:17:53] Ça parce que euh tu vois le truc si vous
+[00:17:54] pouviez démarrer en disant on fait des
+[00:17:56] outils pour que les boîtes de pharma
+[00:17:58] machin non.
+[00:18:00] Non non des médocs et là on a rien à
+[00:18:02] Non non d'ici 12 mois on veut euh on
+[00:18:03] veut 10 médocs dans les bras de
+[00:18:04] patients.
+[00:18:05] 12 mois à la vache ah ouais. Vrais
+[00:18:06] patients.
+[00:18:07] C'est combien normalement un un sortir
+[00:18:08] un ?
+[00:18:09] Euh alors en fait ça dépend si tu fais
+[00:18:11] un vrai médicament euh enfin vrai
+[00:18:13] médicament entre guillemets standard ça
+[00:18:14] coûte entre euh 200 et 200 millions et
+[00:18:17] un milliard et 7 à 8 années de
+[00:18:18] développement.
+[00:18:19] 7 à 8 ?
+[00:18:20] Euh nous on base sur des la thérapie
+[00:18:21] personnalisée. Parfois en fait tu as des
+[00:18:23] personnes qui ont juste eux avec une
+[00:18:24] mutation qui est pas incroyable, il y a
+[00:18:26] pas de médicament qui existe et dans ces
+[00:18:27] conditions tu peux développer un
+[00:18:28] médicament rien que pour cette personne.
+[00:18:30] Ça a été fait pour la première fois en
+[00:18:31] 2017 à Boston Children's Hospital où il
+[00:18:34] y avait une fille Mila qui avait la
+[00:18:35] maladie de Batten, pas très fun, euh 40
+[00:18:38] crises d'épilepsie par jour et sa mère
+[00:18:40] s'est dit "Tu sais ? Je connais rien à
+[00:18:41] la bio, je connais rien à la biotech
+[00:18:42] mais j'ai un peu envie que ma fille
+[00:18:43] vive." Donc elle est allée récupérer les
+[00:18:44] scientifiques pour aider à développer un
+[00:18:45] médicament pour corriger cette mutation.
+[00:18:48] Donc donc tu veux dire qu'avec TikoBio
+[00:18:50] dans le futur la grande vision c'est
+[00:18:52] qu'on sera capable de développer des
+[00:18:53] thérapies géniques
+[00:18:55] au niveau de la personne, pas forcément
+[00:18:56] de la maladie pour un de la personne
+[00:18:58] quoi.
+[00:18:59] Ça je je je sais que tu as envie de me
+[00:19:00] de me lancer des fleurs mais ça il y a
+[00:19:02] beaucoup de scientifiques qui le font
+[00:19:02] très bien avec beaucoup d'associations
+[00:19:04] qui le font très bien, il y en a déjà
+[00:19:05] une centaine qui ont été faits.
+[00:19:06] Ça coûte un peu cher et c'est ouais
+[00:19:08] alors il y a pas grand l'industrie y va
+[00:19:09] pas parce que tu peux pas gagner
+[00:19:10] d'argent avec ça. En fait ça coûte trop
+[00:19:12] cher à développer.
+[00:19:13] Nous, on est prêts à les faire à perte
+[00:19:14] parce qu'en fait ça nous permet de
+[00:19:15] montrer qu'on sait faire des
+[00:19:16] médicaments. Parce que des boîtes d'IA
+[00:19:18] qui disent "Ouais, t'inquiète, j'ai un
+[00:19:19] super agent,
+[00:19:20] il va te faire des médocs, t'inquiète."
+[00:19:22] et tu as jamais touché une blouse
+[00:19:23] blanche de ta vie,
+[00:19:24] il y en a beaucoup. On se dit qu'être
+[00:19:25] capable de dire "Bah tu sais quoi, moi
+[00:19:26] je prétends que je sais faire des
+[00:19:27] médicaments, je vais te le montrer."
+[00:19:29] où je vais aller voir des patients qui
+[00:19:30] ont pas d'autre espoir et genre si ça
+[00:19:31] marche, bah c'est ça et si ça marche pas
+[00:19:34] et que je raconte n'importe quoi,
+[00:19:36] je sais pas si je vais en prison mais en
+[00:19:36] tout cas j'aurai des problèmes si si si
+[00:19:38] je les soigne pas.
+[00:19:39] Donc c'est des valider ou des choses
+[00:19:40] comme ça.
+[00:19:41] Ouais, c'est ça.
+[00:19:41] Super en folie de ligne.
+[00:19:42] Alors littéralement ça s'appelle Nano
+[00:19:43] Rare. Euh
+[00:19:44] C'est ça. Il y a
+[00:19:46] 100 personnes qui l'ont sur la planète.
+[00:19:47] Non, alors niveau régulation, je crois
+[00:19:49] que tu es limité à 15.
+[00:19:50] D'accord.
+[00:19:50] Euh
+[00:19:51] Mais nano quoi, c'est-à-dire une sur un
+[00:19:52] milliard quoi. Vous êtes 8 milliards,
+[00:19:53] faut 8 personnes quoi à peu près.
+[00:19:54] C'est C'est la raison mais dis.
+[00:19:56] Ouais, à peu près quoi. J'avais pas
+[00:19:57] réalisé que c'était ça mais oui, c'est
+[00:19:58] probablement ça.
+[00:19:59] Nano nano
+[00:20:00] Ouais ouais non, c'est oui non, c'est
+[00:20:01] ça.
+[00:20:02] On m'appelait le seigneur des nanos donc
+[00:20:03] Mais alors attends, ça ressemble à quoi
+[00:20:04] un ? C'est une ? C'est un ? C'est
+[00:20:07] Alors sur ces classes thérapeutiques en
+[00:20:08] particulier, c'est une injection. Euh
+[00:20:11] Comme l'injection ARN messager qu'on a
+[00:20:13] connue.
+[00:20:14] Un peu plus complexe si tu veux sur un
+[00:20:16] C'est pas mal utilisé pour tout ce qui
+[00:20:16] est maladie neurodégénérative où du coup
+[00:20:19] tu le fais en
+[00:20:20] injection intrathécale donc dans la
+[00:20:21] moelle épinière.
+[00:20:22] D'accord.
+[00:20:22] taquin mais encore une fois tu fais pas
+[00:20:23] ça pour un rhume. Euh sinon pour tout ce
+[00:20:25] qui est maladie du
+[00:20:26] C'est bien aujourd'hui.
+[00:20:27] C'est un peu lourd. Euh
+[00:20:29] Alors pour info, j'ai eu le droit à une
+[00:20:30] ponction lombaire il y a 3 ans.
+[00:20:31] Tu as ?
+[00:20:32] Euh
+[00:20:33] j'ai rien senti
+[00:20:35] mais
+[00:20:37] [rires]
+[00:20:37] mais quand on s'est arrêté, j'ai Bon
+[00:20:40] j'ai déjà j'ai senti des trucs dans mon
+[00:20:41] corps que j'avais jamais senti. Quand je
+[00:20:44] me suis arrêté, tu sais tu es tu es tout
+[00:20:45] courbé, j'avais la transpi des bras de
+[00:20:48] mais je le tiens à le dire parce que si
+[00:20:50] jamais hein tu peux me citer, je j'ai
+[00:20:52] pas eu mal.
+[00:20:54] Mais par contre, je le referai pas tous
+[00:20:55] les jours, ça c'est sûr.
+[00:20:55] ça c'est qu'en fait pour ce genre de
+[00:20:56] thérapie, tu dois le faire tous les 3
+[00:20:58] mois, donc c'est un peu relou. Euh après
+[00:21:00] C'est ça. Après en général
+[00:21:02] Donc l'équipe, vous êtes vous êtes
+[00:21:03] combien ?
+[00:21:04] Aujourd'hui, on est 5, on va passer à
+[00:21:06] une petite dizaine d'ici un an.
+[00:21:07] Et que des que des topers, que des
+[00:21:09] chercheurs, que des
+[00:21:10] Pour le moment, ouais, que des alors on
+[00:21:12] on discrimine pas, on a le droit de
+[00:21:13] venir sans être docteur. Euh, il se
+[00:21:14] trouve qu'actuellement tout le monde est
+[00:21:15] docteur. Enfin, docteur pied du lit pas
+[00:21:16] MD.
+[00:21:17] Non, parce que l'IA met beaucoup de
+[00:21:18] chercheurs pour devenir entrepreneur. Tu
+[00:21:20] vois, nous on avait fait un épisode des
+[00:21:21] CTO euh des CTO sur les nouveaux CEO.
+[00:21:23] Peut-être que les CSO, les Chief
+[00:21:24] Scientific Officer, les nouveaux CEO
+[00:21:26] sont les prochains CEO euh euh bah c'est
+[00:21:28] le cas de c'est le cas de Siku Bio,
+[00:21:29] quoi.
+[00:21:29] Bah en fait, surtout en biotech, c'est
+[00:21:30] qu'à peu près tout le temps le cas parce
+[00:21:31] que c'est un des rares trucs où avoir
+[00:21:33] scientifiquement raison enfin Tu peux
+[00:21:35] baratiner en tech avec un produit qui
+[00:21:36] est un peu faux et qui marche pas très
+[00:21:37] bien et tu as rien à pipoter. Moi, j'ai
+[00:21:39] la FDA qui dit si mon médicament il
+[00:21:40] marche ou pas.
+[00:21:41] FDA, la Food and Drug Administration,
+[00:21:42] qui est l'autorité américaine.
+[00:21:43] Mais ça existe encore les techs. Ouais,
+[00:21:45] ça existe encore. Bah, ça va peut-être
+[00:21:46] être coupé.
+[00:21:46] Pardon, pardon.
+[00:21:47] Alors, on travaille aux États-Unis.
+[00:21:50] [rires]
+[00:21:50] Travaillant aux États-Unis et demandant
+[00:21:51] mon visa, je ne ferai pas de
+[00:21:51] commentaire, mais euh
+[00:21:53] Surtout pas.
+[00:21:53] Mais donc Mais donc donc vous, l'idée
+[00:21:55] c'est de créer des médicaments et le
+[00:21:56] modèle de revenus, c'est ? C'est de la
+[00:21:57] c'est de la vente de médicaments
+[00:21:58] directe, c'est de la licence à des
+[00:22:00] grands qui vont produire, c'est c'est ?
+[00:22:01] Le modèle de revenus, en fait, c'est
+[00:22:02] vendre la licence de médicaments à un
+[00:22:05] peu plus grande population à de la
+[00:22:06] pharma. Ce qui en fait c'est le business
+[00:22:08] qu'à peu près toutes les boîtes d'IA
+[00:22:09] essaient de faire parce que on sait pas
+[00:22:10] faire du manufacturing, on n'a pas une
+[00:22:12] force de frappe commerciale pour aller
+[00:22:13] voir tous les médecins et dire "Hé, mon
+[00:22:14] nouveau médoc il est génial."
+[00:22:16] Euh, du coup en fait, en général, dans
+[00:22:18] toute la biotech, le seul modèle
+[00:22:19] économique, c'est de vendre ta molécule
+[00:22:20] à pharma où c'est eux qui font la
+[00:22:22] commercialisation et le manufacturing.
+[00:22:23] Et du coup, on fait pareil. Un très bon
+[00:22:24] exemple plus mature que nous, ça
+[00:22:25] s'appelle Kyte Discovery, qui est une
+[00:22:27] boîte super smart d'ailleurs, en partie
+[00:22:28] fait par un Français, un ancien
+[00:22:29] d'Akemia, Jacques Boitrot, génial.
+[00:22:32] Euh, en fait, c'est genre en gros, c'est
+[00:22:33] merdasse, c'est ça le modèle.
+[00:22:34] Par exemple, tu dis "J'ai envie de taper
+[00:22:35] ça, tu le tapes mieux." Il te file un
+[00:22:37] chèque.
+[00:22:37] En gros, tu as les médicaments
+[00:22:39] blockbuster qui sont faits par les les
+[00:22:40] les grosses pharma euh qui qui sont
+[00:22:42] vendus à l'échelle de la planète,
+[00:22:43] qu'elles rachètent des prix d'or à des
+[00:22:44] biotechs. Tu as les maladies nano rares
+[00:22:47] qui sont elles bah qui ont pas de
+[00:22:48] marché, même on est dans la preuve
+[00:22:49] scientifique où le le sauvetage d'une
+[00:22:51] personne. Et en gros, c'est moi qui
+[00:22:53] donne un chiffre de Pareto, mais tu as
+[00:22:54] 80 % des maladies génétiques qui font 20
+[00:22:55] % des malades et peut-être du marché.
+[00:22:57] Mais qui sont énormes à l'échelle d'une
+[00:22:59] startup. Et vous, vous vous faites
+[00:23:00] potentiellement des un lab de recherche
+[00:23:03] et des des brevets de l'entrée de la
+[00:23:04] propriété intellectuelle pour tout ce
+[00:23:05] marché-là, quoi.
+[00:23:06] C'est ça. Nous en gros, l'idée c'est de
+[00:23:07] taper à peu près tout ce qui est
+[00:23:07] faisable en maladies génétiques où tu as
+[00:23:09] des gros blockbusters. Il se trouve
+[00:23:10] aussi que par exemple la nouvelle
+[00:23:12] version du GLP-1, l'idée c'est de le
+[00:23:13] faire avec cette technologie. Parce que
+[00:23:15] parfois tu veux casser un truc parce que
+[00:23:17] tu as une mutation qui est pas bien.
+[00:23:18] Parfois tu veux casser un truc genre bah
+[00:23:19] dans le GLP-1, bah voilà, ça marche, ça
+[00:23:21] fait le taf. Pareil, tu as des travaux
+[00:23:22] là-dessus sur euh la cirrhose du foie où
+[00:23:25] c'est c'est classe thérapeutique qui
+[00:23:26] marche très bien. Alors je comprends je
+[00:23:27] maîtrise pas la biologie dessus mais tu
+[00:23:29] as une protéine que tu as envie de
+[00:23:29] désinguer, ça fait le taf. Pareil sur
+[00:23:31] Alzheimer et Parkinson, tu as la théorie
+[00:23:33] de la
+[00:23:33] de la protéine tau que tu as envie de
+[00:23:35] désinguer, ça fait le taf aussi.
+[00:23:37] Et du coup tu fais ce genre de
+[00:23:38] technique.
+[00:23:38] Et et moi il il m'a tu m'as appris que
+[00:23:40] il y avait une euh vous faites donc de
+[00:23:41] l'IA. L'IA fait vraiment partie
+[00:23:42] intégrante de vos de de de votre de
+[00:23:44] votre techno. Mais vous faites de la
+[00:23:45] biologie computationnelle, c'est ?
+[00:23:47] Vous ? Vous simulez la biologie avec euh
+[00:23:49] avec de ?
+[00:23:50] la la la biologie computationnelle,
+[00:23:51] c'est un un un mot un peu compliqué pour
+[00:23:53] data scientist avec des données dans un
+[00:23:54] format de merde.
+[00:23:55] D'accord.
+[00:23:56] Euh ça s'appelle aussi bio-informatique.
+[00:23:58] D'accord, OK.
+[00:23:58] Euh
+[00:24:00] isomorphique quand ils sont sortis, ils
+[00:24:01] ont voulu rentrer à Digital Biology, il
+[00:24:03] y a tout ça toujours un nouveau nom.
+[00:24:04] Grosso merdo, c'est euh faire de la data
+[00:24:06] science un peu simpliste euh mais en
+[00:24:08] com- en comprenant les données avec
+[00:24:09] lesquelles tu travailles.
+[00:24:10] Donc modéliser la biologie au maximum
+[00:24:11] qu'on peut avec la donnée, quoi.
+[00:24:12] C'est ça.
+[00:24:13] OK, les prochaines étapes pour euh ?
+[00:24:15] Euh prochaines étapes, c'est euh bah
+[00:24:18] faire les premiers patients.
+[00:24:19] Shipper des ?
+[00:24:20] C'est ça. Shipper des médocs. Il y a que
+[00:24:21] ça qui compte.
+[00:24:21] Ouais, il y a que ça qui compte.
+[00:24:22] le délivrable, il est dit les
+[00:24:23] communautés elles les targetent. Vous
+[00:24:24] avez déjà quelques maladies euh nano
+[00:24:26] rares que vous savez que vous allez
+[00:24:27] targeter.
+[00:24:27] ça ça fait un an qu'on travaille avec
+[00:24:29] euh euh les deux plus grosses assos de
+[00:24:31] maladies nano rares où en fait on a fait
+[00:24:33] un partenariat avec eux, on leur dit
+[00:24:34] qu'on fait les médocs à coût ou à perte.
+[00:24:35] Parce qu'en fait personne veut faire ces
+[00:24:37] médocs, souvent c'est un post-doc un peu
+[00:24:38] à l'arrache. OK, donc là tu leur dis bah
+[00:24:40] de toute façon personne s'occupera de
+[00:24:41] vos médocs, testez mon machin et vous
+[00:24:42] allez voir ça ça ça peut qu'aller mieux.
+[00:24:44] Alors je leur montre en détail la
+[00:24:46] science que je fais parce que le médecin
+[00:24:47] quand même il a pas envie de mettre son
+[00:24:49] nom sur n'importe quoi et on respecte
+[00:24:50] quand même les patients mais ouais gros
+[00:24:51] gros c'est ça.
+[00:24:51] C'est c'est quoi à ?
+[00:24:53] C'est 200 millions à ?
+[00:24:55] Non non parce que justement sur les
+[00:24:56] maladies ultra rares en fait ce qu'il y
+[00:24:57] a c'est que sur les essais cliniques,
+[00:24:57] c'est enfin sur les médicaments, ce qui
+[00:24:58] coûte cher, c'est les essais cliniques.
+[00:25:00] Genre en gros, une pharma va mettre ?
+[00:25:02] 5-6 millions pour designer le médoc et
+[00:25:05] 300 millions pour savoir si ça marche.
+[00:25:06] Les essais cliniques, c'est juste savoir
+[00:25:07] si ça marche. Le design il est en
+[00:25:08] général, je pense qu'il y a pas assez
+[00:25:09] d'argent qui est mis dedans. Euh nous,
+[00:25:11] le design, il est à euh j'ai pas envie
+[00:25:13] de dire le prix parce que ensuite je
+[00:25:14] quand je négocie avec des clients, on me
+[00:25:16] dit on me dira que j'ai pas que j'ai mis
+[00:25:17] trop de zéros. Mais bon, pas 200
+[00:25:18] millions. Non. Euh en gros euh enfin en
+[00:25:20] gros sur ce genre de design,
+[00:25:21] C'est ? C'est c'est une ?
+[00:25:22] Ouais, c'est non, c'est plus qu'une
+[00:25:23] Clio, mais c'est genre c'est moins C'est
+[00:25:25] moins de 100000 balles pour le
+[00:25:26] Non, mais parce qu'il y a quand même un
+[00:25:27] sujet, tu vois, pour les gens qui
+[00:25:28] qui sont de maladies nano-rares où tu
+[00:25:30] dis euh bah personne va le payer, euh
+[00:25:33] mais s'il faut lever 200 millions pour
+[00:25:35] sauver une personne, c'est pas pareil
+[00:25:36] que de lever euh même 100
+[00:25:37] non, mais quand tu regardes combien
+[00:25:38] coûte un cancer à l'assurance maladie,
+[00:25:40] tu vois,
+[00:25:40] Ah bah tu peux faire ton ordre de
+[00:25:41] grandeur, hein, mais
+[00:25:42] toi, tu dis bah même pour 10 personnes,
+[00:25:43] ça coûte 1 million, bah l'assurance
+[00:25:45] maladie, de fait, elle va payer, tu
+[00:25:46] vois.
+[00:25:46] Ah ouais, bien sûr. En tout cas, très
+[00:25:47] grosse ambition.
+[00:25:48] Mondialement, si.
+[00:25:49] Euh aux US, ouais, aux US, la barre
+[00:25:51] c'est 300000 balles par an par patient.
+[00:25:53] Euh en France, on est à 80.
+[00:25:55] D'accord, mais mondialement, c'est ce
+[00:25:56] que ça veut dire. Ouais.
+[00:25:57] Et donc, Ticobio, le nom, ça vient ?
+[00:25:59] Euh Tycho Brahe, euh bonne question. Euh
+[00:26:02] Tycho Tycho Brahe, euh un scientifique
+[00:26:04] danois qui a fait euh plein de mesures
+[00:26:05] astronomiques, qui a fondé les bases
+[00:26:07] pour euh euh Euler et euh Newton. Et on
+[00:26:11] pense que dans l'IA, ce qui compte,
+[00:26:12] c'est les données et que genre moi
+[00:26:14] j'aime j'aime bien mesurer des trucs, ça
+[00:26:15] a tendance à être un peu plus réel.
+[00:26:16] OK, bah écoute, euh ça c'est ouf, quoi,
+[00:26:18] c'est enfin de se dire que des gens
+[00:26:20] travaillent sur la fabriquer des
+[00:26:22] médicaments à grande échelle sur des
+[00:26:23] maladies rares auxquelles le marché le
+[00:26:25] capitalisme s'est pas intéressé, mais là
+[00:26:27] maintenant, la technologie permet de le
+[00:26:29] rendre solvable.
+[00:26:29] Et et
+[00:26:30] et mais dis, toi, tu penses que tu as
+[00:26:32] une maladie nano-rare ou ?
+[00:26:33] Bah, j'ai pour l'instant pas encore. Euh
+[00:26:35] je saurai plus tard.
+[00:26:36] Si si,
+[00:26:37] sur le développement de l'intelligence,
+[00:26:39] c'est ça qui m'intéresse. On a tous un
+[00:26:40] peu des défauts génétiques, il y en a
+[00:26:41] qui sont pas très gênants, mais
+[00:26:42] finalement euh
+[00:26:42] Moi, je suis bibliomane. Je que je que
+[00:26:44] je j'achète des livres et je les
+[00:26:45] accumule en lisant que la 4e de
+[00:26:47] couverture.
+[00:26:47] les lis ou tu les lis ?
+[00:26:48] ?
+[00:26:49] Tu les lis ou tu Tu lis ?
+[00:26:50] Bah, je lis la 4e de couverture, je
+[00:26:52] et tu les scannes pour faire des IA ou ?
+[00:26:54] Non, et le pire c'est que je je je corne
+[00:26:56] un peu les pages pour faire croire que
+[00:26:57] je les ai lues.
+[00:26:58] Ça te fait pas ? Je te parie avec mes
+[00:26:59] Warhammer, j'en ai une petite, faut pas
+[00:27:00] le dire.
+[00:27:01] Bah, on est tous atteints. Nous sommes
+[00:27:02] tous contaminés.
+[00:27:03] Moi, c'est les Moi, c'est les Lego.
+[00:27:04] Surtout que vous vous vous Moi, j'ai pas
+[00:27:06] de problème.
+[00:27:07] Vous avez levé un peu ?
+[00:27:08] Ouais, on a levé euh on a fait une on a
+[00:27:10] fait une petite levée de 4 millions il y
+[00:27:12] a quelques mois et là on est en train de
+[00:27:13] faire la 2e aux US un peu plus
+[00:27:15] conséquente.
+[00:27:16] Et on va recruter euh
+[00:27:19] On va recruter 4-5 personnes sur l'année
+[00:27:21] à venir.
+[00:27:21] OK. OK. Bah, si les investisseurs
+[00:27:23] français, européens et tout ça qui
+[00:27:24] s'intéressent à la à la pharma à la
+[00:27:27] pharma, bah hésitez pas hein parce que
+[00:27:28] sinon euh tout cas mais mais le marché
+[00:27:29] il reste quand même américain pour une
+[00:27:31] part.
+[00:27:32] Et même en fait niveau régulation euh
+[00:27:34] les les médicaments ultra rares euh le
+[00:27:36] le généton a été assez énervé avec la
+[00:27:38] régulation française là-dessus. Ils
+[00:27:39] arrivent pas à mettre des médicaments
+[00:27:40] dans les bras de patients.
+[00:27:41] OK.
+[00:27:42] Si tu si tu arrives à convaincre les
+[00:27:43] Français que ça serait bien qu'une boîte
+[00:27:44] française qui fait des médicaments en
+[00:27:45] France arrive à les mettre dans arriver
+[00:27:47] à aider des patients français avec, je
+[00:27:48] suis preneur. Mais malheureusement, on
+[00:27:50] doit aider des patients américains.
+[00:27:51] sur à la French euh
+[00:27:53] chez vous.
+[00:27:54] Et voilà. À un moment donné euh bah oui
+[00:27:56] quoi, je veux dire si ça marche enfin ça
+[00:27:57] marche quoi.
+[00:27:58] on le on le fait à coup ou à ?
+[00:27:59] Et et JB il va il va passer deux-trois
+[00:28:01] coups de fil, tu vas voir. Tu vas voir
+[00:28:02] ça va bouger. Merci Félix, franchement
+[00:28:04] c'était super cool. TikoBio. Merci
+[00:28:06] Félix. Salut.
+[00:28:06] Salut Félix.
+[00:28:07] 3e startup qu'on reçoit, c'est Antalpic
+[00:28:09] et pour Antalpic on reçoit Alexandre.
+[00:28:11] Bien salut Alexandre.
+[00:28:12] Bonjour à tous. Bonjour à tous les
+[00:28:13] trois.
+[00:28:14] Écoute, comment ça ?
+[00:28:15] Bah, super bien. Très heureux d'être là.
+[00:28:16] Merci pour l'invitation.
+[00:28:17] Et là, ça va être une histoire à la
+[00:28:18] French. Tu vas nous expliquer
+[00:28:20] fait Antalpic. Mais moi, c'est un sujet
+[00:28:21] qui me tient à cœur parce que
+[00:28:22] l'ingénieur matériaux que je suis de
+[00:28:23] formation et je me rappelle de mon
+[00:28:25] directeur qui me disait "Vous n'êtes pas
+[00:28:26] l'ingénieur de formation, vous n'êtes
+[00:28:27] pas l'ingénieur matériaux monsieur
+[00:28:28] Medjaoui, vous êtes un entrepreneur." Et
+[00:28:30] ben, je suis aussi un ingénieur, on va
+[00:28:31] te faire voir.
+[00:28:32] C'est le même qui disait "C'est la
+[00:28:33] France."
+[00:28:34] C'est la Ouais, c'est ça. C'est ça.
+[00:28:36] [rires]
+[00:28:36] Enfin, ça c'est une Tu nous dis que tu
+[00:28:37] as été ingénieur comme ça mais tu ne
+[00:28:38] nous l'as jamais prouvé.
+[00:28:39] Mais je l'ai jamais prouvé. Bah, je
+[00:28:40] t'enverrai le diplôme de l'INSA Lyon et
+[00:28:42] on le teste.
+[00:28:42] avec le diplôme. Tout le monde peut
+[00:28:43] faire des diplômes.
+[00:28:44] et j'ai monté donc une nanotechnologie
+[00:28:46] avec un de mes profs euh tu vois sur un
+[00:28:47] projet de fin de PFE.
+[00:28:48] Medy, ça t'intéresse de venir un jour
+[00:28:49] parler de ce que tu as fait dans ta vie
+[00:28:50] dans un plateau d'un dans dans la frite.
+[00:28:52] Donc on reçoit Alexandre et donc
+[00:28:54] Entalpic. Alors, est-ce que tu peux nous
+[00:28:55] dire ce que fait ?
+[00:28:56] Et bien avec grand plaisir. Entalpic
+[00:28:58] c'est une boîte d'IA premièrement qui
+[00:29:00] est basée à Paris, on est une trentaine,
+[00:29:01] on est à Station F là juste à côté
+[00:29:03] et on essaie de découvrir des nouveaux
+[00:29:04] matériaux. Donc nouveaux matériaux, toi
+[00:29:06] tu sais, les gens savent pas forcément.
+[00:29:07] On essaie de découvrir des matériaux
+[00:29:09] notamment solides donc des batteries,
+[00:29:10] des panneaux solaires, des
+[00:29:11] semi-conducteurs, donc toute la nouvelle
+[00:29:13] génération de matériaux et on fait ça
+[00:29:15] avec de l'IA. C'est-à-dire
+[00:29:16] qu'aujourd'hui le bottleneck c'est que
+[00:29:17] c'est des chimistes qui sont dans des
+[00:29:19] labos qui doivent essayer de trouver des
+[00:29:20] nouvelles formulations de matériaux qui
+[00:29:22] ont plein de propriétés différentes,
+[00:29:24] plein de contraintes qui vont pouvoir
+[00:29:25] servir pour la production à l'échelle et
+[00:29:27] les clients euh ensuite et donc c'est
+[00:29:30] hyper compliqué d'aller trouver le
+[00:29:31] matériau qui va servir la bonne
+[00:29:33] application. Donc nous avec l'IA, on va
+[00:29:35] non seulement générer des matériaux,
+[00:29:36] donc on a des algorithmes génératifs
+[00:29:38] propriétaires, on va aller prédire tout
+[00:29:40] un tas de propriétés à l'échelle
+[00:29:41] atomique de temps en temps, donc
+[00:29:42] vraiment en modélisant les interactions
+[00:29:44] entre les atomes, mais aussi à l'échelle
+[00:29:45] macro et on va réduire le nombre de
+[00:29:48] candidats matériaux qui sont
+[00:29:49] intéressants pour une application
+[00:29:51] jusqu'à aller en faire quelques
+[00:29:52] synthèses dans un labo et améliorer,
+[00:29:54] accélérer la vitesse à laquelle on peut
+[00:29:56] découvrir ces matériaux.
+[00:29:57] Parce que nous justement euh dans un
+[00:29:59] épisode il y a très longtemps j'avais
+[00:30:00] parlé d'un projet open source qui
+[00:30:01] s'appelle GNOME qui est là Google a
+[00:30:02] généré énormément de matériaux. Le
+[00:30:04] problème c'est que parfois on sait pas
+[00:30:05] s'ils sont synthétisables. En tout cas,
+[00:30:07] on ils sont théoriquement faisables,
+[00:30:09] mais on sait pas si on peut vraiment les
+[00:30:10] créer. Et donc vous allez jusqu'à la la
+[00:30:12] preuve qu'on peut les créer.
+[00:30:13] Carrément. Nous, on est assez intégrés
+[00:30:15] verticalement. Donc moi je connais très
+[00:30:17] bien GNOME effectivement, on a on a on
+[00:30:19] était sur les mêmes sujets au même
+[00:30:20] moment et eux effectivement, ils ont euh
+[00:30:22] fait un gros coup de com où ils ont dit
+[00:30:24] avoir découvert des millions de nouveaux
+[00:30:25] matériaux, mais c'est des matériaux dans
+[00:30:26] le cloud qui ont jamais été
+[00:30:27] effectivement testés dans un labo et la
+[00:30:29] fraction de matériaux que tu peux
+[00:30:31] synthétiser par rapport à celle qui est
+[00:30:32] testée, elle est relativement faible
+[00:30:34] parce que on sait pas forcément comment
+[00:30:36] faire une structure.
+[00:30:36] Et en terme d'IA de de ce que j'ai
+[00:30:38] compris, vous avez une couche en dessous
+[00:30:39] qui est vraiment la c'est quoi ce ? La
+[00:30:41] chimie ? Et vous avez l'IA générative
+[00:30:43] au-dessus par contre.
+[00:30:44] Parfaitement. Et comment tu joues les
+[00:30:46] deux IA les C'est quoi ce
+[00:30:47] ce dual mode de ?
+[00:30:49] Et ben on a en fait c'est un un
+[00:30:51] framework qui s'appelle le RLVR,
+[00:30:53] Reinforcement Learning with Verifiable
+[00:30:54] Rewards. Donc tu as des algos génératifs
+[00:30:57] qui vont créer des structures de
+[00:30:58] matériaux. Donc tu imagines tes petits
+[00:30:59] atomes en 3D dans l'espace que tu
+[00:31:01] positionnes et cetera. Et ensuite tu as
+[00:31:03] des d'autres modèles, des modèles
+[00:31:04] prédictifs qui vont prédire ses
+[00:31:06] propriétés. Donc l'énergie, la la
+[00:31:09] dureté, les les le stress, le strain.
+[00:31:12] Donc il y a plein de propriétés
+[00:31:13] d'intérêt qu'on va prédire en fonction
+[00:31:15] du cas d'usage. Et ça ça va guider
+[00:31:17] l'algo génératif pour qu'il aille
+[00:31:18] explorer l'espace chimique en fonction
+[00:31:21] de à quel point c'est prometteur.
+[00:31:22] OK.
+[00:31:23] Voilà.
+[00:31:23] Et et c'est quoi comme ? C'est
+[00:31:25] c'est du métal ? C'est des c'est des ?
+[00:31:29] C'est des trucs 3 ? C'est des trucs pour
+[00:31:31] faire des panneaux ? C'est quoi les ?
+[00:31:33] C'est une super question. Les matériaux
+[00:31:34] c'est assez large globalement.
+[00:31:36] Nous c'est on était assez large au
+[00:31:37] départ. Donc on a fait des catalyseurs,
+[00:31:39] donc tout ce qui accélère les réactions
+[00:31:41] chimiques. Donc plutôt des matériaux
+[00:31:42] solides que tu utilises dans ces
+[00:31:43] réactions. On a fait des batteries, donc
+[00:31:45] des batteries plutôt solides lithium-ion
+[00:31:47] un peu classiques. Et là aujourd'hui on
+[00:31:49] est sur les semi-conducteurs. Donc tout
+[00:31:50] ce qui est plus d'ordinateurs. Donc on
+[00:31:52] travaille beaucoup euh
+[00:31:53] Les les les matériaux dopés par exemple,
+[00:31:54] comment on va doper les les choses pour
+[00:31:56] les semi-conducteurs ou pour les
+[00:31:57] panneaux
+[00:31:58] Exactement. On fait tout. On fait donc
+[00:31:59] les semi-conducteurs, donc les puces de
+[00:32:01] mémoire, les puces de logique et cetera.
+[00:32:03] Et on fait aussi comment on va les
+[00:32:04] manufacturer. Et donc ces puces, donc tu
+[00:32:06] trouves quelle architecture de puces va
+[00:32:08] être globalement quels matériaux dans
+[00:32:10] ces puces vont être les plus
+[00:32:11] performants. Et ensuite comment tu les
+[00:32:12] confectionnes, c'est-à-dire quels sont
+[00:32:14] les les molécules qui vont permettre de
+[00:32:17] déposer, de créer ce matériau. Et quel
+[00:32:19] process de fabrication doit être utilisé
+[00:32:22] pour créer cette couche fine de
+[00:32:23] matériaux. Donc tout ça c'est à
+[00:32:24] l'échelle atomique, des matériaux très
+[00:32:26] haute précision.
+[00:32:27] Et voilà.
+[00:32:28] Quand j'ai bien tu dis doper un matériau
+[00:32:29] c'est
+[00:32:31] c'est Non mais c'est lui mettre des
+[00:32:32] impuretés pour changer ses propriétés ou
+[00:32:33] lui donner une certaine propriété
+[00:32:34] c'est des ? C'est c'est c'est c'est de
+[00:32:36] la C'est tu lui rajoutes de la
+[00:32:37] perfection à un matériaux, c'est pas de
+[00:32:39] l'impureté.
+[00:32:39] Mais beaucoup beaucoup de ça dans
+[00:32:40] beaucoup de matériaux, ce sont les
+[00:32:41] impuretés qui leur donnent énormément de
+[00:32:43] qualité. Par exemple, l'acier c'est
+[00:32:45] c'est du fer avec c'est du fer avec du
+[00:32:47] carbone pour justement leur donner un
+[00:32:48] peu plus de qualité. Donc les défauts
+[00:32:50] d'ailleurs, ça dépend.
+[00:32:51] Ou des défauts voilà, on dit impuretés
+[00:32:52] ou des défauts d'ailleurs. Justement,
+[00:32:54] c'est c'est un peu l'idée. Non non,
+[00:32:55] c'est c'est moi je trouve ça super cool.
+[00:32:56] Euh mais la question c'est qui et c'est
+[00:32:59] qui tes ?
+[00:33:00] Euh aujourd'hui dans le domaine des
+[00:33:01] semi-conducteurs, on a trois types
+[00:33:02] d'acheteurs. D'acheteurs, on a les gens
+[00:33:04] que tout le monde connaît, les Nvidia,
+[00:33:06] les Intel. Donc eux, ils vont nous
+[00:33:07] demander des nouveaux stacks de
+[00:33:09] matériaux.
+[00:33:10] Ensuite, on a ce qu'on appelle les
+[00:33:11] equipment providers. Donc c'est les gens
+[00:33:13] qui vendent les machines pour aller
+[00:33:14] fabriquer ces puces donc des machines
+[00:33:17] très très très techniques et difficiles
+[00:33:18] à manœuvrer. Et ensuite, c'est à les
+[00:33:20] producteurs de chimie. Donc plutôt les
+[00:33:22] Air Liquide, les Merck qui eux donnent
+[00:33:23] toute la chimie, les matériaux un peu
+[00:33:25] premiers que tu utilises pour aller
+[00:33:27] faire tes matériaux fins, tes puces, tes
+[00:33:28] batteries, tes panneaux solaires.
+[00:33:29] Donc vous donc euh vous vendez des trucs
+[00:33:31] à Nvidia parce que l'argent de Nvidia
+[00:33:32] compte double hein. Quand tu vends un
+[00:33:33] truc à Nvidia, euh
+[00:33:36] Voilà, je peux je peux pas en parler
+[00:33:37] mais
+[00:33:38] ça veut dire que que vous allez en fait
+[00:33:40] du coup euh bah breveter ces ?
+[00:33:42] Oui.
+[00:33:43] Euh et puis voilà. En fait, c'est cool
+[00:33:45] enfin j'ai l'impression. Et donc c'est
+[00:33:47] cool parce que du coup vous êtes en plus
+[00:33:48] hyper comment dire euh
+[00:33:50] c'est assez facile de mesurer le succès
+[00:33:52] quoi.
+[00:33:53] Moi j'ai une question assez assez euh
+[00:33:55] pragmatique et un peu un peu idiote,
+[00:33:56] c'est que euh les startups nous on voit
+[00:33:58] assez bien ce que c'est euh quand tout
+[00:33:59] le monde est derrière un PC. Là, vous
+[00:34:01] vous faites de la fabrication. Comment
+[00:34:02] vous faites ? Vous faites ça dans Paris,
+[00:34:03] à l'extérieur de ? Euh vous testez, vous
+[00:34:06] êtes dans un labo de ? ? Là vraiment la
+[00:34:08] partie OK OK. Bon le design en 3D c'est
+[00:34:11] bon, on imagine que c'est facile, l'IA
+[00:34:14] et cetera. Mais donne-moi le process.
+[00:34:15] Et ça l'est pas attention. Bien sûr.
+[00:34:17] Bien sûr. Et là
+[00:34:18] Vas-y, comment je le fais ?
+[00:34:19] Euh donc c'est une super question. Nous,
+[00:34:20] on le fait pas en interne aujourd'hui.
+[00:34:22] On a ce qu'on appelle un réseau de
+[00:34:23] laboratoire. Euh donc des gens au
+[00:34:25] Canada, aux US, en France, en Allemagne
+[00:34:27] qui sont sur différentes verticales. Et
+[00:34:29] donc on a des chimistes en interne chez
+[00:34:31] Entalpic qui font la coordination avec
+[00:34:33] ce laboratoire de chimie. Donc ils sont
+[00:34:35] effectivement pas dans Paris parce que
+[00:34:36] le prix de l'immobilier ne le permet
+[00:34:37] pas. Et qui du coup avec qui on est en
+[00:34:40] contact en continu. Et eux ils
+[00:34:42] synthétisent, ils manufacturent, ils
+[00:34:43] nous donnent les résultats. Et ça ça
+[00:34:44] vient fuel notre plateforme d'IA pour
+[00:34:46] qu'on aille updaté nos modèles et être
+[00:34:48] de plus en plus pertinents.
+[00:34:50] Et alors combien de matériaux vous avez
+[00:34:51] ? Et si c'est zéro
+[00:34:54] Quand est-ce qu'on peut
+[00:34:55] Quand est-ce qu'on peut le ? Quand
+[00:34:56] est-ce qu'on peut le ? Et quand est-ce
+[00:34:57] qu'on peut espérer le premier ?
+[00:34:59] Bah déjà c'est des problèmes longs. Donc
+[00:35:00] forcément c'est pas facile et puis tu as
+[00:35:02] plusieurs stades. Donc tu as tu as
+[00:35:04] découvert des matériaux que tu as même
+[00:35:06] synthétisé à l'échelle du laboratoire.
+[00:35:07] Donc ça nous typiquement on l'a fait sur
+[00:35:08] la catalyse, on l'a même fait sur le
+[00:35:10] domaine des batteries. Sur les
+[00:35:11] semi-conducteurs même si je l'avais fait
+[00:35:13] je pourrais pas en parler parce qu'on
+[00:35:14] avait des clients. Et ensuite ce
+[00:35:16] matériau une fois que tu l'as découvert
+[00:35:17] à l'échelle du laboratoire, il faut le
+[00:35:19] passer à l'échelle, il faut il y a plein
+[00:35:20] d'autres tests.
+[00:35:21] exemple quelle quelle propriété il avait
+[00:35:23] le je sais pas la catalyse ou
+[00:35:25] euh
+[00:35:25] La catalyse quelle propriété vous avez
+[00:35:27] enfin qu'est-ce qui le rendait ? Euh
+[00:35:29] nous on voulait un bimétallique donc
+[00:35:32] deux ou même trimétallique donc deux ou
+[00:35:34] plus éléments au sein du même matériau.
+[00:35:36] C'est des toutes petites particules donc
+[00:35:38] c'est trois nanomètres environ donc
+[00:35:39] c'est tout petit. Et ce qui le rend
+[00:35:41] intéressant c'est ses propriétés
+[00:35:42] catalytiques. Donc c'est à quel point il
+[00:35:44] va accélérer une réaction chimique.
+[00:35:46] Typiquement l'électrolyse de l'eau ça
+[00:35:48] demande beaucoup d'énergie et avec un
+[00:35:49] bon catalyseur les réactions chimiques
+[00:35:51] qui vont se passer fait qu'il utilise
+[00:35:53] moins d'énergie pour obtenir exactement
+[00:35:55] le le même quantité d'hydrogène.
+[00:35:57] D'où le nom sur Entalpic H G et tout ça
+[00:35:59] quoi.
+[00:35:59] Exactement. D'où l'entalpie Entalpic
+[00:36:02] voilà les sciences
+[00:36:03] matériaux.
+[00:36:03] Entropique c'est voilà pour la chimie
+[00:36:06] c'est nul Entalpic c'est mieux pour ceux
+[00:36:09] l'entalpie en chimie. Moi j'ai une
+[00:36:11] question le business model c'est quoi le
+[00:36:13] modèle de ? C'est on
+[00:36:14] Mais je crois que
+[00:36:15] c'est un super bon point c'est
+[00:36:17] Donc on fait des brevets mais on vend
+[00:36:18] des licences et c'est et vous et vous
+[00:36:20] pensez produire vous-même ou faire
+[00:36:21] produire par ?
+[00:36:22] Ouais. Hyper pertinent. Du coup il y a
+[00:36:24] sur les différents marchés qu'on adresse
+[00:36:26] ou les différents acteurs on n'a pas
+[00:36:27] forcément le même business model. Donc
+[00:36:29] pour le côté spécifiquement précurseur
+[00:36:30] et chimie, là on va avoir de l'IP. Donc
+[00:36:32] on a
+[00:36:33] on va co-développer les matériaux avec
+[00:36:35] les gros producteurs et on aura une
+[00:36:37] partie qu'on ce qu'on appelle des
+[00:36:38] royalties. Donc c'est une partie des
+[00:36:40] revenus qui vont engendrer sur les
+[00:36:43] matériaux qui vont manufacturer et
+[00:36:44] vendre à TSMC. Donc ça c'est vraiment IP
+[00:36:46] base donc très brevet.
+[00:36:48] Par contre, on a aussi des des des
+[00:36:50] offres de un peu de co-développement
+[00:36:51] plus en mode SAS plateforme où on va
+[00:36:53] aider à optimiser euh le matériau, le
+[00:36:56] process pour le faire, voire avoir des
+[00:36:58] très gros contrats genre moonshot avec
+[00:37:00] Nvidia où ils nous passent 10 millions
+[00:37:02] et on va trouver les nouveaux GPU de
+[00:37:04] demain. Et donc ça c'est plus paiement
+[00:37:06] upfront en une fois et on fait le projet
+[00:37:09] avec eux.
+[00:37:09] Nvidia, si tu trouves le prochain GPU de
+[00:37:11] demain, c'est 10 milliards hein.
+[00:37:12] Bah voilà, après est-ce qu'on pourra
+[00:37:14] capturer toute la ? Non,
+[00:37:15] malheureusement, mais bon, on essaye.
+[00:37:17] Et justement, moi ça me parlait d'avec
+[00:37:18] une tendance qu'on avait dit la dernière
+[00:37:19] fois, c'est c'est qu'aujourd'hui tout le
+[00:37:21] monde dans l'IA vend du modèle et du
+[00:37:23] token.
+[00:37:24] Mais il y a le prochain modèle, est-ce
+[00:37:25] que c'est est-ce que c'est est-ce que
+[00:37:26] c'est votre ? C'est de au contraire de
+[00:37:27] pas vendre du token qui est ne capte pas
+[00:37:29] assez de valeur et qui qui dilue
+[00:37:31] l'intelligence entre guillemets, c'est
+[00:37:32] au contraire de garder l'intelligence du
+[00:37:34] modèle pour faire des produits. Et c'est
+[00:37:36] un peu ce que vous faites quoi. Donc le
+[00:37:38] Est-ce que vous pourriez vendre le
+[00:37:39] modèle au token à aux boîtes à
+[00:37:40] Saint-Gobain, à d'autres boîtes à
+[00:37:42] STMicroelectronics, à ? Non, là vous
+[00:37:43] gardez l'intelligence et vous la
+[00:37:45] packagez dans l'intelligence dans la
+[00:37:47] propriété intellectuelle quoi.
+[00:37:48] Exactement. Nous on est pas du tout sur
+[00:37:49] un mode opératoire très horizontal, tu
+[00:37:51] essaies de toucher le plus de gens
+[00:37:53] possible mais du coup avec un mode de
+[00:37:54] fonctionnement par token où tu captes
+[00:37:56] assez peu de valeur à chaque fois. Nous
+[00:37:58] on va profondément dans des partenariats
+[00:37:59] avec des acteurs très spécialisés pour
+[00:38:01] faire en sorte de capturer plus de
+[00:38:03] valeur sur ce segment. Donc on package
+[00:38:05] l'intelligence, il y a des enjeux aussi
+[00:38:07] de comment tu utilises les données des
+[00:38:08] clients qui veulent pas les partager
+[00:38:10] parce que si tu parles de ASML et
+[00:38:11] compagnie, ils veulent pas donner leurs
+[00:38:13] données. Et du coup, il y a un tout un
+[00:38:14] enjeu de comment tu arrives à packager
+[00:38:17] ton intelligence pour pas qu'ils la
+[00:38:18] voient et en même temps pouvoir aller
+[00:38:20] taper dans les données du client pour
+[00:38:22] l'aider à être de plus en plus efficace
+[00:38:24] dans sa R&D.
+[00:38:25] Voilà.
+[00:38:26] C'est génial. Je j'attends de voir, il
+[00:38:28] va falloir y aller les les comment
+[00:38:30] dirais-je les articles de presse
+[00:38:32] sur Entalpic Discovers tu vois le
+[00:38:35] nouveau truc machin, il y a trois
+[00:38:37] particules de trois nanos, on s'en fout.
+[00:38:39] On s'en fout, c'est
+[00:38:39] Tu vois, c'est la front page.
+[00:38:41] Non mais moi je je vous jugerai à ça les
+[00:38:43] gars.
+[00:38:43] Non mais je te l'enverrai en
+[00:38:44] avant-première si elle arrive.
+[00:38:45] Faire des batteries beaucoup moins
+[00:38:46] chères, c'est un sujet hyper important
+[00:38:47] hein. Non mais en fait, on se rend pas
+[00:38:49] compte les matériaux c'est des nouveaux
+[00:38:50] des nouvelles prothèses, des nouvelles
+[00:38:51] membranes, c'est des nouveaux c'est des
+[00:38:53] des semi-conducteurs plus performants,
+[00:38:54] c'est des batteries plus performantes,
+[00:38:55] c'est c'est des des des plus grandes
+[00:38:57] bases de tout. Parce que ce que je veux
+[00:38:58] dire on se rend pas compte
+[00:39:01] l'accumulation de valeur elle s'est
+[00:39:02] faite sur le software mais en fait
+[00:39:03] derrière en dessous en dessous on est
+[00:39:05] vraiment sur sur des grosses couches
+[00:39:06] matériaux donc ça c'est hyper cool. Vous
+[00:39:07] êtes combien ?
+[00:39:09] On est 35.
+[00:39:09] 35 et vous avez levé déjà un petit ?
+[00:39:12] En fait on a levé 9 millions enfin 8
+[00:39:14] millions 7 il y a 2 ans et demi.
+[00:39:17] Euh et donc voilà, on les utilise très
+[00:39:19] bien. Et on relèvera je pense bientôt
+[00:39:21] aussi pour continuer à grandir à voilà
+[00:39:24] aller titiller les concurrents
+[00:39:25] américains qui ont émergé aussi
+[00:39:26] entre-temps. Et et surtout aller grossir
+[00:39:29] l'équipe, aller
+[00:39:30] toucher de plus en plus de marchés comme
+[00:39:31] tu dis.
+[00:39:32] Petite anecdote, euh vous vous êtes vous
+[00:39:34] êtes aussi très connus pour un projet
+[00:39:35] open source.
+[00:39:36] Oui.
+[00:39:36] Qui ?
+[00:39:37] Le Material.
+[00:39:38] Le Material.
+[00:39:39] Parce que les matériaux c'est la vie, tu
+[00:39:40] le disais, on le sous-côte souvent mais
+[00:39:41] il y en a partout autour de toi. Et on a
+[00:39:43] un projet du coup open source, on vient
+[00:39:45] beaucoup il y a beaucoup de doctorants
+[00:39:46] dans notre dans notre équipe de
+[00:39:47] chercheurs et on a envie aussi de
+[00:39:49] redonner à la communauté open source. Et
+[00:39:51] du coup on a fait pas mal de projets de
+[00:39:52] dataset, de benchmark, de modèles avec
+[00:39:55] beaucoup d'acteurs du domaine donc des
+[00:39:56] des profs du MIT, de l'EPFL, Hugging
+[00:39:59] Face. Donc voilà, beaucoup de gens
+[00:40:01] connus dans l'open source. Et on essaie
+[00:40:02] de temps en temps voilà de redonner un
+[00:40:04] peu à la communauté scientifique, de
+[00:40:05] s'appuyer sur leur support aussi. Parce
+[00:40:07] que c'est un problème qui est long, les
+[00:40:08] matériaux c'est dur à trouver et
+[00:40:09] j'espère avoir un article bientôt qui le
+[00:40:11] prouve mais
+[00:40:12] Et je vous l'espère peut-être prix Nobel
+[00:40:15] de physique ou prix Nobel de chimie pour
+[00:40:17] Entalpic un peu comme un demi Nguesso
+[00:40:19] avec son truc. on leur laisse 3 mois
+[00:40:21] voilà on leur laisse 3 mois pas de
+[00:40:23] pression sur tout les gars.
+[00:40:24] Pour Noël ça sera un beau cadeau et
+[00:40:26] c'est cool parce qu'il y a plein de
+[00:40:27] start-up français de la bière qui
+[00:40:28] commence à même dans l'open source donc
+[00:40:30] il y a plusieurs projets open source en
+[00:40:31] ce moment donc le matériel il y a
+[00:40:34] le World modèle de Yann Lequin il y a le
+[00:40:36] robot de Rémi Caden j'ai pas le j'ai pas
+[00:40:39] donc ce que je veux dire c'est cool il y
+[00:40:40] a
+[00:40:40] Il a dit il aura quoi là il va nous
+[00:40:41] faire le citation
+[00:40:43] [rires]
+[00:40:44] Je vais faire le proverbe non mais il y
+[00:40:45] a il y a voilà il y a un petit French
+[00:40:46] Maxim French il y a il y a une petite
+[00:40:49] franco maximisation dans l'open source
+[00:40:51] on connait les projets
+[00:40:52] français avec un le quoi et ben écoute
+[00:40:54] merci beaucoup Alexandre.
+[00:40:55] Ben merci d'avoir c'était un plaisir.
+[00:40:57] C'était entalpie et puis on va recevoir
+[00:40:58] la prochaine start-up une nouvelle
+[00:41:00] start-up dans cet épisode et là on va
+[00:41:01] parler de série temporelle avec Geoffrey
+[00:41:03] bienvenue Geoffrey.
+[00:41:04] Geoffrey Geoffrey
+[00:41:05] Merci merci pour l'invitation.
+[00:41:06] Ben écoute merci en plus c'est cool il y
+[00:41:08] a le t-shirt de forecasting compagnie.
+[00:41:10] on voit encore mieux.
+[00:41:12] Vas-y voilà
+[00:41:13] Ouais solide c'est brandé.
+[00:41:15] Et non mais n'empêche c'est cool parce
+[00:41:15] que quand tu es en quand tu es en
+[00:41:17] conférence tu vois ça ça fait un
+[00:41:18] affichage de plusieurs milliers de
+[00:41:19] personnes c'est très malin.
+[00:41:20] Donc série temporelle c'est le français
+[00:41:21] pour time series.
+[00:41:23] Pour time series pour time series est-ce
+[00:41:24] que tu peux nous dire ce que fait de
+[00:41:26] the forecasting company.
+[00:41:28] pour le sujet je trouve que c'est super.
+[00:41:29] Merci
+[00:41:30] en gros on fait des simulateurs qu'on
+[00:41:32] peut poser dans n'importe quelle boîte
+[00:41:34] donc si tu as envie de enfin tu vois si
+[00:41:36] si tu es un entrepreneur ou si un chef
+[00:41:37] d'entreprise tu en général tu as envie
+[00:41:39] de prendre des bonnes décisions pour ta
+[00:41:40] boîte
+[00:41:40] et pour ça c'est pas mal de simuler le
+[00:41:42] futur pour voir ce qui va se passer
+[00:41:44] selon différents scénarios et cetera.
+[00:41:46] Nous on fait des modèles qui s'adaptent
+[00:41:48] à ce que tu as comme données qui
+[00:41:49] regardent tes transactions qui regardent
+[00:41:50] tes revenus qui regardent le prix
+[00:41:53] d'électricité ou la météo ou tout ce
+[00:41:55] genre de choses et qui t'aide à simuler
+[00:41:56] pour que toi tu puisses prendre les
+[00:41:57] bonnes décisions derrière.
+[00:41:58] Donc vous prenez les données passées sur
+[00:42:00] je sais pas 6 mois 1 an je sais pas tu
+[00:42:02] nous diras quelle durée pour
+[00:42:03] potentiellement prédire s'il y a pas de
+[00:42:06] d'événement
+[00:42:07] prédire ce qui va se passer afin
+[00:42:08] d'anticiper quoi.
+[00:42:09] Absolument.
+[00:42:09] Mais peut-être point de sujet c'est que
+[00:42:11] c'est multidimensionnel c'est-à-dire que
+[00:42:13] tu injectes parce que tu prédis c'est
+[00:42:15] pas forcément ce que tu injectes quoi.
+[00:42:17] Alors si dans le sens dans le sens où il
+[00:42:20] faut que tu mettes le la donnée
+[00:42:21] historique pour ce que tu veux prédire.
+[00:42:22] Donc si tu veux prédire par exemple
+[00:42:24] combien de stickers à la French tu dois
+[00:42:26] tu utilises tous les mois et combien tu
+[00:42:28] en as besoin d'en imprimer du coup, il
+[00:42:29] te faut quand même un historique sur sur
+[00:42:32] ce que enfin ce que tu as vu dans le
+[00:42:33] passé.
+[00:42:34] Il faut quand même que j'injecte voilà
+[00:42:35] des données tiers.
+[00:42:36] Tu peux rajouter exactement bah par
+[00:42:37] exemple tu sais qu'il y a un event il y
+[00:42:39] a le Google Startup Events qui qui
+[00:42:41] arrive et tu sais que quand il y a un
+[00:42:42] event tu as un gros spike de stickers et
+[00:42:44] du coup ça c'est le genre de choses
+[00:42:45] qu'on peut ingérer aussi en plus.
+[00:42:47] Et vous vous attaquez à quel marché ?
+[00:42:49] Alors nous on est on est horizontal en
+[00:42:51] fait. Donc les les cas d'usage
+[00:42:53] principaux qu'on regarde nous c'est tout
+[00:42:55] ce qui est autour de l'énergie parce que
+[00:42:57] la gestion de l'énergie avec le compute
+[00:42:58] et cetera c'est vraiment à la fois ça
+[00:43:00] plus les renouvelables c'est un sujet
+[00:43:02] hyper d'actualité en grosse croissance
+[00:43:04] aujourd'hui.
+[00:43:04] Donc prédire la demande d'énergie les
+[00:43:06] Prédire la demande et prix d'énergie
+[00:43:08] pour faire du trading en fait pour
+[00:43:09] acheter de l'énergie en avance à un prix
+[00:43:10] donné. Ça c'est des choses qui sont clés
+[00:43:13] pour gérer des data centers ou des
+[00:43:14] grosses usines ou ce genre de choses.
+[00:43:16] Mais il y a aussi tout ce qui est
+[00:43:16] gestion d'inventaire ou gestion de
+[00:43:18] staffing tu vois le la workforce tu vois
+[00:43:20] imagine une boîte comme comme Starbucks
+[00:43:22] ils selon les les pics de demande ils
+[00:43:24] vont mettre plus ou moins de gens à
+[00:43:25] certains endroits. Donc on peut aussi
+[00:43:26] aider à faire ce genre de choses. Et
+[00:43:28] c'est le même modèle en fait qui est
+[00:43:30] qui qui est utilisable pour pour tous
+[00:43:31] ces cas d'usage là.
+[00:43:32] Et c'est un modèle il fait quelle taille
+[00:43:33] ce ?
+[00:43:34] JB il a le pauvre il a il a la journée.
+[00:43:37] Ouais j'étais en train de me dire
+[00:43:38] Starbucks tu vois j'étais en train de me
+[00:43:39] dire tu dois gérer la mal la
+[00:43:41] workforce de Starbucks ça fait mal au
+[00:43:42] crâne quoi.
+[00:43:44] Ah nous on fait juste la prédi- la
+[00:43:45] partie prédiction de de demande.
+[00:43:47] Mais alors du coup moi je suis curieux
+[00:43:47] c'est comment tu injectes euh tiens en
+[00:43:50] gros tu dis mettons j'ai un un ensemble
+[00:43:52] de données
+[00:43:53] Ouais. Je mets tout dedans.
+[00:43:54] Allez.
+[00:43:55] Tout dedans. Nous on peut prendre
+[00:43:56] jusqu'à un million de signaux différents
+[00:43:58] en contexte.
+[00:43:58] c'est pas forcément contigu en plus hein
+[00:44:00] voilà.
+[00:44:02] Et je dis voilà dans tous ces signaux là
+[00:44:03] Ouais.
+[00:44:04] euh j'aimerais trouver une corrélation
+[00:44:06] sur alors du coup j'imagine que tu dois
+[00:44:08] choisir un ensemble de signaux.
+[00:44:10] Alors justement on peut on peut en
+[00:44:11] prendre un million
+[00:44:13] d'affilée. Tu es pas obligé d'en choisir
+[00:44:16] enfin ça dépend de combien tu veux
+[00:44:16] prédire un million de On peut prédire le
+[00:44:18] million en relation entre eux et tout et
+[00:44:19] tout et la corrélation entre eux
+[00:44:20] exactement.
+[00:44:21] Ouais, ça c'est un million c'est le
+[00:44:22] début tu as pas souvent un million de
+[00:44:24] signaux en même temps quand même.
+[00:44:24] Non mais en fait dans le sens où si tu
+[00:44:27] es un grand retailer, tu as
+[00:44:29] des centaines de milliers de références
+[00:44:30] produits et tu as des centaines ou des
+[00:44:32] milliers de magasins tu vois. Et donc si
+[00:44:33] tu veux prédire l'intersection bah
+[00:44:36] référence produit magasin tu es en
+[00:44:38] dizaines de millions en centaines de
+[00:44:38] millions tout de suite.
+[00:44:39] Mais attends mais c'est presque un
+[00:44:40] organisme vivant l'histoire en fait.
+[00:44:42] Absolument. Et en fait nous on fait le
+[00:44:43] parallèle tu vois si je sais pas pour
+[00:44:45] ceux qui connaissent le robot figure 2.
+[00:44:47] Ouais.
+[00:44:48] Donc figure 2 ils ont un système où tu
+[00:44:51] contrôles bah tout le robot parce que tu
+[00:44:53] as l'input de tous les enfin tu vois
+[00:44:56] tous les capteurs sensoriels de
+[00:44:57] positionnement mais aussi de toucher ou
+[00:44:59] de vision et cetera et après tu vas
+[00:45:01] fider ça avec un input texte qui décrit
+[00:45:04] quelle est la tâche si tu veux et après
+[00:45:06] le robot va faire le va faire l'action
+[00:45:08] qui est décrite dans enfin dans dans ta
+[00:45:10] query quoi dans ce que tu lui demandes
+[00:45:11] de faire. Et nous le le rêve tu vois
+[00:45:13] c'est de pouvoir faire ce genre de
+[00:45:14] choses mais à l'échelle de
+[00:45:15] l'organisation pas pas à l'échelle d'un
+[00:45:17] robot. C'est de en fait de mapper tous
+[00:45:19] les inputs bottom up tu vois donc toutes
+[00:45:21] tes ventes toutes tes transactions et
+[00:45:22] cetera et ensuite de dire moi mon
+[00:45:24] objectif c'est
+[00:45:26] je sais pas de d'agrandir mon business
+[00:45:27] dans tel marché ou de gérer la grille
+[00:45:30] sur tel ou tel data center et du coup tu
+[00:45:32] as un système de contrôle qui va prendre
+[00:45:34] en compte toutes les données tu vois
+[00:45:36] et t'aider à optimiser le système.
+[00:45:38] C'est fort c'est leur interaction entre
+[00:45:39] elles en fait.
+[00:45:40] C'est l'interaction en fait c'est c'est
+[00:45:41] un peu chaotique quoi
+[00:45:43] comme truc et donc arriver euh
+[00:45:45] Ah ça c'est cool. Ça c'est très cool
+[00:45:46] parce qu'en fait pour avoir le cas
+[00:45:49] dans mon cas Zenly
+[00:45:51] tu essaies de machin
+[00:45:52] ?
+[00:45:53] Alors pas le churn non mais un truc tout
+[00:45:55] con on on avait des des des mouvements
+[00:45:58] de des problèmes en fait de de on on
+[00:46:02] avait pas trouvé nos chiffres à trouver
+[00:46:03] nos chiffres par rapport à la date, au
+[00:46:04] jour et cetera.
+[00:46:05] Ouais.
+[00:46:05] Et et des variations entre les pays et
+[00:46:07] on a on s'est aperçu dans ce cas précis
+[00:46:08] que c'était les vacances
+[00:46:10] euh scolaires.
+[00:46:11] Ah ouais.
+[00:46:12] Euh et en fait que les gens rentraient,
+[00:46:14] tu vois, dans leur les étudiants,
+[00:46:15] exactement. Et alors ça, il nous a fallu
+[00:46:17] des mois.
+[00:46:19] Et c'est quelqu'un un jour du du pays en
+[00:46:20] question qui disait "Mais oui, c'est les
+[00:46:21] vacances, ah non de Dieu." Et donc c'est
+[00:46:23] vrai que si tu modélises, si vraiment on
+[00:46:25] avait peut-être tout injecté
+[00:46:27] Je me souviens dans une boîte qui
+[00:46:28] s'appelait Shadow, euh ils devaient
+[00:46:30] il y avait une équipe de machine
+[00:46:31] learning qui devait détecter le churn.
+[00:46:33] Et ils ont fait un modèle avec plein
+[00:46:35] plein plein plein plein de données et à
+[00:46:36] la fin ils avaient 100 % de
+[00:46:38] 100 % de résultat.
+[00:46:39] On a dit "Non, mais tout le monde avait
+[00:46:40] churné."
+[00:46:41] C'était pas possible. Et en fait, ils
+[00:46:42] avaient un un
+[00:46:44] ils avaient euh injecté dans le modèle
+[00:46:46] la colonne qui s'appelait is is churn.
+[00:46:48] Et donc évidemment, à la fin,
+[00:46:49] [rires]
+[00:46:50] le modèle global, bah
+[00:46:52] il voilà. Donc bon, non.
+[00:46:53] Et donc
+[00:46:54] Clairement, les les données temporelles,
+[00:46:56] c'est hyper dur parce que souvent euh tu
+[00:46:58] as des choses qui viennent du futur et
+[00:46:59] tu les sais pas.
+[00:47:00] Ouais, exactement. Et voilà, donc
+[00:47:01] Est-ce que les performances passées
+[00:47:03] présagent des performances ?
+[00:47:05] Bah ça dépend.
+[00:47:07] Il y a des systèmes oui, parce qu'ils
+[00:47:08] sont stables, assez saisonniers, il se
+[00:47:11] passe pas grand-chose et puis paf, un
+[00:47:13] jour il se passe le Covid. Et là la
+[00:47:14] question c'est pas vraiment de est-ce
+[00:47:16] qu'on aurait pu prédire le Covid un an ?
+[00:47:18] Ça, je pense pas. Mais la question c'est
+[00:47:20] est-ce Comment est-ce que tu réagis en
+[00:47:22] fait à ce genre de ? Et en fait, une
+[00:47:24] semaine ou deux après le début du
+[00:47:26] lockdown et cetera, on aurait pu
+[00:47:28] commencer à se douter que les choses
+[00:47:29] allaient pas être pareilles quoi. Mais
+[00:47:30] tous les modèles ont pété à ce
+[00:47:31] moment-là. Tous les modèles
+[00:47:32] statistiques, vu qu'ils étaient
+[00:47:33] entraînés sur une distribution très
+[00:47:34] particulière de données historiques et
+[00:47:36] cetera, ils ont tous pété.
+[00:47:37] ce qu'on appelle les black swans, les
+[00:47:39] les événements qui sont impré-
+[00:47:41] imprévisibles euh parce que on pensait
+[00:47:43] que les il y avait que des cygnes blancs
+[00:47:44] et un jour ils sont allés en
+[00:47:45] Nouvelle-Zélande, ils ont vu qu'il y
+[00:47:45] avait des cygnes noirs qui changeaient
+[00:47:46] leur leur représentation du monde sur
+[00:47:48] les cygnes au moins. Euh mais euh et
+[00:47:51] donc ces événements black swans,
+[00:47:52] évidemment, ils sont pas anticipables.
+[00:47:53] Mais ce que tu dis, ce qui est
+[00:47:54] intéressant, c'est une fois qu'il a eu
+[00:47:55] lieu, on peut refaire travailler la time
+[00:47:56] series par rapport aux nouvelles
+[00:47:57] conditions pour se réadapter extrêmement
+[00:47:59] vite. Est-ce qu'on a des masques, est-ce
+[00:48:00] qu'on a pas de masques, est-ce qu'on a
+[00:48:01] des médicaments, pas de ?
+[00:48:02] Et du coup nous on entraîne le modèle en
+[00:48:04] fait à à répondre à des chocs. Tu vois
+[00:48:06] donc nous le modèle est entraîné, c'est
+[00:48:08] un truc assez particulier dans notre
+[00:48:09] domaine. On l'entraîne sur beaucoup de
+[00:48:10] données simulées et synthétiques. Donc
+[00:48:13] on a des simulateurs à nous et on peut
+[00:48:14] dire bah là vu que c'est un simulateur
+[00:48:16] je contrôle complètement le système, je
+[00:48:18] je contrôle complètement en fait le
+[00:48:19] processus causal de tu vois il y a un
+[00:48:22] choc du coup voilà il se passe ça du
+[00:48:24] coup ça a telle conséquence sur telle
+[00:48:25] variable.
+[00:48:27] Le modèle tu lui montres énormément de
+[00:48:29] ces systèmes là mais dont tu contrôles
+[00:48:30] la causalité et du coup il devient
+[00:48:31] meilleur en fait même dans les dans les
+[00:48:33] vraies données à à s'adapter à du choc
+[00:48:36] et à comprendre et à réagir.
+[00:48:38] que je me pose c'est
+[00:48:39] qui paraît être un peu peut-être le
+[00:48:41] l'éléphant dans la pièce c'est euh
+[00:48:43] pourquoi vous vous prédisez pas euh ?
+[00:48:46] C'est quoi le business ? L'argent.
+[00:48:48] [rires]
+[00:48:48] De tous les côtés l'argent.
+[00:48:50] J'ai un peu deux réponses à ce
+[00:48:51] niveau-là. Un on n'est pas des traders
+[00:48:52] donc on connaît pas bien les
+[00:48:53] fonctionnements des marchés et il y a
+[00:48:55] plein d'autres choses en plus sur la
+[00:48:56] prédiction de marché.
+[00:48:57] La deuxième partie c'est qu'il y a pas
+[00:48:58] mal de comptes qui utilisent nos
+[00:48:59] modèles.
+[00:49:00] Et donc
+[00:49:01] Il y a des gens qui Vos clients peuvent
+[00:49:03] du coup
+[00:49:04] Et en fait le modèle est open source
+[00:49:05] donc c'est même plus que nos clients.
+[00:49:07] C'est quoi les specs ?
+[00:49:08] Open weight ou open ?
+[00:49:09] Open weights.
+[00:49:10] OK. Non mais
+[00:49:10] Le modèle est sous licence permissive.
+[00:49:12] Licence permissive.
+[00:49:13] en a beaucoup d'autres des modèles open
+[00:49:15] weight pour pour de la time ?
+[00:49:17] Ouais il y en a quelques-uns. Il y en a
+[00:49:18] quelques-uns. Nos amis chez Google en
+[00:49:20] ont mis un aussi mais qui n'est pas open
+[00:49:22] weight maintenant en licence non
+[00:49:23] commerciale.
+[00:49:24] D'accord.
+[00:49:24] Alors que nous tu peux vraiment
+[00:49:25] l'utiliser comme ça et il y a quelques
+[00:49:28] autres acteurs dans le monde.
+[00:49:29] taille le ?
+[00:49:30] Il fait 250 millions de paramètres.
+[00:49:33] Mais donc mais c'est top c'est-à-dire
+[00:49:34] performant, rapide.
+[00:49:36] Sur téléphone enfin ouais.
+[00:49:37] Alors sur un téléphone et on a une démo
+[00:49:38] sur téléphone qu'on fera peut-être hors
+[00:49:40] caméra mais
+[00:49:41] Et alors du coup moi ma
+[00:49:42] ma question c'est il est quand le plugin
+[00:49:44] Grafana pour savoir quand ma prod elle
+[00:49:46] commence à ?
+[00:49:47] Bah si tu veux faire une PR
+[00:49:49] Bah non mais parce que dans typiquement
+[00:49:50] c'est moi un truc comme ça.
+[00:49:51] moi ce qui m'intéresse c'est
+[00:49:52] des signaux faibles qui d'un coup
+[00:49:53] peuvent tu vois Attention, le l'incident
+[00:49:56] va arriver parce qu'en fait, tu as plein
+[00:49:57] de choses qui ont commencé à monter,
+[00:49:58] quoi.
+[00:49:59] Et au lieu d'avoir fait tout ton
+[00:50:00] alerting à la main en disant ça, s'il
+[00:50:01] faut il faut que tu me vois quand il y a
+[00:50:02] ça, il faut que tu me remplaces ton
+[00:50:03] système d'heuristique par bah détection
+[00:50:05] d'anomalie, ouais.
+[00:50:06] Tu viens de trouver un nouveau marché
+[00:50:08] sur l'observabilité à ?
+[00:50:09] Et vous vendez ? C'est quoi le ? Donc
+[00:50:11] là, il y a le modèle. Est-ce que le
+[00:50:12] produit c'est le modèle et vous on verra
+[00:50:14] ? Est-ce que vous êtes déjà un ?
+[00:50:16] Là, on s'est pas mal focus sur le
+[00:50:17] modèle, mais on a plein d'interfaces,
+[00:50:20] disons pour interagir avec le modèle.
+[00:50:22] Donc on a une API. Donc tu peux le
+[00:50:24] Enfin, tu peux juste pinger l'API et tu
+[00:50:26] as pas à gérer l'infra et cetera. Et ça
+[00:50:28] scale up, on peut faire jusqu'à 200000
+[00:50:29] forecast par seconde. C'est
+[00:50:31] C'est quand même assez agressif. Euh on
+[00:50:33] peut aussi déployer dans ton cloud, tu
+[00:50:35] vois. On est On est sur les marketplaces
+[00:50:37] marketplace Google par exemple, où du
+[00:50:39] coup tu peux dans ton VPC, c'est-à-dire
+[00:50:42] que tes données sortent pas du coup. Euh
+[00:50:43] et donc ça, évidemment, on va le
+[00:50:45] facturer en plus. Mais en plus de ça, on
+[00:50:46] a un produit, on a toute une interface
+[00:50:48] de backtest. Donc typiquement pour
+[00:50:50] vérifier que dans le passé pour
+[00:50:52] comparer, tu vois, avec ta baseline. Euh
+[00:50:54] donc je suis sûr que dans Grafana, vous
+[00:50:55] avez des modèles qui tournent. Donc on
+[00:50:56] pourrait en fait faire un backtest et
+[00:50:57] voir bah combien de d'incidents en plus
+[00:51:00] on pourrait prédire ou ce genre de
+[00:51:02] choses.
+[00:51:02] Donc il y a le modèle, il y a
+[00:51:03] potentiellement l'infra liée au modèle
+[00:51:05] et de faire tourner le modèle. Il y a la
+[00:51:07] les les compétences techniques de test,
+[00:51:09] de validation du modèle que
+[00:51:10] potentiellement vous avez
+[00:51:11] ça, c'est une interface utilisateur où
+[00:51:12] même si tu es pas technique, tu peux
+[00:51:13] regarder les séries temporelles, faire
+[00:51:15] des backtests, avoir des métriques et
+[00:51:17] cetera.
+[00:51:17] Alors, moi j'ai une question. Là, il
+[00:51:19] fait donc 250 millions de paramètres.
+[00:51:21] Imaginons qu'il en fasse 500, 1
+[00:51:23] milliard. Est-ce que il serait ?
+[00:51:25] Euh en fait, c'est plus ma question un
+[00:51:27] peu sous-jacente. Bon, déjà, il y a
+[00:51:28] celle-là, mais surtout la la la classe
+[00:51:31] de taille dans laquelle vous évoluez,
+[00:51:33] comment on ? On est efficient, on est
+[00:51:35] plutôt dans les gros ? Pourquoi Pourquoi
+[00:51:37] est-ce que pas plus gros c'est ?
+[00:51:38] Sur l'observabilité, euh Datadog
+[00:51:41] récemment, ils ont sorti un modèle qui
+[00:51:42] eux faisaient 2,5 milliards de
+[00:51:44] paramètres. Euh sur les benchmarks
+[00:51:46] publics, notre modèle est un petit peu
+[00:51:47] mieux et en plus notre modèle est
+[00:51:49] capable de gérer les variables externes
+[00:51:51] alors que le modèle de DataDog ne l'est
+[00:51:53] pas.
+[00:51:53] Mais par contre leur modèle sur
+[00:51:55] l'observabilité pour l'instant il est
+[00:51:56] meilleur parce que ils ont accès quand
+[00:51:57] même à un petit peu de
+[00:52:03] C'est intéressant, vous avez fait White
+[00:52:05] Combinator, c'est ?
+[00:52:05] On a fait YC en à l'été 24.
+[00:52:07] À l'été 24 et et en terme de financement
+[00:52:10] aujourd'hui vous vous en êtes ?
+[00:52:12] Donc on a fait un on avait fait une
+[00:52:14] levée de fonds à la sortie de YC
+[00:52:17] qui qui s'était plutôt bien passée, on
+[00:52:19] avait levé 4 millions à l'époque au
+[00:52:20] total et là on discute
+[00:52:23] on discute
+[00:52:24] On discute. Est-ce qu'avec The Forecast
+[00:52:25] Company, vous savez combien vous allez
+[00:52:27] lever grâce à ce que vous avez levé ?
+[00:52:29] Non parce qu'on a pas assez de points de
+[00:52:31] données là-dessus. Mais par contre
+[00:52:33] tu vois tous nos logs, tous les
+[00:52:34] l'observabilité en interne qu'on a, tous
+[00:52:36] nos produits analytics et cetera, c'est
+[00:52:37] des choses sur lesquelles on on entraîne
+[00:52:39] notre modèle et on on essaie
+[00:52:41] La big vision c'est qu'avec toutes les
+[00:52:42] données passées d'une entreprise, d'une
+[00:52:43] organisation, on peut aider à la
+[00:52:45] décision à tout moment sur toutes les
+[00:52:46] futures décisions.
+[00:52:47] qui est en plein de départements
+[00:52:48] différents du coup. Tu vois le
+[00:52:49] département de finance, le département
+[00:52:51] de supply chain, le département
+[00:52:53] enfin de d'assurance peut-être parce que
+[00:52:54] si tu t'assures toi-même bah il y a il y
+[00:52:56] a plein de choses que tu veux prévoir
+[00:52:57] aussi.
+[00:52:59] Et le pitch ultime,
+[00:53:01] tu vois,
+[00:53:02] tu es en tu es en pitch, tu vois tu as
+[00:53:03] prédit un truc et le gars il tu sais il
+[00:53:05] pose son téléphone et tu écris il allait
+[00:53:07] prendre son téléphone.
+[00:53:08] [rires]
+[00:53:08] Ah !
+[00:53:10] Moi ce que moi ce qui me fait kiffer
+[00:53:11] c'est qu'en fait
+[00:53:12] Ta femme va t'appeler. un appel.
+[00:53:15] [rires]
+[00:53:15] Moi ce qui me fait kiffer c'est que
+[00:53:16] potentiellement hein mais tu fais une
+[00:53:18] boîte qui fonctionne, qui tourne, tu
+[00:53:19] vois qui est en train de scaler et puis
+[00:53:21] à un moment selon ton ton mode de vie tu
+[00:53:23] peux dire écoute j'arrête, je mets une
+[00:53:24] time series, je mets des agents qui
+[00:53:25] prennent des décisions en fonction de la
+[00:53:26] time series et puis je pars en à la
+[00:53:28] retraite quoi, tu vois. Et sur le fond
+[00:53:30] il y a des boîtes
+[00:53:31] vous avez sans doute vu Palantir et
+[00:53:33] Nanocorp et ce genre de boîtes qui où
+[00:53:34] c'est des agents autonomes pour gérer
+[00:53:36] des boîtes.
+[00:53:37] Et donc eux c'est plutôt small scale,
+[00:53:38] c'est plutôt SMB
+[00:53:40] et tu peux t'imaginer que dans un futur
+[00:53:42] euh
+[00:53:43] lointain, tu vois, bah tu es ça euh à
+[00:53:45] Enterprise Scale.
+[00:53:46] Et vous êtes basés où euh The Forecast ?
+[00:53:47] basés à Paris.
+[00:53:48] Basés à Paris.
+[00:53:49] On est tous les huit en personne à
+[00:53:50] Paris.
+[00:53:50] Strasbourgeois dans ?
+[00:53:51] Il y a des connexions avec Strasbourg.
+[00:53:52] Ah voilà, voilà, c'est toujours une
+[00:53:54] connexion avec Strasbourg, toujours.
+[00:53:55] Et ben écoute, merci beaucoup Geoffroy
+[00:53:56] de Forecast, c'était vraiment trop cool.
+[00:53:58] Salut. Plaisir.
+[00:53:59] Salut.
+[00:54:00] Et on reçoit une nouvelle startup sur un
+[00:54:01] autre sujet, on va parler
+[00:54:02] d'observabilité du travail, on va parler
+[00:54:04] de productivité, on va parler d'IA et ça
+[00:54:06] c'est avec Andrea. Salut Andrea.
+[00:54:09] Bonjour, bonjour à tous.
+[00:54:10] Salut.
+[00:54:10] Comment ça ?
+[00:54:11] Très bien et ?
+[00:54:12] Ben écoute, ça va, toi tu as même tu as
+[00:54:13] même un stand ici là.
+[00:54:14] Ouais, exactement.
+[00:54:15] Ouais, donc tu es startup au niveau là
+[00:54:17] parce que hein, c'est pas que que que
+[00:54:20] que early stage. Ben écoute, est-ce que
+[00:54:21] tu peux nous dire un peu toi ce que tu
+[00:54:22] fais parce que
+[00:54:24] c'est ton histoire elle est intéressante
+[00:54:25] en plus mais
+[00:54:25] Ouais, on a beaucoup évolué. Euh donc je
+[00:54:28] m'appelle Andrea, j'ai créé il y a 9 ans
+[00:54:29] une startup qui s'appelle Bimi. Euh on
+[00:54:32] est une petite cinquantaine dans
+[00:54:33] l'entreprise. Et on est arrivés à faire
+[00:54:36] de l'observabilité du travail en
+[00:54:38] pivotant successivement
+[00:54:40] C'est quoi l'observabilité du ?
+[00:54:41] Qu'est-ce que ça veut ?
+[00:54:42] Alors
+[00:54:43] Regarde ton écran et mets ça sur le
+[00:54:44] clavier.
+[00:54:44] Non mais je ça veut dire ? Je je mets
+[00:54:46] les gens dans le graphe à ? Comment
+[00:54:47] C'est ?
+[00:54:47] Donc on va déployer des capteurs sur le
+[00:54:49] poste de travail des employés, sur leur
+[00:54:51] navigateur internet et ça nous permet de
+[00:54:53] comprendre ce qu'ils font, sur quelle
+[00:54:55] application ils vont et quels sont les
+[00:54:56] processus qu'ils réalisent et donc
+[00:54:58] comment le travail s'opère dans
+[00:54:59] l'entreprise. On modélise la manière
+[00:55:01] dont le travail s'effectue dans
+[00:55:02] l'entreprise.
+[00:55:03] Donc c'est vraiment la
+[00:55:03] Alors là, j'ai un milliard de questions.
+[00:55:06] ouais.
+[00:55:06] Ouais.
+[00:55:06] Ouais.
+[00:55:07] Et donc en fait, comment on est arrivés
+[00:55:08] là, c'est qu'historiquement ce qu'on
+[00:55:10] faisait c'est qu'on déployait une
+[00:55:11] extension navigateur internet pour
+[00:55:13] regarder le Shadow IT. Donc pour des
+[00:55:15] grands groupes hein, comme Veolia, Total
+[00:55:16] Energie, Schneider Electric. Donc on
+[00:55:18] déployait ça sur des dizaines de
+[00:55:19] milliers d'entreprises euh d'employés
+[00:55:20] chez eux. Ça [grognement] nous
+[00:55:21] permettait de voir voilà, tout le Shadow
+[00:55:23] IT, tout le Shadow IA. Puis ensuite
+[00:55:24] après, on a permis d'avoir les les
+[00:55:26] données d'usage, les temps passés sur
+[00:55:27] les applications notamment autorisées
+[00:55:29] par l'IT pour vérifier que finalement
+[00:55:31] l'adoption était bonne de ces outils et
+[00:55:33] finalement avec les données qu'on peut
+[00:55:35] arriver à collecter, on peut arriver à
+[00:55:37] modéliser le travail. Point juste
+[00:55:38] important, c'est fait en privacy by
+[00:55:40] design. D'une part, notre technologie
+[00:55:42] n'est active que sur des applications
+[00:55:43] professionnelles et ensuite, toutes les
+[00:55:45] données sont anonymisées sur la
+[00:55:47] plateforme pour pas permettre du
+[00:55:48] tracking nominal des employés.
+[00:55:49] Ouais, c'était la question, c'est que
+[00:55:50] celui qui qui va sur faire du jeu vidéo
+[00:55:52] euh ou euh regarder des sites adultes,
+[00:55:55] tu traques pas ?
+[00:55:56] Non, la technologie n'est pas active. On
+[00:55:58] a juste 60000 applications
+[00:55:59] professionnelles sur lesquelles la
+[00:56:01] technologie est active et toutes les
+[00:56:02] applications internes au mail de
+[00:56:03] l'entreprise.
+[00:56:04] Mais donc, à un moment, ce que tu me
+[00:56:05] disais, que en fait, il y a énormément
+[00:56:07] de boîtes euh en début d'année qui
+[00:56:08] dépensaient énormément dans les tokens
+[00:56:10] IA et on se disait mais est-ce que ça a
+[00:56:11] de la ? Et en fait, vous vous étiez
+[00:56:13] capables de dire, en fonction du temps
+[00:56:14] passé, des prompts tapés dans les applis
+[00:56:16] professionnelles,
+[00:56:17] Ouais.
+[00:56:17] est-ce que au fond, on est on est
+[00:56:18] capable de de voir le ROI de l'IA, ?
+[00:56:21] Ouais. Nous, on a construit une
+[00:56:22] ontologie du travail qui dépend de
+[00:56:24] quatre objets, donc les employés en
+[00:56:25] eux-mêmes, leur job rôle, leur activité,
+[00:56:27] les applications sur lesquelles ils
+[00:56:28] vont, les agents et les process. On a
+[00:56:30] une bibliothèque de 4000 process. Et en
+[00:56:32] regardant la manière dont ils
+[00:56:34] travaillent, on arrive à le modéliser et
+[00:56:35] donc à déterminer où est-ce qu'il y a
+[00:56:37] des inefficacités dans le travail, euh
+[00:56:39] pas de performance individuelle, mais
+[00:56:41] vraiment dans le processus qui est
+[00:56:42] cross-utilisateur, quoi.
+[00:56:44] Si tu sais c'est tu vois, je je regarde
+[00:56:46] les gens et je suis capable de définir
+[00:56:47] les process de l'entreprise, quoi.
+[00:56:48] Ouais, en fait, on va récolter euh
+[00:56:50] énormément de données contextuelles, on
+[00:56:52] va comprendre le chemin des utilisateurs
+[00:56:54] et tout ce qui est fait
+[00:56:55] cross-utilisateur aussi, qui nous permet
+[00:56:57] comme ça d'avoir des métriques
+[00:56:58] d'efficacité dans la collaboration des
+[00:57:00] employés.
+[00:57:00] Mais alors,
+[00:57:01] du coup, la question déjà, c'est euh où
+[00:57:03] comme tu dis, c'est privacy by design,
+[00:57:04] mais où vont les données et surtout,
+[00:57:06] euh comment tu empêches euh Dis donc,
+[00:57:09] Bertier,
+[00:57:11] euh alors, ?
+[00:57:13] des additions sur ChatGPT,
+[00:57:14] ? Voilà.
+[00:57:15] Ouais, non, mais même pas ça.
+[00:57:16] Ouais, je je vais faire [rires] un peu
+[00:57:17] gentil, je vais faire un peu gentil, tu
+[00:57:18] vois.
+[00:57:18] Mais non,
+[00:57:19] ? 42 minutes de Facebook Messenger,
+[00:57:23] Bertier.
+[00:57:24] Tu ?
+[00:57:24] c'est un élément fondamental, c'est que
+[00:57:26] euh les données sont toujours
+[00:57:27] anonymisées, donc au moins 10
+[00:57:29] utilisateurs sur un même job rôle, ce
+[00:57:30] qui fait qu'on peut jamais revenir sur
+[00:57:33] un employé.
+[00:57:33] D'accord.
+[00:57:34] Et et
+[00:57:35] D'accord.
+[00:57:35] Et on a des on a des entreprises
+[00:57:37] [raclement de gorge]
+[00:57:37] parce que on travaille avec des clients
+[00:57:39] qui demandent.
+[00:57:40] Ah ouais. Et on a toujours refusé.
+[00:57:41] OK.
+[00:57:42] C'est-à-dire que d'une part, c'est dans
+[00:57:43] le contrat.
+[00:57:43] Bon après il y a il y a il y a d'autres
+[00:57:44] gens qui le font pour toi, il y a
+[00:57:45] d'autres entreprises qui sont capables
+[00:57:46] de faire ça. Donc si tu as envie de de
+[00:57:48] flicquer ta façon de travailler
+[00:57:49] Je dirais que ça fait partie d'une part
+[00:57:50] de notre culture, mais aussi c'est dans
+[00:57:52] le contrat. C'est-à-dire que on ne peut
+[00:57:54] pas donner ces ces fournir ces données
+[00:57:56] parce qu'on passe devant le CSE, hein.
+[00:57:58] C'est-à-dire que c'est vraiment lisible
+[00:57:59] par le CSE. Qu'est-ce qu'on ? Jusqu'où
+[00:58:01] on ? Et c'est quoi nos use ?
+[00:58:03] Moi je veux voir ton fiche je veux voir
+[00:58:04] ton fiche devant le syndicat CGT. Moi je
+[00:58:06] veux voir le fiche.
+[00:58:07] En fait, le sujet c'est de se dire
+[00:58:09] puisque on anonymise toutes les données,
+[00:58:11] en réalité, c'est un vecteur de
+[00:58:13] transformation d'entreprise. Parce que
+[00:58:15] on dit on veut transformer avec l'IA et
+[00:58:16] on sait que
+[00:58:18] l'état de l'art du travail dans 3 ans
+[00:58:19] sera très différent de ce qu'on fait
+[00:58:20] maintenant. Pour transformer, il faut
+[00:58:22] comprendre comment le travail est
+[00:58:23] effectué dans ces très grandes
+[00:58:24] entreprises de plusieurs dizaines de
+[00:58:25] milliers d'employés. Et le problème de
+[00:58:27] ces entreprises, c'est la viscosité
+[00:58:29] d'entreprise. C'est les lenteurs dans
+[00:58:30] les process, c'est le problème de
+[00:58:31] coordination. Donc c'est ça qu'il faut
+[00:58:33] qu'on comprenne cross app cross
+[00:58:35] individu, comment ce travail s'opère et
+[00:58:37] qu'est-ce qu'on peut améliorer et où
+[00:58:38] est-ce qu'on peut placer des agents et
+[00:58:39] surtout comment on mesure à travers le
+[00:58:41] temps que lorsqu'on a un placé un agent,
+[00:58:43] le processus se fluidifie vraiment à
+[00:58:44] travers le temps.
+[00:58:45] peu le ce que Taylor faisait avec
+[00:58:46] l'organisation productiviste de travail,
+[00:58:48] il essaie d'analyser les process pour
+[00:58:49] améliorer les gestes et faire en sorte
+[00:58:51] et là c'est le nombre de clics quoi,
+[00:58:52] c'est pas les gestes c'est
+[00:58:53] l'organisation algorithmique du travail
+[00:58:55] enfin je dirais ça comme ça.
+[00:58:56] c'est le flow du travail parce qu'en
+[00:58:58] fait on récupère pas vraiment c'est
+[00:58:59] c'est pas les clics qui nous
+[00:59:00] intéressent, c'est l'intent, le purpose.
+[00:59:02] Je suis sur une application, quelle est
+[00:59:03] ma valeur ajoutée sur cette ? Et
+[00:59:05] qu'est-ce que j'ai fait en amont et en ?
+[00:59:07] Et par exemple, je suis sur un même
+[00:59:08] document, qu'est-ce que mon mon collègue
+[00:59:11] a fait en amont et en aval sur ce ? Et
+[00:59:12] là en fait, on retrace la manière dont
+[00:59:14] le processus s'est effectué. Et moi je
+[00:59:16] suis absolument convaincu que dans l'ère
+[00:59:18] de demain, toutes les entreprises ont
+[00:59:20] devoir faire de cette observabilité du
+[00:59:21] travail pour la transformer du moment et
+[00:59:23] ça j'insiste vraiment, on conserve ce
+[00:59:25] privacy by design parce que si on arrive
+[00:59:27] sur de du tracking de la performance, de
+[00:59:29] toute façon les employés refuseront, le
+[00:59:30] CE se refusera et c'est pas l'enjeu.
+[00:59:32] Moi j'ai un j'ai un exemple, j'avais
+[00:59:33] j'avais fait du conseil pour une boîte
+[00:59:34] qui s'appelait Pear College, c'est un
+[00:59:35] gros outil d'asset management pour les
+[00:59:37] les directions marketing et en fait leur
+[00:59:39] logiciel était tellement lent
+[00:59:41] que ils sont ils ont mis plusieurs mois
+[00:59:42] à se rendre compte que en fait les
+[00:59:44] directeurs marketing, ils vu qu'il était
+[00:59:46] lent, ils lançaient un truc puis ils
+[00:59:47] faisaient autre chose tellement et en
+[00:59:49] attendant la réponse du logiciel et
+[00:59:50] après ils oubliaient quoi. Et ils se
+[00:59:51] disaient mais c'est mais pourquoi on a
+[00:59:53] un on a on a le logiciel qui est très
+[00:59:54] utilisé mais on euh les les gens
+[00:59:56] renouvellent pas les licences et donc
+[00:59:57] ils ont été voir envoyer des gens sur
+[00:59:59] place, ils ont dit "Bah regardez, quand
+[01:00:01] je clique ici ça prend 20 secondes. Donc
+[01:00:02] en fait je le lance, je fais autre chose
+[01:00:03] et puis j'oublie." Et tu vois donc en
+[01:00:05] gros c'est pour euh repérer ces
+[01:00:06] anomalies de process là quoi, c'est
+[01:00:08] Je dirais c'est un peu ça.
+[01:00:09] Ouais, bien sûr qu'il y a cette partie
+[01:00:11] de l'offre applicative qui pose
+[01:00:12] problème, ça c'est une réalité et on
+[01:00:14] sait que il y a un gros big bang dans
+[01:00:15] cette offre applicative. Enfin les
+[01:00:16] budgets applicatifs de ces très grands
+[01:00:18] groupes, c'est plusieurs centaines de
+[01:00:19] millions d'euros par an. Donc là il faut
+[01:00:21] les réinventer, il faut voir comment
+[01:00:22] fluidifier mais ça va au-delà de juste
+[01:00:24] le parcours applicatif, ça va vraiment
+[01:00:25] dans Mais en fait c'est quoi un ? Qui
+[01:00:28] sont les personnes qui doivent
+[01:00:29] travailler ce ? Parce que le problème de
+[01:00:30] coordination c'est qu'il y a trop de
+[01:00:31] personnes parfois qui travaillent le
+[01:00:32] même process de manière inefficace. Et
+[01:00:34] la transformation du travail c'est pas
+[01:00:36] juste l'offre applicative, c'est même la
+[01:00:37] manière de penser le process.
+[01:00:39] que est-ce que alors je je réfléchis
+[01:00:40] comme ça mais au fond est-ce que
+[01:00:42] c'est anonymisé sur 10 ou plus de 10
+[01:00:44] salariés sans salariés, je vois qu'il y
+[01:00:46] a un process qui coûte cher à
+[01:00:47] l'entreprise, les gens passent 40
+[01:00:48] minutes à faire ça en moyenne ou quoi
+[01:00:50] que ce soit, est-ce que c'est pas ça que
+[01:00:51] je devrais peut-être passer à la
+[01:00:53] gentique pour euh tu vois pour savoir où
+[01:00:54] est-ce que est-ce que je vais mettre mes
+[01:00:55] mes Exactement. mes mes efforts à
+[01:00:57] gentique ?
+[01:00:57] On dit qu'il y a une matrice et c'est ce
+[01:00:58] qu'on fournit hein sur la plateforme,
+[01:01:00] c'est le total de temps passé de
+[01:01:01] l'entreprise sur ce process et euh des
+[01:01:04] euh scoring d'inefficacité entre le
+[01:01:06] switching sur les apps, euh la variance
+[01:01:08] du processus ou les sujets de
+[01:01:10] coordination entre les employés. Et
+[01:01:11] c'est là-dessus qu'il faut se
+[01:01:12] concentrer. Et d'ailleurs on dit "OK, on
+[01:01:14] a les modèles, on commence à avoir les
+[01:01:15] ANS, on commence à avoir beaucoup de
+[01:01:16] choses." Mais la question c'est
+[01:01:17] qu'est-ce qu'on ? Et surtout est-ce que
+[01:01:19] ce qu'on transforme
+[01:01:20] permet d'avoir un impact et une
+[01:01:21] performance sur l'entreprise réelle.
+[01:01:23] Est-ce que je vois donc les ERP, les
+[01:01:25] gros logiciels un peu lourds, ça me
+[01:01:27] permet de sur Salesforce, tu vois les
+[01:01:28] commerciaux qui passent un temps fou à
+[01:01:29] configurer le truc. Si je sais que au
+[01:01:31] fond, il a passé
+[01:01:33] les commerciaux moyens passent 25
+[01:01:34] minutes à
+[01:01:36] sur Salesforce pour mettre à jour un
+[01:01:37] client quoi que ce soit, c'est ça qui
+[01:01:38] tu peux te dire OK, c'est ici que je
+[01:01:40] vais mettre un agent. Et puis ce sujet,
+[01:01:41] je reviens encore sur la coordination,
+[01:01:43] c'est là où il faut que tu te dises en
+[01:01:43] fait là, les gens ils ils s'attendent,
+[01:01:45] ils arrivent pas à avancer sur ce
+[01:01:46] process, ben c'est peut-être là où il
+[01:01:47] faut que je mette un agent de
+[01:01:48] coordination parce que à partir du
+[01:01:50] moment où tu travailles avec des outils
+[01:01:51] comme Glin qui permettent de
+[01:01:52] contextualiser l'entreprise, c'est là
+[01:01:54] aussi où il faut fournir aux
+[01:01:55] aux employés les les manières d'aller
+[01:01:57] plus vite. Et si on revient sur le sujet
+[01:01:58] du CSE et de l'acceptabilité sociale des
+[01:02:00] employés, ben si en fait tu leur dis je
+[01:02:02] peux faire en sorte que ton job soit
+[01:02:03] plus fluide, plus efficace dans des
+[01:02:05] entreprises qui sont quand même très
+[01:02:06] très lourdes, en fait tu les aides.
+[01:02:09] Du moment que tu fais pas du tracking
+[01:02:10] nominal de ces employés pour leur dire
+[01:02:11] ben tiens
+[01:02:13] Maurice, il a pas travaillé ici.
+[01:02:14] En gros en gros au lieu je sais pas au
+[01:02:16] lieu que le micro-management soit
+[01:02:17] toxique parce que c'est une personne qui
+[01:02:19] va regarder, qui va cliquer.
+[01:02:20] Tu es toi
+[01:02:21] Tu prends la hauteur, tu prends le
+[01:02:22] process dans son ensemble.
+[01:02:23] Pour donner pour donner un grossir le
+[01:02:26] avoir un différent ensemble quoi. Moi
+[01:02:27] c'est ce que j'avais vu chez vente
+[01:02:28] privée, il y avait des process notamment
+[01:02:29] de création de vente qui étaient très
+[01:02:30] longs et à un moment quand tu fais le
+[01:02:31] dessin du process, tu te rends compte
+[01:02:33] que ce qui est lent c'est pas vraiment
+[01:02:34] toutes les étapes du process, c'est
+[01:02:35] qu'il y a un moment où tout le monde
+[01:02:36] doit valider, il y a N validations, il y
+[01:02:38] a une synchronisation et en fait tant
+[01:02:40] que tu as pas tracé le process, c'est
+[01:02:41] dur de le voir parce que tu as tellement
+[01:02:42] de cas différents et donc ben en fait si
+[01:02:44] tu veux accélérer la société, aller plus
+[01:02:47] vite, tu es obligé de faire ce genre de
+[01:02:48] travail.
+[01:02:48] à mes prestataires de boîtes de conseil.
+[01:02:50] Quand tu passes par une boîte de
+[01:02:51] conseil, tu as envie de dire écoute mec,
+[01:02:53] est-ce que j'ai vraiment payé cette
+[01:02:54] productivité au taux jour et tout ça, tu
+[01:02:56] ?
+[01:02:56] Et ce qu'on se dit c'est on peut avoir
+[01:02:58] l'ensemble des employés qui augmentent
+[01:03:00] leur productivité de 40 % et ça peut
+[01:03:01] avoir un impact minimal sur
+[01:03:03] l'entreprise. C'est-à-dire la
+[01:03:04] productivité des employés
+[01:03:05] individuellement n'égale pas la
+[01:03:06] productivité de l'entreprise. Et si on
+[01:03:08] veut régler ces ces problèmes de
+[01:03:10] performance et d'avoir un de la gentille
+[01:03:12] qui a de l'impact, il faut s'intéresser
+[01:03:14] à ce qui touche à la coordination des
+[01:03:15] gens dans la réalisation du travail.
+[01:03:17] J'ai appris un terme, tu appelles ça le
+[01:03:19] le work observability.
+[01:03:21] Donc toi c'est l'observabilité du
+[01:03:22] travail.
+[01:03:22] L'observabilité du travail, là où on a
+[01:03:24] des outils d'observabilité pour la
+[01:03:25] partie cyber, pour la partie cloud comme
+[01:03:27] des Data Dog,
+[01:03:28] nous on considère qu'on fait une
+[01:03:29] observabilité qui est beaucoup plus
+[01:03:30] business qui est celle du travail et qui
+[01:03:32] permet bah de de d'agir sur cette
+[01:03:34] transformation la plus importante qui
+[01:03:35] est une transformation du travail, du
+[01:03:37] cognitif.
+[01:03:37] Et typologie client, c'est ? C'est des
+[01:03:39] grands comptes, c'est des ETI, c'est
+[01:03:40] Ouais, alors ça va être
+[01:03:42] nos la plupart de nos clients qui sont
+[01:03:44] des très grands comptes comme Total
+[01:03:45] Energie, Veolia, Schneider Electric. Là
+[01:03:47] on est dans une trajectoire où on a
+[01:03:48] envie aussi d'aller sur le marché
+[01:03:49] américain parce que c'est principalement
+[01:03:51] des entreprises européennes qu'on a.
+[01:03:52] Donc ça c'est notre prochaine grosse
+[01:03:54] étape qui est OK, comment maintenant on
+[01:03:56] arrive à convaincre des entreprises
+[01:03:57] purement américaines de déployer ce cet
+[01:03:59] outil
+[01:04:00] au-delà de des entreprises européennes
+[01:04:02] qui sont notre cœur de de de client
+[01:04:03] actuel.
+[01:04:04] Et vous recrutez ? Vous êtes ?
+[01:04:07] Alors oui, alors nous on utilise aussi
+[01:04:08] beaucoup l'IA donc on est assez
+[01:04:10] sélectif.
+[01:04:10] Bime en ?
+[01:04:11] Oui, tout à fait.
+[01:04:12] Est-ce que vous vous vous êtes en dans
+[01:04:13] ce qu'on appelle le RSI, le rec- receive
+[01:04:15] self-improvement, tu vois, grâce à grâce
+[01:04:17] à mes équipes.
+[01:04:18] Quoi qu'il en soit, on utilise
+[01:04:19] effectivement Bime en interne qui nous
+[01:04:20] permet aussi d'être un peu plus deep sur
+[01:04:22] comment on banque la technologie, on
+[01:04:23] arrive à construire notre knowledge
+[01:04:25] graph parce que c'est vraiment ça qui
+[01:04:26] permet aussi de relier les objets. Donc
+[01:04:28] ça oui, c'est extrêmement intéressant.
+[01:04:29] On essaie aussi de s'appliquer à
+[01:04:30] nous-mêmes ces règles de transformation
+[01:04:32] des processus. Donc on est on recrute,
+[01:04:34] on est très sélectif sur le recrutement
+[01:04:36] parce que c'est plus une question de
+[01:04:37] quantité de personnes qui vont
+[01:04:38] travailler des processus, c'est comment
+[01:04:39] ils vont les travailler pour être
+[01:04:40] efficaces.
+[01:04:41] Moi j'imagine les gars ils sont ils sont
+[01:04:42] neuf, je sais pas, neuf neuf commerciaux
+[01:04:45] et ils disent ils embauchent le 10e
+[01:04:46] enfin un 10e 10e sinon on va on va on va
+[01:04:49] on va avoir le droit de de non non, je
+[01:04:50] plaisante bien sûr. Euh OK, ben écoute,
+[01:04:52] merci merci beaucoup Andrea.
+[01:04:53] super merci.
+[01:04:54] Et en fait
+[01:04:56] de ce que j'ai j'ai essayé de
+[01:04:57] comprendre, il y a énormément d'argent
+[01:04:58] qui est perdu sur l'inefficacité des des
+[01:05:00] processus et vous vous vous attaquez à à
+[01:05:02] comprendre
+[01:05:03] Non, le premier truc c'est de mesurer
+[01:05:05] pour pour améliorer.
+[01:05:06] En fait, il faut mesurer et il faut voir
+[01:05:08] sur chaque élément de transformation
+[01:05:10] est-ce que ça a eu un ? Et donc mesurer
+[01:05:11] dans le temps, c'est ça qui est
+[01:05:13] important.
+[01:05:13] Et ben écoute, ça tombe bien parce qu'on
+[01:05:14] a une startup sur les time series donc
+[01:05:16] mesurer dans le temps c'est important.
+[01:05:17] Merci beaucoup Andrea, à très bientôt.
+[01:05:19] Merci.
+[01:05:20] N'oubliez pas le discord à la French, on
+[01:05:22] a dépassé les 1000 participants dans le
+[01:05:24] discord donc vous pouvez rejoindre le
+[01:05:26] discord, 1er lien en description pour
+[01:05:28] venir discuter avec nous et surtout
+[01:05:29] créer le groupe d'entraide qu'on veut
+[01:05:30] faire de toute la communauté donc on
+[01:05:32] vous attend sur le discord.
+[01:05:33] Ben écoutez, voilà on a vu on a vu
+[01:05:34] plusieurs startups. c'est assez
+[01:05:36] cool quoi, c'est de la recherche, c'est
+[01:05:37] du deep, c'est du c'est qui tâche quoi.
+[01:05:39] Grave. Euh enfin c'est des hard problems
+[01:05:43] quoi donc ça c'est ça j'aime bien.
+[01:05:45] Bah c'est c'est ce qu'on a dit hein, ça
+[01:05:46] c'est c'est ce qu'on dit depuis quelques
+[01:05:47] semaines quelques mois hein. Il faut
+[01:05:50] il faut
+[01:05:51] arriver avec quelque chose de vraiment
+[01:05:53] vraiment fort donc il faut
+[01:05:55] une vraie défensabilité, il faut
+[01:05:56] vraiment de la tech quoi et euh
+[01:05:58] C'est il y avait personne qui faisait
+[01:05:59] une fiche de paye enfin c'est important
+[01:06:01] les fiches de paye tu vois mais ce que
+[01:06:01] je veux dire c'est
+[01:06:02] Et là tu as eu de la chimie, tu as eu de
+[01:06:03] la physique, de la médecine
+[01:06:05] Non mais
+[01:06:06] ce que j'ai ce que j'ai
+[01:06:08] par exemple ce que je kiffe avec
+[01:06:10] Mancadan par exemple Talpique
+[01:06:12] c'est que tu vois tu vas tu vas tu vas
+[01:06:14] direct au
+[01:06:16] tu vois au truc par exemple pour
+[01:06:17] l'exemple d'un Talpique tu vois ah ben
+[01:06:19] non nous les success c'est on vend les
+[01:06:20] matériaux allez hop.
+[01:06:22] Tu es pas on les fabrique machin mais tu
+[01:06:23] vois c'est la c'est le truc le plus
+[01:06:25] ambitieux que tu puisses faire. Quand tu
+[01:06:27] les découvres bah c'est mon c'est mon
+[01:06:28] matériaux en fait. Ils sont franchement
+[01:06:30] toi tu fais pas les outils, tu penses
+[01:06:31] pas un peu petit, tu penses direct bah
+[01:06:32] oui non.
+[01:06:33] Parce qu'à la base donc les gens avaient
+[01:06:34] postulé pour pouvoir faire on n'a pas
+[01:06:35] pris des gens forcément en fonction de
+[01:06:37] de ces critères là mais ils sont tous
+[01:06:38] moonshot quoi.
+[01:06:39] Ah oui mais
+[01:06:40] Ils sont tous c'est c'est c'est tous des
+[01:06:41] c'est obligé en fait maintenant
+[01:06:42] c'est-à-dire que tout ce qui n'est pas
+[01:06:43] en fait c'est trop facile à répliquer
+[01:06:45] donc là il faut vraiment un truc fort
+[01:06:46] quoi.
+[01:06:46] C'est clair et puis surtout on s'est
+[01:06:47] familiarisé maintenant. Donc le talon a
+[01:06:49] changé.
+[01:06:49] C'est pas c'est pas un site de
+[01:06:51] e-commerce quoi tu vois enfin ça
+[01:06:52] l'entrepreneuriat il a changé quoi.
+[01:06:53] Ah oui non complètement. Le foot il a
+[01:06:54] changé, l'entrepreneuriat il a changé
+[01:06:56] quoi.
+[01:06:56] Le football il a changé.
+[01:06:57] Et ouais donc ouais ça c'est ça qui est
+[01:06:59] vraiment
+[01:07:00] fort et compliqué euh et puis ce qui
+[01:07:02] était rigolo euh ouais c'est euh tu nous
+[01:07:04] as fait maths physique bio quoi hein.
+[01:07:05] Maths physique maths physique
+[01:07:07] biomédecine quoi.
+[01:07:08]  la vache.
+[01:07:09] Non mais c'est vrai ou
+[01:07:10] bah non écoute franchement c'est c'est
+[01:07:11] pas trop non mais on revient au
+[01:07:12] hardtech, c'est ce que tu disais.
+[01:07:13] Bah ouais.
+[01:07:14] On revient au truc où les scientifiques,
+[01:07:15] les ingénieurs, tu vois les
+[01:07:17] Et et surtout à mon avis on va ouais
+[01:07:19] c'est c'est du c'est du hardtech
+[01:07:21] réel quoi, c'est
+[01:07:23] on va
+[01:07:24] pas avoir de maths quoi ou très peu de
+[01:07:25] maths.
+[01:07:25] Et moi ce que j'aime bien dans l'état
+[01:07:26] d'esprit, donc on leur a posé la
+[01:07:28] question quand même hein. Mais tu sais
+[01:07:29] ça me rappelle moi quand même le San
+[01:07:30] Francisco des années 2015 2000 même 2012
+[01:07:33] où
+[01:07:34] c'est
+[01:07:35] on se moquait des des business angels
+[01:07:37] français qui te demandaient un
+[01:07:37] investissement sur 50, tu fais combien
+[01:07:39] de revenus, tu vois c'est quoi ton prix
+[01:07:40] à 4 ans comme si c'était une industrie
+[01:07:42] Ouais.
+[01:07:42] Là ils sont en mode on va générer de la
+[01:07:44] valeur. On va créer de l'intelligence,
+[01:07:45] on va générer de la valeur. Vous
+[01:07:47] inquiétez pas, ça se monétisera d'une
+[01:07:48] manière ou d'une autre, on a déjà des
+[01:07:49] idées mais si on y arrive vous inquiétez
+[01:07:52] pas quoi.
+[01:07:52] Ouais et ça c'est ça c'est important
+[01:07:53] c'est que en vrai et là même en
+[01:07:55] discutant avec pas mal d'investisseurs,
+[01:07:57] tu sens que en fait les benchmarks de
+[01:07:59] startups ils sont perdus quoi et on a on
+[01:08:02] manque de points post-IA, on manque de
+[01:08:04] de de points
+[01:08:05] de comparaison et donc bah il y a plus
+[01:08:08] on attend plus des moonshots et on est
+[01:08:10] plus à l'aise sur le fait que ben on
+[01:08:12] sait pas exactement qu'est-ce que ça va
+[01:08:15] engendrer à quel en argent, à quel
+[01:08:17] moment mais il faut que ce soit assez
+[01:08:19] disruptif quoi et clair.
+[01:08:20] Ouais j'ai même envie de dire c'est même
+[01:08:21] pas qu'on a on attend évidemment plus de
+[01:08:22] moonshots mais ça devient presque genre
+[01:08:25] la métrique de succès. Plus c'est
+[01:08:26] ambitieux
+[01:08:28] bah plus c'est on va dire euh excitant.
+[01:08:31] Et puis là il y en a on a vu peu de gens
+[01:08:32] qui avaient un petit marché, je
+[01:08:33] m'attaque au marché français ou au petit
+[01:08:35] marché
+[01:08:35] Non c'est fini tu vois non mais non mais
+[01:08:37] ce que je veux dire c'est c'est fini
+[01:08:38] quoi.
+[01:08:38] Ce qui est dit long finalement sur la
+[01:08:39] maturité enfin sur le chemin qui a été
+[01:08:41] parcouru puisque en fait là on vise on
+[01:08:43] n'est plus dans le domaine de viser la
+[01:08:44] sécurité, on est dans le domaine de
+[01:08:46] viser le succès.
+[01:08:47] Mais mais alors peut-être que ça veut
+[01:08:48] dire c'est que au lieu d'avoir un peu le
+[01:08:49] truc où tu disais que bah sur sur 10
+[01:08:52] boîtes tu en avais une qui allait
+[01:08:53] marcher, deux trois qui vivotent et sept
+[01:08:55] qui six sept qui qui qui ratent, là ça
+[01:08:58] va peut-être tu en as une tu veux pas
+[01:08:59] qu'elle réussisse mais tu veux qu'elle
+[01:09:01] méga réussisse et les neuf autres c'est
+[01:09:03] zéro. Donc donc là ça veut dire enfin
+[01:09:05] moi j'ai l'impression quand même que ça
+[01:09:07] va être encore plus darwinien mais mais
+[01:09:10] c'est bien.
+[01:09:10] Mais tous ingénieurs,
+[01:09:12] grandes ou grandes écoles ou
+[01:09:13] scientifiques, enfin tu vois ce qu'on
+[01:09:15] disait sur la nouvelle génération des
+[01:09:17] des grosses deeptech, hardtech, tu vois
+[01:09:18] des des des des startups un peu un peu à
+[01:09:21] la French quoi, tu vois.
+[01:09:22] Ouais moi j'avais une question euh
+[01:09:23] comment
+[01:09:24] tu as posé la question de CSO, Chief
+[01:09:25] Science Officer, à quel moment c'est
+[01:09:27] quoi la différence entre un CTO et un ?
+[01:09:29] Je pense que dans pas mal de leurs cas
+[01:09:30] en fait c'est dur à répondre.
+[01:09:32] Je pense que c'est euh c'est que
+[01:09:34] il y a celui
+[01:09:35] il y a celui qui lit le papier et il y a
+[01:09:37] celui qui demande à son agent de lire le
+[01:09:38] papier.
+[01:09:38] [rires]
+[01:09:39] Pour moi c'est c'est la
+[01:09:41] différence entre les deux.
+[01:09:42] C'est c'est c'est c'est juste ça. Euh
+[01:09:45] non franchement assez hypé et et ben et
+[01:09:47] ben tu sais quoi ZEDML et Kyber
+[01:09:49] les gars tu vois.
+[01:09:51]  moi ils m'ont moi ils m'ont hypé
+[01:09:52] tu vois.
+[01:09:53] Ah je me sens tout petit.
+[01:09:56] Ouais nous en fait on est c'est un peu
+[01:09:57] différent parce que nous on est vraiment
+[01:09:59] dans les dans les outils
+[01:10:00] d'infrastructure pour tous ces trucs-là
+[01:10:01] quoi. Mais euh moi j'ai bien kiffé quand
+[01:10:03] même toutes ces toutes ces startups-là.
+[01:10:06] En fait moi ce qui me plaît le plus je
+[01:10:07] pense c'est euh le niveau d'ambition,
+[01:10:09] c'est ça en fait. Parce que le le
+[01:10:11] comment, le pourquoi, le
+[01:10:13] tout ça c'est des choses qui sont
+[01:10:14] circonstancielles, il y a des idées qui
+[01:10:15] vont réussir, des idées qui vont mourir,
+[01:10:17] la plupart vont mourir, certaines vont
+[01:10:18] réussir.
+[01:10:19] Mais celles qui vont réussir tu vois ça
+[01:10:21] va pas être de l'entre-deux. Ce qui
+[01:10:22] pendant en tout cas nous quand on a
+[01:10:24] commencé euh euh quand on s'est
+[01:10:26] rencontré Mehdi et pareil JB, c'était un
+[01:10:28] peu la malédiction quoi. C'était
+[01:10:29] l'entre-deux. Et donc euh là ce sera
+[01:10:32] gros ou pas.
+[01:10:33] Et moi il y a 15 ans parce que j'avais
+[01:10:34] fait une boîte avec j'avais fait une
+[01:10:35] boîte avec un de mes profs dans les
+[01:10:37] nanotechnologies donc avec un des
+[01:10:38] chercheurs et à un moment j'étais jeune
+[01:10:40] on me faisait parler à des chercheurs
+[01:10:42] pour les pousser à l'entrepreneuriat. Et
+[01:10:43] les chercheurs ils étaient pas du tout
+[01:10:44] ils voulaient faire des publis tu vois
+[01:10:45] et vraiment ils ils voulaient que faire
+[01:10:46] des publis. Et d'ailleurs euh la la
+[01:10:48] petite blague c'est c'est c'est quoi un
+[01:10:50] chercheur extraverti à l'époque ? En
+[01:10:51] 2007 un chercheur extraverti un
+[01:10:53] chercheur extraverti c'est un chercheur
+[01:10:55] qui regarde tes chaussures.
+[01:10:58] [rires]
+[01:10:59] Elle est dure, elle est dure celle-là.
+[01:11:00] C'est pas gentil hein.
+[01:11:01] A la base, à la base c'est une blague
+[01:11:03] sur les comptables mais mais voilà, on
+[01:11:05] l'applique aux chercheurs. Et là tu as
+[01:11:06] des chercheurs qui sont euh c'est c'est
+[01:11:08] ils ils pitchent, ils sont ils sont CEO
+[01:11:10] du truc, ils ont une vision, tu vois la
+[01:11:11] vision elle a travaillé quoi, tu vois.
+[01:11:13] C'est fini. Moi je me rappelle mon
+[01:11:14] associé euh chercheur, il me disait
+[01:11:15] quand même "Bon, c'est cool mais est-ce
+[01:11:17] que je peux quand même avoir des ?"
+[01:11:18] Tu vois.
+[01:11:19] Est-ce que je peux quand même faire des
+[01:11:20] publis parce que c'était c'était mon
+[01:11:21] truc.
+[01:11:22] Je sais que vous avez des avions à
+[01:11:23] prendre.
+[01:11:23] Ouais. Je pars.
+[01:11:25] Tu ?
+[01:11:25] Et lui, je pense que il a son train
+[01:11:27] avant.
+[01:11:27] Des bateaux, des avions, des
+[01:11:29] dirigeables.
+[01:11:30] train euh ce matin de l'étranger, enfin
+[01:11:32] de Londres.
+[01:11:33] Euh c'est c'est assez tendu tout ça.
+[01:11:35] Et ben écoute, je j'entends à la musique
+[01:11:38] ah
+[01:11:38] Voilà.
+[01:11:39] [rires]
+[01:11:40] J'allais dire j'entends la musique on va
+[01:11:40] nous dehors. Non mais oui oui, on
+[01:11:42] doit on doit on doit partir.
+[01:11:43] Est-ce que vous a plu ce ?
+[01:11:44] Euh inviter des startups, tu vois pour
+[01:11:46] découvrir et tout pour
+[01:11:47] pour tu vois donner un peu de de bah de
+[01:11:48] ce qui se fait quoi. Parce qu'on en
+[01:11:50] parle on en parle on en parle, les CTO,
+[01:11:51] les chercheurs vont devenir
+[01:11:52] entrepreneurs, là on les voit quoi.
+[01:11:53] C'est la continuité.
+[01:11:55] Non, c'est c'est c'est cool mais en fait
+[01:11:56] j'en ai envie d'en faire plus.
+[01:11:57] Et ben dites-nous si vous aimez ce
+[01:11:58] format, si vous voulez voir d'autres
+[01:11:59] startups, si vous pensez que vous êtes
+[01:12:00] des startups qui devraient être là parce
+[01:12:02] que vous avez aussi une ambition, une
+[01:12:03] techno, vous faites des trucs un peu qui
+[01:12:05] vont en French Tech Next 40 Game,
+[01:12:06] n'hésitez pas à nous le dire dans les
+[01:12:07] commentaires et puis si vous aimez
+[01:12:08] l'émission, ce qu'on représente,
+[01:12:10] n'hésitez pas à vous abonner pour être
+[01:12:11] au courant de la prochaine vidéo, à la
+[01:12:12] commenter et à la liker.
+[01:12:13] Et ben écoute, c'était un épisode sur
+[01:12:15] les startups Artech Deeptech à la
+[01:12:17] French.
+[01:12:18] A la semaine prochaine.
+[01:12:19] Depuis Station F. Allez, salut, à
+[01:12:20] bientôt.
+[01:12:21] pour les avions.
+[01:12:22] Dites quand c'est bon monsieur.
+[01:12:24] Tu parles pas assez. Comment ça ?
+[01:12:26] Je parle.
+[01:12:27] Ouais, c'est bon.
+[01:12:27] Oui oui, ça va ça va. Vous m'entendez là
+[01:12:28] vous ?
+[01:12:29] Ouais, plus ou moins.
+[01:12:30] C'est c'est c'est c'est il faut que tu
+[01:12:30] parles un tout petit peu plus fort parce
+[01:12:31] qu'on est Ça va pas ça va passer vite
+[01:12:33] hein, c'est max ça va être genre deux
+[01:12:34] questions chacun max tu vois 15 minutes
+[01:12:36] quoi donc ça voilà. On se on se coupe
+[01:12:38] pas du coup la parole parce que le c'est
+[01:12:40] Myriam et les invités toi qui doivent
+[01:12:41] c'est une question Myriam ou une une
+[01:12:43] question ?
+[01:12:44] C'est une Myriam Maximing mais elle doit
+[01:12:46] parler le maximum possible comme les
+[01:12:47] autres.
+[01:12:47] OK. Myriam Maximing.
+[01:12:48] des questions.
+[01:12:49] The weather channel for your skin. Tu
+[01:12:51] vois, je sais pas comment on peut dire
+[01:12:52] ça.
+[01:12:52] Ah parfait.
+[01:12:53] Tu as le droit de parler anglais, tu
+[01:12:53] fais ce que tu veux.
+[01:12:54] On va faire du ?
+[01:12:55] Du franglais et du à la french.

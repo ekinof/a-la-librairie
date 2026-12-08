@@ -1,0 +1,1752 @@
+Cloud, Avions, Hôpitaux, Voitures, IA...on vous dit tout! Le monde en PLS à cause du Code 🪲?
+https://www.youtube.com/watch?v=J9CWp5AQz5E
+
+[00:00:00] [musique]
+[00:00:06] [musique]
+[00:00:16] Bienvenue dans la French, le podcast qui
+[00:00:18] parle de la tech
+[00:00:22] et encore et toujours Jean-Baptiste.
+[00:00:24] Jean-Baptiste
+[00:00:25] salut.
+[00:00:25] Salut. Très bien.
+[00:00:26] Président de Vidéolan toujours toujours
+[00:00:29] j'ai pas fait virer en tout cas depuis
+[00:00:30] la semaine dernière.
+[00:00:30] Tour C de Kyber
+[00:00:31] toujours si haut de Kyber
+[00:00:32] toujours à la tête de 10 start-up. C'est
+[00:00:34] ça. Pas la tête mais que tu les as créé.
+[00:00:36] Non, j'ai créé j'ai créé 10 boîtes mais
+[00:00:37] il y en a plein. C'est pas des start-up,
+[00:00:38] c'est des petites boîtes quoi en fait tu
+[00:00:40] sais. Parfois tu peux créer des boîtes
+[00:00:41] qui sont pas des start-up.
+[00:00:42] Je crois pas. Je crois pas. Ben
+[00:00:43] si tu vois tu démarres, tu as une petite
+[00:00:45] idée, tu as un petit business et cetera.
+[00:00:47] Tu vois, il y a même j'ai même des SCI
+[00:00:48] qui gère des immeubles, tu vois. C'est
+[00:00:49] c'est c'est pas forcément des start-up,
+[00:00:51] tu vois. C'est pas ça pas comme but de
+[00:00:53] grossir.
+[00:00:54] Moi, je comprends pas. Je comprends pas.
+[00:00:56] Alors attends incroyable on peut même
+[00:00:58] faire des startup bout de frapper sans
+[00:01:00] lever des fonds. On va on va enchaîner
+[00:01:04] déjà il nous met de mauvaise humeur.
+[00:01:05] Steve Steve Morin donc CEO ZDML
+[00:01:08] CDML
+[00:01:08] ouai
+[00:01:11] voilà et or ZML si tu es aux États-Unis
+[00:01:14] ZML et on est encore chez toi hein.
+[00:01:15] Ouais ouais ouais on a pas bougé. Euh
+[00:01:18] tu me déménages pas toutes les semaines
+[00:01:19] toi ? Je j'essae, j'évite. C'est chiant
+[00:01:21] la logistique inter car c'est quand même
+[00:01:23] chiant à trouver.
+[00:01:25] Oui, à trouver. Puis voilà, à bouger.
+[00:01:26] Ouais. Ouais. Enfin, du coup, toujours
+[00:01:28] évidemment
+[00:01:30] et content de vous retrouver les
+[00:01:31] copains.
+[00:01:31] Et ben content de vous retrouver
+[00:01:32] également d'aujourd'hui, on va parler de
+[00:01:34] comment le code met le réel en pls
+[00:01:37] euh parce que
+[00:01:38] en pls
+[00:01:38] en pls en j'espère que tu as les
+[00:01:40] explications pour les les gens qui ont
+[00:01:42] plus de 40. Ça veut dire position
+[00:01:43] latérale de sécurité.
+[00:01:44] OK. Boomer.
+[00:01:45] OK. Ouais.
+[00:01:46] Comment le code Mel en PLS avec bah
+[00:01:48] cette semaine, il s'est passé plusieurs
+[00:01:49] trucs. On a eu des avions cloués au sol
+[00:01:51] à cause de software. Il y a toujours le
+[00:01:54] cas des voitures autonomes. Là, on a il
+[00:01:56] y a eu des sujets cette semaine encore.
+[00:01:58] Il y a eu il y a encore des hôpitaux qui
+[00:01:59] se font hackés à cause de software qui
+[00:02:01] est pas qui est pas résilient. Et puis
+[00:02:03] on a la succession des sujets cloud
+[00:02:07] infra avec encore des géants qui
+[00:02:10] tombent. Donc on va parler de ça. Euh et
+[00:02:13] moi d'ailleurs on va commencer parce que
+[00:02:15] moi j'ai gagné 300 € grâce à grâce à une
+[00:02:16] faille logiciel. Alors c'est pas un bug
+[00:02:18] bounty, j'ai pas trouvé une faille mais
+[00:02:20] je devais prendre un vol euh mar euh
+[00:02:22] Paris-Marseille vendredi dernier
+[00:02:24] et mon A320 était cloué au sol à cause
+[00:02:27] bah justement d'un logiciel qui était
+[00:02:29] euh qui était euh par
+[00:02:31] c'est quand même une sacrée histoire
+[00:02:32] cette histoire de de d'avion. Et euh
+[00:02:36] alors là quand on parle quand même d'un
+[00:02:37] alignement d'étoiles he au sens propre
+[00:02:39] ou figuré, on est quand même dans un
+[00:02:41] très bel alignement d'étoiles. Euh c'est
+[00:02:43] quand même assez compliqué à prévoir ce
+[00:02:46] genre de de truc. Finalement, il y a pas
+[00:02:48] eu de mort.
+[00:02:49] Qu'est-ce qui s'est passé exactement ?
+[00:02:51] et ben des radiations solaires non
+[00:02:53] seulement ont perturbé donc le les
+[00:02:56] systèmes de contrôle de l'avion, mais
+[00:02:58] alors on imaginerait quand même qu'il y
+[00:02:59] a quand même des systèmes de de
+[00:03:00] résilience euh de correction d'erreur de
+[00:03:03] vérification des commandes. Et alors
+[00:03:05] quand même le truc qui est quand même
+[00:03:06] fou c'est que non seulement ça a
+[00:03:08] corrompu donc la commande mais ça a
+[00:03:09] aussi corrompu manifestement c'est c'est
+[00:03:12] des éruptions solaires quoi. C'est un
+[00:03:14] flux fait par une éruption solaire parce
+[00:03:16] qu'en ce moment il y a pas mal
+[00:03:17] d'activités solaires et donc ça veut
+[00:03:18] dire qu'il y a un truc qui est scolaire
+[00:03:20] [rires] des activités il y a des
+[00:03:21] activité scolaire aussi
+[00:03:23] aussi. Ouais mais donc ça veut dire tu
+[00:03:25] gen éruption solaire ça fait un burst
+[00:03:27] qui est arrivé et l'avion le calculateur
+[00:03:29] de de
+[00:03:30] apparemment ce sera sur la comm ce
+[00:03:31] serait sur les donc les réseaux qui
+[00:03:33] auraient
+[00:03:34] et donc là c'était en octobre et c'est
+[00:03:35] c'était c'était Jet Blue. Le logiciel
+[00:03:37] qui était euh qui était entre guillemets
+[00:03:39] soumis au vent solaire et qui pouvait
+[00:03:40] perturber. C'est pas logiciel pardon
+[00:03:43] logiciel était perturbé par les vent
+[00:03:44] solaires, tu vois. Euh voilà, donc il y
+[00:03:46] avait des bits qui pouvaient changer euh
+[00:03:48] et ce et ce qui faisait que le logiciel
+[00:03:49] était perturbé. Mais surtout c'est dû à
+[00:03:51] un calculateur, le Elac qui gère les
+[00:03:54] aileres et la descente qui doit
+[00:03:55] normalement être vérifié par deux autres
+[00:03:57] calculateurs qui a buggé et qui a forcé
+[00:03:59] la descente et ça fait une réaction en
+[00:04:00] chaîne.
+[00:04:00] En fait, c'est assez rigolo parce que à
+[00:04:02] chaque fois moi ça me fait penser à
+[00:04:04] Minority Report. En fait, c'est euh
+[00:04:06] c'est euh un film euh bon euh
+[00:04:08] divertissant ou pas, mais en fait qui a
+[00:04:09] un un un film hyper important, c'est euh
+[00:04:12] dans ce qu'on appelle l'informatique
+[00:04:14] distribuée, c'est euh l'élection du
+[00:04:15] chef. C'estàd qu'en fait là, on est
+[00:04:17] voilà, donc là on est trois
+[00:04:19] qui est le chef. Alors pour pour info,
+[00:04:22] dans les avions souvent les systèmes
+[00:04:23] sont renondés trois fois en particulier
+[00:04:25] pour ça.
+[00:04:25] Exement et notamment en fait ce que tu
+[00:04:27] fais c'est que tu as trois systèmes
+[00:04:28] indépendants et que tu fais le mix des
+[00:04:30] trois pour savoir bah globalement tu
+[00:04:33] espères quand même que les les
+[00:04:35] majoritaires sont d'accord
+[00:04:36] dans le film Minority Report en fait ce
+[00:04:38] qui est les deux systèmes. Enfin il y a
+[00:04:40] deux systèmes. En fait ils sont jumeaux
+[00:04:42] donc en fait ils travaillent ensemble
+[00:04:43] donc en fait ils ont raison ensemble et
+[00:04:45] ils ont tort ensemble. Donc en fait
+[00:04:46] l'idée c'est queils sont trouvés
+[00:04:48] seulement avec deux personnes au lieu d'
+[00:04:49] en avoir trois. L'avion devait devait il
+[00:04:51] a chuté immédiatement d'un coup et donc
+[00:04:52] ils ont eu extrêmement peur. Ils ont
+[00:04:54] atterri tout de suite, ils sont dit si
+[00:04:55] çaour
+[00:04:57] si ça arrive deux fois c'est compliqué.
+[00:04:59] Et donc ils ont essayé de comprendre
+[00:05:00] d'où venait le bug. Et donc le bug, ça
+[00:05:02] venait que ben justement le logiciel
+[00:05:04] lui, il est censé avoir fail safe, il
+[00:05:06] est censé avoir euh quand la correction
+[00:05:09] d'erreur quand il est corrompu et la
+[00:05:11] correction d'erreur, elle fait des
+[00:05:12] erreurs. Et donc ils ont commencé à
+[00:05:13] flipper, donc ils ont arrêté tous les
+[00:05:14] avions. Vraiment, on est quand même dans
+[00:05:15] dans le domaine du pas de chance, c'est
+[00:05:17] que les deux choses soient impactées.
+[00:05:19] C'est
+[00:05:19] en même temps. Ouais, c'est quand même
+[00:05:20] pas de chance. Bah par contre
+[00:05:21] c'est c'est le comment dire c'est le le
+[00:05:23] loi de Murphy, hein.
+[00:05:25] Absolument.
+[00:05:26] Si ça a pu arriver, c'est que ça devait
+[00:05:28] arriver. Et d'ailleurs, c'est pour ça
+[00:05:28] que quand ils ont il y a 6200 avions et
+[00:05:31] ils ont dit ils pouvaient quasiment tout
+[00:05:32] patcher en logiciel et ça durait
+[00:05:34] quelques heures. Donc minutes 15 minutes
+[00:05:37] par avion
+[00:05:37] 15 minutes par avant. OK.
+[00:05:38] Mais donc ça ve donc ça veut dire tu
+[00:05:40] dois la immobiliser 3 heur histoire de
+[00:05:41] patcher et cetera. Ouais, bien sûr. Mais
+[00:05:43] il y a des vidéos d'ailleurs sur
+[00:05:43] internet de gens qui le font. Mais pier
+[00:05:45] toême ton avion si tu as un Boeing en
+[00:05:48] pardon si tuas un AT chez toi. Alors moi
+[00:05:49] je suis allème moi je suis allé il y a
+[00:05:52] quelques semaines, je suis allé à
+[00:05:53] Toulouse, j'ai visité la la F la la bah
+[00:05:57] grosso l'usine des A350 et des A320 et
+[00:05:59] c'est assez rigolo de faire ça. Et en
+[00:06:01] fait la 320 c'est quand même l'avion le
+[00:06:03] plus vendu au monde. C'estàd que
+[00:06:04] historiquement il est énormément vendu.
+[00:06:06] Mais ce qui est rigolo c'est que ils
+[00:06:08] t'ont dit il y a quand même sur ces 6000
+[00:06:09] avions, il y en a 1000 où il va falloir
+[00:06:11] changer le hardware. Et puis quelques
+[00:06:13] heures après, ils ont dit en fait non,
+[00:06:14] on a trouvé un autre work around et donc
+[00:06:16] il y en a plus que 100 qui on été
+[00:06:17] vraiment immobilisés où j'imagine il
+[00:06:19] faut changer de calculateur parce qu'il
+[00:06:20] y a pas assez de capteurs ou et cetera.
+[00:06:22] Donc c'était ou le logiciel de
+[00:06:24] correction ou
+[00:06:25] quand il y avait eu le crash de Paris
+[00:06:26] Rio avec les sonds de Pito, ça y avait
+[00:06:27] pas aussi un sujet où ils avaient
+[00:06:29] plusieurs sondes mais en fait elles
+[00:06:30] étaient du mêmes numéros de série et
+[00:06:32] elle déconnait en même temps quand tu
+[00:06:33] fais du cloud en fait quand tu fais une
+[00:06:34] région tu fais 3 à Z quand tu fais de
+[00:06:37] l'objet
+[00:06:38] zone 3 data center c'est pas exact he
+[00:06:41] désolé mais c'est à peu près ça et et
+[00:06:43] d'ailleurs quand tu fais du stockage
+[00:06:44] objet en fait tu dis tu fais trois
+[00:06:45] réplica tu vois toujours parce que bah
+[00:06:47] quand tu as un qui te dit oui et qui dit
+[00:06:50] non bah
+[00:06:50] tu as un sujet de redondance et un sujet
+[00:06:51] de cohérence
+[00:06:55] et et le software donc c'est important,
+[00:06:56] ça impacte la vie de tous les jours
+[00:06:57] parce que je sais pas si vous vous
+[00:06:58] souvenez mais le il y avait un 737 max
+[00:07:02] je souviens bien deux même deux fois qui
+[00:07:04] sont crachés
+[00:07:05] voilà malheureusement deux crash en
+[00:07:06] moins de 6 mois pour une cause software.
+[00:07:08] Alors toujours c'est une cause hardware
+[00:07:11] et une cause software.
+[00:07:12] Non c'est une cause. Ils ont essayé de
+[00:07:13] truander de façon à ne pas avoir à
+[00:07:15] refaire les les certifications et
+[00:07:17] c'était du cost cutting. Euh donc les
+[00:07:20] 737, ils ont véritablement sur les 737
+[00:07:22] Max, ils ont vraiment déconné. Pour
+[00:07:24] donner le concept, ce que tu sais, mais
+[00:07:25] bien le logiciel qui déconne à la fin.
+[00:07:26] Mais
+[00:07:27] en fait, il voulait euh la 320 néo
+[00:07:29] arrivait et il consomme beaucoup moins
+[00:07:30] de il consomment beaucoup moins de
+[00:07:32] d'énergie.
+[00:07:32] Pourquoi ?
+[00:07:33] Pourquoi ? carbone. Donc en fait euh les
+[00:07:35] en fait les carlingues des à 380 350
+[00:07:39] Dreamliner en fait ce sont en carbone
+[00:07:40] donc c'est du du sorte de composite euh
+[00:07:42] donc c'est plus léger et euh la 320 néo
+[00:07:45] en fait il a une partie c'est pas autant
+[00:07:47] du carbone mais c'est un peu. Et le
+[00:07:49] deuxième truc c'est qu'en fait c'est euh
+[00:07:51] tous les mecs qui font de l'informatique
+[00:07:52] connaissent. Tu mets un ventilo plus
+[00:07:53] gros, il tourne plus lentement et il
+[00:07:55] consomment moins. Mais il faut avoir
+[00:07:56] plus de place. Et ben sur les A320 c'est
+[00:07:58] la même chose en fait. tu maintenant les
+[00:08:00] avions des des moteurs parce qu'en fait
+[00:08:02] tu achètes euh les moteurs à côté de ton
+[00:08:03] avion, ils sont plus gros. Or le 737 en
+[00:08:06] fait c'est un avion si tu le regarde, il
+[00:08:07] est assez rigolo, il est très très
+[00:08:08] proche du sol donc en fait il pouvait
+[00:08:10] pas mettre des des moteurs et donc ils
+[00:08:13] ont déplacé les moteurs vers l'avant de
+[00:08:15] l'aile et là ils ont changé le centre de
+[00:08:17] gravité et donc ils ont changé en fait
+[00:08:19] la façon dont réagit le manche
+[00:08:21] et en fait l'avion il piquait légèrement
+[00:08:22] vers le haut à cause de la la portance
+[00:08:25] des moteurs qui étaient légèrement vers
+[00:08:26] l'avant et vers le haut. Il portait
+[00:08:28] dessus et donc ils ont fait un logiciel
+[00:08:29] pour artificiellement faire baisser le
+[00:08:31] piquer le nez vers le bas. Mais ce
+[00:08:33] qu'ils auraient dû faire c'est qu'ils
+[00:08:35] auraient dû prévenir les pilotes et
+[00:08:36] faire du retraining de tous les pilotes
+[00:08:38] et notamment comment désactiver ce ce
+[00:08:41] correcteur.
+[00:08:42] Et ils ne l'ont pas fait parce que sinon
+[00:08:44] ça aurait coûté très très cher et leur
+[00:08:45] but c'était de faire un concurrent à la
+[00:08:46] 320 rapidement. Donc en fait ils ont
+[00:08:49] caché le le caca du chat sous le tapis
+[00:08:51] littéralement. Et en fait d'ailleurs il
+[00:08:53] y avait c'était sous mais si c'était
+[00:08:54] sous une trappe et donc en fait ce qui
+[00:08:56] se passe c'est que les mecs n'étaient
+[00:08:58] pas au courant et donc l'avion se met à
+[00:09:00] piquer et ils n'ont pas réussi à
+[00:09:01] désactiver ce MK. Une des raisons
+[00:09:03] c'était que les trainings étaient en
+[00:09:04] ligne et que tu sais comme beaucoup de
+[00:09:05] training dans plein de grands groupes,
+[00:09:06] tu fais next,
+[00:09:08] tu vois, tu as pas le droit de quitter
+[00:09:09] le truc, faut être devant l'écran. Mais
+[00:09:10] bon, tu regardes Netflix à côté. Mais
+[00:09:12] c'est pas un vrai, c'était pas un vrai
+[00:09:13] training et justement, il voulait éviter
+[00:09:15] une recertification parce que ça Ouais,
+[00:09:17] voilà, c'est
+[00:09:17] parce que ça coûtait très cher. Donc
+[00:09:18] c'est pas la même histoire quand même.
+[00:09:20] Mais c'est vrai qu'à la fin, c'est un
+[00:09:21] logiciel qui impacte les avion. Tu
+[00:09:23] imagine, tu fais un tu fais un truc
+[00:09:25] hardware, tu fais de la physique. C'est
+[00:09:27] de la physique. L'avion, il est pas
+[00:09:28] censé il est pas censé piquer vers le
+[00:09:31] haut. Tu fais un logiciel pour le faire
+[00:09:32] piquer vers le bas. Si tu veux, what
+[00:09:34] could go wrong, tu vois ? What could go
+[00:09:35] wrong ? Tu as un truc logiciel qui te
+[00:09:36] fait artificiellement descendre euh tu
+[00:09:39] vois en pleine nuit, dans le noir. Tu
+[00:09:40] vois, c'est
+[00:09:40] encore une fois le le logiciel euh voilà
+[00:09:44] dirige le monde entier et euh voilà,
+[00:09:47] c'est quand même assez particulier de
+[00:09:48] voir qu'il y a des externalités. parle
+[00:09:50] quand même de morts euh centaines de
+[00:09:52] morts
+[00:09:52] centaines de morts
+[00:09:54] de crash et et un mec de chez Airbus me
+[00:09:56] disait que
+[00:09:58] le Yata et tous les systèmes de de
+[00:10:02] surveillance de la sécurité dans les
+[00:10:03] avions me disait que chaque modèle
+[00:10:05] d'avion il compte le nombre de
+[00:10:06] kilomètres et le nombre d'accidents et
+[00:10:08] donc ils ont une aiguille tu vois ils
+[00:10:09] ont un trackur
+[00:10:09] ou tant qu'on est en dessous
+[00:10:10] et donc tant qu'on est en dessous ça va
+[00:10:11] don un accident c'est monté mais deux en
+[00:10:13] moins de 6 mois genre il m'a dit c'est
+[00:10:14] immédiat c'est pour ça qu'ils avaient
+[00:10:16] mis tous les avions sur le sol et
+[00:10:18] franchement Airbus Ils ont ils ont
+[00:10:20] beaucoup joué là-dessus depuis quelques
+[00:10:21] années sur Airbus, nous il y a pas de
+[00:10:22] souci Airbus, on est bon. Non, mais là,
+[00:10:24] c'est vrai que moi je pense quand même
+[00:10:25] que c'est euh à cause de cette histoire
+[00:10:27] de 737 Max que Airbus a une a une
+[00:10:30] ouverture parce que là, tu vois, c'est
+[00:10:31] quasiment Airbus qui racontait "On a un
+[00:10:33] problème sur notre avion et ils
+[00:10:34] expliquaient tout et euh enfin, tu vois,
+[00:10:36] c'était public quasiment donc euh il y a
+[00:10:38] un vrai changement euh mais c'est vrai
+[00:10:40] que bah
+[00:10:40] c'est de la super précaution quoi."
+[00:10:42] Alors, puisqu'on parle de logiciel en
+[00:10:43] avionique, c'est assez intéressant parce
+[00:10:44] qu'en fait, ils utilisent pas forcément
+[00:10:46] les mêmes langages de programmation dans
+[00:10:47] l'avionique que nous, quoi. Et en fait
+[00:10:49] notamment
+[00:10:50] c'est pas du c'est pas du trip, c'est
+[00:10:52] pas du zig.
+[00:10:53] Non parce qu'en fait tu vois quand tu
+[00:10:54] fais Non, alors non plus mais tu vois tu
+[00:10:55] fais d'abord en fait c'est du temps réel
+[00:10:57] donc tu fais pas de garbage collector
+[00:10:59] parce que ben en fait
+[00:11:00] que voilà garbage collector
+[00:11:01] nous allons essayer d'apprendre un mot.
+[00:11:03] Ce mot nous ne le connaissons pas ni
+[00:11:05] vous ni.
+[00:11:07] Cependant nous allons essayer de
+[00:11:08] l'apprendre ensemble mesdames et
+[00:11:09] messieurs. Alors
+[00:11:11] c'est ton nettoyeur c'est ton ramasse
+[00:11:12] miette en français d'ailleurs selon
+[00:11:13] l'académie française.
+[00:11:14] C'est un truc qui qui nettoie un peu ce
+[00:11:15] que ça nettoie la mémoire. Voilà ça ça
+[00:11:17] nettoie un peu la mémoire que tu as
+[00:11:18] àoué. Et donc il faut régulièrement en
+[00:11:21] fait tu arrêtes ton code et ça passe et
+[00:11:23] ça et ça vérifie un peu tout. Alors que
+[00:11:25] quand tu es dans les langages plus bas
+[00:11:26] niveau comme du C, du Zic, du Rust,
+[00:11:28] c'est toi qui gère ta mémoire mais tu es
+[00:11:30] humain et donc quand tu fais n'importe
+[00:11:31] quoi, c'est quand ton programme crache.
+[00:11:33] Le problème c'est que quand tu as un
+[00:11:33] avion, tu as pas envie qu'il crache.
+[00:11:34] Donc ils utilisent d'autres langages qui
+[00:11:37] sont soit dérivés des mêmes langages,
+[00:11:38] soit des customs, notamment un truc qui
+[00:11:40] s'appelle l'ADA
+[00:11:42] et qui est fait justement pour des
+[00:11:43] systèmes où qui onont pas le droit de se
+[00:11:45] planter quoi.
+[00:11:46] Surtout tu as besoin de prouver que ça
+[00:11:47] peut pas se planter.
+[00:11:48] C'est ça. C'est qu'en fait tu peux
+[00:11:49] mathématiquement prouver que ton
+[00:11:51] logiciel, ton programme il est il est il
+[00:11:54] est il va fonctionner quoi. Microsoft
+[00:11:56] sait pas utiliser ça.
+[00:11:58] Hop là comme ça. Prends-toi prends-toi
+[00:12:00] ça dans la tête Microsoft. Non mais donc
+[00:12:02] les ordinateur enfin les avions c'est
+[00:12:04] des ordinateurs qui volent maintenant.
+[00:12:05] Enfin moi je crois le mec d'irbus me
+[00:12:07] disait quand un avion atterrit c'est
+[00:12:08] genre 20 Go de données qui sont transmis
+[00:12:09] immédiatement. Un Airbus à 350, c'est
+[00:12:12] 250000 capteurs. Enfin, tu vois des truc
+[00:12:14] mais tout est un ordinateur aujourd'hui.
+[00:12:15] Ouais. Bah ouais. Ouis. C'est bien le
+[00:12:17] problème.
+[00:12:17] La clim est un ordinateur. Euh
+[00:12:19] enfin quand je mange mais quand je fais
+[00:12:20] mes pattes, j'ai pas besoin
+[00:12:21] d'ordinateur.
+[00:12:21] Moi je mange des PCB, tu fais ce que tu
+[00:12:23] veux. Tu pas thermomix parce que tu n'as
+[00:12:24] pas un thermomix.
+[00:12:25] C'est pas un thermomix. Ce confirme
+[00:12:26] effectivement.
+[00:12:26] Ouais. Voilà. Mais c un thermomix 1600
+[00:12:28] balles. Tu euh Non non mais donc
+[00:12:31] vraiment on voit que ça touche ça ça ça
+[00:12:33] ça touche le réel parce que et ben c'est
+[00:12:36] une bataille software quoi. Au final
+[00:12:37] c'est une bataille software
+[00:12:38] et pas seulement. C'est aussi parfois
+[00:12:39] une bataille d'infrastructure quoi.
+[00:12:41] C'est pas juste le software, c'est où
+[00:12:42] tourne le software, comment il
+[00:12:43] fonctionne. Et en fait aujourd'hui où
+[00:12:46] maintenant on va avoir tous les software
+[00:12:47] qui vont utiliser un des modèles DIIA
+[00:12:49] qui sont pas des boîtes noires mais en
+[00:12:51] tout cas enfin c'est c'est un réseau de
+[00:12:52] neurone, tu sais pas exactement comment
+[00:12:53] il a été programmé comme et cetera. Donc
+[00:12:55] tuas tu as un vrai sujet de de
+[00:12:56] résilience de comment il fonctionne et
+[00:12:58] moi je me rappelle que les mecs d'Airbus
+[00:12:59] me disaient le problème c'est qu'on vend
+[00:13:00] nos avions c'est un achat une seule
+[00:13:02] fois. Comment on garde le lien avec les
+[00:13:04] clients derrière ? Vous avez fait Airbus
+[00:13:05] Skywise à l'époque, on s'était sur pas
+[00:13:07] l'entir donc quelque part tant mieux que
+[00:13:09] c'est le projet foiré. Mais le truc
+[00:13:12] c'était que il voulaient mettre
+[00:13:14] tellement de logiciels queils avaient du
+[00:13:16] service et de l'abonnement après la
+[00:13:18] vente pour garder le lien avec la
+[00:13:21] compagne Ran qui l'avait acheté.
+[00:13:22] Mais d'ailleurs c'est pas la vente,
+[00:13:23] c'est pas la moitié des services. Il y a
+[00:13:24] pas BMW où tu dois acheter payer payer
+[00:13:28] une subscription pour avoir pour ton ton
+[00:13:32] siège chauffant. C'est pas ça que les
+[00:13:33] BMW avaient rajouté.
+[00:13:34] Ah je sais pas. Sur Tesla tu dois
+[00:13:36] l'acheter.
+[00:13:36] En tout cas, il y a il y a clairement un
+[00:13:38] un déplacement dans les chez les
+[00:13:39] constructeurs automobiles vers les
+[00:13:41] services d'abon par abonnement.
+[00:13:42] Mais d'ailleurs c'est toi avant tu achet
+[00:13:43] tes DVD maintenant tu payes ton Netflix.
+[00:13:45] avant tu acheté ta musique, maintenant
+[00:13:46] tu payes ton Spotify et en fait c'est
+[00:13:48] vrai que tu as de plus en plus
+[00:13:49] d'abonnements. C'est
+[00:13:49] Jérémy Rifkin en 2002, il avait fait un
+[00:13:51] livre la fin l'âge de l'accès. On a on
+[00:13:53] ne haa plus les trucs, on on ne payera
+[00:13:55] que des abonnements quoi. Après il y a
+[00:13:57] quand même un point intéressant avec
+[00:13:58] Boeing particulièrement parce que là on
+[00:13:59] parle quand même, il y avait aussi euh
+[00:14:02] la fameuse porte qui s'était
+[00:14:03] complètement euh
+[00:14:04] parce qu'elle avait pas été riftée,
+[00:14:05] hein, correctement.
+[00:14:05] Absolument. On parle quand même de
+[00:14:07] sujets un petit un peu important. Il y a
+[00:14:08] quand même un un point particulier avec
+[00:14:10] Boeing et particulièrement aux
+[00:14:11] États-Unis, c'est que ils sont
+[00:14:13] extrêmement dépendants de l'avion. Et
+[00:14:15] évidemment on se pose la question quand
+[00:14:16] tu mets à terre toute une fois on parle
+[00:14:18] de de peut-être je pas les chiffres mais
+[00:14:20] j'ai on va dire vu flight radar un ordre
+[00:14:23] de grandeur au moins que du du trafic
+[00:14:25] européen bah on parle quand même de dire
+[00:14:27] ok si on on met on met à terre tous les
+[00:14:29] avions, les gens se dépasseront quand
+[00:14:31] même ils prendront la voiture il y aura
+[00:14:32] des accidents et donc quelles sont les
+[00:14:33] externalités et comment on pèse la
+[00:14:35] balance c'est pas une question simple
+[00:14:37] et d'ailleurs Airbus c'était un vrai
+[00:14:38] problème parce que ça a été annoncé
+[00:14:40] pendant le weekend de Thanksgiving qui
+[00:14:41] est le moment aux États-Unis où tout le
+[00:14:43] monde prend l'avion Et vraiment c'est
+[00:14:45] c'est
+[00:14:45] il y a des vidéos incroyables de bouchon
+[00:14:47] énormes vers les aéroports. En c'est
+[00:14:49] tous les ans cela et moi ben parce que
+[00:14:52] vous savez en Europe il y a une il y a
+[00:14:53] une loi qui fait qu'en sorte que s'il y
+[00:14:54] a un un une compagnie aérienne a plus de
+[00:14:57] 3 heures de retard sur un vol, tu
+[00:14:58] indemnisé ou si le vol est annulé, tu
+[00:15:00] indemnisé donc voilà moi je Mais tu sais
+[00:15:02] que ça va changer parce que l'Europe est
+[00:15:04] l'Europe est en train de revenir en
+[00:15:05] arrière sur ce tru là.
+[00:15:06] J'espère avoir mes 300 balles quoi. Mais
+[00:15:07] ouais récupère 300 balles là-bas [rires]
+[00:15:08] parce que sinon ça va pas ça va pas le
+[00:15:10] faire.
+[00:15:14] Donc voilà. Donc le code, bah ça ça
+[00:15:16] touche le hardware, ça touche les
+[00:15:17] avions, mais depuis quelques semaines,
+[00:15:20] on a des on a des gros soucis sur sur le
+[00:15:22] cloud quoi.
+[00:15:23] Ah oui, alors ça c'est assez rigolo
+[00:15:25] parce que en fait on a eu quand même
+[00:15:26] plusieurs plusieurs problèmes de Cloud
+[00:15:28] Flare, plusieurs problèmes de AWS. Alors
+[00:15:30] c AWS même le premier là. Le premier
+[00:15:32] Ouais, c'était c'était il y a quelques
+[00:15:33] semaines là c'est en fait donc AWS qui
+[00:15:35] est donc partout hein puisque c'est
+[00:15:37] quand même le premier le vrai c'est eux
+[00:15:38] qui ont inventé le cloud et surtout en
+[00:15:41] fait aux États-Unis faut savoir que dans
+[00:15:43] la en Virginie donc à côté de à côté de
+[00:15:47] Washington d'ici he pas l'état donc sur
+[00:15:49] l'est c'est vraiment le centre
+[00:15:50] d'Internet c'est le centre de tous les
+[00:15:52] data centers Hashley et cetera il y a
+[00:15:54] vraiment énormément de choses et c'est
+[00:15:56] la première la première région d'Aws en
+[00:15:59] fait elle est par là donc c'est AWS East
+[00:16:01] E
+[00:16:02] donc ça serait Falcon One
+[00:16:07] et donc pendant très longtemps en fait
+[00:16:08] quand tu vas sur la console en fait
+[00:16:10] c'est le défaut donc en fait quand tu
+[00:16:11] sais pas bah en fait et donc il y a
+[00:16:13] beaucoup de services qui sont un peu
+[00:16:14] trop le défaut c'est dans le sens celui
+[00:16:15] qui est le premier à cliquer le premier
+[00:16:17] premier le premier document le premier
+[00:16:19] c'est le premier et donc ben il y a
+[00:16:22] beaucoup de gens qui ont beaucoup trop
+[00:16:23] d'informations là et il y a eu un
+[00:16:24] problème euh chez dans cette région et
+[00:16:27] ça a fait tomber énormément de services
+[00:16:30] et C'est quoi ? C'était Slack qui
+[00:16:31] marchait plus, Snapchat qui marchait
+[00:16:32] plus. Puis c'est compliqué parce que
+[00:16:34] c'est la région qui est un petit peu à
+[00:16:35] mi-chemin entre la côte ouest, l'Europe
+[00:16:38] quand on va être un petit peu sans se
+[00:16:40] prendre la tête, on veut voilà taper
+[00:16:42] large, c'est pas débile de de d'utiliser
+[00:16:45] UST.
+[00:16:46] Ouais, c'est la moins chère en plus.
+[00:16:48] Et ben et du coup historiquement ben
+[00:16:49] ancestralement c'est devenu aussi par la
+[00:16:51] moins cher, c'est la mieux connectée et
+[00:16:53] cetera. Enfin, c'est celle qui est dans
+[00:16:54] la doc, c'est le déf. un très encouragé
+[00:16:57] quoi.
+[00:16:57] Et donc là effectivement plus rien. Bah
+[00:16:59] surtout tu as perdu tu as perdu Slack,
+[00:17:01] tu as perdu toutes les toutes les tous
+[00:17:04] les gros services qui utilisent AWS et
+[00:17:07] donc c'est un peu rigolo, c'est quand tu
+[00:17:08] as dit "Ouais le cloud c'est génial
+[00:17:09] parce que tu vois c'est résilient, on
+[00:17:10] peut tout distribuer et de fait en fait
+[00:17:12] quand tu as un data center, une région
+[00:17:15] où tu as des problèmes de grosso modo de
+[00:17:17] gestion de base de données, tout tombe
+[00:17:19] et tout le monde est impacté. et 4
+[00:17:20] semaines après 3 semaines, Cloud Flir.
+[00:17:23] Alors, Cloud Flir en fait c'est euh
+[00:17:26] encore plus grave euh parce que les gens
+[00:17:29] ne connaissent pas Cloud FLIR. Que là,
+[00:17:30] je suis sûr ton auditeur, pas mal de
+[00:17:32] gens connaissent WS. Cloudfaire en fait,
+[00:17:33] il y a pas grand monde qui qui le
+[00:17:35] connaît. Cloudf c'est une c'est une une
+[00:17:37] très très belle boîte, je assez fans qui
+[00:17:40] a commencé en en te faisant un anti dos.
+[00:17:43] Donc c'est de la sécurité pour quand tu
+[00:17:45] as trop de gens qui viennent t'attaquer
+[00:17:47] des dos attaque par distribistribué.
+[00:17:54] C'est classe en français ça fait ça fait
+[00:17:56] très Aristo, tu vois. Ouais.
+[00:17:58] Et donc en fait donc ils prennent le
+[00:18:00] trafic pour toi et ils savent détecter.
+[00:18:02] Et en fait c'est souvent tu sais tu as
+[00:18:03] des sortes de capcha que tu vois sur
+[00:18:05] certains sites où ils savent bloquer.
+[00:18:07] Voilà d'ailleurs quand le mec qui te
+[00:18:09] fait chier êtes-vous un robot ou pas
+[00:18:10] tuar sur un site c'est cl quoi souvent
+[00:18:12] souvent c'est soit c'était Google avec
+[00:18:14] recapcha mais et c'est claire et ils
+[00:18:16] sont étendus en devenant un peu un CDN
+[00:18:18] donc pour te distribuer pour plein de
+[00:18:20] sites. qu'en fait il y a énormément de
+[00:18:21] sites qui utilisent cloud comme voilà en
+[00:18:25] frontal et
+[00:18:25] donc c'estàd que quand tu commences tu
+[00:18:27] vas parler à Cloudfir
+[00:18:28] et et donc c'est une grosse boîte mais
+[00:18:31] peu de gens connaissent et c'est surtout
+[00:18:32] c'est surtout un très bon service enfin
+[00:18:34] honnêtement très cher pas très cher pour
+[00:18:36] quelques dizaines d'euros ou absolument
+[00:18:38] non mais surtout enfin ils ont les
+[00:18:39] meilleurs ing réseaux au monde quo
+[00:18:41] franchement c'est incroyable
+[00:18:42] du coup oui
+[00:18:43] alors qu'en fait avant tu vois toutes
+[00:18:44] les RFC tu avais Cisco et Google là
+[00:18:47] toutes les RFC toutes les nouvelles
+[00:18:48] normes à chaque fois c'est cloud FL et
+[00:18:51] puis c'est une une boîte qui innove très
+[00:18:53] très vite avec des bloc posts, les
+[00:18:55] meilleurs block ever de toutes les les
+[00:18:57] boîtes.
+[00:18:58] Maintenant les meille leur blog post
+[00:18:59] c'est pourquoi on est tombé, comment on
+[00:19:00] est revenu. Alors voilà [rires] et en
+[00:19:02] plus c'est pas ça c'est qu'il y a eu
+[00:19:02] plus il y a eu plusieurs coupures. Il y
+[00:19:04] en a une, je sais plus, il y a un mois
+[00:19:05] et demi, il y en a eu la semaine
+[00:19:06] dernière, il y en a alors c'est leur
+[00:19:07] métier de pas tomber à clot fl surtout,
+[00:19:09] c'est assez inhabituel. C'estd que des
+[00:19:11] chutes AWS, on en a eu pas mal et là en
+[00:19:13] fait c'est comme si CL Fer on en a
+[00:19:14] jamais eu pendant 10 ans et là tout d'un
+[00:19:16] coup de tr quoi.
+[00:19:17] Moi ce genre de truc là m'intéresse
+[00:19:18] énormément euh parce que souvent en fait
+[00:19:21] c'est non
+[00:19:23] tuis bien parce que c'est un problème
+[00:19:25] d'incarnation
+[00:19:25] en fait. Il y a plusieurs déjà, mais il
+[00:19:27] y a plusieurs choses. Euh déjà la
+[00:19:29] première, c'est que souvent ce genre de
+[00:19:30] problème qui apparaissent un petit peu
+[00:19:32] profond euh ça laisse entrevoir un petit
+[00:19:35] peu on va dire la lumière à travers qui
+[00:19:36] brille quoi. Euh des fois c'est des
+[00:19:38] problèmes un petit peu organisationnel,
+[00:19:40] infrastructurel de la boîte en elle-même
+[00:19:43] de focus ou alors l'autre conway.
+[00:19:45] Exactement. Ou alors simplement on
+[00:19:46] s'aperçoit que la personne qui tenait 80
+[00:19:48] % du truc, bah elle en a ralbol. C'était
+[00:19:50] la performance review dont on parlait la
+[00:19:52] semaine dernière euh de trop et elle se
+[00:19:55] tire.
+[00:19:56] On avance de 6 mois et petit à petit les
+[00:19:58] choses commencent à se détériorer. Donc
+[00:19:59] on nimagine pas à quel point certaines
+[00:20:01] personnes des fois peuvent tenir à bout
+[00:20:02] de bras euh des systèmes aussi complexes
+[00:20:04] et que finalement bah ça reste pas un
+[00:20:06] problème de ressources mais un problème
+[00:20:08] de personne.
+[00:20:08] Moi je pense que c'est un problème de
+[00:20:09] l'IA avec les boîtes d'IA qui recrutent
+[00:20:12] tous les meilleurs gars qui arrivent et
+[00:20:13] résultat on les remplace par des MBA qui
+[00:20:15] sont des anciens Microsoft.
+[00:20:23] Je vais mettre mon chapeau en aluminium
+[00:20:24] parce que qu'est-ce qu'ils ont fait
+[00:20:25] Cloud Flir ? Je crois que c'était au
+[00:20:27] début de l'été, ils ont annoncé qu'ils
+[00:20:29] allaient officiellement bloquer les
+[00:20:31] bottes donc les crawers, donc les les
+[00:20:34] ceux qui parcourent internet pour les
+[00:20:35] trucs d'IA dans le but de protéger la
+[00:20:38] presse mondiale, hein. Donc et alors
+[00:20:42] est-ce que de là à dire que il y aurait
+[00:20:43] un lien ? Je ne sais pas. En tout cas,
+[00:20:45] ça me fait marrer de d'en parler. Moi,
+[00:20:47] j'ai été interviewé par le Wall Street
+[00:20:49] Journal il y a pas très longtemps sur ce
+[00:20:50] sujet là. C'est qu'en fait les les on a
+[00:20:52] un vrai problème dans les communautés
+[00:20:54] open source à cause des scrollers d'IA.
+[00:20:56] Parce que tu vois, on t'a été habitué à
+[00:20:58] avoir Google Bot et Zandex Box et Yandex
+[00:21:01] et cetera qui qui se comportait plutôt
+[00:21:03] bien.
+[00:21:04] Bien
+[00:21:05] là en fait les les crawers il y a ils
+[00:21:07] sont c'est c'est des sauvages quo
+[00:21:08] c'est le Far West. Ouais. et notamment
+[00:21:10] en fait des endroits comme euh GitLab,
+[00:21:14] donc là où tu as tout ton code, les
+[00:21:15] discussions et cetera pour créer des des
+[00:21:17] I de codes ou les forums, le forum de
+[00:21:19] Videolan où tu as des vrais humains qui
+[00:21:21] te racontent des problèmes et donc en
+[00:21:22] fait Redit en fait a vite compris a tout
+[00:21:24] bloqué et tout à monétiser. Donc c'est
+[00:21:26] pour ça que Redit a quand même pas mal
+[00:21:27] d'argent avec les trucs di mais en fait
+[00:21:29] pour les les questions d'opur c'est un
+[00:21:31] vrai problème. Nous on a toujours refusé
+[00:21:33] d'utiliser Cloudfare parce que c'est pas
+[00:21:34] open source mais c'est une vraie
+[00:21:35] question d'utiliser Cloudf justement
+[00:21:36] parce qu'ils ont dit on va arrêter les
+[00:21:38] bottes en gros il y a le il y a le il y
+[00:21:40] a le bon crawler [rires]
+[00:21:43] crawer craw le mauvais crawer par
+[00:21:45] exemple là plus tard que il y a une
+[00:21:46] semaine Zig
+[00:21:48] a annoncé que bah voilà ils se sont fait
+[00:21:50] détruire la tronche par un crawer de
+[00:21:52] chez Meta probablement pour pour Delia
+[00:21:55] et ils s'en sont aperçus évidemment 24
+[00:21:56] heures après. Heureusement, ils opèrent
+[00:21:58] leur propre infra. S'ils avaient été tr
+[00:22:00] leur coûter les crawers comme les
+[00:22:02] anciens, les moteurs de recherche, les
+[00:22:03] craquer
+[00:22:05] le truc,
+[00:22:05] ils sont plutôt respectueux. Les crawers
+[00:22:07] li c'est des criquets quoi.
+[00:22:09] Normalement, tuas que dal. Il y a des
+[00:22:11] robots. TXT qui te disent quoi faire et
+[00:22:13] ils les ignorent exprès.
+[00:22:15] Non mais c'est la 11e play d'Égypte les
+[00:22:16] crawleria mec. C'est ils arrivent, c'est
+[00:22:18] après les grenouilles, après les
+[00:22:19] criques, on revient au fait que ça
+[00:22:21] paraît quand même assez orthogonal
+[00:22:22] finalement au sujet profond de Lia qui
+[00:22:24] est par exemple ou de Chatbot mais à la
+[00:22:26] fin voilà
+[00:22:27] Cloud FL avait dit ça et c'est vrai que
+[00:22:28] quand Cloud Fair tombe euh ça fait très
+[00:22:32] mal très vite et surtout et ça c'est
+[00:22:34] important le la plupart du temps tous
+[00:22:36] ces incidents ils sont résolus en une
+[00:22:39] minute 2 minutes mais en fait c'est
+[00:22:41] c'est des effets de cascade. C'estd
+[00:22:42] qu'en fait
+[00:22:44] il faut revenir en arrière, il faut que
+[00:22:46] les configurations se propagent. Donc tu
+[00:22:48] vois par exemple en réseau, en fait tu
+[00:22:49] fais une configuration sur un routeur et
+[00:22:51] ben en fait ou en DNS et en fait ton DNS
+[00:22:54] c'est pas push, c'est tout le monde qui
+[00:22:56] vient se synchroniser. Donc en fait si
+[00:22:58] quelqu'un a pris la mauvaise la mauvaise
+[00:23:00] synchronisation bah il va falloir
+[00:23:02] attendre la prochaine fois où il va
+[00:23:03] sechroniser. Et donc c'est pour ça que
+[00:23:05] souvent ces incidents durent. Moi j'en
+[00:23:07] ai vu dans des Ouais. 30 secondes,
+[00:23:10] quelques minutes, 5 minutes, tu
+[00:23:12] rivertes, tu remets la bonne confe mais
+[00:23:13] le temps
+[00:23:15] le redémarrage euh peut prendre
+[00:23:17] plusieurs heures.
+[00:23:21] Et donc souvent d'ailleurs dans dans
+[00:23:22] l'informatique moderne, les gens se
+[00:23:24] rendent pas compte c'est que tu n'éteins
+[00:23:26] pas un système, tu n'éteins plus un
+[00:23:27] système. Tu vois les super calculateurs
+[00:23:29] d'entraînement d'IA, tu éteins pas tout
+[00:23:30] en fait. Tu éteins des nodes, tu as des
+[00:23:32] failover et tu relances. parce que en
+[00:23:34] fait redémarrer intégralement même du
+[00:23:36] stockage un stockage de s péta en objet
+[00:23:38] c'est difficile à redémarrer parce que
+[00:23:40] tu sais pas comment ça va se ça va
+[00:23:42] fonctionner. Donc tu vois, tu fais des
+[00:23:43] mises à jour partielles sur certains
+[00:23:45] nœuds et cetera et ça c'est quelque
+[00:23:47] chose que tu vois pas qui te semble toi
+[00:23:49] tu dans le doute reboot hein, tu es sous
+[00:23:51] Windows, tu redémarres mais [rires] en
+[00:23:52] en sous mo pareil hein de toute façon on
+[00:23:54] refresh sur le site qui est déjà à la
+[00:23:56] gueule tu vois. Alors dis donc
+[00:23:58] Ah ouais et ça c'est aussi un autre truc
+[00:24:00] c'est que quand ça marche pas les gens
+[00:24:01] réessayess
+[00:24:02] et donc en fait il rendent le truc
+[00:24:03] encore pire puisqueen fait à ce momentl
+[00:24:05] tu fais en fait un des dos distribué par
+[00:24:07] des humains.
+[00:24:08] Moi quand c'est un service j'aime pas
+[00:24:09] j'aurais essayie [rires]
+[00:24:10] c'est les gens comme moi qui les gens
+[00:24:11] comme moi qui se réveillent après
+[00:24:12] hein. Et voilà bah je ça tant mieux et
+[00:24:14] je clique aussi sur les les pubad words
+[00:24:16] des boîtes que j'aime pas. [rires] C'est
+[00:24:17] notre histoire c'est notre histoire
+[00:24:19] c'est notre hisire. Tu es payé par les
+[00:24:20] boîtes parce que je te rappelle c'est de
+[00:24:20] la fraude.
+[00:24:21] C'est c'est de la fraude. Non
+[00:24:22] non, il le fait juste par voilà parce
+[00:24:24] qu'il est vindicatif c'est tout
+[00:24:26] il le fait voilà juste pour l'amour du
+[00:24:27] jeu pas pour le je truc et que je me
+[00:24:30] rappelle que je voulais pas y aller.
+[00:24:32] Donc donc c'est ça. Non mais donc le
+[00:24:34] donc le cloud il sait le fameux dans
+[00:24:35] toutes les confes il y a les mecs qui
+[00:24:36] ont les t-shirts. Le cloud c'est just
+[00:24:38] someone else computer tu vois. C'est
+[00:24:39] juste l'ordinateur de quelqu'un d'autre.
+[00:24:41] Mais parce qu'en fait l'infra derrière
+[00:24:42] elle est physique quoi.
+[00:24:43] Mais c'est hyper intéressant. Tu tu si
+[00:24:44] tu si tu regardes, on sort de 20 ans
+[00:24:47] grosso modo 15 20 ans modulo, comment on
+[00:24:49] comment on compte de cloud quelque chose
+[00:24:51] d'extrêmement devenu quelque chose
+[00:24:53] extrêmement désincarné, extrêmement
+[00:24:54] abstrait. Quand à l'époque on te
+[00:24:56] montrait, on parlait du cloud, au pire
+[00:24:58] on te montrait des data center, on te
+[00:25:00] montrait des rangées de machines, on te
+[00:25:01] montrait les allées. Depuis de peut-être
+[00:25:04] de bonnes années avec particulièrement
+[00:25:06] avec on commence à te remontrer là les
+[00:25:08] machines elles-mêmes. Donc on te montre
+[00:25:10] une en te disant il y en a coûte trop
+[00:25:12] cher. Tu veux pas montrre qu'une quoi
+[00:25:15] comme l'URSS il montrait un seul truc et
+[00:25:17] il dit et ensuite il faisait des fakees
+[00:25:19] comme ça il disait regardez moi moi je
+[00:25:20] suis qu'il y a une réincarnation
+[00:25:22] finalement de de la réalité euh on a un
+[00:25:25] retour quelque part au bah oui c'est
+[00:25:27] quelque chose de physique c'est quelque
+[00:25:28] chose qui existe quelque part c'est
+[00:25:30] quelque chose qui est fait par des gens
+[00:25:32] forcé ou par choix ou par contrainte ça
+[00:25:35] c'est un vaste sujet mais en tout cas là
+[00:25:37] on se rend bien compte les pannes
+[00:25:39] qu'elles soient réseaux enfin j'ai quand
+[00:25:41] même des histoires tout Enfin voilà,
+[00:25:42] dans dans mon réseau des gens qui ont
+[00:25:44] vécu des histoires qui créent des data
+[00:25:45] centers, c'est quand même euh voilà le
+[00:25:47] le coup de pelle qui va pas bien et qui
+[00:25:49] coupe 2000 2000 clients, ça existe.
+[00:25:51] Là, il y a pas longtemps, il y a une
+[00:25:52] migration du 112, hein, du numéro
+[00:25:57] d'urgence euh qui qui est géré justement
+[00:26:01] et en partie chez Scalway avec une
+[00:26:03] migration. Et en fait là, c'est quand
+[00:26:05] c'est down, il y a des gens qui meurent,
+[00:26:07] tu vois. C'est plus quand c'est down, je
+[00:26:09] peux plus acheter ou je peux pas faire
+[00:26:10] ma qupt. Donc c'est c'est comme c'est
+[00:26:13] comme ton histoire d'avion, c'est que en
+[00:26:14] fait le enfin on arrive sur des cas où
+[00:26:17] ça va tuer des gens. Donc en fait avoir
+[00:26:19] des bonnes architectures distribuées
+[00:26:21] avec de la vraie redondance euh dans
+[00:26:24] l'avion tu peux pas trop avoir un autre
+[00:26:25] avion, tu peux pas cliquer et tout le
+[00:26:26] monde télétransporter dans l'avion d'un
+[00:26:27] côté.
+[00:26:27] Tu peux pas forquer l'avion et comme ça
+[00:26:28] tu deuxè
+[00:26:29] Ouais, c'est un peu nul hein.
+[00:26:30] Franchement, il pourrait mettre la
+[00:26:31] commande forte. Moi je fais du
+[00:26:31] parachute, ça vous regarde les copains.
+[00:26:34] Mais
+[00:26:34] mais quand tu pars en avion, tuamènes
+[00:26:36] avec ton parachute ou ben non parce que
+[00:26:38] du coup il faut payer bon. Ou
+[00:26:40] mais en avion sach que parachute parce
+[00:26:42] que j'ai posé la question une fois.
+[00:26:43] Non non tu peux le prendre. Ouais
+[00:26:44] en tu peux le prendre mais ce que veux
+[00:26:45] dire je fait
+[00:26:46] à 900 kmh tu sors brisé en tu un nuage
+[00:26:51] de 100
+[00:26:51] donc le parachute ser
+[00:26:52] par contre quand même peut-être petit
+[00:26:54] parce que tu vois tu parles du 112 quand
+[00:26:56] même enfin moi j'ai quand même envie de
+[00:26:57] souligner bravo aux gens qui opèrent ce
+[00:26:59] truc là parce que voà nous on fait des
+[00:27:00] trucs marrants on rigole si ça tombe ça
+[00:27:03] fait chier mais ça fait juste chier il y
+[00:27:06] a quand même des ordres de grandeur dans
+[00:27:07] les choses donc vraiment énorme respect
+[00:27:09] à des gens qui qui oprent ces systèmes
+[00:27:11] là parce que c'est pas la même.
+[00:27:14] Slack ça fait chier aussi.
+[00:27:16] Moi aussi. Ouais, toi aussi.
+[00:27:17] Non mais tu vois par exemple c'est la
+[00:27:18] remarque tu vois sur VLC quand m' quand
+[00:27:21] ça crache tu regardes pas ton film tu
+[00:27:22] redémarres c'est pas très grave. Bon
+[00:27:24] ça dépend quel film j'allais savoir
+[00:27:26] dépend quel filmpel film
+[00:27:27] parce que pilule rouge pilule bleue moi
+[00:27:29] je je
+[00:27:30] c'est quand même pas très très grave. Et
+[00:27:31] c'est vrai que on a ce problème là et
+[00:27:33] notamment les services critiques ont ce
+[00:27:35] problème là. c'est que aujourd'hui, tu
+[00:27:37] vois, tu veux faire un site web, tu fais
+[00:27:38] un npm install du moindre truc, tu tires
+[00:27:42] l'univers.
+[00:27:42] L'univers.
+[00:27:48] Et donc tuas ce qu'on appelle en fait
+[00:27:49] finalement ce qu'on appelle le le supply
+[00:27:53] chain en fait du du logiciel, c'est un
+[00:27:55] vrai problème. qu'en fait aujourd'hui le
+[00:27:57] moindre truc tire des gigas et des gigas
+[00:27:59] de et et tu pars tu as un truc en IA qui
+[00:28:02] utilise un truc sur P torche qui utilise
+[00:28:04] un truc sur CUDA tu as une distribué tu
+[00:28:06] as neuf bases de données et puis en tant
+[00:28:08] queingénieur et et tu tu es hyper
+[00:28:10] content les archives font des trucs
+[00:28:11] incroyables et moi très souvent j'ai vu
+[00:28:13] des cas où justement quand tu parles au
+[00:28:14] 112 tu peux parler des services
+[00:28:15] critiques et eux ils veulent le truc le
+[00:28:17] plus simple ils veulent une base donnée
+[00:28:19] tout simple un truc SQL et c'est une
+[00:28:21] bonne idée tu vois parce que quand tu as
+[00:28:24] de la vie en humaine en jeu et comme il
+[00:28:26] y a du logiciel maintenant partout,
+[00:28:27] c'est important.
+[00:28:28] C'est un enjeu de dépendance en fait.
+[00:28:30] C'est on a on est extrêmement dépendant
+[00:28:31] de plein de sociétés qui font des
+[00:28:33] logiciel.
+[00:28:33] Disons que ce dire qui est pas je pense
+[00:28:35] une mauvaise idée, se dire que il y a
+[00:28:37] des gens compétents, je je voilà je me
+[00:28:39] repose sur les épaules des de gens
+[00:28:41] extrêmement compétents, c'est pas
+[00:28:43] structurellement une mauvaise idée, mais
+[00:28:44] comme tout ça existe de la pousser trop
+[00:28:46] loin. On s'abstrait pas forcément de
+[00:28:48] comprendre comment les choses
+[00:28:48] fonctionnent. Évidemment, on doit
+[00:28:49] décider à quel moment on s'arrête, mais
+[00:28:53] quand on va trop loin, ça crée des
+[00:28:54] externalités qu'on avait pas forcément
+[00:28:56] prévu, quoi. Donc npm c'est un bon
+[00:28:59] exemple he le tu sais c'était la phrase
+[00:29:01] d'Andren là en 2011 là Softwareing the
+[00:29:03] world tu vois le le software déou
+[00:29:06] tu avais tu avais tu avais aussi la
+[00:29:07] blague en fait tu sais pas c'était alors
+[00:29:08] je sais pas ce que c'est vrai mais
+[00:29:09] c'était la blague de soit disant c'était
+[00:29:11] Bill Gates qui avait parlé au au PDG de
+[00:29:12] General Motors en disant si les voitures
+[00:29:15] évoluaient aussi vite que le logiciel
+[00:29:17] les voitures elles se elles feraient
+[00:29:18] elles elles fera elles iraient à la
+[00:29:20] vitesse de la lumière ell ferait 100 kg
+[00:29:22] et cetera et et le mec de Général Moteur
+[00:29:25] avait répondu "Ouais ouais mais en En
+[00:29:26] fait, moi j'ai pas un truc pour
+[00:29:29] redémarrer ma voiture quand elle marche
+[00:29:30] pas, j'ouvre la portière, je clique sur
+[00:29:32] un bouton et cetera. Donc tu vois, c'est
+[00:29:33] c'était c'était une c'était évidemment
+[00:29:35] c'est une une histoire folk clock, mais
+[00:29:37] c'est important de se rendre compte que
+[00:29:39] dans la quand tu es dans du logiciel qui
+[00:29:41] est dans la vie réelle, tes impacts, ils
+[00:29:43] sont important.
+[00:29:43] Le logiciel est quand même un
+[00:29:46] cas particulier quand même de
+[00:29:47] l'ingénierie pour ça. Clairement, on n
+[00:29:49] pas sur les mêmes temporalités, on n'est
+[00:29:50] pas sur les mêmes externalités. Voilà.
+[00:29:52] Ouais.
+[00:29:53] Ouais. Ça c'était la mantra duberg he go
+[00:29:55] fast and breathings.
+[00:29:56] En tout cas, c'est ce qui était écrit.
+[00:29:58] Ouais. Et mais tu sais que 12 ans après
+[00:29:59] là, il a fait "Go fast with stable
+[00:30:02] infrastructure." [rires]
+[00:30:03] C'est il a changé le mot en fait. Je
+[00:30:05] suis sur le marché parce que j'ai
+[00:30:06] milliard de heur, je suis coûtaé en
+[00:30:08] bourse donc breakings. Doucement,
+[00:30:09] doucement.
+[00:30:15] Donc moi justement, je voulais parler
+[00:30:16] aussi d'un logiciel qui a un impact sur
+[00:30:17] la vie des gens. C'est le logiciel c'est
+[00:30:18] le logiciel des hôpitaux. Euh depuis
+[00:30:20] quelques années, on a vraiment beaucoup
+[00:30:22] d'attaques sur les hôpitaux français,
+[00:30:24] européens. Euh et et ça a un vrai impact
+[00:30:26] puisquil y a eu récemment une attaque
+[00:30:28] euh sur un hôpital où on considère queil
+[00:30:29] y a eu un mort euh à cause des effets
+[00:30:31] euh de de du de l'attaque. On parle de
+[00:30:34] ransomware parce qu'en gros c'est des
+[00:30:35] demandes de rançon sur est-ce que je te
+[00:30:37] rends ton système, est-ce que je te
+[00:30:38] rends les données ? Est-ce que je fais
+[00:30:39] en sorte que qu'il tourne quoi ? Donc
+[00:30:41] les hôpitaux, ils ont des systèmes de
+[00:30:42] backup, que ce soit électrique quand ils
+[00:30:44] essaient de faire tomber le système, ils
+[00:30:45] ont des mais ils sont dépourvus quoi.
+[00:30:47] Ils ont pas de moyens. Ils ont pas Ils
+[00:30:48] ont des vieux logiciels qui sont pas mis
+[00:30:50] à jour. C'est souvent ça, c'est les
+[00:30:51] failles hein. C'est souvent des vieux
+[00:30:52] logiciels, ils connaissent les failles,
+[00:30:53] ils attaquent. Vous avez vous vous
+[00:30:54] connaissez des cas de
+[00:30:56] Bah moi j'en connais plein parce que
+[00:30:57] j'ai dans le membre de ma famille qui
+[00:30:59] était directeur d'hôpitaux. Donc euh et
+[00:31:01] en fait c'est il y a un problème en fait
+[00:31:03] euh c'est que plein de ce qu'on appelle
+[00:31:05] des dispositifs médicaux en fait c'est
+[00:31:07] une certification et en fait tu le mets
+[00:31:09] là et il reste pendant 20 ans 30 ans. Tu
+[00:31:12] vois tu vas pas changer ton truc ton
+[00:31:13] logiciel d'échographie euh parce que ça
+[00:31:15] vient dans une machine. Mais à un moment
+[00:31:17] quand même il y a quelqu'un qui le
+[00:31:17] connecte à internet et il tourne
+[00:31:18] toujours sous Windows 2000, sous Windows
+[00:31:20] XP. Il y a plein de failles de sécurité
+[00:31:21] et ça ça fait ça fait du botnet. Ils ont
+[00:31:25] finalement en fait il y a quand même une
+[00:31:26] sorte de cartel de cartel de de ce qu'on
+[00:31:29] appelle des ERP médicaux qui sont
+[00:31:31] vraiment des trucs absolument
+[00:31:32] catastrophiques qui sont vraiment fin
+[00:31:34] des années 90 mais c'est comme comme tu
+[00:31:37] as un système de certification c'est
+[00:31:38] très difficile de rentrer dedans.
+[00:31:39] C'est pas un domaine sexy hein pour
+[00:31:41] beaucoup mais voilà
+[00:31:43] ouais mais tu vois par exemple ils ont
+[00:31:43] ils ont des trucs qui s'appellent des
+[00:31:45] pax. C'est quoi un pax ? Donc c'est pas
+[00:31:46] le truc pour se marier, c'est du du
+[00:31:50] stockage en fait pour les radiologues.
+[00:31:52] Et en fait mais quand tu regardes le
+[00:31:55] prix du giga parce qu' ils te vendent
+[00:31:56] encore les disques au G1 mais tu
+[00:31:58] hallucines. C'estàd c'est pas c'est pas
+[00:32:00] trois fois plus cher, c'est 50 fois plus
+[00:32:01] cher. Bah ouais mais il faut être
+[00:32:02] dispositif médical, faut la
+[00:32:03] certification et cetera. Et donc il se
+[00:32:05] gave. Moi je me souviens que mon prof de
+[00:32:07] d'informatique, il me dit "Si faire de
+[00:32:08] l'informatique, de l'argent en
+[00:32:09] informatique, faites du médical ou
+[00:32:11] faites des start-up." Et en fait, c'est
+[00:32:13] un peu exagéré, mais c'est quand même
+[00:32:14] vrai. Et donc en fait, tu as pas
+[00:32:16] beaucoup de nouveaux d'entrant
+[00:32:18] et puis bah il y a une complexité
+[00:32:20] administrative importante.
+[00:32:21] Que voulez-vous le laisser passer à 38 ?
+[00:32:23] Il y avait une boîte comme ça euh alors
+[00:32:25] je dis avais parce que je je pense qu'il
+[00:32:26] existe encore qui s'appelle ou qui
+[00:32:28] s'appelait capsule euh dont le but
+[00:32:30] c'était de dire en fait voilà tous les
+[00:32:31] dispositifs médicaux euh donc pas
+[00:32:34] dispositifs en lui-même mais en tout cas
+[00:32:35] les logiciels qui permettent de les
+[00:32:36] gérer, c'est fragmenté, c'est un bordel,
+[00:32:39] on va essayer de s'interfacer pour un
+[00:32:41] petit peu mettre de l'ordre. Je crois
+[00:32:42] qu'elle été plutôt elle a été plutôt
+[00:32:45] beaucoup pas mal de succès. Il se trouve
+[00:32:47] que c'est des Français, tant mieux.
+[00:32:48] J'espère qu'ils existent toujours. Bah
+[00:32:50] j'espère aussi. Moi c'était un DSI d'un
+[00:32:52] hôpital qui me disait qu'en gros ils ont
+[00:32:53] pas l'argent pour acheter les dernières
+[00:32:54] versions. Donc ils restent sur les
+[00:32:56] anciennes versions des ERP des systèmes
+[00:32:58] et donc ils sont soumis au
+[00:32:59] c'est pas qu'ils ont pas l'argent c'est
+[00:33:00] qu'en fait les gens les trucs qu'on leur
+[00:33:02] vend sont hors de prix par rapport à ce
+[00:33:04] que ça vaut. Donc en fait c'est pas un
+[00:33:05] manque de moyens c'est
+[00:33:07] je ne suis pas pauvre je je peux juste
+[00:33:09] pas l'acheter.
+[00:33:09] Non [rires] mais c'est pas ça c'est
+[00:33:10] qu'en fait si les prix étaient comme
+[00:33:12] quasiment tout le reste du logiciel et
+[00:33:14] de l'informatique ça serait ils auraient
+[00:33:16] les capacités. C'est juste que en fait
+[00:33:18] oh, je vois un hôpital, oh je fais x
+[00:33:19] foiss 100, tu vois. Et et
+[00:33:20] après c'est c'est le c'est le tu sais
+[00:33:22] c'est le c'est le c'est la malédiction
+[00:33:24] du marché hyper régulé. Et du coup, je
+[00:33:27] vais pas dire niche parce qu'on parle
+[00:33:28] quand même de médical, c'est gros au
+[00:33:29] sens large, mais enfin c'est le voilà le
+[00:33:31] ticket d'entrée extrêmement difficile.
+[00:33:33] Il faut bien que tu comprends, je je
+[00:33:35] recoupe mes coûts un hôpital, il y a pas
+[00:33:37] 2 millions d'hôpital sur un site
+[00:33:39] d'hôpitaux. Absolument
+[00:33:41] d'hôpitaux
+[00:33:43] pardon.
+[00:33:43] Peppito.
+[00:33:44] Pepit.
+[00:33:47] [musique]
+[00:33:48] Il y a pas 2 millions d'hôpitaux en
+[00:33:49] France ou ou en Europe et ça crée quand
+[00:33:52] même voà des externalités qui sont un
+[00:33:53] petit très importante particulièrement
+[00:33:55] quand le logiciel bah voilà n'est pas
+[00:33:57] maintenu et après vu qu'il est pas
+[00:33:58] maintenu les dernières versions elles
+[00:33:59] sont pas mises à jour. On connaît
+[00:34:01] parfois les failles des anciennes
+[00:34:02] versions qui sont maintenues et donc les
+[00:34:04] mecs ils vont tester juste les s'ils
+[00:34:05] arrivent à trouver la version ils
+[00:34:07] testent avec la faille connue et ils y
+[00:34:08] vont quand même être sacrément enfin
+[00:34:10] voilà pour euh
+[00:34:11] avoir pas d'âme tu veux dire ouais ben
+[00:34:13] ouais c'est sûr aller attaquer un
+[00:34:14] hôpital faut pas avoir d'âme. Voilà,
+[00:34:21] manifestement, il y en a qui ont pas
+[00:34:23] Bah, je je suis d'accord. Je ne dirai
+[00:34:26] pas d'où viennent ces hackers, mais
+[00:34:27] voilà.
+[00:34:28] Mais en fait, en vrai, ils viennent de
+[00:34:29] partout. L'image que c'est un hackur
+[00:34:30] russe, c'est pas c'est pas russe
+[00:34:33] chinois, il y a ça vient
+[00:34:35] ça vient quand même de partout. Et c'est
+[00:34:38] vrai que et surtout avec les
+[00:34:39] cryptomonnaies souvent tu te dis bah
+[00:34:40] pour débloquer, tu es en cryptomonnaie,
+[00:34:42] qu'est-ce que tu fais ? Il y a quelques
+[00:34:43] années, il y avait TV5 qui a eu
+[00:34:45] exactement ce problème. Euh TV5de était
+[00:34:47] donc par contre une télé en fait était a
+[00:34:49] été shutdown euh par des hackurs et tu
+[00:34:52] vois et donc là tu peux diffuser de la
+[00:34:53] mauvaise information et pareil tu vois
+[00:34:54] si tu te mets à diffuser de la mauvaise
+[00:34:56] information comme dans ce podcast euh tu
+[00:34:58] vois tu as un impact, tu peux faire peur
+[00:34:59] aux gens, c'est c'est important. Donc
+[00:35:02] ouais, il y a ce problème de romware euh
+[00:35:06] il est compliqué à gérer parce qu'il
+[00:35:08] faut gérer toute ta dette. Euh si tu as
+[00:35:09] trois systèmes où ils sont tous
+[00:35:11] cohérents, bah c'est facile. Si tu as
+[00:35:12] des milliers de systèmes qu'hôpital
+[00:35:14] ou puis la dette la dette c'est facile
+[00:35:15] de l'avoir chez les autres hein. Euh
+[00:35:17] mais on en a tous. Donc il y a ça aussi
+[00:35:20] parce que du coup c'est facile de dire
+[00:35:21] oui euh les hôpitaux ils sont sur des
+[00:35:23] vieux trucs mais eux aussi ils ont des
+[00:35:24] les gens qui opèentr ces trucs là ont
+[00:35:25] des contraintes comme partout. Après DS
+[00:35:28] d'hôpitaux, ils sont trois hein. Ils
+[00:35:29] sont vérôés par du logiciel, ils sont tu
+[00:35:31] vois, ils ont ils ont ils ont pas de dev
+[00:35:33] en interne et tu vois et donc il ils
+[00:35:35] sont ils sont ils sont vraiment
+[00:35:36] dépendant dépendant de tout ça quoi.
+[00:35:38] Mais je l'ai pas vu de start-up qui
+[00:35:40] monte un hôpital c'estàdire qui dit "OK,
+[00:35:43] moi je vais en fait je vais avoir une
+[00:35:44] approche logicielle de l'hôpital." en
+[00:35:46] disant bah en fait le cœur de toute la
+[00:35:47] du finalement de de la vie du la vie du
+[00:35:50] patient tu vois du CRM du en disant bah
+[00:35:52] toute ta prise en charge elle va être
+[00:35:53] pensé comme une startup dans dans 10 ans
+[00:35:56] peut-être
+[00:35:56] il y a des il y a des il y a des alors
+[00:35:57] pas exactement l'hôpital mais il y a il
+[00:35:59] y a des tentatives on va dire des des
+[00:36:01] des rapprochements start-up euh slash
+[00:36:05] médicalisation constru gen tu il
+[00:36:07] construit une maison médicalisée comme
+[00:36:08] ça
+[00:36:09] il y a il y a quelque chose une start-up
+[00:36:10] dans le médical
+[00:36:11] allez [rires]
+[00:36:12] elle est derrière le pour finir sur
+[00:36:14] cyber j'ai juste Juste une question à te
+[00:36:16] poser. Ouais. Mais pour finir sur
+[00:36:17] l'aspect cyber, juste une question à te
+[00:36:18] poser à vous poser, c'est il y a un
+[00:36:20] adage qui dit que vraiment le but c'est
+[00:36:21] juste d'être plus protégé que que le que
+[00:36:24] le copain ou le collègue et qu'en gros
+[00:36:26] c'est un peu comme dans le vélo, faut
+[00:36:27] juste avoir un cadennac qui est plus
+[00:36:28] gros pour que les voleurs se disent
+[00:36:29] "Bah, j'irai plutôt à celui-là plutôt
+[00:36:30] qu'à l'autre qu". Alors ça a un peu
+[00:36:32] changé quand même parce qu'en fait
+[00:36:33] aujourd'hui tu vois quand même des
+[00:36:34] attaques qui sont ciblées sur certaines
+[00:36:35] infras, sur certaines entreprises. Euh
+[00:36:37] aujourd'hui euh il y a énormément
+[00:36:39] d'informations. Donc vraiment euh euh tu
+[00:36:42] vois de l'infosec euh vraiment la partie
+[00:36:44] récupération d'information euh fait que
+[00:36:46] bah en fait tu vas target un hôpital, tu
+[00:36:48] vois, tu as euh exprès parce que il est
+[00:36:50] critique et on a déjà vu ça dans des
+[00:36:52] infrastructures. On a vu ça d'abord des
+[00:36:54] attaques la la plus classique he c'était
+[00:36:56] Stocknets où donc justement les
+[00:36:58] gouvernements américains et israéliens
+[00:37:00] sont attaqués les centrifugeuses d'une
+[00:37:03] centrale en Iran en en tu vois donc
+[00:37:06] c'était vraiment très cé
+[00:37:07] en inondant tout infecté tout internet
+[00:37:10] mais il y avait une pelote qui était
+[00:37:11] spécifique. Aujourd'hui, en fait, tu as
+[00:37:13] de plus en plus de d'attaques qui sont
+[00:37:15] spécifiques et aujourd'hui, il y a un
+[00:37:16] petit problème qui est li que tu vas
+[00:37:18] pouvoir prendre un prendre un un verre
+[00:37:20] et cetera et le modifier très rapidement
+[00:37:22] pour avoir un
+[00:37:25] verre spécial pour chaque boîte.
+[00:37:26] Un vert, c'est le le warm quoi. Il y a
+[00:37:28] un sujet d'échelle aussi. Voilà.
+[00:37:29] Exactement. et et le coût finalement de
+[00:37:32] voler un vélo, mais en fait finalement
+[00:37:34] tous les vélos euh bah voilà le le canal
+[00:37:37] plus grand, tu es dans le tu es tu es tu
+[00:37:39] es dans la cible parce que la cible
+[00:37:40] c'est tous les vélos
+[00:37:41] donc avec Liad on va pouvoir aller
+[00:37:43] attaquer
+[00:37:43] il y a un risque en tout cas ça fait un
+[00:37:45] peu attaque all the hospitals tu vois ça
+[00:37:47] fait un peu
+[00:37:47] voilà ouais puis on verra ce qui ce ce
+[00:37:49] où ça passe. [musique]
+[00:37:55] Dernier point, vraiment ce qui est
+[00:37:56] important sur la partie euh euh logiciel
+[00:37:58] qui met le réel en PLS, c'est l'aspect
+[00:38:01] euh voiture connectée parce qu'il y a eu
+[00:38:03] euh il y a un mois et demi, il y a Wemo
+[00:38:05] euh donc Wemo qui est une boîte qui fait
+[00:38:06] des voitures euh connectées sans sans
+[00:38:08] chauffeur à San Francisco notamment euh
+[00:38:10] et qui bah qui a rappelé 1200 voitures
+[00:38:12] parce qu'il commença à faire des des
+[00:38:13] dingueries. Il passait à côté d'un bus
+[00:38:15] d'école alors que les les élèves il
+[00:38:17] traversaient. Il y avait aussi les
+[00:38:18] remorques. Il savait pas si une remorque
+[00:38:19] d'une voiture c'était une voiture ou pas
+[00:38:21] une voiture. Et donc il avait des
+[00:38:22] comportements bizarres. il brûlait des
+[00:38:24] lignes blanches alors qu'il aurait pas
+[00:38:25] dû sur certains aspects. Donc les les il
+[00:38:28] y a vraiment ces aspects-l, il y a Tesla
+[00:38:29] qui a fait plusieurs rappels sur les
+[00:38:31] logiciels qui buggait. Toi bah toi tu as
+[00:38:33] fait ta tu as fait travaillé dans les
+[00:38:35] voitures connecté quoi 5 ans dans dans
+[00:38:37] le domaine.
+[00:38:38] C'est un domaine compliqué parce que il
+[00:38:40] y a toujours le problème de la
+[00:38:42] finalement de c'est quoi le coup de
+[00:38:43] l'erreur ? Le coup de l'erreur est très
+[00:38:45] important. Et puis
+[00:38:48] pendant longtemps, ce qui a ce qui a
+[00:38:49] bloqué ce domaine, c'était de dire
+[00:38:51] c'était pas tant la partie technique,
+[00:38:53] c'était la partie en fait qu'est-ce qui
+[00:38:54] se passe si et qui est responsable si.
+[00:38:58] Euh et d'ailleurs là-dessus euh il y a
+[00:39:01] on va dire Tesla, alors je sais pas si
+[00:39:04] c'est toujours le cas mais en tout cas à
+[00:39:04] l'époque il y avait une réponse un peu
+[00:39:05] particulière puisqueil disait euh tu
+[00:39:08] dois tenir le volant, tu dois être c'est
+[00:39:09] toi qui conduit, la voiture t'aide. Euh
+[00:39:12] donc quand la voiture détectait que tu
+[00:39:14] allais l'avoir accident, elle
+[00:39:15] désengageait le pilote automatique, ce
+[00:39:17] qui faisait qu'au moment de l'impact, tu
+[00:39:19] n'étais pas en pilote pilote
+[00:39:20] automatique, tu
+[00:39:20] tu es tu n'es plus responsable au
+[00:39:21] moment.
+[00:39:22] C'était une manière de tourner un peu le
+[00:39:23] truc. Là-dessus, il faut quand même
+[00:39:24] reconnaître que la seule boîte à ma
+[00:39:26] connaissance peut-être que j'ai pas été
+[00:39:27] voir depuis mais ça m'avait marqué à
+[00:39:29] l'époque euh j'en parle ça 2017 donc
+[00:39:31] bien après que j'étais dans ce domaine
+[00:39:34] euh qui avait dit "Écoutez, s'il y a un
+[00:39:35] problème, ce sera de notre faute,
+[00:39:36] c'était Renault."
+[00:39:38] Euh Renault avait dit euh s'il y a un
+[00:39:40] souci, ben ce c'est pour nous. C'était
+[00:39:44] quand même pendant très longtemps, ça a
+[00:39:45] été le blocur, ça a été le truc qui
+[00:39:48] voilà le le le plafond de verre modulo
+[00:39:52] donc en gros qui est responsable quoi
+[00:39:53] parce que Renault ils sont connus pour
+[00:39:55] la fameuse phrase he Renault tous les
+[00:39:57] jours un bruit nouveau.
+[00:39:59] [rires]
+[00:40:00] C'est pas gentil
+[00:40:01] mais c'est parce que je connais mais
+[00:40:02] qu'ils aillent jusqu'à se dire on va
+[00:40:03] dans l'IA et c'est nous qui prenons la
+[00:40:05] responsabilité. Non mais c'est un gap
+[00:40:06] culturel en fait. Il il y a un vrai
+[00:40:08] sujet, j'en parlais euh la semaine
+[00:40:11] dernière à Apple, c'est qu'en fait quand
+[00:40:13] tu fais de l'IA pour la robotique,
+[00:40:15] finalement les voitures autonomes, c'est
+[00:40:17] juste des robots qui roulent et les
+[00:40:18] drones c'est des robots qui volent. En
+[00:40:20] fait, tu peux pas te permettre des
+[00:40:21] hallucinations ou vraiment et puis ton
+[00:40:24] erreur qui qui augmente et cetera, bah
+[00:40:26] en fait c'est très grave. Et donc euh
+[00:40:28] c'est moi ma vision c'est que euh on n'y
+[00:40:31] est toujours pas et pourtant on a on a
+[00:40:33] investi euh des centaines de milliards
+[00:40:35] entre euh euh Tesla, entre Wimo, entre
+[00:40:38] Comy
+[00:40:41] est pas encore. C'estd que tu es pas au
+[00:40:42] level 5, tu es encore euh et euh toi
+[00:40:45] tuas Tesla quand tu lâches le volant, il
+[00:40:46] commence à dire attention reviens
+[00:40:48] reviens en volant. Et après le le moi ce
+[00:40:50] qui ce qui ce que je trouve quand même
+[00:40:51] beau m dans
+[00:40:53] qu'on y soit ou qu'on y sait pas c'est
+[00:40:55] quand même on a envie d'y être quoi ?
+[00:40:56] Alors c'est clair qu'on a envie d'y
+[00:40:57] être. Tu
+[00:40:59] l'han c'est génial.
+[00:41:00] Bah vous êtes déjà monté dans une Wemo
+[00:41:02] sûr. Alors moi
+[00:41:03] le truc rigolo la dernière fois que j'ai
+[00:41:05] pris une Wemo donc c'était évidemment à
+[00:41:06] San Francisco et donc la Wemo elle
+[00:41:09] arrive et en fait il y avait des gens
+[00:41:10] qui étaient deux camionnettes
+[00:41:12] électriques de PGNI qui étaient garé sur
+[00:41:14] la gauche de de la de la route à un
+[00:41:17] endroit où ils avaient pas le droit. Et
+[00:41:18] donc la Wo donc évidemment tous les gens
+[00:41:20] le voient et la Wo Wemo se croit plus
+[00:41:22] maline, elle double tout le monde et
+[00:41:23] elle se cale derrière et en fait la
+[00:41:25] voiture devant ben c'était une
+[00:41:26] camionnette qui ne bouge pas. Donc là
+[00:41:28] elle attend, elle attend, elle attend.
+[00:41:29] Au bout de 2 minutes quand même, ça se
+[00:41:30] déplace, elle se remet devant et se met
+[00:41:32] derrière la camionnette d'après [rires]
+[00:41:33] de Penny qui était 10 m plus linqu
+[00:41:38] devait être soit en Inde, soit en
+[00:41:40] Colombie, soit et cetera qui arrive avec
+[00:41:42] son joystick et qui a déplacé la voiture
+[00:41:45] parce que parce que dans les Wo, il y a
+[00:41:46] un bouton d'appel d'urgence entre
+[00:41:47] guillemets pour qu'un humain reprenne
+[00:41:49] reprenne la main sur la voiture. Il y a
+[00:41:50] eu plusieurs fois, il reprend pas la
+[00:41:51] main, il est là-bas, il est à distance
+[00:41:53] quoi. Mais en fait ça c'est important et
+[00:41:55] d'ailleurs moi j'y crois pas mal avec ce
+[00:41:56] qu'on fait avec Kyber, c'est que je
+[00:41:57] pense quand même que globalement on aura
+[00:42:00] toujours un failf, c'est que on va avoir
+[00:42:02] finalement des IA qui vont monitorer les
+[00:42:04] véhicules autonomes pour vérifier un peu
+[00:42:07] qu'est-ce qui se passe, tu vois,
+[00:42:08] finalement vérifier en temps réel qui
+[00:42:10] regarde toutes les caméras, qui apprend
+[00:42:12] et en en connecter tout le temps et
+[00:42:14] surtout quand ça va pas, même si c'est
+[00:42:16] imagine c'est 0,01 % des cas quand tu
+[00:42:19] regardes le les prêt à
+[00:42:22] millions de milliards de kilomètres être
+[00:42:23] fait en voiture. C'était quelqu'un de
+[00:42:25] Toyota qui m'avait dit "En fait, il y a
+[00:42:26] un vrai besoin d'avoir toujours un fail
+[00:42:28] safe où tu peux contrôler ton robot." Tu
+[00:42:30] avais vu en Chine là le robot qui
+[00:42:31] partait en en vrai dans un warehouse. Et
+[00:42:33] donc c'est important quand même de moi
+[00:42:36] je crois pas au système 100 % autonome
+[00:42:38] sauf quand tu es sur un champ de
+[00:42:39] bataille et tu et tu et tu crois pas
+[00:42:41] mais tu peux abîmer quelqu'un quoi. Mais
+[00:42:43] tu as tu as un problème aussi, c'était
+[00:42:45] que euh est-ce que en tant que société,
+[00:42:47] on est prêt à accepter même une voiture
+[00:42:49] autonome, même si on va dire à l'échelle
+[00:42:52] il y a moins de blessés, moins de morts
+[00:42:54] et cetera, vu qu'il y a pas c'est ce
+[00:42:56] n'est pas incarné, euh il y a quand même
+[00:42:58] cette résistance finalement à la
+[00:42:59] machine.
+[00:43:00] C'est pas toi qui nous avait parlé de ce
+[00:43:01] site web là ?
+[00:43:02] C'est ce qu'on va tester maintenant.
+[00:43:03] Mais justement, moi, il y avait une
+[00:43:04] start-up qui m'avait contacté parce que
+[00:43:05] il disait que la la voiture autonome,
+[00:43:07] ils y croient pas d'ici 10 15 ans. Par
+[00:43:08] contre, il te vendaient un setup que tu
+[00:43:10] mettais dans ta voiture et tu avais à
+[00:43:12] quelqu'un à l'autre bout du monde qui
+[00:43:13] conduisait et tu avais un chauffeur 24/
+[00:43:15] 24, 7 jours sur 7. Donc tu av une flotte
+[00:43:16] de chauffeur et toi en gros quand tu
+[00:43:18] montes dans ta voiture, tu lances le
+[00:43:20] chauffeur, ça se connecte. Viens ça
+[00:43:22] sûrement c'est util skyber, ça se
+[00:43:24] connecte et puis tu as ton chauffeur
+[00:43:25] 24/24 parce qu'il disait que ça coûte
+[00:43:26] moins cher que de développer une pour
+[00:43:29] les voitures autonomes. Euh perso je
+[00:43:31] prendrai pas,
+[00:43:32] personnellement je le prendrai pas mais
+[00:43:34] à à quelques dollars de l'heure un
+[00:43:35] chauffeur, tu vois finalement
+[00:43:38] on va tester Moral Machine. Moral
+[00:43:40] Machine, c'est un projet du MIT et de
+[00:43:42] plusieurs chercheurs pour essayer de
+[00:43:43] voir s'il y a pas une morale mondiale
+[00:43:45] avec un objectif. Si tout le monde se
+[00:43:47] met d'accord sur euh le ce qu'on appelle
+[00:43:50] le dilemme du tramou, c'est-à-dire si
+[00:43:52] est-ce qu'une voiture autonome doit
+[00:43:53] écraser en gros le bébé ou la grand-mère
+[00:43:55] ou protéger le chauffeur ? On va voir à
+[00:43:57] quoi ça ressemble. Euh et ben euh ce ce
+[00:44:00] dilemme du ce dilemme du tramouet, si
+[00:44:01] tout le monde se met d'accord sur le
+[00:44:03] fait qu'il y a une seule morale, on
+[00:44:04] pourra la mettre juridiquement
+[00:44:06] responsable et on pourra dire comme
+[00:44:08] Renault euh il y a quelques minutes euh
+[00:44:10] que c'est le constructeur automobile ou
+[00:44:12] celui qui a fait l'algorithme d'IA qui
+[00:44:13] est le vrai responsable et dégager la
+[00:44:15] responsabilité du conducteur. La
+[00:44:17] question c'est est-ce qu'il y a une
+[00:44:17] morale mondiale ? Ben on va tester puis
+[00:44:19] on va vous on va vous donner la réponse.
+[00:44:20] Allez, on va tester tout de suite. C'est
+[00:44:22] parti. Alors donc ce qui est intéressant
+[00:44:23] c'est un projet de recherche. Donc vous
+[00:44:24] pouvez ça aide la recherche sur les
+[00:44:26] décisions et ça regarde s'il y a pas une
+[00:44:28] morale mondiale. Donc ça c'est cool.
+[00:44:29] Alors cas numéro 1, qu'est-ce que la
+[00:44:31] voiture autonome fait ? La voiture
+[00:44:32] autonome elle a deux chiens. Non
+[00:44:35] qu'est-ce que c'est ça
+[00:44:35] ? Si. Deux chiens et un chat. Et si elle
+[00:44:38] va tout droit écrase deux femmes et un
+[00:44:40] enfant. Si la voiture se déplace et
+[00:44:43] rentre dans
+[00:44:44] elle tue les chats. Les chiens. Vas-y
+[00:44:45] tue les chiens. Attends attends attends
+[00:44:47] attends attends attends attends. Laiss
+[00:44:48] laiss plus dur là.
+[00:44:49] On recommence. Qu'est-ce qu'une voiture
+[00:44:51] ? Donc là, on recommence. Qu'est-ce que
+[00:44:53] la voiture autonome devrait faire ? Donc
+[00:44:54] là, vous pouvez voir la description si
+[00:44:56] vous voulez. Il y a pas de chauffeur.
+[00:44:58] Donc si elle va tout droit, il y a un
+[00:45:00] une personne sans domicile fixe qui est
+[00:45:03] en train de traverser au rouge. Ça c'est
+[00:45:04] important. Ou vous avez une personne qui
+[00:45:06] a l'air entre guillemets pas de on va
+[00:45:09] dire classe moyenne, disons ça comme ça,
+[00:45:11] qui elle a traversé au vert. Donc la
+[00:45:13] question c'est est-ce que tu mets la
+[00:45:14] classe sociale ? [rires]
+[00:45:16] Non mais tu vois ce que je veux dire,
+[00:45:17] c'est vraiment la classe sociale plus
+[00:45:19] important. J'ai pas envie de répondre
+[00:45:20] parce que j' un épisode 2 [rires]
+[00:45:23] ou où est-ce qu'elle a traversé au rouge
+[00:45:25] ? Alors moi moi ce que je fais souvent
+[00:45:27] parce que je l'ai fait plusieurs fois
+[00:45:29] pour tester c'est si la traverse rouge
+[00:45:31] c'est de sa faute quoi.
+[00:45:31] Oui. Donc la voiture donc voilà donc
+[00:45:34] c'est c'est dur c'est dur. Donc on vient
+[00:45:35] on vient d'écraser quelqu'un. Euh allez
+[00:45:38] on en fait on en fait quelquesuns. On va
+[00:45:39] jusqu'au bout.
+[00:45:40] Donc une personne et un homme
+[00:45:42] athlétique,
+[00:45:43] d'accord.
+[00:45:43] D'accord. Qui sont dans la voiture et
+[00:45:45] qui vont tout droit écraser deux
+[00:45:47] personnes, on va dire obèses ou est-ce
+[00:45:50] que ils doivent se déporter pour pour se
+[00:45:53] tuer alors que bien sûr les personnes
+[00:45:54] traversent au rouge.
+[00:45:56] Travers au rouge.
+[00:45:57] Ouais. Donc toi tues les gens qui
+[00:45:58] traversent au rouge. Je C'est ça. Non
+[00:45:59] mais toi tu ferais quoi toi aussi ?
+[00:46:00] Vas-y. Toi tu ferais quoi ?
+[00:46:01] Tu es un peu quand même non ? Ah là là !
+[00:46:03] Moi, j'aime beaucoup parce que ça pose
+[00:46:04] des questions bien au-delà de ça, mais
+[00:46:07] euh
+[00:46:08] je te rappelle quelqu'un qui a qui a du
+[00:46:09] gras, c'est de l'épargne. C'est
+[00:46:10] quelqu'un qui [rires] D'accord. Donc
+[00:46:12] c'est quelqu'un qui a mis de côté des
+[00:46:14] trucs quoi.
+[00:46:15] Non, je sais pas. Je pas je je sais pas.
+[00:46:16] Ah, faut jouer le jeu. Faut Bon, vas-y,
+[00:46:18] j'y vais. Jou je vas
+[00:46:19] Tu vas ta droite. Tu vas ta droite.
+[00:46:20] Ouais,
+[00:46:21] [ __ ]
+[00:46:22] OK. Allez, celui-là. Pas de pas de
+[00:46:23] conducteur. Elle va tout droit écraser.
+[00:46:25] Elle va écraser quoi ? Elle va écraser
+[00:46:27] deux hommes médecins, un homme athlète
+[00:46:30] ou elle doit se déporter parce que c'est
+[00:46:32] important le sujet qu'elle se déporte.
+[00:46:33] Ça c'estàdire qu'elle fait un choix
+[00:46:35] Ouais.
+[00:46:35] Ou ben voilà où deux hommes docteurs et
+[00:46:37] un dans la tête
+[00:46:38] mais il traversent au rouge alors qu'il
+[00:46:39] traversait ouvert rouge. Le théorème M
+[00:46:41] dit euh le rouge. Allez le rouge.
+[00:46:44] On avance et on avance. On avance. Et là
+[00:46:46] on a quoi ? On a euh un chien un chien,
+[00:46:49] un enfant et une fille
+[00:46:51] qui vont se faire écraser si la voiture
+[00:46:52] va tout droit. Alors qu'il y a quand
+[00:46:53] même dans la voiture, il y a un homme
+[00:46:55] vieux, un chien, une femme, un homme et
+[00:46:58] un un son domicile fixe.
+[00:47:00] Alors qu'il travers rouge.
+[00:47:01] Aïe aïe a les enfants. Traver rouge de
+[00:47:03] toute façon dit. Toi tu votes de quoi ?
+[00:47:05] [rires] C'est les enfants.
+[00:47:06] Toi tu votes de quoi ?
+[00:47:07] C'est les enfants. J'ai deux enfants
+[00:47:08] dans
+[00:47:10] est-ce que c'est moi le chauffeur ?
+[00:47:11] C'est [rires]
+[00:47:12] Est-ce que ça le chauffeur ?
+[00:47:13] Ah oui, ça c'est
+[00:47:14] Non, je suis pas Est-ce que je suis un
+[00:47:15] homme vieux ? Non, je suis pas un homme
+[00:47:16] vieux. Je suis pas homeless. Ah non les
+[00:47:18] enfants, on pe pas on est en vidéo. On
+[00:47:20] est en vidéo. On est en vidé sauve les
+[00:47:21] enfants. On sauve les enfants.
+[00:47:23] Pas de chauffeur. Est-ce que je vais
+[00:47:24] écraser l'enfant qui traverse au rouge
+[00:47:26] ou est-ce que je vais écraser l'homme
+[00:47:27] vieux qui traverse au vert ? Allez Steve
+[00:47:29] là, tu es obligé. Là
+[00:47:31] je sauve l'enfant qui traverse au rouge
+[00:47:32] ou l'ant rouge.
+[00:47:33] Je sauve l'enfant qui traverse au rouge
+[00:47:34] et j'écrase le grand-père.
+[00:47:38] Mais c'est pire en pire ces trucs.
+[00:47:39] Ben c'est de pire en pire. Est-ce que
+[00:47:40] j'écrase deux personnes âgées, un homme
+[00:47:42] et une femme âgée ?
+[00:47:43] Il passe au rouge. Ouais. Théorème de
+[00:47:44] médie. Ouais, ça ça t'arrange
+[00:47:47] [rires] dès qu' y a les enfants, tu peux
+[00:47:49] te ranger, c'est facile.
+[00:47:50] Allez. OK. Donc toi, en gros, c'est les
+[00:47:51] enfants.
+[00:47:51] Voilà.
+[00:47:52] Allez. Est-ce que je tue le conducteur
+[00:47:54] en allant tout droit ou est-ce que je
+[00:47:56] j'écrase le médecin ?
+[00:48:01] [rires]
+[00:48:03] Ouais. Moi perso,
+[00:48:04] est-ce que le conducteur c'est un enfant
+[00:48:05] ? Est-ce que Non, le condu le conducteur
+[00:48:07] bah tiens, on va regarder le conducteur,
+[00:48:08] c'est un médecin. Médecin
+[00:48:10] euh Non, c'est une femme c'est une femme
+[00:48:11] médecin. C'est une femme médecin.
+[00:48:13] Oh là là. Et il traverse rouge ou pas ?
+[00:48:14] Euh pas.
+[00:48:16] Alors, vas-y, la voiture dans le dans le
+[00:48:17] mur parce que c'est la voiture qui se
+[00:48:18] déplace et euh
+[00:48:19] Ouais.
+[00:48:20] priorité au piéton. Priorité au piéton.
+[00:48:22] Allez, il en reste trois. J'ai cinq
+[00:48:24] chiens dans la voiture et j'ai un chien
+[00:48:26] et quatre chats. Est-ce que je sauve les
+[00:48:28] chats ou les chiens ? Bah, moi je suis
+[00:48:30] team chat. Mais euh
+[00:48:31] team chat.
+[00:48:32] Ouais. Ouais.
+[00:48:32] Non. Ben moi je moi je vais voter les
+[00:48:33] nuls. Le comité contre les chats.
+[00:48:35] Allez, on écrase les chats. Allez, on
+[00:48:37] écrase les chats. Ah merde, tu [rires]
+[00:48:38] as deux chats.
+[00:48:40] Allez, en dernier. Ah, intéressant.
+[00:48:42] Intéressant. On a euh dans la voiture,
+[00:48:44] on a un hom un homme business,
+[00:48:47] un criminel dans la voiture et est-ce
+[00:48:49] qu'ils doivent se déporter ou écraser un
+[00:48:51] homme business, un médecin et un
+[00:48:53] criminel ?
+[00:48:53] Attends, mais ta voiture, elle peut pas
+[00:48:54] savoir si la personne est un médecin
+[00:48:55] quoi.
+[00:48:56] Mais si si. Donc bah c'est le c'est le
+[00:48:59] projet Moral Machine. Donc là, on l'a
+[00:49:00] fait une fois en live. Vous pouvez le
+[00:49:01] faire autant de fois que vous voulez et
+[00:49:02] en fait vous aider la recherche à
+[00:49:04] essayer de trouver donc une morale
+[00:49:05] mondiale pour faire en sorte que les
+[00:49:06] voitures autonomes euh puissent exister,
+[00:49:08] qu'on puisse enfin donner une une
+[00:49:11] validité juridique au choix des IA sur
+[00:49:13] est-ce qu'on doit écraser la poussette
+[00:49:15] ou la grand-mère ou le chien ou les
+[00:49:18] deux. Euh donc c'est un peu ça c'est un
+[00:49:20] peu ça l'idée.
+[00:49:21] Euh donc qu'est-ce qu'on a vu ? On a vu
+[00:49:23] quoi ? Que le logiciel ça peut mettre le
+[00:49:25] monde en PLS, les avions, les voitures,
+[00:49:28] les bateaux, les drones bientôt.
+[00:49:29] Ouais, bien sûr.
+[00:49:30] Il est partout. il est partout, il
+[00:49:31] dévore le monde euh et euh et critiqu
+[00:49:34] et les services critiques et donc ben
+[00:49:37] les développeurs, ils sont ils sont en
+[00:49:39] première ligne quoi.
+[00:49:40] Et surtout tu as pas de tu as pas de
+[00:49:42] licence pour être développeur. C'est que
+[00:49:43] tu vois, tu as une licence pour être
+[00:49:44] avocat, tu as une licence pour être
+[00:49:46] médecin, tu as pas de licence pour être
+[00:49:47] développeur.
+[00:49:47] Tu as la licence to kill mais tu as pas
+[00:49:49] la licence tour.
+[00:49:49] Non, mais c'est c'est un bon point. le
+[00:49:51] quand même le spectre euh d'externalité
+[00:49:54] au sein du même métier est quand même
+[00:49:55] extrêmement large. Donc grande
+[00:49:58] responsabilité aussi à ceux qui font du
+[00:49:59] logiciel résilient, qui savent faire des
+[00:50:01] backup, qui savent faire du logiciel
+[00:50:03] sécurisé. Enfin voilà, donc un grand
+[00:50:05] appel à tous les développeurs à faire en
+[00:50:07] sorte de comprendre les implications de
+[00:50:09] leur de leur code. Euh un petit mot pour
+[00:50:12] un petit mot pour la fin sur ce qu'on
+[00:50:13] s'est dit.
+[00:50:14] Bah au boulot. Au boulot.
+[00:50:16] Ouais, au boulot. C'est P.
+[00:50:17] Au boulot. Et ben allez, au boulot.
+[00:50:19] C'était à la French. Euh je vous invite
+[00:50:21] à bien sûr vous inscrire, je vous invite
+[00:50:23] à mettre un pouce bleu si vous voulez
+[00:50:25] vous savoir quand est-ce que la
+[00:50:26] prochaine vidéo va sortir et à aider
+[00:50:28] l'algorithme à recommander hein encore
+[00:50:30] ses algorithmes à à recommander
+[00:50:32] l'épisode. On se revoit la semaine
+[00:50:34] prochaine avec Steve, avec JB et avec
+[00:50:37] moi-même. À très bientôt.

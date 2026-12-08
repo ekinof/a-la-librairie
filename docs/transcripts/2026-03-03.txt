@@ -1,0 +1,2174 @@
+♟️IA face aux échecs  avec Laurent Fressinet, Grand Maître.
+https://www.youtube.com/watch?v=8hLPNQKjZG8
+
+[00:00:00] Bienvenue dans la French dans cet
+[00:00:01] épisode qui va être un format
+[00:00:02] particulier. Ça va être un hors série
+[00:00:04] euh un hors série sur un sujet euh que
+[00:00:07] beaucoup d'entre vous apprécie qui sont
+[00:00:09] les échecsia.
+[00:00:10] Euh on va discuter donc de du jeu le
+[00:00:12] plus fascinant du monde hein. Ça fait un
+[00:00:14] peu plus de 1000 ans que les gens jouent
+[00:00:16] aux échecs et et apprécient le jeu et
+[00:00:18] qui les militaires, les hommes
+[00:00:20] politiques, vraiment il y il y a toute
+[00:00:21] un imaginaire derrière ce jeu et avec
+[00:00:22] Lia qui est aujourd'hui la technologie
+[00:00:24] peut-être la plus fascinante du moment,
+[00:00:25] tout ça a démarré vraiment sur un moment
+[00:00:27] dont vous souvenez peut-être mais c'est
+[00:00:28] 97 de Blue Kasparov où Li a mondialisé
+[00:00:31] le jeu des échecs et depuis donc une
+[00:00:33] trentaine d'années, c'est extrêmement
+[00:00:35] fascinant et donc on s'est dit mais qui
+[00:00:36] de mieux pouvait venir à la French en
+[00:00:39] parler ?
+[00:00:52] [musique]
+[00:00:56] On ne fait tous que pousser du bois
+[00:00:58] devant les joueurs, les grands maîtres
+[00:01:00] que sont Laurent Fressinet.
+[00:01:07] Salut Laurent, comment ça va ?
+[00:01:09] Salut. Salut à tous les deux.
+[00:01:10] Euh mais merci de m'avoir, merci très
+[00:01:12] très intéressé par ce podcast et d'en
+[00:01:15] discuter.
+[00:01:16] Alors moi je moi je connaissais pas
+[00:01:17] Laurent enfin Medy enfin je connaissais
+[00:01:19] deux toi parce que Medy me parle très
+[00:01:22] souvent très souvent de toi mais ça ça
+[00:01:26] va ça ça pèse quand même un petit peu là
+[00:01:28] quand même.
+[00:01:29] Bah ouais parce que ton palmarès il est
+[00:01:30] assez il est assez il est assez
+[00:01:31] incroyable. C'est quoi ? Tu es double
+[00:01:32] champion de France, vice-champion
+[00:01:34] d'Europe tu es plus grand nombre de
+[00:01:36] sélections en équipe de France.
+[00:01:37] Ouais tout à fait. Et euh tu es aussi
+[00:01:38] connu pour avoir été le coach de Magnus
+[00:01:40] Carlsen pendant une dizaine d'années ?
+[00:01:41] Ouais.
+[00:01:42] Bah les années où il était champion ?
+[00:01:43] 10 ans 10 ans euh les cinq matchs de
+[00:01:45] championnat du monde donc de partie
+[00:01:47] classique parce qu'il a 20 titres
+[00:01:48] maintenant mais surtout les matchs de de
+[00:01:51] partie classique c'est les grands matchs
+[00:01:52] Karpov Kasparov où ça peut ça dure un
+[00:01:55] mois. C'estàd que voilà, il faut il faut
+[00:01:56] préparer les parties. Les parties
+[00:01:58] peuvent durer 7 à 8h. Et donc j'ai été
+[00:02:00] le seul coach à avoir fait évidemment on
+[00:02:02] a il a une équipe de 4 c coachs à chaque
+[00:02:04] fois mais j'étais le seul à être à avoir
+[00:02:07] été reconduit à chaque fois. Donc voilà,
+[00:02:09] avoir fait les cinq jusqu'au bout et
+[00:02:10] après il a décidé d'arrêter les matchs
+[00:02:13] championnats du monde et donc je
+[00:02:15] l'accompagnais aussi tout au long de
+[00:02:16] l'année pendant ces tournois tous ces
+[00:02:18] tournois. Donc c'était un vrai un vrai
+[00:02:20] bonheur, un vrai privilège parce que
+[00:02:22] c'est le plus grand joueur d'échec de
+[00:02:24] tous les temps là. Je crois que c'est
+[00:02:26] je crois que ah le débat est réglé parce
+[00:02:28] que il 15 ans numéro 1 mondial.
+[00:02:30] Euh il a gagné bah 20 titres comme je le
+[00:02:32] disais de de champion du monde tous les
+[00:02:34] tournois
+[00:02:35] euh là même Kasparov et est dépassé
+[00:02:38] parce que Kasparov avait cette
+[00:02:40] domination mais il y avait beaucoup
+[00:02:41] moins déjà c'était moins mondialisé que
+[00:02:43] maintenant. Il y avait pas d'indiens pas
+[00:02:45] de chinois
+[00:02:46] et il y avait moins de tournois aussi
+[00:02:47] moins de compétition. D'accord. Donc
+[00:02:49] maintenant, il gagne sur internet, il
+[00:02:50] gagne en blitz, en partie rapide alors
+[00:02:53] que Casparov, c'était que des parties
+[00:02:54] classiques et il y avait trois quatre
+[00:02:56] tournoi par an. Magnus pour en jouer
+[00:02:59] jusqu'à 20 25. Donc voilà, il gagne
+[00:03:01] vraiment, il est incroyable.
+[00:03:04] Et même d'ailleurs, je crois que c'est
+[00:03:06] un athlète, c'est rare de voir un
+[00:03:08] athlète dominer autant sa discipline.
+[00:03:10] Il a eu des bons coachs.
+[00:03:21] I mean, somebody
+[00:03:28] was not available.
+[00:03:40] [musique]
+[00:03:41] Moi je vois qu'une seule solution, c'est
+[00:03:43] qu'il a ce qu'on m'a dit c'est de toute
+[00:03:44] façon sans le coach voilà des choses se
+[00:03:47] réalisent pas quoi. C'est vraiment
+[00:03:49] c'est un élément important c'est un
+[00:03:51] élément important. Alors toi, tu vas
+[00:03:52] nous la faire humble en disant
+[00:03:53] voilà.
+[00:03:54] Non, bien sûr, il a une équipe, il a une
+[00:03:55] équipe qui est qui est assez
+[00:03:58] extraordinaire de son papa. D'ailleurs,
+[00:03:59] moi j'ai toujours été pour euh discuter
+[00:04:03] voilà de la suite et tout ça, j'ai j'ai
+[00:04:04] souvent été en relation avec son avec
+[00:04:05] son papa qui s'occupe un peu de tout, de
+[00:04:08] réserver euh de faire en sorte en fait
+[00:04:10] finalement toute l'équipe est là pour
+[00:04:12] faire en sorte que Magnus n'ait plus à
+[00:04:14] s'occuper que du jeu. C'estàd que il
+[00:04:16] arrive
+[00:04:16] devant la partie, il a un seul souci,
+[00:04:19] c'est comment bien jouer aux échecs. Je
+[00:04:22] me rappelle de stages d'entraînement où
+[00:04:23] on était en Espagne. Alors les
+[00:04:25] Espagnols, ils veulent des photos, des
+[00:04:26] dédicaces, un match de foot. Donc
+[00:04:29] j'étais je passais la moitié de mes
+[00:04:30] journées à régler parce que ça changeait
+[00:04:32] d'avis des deux côtés en permanence du
+[00:04:34] côté Mannus et du côté espagnol ça
+[00:04:36] changeait d'avis. Donc je j'étais euh
+[00:04:38] voilà facilitateur de choses aussi bien
+[00:04:41] au niveau des échecs qu'en 21 de 1 et ça
+[00:04:43] c'est toute l'équipe de Magnus qui le
+[00:04:44] mettait dans les meilleures conditions.
+[00:04:45] Et on va en reparler parce que Magnus
+[00:04:47] Carlsen sous ton coaching mais a eu un a
+[00:04:50] une relation particulière avec Lia par
+[00:04:51] rapport à d'autres. Euh donc on va en
+[00:04:53] parler et plus récemment là-bas tu es tu
+[00:04:55] es aussi coach de Marc Andria euh
+[00:04:58] Maurizzi, c'est ça ?
+[00:04:59] Champion de France en titre.
+[00:05:00] Champion de France en titre qui m'a
+[00:05:01] battu en finale. Donc c'était vraiment
+[00:05:03] l'élève dépasse le maître. Alors l'élève
+[00:05:05] dépasse pas le maître. L'élève a battu
+[00:05:07] le maître. Bon ça veut pas dire que
+[00:05:08] l'élève dépasse le maître mais bon
+[00:05:09] instanté un instanté.
+[00:05:11] Non non il est il est en train largement
+[00:05:13] de me dépasser. Voilà donc c'était
+[00:05:15] sympathique. Voilà au championnat de
+[00:05:16] France en finale.
+[00:05:17] Et pour le fun, tu es champion du monde
+[00:05:19] de chess tennis. J'ai été champion du
+[00:05:20] monde de d'échec tennis.
+[00:05:22] ten
+[00:05:23] Ouais, c'est ma c'est mes deux passions.
+[00:05:24] Alors, malheureusement, je me suis j'ai
+[00:05:26] commencé le tennis avant les échecs,
+[00:05:27] donc à 7 8 ans. Et euh un weekend, je
+[00:05:30] faisais un tour de tennis, un weekend,
+[00:05:31] je faisais un tour d'échec. Alors, tour
+[00:05:33] tennis, je rentrais avec les trois
+[00:05:34] balles du perdant et les tour d'échec,
+[00:05:36] je rentrais avec la coupe et en fait,
+[00:05:38] j'adoréis les deux mais je me suis dit
+[00:05:40] que je gagnais plus souvent aux échecs.
+[00:05:42] Et donc, il y a le côté compétiteur qui
+[00:05:43] est
+[00:05:43] au tennis, tu prends les trois balles de
+[00:05:45] quand tu perds, c'est les trois balles
+[00:05:46] du perdant, tu sais. D'accord. OK. Je
+[00:05:49] découvre un truc moi. Je découvre un
+[00:05:50] truc. Ouais,
+[00:05:51] si tu as trois balles au départ, on
+[00:05:52] donne trois balles pour aller jouer ton
+[00:05:53] match et le perdant prend les trois
+[00:05:55] balles et le gagnant continue. Donc
+[00:05:56] maintenant, tu lui prends son téléphone,
+[00:05:58] son blouson, ses pompes. Tu vois,
+[00:06:00] moi je pensais que le tor, il prend les
+[00:06:01] deux oreilles et la queue
+[00:06:03] c'est le perdant et le gagnant continue.
+[00:06:05] Et
+[00:06:06] quand il perd à ce moment-là, il prend
+[00:06:07] il prend les trois balles du perdant et
+[00:06:08] le gagnant en une coupe.
+[00:06:09] D'accord. OK.
+[00:06:09] Mais ça veut dire que tu viens avec tes
+[00:06:10] trois balles du coup.
+[00:06:11] Non non, on te les donne. C'est petit
+[00:06:13] cadeau. C'est la c'est la consolation.
+[00:06:15] C'est la coupe, c'est la coupe de
+[00:06:16] consolation. Ça marche. Et donc euh
+[00:06:18] Ouais. Donc champion de mon tennis,
+[00:06:19] c'est quoi ? C'est un un set de tennis,
+[00:06:21] un set de un non, c'était euh tu joues
+[00:06:24] en gros premier à 18 au tennis euh et tu
+[00:06:26] as tu as une pendule donc aux échecs.
+[00:06:28] Donc pendule qui qui compte le temps.
+[00:06:30] Donc par exemple 15 minutes chacun, donc
+[00:06:32] tu fais 5 minutes de d'échec, 6 points
+[00:06:34] de tennis, 5 minutes d'échec, 6 points
+[00:06:36] de tennis, premier arrivé à 18 au tennis
+[00:06:39] ou premier échec et mat.
+[00:06:40] Moi je suis parce que vous vous deux
+[00:06:42] vous êtes complètement branché sur le
+[00:06:43] truc. Il faut que vous m'expliquez
+[00:06:45] comment on invente un truc en disant on
+[00:06:46] va inventer un sport. Ça va être du du
+[00:06:49] tu vois du steak et du Nutella. On va
+[00:06:50] l'appeler steak Nutella. Il y a chest
+[00:06:52] tennis. Mais il y a du chess boxing. Moi
+[00:06:55] j'ai fait du chess boxing. Tu vois donc
+[00:06:57] mais comment on enfin puis t comment on
+[00:07:00] se dit tiens je vais Ouais ça ça
+[00:07:01] m'intéresse comme
+[00:07:02] le chest boxing ça vient de
+[00:07:04] ça viental donc le le l'auteur de bande
+[00:07:06] dessinée qui dans une bande dessinée en
+[00:07:07] 2003 je crois bah invente le chest
+[00:07:10] boxing dans son
+[00:07:11] dans son dans sa BD puis le chest tennis
+[00:07:14] c'est quoi c'est des gens qui aent le
+[00:07:15] tennis magus Carsen joue au tennis toi
+[00:07:17] tu joues au tennis
+[00:07:17] ouais non mais en vrai le les joueurs
+[00:07:19] d'échec sont attirés par le tennis et
+[00:07:20] inversement parce que finalement si tu
+[00:07:22] réfléchis c'est euh c'est le jeu qui se
+[00:07:24] ressemble tu vois les coups se répondent
+[00:07:27] D'accord. OK. Il y a une côté tour
+[00:07:28] partout. Il
+[00:07:29] y a le côté mental en fait quand tu vois
+[00:07:32] finalement tu peux péter un plomb
+[00:07:33] pendant une partie de tennis, ça se voit
+[00:07:34] plus parce que les joueurs s'énervent et
+[00:07:36] tout ça. Mais aux échecs aux échecs, un
+[00:07:39] coup peut te déstabiliser largement et
+[00:07:40] te faire gagner la partie.
+[00:07:42] Euh, tu peux avoir tous les conseils du
+[00:07:43] monde avant le match, à la fin, tu es
+[00:07:46] tout seul sur le cours. C'est pareil au
+[00:07:47] tennis et aux échecs. Et c'est un jeu,
+[00:07:50] je dirais et d'ailleurs ça, je veux
+[00:07:51] vraiment y venir. C'est un jeu avant,
+[00:07:54] c'est un jeu de stratégie évidemment,
+[00:07:55] faut s'adapter mais c'est un jeu
+[00:07:56] d'adaptation permanente. Voilà, pour moi
+[00:07:58] les échecs, c'est vraiment ça. Avant
+[00:07:59] d'être un jeu, si je devais le décrire
+[00:08:00] en un mot et le tennis aussi, c'est un
+[00:08:02] jeu d'adaptation permanent. C'estàd
+[00:08:03] qu'un coup euh va te va te surprendre et
+[00:08:06] donc il va falloir s'adapter à la
+[00:08:07] nouvelle situation. Donc il y a une
+[00:08:08] vraie proximité. C'est pas juste chess
+[00:08:10] quelque chose, c'est tennis et chess.
+[00:08:13] C'est un peu une une belle association
+[00:08:14] quoi.
+[00:08:14] Pour moi, c'est les mêmes jeux et la box
+[00:08:16] d'ailleurs aussi un peu pareil. Alors
+[00:08:17] pour moi, il y a vraiment deux
+[00:08:18] métaphores et on rentre dans le sujet de
+[00:08:19] l' échecs mais c'est dans le tennis,
+[00:08:21] c'est Roger Federer qui a fait une vidéo
+[00:08:24] un peu un discours, je crois c'était à
+[00:08:25] Stanford, il a fait un discours où il
+[00:08:27] montre que il gagne 80 % de ses matchs
+[00:08:29] avec 54 % des coups gagnés. Et donc on
+[00:08:32] se rend pas compte mais au fond c'est un
+[00:08:34] petit jeu de petit coup gagné, un coup
+[00:08:36] gagné comme aux échecs, une position du
+[00:08:39] Ouais.
+[00:08:42] %
+[00:08:44] et j'ai l'impression qu'x échec tu vois
+[00:08:45] les petits coups font les grandes
+[00:08:46] victoires donc il y a un peu de ça et le
+[00:08:48] chest boxing c'est une autre métaphore
+[00:08:50] il y a parce que quand j'ai pris les
+[00:08:51] cours d'échec avec Jean-Baptiste Mulon
+[00:08:52] d'ailleurs Jean-Baptiste un petit coucou
+[00:08:55] le premier livre qui te donne alors il
+[00:08:56] donne aux enfants de 8 ans puis il le
+[00:08:57] donne au [rires]
+[00:08:59] débutants de de 40 ans.
+[00:09:02] la boussole sur les chiquier et ils te
+[00:09:05] disent premier chapitre les échecs c'est
+[00:09:06] un jeu de destruction te disent c'est un
+[00:09:08] jeu et d'ailleurs quand tu vois les
+[00:09:09] joueurs d'échec sur le sur le plateau tu
+[00:09:12] on dit que souvent on dit que le poker
+[00:09:14] est un jeu de violence de extrêmement
+[00:09:16] violent mais où tu seul jou seul sport
+[00:09:18] violent qui se joue assis les échecs
+[00:09:20] c'est plus violent tu sacrifies des
+[00:09:22] pièces pour aller tuer la personne tu
+[00:09:24] laisses rien passer et donc moi ça me
+[00:09:26] fait penser à la boxe là-dessus parce
+[00:09:27] que c'est extrêmement violent et tu
+[00:09:29] laisses rien passer le moindre trou et
+[00:09:30] tu et tu Oui, d'accord. Oui. OK.
+[00:09:32] Donc voilà, donc après, il y a plein de
+[00:09:33] métaphores mais justement bah tout c'est
+[00:09:35] un jeu magnifique. Euh c'est un jeu
+[00:09:37] magnifique et justement moi je voulais
+[00:09:38] je voulais revenir
+[00:09:39] c'est un jeu même enfin même pour moi
+[00:09:41] enfin fascinant. Euh euh je je je ne
+[00:09:45] joue pas au échec enfin ou enfin de
+[00:09:46] manière extrêmement amateur quoi. Mais
+[00:09:48] je connais les règles basiquement mais
+[00:09:50] c'est un jeu qui m'a toujours fasciné.
+[00:09:53] Il y a une forme de en tout cas dans ce
+[00:09:55] qui me concerne de déférence un peu au
+[00:09:58] sujet et d'ailleurs aux gens qui jouent.
+[00:10:00] Ben moi, c'est un jeu qui m'a fressiné,
+[00:10:01] tu vois, [rires] pour la pour moi. Donc,
+[00:10:04] c'est un jeu qui a été inventé quoi il y
+[00:10:05] a 1500 ans à peu près. 1500 ans, c'était
+[00:10:08] le chat ranga, chatanga, enfin voilà, il
+[00:10:11] il y a plusieurs sources qui disent d'où
+[00:10:12] ça vient. Puis ensuite, c'est un jeu qui
+[00:10:14] a vraiment beaucoup évolué. Mais il y a
+[00:10:16] une relation spéciale avec avec l'idée
+[00:10:19] de l'intelligence artificielle parce que
+[00:10:20] je crois que c en 1770, il y a ce qu'on
+[00:10:23] appelle le Turc mécanique.
+[00:10:24] Oui,
+[00:10:24] pour la petite blague, Amazon Mechanical
+[00:10:27] Turk, c'est inspiré du Turc mécanique.
+[00:10:29] C'est le premier joueur d'échec
+[00:10:30] automatisé et il a joué contre il a joué
+[00:10:33] contre Napoléon Bonaparte, contre
+[00:10:35] Benjamin Franklin. Il a il gagnait des
+[00:10:36] parties et c'est vraiment un robot qui
+[00:10:38] joue aux échecs. Céit un robot donc turc
+[00:10:40] mécanique parce qu'ils avaient fait un
+[00:10:41] robot en forme de turc avec un turban
+[00:10:43] mais tu vas voir le super cherie.
+[00:10:44] Voilà. D'accord, je vois où tu vas parce
+[00:10:46] que j'étais en train de dire attention.
+[00:10:47] OK.
+[00:10:48] Exactement comme Amazon Mechanical Turk.
+[00:10:49] Donc c'était un robot et en fait c'était
+[00:10:52] l'impératiste d'utrich qui avait vu un
+[00:10:54] tour de magie d'un français justement et
+[00:10:55] qui a dit mais c'est incroyable cette
+[00:10:56] magie et Fon Kepellen qui était un un
+[00:10:59] ingénieur a dit moi je vais faire un
+[00:11:00] truc encore plus magique. Et donc il a
+[00:11:02] créé cette machine où tu vois les
+[00:11:03] engrenages, tu vois tout tu peux ouvrir
+[00:11:05] le robot l'idée d'un magicien du
+[00:11:07] Moyen-Orient qui qui est sur une table
+[00:11:10] qui aux échecs robot. Et ce qui est
+[00:11:12] intéressant, c'est qu'il a une il a de
+[00:11:13] la de la f il est en train de fumer. Il
+[00:11:15] est en train de fumer. Il y a de la
+[00:11:16] fumée qui sort parce qu'en fait
+[00:11:19] l'histoire c'est que tu l'as deviné, il
+[00:11:20] y a quelqu'un à l'intérieur. Il y a un
+[00:11:22] joueur d'échec brillant à l'intérieur
+[00:11:24] qui a une bougie,
+[00:11:25] un un aimant et qui et qui fait bouger
+[00:11:28] les pièces. Mais pour que la fumée et la
+[00:11:30] bougie sorte, ils ont trouvé un
+[00:11:31] subterfuge de faire croire qu'il fume
+[00:11:32] quoi. Et donc en fait, on dit que c'est
+[00:11:34] l'histoire du premier robot qui joue au
+[00:11:36] échec. Non, c'est pas c'était pas un
+[00:11:37] robot mais c'était c'était un humain.
+[00:11:39] Donc il y a vraiment cet imaginaire du
+[00:11:42] robot qui va jouer aux échecs, qui va
+[00:11:43] battre l'humain avec justement les
+[00:11:45] échecs et ça date d'il y a 300 ans quoi.
+[00:11:47] D'accord.
+[00:11:47] Euh donc ça c'est vraiment c'est
+[00:11:49] vraiment une histoire que que j'ai
+[00:11:50] découverte
+[00:11:52] quand j'ai vu le nom Mchanical Turk
+[00:11:53] d'Amazon. J'ai été mais pourquoi ils
+[00:11:54] appellent ça comme ça ? Moi je voulais
+[00:11:55] revenir un peu sur ton début de carrière
+[00:11:57] parce que l'idée c'est de faire un peu
+[00:11:58] le pont le parallèle entre ta carrière
+[00:11:59] et les IA et de voir comment un grand
+[00:12:01] joueur comme toi ben a a vécu avec les
+[00:12:04] IA. Parce que tu sais, on dit souvent,
+[00:12:05] je crois que c'est Casparov qui a dit
+[00:12:06] "J'étais le premier job à avoir été
+[00:12:08] menacé euh le premier white collar job,
+[00:12:10] le premier job euh de col blanc à avoir
+[00:12:14] été menacé par lesia quoi. Et euh et
+[00:12:17] donc ouais donc toi tu as commencé à
+[00:12:18] quel âge ? Donc moi, j'ai commencé à 8
+[00:12:20] ans euh donc voilà en province donc à
+[00:12:23] Dax et euh c'est vrai qu'il y avait un
+[00:12:25] club un club d'échec donc c'était en
+[00:12:26] 1989 et euh effectivement euh il y avait
+[00:12:30] pas d'ordinateur euh à la maison euh
+[00:12:32] donc il fallait que on m'a on m'a offert
+[00:12:34] à Noël quand même quelque chose, tu
+[00:12:35] sais, un ordinateur autorépondeur, je
+[00:12:37] sais pas, enfin tu vois où tu jouais ton
+[00:12:39] coup et ça venait, ça jouait mais ça
+[00:12:40] jouait pas très bien. Je l'ai battu
+[00:12:42] assez rapidement et c'est vrai que il
+[00:12:44] fallait pour que je joue al maintenant
+[00:12:46] c'est hyper simple, on allume son ordi,
+[00:12:48] on joue même, je vois des gens qui
+[00:12:49] jouent dans le métro, sur le téléphone
+[00:12:51] et tout ça, mais avant c'était
+[00:12:52] évidemment pas possible. Et donc on
+[00:12:54] devait euh on devait attendre que le
+[00:12:56] club ouvre ou aller à des tournois.
+[00:12:58] Voilà, chaque occasion était bonne euh
+[00:13:00] pour jouer. Je m'entraînais avec des
+[00:13:01] livres, avec des magazines. Voilà, je
+[00:13:04] refaisais les parties. J'avais pas de
+[00:13:06] j'avais pas de de d'adversaire chez moi.
+[00:13:08] Donc voilà, il fallait que je
+[00:13:09] Ah, tu battais tout le monde ? Ouais, je
+[00:13:10] battais tout le monde à Ser je je jou
+[00:13:12] avec mon père.
+[00:13:12] Qu'est-ce qui t'a intéressé ? Enfin,
+[00:13:14] comment tu t'es dit tiens ça ça me plaît
+[00:13:17] par vraiment par hasard ? Vraiment par
+[00:13:19] hasard ou
+[00:13:21] c'est vraiment un concours de circonstan
+[00:13:24] c'est mon grand-père, je joue aux dame
+[00:13:25] avec mon grand-père, il dit "Oh les
+[00:13:26] dames, les échecs, ça doit être pareil."
+[00:13:28] Et voilà, ils m'ont inscrit au club
+[00:13:29] d'échec. Ça m'a plu tout de suite.
+[00:13:30] Je suis un groupe de copains, le jeu me
+[00:13:32] plaisait, je gagnais.
+[00:13:35] Euh voilà, tout un tas de choses qui
+[00:13:37] sont euh qui sont apparues. Après, j'ai
+[00:13:39] continué, les résultats sont venus, j'ai
+[00:13:41] beaucoup voyagé, j'ai rencontré des gens
+[00:13:43] d'horizon différents. Euh c'est une vie
+[00:13:45] très sympa aussi. Euh donc j'ai euh
+[00:13:49] voilà, j'ai j'ai eu ce déclic d'être
+[00:13:51] j'ai été vice-champion du monde des
+[00:13:52] moins de 14 ans et là je me suis dit OK
+[00:13:54] bon c'est clair que ouais euh vich
+[00:13:57] champion du monde et moins de 14 ans.
+[00:13:58] Bon ben tout le monde comprend que je
+[00:14:00] vais être un des meilleurs joueurs du
+[00:14:01] monde et donc et donc je vais pouvoir en
+[00:14:04] faire mon métier et donc j'aimais le
+[00:14:06] déjà à c époque là tu t'es dis j'en
+[00:14:07] ferai mon métier
+[00:14:08] ouais parce qu'il y avait une liberté
+[00:14:09] incroyable il y a les voyages les
+[00:14:11] rencontrin donc pour moi c'était évident
+[00:14:13] enfin c'était même pas la question s'est
+[00:14:15] même pas posée en fait je me suis même
+[00:14:17] pas posé la question ce qui est un peu
+[00:14:17] de parfois je regarde je me dis oh
+[00:14:19] j'aurais pu faire j'aurais pu me former
+[00:14:21] pour autre chos voilà
+[00:14:23] succès dans dans l'entrepreneuriat on
+[00:14:25] dit success is obvious quoi. Enfin, un
+[00:14:27] moment quand ça marche
+[00:14:28] Ouais mais alors ouais mais le problème
+[00:14:30] c'est que tu te poses pas d'autres
+[00:14:30] questions. Donc voilà à ce moment-là en
+[00:14:32] plus quand on est jeune on fonce tu
+[00:14:34] vois. Et donc je sais pas si j'avais
+[00:14:36] réfléchi un peu plus. Est-ce que
+[00:14:37] j'aurais pris une décision différente ?
+[00:14:38] Probablement pas mais j'aurais aimé
+[00:14:40] avoir cette réflexion. Moi moi jugeant
+[00:14:42] par son pédigré, j'ai l'impression que
+[00:14:44] en tout cas je vais pas dire qu'il y
+[00:14:45] aurait pas eu peut-être d'autres choix
+[00:14:46] mais en tout cas c'était pas un mauvais
+[00:14:47] choix.
+[00:14:48] Ouais mais c'est pas mauvais choix. J'ai
+[00:14:49] alors j'ai vu récemment le documentaire
+[00:14:51] de d'abis là thinking game où il se dit
+[00:14:54] il se dit il il a développé il est
+[00:14:56] devenu prix Nobel un petit peu et
+[00:14:57] ouais pendant la tour d'échec
+[00:15:00] ouais
+[00:15:00] où il s'est dit attends il y a 300 mecs
+[00:15:02] là on est en train de jouer aux échecs
+[00:15:04] il y a 300 gars brillant alors c'est lui
+[00:15:06] qui dit ça je prends ses mots 300 gars
+[00:15:07] brillants qui sont en train de jouer aux
+[00:15:08] échecs non mais attends mais on fait
+[00:15:09] rien là [rires]
+[00:15:11] on joue aux échecs au on s'amuse on
+[00:15:12] passe un un bon moment mais qu'est-ce
+[00:15:13] qu'on fait pour l'humanité qu'est-ce
+[00:15:15] qu'on fait d'intéressant qu'est-ce qu'on
+[00:15:17] fait pour la chose scientifique et c'est
+[00:15:18] comme ça il a arrêté les échecs et qui
+[00:15:20] s'est mis euh qui s'est mis à faire Deep
+[00:15:23] Mind et euh donc il est prév il est très
+[00:15:25] il est très bons aux échecs. On verra
+[00:15:26] après parce qu'on va faire un point
+[00:15:28] pédagogie mais il est 2300 Ho, on va
+[00:15:30] voir ce que ça veut dire mais Demis
+[00:15:31] Sabis je crois il est monté jusqu'à 2300
+[00:15:33] donc
+[00:15:33] il était numéro 2 mondial de sa
+[00:15:35] catégorie donc un peu comme moi en fait
+[00:15:36] en moins de 10 ans. il était numéro 2
+[00:15:38] mondial de sa catégorie
+[00:15:39] mais il a pas coché magn carel donc
+[00:15:41] voilà il a juste fait Google il a juste
+[00:15:43] fait Google deep et prix Nobel mais ça
+[00:15:45] vaut pas et effectivement je me suis
+[00:15:48] déjà posé la question je me suis mais
+[00:15:50] franchement on est en train de jouer bon
+[00:15:51] génial moi j'adore ça chose échec on
+[00:15:53] donne les gens regardent sur internet
+[00:15:55] comme tu regardais on donne du plaisir
+[00:15:57] aux gens mais est-ce que c'est si mais
+[00:15:59] je suis pas devenu prix Nobel tu vois je
+[00:16:00] me suis posé la même question queabis
+[00:16:02] mais je sais pas pas encore
+[00:16:05] dans 15 jour
+[00:16:06] donc un petit point pédagogique parce
+[00:16:07] que là on va attaquer l'aspect échec
+[00:16:09] qu'il y a en parallèle et ça va être
+[00:16:10] important d'avoir les bons termes. Un
+[00:16:13] petit rappel sur le jeu d'échec. Donc le
+[00:16:14] but c'est quoi ? C'est de gagner d'abord
+[00:16:16] hein. Mais comment on gagne ?
+[00:16:17] Ça c'est c'est alors de gagner c'est de
+[00:16:18] mettre le roi échec et mat. Al quelle
+[00:16:20] est la différence entre euh par
+[00:16:22] que c'est deux choses c'est deux choses.
+[00:16:24] Alors c'est on peut mettre le roi en
+[00:16:25] échec. Le roi d'échec, ça veut dire je
+[00:16:26] t'attaque ton roi mais donc tu dois le
+[00:16:28] bouger ou tu dois mettre une pièce qui
+[00:16:31] interfère si tu veux entre mon attaque
+[00:16:33] qui est empêche mon attaque. Donc tu
+[00:16:34] interposes une pièce ou alors tu peux
+[00:16:36] bouger ton roi et échec et mat. Ça veut
+[00:16:38] dire que tu attaques le roi avec une
+[00:16:40] pièce n'importe laquelle sauf avec ton
+[00:16:42] roi n'importe laquelle et le roi n'a
+[00:16:45] plus de case pour s'enfuir. Tu peux rien
+[00:16:47] interposer. Et donc au prochain coup
+[00:16:49] quoi qu'il arrive, quoi que tu joues, je
+[00:16:50] suis sûr de te prendre le roi. Donc à
+[00:16:52] l'époque même on prenait le roi en fait.
+[00:16:54] On on juste le roi en fait. L'idée c'est
+[00:16:56] de prendre le roi en fait.
+[00:16:57] Et donc ça veut dire que échec ça veut
+[00:16:58] dire que si mettons tu bouges pas ou si
+[00:17:01] tu joues mal le prochain coup je vais te
+[00:17:03] manger. Et et mat ça veut dire que de
+[00:17:06] toute façon c'est mort. Il y a même pas
+[00:17:08] de coup que tu puisses faire.
+[00:17:09] Exactement. D'ailleurs, ça vient de de
+[00:17:11] du perçant un chermat qui ve dire le roi
+[00:17:13] est mort qui est devenu sh en arabe et
+[00:17:15] on a repris échec et mat en français.
+[00:17:17] D'accord.
+[00:17:18] Voilà pour la petite histoire. Et pour
+[00:17:19] la deuxième histoire, le mot échec en
+[00:17:21] français vient du jeu des échecs parce
+[00:17:23] que euh sinon c'est un échouage. Si si
+[00:17:26] on pense que c'est échouer, échouer
+[00:17:28] c'est aller en échec. Non, le substantif
+[00:17:30] d'échouer, c'est échouage comme un
+[00:17:31] bateau. H
+[00:17:32] donc non, les subir un échec, ça vient
+[00:17:34] des échecs, ça vient de d'être en échec,
+[00:17:37] ça vient de ça. Donc selon comment les
+[00:17:38] pièces sont disposées, il y a un
+[00:17:40] certaines position et un certain
+[00:17:41] avantage ou pas pour les blancs ou pour
+[00:17:43] les noirs.
+[00:17:44] Voilà. Exactement. Oui oui, c'est ça.
+[00:17:45] Oui. Euh donc les en général dans la
+[00:17:48] position de départ comme on l'a là, les
+[00:17:50] blancs ont toujours ont le trait. Donc
+[00:17:52] c'est un bel c'est un avantage. Euh plus
+[00:17:55] on monte en niveau, plus c'est un gros
+[00:17:57] un gros avantage. C'estàd que à très
+[00:17:58] très haut niveau, alors on est parti
+[00:18:00] entre ordinateur, n'en parlons pas, les
+[00:18:02] noirs ne gagnent jamais. Euh voilà,
+[00:18:03] c'est aussi simple que ça. L'avantage du
+[00:18:05] trait est quand même conséquent, mais
+[00:18:06] pas assez pour faire que le jeu en fait
+[00:18:08] le jeu il est considéré à moins qu'on
+[00:18:10] soit vraiment beaucoup trompé, mais en
+[00:18:13] général sur un jeu parfait ou un jeu à
+[00:18:16] peu près euh par même il y a il y a
+[00:18:17] beaucoup de marges d'erreur hein. Plus
+[00:18:19] on avance euh à les technologies, plus
+[00:18:21] on se rend compte queon peut faire des
+[00:18:22] erreurs et quand même la partie reste
+[00:18:23] nulle.
+[00:18:24] D'accord.
+[00:18:24] Match nul. match nul, c'est le résultat
+[00:18:26] vraiment euh si on fait pas beaucoup
+[00:18:28] d'erreurs et à très haut niveau et
+[00:18:30] encore plus dans les parties
+[00:18:31] d'ordinateur euh maintenant ce qu'il
+[00:18:33] font dans les parties entre ordinateurs,
+[00:18:34] je sais pas si je si je c'est qu' ils
+[00:18:36] mettent des coups euh c'est-àdire qu'ils
+[00:18:38] mettent la position après 10 coups. Euh
+[00:18:40] pourquoi ils mettent après 10 coups ? il
+[00:18:42] demande à du humain de faire ça parce
+[00:18:43] que si on commence avec la position de
+[00:18:45] départ, les ordinateurs sont tellement
+[00:18:46] forts, ils font tellement peu d'erreurs
+[00:18:48] qu'il y a que des nuls.
+[00:18:49] Donc ça a plus aucun intérêt. Donc on
+[00:18:51] les force à être agressif, offensif avec
+[00:18:52] des positions un peu déjà pas
+[00:18:54] déséquilibrées mais avec un équilibre
+[00:18:55] instable qui sont équitables, un
+[00:18:57] équilibre instable pour y aller.
+[00:18:58] Comme ça que ça se passe maintenant dans
+[00:18:59] les matchs entre ordinateurs où on te
+[00:19:00] met une position après 10 coups et pour
+[00:19:03] déterminer quel meilleur ordinateur pour
+[00:19:04] avoir quelque chose de vraiment
+[00:19:06] déséquilibré et on fait jouer une fois
+[00:19:07] blanc, une fois noir. Mais donc
+[00:19:08] aujourd'hui, quand on regarde une
+[00:19:09] position d'échec spécifique, euh on est
+[00:19:13] capable grâce aux IA, mais de déterminer
+[00:19:14] un avantage ou pas quand il y en a. Et
+[00:19:17] donc souvent, c'est une jauge, c'est ça
+[00:19:18] qui est euh qui euh qui euh si les
+[00:19:21] blancs en avantage, on est dans les plus
+[00:19:22] 1 + 2 + 3 et si les noirs en avantage,
+[00:19:24] on est dans - 1 - 2 - 3. C'est ça.
+[00:19:26] Exactement. C'est tout à fait ça.
+[00:19:27] Quand euh voilà, il y a deux joueurs qui
+[00:19:29] s'affrontent, ça c'est dans un dans un
+[00:19:32] dans un setting euh euh de championnat
+[00:19:35] ou en tout cas de retransmission, si je
+[00:19:37] puis dire, on va aller du coup
+[00:19:39] agrémenter euh le le match, si je puis
+[00:19:42] dire, en tout cas l'affrontement euh par
+[00:19:45] une jauge comme ça pour dire voilà ah
+[00:19:48] mais d'ailleurs ce qui est fascinant
+[00:19:50] c'est que du coup c'est indépendant de
+[00:19:51] la volonté du joueur. C'est vraiment une
+[00:19:53] analyse un petit peu froide de la
+[00:19:55] situation.
+[00:19:57] Et du coup, est-ce que le joueur va
+[00:19:58] arriver à reconnaître qu'il a l'avantage
+[00:20:00] ou le désavantage aussi ?
+[00:20:01] Alors ça ça dépend mais alors c'est
+[00:20:02] c'est d'un point de vue spectateur, les
+[00:20:03] joueurs n'ont pas accès à ça évidemment
+[00:20:05] la partie. Euh c'est d'un point de vue
+[00:20:06] spectateur où euh par exemple si tu veux
+[00:20:09] tu avais des matchs, on en parlait euh
+[00:20:10] avant l'émission Karpov Kasparov. Voilà,
+[00:20:12] je pense que beaucoup de gens en entendu
+[00:20:13] parler où effectivement personne ne
+[00:20:16] comprenait rien. C'est-à-dire que les
+[00:20:17] deux joueurs jouaient, il y avait pas
+[00:20:18] d'ordinateur pour dire donc les gens
+[00:20:20] pouvait regarder pendant des journées
+[00:20:21] parce qu' à l'époque il les ajournements
+[00:20:23] donc il finissait même pas les parties
+[00:20:25] dans dans une journée, il les finissait
+[00:20:26] en 2 3 jours
+[00:20:28] donc et personne ne savait qui était
+[00:20:30] mieux quoi. En gros, c'était vraiment ça
+[00:20:31] parce qu'ils étaient tellement plus
+[00:20:32] forts que le reste que ça donnait ça.
+[00:20:36] Donc là ça après ça ça dépend des
+[00:20:38] Oui. Parce que personne pouvait suivre
+[00:20:39] en fait. C'était tellement un niveau que
+[00:20:41] maintenant tout le monde était largué.
+[00:20:43] Euh
+[00:20:43] tout le monde était largué. Donc ça
+[00:20:44] ça rendait aussi le jeu un peu
+[00:20:45] fascinant. C'estàd qu'il était les deux
+[00:20:47] et puis après il pouvait raconter
+[00:20:48] n'importe quoi après les parties. De
+[00:20:49] toute façon personne pouvait.
+[00:20:50] Moi je suis de cette époque quand
+[00:20:51] j'étais quand j'étais petit quoi. Karpov
+[00:20:54] Kasparov mais c'est Ouais. Il y avait un
+[00:20:56] un imaginaire quoi autour de ça un truc
+[00:20:59] au sommet.
+[00:21:00] Bien sûr il y avait l'imaginaire si tu
+[00:21:01] veux si tu disais Karpov il pouvait dire
+[00:21:03] j'étais complètement gagnant. Casparov
+[00:21:05] il disit non c'était moi qui étais
+[00:21:06] complètement gagnant. Puis personne
+[00:21:07] pouvait vérifier. Est-ce que par exemple
+[00:21:09] au tennis, on en parlait tout à l'heure,
+[00:21:10] le gars il met il il met son smatch dans
+[00:21:12] le filet. Bon euh il va pas expliquer
+[00:21:14] que c'est un coup de génie, tu vois.
+[00:21:15] Enfin, il peut tenter de l'expliquer
+[00:21:17] mais ça va pas prendre. A priori,
+[00:21:18] c'est un peu comme au poker celui qui a
+[00:21:20] qui qui qui bluffe, tu sais pas s'il
+[00:21:22] avait le meilleur jeu ou s'il avait pas
+[00:21:23] le jeu quoi. Et donc il peut cacher
+[00:21:24] maintenant qu'on voit le qu'on voit les
+[00:21:26] cartes. Euh tout le monde sait que tu un
+[00:21:28] bluff quoi. Et donc là maintenant tu as
+[00:21:30] la jauge toi parce que tu as commenté
+[00:21:31] sur 24 les championnats du monde et
+[00:21:33] plein plein de parties. Euh oui donc on
+[00:21:34] a on a la jauge qui nous aide. Moi,
+[00:21:35] j'essaie de de pas trop l'utiliser.
+[00:21:37] Tu comes avec ou sans la jauge ? Parce
+[00:21:38] qu'il y a deux types de commentateurs.
+[00:21:39] Bah, les gens, ils sont de plus en plus
+[00:21:41] habitués à la jauge. Donc, en général,
+[00:21:42] j'essaie de pas commenter avec la jauge
+[00:21:43] mais de temps en temps, je regarde quand
+[00:21:45] même pour voir si je compte pas trop de
+[00:21:46] Ah, c'est que toi, tu t'abstiens de
+[00:21:47] regarder la jauge ou tu ou tu la
+[00:21:49] regardes mais tu intéressant parce que
+[00:21:51] vu que j'ai j'ai joué les meilleurs
+[00:21:52] joueurs du monde, j'ai entraîné les
+[00:21:54] meilleurs joueurs du monde, j'estime que
+[00:21:55] pour le spectateur, c'est plus
+[00:21:56] intéressant que de
+[00:21:58] Oui, voilà. un chiffre qui peut qui
+[00:22:00] peuvent voir où tout le monde a l'info.
+[00:22:02] Donc après, je la regarde quand même de
+[00:22:03] temps en temps pour si j'ai un doute sur
+[00:22:05] une position ou une variante, mais je
+[00:22:07] sais je sais comment réfléchissent les
+[00:22:09] joueurs que je commande. Donc voilà,
+[00:22:11] j'arrive à voir ce qu'il v en penser et
+[00:22:12] c'est d'ailleurs une des grandes forces
+[00:22:13] de de Magnus Carlsen, peut-être le seul
+[00:22:15] qui va arriver après 5 he de partie à
+[00:22:18] dire exactement ce qui s'est passé. En
+[00:22:19] fait, si tu regardes, en fait, il voit,
+[00:22:22] tu as l'impression qu'il a vu la jauge
+[00:22:23] pendant la partie parce que il dit
+[00:22:24] exactement ce qui s'est passé. Donc il
+[00:22:25] arrive à mettre ça c'est une grande
+[00:22:27] force et je crois dans tous les tous les
+[00:22:29] sports même dans tous les domaines, il
+[00:22:30] met ses émotions, tu vois, il arrive à
+[00:22:32] ne pas se laisser dépasser par ses
+[00:22:34] émotions. Et ça c'est quand on est
+[00:22:35] sportif, quand l'action avec le stress,
+[00:22:39] euh c'est compliqué. Euh on l'a tous, tu
+[00:22:41] vois, j'étais complètement gagnant ou
+[00:22:43] j'aurais dû faire ça et j'aurais dû
+[00:22:45] gagner et voilà. Et en fait lui on voit
+[00:22:48] quand il perd en ce moment des fois on
+[00:22:49] voit ses émotions mais après il y a un
+[00:22:51] an quelque chose il tape. Il a il a il a
+[00:22:54] refait encore
+[00:22:55] c'est juste après la partie. Voilà, il
+[00:22:57] est énervé par le résultat mais il va
+[00:22:59] dire exactement ce qui s'est passé et
+[00:23:00] c'est là où il est très très
+[00:23:01] impressionant.
+[00:23:01] J'ai trouvé ça moi pour avoir vu la
+[00:23:03] vidéo hyper je me souviens plus du du
+[00:23:06] nom contre entre qui perd Gokesch le le
+[00:23:10] champion du monde en titre.
+[00:23:11] Et moi je trouvais ça fascinant le il
+[00:23:12] tap. Bon allez bien joué. Ou [rires]
+[00:23:15] tu sais c'estaspect boxing. Je sais pas
+[00:23:17] si tu as déjà vu certains dans le MMA ou
+[00:23:18] la box, ils se tapent dessus tout le
+[00:23:19] truc puis à la fin ils vont se ils vont
+[00:23:21] se caliner, tu vois. Donc finalement
+[00:23:22] c'est ça. Mais donc juste sur l'aspect
+[00:23:23] position pour les gens qui connaissent
+[00:23:25] pas encore bien les échecs. Donc donc
+[00:23:26] selon les pièces, il y a une position
+[00:23:28] donc et on potentiellement on peut
+[00:23:30] déterminer si quelqu'un est a plus de
+[00:23:32] chance de gagner que l'autre. C'est un
+[00:23:34] peu ça le la jaugeou. Et puis euh et
+[00:23:36] c'est important parce que quand on va
+[00:23:37] expliquer les algorithmes, mais il y a
+[00:23:39] des patterns qui sont assez euh euh
+[00:23:41] communs. Par exemple, euh les les
+[00:23:43] cavaliers vaut mieux qu'ils soient vers
+[00:23:44] le centre que sur les côtés. Il y a il y
+[00:23:47] a
+[00:23:47] donc il y a des grandes il y a des
+[00:23:48] grands princi il y a il y a des grands
+[00:23:50] principes. Ils vont mieux occuper le
+[00:23:51] centre. Pourquoi ils vont mieux occuper
+[00:23:52] le centre ? Parce que euh vos pièces
+[00:23:54] vont contrôler plus de plus de cases, on
+[00:23:58] plus de plus de plus de d'espace pour
+[00:24:00] nos pièces. Et donc a priori voilà si on
+[00:24:03] contrôle le centre et ben on a le choix,
+[00:24:04] on peut aller soit à gauche ensuite soit
+[00:24:06] à droite. Voilà, donc ça peut ça c'est
+[00:24:08] quand même très logique. Le centre, les
+[00:24:10] cavaliers plutôt vers le centre, enfin
+[00:24:11] comme beaucoup de pièces quand il y a
+[00:24:13] une colonne ouverte, c'està dire que
+[00:24:14] quand il y a plus de pion, c'est bien
+[00:24:15] d'y mettre une tour.
+[00:24:16] Voilà. Tout à fait.
+[00:24:17] Mais pareil, c'est toujours moi que je
+[00:24:18] me rappelle quand je m'entraînais au aux
+[00:24:19] échecs, à chaque fois disait c'est un
+[00:24:21] grand principe mais ça dépend de la
+[00:24:23] position.
+[00:24:23] C'est toujours pareil. Le roi à l'abri
+[00:24:25] donc on essaie de roquer assez vite en
+[00:24:27] général pour faire jouer sa tour et
+[00:24:28] mettre son roi à l'abri. Voilà, les
+[00:24:30] pions plutôt liés plutôt que d'avoir des
+[00:24:32] petits îot pions partout plutôt liés.
+[00:24:34] C'est ça. Voilà. Quelques grands
+[00:24:34] pourquoi ça c'est le ça c'est logique
+[00:24:36] parce que les pions euh s'ils sont liés
+[00:24:38] comme le pion mange en diagonal, ils
+[00:24:39] peuvent se protéger l'un l'autre. Donc
+[00:24:40] on a plus besoin de de d'immobiliser une
+[00:24:43] pièce pour protéger un pion. Donc ça
+[00:24:44] c'est c'est des choses qui sont quand
+[00:24:46] même assez assez explicables hein.
+[00:24:48] Parce qu'on va le voir, c'est parce que
+[00:24:49] dans les algorithmes d'IA, on a essayé
+[00:24:51] de mettre les règles, on a essayé
+[00:24:52] d'expliquer au les règles et on va voir
+[00:24:54] que c'est pas forcément ce qui a marché.
+[00:24:55] Donc c'est pour ça que
+[00:24:56] on parle de ça. Il y a un aspect ce
+[00:24:57] qu'on appelle stratégie et tactique.
+[00:24:59] Ouais. La stratégie et la tactique,
+[00:25:00] c'est quoi aux échecs ?
+[00:25:02] Euh donc euh Ah oui, donc c'était euh
+[00:25:04] Tartacover. Tiens, c'est dommage que
+[00:25:05] c'est euh euh la tactique, c'est euh la
+[00:25:08] stratégie, c'est soit savoir quoi faire
+[00:25:10] quand il n'y a rien à faire et euh la
+[00:25:12] tactique c'est euh c'est le calcul. Donc
+[00:25:15] vraiment savoir quand il y a vraiment
+[00:25:17] quelque chose à faire et donc calculer
+[00:25:19] précisément des enchaînements de coût.
+[00:25:21] C'est-à-dire que quand une position où
+[00:25:22] il y a du contact, c'est-à-dire que des
+[00:25:24] pièces peuvent se prendre, je te prends,
+[00:25:26] tu me reprends, il me reprend et qui est
+[00:25:28] mieux et tout ça. Donc ça c'est vraiment
+[00:25:29] de la tactique. Le la stratégie c'est
+[00:25:32] vraiment de replacer pour plus tard pour
+[00:25:34] éventuellement tiens, je vais lancer une
+[00:25:36] attaque à l'roie donc sur le côté droit.
+[00:25:39] Donc je vais commencer à placer mes
+[00:25:40] pièces du côté euh de la loi comme je
+[00:25:43] pourrais le faire. Tu parlais de
+[00:25:44] stratégie militaire, mais voilà, on
+[00:25:46] envoie des soldats un petit peu notre
+[00:25:48] armée du côté de la Roy et voilà, un peu
+[00:25:51] comme à la boxe, tu sais, où tu fais
+[00:25:52] semblant de de taper à gauche puis à la
+[00:25:53] fin tu une bonne droite.
+[00:25:55] Est-ce que il y a un côté euh on va dire
+[00:25:57] tu vas reconnaître euh les patterns ? Ah
+[00:26:02] ok, il me tente une telle stratégie
+[00:26:07] et donc du coup le contre de ces
+[00:26:09] stratégies c'est ça ou est-ce que au
+[00:26:10] contraire à chaque fois il y a j'imagine
+[00:26:13] parce que sinon il y aurait on se serait
+[00:26:14] pas à ce niveau-là mais il y a un côté
+[00:26:16] un petit peu unique à chaque fois ou
+[00:26:17] est-ce que finalement il y a beaucoup de
+[00:26:19] pattern matching il y a beaucoup de
+[00:26:20] pattern matching ça c'est sûr et il y a
+[00:26:22] aussi la créativité évidemment qui
+[00:26:26] Ouais voilà ouais c'est ça c'est ça fait
+[00:26:27] que c'est un jeu éminemment complex
+[00:26:29] tu es surpris des fois toi sur des sur
+[00:26:31] des coups Alors justement, mais c'est un
+[00:26:33] sujet que les les gens seraient surpris
+[00:26:34] de de savoir à quel point on est surpris
+[00:26:36] pendant une partie en fait. C'estd qu'on
+[00:26:38] a fait une stratégie, je vais attaquer.
+[00:26:39] Mais un coup peut changer complètement
+[00:26:42] euh la stratégie.
+[00:26:43] Et toi et toi tu les vois venir par
+[00:26:44] exemple quand tu commentes un match ?
+[00:26:45] Ça peut arriver que je sois surpris. Ça
+[00:26:47] peut arriver que personne soit surpris
+[00:26:48] pas. Il faisait des têtes pas possible
+[00:26:50] quand il était surpris. Donc c'est pour
+[00:26:51] ça que c'est un jeu de stratégie certes
+[00:26:53] mais c'est un jeu d'adaptation en
+[00:26:54] permanence et en fait c'est pour ça que
+[00:26:56] les joueurs d'échec finalement
+[00:26:58] l'intelligence artificielle arrive. Bon,
+[00:26:59] elle nous massacre et tout ça, mais on
+[00:27:00] sait s'adapter en fait. On est habitué à
+[00:27:03] avoir une situation qu'on avait pas
+[00:27:04] prévu et de toute façon, on doit vivre
+[00:27:05] avec
+[00:27:06] et on doit faire au mieux dans les dans
+[00:27:08] les dans la nouvelle situation.
+[00:27:10] Bien sûr.
+[00:27:10] Deux points encore un peu de théorie
+[00:27:12] avant d'attaquer sur pour les
+[00:27:14] comparaisons avec il y a un quelque
+[00:27:16] chose qu'on appelle important aux
+[00:27:17] échecs, c'est les ouvertures.
+[00:27:18] C'estàdire comment les tu fais c'est
+[00:27:19] quoi ? les premiers coups que tu fais
+[00:27:21] dans quel ordre pour assurer ben ce
+[00:27:23] qu'on disait le contrôle du centre, le
+[00:27:25] la positionnement stratégique et tout
+[00:27:26] ça. Donc il y a des ouvertures, a il a a
+[00:27:29] des milliers des ouvertures.
+[00:27:30] Il y a des milliers d'ouvertures, ça va
+[00:27:31] de plus en plus loin évidemment avec
+[00:27:32] l'informatique. Maintenant ça peut être
+[00:27:34] même des parties entières qui sont
+[00:27:35] mémorisées et donc recrachées. Voilà
+[00:27:37] donc parfois faut faire attention à ça
+[00:27:41] et donc ça c'est une grande partie des
+[00:27:43] matchs championnats du monde.
+[00:27:44] C'est-à-dire qu'on vraiment on prépare 6
+[00:27:45] mois tous les jours. Il y a énormément
+[00:27:48] de préparations pour essayer de de faire
+[00:27:51] la diff. En tout cas, nous comme on
+[00:27:53] avait Magnus Carlsen et qu'on considérit
+[00:27:55] que c'était le meilleur, c'était ça se
+[00:27:56] joue pas sur ça. Voilà, c'était faire en
+[00:27:58] sorte que de de pas le faire perdre sur
+[00:28:01] ça, d'avoir une position où même si on
+[00:28:03] pouvait, on s'en est toujours très très
+[00:28:05] bien sorti et même je pense qu'il avait
+[00:28:06] plutôt l'avantage dans tous les matchs
+[00:28:08] dans les ouvertures. Mais euh voilà, le
+[00:28:10] but c'était pas de gagner des ouvertures
+[00:28:12] mais de faire en sorte que son talent
+[00:28:13] puisse s'exprimer pleinement. Ensuite
+[00:28:15] et ce qui est drôle c'est que les
+[00:28:16] ouvertures, elles ont un nom. Très
+[00:28:17] souvent, c'est le nom de celui qui l'a
+[00:28:19] le plus joué ou qui l'a démocratisé ou
+[00:28:21] l'endroit où l'endroit où elle s'est
+[00:28:23] joué. Donc il y a le système de Londres,
+[00:28:24] il y a la française,
+[00:28:26] il y a l'espagnol, la berlinoise,
+[00:28:28] italienne, il y a la Neddorf, il y a la
+[00:28:31] enfin elles ont souvent des noms.
+[00:28:33] Norf, c'est le nom d'un joueur. Voilà,
+[00:28:35] ça dépend comme tu dis Sicilienne
+[00:28:37] Neddorf. Voilà, donc là c'est
+[00:28:38] c'est Sicile et un un nom de joueur.
+[00:28:41] Voilà, exactement
+[00:28:41] le classement ho c'est quoi ? votre
+[00:28:44] carte de niveau, c'est
+[00:28:46] voilà, c'est un niveau donc c'est euh
+[00:28:48] c'est quelque chose qui a un seul
+[00:28:49] défaut. Donc c'est en en gros si on a
+[00:28:52] par exemple, je je dis n'importe quoi,
+[00:28:54] si tu as 1700, tu joues contre 1600, on
+[00:28:56] considère que tu as 60 % de chance de
+[00:28:58] gagner contre 40 et donc si tu gagnes
+[00:29:01] euh par exemple, tu vas prendre les 4
+[00:29:03] points tu vois ou les 40 points,
+[00:29:04] admettons 40 points et lui s'il te ba il
+[00:29:06] va prendre les 60 et donc voilà, il y a
+[00:29:08] ce terme de stat et donc tu montes en ho
+[00:29:12] de point qui a un seul défaut,
+[00:29:14] c'estàdire que si tu es inactif pendant
+[00:29:16] 10 ans ça bouge pas et donc ça c'est un
+[00:29:18] un petit défaut Donc le numéro 2 mondial
+[00:29:20] c'est toujours Casparov.
+[00:29:22] Du coup c'est donc c'est un classement
+[00:29:23] plus tu as de points plus tu plus tu es
+[00:29:25] plus tu as de points et tu tu as des
+[00:29:27] points en battant des gens plus tu bats
+[00:29:29] quelqu'un qui est proche de ton niveau
+[00:29:30] plus tu as tu gagnes de points et quand
+[00:29:32] tu bats quelqu'un qui est vraiment très
+[00:29:33] bas des fois tu gagnes un ou je sais pas
+[00:29:36] un 2800 contre un 800 il gagne zéro
+[00:29:38] quoi.
+[00:29:39] Il gagne zéro. Ouais gag zé tu vois tu
+[00:29:41] voilà. D'ailleurs pour la petite
+[00:29:42] histoire, il y a des gens qui font des
+[00:29:44] systèmes DI qui entraînent les LLM euh
+[00:29:46] et qui utilisent le système Hello pour
+[00:29:48] rewarder les
+[00:29:49] comme reward pour bah s'ils ont trouvé
+[00:29:52] la bonne réponse ou pas. Donc donc vo
+[00:29:54] donc c'était un peu l'aspect théorique
+[00:29:55] et on va utiliser tout ça sur la
+[00:29:56] jeunesse de Lia appliquée aux échecs.
+[00:29:58] Bah il y a il y a vraiment trois allez
+[00:30:01] trois chercheurs qui sont vraiment
+[00:30:02] lancés qui ont essayé de trouver. Le
+[00:30:03] premier je crois que c'était Alan
+[00:30:04] Turing. Alan Turing ? Bah ça te parle
+[00:30:06] toi Alan Turing ? Bien sûr. Bah vu mon
+[00:30:08] métier aujourd'hui, il faut
+[00:30:11] donc c'est quoi ? C'est le père le père
+[00:30:12] de l'informatique moderne.
+[00:30:14] Oui.
+[00:30:16] Ouais. Voilà, ça c'est un peu ça. Il y a
+[00:30:17] un super film d'ailleurs de
+[00:30:19] de Imitation Game. Imitation Game,
+[00:30:21] voilà que qu'on conseille. Donc lui il
+[00:30:22] avait fait un premier algo qui
+[00:30:23] s'appelait Turchamp. Turchamp c'était un
+[00:30:25] algo di c'était très s'il joue joue ça.
+[00:30:28] S'il joue ça, je joue ça. Euh mais il
+[00:30:30] avait pas les capacités de calcul à
+[00:30:31] l'époque. Et ben il le faisait à la
+[00:30:33] main. il a fait une partie contre son
+[00:30:35] co-auteur, il le faisait à la main, il
+[00:30:36] calculait à la main parce que les
+[00:30:37] ordinateurs avaient pas assez de
+[00:30:38] puissance et on va voir que la puissance
+[00:30:39] c'est extrêmement important. Il y avait
+[00:30:40] une deuxième équipe, c'est Claon dans
+[00:30:42] les années 50. Eux ils ont essayé de
+[00:30:43] faire un premier algorithme euh
+[00:30:45] justement pour essayer de faire un un
+[00:30:48] jeudia et ils avaient l'idée de brut
+[00:30:49] forcer hein. Le brut force, comment tu
+[00:30:52] définirais le brut forcing toi ? Bah la
+[00:30:54] force brute, c'est dire tu essayes, tu
+[00:30:55] réessayes, tu réessayes, tu réessayes
+[00:30:56] jusqu'à ce que ça marche. [rires] C'est
+[00:30:58] vraiment euh ben c'est quand on dit bru
+[00:31:00] force, c'est enfin la force brute, c'est
+[00:31:01] euh tu tapes plus fort si ça marche pas.
+[00:31:04] C'est un peu tester toutes les
+[00:31:04] possibilités euh sans réflexion, quoi.
+[00:31:06] C'est
+[00:31:06] ça, c'est ça.
+[00:31:07] Donc ils avaient essayé une méthode de
+[00:31:08] Bruce, une méthode stratégique pour
+[00:31:09] essayer de faire un Unia qui pouvait
+[00:31:11] gagner aux échecs, ils ont jamais
+[00:31:12] vraiment réussi. La troisième équipe,
+[00:31:13] c'est Paulstein et Marks. Ils ont fait
+[00:31:15] le premier algorithme qui a réussi à
+[00:31:16] battre un humain aux échecs, mais
+[00:31:17] c'était un peu spécial parce qu'ils
+[00:31:19] avaient pas la capacité de calcul. Donc,
+[00:31:20] ils ont fait un jeu de 6 x 6.
+[00:31:23] Alors, ils ont enlevé les fous et donc
+[00:31:25] tu sais comment ils ont appelé ça ? Le
+[00:31:27] anti clerical chess parce que en anglais
+[00:31:29] le fou c'est bishop
+[00:31:31] donc c'est le le quoi l'évêque. Donc ils
+[00:31:33] ont appelé ça les chess antiical et
+[00:31:35] pareil mais ça mettait genre 12 minutes
+[00:31:37] pour un coup
+[00:31:38] ça allait ça voyait que quatre coups
+[00:31:40] plus loin. C'était une machine de 500 kg
+[00:31:43] enfin de 2500 tubes euh pour faire
+[00:31:46] tourner le truc. Donc c'était assez
+[00:31:47] compliqué. Et moi, pour moi, j'essaie de
+[00:31:48] voir dans la littérature, c'est vraiment
+[00:31:49] les trois exemples euh où on a essayé et
+[00:31:51] ils ont ils ont pas ils ont battu parce
+[00:31:53] qu'ils ont demandé à un à un stagiaire
+[00:31:54] de venir qui on lui a pris les règles
+[00:31:56] échecs en 2 secondes, on a dit vas-y
+[00:31:57] joue. Et donc c'est le premier qui a
+[00:31:59] gagné quoi.
+[00:32:00] Mais face à quelqu'un qui venait
+[00:32:01] d'apprendre
+[00:32:02] techniquement il il a gagné mais c'est
+[00:32:03] pas il y avait pas les fous donc ça
+[00:32:05] compte pas. Et toi dans dans ta carrière
+[00:32:07] d'échec, on arrive un peu les années 80
+[00:32:08] 90 avec l'arrivée de Chess Base. Ouais.
+[00:32:11] première base de données, quoi. C'est la
+[00:32:13] première fois que tu avais accès aux
+[00:32:14] parties de tes adversaires. Tu pouvais
+[00:32:15] apprendre les toutes leurs parties euh
+[00:32:18] précédentes, toutes leurs ouvertur, leur
+[00:32:20] leur manière de jouer, quoi.
+[00:32:21] Exactement. Euh c'était juste un gain de
+[00:32:23] temps phénoménal incroyable où voilà, tu
+[00:32:27] à base de données, tu tapais un nom et
+[00:32:29] tu voyais toutes ces parties défilé sans
+[00:32:30] score. Voilà, petit à petit, ça s'est
+[00:32:32] amélioré évidemment, ça s'est affiné. À
+[00:32:33] la fin, tu pouvais faire maintenant, on
+[00:32:35] peut faire des stats, des arbres de
+[00:32:38] voilà avec quelle fréquence il va jouer
+[00:32:39] 34 % de fois. le pion euh le pion devant
+[00:32:43] le roi euh 28 % devant la dame, voilà
+[00:32:45] exactement avec quel score euh qu'est-ce
+[00:32:47] qu'il a réussi le mieux, le moins bien.
+[00:32:49] Donc là, on peut faire des des études
+[00:32:50] mais déjà rien que d'avoir un accès à
+[00:32:52] des millions de parties sur une base de
+[00:32:53] données, c'était assez incroyable de
+[00:32:55] pouvoir suivre les parties en temps
+[00:32:56] réel. Moi je me rappelle, j'étais
+[00:32:58] j'étais tout gamin. Il y avait ce match
+[00:32:59] Carpov Kasparov, je devais attendre 1h
+[00:33:01] du matin. Il y avait des résumés sur TF1
+[00:33:02] parce que le match le dernier match a
+[00:33:04] été à Lyon et donc sur TF1, il y avait
+[00:33:06] un match, il y avait des résumés de
+[00:33:07] match à 1h du mat et on était même pas
+[00:33:10] sûr d'avoir le résultat
+[00:33:11] parce que la partie, on savait pas si
+[00:33:13] terminée ou pas. Mais il fallait
+[00:33:14] attendre, il y avait juste pas d'info en
+[00:33:17] fait tout simplement. Euh on pouvait pas
+[00:33:19] se procurer l'information.
+[00:33:20] Donc là donc énorme. Donc c'est la
+[00:33:22] première apparition de l'informatique
+[00:33:24] vraiment pour aider le joueur d'échec
+[00:33:26] professionnel. Et ça jusqu'en 97 où on a
+[00:33:29] le fameux match Caspar of the Blue.
+[00:33:31] Alors pour la petite histoire en 96, il
+[00:33:33] y avait déjà eu un match qui l'avait
+[00:33:34] gagné.
+[00:33:34] Exactement. Qu'il avait gagné euh mais
+[00:33:36] c'était déjà très serré. Je crois qu'il
+[00:33:38] avait gagné la dernière partie. Il y
+[00:33:39] avait avait deux et demi, il avait gagné
+[00:33:40] la dernière. Mais effectivement cette
+[00:33:43] force brute alors qui est encore
+[00:33:44] préparée par des qui est programmé par
+[00:33:47] des grands maîtres. Donc voilà, il s'est
+[00:33:49] plein de ça. Casparov d'ailleurs juste
+[00:33:51] après le match, il a dit qu'est-ce que
+[00:33:52] c'est que ces histoires ? Moi je suis
+[00:33:53] sûr qu'on a donné des trucs pas clairs
+[00:33:55] qui se sont passés. Euh puis qu'il a
+[00:33:56] demandé après la partie, il a demandé
+[00:33:57] les logs.
+[00:33:58] Ouais.
+[00:33:58] Il a dit "Je veux voir que c'est
+[00:33:59] vraiment des décisions de la machine et
+[00:34:00] qu'il y a pas des grands maîtres qui ont
+[00:34:02] aidé la machine ou qu'on override le
+[00:34:03] sujet de la machine", tu vois ? Parce
+[00:34:04] que les grands maîtres avaient le droit
+[00:34:06] d'entraîner la machine mais pas de
+[00:34:08] forcément de superviser mais pas de
+[00:34:09] jouer
+[00:34:10] d'accord
+[00:34:10] contre Kasparov. Donc il a toujours dit
+[00:34:11] qu'il a toujours eu un suspect parce
+[00:34:12] qu'il trouvait que les coups étaient
+[00:34:14] trop humains pour certains ou en tout
+[00:34:15] cas
+[00:34:15] et notamment il y a un sacrifice de
+[00:34:17] pièces assez long terme qui a été joué
+[00:34:19] dans la dernière partie par Deep Blue et
+[00:34:22] il considérait
+[00:34:24] il considérait en fait que c'était pas
+[00:34:26] possible pour l'ordinateur de jouer
+[00:34:27] comme ça parce que les compensations
+[00:34:29] allaient être l'ordinateur aime bien le
+[00:34:31] matériel c'estàd que l'ordinateur
+[00:34:33] l'ordinateur normalement va prendre les
+[00:34:34] pions en tout cas à l'époque ça prenait
+[00:34:36] les pions
+[00:34:37] la tactique plutôt que la stratégie
+[00:34:38] quelque part quoi. Ouais, voilà, c'est
+[00:34:39] c'est ça. C'est d'ailleurs, j'essaie de
+[00:34:41] prendre un pion. Le plus j'ai de
+[00:34:42] matériel, mieux je me porte. Et là, elle
+[00:34:44] a sacrifié et c'était pour lui assez
+[00:34:47] improbable. Mais aussi, faut dire que
+[00:34:49] Kasparov, alors on savait que le combat
+[00:34:51] était perdu. Euh, clairement là, on
+[00:34:55] comprend mais à cette époque-là,
+[00:34:56] Casparov a aussi déjoué. C'est-à-dire
+[00:34:58] qu'il a joué quand ? Il a pas joué son
+[00:34:59] jeu en fait. Il a essayé de jouer un jeu
+[00:35:01] antimine, c'est-à-dire un jeu plus
+[00:35:03] positionnel, mais il jouait contre
+[00:35:04] lui-même en fait. C'était pas le même
+[00:35:05] Casparov qui a un jeu dynamique
+[00:35:07] agressif. Euh voilà donc il a joué un
+[00:35:10] petit peu, il il a déj joué, il avait
+[00:35:12] cette nouvelle
+[00:35:14] cette nouvelle technologie, il savait
+[00:35:15] pas comment s'en servir et ça lui a
+[00:35:17] beaucoup servi ensuite euh parce qu'il a
+[00:35:19] compris qu'il fallait l'utiliser. Ça
+[00:35:21] veut dire que les gens étaient c'était
+[00:35:22] un je pas dire déçu mais c'était un peu
+[00:35:24] demi-te quoi du coup puisquil a pas
+[00:35:25] vraiment joué son jeu. Euh c'était
+[00:35:29] peut-être pas ce que les gens avaient ce
+[00:35:30] qu' ce que tout le monde espérait du du
+[00:35:32] le résultat. Ah oui alors peu importe le
+[00:35:35] résultat finalement c'était juste un
+[00:35:36] show et on a compris que le le niveau
+[00:35:38] était globalement similaire mais
+[00:35:41] que à terme
+[00:35:42] bon c'est terminé en fait perdu en fait
+[00:35:46] oui voilà après
+[00:35:47] mais je crois que après IBM avait la sa
+[00:35:49] plus grosse valorisation de l'époque et
+[00:35:51] ils ont ils ont pas accepté le r rematch
+[00:35:53] ils ont pas voulu rematch ils avaient
+[00:35:55] prouvé ils avaient prouvé c ce qu'ils
+[00:35:57] avaient à prouvé mais en tant que joueur
+[00:35:59] pro et dans le monde professionnel des
+[00:36:00] échecs c'était un tremblement de terre
+[00:36:02] ou on savait en fait que ça allait
+[00:36:03] arriver
+[00:36:04] non parce que c'est venu petit à petit
+[00:36:06] l'apparition des ordinateurs après ce ce
+[00:36:08] premier match avec D Blue. On a compris
+[00:36:10] que c'est déjà très fort. On avait des
+[00:36:11] logiciels on s'entraînait. Je crois que
+[00:36:13] tout le monde avait compris hein que de
+[00:36:14] toute façon
+[00:36:16] la formatique enfin la science allait
+[00:36:19] faire des progrès, tu vois. La
+[00:36:19] technologie c'était inévitable. Donc
+[00:36:22] voilà, quand c'est que ça allait
+[00:36:23] arriver, c'est pas c'est pas très clair
+[00:36:26] mais et on était rassuré d'un certain
+[00:36:29] côté parce que c'était les hommes qui
+[00:36:30] les programmaient. Donc on s'est dit bon
+[00:36:31] si on arrête tout c'est terminé en fait
+[00:36:33] tu vois il y a plus de machine. Donc
+[00:36:34] c'est nous qui contrôlons quand même. Il
+[00:36:35] avait ce côté tu vois un petit peu parce
+[00:36:37] que dans le fanfaron
+[00:36:38] dans l' il y a ce discours encore c'est
+[00:36:40] les humains qui contrôlent c'est les
+[00:36:41] humains qui font donc on contrôle encore
+[00:36:43] enfin il y a ce discours un peu. Il y a
+[00:36:45] un il y a un sujet quand même un peu un
+[00:36:47] peu différent avec l'IA euh par
+[00:36:49] opposition au aux algorithmes plus
+[00:36:52] heuristiques parce que il y a aussi un
+[00:36:54] fondamental un peu et c'est ce qui fait
+[00:36:55] pour moi la magie euh la magie de l'IA
+[00:36:58] euh en tout cas l'IA moderne c'est que
+[00:37:00] les comportements sont émergents c'estàd
+[00:37:02] que c'est pas quelque chose qu'on a
+[00:37:03] programmé c'est quelque chose que en
+[00:37:06] fait la la machine enfin l'algorithme
+[00:37:08] trouve en fait les comportements de
+[00:37:11] l'algorithme en fait émergent des
+[00:37:13] données et Donc l'objectif de enia
+[00:37:17] souvent c'est de donner le plus on va
+[00:37:19] dire un set de données le plus large
+[00:37:21] possible le plus abstrait possible par
+[00:37:23] opposition au au à quelque chose de très
+[00:37:25] directif si tu veux pour que justement
+[00:37:27] pour que si jamais il y a une
+[00:37:29] corrélation quelque chose qui doit
+[00:37:31] émerger alors ça émerge
+[00:37:32] ben justement parce que dans les années
+[00:37:34] après Casparov dit Blue les années quoi
+[00:37:36] 2000 2010 c'est l'arrivée de Stockfish
+[00:37:38] qui est un algorithme assez connu dans
+[00:37:40] le monde des échecs et là justement on
+[00:37:41] essaie de on met des on utilise le bruit
+[00:37:43] de force
+[00:37:44] On utilise la capacité de calcul pour
+[00:37:45] calculer les coûts et mais les grands
+[00:37:47] maîtres mettent quelques règles un peu
+[00:37:49] spécifiques. Ils disent bah les
+[00:37:50] cavaliers au centre, les tours, tu
+[00:37:51] prends les les colones ouvertes, le roi
+[00:37:53] en sécurité. Enfin, ils disent considéré
+[00:37:55] comme étant le bonnes les bonnes idées,
+[00:37:56] les bonnes pratiques. Bon, je suis pas
+[00:37:57] grand maître mais il y a sûrement
+[00:37:58] d'autres d'autres règles derrière. Et
+[00:38:00] euh et ça ça
+[00:38:02] il apprend oui, il apprend aussi des
+[00:38:04] humains même si nous apprend parce
+[00:38:06] que toi Stockfish c'est le l'IA de ta
+[00:38:09] jeunesse.
+[00:38:09] Oui, voilà, c'est ça. Oui, après ça
+[00:38:11] changé, ça changeait. Il y avait
+[00:38:12] toujours des mais stock fish finalement
+[00:38:14] émergé. Oui, c'est ça. Dans les années
+[00:38:16] 2010 comme le meilleur comme le meilleur
+[00:38:18] logiciel.
+[00:38:19] Et tu avais et tu avais une histoire
+[00:38:20] intéressante, c'est parce que on avait
+[00:38:21] de plus en plus de comput
+[00:38:24] tu m'as racontais que parfois on savait
+[00:38:27] pas si on avait attendu assez longtemps.
+[00:38:28] Est-ce que le coûp était vraiment bon ou
+[00:38:30] pas ?
+[00:38:30] Ah oui, parce que du coup, il y avait un
+[00:38:31] sujet si on attend un peu plus, est-ce
+[00:38:34] que quelque chose que le coup meilleur
+[00:38:35] quoi parce qu'on savait pas. Et tu as
+[00:38:37] une petite histoire un peu
+[00:38:38] Oui, c'est ça. Non, mais euh Oui, alors
+[00:38:40] il y a il y a plein d'histoires où ça
+[00:38:41] changeait et on avait un vrai un vrai
+[00:38:42] input. Euh sur ça, j'ai une petite une
+[00:38:46] Kasparov quand il a pris sa retraite en
+[00:38:47] 2005, il a joué un peu le rôle de parin
+[00:38:49] du monde des échecs et donc il a aidé
+[00:38:51] aussi un petit peu Magnus. Il nous a
+[00:38:52] aidé pendant un match et donc pour la
+[00:38:54] première fois de ma vie, je reçois un
+[00:38:55] fichier de Kasparov. Donc OK, avec une
+[00:38:57] idée de Kasparov et donc euh et donc
+[00:39:00] faut faut que je vérifie cette idée,
+[00:39:01] faut que je
+[00:39:03] je la rende jouable ou pas, faut que je
+[00:39:05] donne mon avis et je vois que ça marche
+[00:39:06] pas du tout et je commence donc je
+[00:39:08] commence à travailler avec l'ordinateur
+[00:39:09] et je vois que ça marche pas du tout et
+[00:39:11] donc je dis à Casparov que ça marche pas
+[00:39:13] du tout. Il dit, il réfléchit comme ça,
+[00:39:15] il dit "Oui, je suis d'accord mais j'ai
+[00:39:16] une autre idée." Et donc voilà. Et donc
+[00:39:17] en fait, j'ai compris que finalement
+[00:39:19] même un génie complet comme Kasparov
+[00:39:21] finalement face à l'ordinateur, tu vois
+[00:39:23] quelqu'un qui se
+[00:39:25] très très fort joueur comme moi qui va
+[00:39:27] regarder avec l'ordinateur en fait, je
+[00:39:28] vais pouvoir réfuter Kasparov qui est un
+[00:39:30] génie absolu et qui est peut-être le
+[00:39:32] le deuxième meilleur joueur de tous les
+[00:39:33] temps ou le meilleur joueur de tous les
+[00:39:34] temps. Donc euh moi j'ai compris à ce
+[00:39:37] moment-là que finalement notre si tu
+[00:39:39] veux notre input finalement par rapport
+[00:39:42] aux ordinateurs, ça allait être de plus
+[00:39:45] en plus de plus en plus compliqué à tu à
+[00:39:47] nous faire valoir tu vois faire valoir
+[00:39:49] ce ce ce petit plus tu vois c'est
+[00:39:52] à ce niveau-là. Mais tu m'as racontais
+[00:39:53] là, il y avait en 2004 le champion du
+[00:39:55] monde en
+[00:39:56] Vladimirnck.
+[00:39:56] Cramck. Cramnik qui euh bah justement
+[00:39:58] lui euh
+[00:39:59] Oui. Alors Cramnick, c'était mon premier
+[00:40:00] match champion du monde. J'ai je l'ai
+[00:40:02] aidé en 2008 et en 2004, c'est vrai
+[00:40:03] qu'il a donné euh il a donné une
+[00:40:05] variante à regarder et c'est vrai que il
+[00:40:07] y a un des analystes qui a peut-être pas
+[00:40:09] passé assez de temps sur la variante,
+[00:40:11] mais il faut voir que Craming, moi j'ai
+[00:40:12] travaillé avec lui, il donne énormément
+[00:40:13] de travail. Parfois c'est un peu trop
+[00:40:14] ambitieux et donc en fait il a envie
+[00:40:16] absolument que tu dores pas la nuit.
+[00:40:18] D'ailleurs, c'est son premier concept,
+[00:40:19] c'est tu ne dors pas la nuit, tu
+[00:40:20] travailles jusqu'au bout de l'épuisement
+[00:40:23] et il y a beaucoup de variantes et
+[00:40:25] parfois c'est au dernier moment et donc
+[00:40:27] c'est vrai qu'il y a une variante qui a
+[00:40:27] pas été assez regardée. Alors moi je
+[00:40:29] pense c'est plutôt c'est de toute façon
+[00:40:31] toujours la faute du champion parce que
+[00:40:33] tu vois il faut aussi savoir il a pas
+[00:40:35] attendu assez longtemps. Il a pas fait
+[00:40:37] tourner la machine assez longtemps.
+[00:40:38] Ouais, il est passé un peu trop vite. Il
+[00:40:39] est passé un peu trop vite et à l'époque
+[00:40:40] l'ordinateur pouvait se tromper ce qui
+[00:40:42] est plus du tout possible. C'est-à-dire
+[00:40:43] que maintenant euh n'importe quel
+[00:40:45] ordinateur va tout de suite te dire euh
+[00:40:47] si c'est perdant ou pas et il va pas se
+[00:40:48] tromper. Avant l'évaluation, vous pouvez
+[00:40:50] passer de gagnant pour les blancs à
+[00:40:52] gagnant pour les noirs en euh en 5
+[00:40:54] secondes.
+[00:40:55] Mainant, ça n'existe plus.
+[00:40:56] Tu imagines, tu attends 10 secondes de
+[00:40:58] plus et tu as une décision qui est
+[00:41:00] complètement différente parce que le
+[00:41:01] compute à l'époque, il est pas assez,
+[00:41:03] il est pas assez fort. On avance un
+[00:41:04] petit peu, on arrive dans les années
+[00:41:05] 2010 là, donc on est un peu sur ce
+[00:41:07] augmented chess où il y a ils appaient
+[00:41:09] ça augmented chess. Les humains jouent
+[00:41:10] encore avec les machines. Tu partie
+[00:41:12] humain et machine qui joue contre
+[00:41:14] d'autres et puis là on avance, on
+[00:41:15] avance. Tu as Magnus Carsen qui arrive
+[00:41:17] et qui détruit tout le monde. Tu
+[00:41:18] commences à l'entraîner quand toi ?
+[00:41:19] 2013.
+[00:41:20] 2013 donc ouais c'est on est cens là et
+[00:41:24] là tu as le deuxième grand moment c'est
+[00:41:26] Alpha Z0. Alors pour moi c'est le vrai
+[00:41:28] grand moment en fait c'est le vrai c'est
+[00:41:30] incroyable. Bon, évidemment sans les
+[00:41:31] ordinateurs, ça aurait pas été possible
+[00:41:32] mais voilà, c'est on met les règles du
+[00:41:34] jeu, intelligence artificielle, juste
+[00:41:37] les règles du jeu. Et donc voilà, il
+[00:41:39] c'est autoapprentissage
+[00:41:41] donc self self learning pendant 8h et il
+[00:41:45] massacre Stockfish et il joue un jeu
+[00:41:49] différent. Alors pas complètement
+[00:41:50] différent évidemment, il y a la plupart
+[00:41:51] des choses, on les avait intégré et on
+[00:41:53] les avait comprises. Mais quand même
+[00:41:56] quelque chose des choses qu'on a on a du
+[00:41:58] mal à
+[00:41:59] c'est ce que tu disais, ils sont don ils
+[00:42:00] ont donné ils ont donné que les règles
+[00:42:02] et ils ont rien harcodé quoi. Ils ont
+[00:42:03] rien poussé pas d' pas d'humain quoi.
+[00:42:06] C'est ce que tu disais complètement
+[00:42:07] c'est exactement ça. Et donc ça c'est
+[00:42:08] vraiment pour moi c'est fascinant. C'est
+[00:42:10] il y a quoi
+[00:42:10] ça ? Moi je pensais pas que ça pouvait
+[00:42:11] arriver encore que Stockfish nous batte
+[00:42:12] tout ça et la force brue tu vois le
+[00:42:14] calcul. Évidemment que l'ordinateur, il
+[00:42:16] va calcul
+[00:42:17] il va calculer de plus en plus de
+[00:42:18] millions de coûts, de plus en plus de
+[00:42:19] branches, de plus en plus de choses.
+[00:42:21] Très bien. Euh grand bien lu face.
+[00:42:23] C'est vrai que là les mouvements
+[00:42:24] émergent des règles et et on a et vous
+[00:42:27] les grands joueurs, vous avez appris des
+[00:42:28] trucs ? Bien sûr, bien sûr, bien sûr. On
+[00:42:29] a appris plein de choses et encore c'est
+[00:42:31] même en discussion, les joueurs sont pas
+[00:42:32] d'accord et donc c'est vrai que c'est ce
+[00:42:34] que je disais aussi ça a profité aussi
+[00:42:36] évidemment Magnus Carlsen a eu sa
+[00:42:37] meilleure année en 2019 donc les partis
+[00:42:39] on publié il a commencé à travailler
+[00:42:40] avec ça et donc il a beaucoup mieux
+[00:42:42] intégré les changements que les autres
+[00:42:45] mais ça c'est normal je crois que
+[00:42:46] et ce que tu me disais parce que là on
+[00:42:47] arrive à la métaphore avec l'IA vu que
+[00:42:49] les échecs c'était une des industries
+[00:42:51] les plus perturbées dans le bon sens ou
+[00:42:53] mauvais mais par l'A on arrive dans la
+[00:42:56] métaphore un peu avec le qu'est-ce qui
+[00:42:57] va se passer dans d'autres secteurs
+[00:42:58] c'est un peu la métaphore qu'on essaie
+[00:42:59] de de filer. Euh mais tu disais qu'en
+[00:43:02] 1999, Casparov à son plus haut,
+[00:43:03] c'est-à-dire 2 ans après
+[00:43:06] de Blue. Debe
+[00:43:07] en 2019, Magnus Carlsen est à son plu
+[00:43:09] haut 2 ans après Alpha Z0 comme si c'est
+[00:43:11] eux qui avaient absorbé les effets les
+[00:43:14] gains de Lia.
+[00:43:14] Tout le savoir. Ouais.
+[00:43:15] Tout le savoir. Lia, il l'ont absorbé
+[00:43:16] avant les autres, tu vois. Donc il y a
+[00:43:18] un peu cet aspect là. Par contre les
+[00:43:20] autres ont récupéré depuis quoi. Tu me
+[00:43:22] disais en 2000 en 2005, il arrête
+[00:43:23] Kasparov parce que les autres ont tr
+[00:43:25] pris les ouvertures et il dit "J'en
+[00:43:26] mar". C'est ça. Il le dit pas comme ça.
+[00:43:28] Il dit qu' a l'usure aussi. Il avait la
+[00:43:30] quarantaine passée, il avait perdu son
+[00:43:32] titre de champion du monde mais il était
+[00:43:33] encore numéro 1 mondial. Et c'est vrai
+[00:43:35] que les les joueurs qui jouaient avec
+[00:43:36] lui à cette époque disaient que il avait
+[00:43:38] perdu son avantage dans les ouvertures.
+[00:43:40] Vraiment dans les débuts de partie.
+[00:43:42] Voilà, tout le monde avait compris
+[00:43:43] l'importance d'utiliser les ordinateurs
+[00:43:45] et l'importance de travailler avec ça et
+[00:43:47] d'avoir une équipe autour de soi. Donc
+[00:43:49] en finalement, il a formé une génération
+[00:43:51] de joueurs qui a qui a compris qui a
+[00:43:54] pris de lui et donc finalement il avait
+[00:43:55] plus tellement d'avantages et donc c'est
+[00:43:56] aussi une des raisons pour laquelle il
+[00:43:58] est arrêté
+[00:43:58] parce que nous on voit souvent le débat.
+[00:44:00] Est-ce que LIA va remplacer les emplois
+[00:44:01] ? Est-ce que l'IA va tout changer toi
+[00:44:03] quand tu dedans ? Mais clairement le
+[00:44:05] niveau moyen pour pas dire médiant mais
+[00:44:08] en tout cas moyen augmente aussi parce
+[00:44:10] que voilà les meilleurs outils et puis
+[00:44:11] et puis peut-être aussi parce que le
+[00:44:12] pool de gens augmente. Après tout ça
+[00:44:14] peut être n'importe qui, pas tout le
+[00:44:15] monde mais n'importe qui.
+[00:44:17] Ouais. Si bah s'il y a beaucoup plus de
+[00:44:18] joueurs dessus et après les échecs bon
+[00:44:21] pour on avance un peu mais 2020 le
+[00:44:22] Covid, on a le jeu de la dame sur
+[00:44:24] Netflix qui est vu par plein de gens qui
+[00:44:26] sont confinés. On a rematch, une autre
+[00:44:28] série qui repart et là vraiment on a je
+[00:44:29] crois 200 millions de joueurs. Enfin,
+[00:44:31] c'est eu une inflexion.
+[00:44:34] Ah, c'est incroyable. C'est incroyable.
+[00:44:36] C'est chessescom, c'est 4 millions de
+[00:44:37] nouveaux joueurs par mois sans sans rien
+[00:44:39] faire. Voilà, depuis des années. Voilà,
+[00:44:42] donc 4 millions de nouveaux inscrits.
+[00:44:44] Euh
+[00:44:45] euh donc c'est assez c'est assez
+[00:44:47] incroyable. Alors qu'ils ont pas, bon,
+[00:44:49] [rires] je vais pas, je suis peut-être
+[00:44:51] amené à travailler avec eux dans
+[00:44:52] l'avenir, mais ils ont pas une stratégie
+[00:44:54] folle quoi. C'estàd que leur produit est
+[00:44:56] pas fou. Euh voilà, c'est pas
+[00:44:57] incroyable. Ils ont un nom incroyable
+[00:44:59] parce que si tu dis si tu tapes Chess
+[00:45:01] évidemment vous parliez vous parliez de
+[00:45:04] Google dans un épisode où l'idée c'est
+[00:45:07] bien c'est vrai qu' on veut bien
+[00:45:08] référencé Google. Voilà pour le coup ils
+[00:45:10] sont ils sont pas mal référencés. Tu
+[00:45:12] tapes chess c'est leur nom donc et
+[00:45:14] donc là ouais lors du covid en tout cas
+[00:45:16] ou et même peut-être avec ces ces séries
+[00:45:18] il y a tu as vraiment senti enfin senti
+[00:45:20] plus que ça
+[00:45:21] vu une inflexion.
+[00:45:23] Ah ouais ouais. Non non. Est-ce que ça
+[00:45:24] t'a toi aussi peut-être amené ? Bah cela
+[00:45:27] dit, on est là pour en parler
+[00:45:28] aujourd'hui mais
+[00:45:29] plus au devant
+[00:45:33] adapter ma mon activité à travers des
+[00:45:37] commentaires de partie en direct, plus
+[00:45:38] de sollicitations des médias
+[00:45:41] peut-être voilà des des quelques
+[00:45:43] conférences. Voilà. Donc effectivement
+[00:45:46] ça ça a complètement modifié mon
+[00:45:50] ma vie. En plus, ça tombait bien ma ma
+[00:45:52] vie professionnelle
+[00:45:53] parce que justement et c'est peut-être
+[00:45:54] un message d'espoir à tout en tout cas
+[00:45:56] de contre discours dominant sur l'IA qui
+[00:45:59] va tout remplacer tous les emplois. En
+[00:46:01] gros, ça fait 30 ans que l'homme perd
+[00:46:04] face au IA de manière catégorique. Euh
+[00:46:08] par contre vous, votre niveau a jamais
+[00:46:10] été aussi bon. Globalement les joueurs
+[00:46:11] d'échec bien sûr
+[00:46:13] jamais été aussi bon. Vous avez jamais
+[00:46:14] aussi mieux payé parce que vous êtes
+[00:46:15] mieux plus sollicité.
+[00:46:16] Ouais.
+[00:46:17] Euh il y a jamais autant de gens qui
+[00:46:18] regardent les échecs parce que grâce à
+[00:46:20] la barre, c'est divertissant. Il y a
+[00:46:21] jamais autant de joueurs. Enfin ce que
+[00:46:23] je dire, c'est assez enthousiaste.
+[00:46:24] On s'adapte mais on s'adapte
+[00:46:26] quelque part comme toujours, on
+[00:46:26] s'adapte.
+[00:46:28] Moi moi c'est un peu mon bon du haut de
+[00:46:31] mon jeune âge si je puis dire parce que
+[00:46:34] j'ai un an de moins que toi, tu vois.
+[00:46:35] Mais mais donc mais finalement c'est
+[00:46:38] c'est une adaptation une adaptation
+[00:46:40] permanente rarement. Cependant, comme on
+[00:46:44] va dire les devins médiatiques nous
+[00:46:47] avaient prédit, souvent c'est beaucoup
+[00:46:49] moins spectaculaire que ça. Les choses
+[00:46:52] qui les choses qui sont globalement
+[00:46:55] pas dire évidentes, mais en tout cas
+[00:46:56] voilà, à un moment donné l'ordinateur,
+[00:46:58] il calcule plus vite qu'un être humain,
+[00:47:00] c'est une question de temps pour les
+[00:47:01] avant qu'il soit avant qu'il soit
+[00:47:03] meilleur. Par contre, ce qui était pas
+[00:47:04] prévu, c'est que voilà, ça devienne ça
+[00:47:08] redevienne en tout cas un sport de
+[00:47:10] premier niveau divertissant. regarder et
+[00:47:13] ça c'est quand même incroyable. C'est
+[00:47:15] complètement orthogonal au sujet de
+[00:47:17] voilà ça y est ça sert plus à rien de
+[00:47:19] jouer aux échecs puisque
+[00:47:21] c'est l'ordinateur qui gagne tout le
+[00:47:22] temps. Mais c'est pas pour ça qu'on
+[00:47:23] garde des échecs. C'est la compétitivité
+[00:47:25] ça n'a rien à voir avec le la force
+[00:47:26] brute.
+[00:47:27] Mais ce qui est intéressant c'est que
+[00:47:28] quand tu disais quand Magnus Carlsellen
+[00:47:30] lui il utilisait pas autant qu'il a que
+[00:47:32] les nouveaux joueurs quoi.
+[00:47:33] Non bien sûr que non. Il a pas été
+[00:47:34] formé. C'est un peu encore l'ancienne
+[00:47:36] génération qui a lu tous les livres.
+[00:47:37] Voilà, qui a qui a travaillé comme ça,
+[00:47:39] qui aussi essaie de garder la tête
+[00:47:42] reposée. C'est-à-dire que si on est euh
+[00:47:44] toute la journée devant l'ordi à
+[00:47:45] regarder des chiffres, voilà, + 1,1, euh
+[00:47:48] je pense que pour les partis, c'est pas
+[00:47:50] forcément très bien. Donc lui, il garde
+[00:47:52] vraiment euh sa forme, tu pour les
+[00:47:56] parties, son esprit clair, je dirais.
+[00:47:58] Donc donc Li aujourd'h en tant que grand
+[00:48:00] maître, coach, commentateur, c'est quoi
+[00:48:03] ? C'est un c'est un compétiteur. C'est
+[00:48:04] un c'est un formateur. C'est un c'est un
+[00:48:07] confrère. C'est un [rires] Non mais
+[00:48:09] c'est un
+[00:48:09] confrère. Non, c'est un formateur. Non,
+[00:48:10] c'est un outil
+[00:48:11] c'est un outil de travail compétiteur.
+[00:48:13] Bon ben je je peux essayer de [rires] de
+[00:48:15] faire de lui faire une certaine
+[00:48:17] compétition mais ça va tourner assez
+[00:48:19] court. Donc c'est une Pia comme les donc
+[00:48:22] après Alpha Z0 il y a eu Lila qui est
+[00:48:24] une version un peu open source un peu
+[00:48:26] source d'Alpha Z0. C'est c'est combien
+[00:48:28] des lot c'est les I comme ça ?
+[00:48:30] 3600 3700 je sais pas ça change rien de
+[00:48:32] toute façon. Ça soit 3500 ou 3700. Oui,
+[00:48:35] ça y est, c'està c'est fait. Magnus Cars
+[00:48:37] à 2820. Donc euh voilà qu'il est 3500 ou
+[00:48:41] 3400 ou 3600. Bon, c'est pas un truc qui
+[00:48:44] me passionne. Parfois je tombe sur des
+[00:48:45] parties d'ordinateur, c'est c'est assez
+[00:48:46] intéressant mais effectivement d'essayer
+[00:48:49] de reproduire tout ça, ça paraît comme
+[00:48:52] c'est comme si nous on essait de
+[00:48:53] reproduire une de tes parties quoi.
+[00:48:54] Non, mais après c'est c'est ce qui fait
+[00:48:57] c'était
+[00:48:59] Nil de Gron qui parlait de cit cadre des
+[00:49:02] athlètes tr et cetera qui c'était qui
+[00:49:04] disait en fait pourquoi on regarde le
+[00:49:06] sport, qu'est-ce qu'on aime dans le
+[00:49:07] sport ? Parce que euh regarder Magnus
+[00:49:09] Carsen versus euh Alpha du jour euh qui
+[00:49:13] va évidemment le défoncer, tout le monde
+[00:49:14] s'en fout, tu vois.
+[00:49:15] Ouais. Euh de ZIA à 1 g haut niveau,
+[00:49:17] c'est intéressant parce qu'on n'est pas
+[00:49:19] sûr du résultat. Si on est sûr du
+[00:49:20] résultat, en quoi bon ?
+[00:49:22] Bien sûr.
+[00:49:22] Mais donc aujourd'hui Lia qui était
+[00:49:23] censé remplacer les joueurs d'échec et
+[00:49:25] tuer les échecs, là au contraire
+[00:49:27] upgrader quoi.
+[00:49:28] Ouais.
+[00:49:28] Alors je sais pas si ça s'appliquera à
+[00:49:29] tous les métiers. Il y a des métiers
+[00:49:31] mais si on essaie d'utiliser un outil on
+[00:49:32] Mais en tout cas c'était pas comme on
+[00:49:34] pensait. Une chose est sûre, c'est que
+[00:49:36] c'était la réalité, elle est devenue
+[00:49:38] nous a beaucoup plus créative que que ce
+[00:49:41] qu'on avait prévu. C'est-à-dire que
+[00:49:42] finalement voilà, est-ce qu'on aurait pu
+[00:49:44] prévoir le renouveau des échecs ?
+[00:49:46] Moi, j'ai toujours pensé qu'on ait le
+[00:49:47] potentiel pour notamment au niveau de de
+[00:49:50] éducatif, tu vois, pour les enfants et
+[00:49:52] notamment quand j'ai vu tous ces
+[00:49:53] ordinateurs, quand tu vois la réaction
+[00:49:54] des parents euh pour que leurs enfants
+[00:49:58] jouent aux échecs, ils se disent "Oh ben
+[00:49:59] tiens, ils faut un jeu, ils
+[00:50:00] réfléchissent, ils prennent des
+[00:50:01] décisions." C'est c'est assez formateur,
+[00:50:03] tu vois, ça fait travailler la mémoire.
+[00:50:05] Euh ça fait travailler euh aussi le fait
+[00:50:07] que quand tu perds et ben c'est de ta
+[00:50:08] faute. Donc si tu réussis pas
+[00:50:10] euh c'est de ta faute, c'est toi que tu
+[00:50:12] dois remettre en question. Et ça quand
+[00:50:13] même dans la vie c'est quand même assez
+[00:50:15] utile. Donc moi j'ai toujours pensé aux
+[00:50:16] vertus éducatives des échecs. Après que
+[00:50:19] ça plaise les gens dans le métro des
+[00:50:22] jeunes actifs, je dirais mettent.
+[00:50:23] Écoute, moi je trouve que ça ça c'est
+[00:50:26] vrai que moi j'ai des copains Ouais. qui
+[00:50:28] sont euh et alors de tous les tissus
+[00:50:32] sociaux euh machin
+[00:50:34] euh qui euh ouais, j'ai découvert des
+[00:50:36] copains, j'allais chez des copains, ils
+[00:50:38] étaient sur voilà en train de de
+[00:50:39] regarder une partie ou de jouer à une
+[00:50:42] partie, je savais pas qu'ils étaient
+[00:50:43] pardon.
+[00:50:44] C'est un peu ringar de pas jouer.
+[00:50:45] Je là, je je vais m'y mettre là dans 10
+[00:50:47] minutes parce que
+[00:50:48] le dernier point que j'aimerais
+[00:50:49] adresser, c'est un peu cet aspect.
+[00:50:50] Avant, fallait trouver le meilleur coup
+[00:50:52] avant Lia. Maintenant, faut faire le
+[00:50:53] moins mauvais coup parce qu'on connaît
+[00:50:55] toujours le meilleur coup et et au fond,
+[00:50:56] le joueur qui gagne, c'est celui qui
+[00:50:57] fait le moins de mauvais coup au fur et
+[00:50:58] à mesure. Non.
+[00:51:00] Ah, on cherche quand même on cherche
+[00:51:01] quand même le meilleur coup. Euh
+[00:51:02] Ah oui, mais quand tu es devant et que
+[00:51:03] tu l'as pas Ah oui oui.
+[00:51:04] Mais en tant que commentateur au fond,
+[00:51:05] c'est non.
+[00:51:07] Ah, c'est qui va faire l'erreur en
+[00:51:08] premier.
+[00:51:08] C'est qui va faire l'erreur en premier ?
+[00:51:10] De toute façon, c'est un jeu où
+[00:51:11] forcément tu tu gagnes si ton adversaire
+[00:51:14] fait une erreur. Donc ça c'est très
+[00:51:16] clair. Mais non, mais
+[00:51:18] est-ce que ça l'a toujours été ou est-ce
+[00:51:19] que c'était avant un jeu de on va dire,
+[00:51:22] on le regardait avec en disant "Ah
+[00:51:24] tiens, un coûp intéressant et donc on
+[00:51:26] gagnait par le coup Smart par opposition
+[00:51:28] à gagner par avoir été Smart." Non,
+[00:51:31] parce qu'on a toujours on est toujours
+[00:51:32] pris le postulat a toujours été le même.
+[00:51:34] C'està-dire que la partie d'échec est
+[00:51:36] nulle au départ. C'estàd que si tout le
+[00:51:37] monde joue bien,
+[00:51:39] d'accord, voire parfaitement, même pas
+[00:51:41] parfaitement, très bien, ça va faire
+[00:51:43] partie nulle. Donc forcément, si tu
+[00:51:44] gagnes une partie, c'est que ton
+[00:51:45] adversaire a fait une erreur. Ou alors
+[00:51:46] une erreur de stratégie, une erreur
+[00:51:48] globale, pas forcément un coup, mais une
+[00:51:50] erreur en tout cas sur plusieurs coups,
+[00:51:52] voilà qui s'est transformé en mauvais
+[00:51:54] plan. Et d'ailleurs quand il prépare les
+[00:51:55] ouvertures, tu me dis si je me trompe,
+[00:51:56] mais souvent parfois il prépare un coup
+[00:51:57] un peu choquant pour le pousser à aller
+[00:52:00] à l'erreur, même si c'est pas forcément
+[00:52:01] le meilleur de l'ordinateur, mais la
+[00:52:03] panté émotionnelle pour déstabiliser et
+[00:52:05] tout. C'est
+[00:52:06] surtout surtout euh surtout on va
+[00:52:08] essayer de faire un coup le mieux c'est
+[00:52:10] d'avoir un coup que donne pas
+[00:52:11] l'ordinateur qui est à peu près aussi
+[00:52:12] fort que le coup que donne l'ordinateur
+[00:52:13] parce que notre adversaire du coup il va
+[00:52:15] devoir jouer par lui-même
+[00:52:17] et donc du coup au lieu de jouer un
+[00:52:18] adversaire à 3600 ho, on va jouer un
+[00:52:20] adversaire à 2700 ou 2800. Donc c'est
+[00:52:22] quand même c'est quand même beaucoup
+[00:52:23] mieux et il va devoir réfléchir par
+[00:52:25] lui-même. Donc c'est surtout ça euh qui
+[00:52:27] est qui est important, c'est maintenant
+[00:52:28] de surprendre et de faire en sorte que
+[00:52:31] donc on gagne en faisant pas parfait en
+[00:52:32] fait potentiellement.
+[00:52:33] Ouais. Ah bah oui oui. Non bien sûr bien
+[00:52:34] sûr. Il faut pas il faut pas
+[00:52:35] faut surtout pas faire parfait parce que
+[00:52:36] le parfait il le connaît en face. Un
+[00:52:38] un des points importants où Lia elle a
+[00:52:40] basculé elle a fait basculer les choses
+[00:52:41] c'est un des points bah peut-être noir
+[00:52:44] de Lia. On a vu que c'était assez
+[00:52:45] positif pour les joueurs d'échec mais
+[00:52:46] c'est la triche.
+[00:52:48] Alors, il y a eu des scandales de triche
+[00:52:50] connu où les joueurs quoi comment
+[00:52:51] comment on triche aux échecs avant avant
+[00:52:55] Lia ?
+[00:52:56] Avant Lia, c'est un autre joueur qui dit
+[00:52:59] un coup à c'est un joueur qui dit un
+[00:53:01] coup à un autre joueur, un joueur plus
+[00:53:02] fort
+[00:53:03] qui va avoir un autre joueur qui dit "Ah
+[00:53:04] ben tu as tu as ça quand même
+[00:53:05] quoi. On va aux toilettes ou on
+[00:53:07] quelqu'un". Est-ce que tous les joueurs
+[00:53:09] vous êtes dans les parties un peu plus
+[00:53:11] pas à l'époque on joue tous ensemble ?
+[00:53:14] Ouais. C'était euh c'était assez admis
+[00:53:16] que en fait on se lève, on joue son
+[00:53:18] coup, on se lève et on va discuter avec
+[00:53:19] un collègue.
+[00:53:20] D'accord.
+[00:53:20] Donc en général, il parlait pas de la
+[00:53:22] pluie, du beau temps. Moi j'ai vu ça à
+[00:53:24] mes à mes tout débuts. C'était assez euh
+[00:53:27] c'était assez normal en fait demander
+[00:53:29] euh les gens demander qu'est-ce
+[00:53:31] qu'est-ce que tu en penses ? Je suis
+[00:53:32] bien, non ? Voilà, un truc qui est plus
+[00:53:35] du tout admis. Donc ça ça c'est quand
+[00:53:36] même
+[00:53:37] ça c'est un bon point.
+[00:53:39] Ouais donc ça c'est un bon point. Donc
+[00:53:40] maintenant vérifie maintenant on vérifie
+[00:53:42] que tu as pas un trackur, tu as plus le
+[00:53:43] droit au montre. Euh, on a plus droit
+[00:53:44] aux montres, on n' pas droit euh, on n'
+[00:53:47] pas droit au évidemment au d'un certain
+[00:53:49] tournoi au bijoux
+[00:53:51] euh téléphone portable, n'en parlons
+[00:53:53] pas. Euh donc voilà, tout vu que
+[00:53:55] maintenant
+[00:53:56] ouais, on est scanné comme à l'aéroport.
+[00:53:58] Scanner à l'aéroport s'il y a pas de
+[00:53:59] flux radio quoi. S'il y a pas de flux.
+[00:54:01] Exactement. Les portefeuilles sont
+[00:54:02] interdits.
+[00:54:04] Euh, un joueur a perdu une partie à
+[00:54:06] cause d'une carte SIM. Bon, il a réussi
+[00:54:07] à faire appel. Je crois qu'il a pas
+[00:54:08] perdu au final parce que
+[00:54:10] c'est drôle de faire appel avec une
+[00:54:11] carte SIM. C'est pas mal.
+[00:54:13] [rires]
+[00:54:13] C'est ça. Mais voilà donc et là il a eu
+[00:54:17] gain de c donc voilà tout euh en vient
+[00:54:19] euh
+[00:54:21] presque nu quoi. Enfin voilà, il faut
+[00:54:23] être habillé mais pas plus
+[00:54:24] parce qu'en fait le maintenant qu'on
+[00:54:26] sait qu'il a la LIA, on sait qu'il y a
+[00:54:27] un meilleur coup.
+[00:54:28] Oui,
+[00:54:29] on sait qu'il y a un meilleur coup
+[00:54:30] et on sait qu'on a aucune chance contre
+[00:54:31] Lia. Donc voilà, si quelqu'un utilise
+[00:54:33] l'IA, c'est terminé.
+[00:54:34] Et donc c'est quoi ? C'est Mais est-ce
+[00:54:36] un coup un coup I c'est pas dessable
+[00:54:39] parce que c'est un bon coup en fait.
+[00:54:40] Euh oui. Alors, il y a un style de jeu
+[00:54:42] quand même qui est assez Si Magnus
+[00:54:45] Carlsen, c'est ce qu'il a dit Magnus
+[00:54:46] Carlsen s'il le faisait une ou deux fois
+[00:54:48] dans la partie, ben ça se verrait pas
+[00:54:50] évidemment. Et donc c'est ça le
+[00:54:51] problème. C'est le vrai problème de la
+[00:54:53] triche, c'est si un très très fort
+[00:54:54] joueur top 100 mondial commence à à
+[00:54:59] tricher de temps en temps pendant les
+[00:55:00] parties s'il fait toute une partie comme
+[00:55:02] l' Ouais. de coup de trois fois et même
+[00:55:05] pas ça même pire que ça. C'estàd que
+[00:55:08] s'il y a un truc à trouver c'est que
+[00:55:09] justement tu parlais des évaluations.
+[00:55:11] S'il y a un truc qui a un coup à plus un
+[00:55:12] tout d'un coup il y a un game changer
+[00:55:14] comme on dit quelquun tu rentre dans la
+[00:55:16] pièce.
+[00:55:18] Je sais qu'il y a un game changer.
+[00:55:19] D'accord. OK.
+[00:55:20] Et là je sais qu'il y a quelque chose à
+[00:55:21] trouver. Je sais qu'il y a un exercice.
+[00:55:23] Je sais qu'il y a quelque chose à
+[00:55:23] trouver. Je sais qu'il y a un bon coup
+[00:55:24] et un game changer et là ça peut ça va
+[00:55:27] forcément beaucoup m'aider. Donc
+[00:55:29] juste un signal juste un signal quoi.
+[00:55:30] Juste un signal ça peut beaucoup aider.
+[00:55:32] D'accord. Parce que ouais c'est un peu
+[00:55:33] les joueurs d'échec comme moi qui ont un
+[00:55:35] meilleur score au puzzle. Bien sûr
+[00:55:37] qu'au jeu parce qu'au puzzle tu sais
+[00:55:38] qu'il y a un truc à trouver.
+[00:55:39] Bien sûr. Si je me mets derrière toi, tu
+[00:55:41] fais tes parties sur internet et je te
+[00:55:42] dis "Ah attention attention là tu bon
+[00:55:44] coup là tu vas chercher."
+[00:55:46] Ouais. Et donc tu vas tu as plus de
+[00:55:47] chance de le trouver quoi.
+[00:55:48] Bien sûr. D'accord. Donc en fait ouais
+[00:55:50] c'est pas que le que le que le coup
+[00:55:52] non parce que les gens qui trichent
+[00:55:53] bêtement entre guillemets, c'est les
+[00:55:55] amateurs qui trichent sur internet ne le
+[00:55:57] faites pas parce que moi j'ai géré donc
+[00:55:58] ça malheureusement il y avait beaucoup
+[00:56:01] pas mal j'ai vu les quatre trich tu as
+[00:56:03] été arbitre de trich. Non, moi je
+[00:56:05] j'étais responsable donc de cha 24 en
+[00:56:07] français et donc en fait il y avait il y
+[00:56:08] avait une zone de jeu donc une zone de
+[00:56:10] jeu où finalement l'ordinateur dit "Ah
+[00:56:13] celui-là il a triché." Et donc moi je
+[00:56:14] vérifiais derrière parce que les gens
+[00:56:16] après il y avait
+[00:56:17] c'était toi l'algorithme de vérification
+[00:56:18] de la trich. Non non parce qu'on
+[00:56:19] laissait toujours en fait il se trompait
+[00:56:21] pas il se trompait pas parce
+[00:56:25] dizaines de parties, il se trompent pas.
+[00:56:26] Et donc c'est vrai que quand il y avait
+[00:56:28] des donc c'était le service client qui
+[00:56:30] faisait ça et puis en dernier recours
+[00:56:31] quand il y avait des gens qui qui
+[00:56:33] rallaient vraiment j'étais obligé de
+[00:56:35] leur dire désolé bon l'ordinateur a pu
+[00:56:37] se tromper il y a une chance sur 10
+[00:56:39] millions qui se trompent. Bon c'est
+[00:56:40] peut-être tombé sur vous ça serait
+[00:56:42] vraiment pas de chance.
+[00:56:44] Mais voilà, moi je je regardais au
+[00:56:45] départ si l'ordinateur faisait pas
+[00:56:48] n'importe quoi, le logiciel de repérage,
+[00:56:50] voilà, de et en fait c'est quand même
+[00:56:53] très bien fait. Et donc si vous êtes
+[00:56:55] amateur que vous trichez sur internet,
+[00:56:57] déjà c'est pas l'intérêt et en plus vous
+[00:57:00] allez vous faire repérer. Donc vous
+[00:57:01] allez vous faire ban. Bon voilà
+[00:57:03] parce que l'histoire de récente c'est
+[00:57:05] Magnus Carlsen contre Hneman
+[00:57:07] où Magnus Carlsen a quitté un tournoi
+[00:57:10] en soupçonnant d'Autriche mais il dit
+[00:57:12] dans en gros ce qui ce qu'il se dit
+[00:57:14] c'est que il a il aurait senti que il y
+[00:57:17] avait pas assez de tension à un moment
+[00:57:19] de la partie il aurait dû en avoir.
+[00:57:20] C'est un peu ça. C'est-à-dire ça être
+[00:57:22] plus psychologique que le
+[00:57:23] Ouais aussi il y a eu ça. Euh surtout à
+[00:57:27] mon avis, c'est mon interprétation, le
+[00:57:29] fait que Annean a admis avoir triché sur
+[00:57:31] internet avant.
+[00:57:32] Oui, avant. Oui. D'accord. C'est-à-dire
+[00:57:33] et donc c'est dur de faire confiance. En
+[00:57:35] fait, le problème c'est que et je dis ça
+[00:57:37] peut-être aux jeunes qui veulent
+[00:57:39] peut-être un jour, on sait jamais,
+[00:57:40] pourquoi pas en faire un métier.
+[00:57:42] Le problème, c'est que si vous l'avez
+[00:57:43] fait une fois, la confiance est rompue
+[00:57:45] et c'est un truc qu'on traîne toute sa
+[00:57:47] carrière. Donc
+[00:57:49] même de façon même si on n pas si on
+[00:57:51] réfléchit pas de manière éthique,
+[00:57:53] de manière logique, c'est il faut
+[00:57:55] vraiment pas le faire parce que
+[00:57:56] c'est à l'américaine quoi. Il y a il y a
+[00:57:58] il y a un pardon mais il y a pas d'oubli
+[00:57:59] quoi.
+[00:57:59] Ouais c'est ça. C'estd tu as été sex
+[00:58:00] ofunder une fois toute ta vie tu es
+[00:58:03] inscrit au fichier tu pourras jamais
+[00:58:04] l'enlever quoi. citer le plus connu Mad
+[00:58:08] s'il essayait de recréer voilà un truc
+[00:58:10] bon c'estàd [rires]
+[00:58:12] ça même si c'était même s'il a une super
+[00:58:13] idée un truc qui gagne vraiment de
+[00:58:15] l'argent et qui fait pas une pyramide de
+[00:58:17] ponzi et bien les gens vont avoir du mal
+[00:58:19] à lui donner
+[00:58:21] ouais
+[00:58:21] à donner de l'argent en fait je sais pas
+[00:58:23] moi je lui donnerai pas un centime
+[00:58:23] personellement mais
+[00:58:25] mais ok donc cet aspect triche là il est
+[00:58:27] très difficile à à déceler tu et et ça
+[00:58:30] peut se jouer sur un ou deux coups ou
+[00:58:31] même un signal quo
+[00:58:32] ouais même un signal c'est pour ça qu'il
+[00:58:34] y a des contrôles. les arbitres qui
+[00:58:36] ouvrent les yeux. Il y a
+[00:58:39] de moins en moins de public ademis
+[00:58:41] malheureusement parce que il peut y
+[00:58:42] avoir ou alors faut pas voir le public
+[00:58:44] et de toute façon c'est tellement bien
+[00:58:45] sur internet aller voir sur YouTube voir
+[00:58:47] des milliers d'heures ou des dizaines de
+[00:58:49] milliers d'heures de de retransmission
+[00:58:50] internet. C'est ça aussi notre chance
+[00:58:53] c'est que sur internet ça rent très
+[00:58:54] bien. Tu tu vois mieux que
+[00:58:57] tu vois mieux que sur place en fait
+[00:58:58] parce que tu as des tu as des petites
+[00:58:59] caméras un peu partout donc tu vois les
+[00:59:00] joueurs vraiment
+[00:59:01] sur place tu as un délai maintenant en
+[00:59:03] plus. Tu as 5 coup 10 minutes de délai
+[00:59:04] quoi. Voir un quart d'heure même.
+[00:59:06] Ouais, un quart d'heure. Ouais,
+[00:59:07] c'est-à-dire faut qu'il attende un quart
+[00:59:08] d'heure pour qu'il y ait un signal.
+[00:59:09] Ça change rien.
+[00:59:10] Ouais, d'accord.
+[00:59:10] Ça change rien pour la l'expérience
+[00:59:12] maison. Ça change rien. La magie du
+[00:59:14] direct en fait, on a l'impression d'être
+[00:59:15] en direct. Si on le si on le sait pas
+[00:59:16] euh
+[00:59:17] si si on connaît pas le résultat
+[00:59:18] pour celui qui espérait d'avoir un
+[00:59:19] signal, il a un quart d'heure de retard.
+[00:59:21] Voilà, il faut il faut attendre. Donc ça
+[00:59:22] ça ça réduit pas mal la triche. Donc
+[00:59:24] voilà, c'est un problème qui est
+[00:59:27] qui est quand même qui est géré. la
+[00:59:29] triche sur internet comme ça dans des
+[00:59:32] parties sans dans des tournois où il y a
+[00:59:35] pas d'argent et tout ça. Bon ben, il y
+[00:59:36] en aura toujours mais je vois pas
+[00:59:38] l'intérêt, il y aura toujours des bans.
+[00:59:40] Et c'est comme ça. Mais c'est aussi euh
+[00:59:43] c'est ce qu'avait dit c'est ce qu'a dit
+[00:59:45] Casparov, je crois de façon assez juste.
+[00:59:47] Euh c'est peut-être une bonne nouvelle
+[00:59:49] aussi. On peut voir le côté positif. Je
+[00:59:51] sais que vous aimez bien de voir le côté
+[00:59:52] positif. le côté positif, c'est-à-dire
+[00:59:54] que euh c'est les échecs sont devenus un
+[00:59:58] tel euh euh quelque chose de tellement
+[01:00:00] euh social finalement que c'est
+[01:00:02] important de dire à ton voisin j'ai 1800
+[01:00:04] ho sur Chesscom,
+[01:00:05] tu veux dire c'est il y a le nombre de
+[01:00:06] followers sur les réseaux sociaux
+[01:00:09] et puis c'est aussi un statut social, tu
+[01:00:10] veux dire ?
+[01:00:10] C'est un statut social. J'ai 1800, tu as
+[01:00:12] combien toi ?
+[01:00:13] 1600 ? Ah ben c'est c'est pas mal mais
+[01:00:14] bon voilà et donc il y a des certaines
+[01:00:16] personnes qui trichent pour avoir ça.
+[01:00:17] Et ben on en connaît un qui aime bien
+[01:00:19] comparer ses Julien. Ah oui oui bien sûr
+[01:00:22] il aime bien comparer. Il aime bien
+[01:00:23] comparer.
+[01:00:24] Ouais. Euh salut. Il y a tellement il y
+[01:00:27] a tellement Il y a tellement qui aiment
+[01:00:29] le ho rime avec ego. C'est c'est c'est
+[01:00:32] pas pour rien. Donc
+[01:00:34] euh le ho est important et c'est vrai
+[01:00:36] qu'on se bat pour son hello. On aime pas
+[01:00:38] trop perdre pas trop perdre des points.
+[01:00:40] Et donc voilà qui a des gens qui je
+[01:00:42] crois qu'il faut le voir avec amusement
+[01:00:44] finalement c'est la nature humaine
+[01:00:46] finalement il y a les tricheurs un peu
+[01:00:47] partout et donc voilà c'est comme ça ça
+[01:00:50] arrive aux échecs. C'est pas un très en
+[01:00:52] tout cas à haut niveau. Moi je pense pas
+[01:00:53] qu'il est qu'il y a Deutriche
+[01:00:54] mais quelque part l'IA potentiellement
+[01:00:56] tu sais c'est la fameuse la technique
+[01:00:58] résoudra les problèmes de la technique
+[01:00:59] c'est queon utilise l'IA pour détecter
+[01:01:01] les tricheurs I
+[01:01:02] voilà ex
+[01:01:03] et donc au fond c'est le chat et la
+[01:01:04] souris
+[01:01:06] qui bah pour détecter les tricherias
+[01:01:09] parce qu'on regarde aussi les stats he
+[01:01:10] quand quand tu es à 92 % des meilleurs
+[01:01:12] coûts sur des parties puis pendant un
+[01:01:14] mois tu es à 98 % 99 on dit waouh
+[01:01:17] ouais il y a eu un changement et donc
+[01:01:18] c'est pas c'est des stats he c'est des
+[01:01:21] stats voilà si ça arrive si ça arrive
+[01:01:22] trop peu souvent, ça veut dire qu'il y a
+[01:01:24] quelque chose qui cloche normalement.
+[01:01:27] Ben, est-ce que tu auras un dernier mot
+[01:01:28] à partager par rapport à tout ce qu'on
+[01:01:30] s'est dit sur toi Lia, ta relation ?
+[01:01:33] Non, moi je trouve ça assez fascinant.
+[01:01:34] C'est vrai que je suis pas du tout, j'ai
+[01:01:36] j'ai regardé quelquesuns de vos épisodes
+[01:01:37] que je trouve très très intéressant.
+[01:01:40] C'est sur certains sujets, je suis un
+[01:01:41] peu perdu mais je suis pas du tout
+[01:01:42] geeknerd. Ça ça m'intéresse. Je je subis
+[01:01:46] je subis un peu le truc de de Lia, mais
+[01:01:48] je trouve ça je trouve ça univers
+[01:01:51] des échecs. D'accord. mais pas de pas de
+[01:01:53] la tech. Et donc mais je trouve ça assez
+[01:01:54] fascinant de de suivre tout ça et voilà
+[01:01:57] vous essayez de le en tout cas non vous
+[01:01:59] vous essayez pas vous arrivez à le
+[01:02:00] montrer voilà de manière intelligible en
+[01:02:03] tout cas je j'ai réussi à comprendre et
+[01:02:05] à prendre du plaisir et donc il faut euh
+[01:02:07] il faut faire comme ça c'est passionnant
+[01:02:09] ce qui nous arrive et je crois qu'il
+[01:02:10] faut le regarder. Voilà de toute façon
+[01:02:12] faut accompagner l'évolution hein. On va
+[01:02:14] pas [rires]
+[01:02:16] on va pas l'arrêter. Donc voilà, faut
+[01:02:17] l'accompagner et être optimiste. Euh
+[01:02:20] voilà,
+[01:02:21] ça marche. Et ben merci Laurent, merci à
+[01:02:22] toi en tout cas. Voilà, on espère que ça
+[01:02:24] vous a plu. Laurent, tu as passé un bon
+[01:02:25] moment ?
+[01:02:25] J'ai passé un excellent moment. Merci
+[01:02:26] beaucoup.
+[01:02:27] Merci hein. Quelle quelle chance de
+[01:02:29] rencontrer euh
+[01:02:31] quelqu'un comme comme Laurent comme toi
+[01:02:33] Laurent
+[01:02:35] et puis tu es très à la French, tu as vu
+[01:02:36] ? Très très
+[01:02:37] French à la cool comme d'hab. [rires]
+[01:02:39] Non mais en fait ce que ce qui est moi,
+[01:02:40] tu vois pour profan qui est voilà aux
+[01:02:43] échecs dans ma vie quand j'étais petit
+[01:02:45] de manière extrêmement tu vois à
+[01:02:47] distance euh bah tu vois même moi ça me
+[01:02:50] fascine évidemment je me je je doutais
+[01:02:53] pas de la profondeur du sujet he
+[01:02:54] évidemment mais c'est très chouette et
+[01:02:57] puis quelle chance de de d'en apprendre
+[01:02:59] autant avec quelqu'un comme toi donc
+[01:03:01] merci hein
+[01:03:02] merci beaucoup
+[01:03:03] non ben merci à toi cool bah écoutez
+[01:03:05] c'était à la French un hors série
+[01:03:06] spéciale IA échec Voilà, on espère que
+[01:03:08] vous avez appris des choses avec une
+[01:03:09] perspective différente de la part d'un
+[01:03:12] bah d'un grand maître d'échec qui a qui
+[01:03:14] a vu l'IA et qui au fond se l' approprié
+[01:03:16] puis qu' aujourd'hui qui est un qui est
+[01:03:18] un qui a un outil qui est devenu un
+[01:03:19] outil qui qui l'a pas remplacé. Voilà,
+[01:03:21] merci Laurent d'être venu.
+[01:03:22] Merci Laurent
+[01:03:23] à la semaine prochaine. Au revoir à
+[01:03:24] tous.
+[01:03:25] C'est du chest boxing mais on espère
+[01:03:27] qu'on aura pas passé la boxe.
+[01:03:28] Bon, faut que je tienne le plus
+[01:03:29] longtemps possible là pour représenter
+[01:03:30] un peu le [rires]
+[01:03:33] Non mais il y a rien à faire en fait.
+[01:03:39] Tu vois le l'assurance, ça se défend.
+[01:03:50] Ah, genre tu réfléchis ?
+[01:03:51] Ouais,
+[01:03:57] j'étais fier de moi là. Je me suis dit,
+[01:03:58] allez, [rires] il y a un coup là qui va
+[01:04:00] arriver là comme ça. Bien joué.
+[01:04:02] Merci.
+[01:04:02] Comment ça ? Bien joué. Ouais, voilà.
+[01:04:04] Ouais. Même avec M là tu gagnes.

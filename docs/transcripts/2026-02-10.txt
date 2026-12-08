@@ -1,0 +1,2304 @@
+Start-ups : Quand les TECHs prennent le pouvoir!
+https://www.youtube.com/watch?v=R8FhDo9zmN4
+
+[00:00:00] Il y a deux types d'ingénieurs. Ceux qui
+[00:00:01] font de la technologie avec de l'argent,
+[00:00:02] ceux qui font de l'argent avec la
+[00:00:03] technologie. Tu vois,
+[00:00:04] moi je veux gagner de l'argent
+[00:00:05] éthiquement.
+[00:00:06] Tu vois ce petit truc là ? Bah c'est ça
+[00:00:07] qu'il faut attaquer.
+[00:00:08] En fait, le CEO c'est le premier
+[00:00:10] vendeur.
+[00:00:10] Le rôle qui me permet de d'avoir toutes
+[00:00:12] les reines, c'est le rôle de CEO. Et les
+[00:00:13] 20 plus grosses capitalisations
+[00:00:14] boursières d'US ou de Chine sont faites
+[00:00:17] par des tech au départ. Les plus grosses
+[00:00:18] ligues françaises sont quand même pas
+[00:00:19] très tech lead quand même. En fait, ce
+[00:00:20] qui est important c'est que on arrive à
+[00:00:22] faire des des des start-ups ou des
+[00:00:24] scaleup ou des grosses entreprises dont
+[00:00:26] le la tech c'est le différenciateur.
+[00:00:28] On ne sait qu'à postériori. Donc le
+[00:00:30] meilleur moyen de savoir, c'est de le
+[00:00:31] faire et on verra bien.
+[00:00:46] [musique]
+[00:00:48] Vous êtes énormément à nous laisser des
+[00:00:50] commentaires extrêmement ditambique. On
+[00:00:51] est vraiment content. Ça nous a donné
+[00:00:53] tellement de force qu'aujourd'hui on a
+[00:00:54] dédié un épisode à l'entrepreneuriat.
+[00:00:56] Quand on est un tech, quand on est un
+[00:00:58] développeur, qu'on est un chercheur,
+[00:00:59] quand on est un ingénieur, qu'on est un
+[00:01:00] VIP engineering. Qu'est-ce que c'est que
+[00:01:02] de prendre le rôle de CEO d'une boîte
+[00:01:03] tech ? Qu'est-ce que c'est de recruter ?
+[00:01:05] Qu'est-ce que c'est de lever des fonds ?
+[00:01:06] Qu'est-ce que c'est de penser sa boîte
+[00:01:08] quand on est un tech et qu'on prend le
+[00:01:09] rôle de CEO ? Ben c'est ce qu'on va voir
+[00:01:11] aujourd'hui dans un épisode dédié à
+[00:01:12] l'écosystème tech et les CEO tech de
+[00:01:16] France avec notamment bah deux exemples
+[00:01:18] deux exemples concrets
+[00:01:21] bonjour salut
+[00:01:22] et Simourin
+[00:01:24] bonjour à tous
+[00:01:25] on va voir un peu ce qui se passe dans
+[00:01:26] l'écosystème. On va voir euh que bah
+[00:01:28] potentiellement aux États-Unis, il y a
+[00:01:30] énormément d'entrepreneurs tech qui ont
+[00:01:31] pris les reines de leur boîte et ça a
+[00:01:32] marché. Mais vous, vous êtes techo ?
+[00:01:36] Oui. Oui. Ben
+[00:01:37] je crois
+[00:01:38] moi c'est enfin je c'est je me considère
+[00:01:42] avant tout comme dans mon cas comme
+[00:01:45] CEO, c'est plus un peu le la
+[00:01:46] conséquence. Pour moi, mon vrai rôle
+[00:01:48] c'est celui en charge du produit quoi.
+[00:01:50] Et il se trouve que le produit est tech.
+[00:01:51] Donc bon bah voilà. Mais et donc pour
+[00:01:53] bien exécuter mon produit, j'ai besoin
+[00:01:55] d'avoir toutes les reenes et donc bah ce
+[00:01:59] rôle qui me permet de d'avoir toutes les
+[00:02:00] reines, c'est le rôle de CEO. C'est plus
+[00:02:02] une conséquence, tu vois que
+[00:02:03] parce que tes précédents rôles juste
+[00:02:04] avant, tu étais VP plateforme Ouais.
+[00:02:07] Engineering VP Engineering chez Zenni,
+[00:02:10] j'étais chez Google, j'ai travaillé
+[00:02:13] 5 ans sur les voitures autonomes à
+[00:02:15] Linria.
+[00:02:17] Euh je fais partie aussi de la mafia
+[00:02:18] Exalide.
+[00:02:19] Mafiaal. Ouais. Ouais. Ouais. une des
+[00:02:21] premières mafias, on pense à toi
+[00:02:23] du coup le Funder et CEO de ZML.
+[00:02:26] Bah écoute, c'est on on va revenir un
+[00:02:28] peu dessus, on va redonner un peu de
+[00:02:29] contexte derrière ça. Et toi JB ? Bah
+[00:02:31] pareil, toi tu es tech lead depuis des
+[00:02:33] millions d'années. En fait, c'est un peu
+[00:02:34] bizarre parce qu'en fait mon premier mon
+[00:02:36] premier boulot en fait, j'ai été CTO
+[00:02:38] d'une toute petite boîte qui s'appelait
+[00:02:39] Fairplay Interactive et puis après en
+[00:02:42] fait sur VLC, je me suis vite retrouvé à
+[00:02:44] gérer le projet. Donc en fait, j'étais
+[00:02:46] j'étais à la fois il y a pas de PSO,
+[00:02:48] mais de fait j'étais un peu le lead quoi
+[00:02:51] euh pour tout ce qui est non technique
+[00:02:53] et aussi lead produit et finalement le
+[00:02:55] lit tech. Donc en fait, j'étais
+[00:02:56] quasiment j'étais plus CEO de vidéo LAN
+[00:03:00] avant d'être CTO. Puis après,
+[00:03:02] évidemment, je me suis retrouvé donc CTO
+[00:03:05] de transition en fait quand j'ai pas mal
+[00:03:08] d'investisseurs. En fait, très souvent
+[00:03:10] je me suis retrouvé à faire de la du
+[00:03:11] diligence technique en fait pour des
+[00:03:13] pour des VC. Et donc en fait très
+[00:03:14] souvent bah la réponse c'est il faut un
+[00:03:16] nouveau CTO euh pour des questions d'OGA
+[00:03:19] et donc je suis devenu CTO temporaire et
+[00:03:21] c'est comme ça notamment j'étais CTO de
+[00:03:22] Shadow, j'étais VIP of Engineering de de
+[00:03:25] vente privée et j'ai été et j'ai été CTO
+[00:03:28] de de Skyway. Euh mais avant ça, tu
+[00:03:31] vois, j'ai moi j'ai fait un peu les deux
+[00:03:32] quoi. Donc j'ai tu vois j'ai monté des
+[00:03:34] boîtes autour de VLC, j'étais CEO quoi.
+[00:03:36] Donc j'ai j'ai ouais tu vois j'ai fait
+[00:03:38] CO puis après j'étais sur VLC où fait
+[00:03:41] j'étais quasi CO. Ensuite, j'ai monté
+[00:03:43] des petites boîtes qui étaient des
+[00:03:44] petites boîtes autour de VLC. Ensuite,
+[00:03:46] je suis retrouvé je me suis retrouvé
+[00:03:48] sitio mais de de plus grosses euh plus
+[00:03:51] grosse structure vente privée quand
+[00:03:53] j'étais VIP of Engine, j'étais pas sito,
+[00:03:54] il y avait quand même 900 tech. Euh donc
+[00:03:56] tu avais quand même un gros impact et
+[00:03:58] puis chez Scalo tu avais 301 G pur. Donc
+[00:04:02] mais en fait c'est quoi ? C'est c'est
+[00:04:03] dans un produit tech ou dans une boîte
+[00:04:05] très techno, c'est quoi ? C'est c'est la
+[00:04:07] ligne qui se qui se qui se qui se met en
+[00:04:10] pointiller. C'est quoi ? En fait, en
+[00:04:12] fait, le CEO d'une start-up, c'est le
+[00:04:14] premier vendeur et c'est lui qui donne
+[00:04:17] la stratégie et la direction. Donc en
+[00:04:19] fait, bah il est plus CTO là. Là, il
+[00:04:22] [rires] là il est là, il est plus là, je
+[00:04:23] peux te le dire. Mais en vrai, c'est
+[00:04:24] vrai. Et sauf que quand tu vends un
+[00:04:25] produit technique, bah en fait la
+[00:04:27] stratégie finalement c'est une stratégie
+[00:04:29] technique. Tu veux faire un truc
+[00:04:31] d'inférence, de compil, tu fais un truc
+[00:04:32] de réseau. En fait les les performances
+[00:04:35] techniques, c'est ça qui va faire que tu
+[00:04:37] vends ou pas, tu vois, parce que tu
+[00:04:38] vends pas une juste une fonctionnalité,
+[00:04:40] tu vends de la performance, tu vends euh
+[00:04:43] le truc d'après quoi. Et donc en fait,
+[00:04:47] tu es tu es de fait CEO parce que en
+[00:04:49] fait, tu es obligé d'être CEO, tu es le
+[00:04:50] premier vendeur mais tu vends un produit
+[00:04:52] technique. Donc il faut que ton produit
+[00:04:53] soit bon. Euh et pour qu'il soit bon, il
+[00:04:55] faut que il soit bien designé et
+[00:04:56] architecte. Donc tu vois par exemple, si
+[00:04:58] tu prends sur Kyber euh je suis CEO,
+[00:05:00] mais le premier travail que j'ai eu sur
+[00:05:02] Kyber, en fait c'est un un rôle
+[00:05:03] d'architecte euh à en ayant réfléchi sur
+[00:05:06] euh ce qui s'était passé Post Shadow euh
+[00:05:08] et donc comment fait un bon produit et
+[00:05:10] qu'est-ce qu'on veut faire ? prendre des
+[00:05:12] choix techniques très forts qui sont des
+[00:05:13] choix techniques architecture qui ont
+[00:05:16] changé le produit et une fois que tu as
+[00:05:18] que le produit il est bien, la techno
+[00:05:19] elle est bien, à ce momentl tu mets
+[00:05:20] vraiment la casquette CEO, voilà la
+[00:05:22] vision et voilà comment tu vas le
+[00:05:23] vendre. Mais ce qui est important c'est
+[00:05:26] que CEO tech, c'est pas CEO non tech.
+[00:05:31] C'estd que en tout cas moi ce que je
+[00:05:32] fais c'est que sur toutes toutes les
+[00:05:35] structures dansqu j'ai travaillé quand
+[00:05:37] je suis CEO en fait j'ai quelqu'un qui
+[00:05:40] fait qui gère le quotidien. Donc par
+[00:05:41] exemple, moi j'ai toujours un CO qui
+[00:05:43] gère bah toutes les trucs financiers,
+[00:05:46] recrutement et des choses que en général
+[00:05:49] dans des boîte mointe tech, souvent ce
+[00:05:51] que tu vois c'est que tu as un CEO qui
+[00:05:52] gère toutes ces parties là et un CTO
+[00:05:55] alors que là en fait tu fais le switch
+[00:05:56] contre
+[00:05:56] ce que tu tu veux dire pour ceux qui
+[00:05:57] connaissent pas bien mais le CEO c'est
+[00:05:59] souvent le chief operating officer c'est
+[00:06:01] celui qui gère les opérations de la
+[00:06:02] boîte qui gère en gros en gros il fait
+[00:06:04] tout et le CEO fait le reste quoi.
+[00:06:06] [rires] En gros c'est c'est à peu près
+[00:06:08] ça la vision un peu autre chose. Mais
+[00:06:10] toi Steve là parce qu'on est dans tes
+[00:06:11] locaux mais quand on rentre alors pour
+[00:06:13] ceux qui auront l'occasion de venir un
+[00:06:14] peu à néon noir à néon noir bientôt
+[00:06:17] ceux qui sont sages et qui sont qu'on
+[00:06:18] invite
+[00:06:18] ceux qu'on invite ceux qui viennent au
+[00:06:20] meetup hardware comme ça mais dès qu'on
+[00:06:22] rentre vous avez un l'énorme écran là
+[00:06:24] que vous avez installé avec avec les les
+[00:06:26] GPU tout ça c'estàd la tech c'est le
+[00:06:28] produit quoi en fait ouais le je
+[00:06:31] souscrais évidemment à ce que dis JB
+[00:06:33] j'ai une approche un tout petit peu
+[00:06:34] différent moi j'ai grandi un petit peu
+[00:06:35] avec l'école zenle c'estàd en fait pour
+[00:06:39] moi le CEO est avant tout euh un vendeur
+[00:06:42] certes, mais c'est celui voilà qui
+[00:06:43] stratégise, qui fait le produit. Les
+[00:06:45] gens achètent un produit euh ils
+[00:06:46] achètent pas forcément une techno ou
+[00:06:48] n'importe quoi, ils achètent un produit,
+[00:06:50] qu'est-ce que c'est ? C'est c'est un
+[00:06:51] vaste sujet mais euh et au final euh
+[00:06:54] pour moi avant tout le CEO est le est le
+[00:06:56] est le chef du produit et donc dans mon
+[00:06:58] cas par exemple bah qui est liot et le
+[00:07:02] bas niveau et le silicone et tout ça
+[00:07:04] tout ça euh il y avait un besoin par
+[00:07:07] exemple ici de réincarner un petit peu
+[00:07:09] la texte, tu vois. On sort de quoi ? De
+[00:07:11] 20 ans de cloud. Et tu vois, pendant 20
+[00:07:14] ans le cloud c'était quelque chose de
+[00:07:15] complètement désincarné.
+[00:07:17] Et euh bah là force et contraint par la
+[00:07:19] force des choses parce qu'on là on est à
+[00:07:20] la limite de ce que fait le silicone, de
+[00:07:22] ce que fait la physique, de ce que font
+[00:07:23] les maths, euh bah on a quelque part une
+[00:07:26] réincarnation. Donc tu vois, tu peux le
+[00:07:27] voir, il y a un truc intéressant si vous
+[00:07:29] faites l'exercice.
+[00:07:31] Il y a il y a 15 ans ou même 10 ans, on
+[00:07:33] te montrait quand on parlait du cloud,
+[00:07:34] on te montrait si on te montrait un data
+[00:07:36] center, on te montrait des rangées de
+[00:07:38] machines, on te montrait les couloirs,
+[00:07:39] tu vois, avec les bais sur le côté.
+[00:07:42] Depuis 2 3 ans, là la ça ça a un petit
+[00:07:46] peu tourné. Maintenant, on te montre
+[00:07:47] déjà plus non plus les couloirs, mais on
+[00:07:49] te montre la machine, tu vois, ou le
+[00:07:51] GPU, tu vois, ou le chip en
+[00:07:53] l'occurrence. Donc il y a une
+[00:07:54] réincarnation et nous ce qu'on a voulu
+[00:07:56] faire par exemple en fait on te montre
+[00:07:58] 100000 dollars. Donc [rires] c'était une
+[00:08:00] rangée. Non c'était qu'une machine truc
+[00:08:03] en fait en c'est pas juste ça
+[00:08:04] 100000 non c'est 400000. Non, en fait le
+[00:08:07] problème c'est surtout qu' on te montre
+[00:08:09] 100 kW parce qu'en fait le problème
+[00:08:11] c'est [rires] surtout ça c'est qu'en
+[00:08:12] fait avant bah ton rat qui faisait 30 kg
+[00:08:14] what aujourd'hui en fait même et et
+[00:08:17] c'est c'est un peu la vérité c'est qu'en
+[00:08:18] fait tu as des salles qui souvent font
+[00:08:20] une taille de du 1 MW et avant 1 MW tu
+[00:08:22] mettais beaucoup de serveurs et là en
+[00:08:24] fait tu en mets plus beaucoup donc en
+[00:08:26] fait tu te retrouves avec des des des
+[00:08:28] rangées relativement vides où tu sais tu
+[00:08:30] as trois quatre machines mais en fait
+[00:08:32] elles consomment tellement d'électricité
+[00:08:33] et surtout il faut sortir tellement de
+[00:08:35] chaleur. Exactement que c'est pour ça
+[00:08:37] que tuas un petit zoom mais mais je suis
+[00:08:38] assez d'accord maintenant on focuse un
+[00:08:40] peu plus sur la sur la machine, on est
+[00:08:41] moins dans l'abstrait. Mais du coup ça,
+[00:08:43] il y a si tu veux, il y a vraiment ce
+[00:08:45] moi en tout cas je le sens bon de par
+[00:08:47] mon rôle, de par la boîte et cetera ce
+[00:08:49] retour si tu veux au Ah bah oui, en fait
+[00:08:51] c'est pas magique. Tu vois ce ce qui a
+[00:08:54] été un peu le sas pendant pendant
+[00:08:56] pendant 10 15 ans. Non non, c'est une
+[00:08:58] machine, c'est du vrai qu'on peut
+[00:09:00] toucher, tu vois. Et d'ailleurs, pour
+[00:09:01] ceux qui auront l'occasion de venir, nos
+[00:09:03] machines ici, c'est pas des serveurs
+[00:09:04] machins. On a fait exprès de les mettre
+[00:09:05] sur des ça des open bench. C'est un truc
+[00:09:07] qui vient d'Allemagne. C'est une plaque
+[00:09:08] de 8 mm d'aluminium brossé machin truc.
+[00:09:11] Mais pour montrer en fait un petit peu
+[00:09:12] si tu veux les les entrailles quoi et
+[00:09:16] puis aussi pour qu'il y a une forme de
+[00:09:17] connexion parce qu'on a tous monté des
+[00:09:18] PC machin quand tu vois un serveur tu as
+[00:09:21] quand même un une petite distance quoi.
+[00:09:23] Tu vois une même serveur d'ailleurs
+[00:09:25] racable. Là tu vois c'est un truc que tu
+[00:09:27] peux c'est le même matos sauf qu'il est
+[00:09:29] présenté de manière un peu comme un pe
+[00:09:30] dire comme un PC de gamer mais mais pas
+[00:09:32] loin. Et donc du coup ça c'est c'est
+[00:09:35] rendu possible parce que bah voilà on
+[00:09:36] fait un produit tech. Moi, je suis, tu
+[00:09:39] vois, CEO de ça et donc bah voilà, ça
+[00:09:43] importe, ça devient un argument. tous
+[00:09:45] les gens qui viennent, tu vois. Ah, tu
+[00:09:47] vois, c'est et donc c'est aussi
+[00:09:50] peut-être une belle conséquence du fait
+[00:09:52] que bah voilà, là il y a pas le choix,
+[00:09:54] il faut y retourner, la contrainte est
+[00:09:55] trop forte donc on y va quoi.
+[00:09:57] Mais ce qui est ce qui est ouf avec
+[00:09:59] votre petit stand de démo disons ça
+[00:10:00] comme ça où c'est que même des gens qui
+[00:10:02] travaillent chez Nvidia ou chez AMD ou
+[00:10:04] des gens qui travaillent dans l'IA, bah
+[00:10:06] ils en ont pas aussi vu de ils en ont
+[00:10:07] pas vu d'ussi près. qui viennent, ils
+[00:10:09] sont
+[00:10:09] on a des petites histoires où des gens
+[00:10:11] qui ont, on va dire, sous leurs doigts
+[00:10:12] des en l'occurrence des ça c'est le vrai
+[00:10:15] chiffre, des centaines de milliers de de
+[00:10:17] de GPU à 40000 dollars pièces quand
+[00:10:19] même, tu vois, sous leurs doigts qui en
+[00:10:22] fait viennent ici et tu les vois ah
+[00:10:24] c'est sympa, c'est joli et puis d'un
+[00:10:25] coup il voi les machines. Oh les
+[00:10:27] machines, tu vois et il y en a qui les
+[00:10:28] vendent hein, tu vois. Et mais tu vois,
+[00:10:30] donc il y a quand même un un rapport
+[00:10:32] mais ça ça passe euh bah du coup parce
+[00:10:34] que en fait là on parle de de tech, on
+[00:10:36] parle de tech hardcore. De toute façon,
+[00:10:37] j'ai envie de vous dire les copains,
+[00:10:38] même l'existence de de ce qu'on fait
+[00:10:41] aujourd'hui, tu vois, c'est euh on n pas
+[00:10:43] peur de tu vois, il y a il y a un vrai
+[00:10:45] retour, c'est beaucoup plus incarné euh
+[00:10:48] à la tech au sens bah il y a un besoin,
+[00:10:50] on y va. Et mais ça vient d'où le on va
+[00:10:52] dire le que le tech puisse être CEO
+[00:10:55] d'une boîte ? Parce qu'on va dire c'est
+[00:10:56] souvent toi qui dans les années 80 tu
+[00:10:58] disais on avait deux types
+[00:10:59] d'entrepreneurs. On avait le Bernard
+[00:11:00] Arnaud ou le Bernard Tapi quoi.
+[00:11:02] C'est un peu le vendeur enfin
+[00:11:03] c'était le spectre en tout cas.
+[00:11:05] C'était le spectre mais ça vient d'où ce
+[00:11:06] tech CEO quoi ? Bah
+[00:11:08] en fait il y a il y a plein de raisons
+[00:11:10] mais la raison principale c'est que
+[00:11:12] aujourd'hui on voit de plus en plus de
+[00:11:14] de boîtes qui sont très tech. C'estàd
+[00:11:15] que on a eu donc pendant 15 ans des des
+[00:11:18] boîtes qui étaient des boîtes de de sas,
+[00:11:20] c'est-à-dire tu prends une verticale où
+[00:11:23] tu vas aller enlever tous les
+[00:11:24] intermédiaires et tu vas faire une UA
+[00:11:27] assez sympa. Et ça, on l'a vu sur
+[00:11:29] l'ensemble des verticales. Alors,
+[00:11:31] parfois, je m'en moque un peu en disant
+[00:11:33] on va faire le Uber de la farine et et
+[00:11:35] le lacer connecté. Mais tu vois, c'était
+[00:11:37] un peu ça euh
+[00:11:40] le connecté. Mais mais tu avais pas vu
+[00:11:41] une fois CV ? Un mec qui s'était foutu
+[00:11:43] de la gueule du CV, il avait il avait
+[00:11:45] pris un stand en faisant une patate
+[00:11:47] connectée, pomme de terre connectée.
+[00:11:49] [rires]
+[00:11:49] Et il et en fait, il avait réussi à
+[00:11:50] passer toutes les étapes du CES et en se
+[00:11:52] foutant de la gueule du CES jusqu'à la
+[00:11:54] fin disant ses potes étaient connectés
+[00:11:55] et il avait le stand dessus. Mais mais
+[00:11:56] en vrai, c'est vrai. Mais mais ça veut
+[00:11:58] dire il y a plusieurs choses qui sont
+[00:11:59] arrivées. C'est que d'abord au bout d'un
+[00:12:01] certain temps quand tu as fait toutes
+[00:12:02] les verticales, ben en fait euh euh tu
+[00:12:04] vois, tu as refait des hôtels, tu as
+[00:12:05] refait des euh tu as refait des taxis,
+[00:12:08] tu as refait des fiches de paye, tu as
+[00:12:09] refait des assurances et cetera. Donc
+[00:12:12] tout le monde tout le monde s'est dit
+[00:12:13] "OK, la tech il faut y aller." Voilà,
+[00:12:14] donc tu es au bout de 15 20 ans de 25
+[00:12:17] ans de de silicone vallée un peu
+[00:12:18] hardcore, 15 ans de French. Donc déjà,
+[00:12:21] tu en as un peu moins euh à à chercher.
+[00:12:24] Et ensuite, on s'est rendu compte queen
+[00:12:25] fait les boîtes qui avaient fait le plus
+[00:12:27] euh d'argent, c'était quand même des
+[00:12:29] boîtes qui étaient avec un ADN tech très
+[00:12:31] très fort. Euh et donc bah en fait, tu
+[00:12:33] as un sujet d'investisseur où ils sont
+[00:12:36] quand même commencé à à se à
+[00:12:38] s'intéresser sur des choses qui font des
+[00:12:40] gros multiples. Donc les les boîtes les
+[00:12:41] plus tech sont celles qui sont
+[00:12:42] finalement celles qui explosent le plus.
+[00:12:46] lié à ça, c'est l'IA, tu vois, c'est
+[00:12:47] qu'en fait bah aujourd'hui, il y a plein
+[00:12:49] de trucs que tu fais en sass où tu
+[00:12:51] mettais 2 ans à le faire. Aujourd'hui,
+[00:12:53] tu vois, tu vas le faire plus vite et tu
+[00:12:55] vas avoir finalement besoin de moins
+[00:12:57] d'inget. Mais surtout, ça veut dire que
+[00:12:59] ça augmente la compétition parce qu'en
+[00:13:00] fait, c'est pas que la boîte, elle est
+[00:13:02] peut-être la partie développement d'une
+[00:13:03] boîte de ça, c'est peut-être plus
+[00:13:04] simple, mais surtout ça veut dire que
+[00:13:05] c'est à la portée de beaucoup plus de
+[00:13:07] gens. Donc ça veut dire qu'il y a il y a
+[00:13:08] il y a une euh et tu vois très vite
+[00:13:11] hein, il y a beaucoup d'investisseurs
+[00:13:12] qui disent "Est-ce que ton ta start-up,
+[00:13:14] elle est disruptable par l'IA ? Euh ce
+[00:13:16] qu'ils veulent dire c'est est-ce que en
+[00:13:17] fait quelqu'un peut le reproduire ? Ça
+[00:13:19] c'est un sujet récurrent quand
+[00:13:21] investisseur c'est ça prend combien de
+[00:13:23] temps à quelqu'un d'autre pour euh le
+[00:13:24] reproduire ? Et
+[00:13:25] après euh tu sais là-dessus enfin il y a
+[00:13:26] 15 ans, c'était euh à combien voilà
+[00:13:29] est-ce que Google peut le faire ?
+[00:13:30] Ouais. En combien de temps Google le
+[00:13:31] fait ? Je me rappelle c'était tout le
+[00:13:32] temps combien d'ingénieurs combien de
+[00:13:33] temps Google peut faire la même chose
+[00:13:34] quoi. Et il fallait
+[00:13:37] c'est tout c'est le même problème de
+[00:13:38] fond c'est en fait et la réponse souvent
+[00:13:41] dans le Google c'était bah en fait c'est
+[00:13:42] un marché trop petit donc Google va pas
+[00:13:44] y aller tu vois. Mais mais donc là, il y
+[00:13:46] a résultat en fait les sujets qui sont
+[00:13:48] très tex sont devenus deviennent plus en
+[00:13:50] avant que ce soit par l'IA ou justement
+[00:13:53] pas par l'IA. Euh et donc bah OK donc on
+[00:13:57] va faire des projettech parce que ces
+[00:13:59] projettech peut avoir un impact très
+[00:14:01] fort en étant de l'infrastructure, en
+[00:14:03] étant des outils pour les autres. Mais
+[00:14:06] donc ça veut dire que finalement
+[00:14:07] l'investissement il arrive sur des
+[00:14:09] produits tech. Or, si tu veux faire un
+[00:14:11] bon produit tech, il faut en fait que la
+[00:14:13] décision les décisions en fait elles
+[00:14:15] soient prises tout en haut de la boîte.
+[00:14:17] Donc ça c'est le premier truc, c'est que
+[00:14:18] il y a on fait des boîtes des des
+[00:14:20] French. C'est c'est d'ailleurs le but du
+[00:14:22] de de ce podcast, c'est qu'on rajoute un
+[00:14:24] peu plus de tech dans la French. Euh
+[00:14:27] donc ça c'est le premier gros truc. Et
+[00:14:28] le deuxième, c'est qu'en fait les les
+[00:14:30] écoles en fait euh et les ingés se sont
+[00:14:33] rendus compte qu'en fait ils étaient
+[00:14:34] capables de le faire.
+[00:14:36] Ouais. Euh il y a un changement
+[00:14:37] culturel, c'estàd que bah euh je pense
+[00:14:39] qu'il y a quasiment plus aucune école
+[00:14:40] d'ingénieur, aucune école d'
+[00:14:42] d'informatique euh qui est pas là en
+[00:14:44] train d'avoir un un truc euh
+[00:14:48] entrepreneurial. Euh euh par exemple
+[00:14:50] Epitech, c'était une des euh les les
+[00:14:54] projets de fin d'étude là, les EP
+[00:14:56] attention. Oui, les EIP. Ouais. Mais le
+[00:14:57] truc entrepreneuri et pu à mon époque
+[00:14:59] c'était
+[00:15:00] non mais c'était déjà c'était déjà le
+[00:15:01] truc où tes ingénieurs, tu fais tout ton
+[00:15:04] produit de A à Z et c'est pas ce que tu
+[00:15:06] faisais avant, c'était tu faisais un
+[00:15:08] partenariat avec une école de commerce
+[00:15:09] et une école d'ingénieur et et tu te
+[00:15:11] retrouvais dans une sorte de un peu
+[00:15:14] l'école de commerce qui donnait les
+[00:15:15] ordres et à la fin tu te rendais compte
+[00:15:16] que finalement bah en réfléchissant bien
+[00:15:20] les ingets en sont capables. Donc il y a
+[00:15:22] une prise de conscience importante que
+[00:15:24] beaucoup d'ingets sont capables de faire
+[00:15:26] du produit parce qu'en fait et et aussi
+[00:15:29] c'est que beaucoup de choses techniques
+[00:15:32] de gestion d'entreprise en fait ont été
+[00:15:33] automatisé. C'est très très con mais
+[00:15:35] enfin tu vois moi j'ai moi j'ai monté
+[00:15:37] plein de petites structures. J'ai une je
+[00:15:40] sais pas une recette de cuisine tu vois
+[00:15:42] tu arrives, tu ouvres ton truc sur
+[00:15:43] contau, tu fais ça comme ça. Tu prends
+[00:15:45] ce notaire, tu prends euh sais c'est
+[00:15:47] l'avocat v les v les contrats de
+[00:15:50] travail, tu remplis les blancs et
+[00:15:51] cetera. Et donc en fait euh tu utilises
+[00:15:53] Alan Pfit et cetera. Donc résultat il y
+[00:15:54] a beaucoup de choses qui étaient euh de
+[00:15:57] la gestion d'entreprise qui a été
+[00:15:59] énormément. En fait ce que tu veux dire
+[00:16:00] c'est que depuis 15 ans les start-up
+[00:16:02] sassent de de gestion d'entreprise
+[00:16:04] finalement elle paye parce que
+[00:16:05] maintenant les CTO peuvent utiliser mais
+[00:16:08] franchement et alette stre et
+[00:16:10] alors maintenant tu dis en plus tu
+[00:16:11] rajoutes ça un truc que tu vas appeler
+[00:16:13] agent mais grosso modo tu te rendes bien
+[00:16:15] compte queen fait ça reste plus facile.
+[00:16:18] Donc après tes gros sujets dans les
+[00:16:19] boîtes bah c'est ta partie gestion du
+[00:16:24] produit on en a parlé des ventes. Mais
+[00:16:26] en fait quand tu as un produit technique
+[00:16:27] en fait ton vendeur c'est ton CEO et
+[00:16:29] c'est ton chef produit.
+[00:16:30] Ta légitimité aussi se dire que tu vois
+[00:16:32] ta légitimité elle parle pour toi tu
+[00:16:33] vois. Et aussi gérer quand quand la
+[00:16:36] moitié de ta boîte c'est des tech tu
+[00:16:38] vois par exemple Scellway c'était un bon
+[00:16:40] exemple tu avais plus de la moitié de la
+[00:16:42] société c'était des techs. Chez Kyber on
+[00:16:45] est à 80 % et je pense que ZDML ça doit
+[00:16:47] être pareil de gens qui sont qui sont
+[00:16:48] pur tech. Donc en fait aussi avoir
+[00:16:50] quelqu'un en haut qui incarne la vision.
+[00:16:52] Tu as vu j'ai utilisé aussi le mot
+[00:16:53] incarner. [rires]
+[00:16:55] C'est pas il y a pas que Steve C.
+[00:16:56] C'est JB qui disait la dernière fois la
+[00:16:58] culture elle elle passe elle passe par
+[00:17:00] commence par la
+[00:17:00] ça c'est hyper important. la culture
+[00:17:02] d'entreprise, ça commence tout en haut
+[00:17:04] et ça c'est je [rires] j'arrive pas à le
+[00:17:07] dire assez souvent et un mauvais message
+[00:17:10] en tu sais, on dit souvent qu'on quitte
+[00:17:12] pas un boulot, on quitte un boss. Et ça
+[00:17:14] c'est important si ton CEO il a pas un
+[00:17:16] vrai message, il est pas le la personne
+[00:17:19] qui adore le produit, mais si ton
+[00:17:21] produit est tech, tu peux pas adorer un
+[00:17:23] produit si tu comprends pas. Donc pour
+[00:17:24] moi, tu vois, c'est un peu ces trois ces
+[00:17:25] trois choses, c'est euh euh on a déjà
+[00:17:28] saturé toutes les les sasia change ça.
+[00:17:30] On a besoin euh d'avoir euh d'avoir euh
+[00:17:34] des des sujets beaucoup plus tech et
+[00:17:36] donc il faut euh quelqu'un qui et qui
+[00:17:38] emmène ça et la société, ton entreprise,
+[00:17:41] elle doit euh refléter ton produit. Ce
+[00:17:44] qui est difficile, c'est qu'il y a des
+[00:17:45] fois de choses en tant que 1G, on fait
+[00:17:47] mal et donc il faut se forcer et ça
+[00:17:50] c'est hyper dur mais ça s'apprend en
+[00:17:52] fait. euh en particulier parce que
+[00:17:57] moi les gens les meilleurs que j'ai vu
+[00:17:59] hein, c'est les gens qui ont eu la
+[00:18:00] chance de faire un double diplôme qui on
+[00:18:02] fait 1 et après une année de
+[00:18:04] spécialisation en école de commerce
+[00:18:06] notamment en accélération et en fait
+[00:18:08] quand ils ont vraiment ces deux ces deux
+[00:18:09] casquettes, c'est tu tu as vraiment des
+[00:18:11] trucs très très
+[00:18:11] J'ai une approche moi je suis enfin
+[00:18:14] ouais bien sûr mais en fait moi je vais
+[00:18:16] même pas jusque là en vrai je crois
+[00:18:18] beaucoup à la Maxime qui était la Maxime
+[00:18:20] de The Family qui là-dessus quand même
+[00:18:23] mine de rien vachement changer les
+[00:18:24] choses, c'était que ça vient de
+[00:18:24] n'importe où, pas de tout le monde mais
+[00:18:27] de n'importe qui.
+[00:18:28] J'ai une blague ou pas ? Non mais
+[00:18:30] mais n'empêche alors tu vas rien mais
+[00:18:32] pour le coup et ça de n'importe qui moi
+[00:18:34] c'est mon expérience, je l'ai vu et
+[00:18:36] j'ai un rapport si tu veux au sujet
+[00:18:38] d'ailleurs que ce soit aussi avec le
+[00:18:39] code hein, tu vois euh qui est un
+[00:18:42] rapport où finalement je me dis que la
+[00:18:44] postériorie c'est pas si mal non plus.
+[00:18:46] C'est-à-dire que en fait bah tu
+[00:18:47] apprends, si tu survis bah c'est que tu
+[00:18:48] savais faire. Et il y en a beaucoup qui
+[00:18:50] sont rendus compte des tech que c'est
+[00:18:51] pas le plus dur en fait. Le plus dur
+[00:18:52] c'est d'être un spécialiste tech, c'est
+[00:18:54] d'être extrêmement bon, gérer des
+[00:18:55] infras, tu vois. Le plus dur, c'est
+[00:18:56] d'avoir été au table.
+[00:18:57] Tu sais, dans la tech, il y a quand même
+[00:18:58] un sujet, il y a quand même un sujet,
+[00:18:59] c'est ce qu'on appelle tois enfin le
+[00:19:01] flow, tu vois. C'est-à-dire que en fait
+[00:19:03] c'est vraiment moi en tout cas par
+[00:19:05] exemple un de mes un de mes trucs où
+[00:19:06] j'ai où j'ai c'est toute ma vie hein une
+[00:19:09] de mes difficultés dans mon rôle c'est
+[00:19:12] j'ai pas de mal à entrelacer si tu veux
+[00:19:14] plein de petits sujets. C'est le c'est
+[00:19:16] mon quotidien quand je suis en mode
+[00:19:17] casquette de CEO bah allez j'enchaîne
+[00:19:20] les milliards de petits sujets. Par
+[00:19:21] contre, quand je dois parce que je code
+[00:19:23] encore, tu vois, quand je dois coder, là
+[00:19:25] c'est des blocs ininterrompus. Et donc
+[00:19:27] en fait le code a ce côté un peu
+[00:19:28] exclusif vis-à-vis des autres tâches. Et
+[00:19:31] ça, bon, l'a aide pour le coup, mais
+[00:19:34] bon, toujours est-il. Et ça c'est quand
+[00:19:35] même une des difficultés euh une des
+[00:19:37] difficultés c'est que quand tu es
+[00:19:39] habitué si tu veux à prendre de part le
+[00:19:42] code tu vois en en en avant des des
+[00:19:44] grosses montagnes et à essayer de les
+[00:19:46] découper et tu vois quelque chose de
+[00:19:47] très des fois même un peu ingram mais
+[00:19:50] c'est c'est le métier qui veut ça
+[00:19:52] entrelacer ça avec un rôle qui lui est
+[00:19:54] complètement l'inverse. L'idée c'est de
+[00:19:55] faire tout un tas de trucs en même enfin
+[00:19:57] pas en même temps mais des petites
+[00:19:58] tâches tu vois machin. C'est un la
+[00:20:01] dualité est pas impossible, dire, on le
+[00:20:03] fait mais voilà c'est une des
+[00:20:04] difficultés et ça tu vois dans les dans
+[00:20:06] les dans les gens qui quand tu découvre
+[00:20:08] un peu le truc, il y en a beaucoup il
+[00:20:10] meurent de ça parce que bah ouais en
+[00:20:12] fait le changement enfin en tout cas
+[00:20:14] peut-être la première fois le changement
+[00:20:16] de température est un peu ça tu vois
+[00:20:19] pour moi c'est je le sors à chaque fois
+[00:20:20] he c'est cet article manager schedule
+[00:20:23] versus maker schedule qui pour moi est
+[00:20:26] un des trucs les plus importants. Moi ce
+[00:20:27] que je fais c'est que j'ai des journées
+[00:20:29] où en fait je dis que je suis en enfin
+[00:20:31] sur mon sur mon calendrier écrit en
+[00:20:33] vacances. En fait, je suis jamais en
+[00:20:34] vacances et j'ai des journées complètes
+[00:20:36] où on ne peut pas me parler et et je
+[00:20:38] bosse et surtout tous les soirs en
+[00:20:40] arrivant, j'ai vu ton calendar là.
+[00:20:42] Attention [rires] hein. Bah oui, tuurais
+[00:20:43] regardéis regardé,
+[00:20:44] j'ai vu de la couleur, l'écran était
+[00:20:45] rempli de couleurs.
+[00:20:46] Mais justement parce que en fait je me
+[00:20:48] fais des je me fais des gros blocs euh
+[00:20:49] et puis surtout le soir moi euh le soir
+[00:20:52] il y a la deuxème soirée qui enfin la
+[00:20:53] deuxème journée qui commence 21h les
+[00:20:55] enfants sont couchés, j'ai dormi et on
+[00:20:57] s'y met quoi
+[00:20:58] et et mais il y a aussi un truc c'est
+[00:20:59] que on on le verra parce qu'on a
+[00:21:01] d'autres invités qui arrivent et qui
+[00:21:02] sont des tech un peu exceptionnels mais
+[00:21:04] on a vu avec Nail dans un épisode
+[00:21:05] précédente c'est qu'ussi dépend plus des
+[00:21:08] gens. Là, on est sur de l'artisanat, on
+[00:21:10] est sur des experts techniques qui ont
+[00:21:11] fait des choses à un haut niveau. Et si
+[00:21:13] tu veux, on n plus dans le salarié entre
+[00:21:15] guillemets
+[00:21:16] qui peut se remplacer entre guillemets.
+[00:21:18] Ouais, mais les entrepreneurs, ça a
+[00:21:19] toujours été ça. C'est toujours des gens
+[00:21:20] Non, mais mais dans la tech, tu es sur
+[00:21:21] des tu es sur des artificiers quoi. Tu
+[00:21:23] es sur l'agence touriste.
+[00:21:25] [musique]
+[00:21:26] Il y a un grand sujet, c'est que c'est
+[00:21:27] le sujet c'était de savoir est-ce que la
+[00:21:28] tech est un outil ou est-ce que le tech
+[00:21:30] est un tu vois est un craft, tu vois. Et
+[00:21:32] bon, n'importe quel dev, tu vois,
+[00:21:35] probablement la plupart te diront que
+[00:21:37] c'est un avant tout un craft, tu vois.
+[00:21:39] Il y avait un article à l'époque qui
+[00:21:40] était sorti qui avait mais euh
+[00:21:42] finalement la la le vrai sujet et on le
+[00:21:45] voit en particulier Lia mais c'était pas
+[00:21:47] li c'est que euh ce côté un peu bah pour
+[00:21:51] le coup incarné voilà je le dis euh donc
+[00:21:54] en tout cas personnifié si tu veux de
+[00:21:56] l'entrepreneur parce que du coup un
+[00:21:58] Bernard Tapis voilà n'est pas un Bernard
+[00:21:59] Arnaud et tu vois tu peux pas inverser
+[00:22:02] tu vois c'est pas la même chose. Il y
+[00:22:04] avait ce côté un peu utilitaire
+[00:22:05] vis-à-vis de la tech parce que la tech
+[00:22:06] était l'outil par lequel on on faisait
+[00:22:08] une vision produit commercial, ce que tu
+[00:22:11] veux.
+[00:22:11] Comment on le dit dans mes conf était là
+[00:22:13] pour supporter le business, aujourd'hui
+[00:22:15] la tech c'est le business.
+[00:22:16] Mais tu vois, c'est quelque chose qui
+[00:22:17] était un peu en tension vis-à-vis de
+[00:22:18] nous même ingénieur français, tu vois.
+[00:22:19] C'est c'est ce qui moi moi m'a fait
+[00:22:21] déménager aux États-Unis, c'est que
+[00:22:23] j'allais de l'autre côté de l'Atlantique
+[00:22:24] et j'étais pas le la commodité ou
+[00:22:27] l'utile, j'étais la gigar quand j'étais
+[00:22:29] chez Google. Enfin, c'était fou parce
+[00:22:31] que le le truc c'était en 2007, tu vois.
+[00:22:33] Il y avait euh c'est c'est des détails
+[00:22:35] hein. Mais chez Google tu Ouais. Mais
+[00:22:38] chez Google tu avais le droit si tu
+[00:22:39] étais ingénieur à la meilleure machine,
+[00:22:42] le meilleur écran machin. Si si tu
+[00:22:43] n'étais pas ingénieur et la distinction
+[00:22:45] c'était ingénieur pas ingénieur. C'était
+[00:22:46] pas sales machin exécutif truc ce que tu
+[00:22:48] veux. Non non ingénieur pas ingénieur.
+[00:22:50] Si tu étais pas ingénieur au mieux tu
+[00:22:51] avais le droit à un 24 pouces, un laptop
+[00:22:53] pourri et machin. Et donc si tu veux il
+[00:22:56] y avait cette dualité peut-être qui
+[00:22:57] aussi créait peut-être aussi un peu le
+[00:22:59] problème un peu le problème localement.
+[00:23:01] Mais la capillarité, si tu veux, elle
+[00:23:03] était elle était très forte.
+[00:23:05] En fait, ce qui est important, c'est que
+[00:23:06] quand on arrive à faire des des des
+[00:23:09] start-up ou des scale-up ou des grosses
+[00:23:11] entreprises dont le la tech c'est le
+[00:23:14] différenciateur et pour moi le mot c'est
+[00:23:15] la différence, c'est que en fait chez
+[00:23:18] Google bah en fait la première fois que
+[00:23:19] tu as utilisé Google c'est parce que
+[00:23:21] c'était tellement rapide.
+[00:23:22] Ouais,
+[00:23:23] c'était tellement rapide. Tu utilisais
+[00:23:24] Altavista et cetera ou Yaahou, c'était
+[00:23:26] long. Là la page elle se elle se chargé
+[00:23:29] relevante
+[00:23:30] elle se relevant tu vois aussi
+[00:23:32] et c'était efficace en
+[00:23:34] et mais tu es même tu souviens pas tu
+[00:23:35] avais le nombre de millisecondes qu'il
+[00:23:36] avait fait pour pour créer pour créer ta
+[00:23:38] page et tu vois et donc en fait bah le
+[00:23:40] différenciateur c'était ça quand quand
+[00:23:43] tu vois toutes les autres tu vois WS
+[00:23:46] donc quand même énorme mais en fait ils
+[00:23:49] sont arrivés ils ont fait un produit à
+[00:23:51] partir de Amazon et c'est le produit
+[00:23:53] c'est le cloud et donc là bah en fait
+[00:23:55] que énormément de tex c'est très très
+[00:23:57] compliqué tes algos de convergence et
+[00:23:59] cetera. Donc en fait, on là, on arrive
+[00:24:01] euh à beaucoup de start-ups qui se
+[00:24:03] différencient par leur tech. Et donc en
+[00:24:05] fait, bah c'est pas juste on en est
+[00:24:07] capable, c'est pas juste la tech et le
+[00:24:08] produit, c'est la tech, c'est le
+[00:24:10] différenciateur. Et donc ça veut dire
+[00:24:11] que ça va être difficile pour d'autres
+[00:24:13] personnes de revenir te gratter.
+[00:24:14] Ouais, mais tu vois, on a eu ça. Euh, tu
+[00:24:15] prends le computing des années euh des
+[00:24:17] années 80. Non, pas en France mais tu
+[00:24:19] vois. Mais
+[00:24:20] non mais regarde moi j'ai un truc voilà
+[00:24:22] j'ai un de mes héros machin c'est
+[00:24:24] Jean-Louis Gassé tu vois BOS enfin tu es
+[00:24:27] clairement dans la fattech machin c'est
+[00:24:29] 96 tu vois tu es clairement dans la
+[00:24:31] Alors ça se passait pas ici tout à fait
+[00:24:33] qui avait été le CEO d'Apple France
+[00:24:35] c'est ça
+[00:24:35] d'Apple France et puis c'est toute la
+[00:24:37] team en fait il y a toute une team Apple
+[00:24:38] en France Jean-Louis Gassé Bertrand
+[00:24:40] Serlet bref ils se reconnaîtront il y
+[00:24:42] avait quand même un un accent mais par
+[00:24:44] contre il y avait ce côté ça existe pas
+[00:24:46] ici ça existe que dans une bande qui
+[00:24:48] fait 20 km quo
+[00:24:49] et l'impact il a été quand même très
+[00:24:50] limité en temps et dans l'espace. Toi tu
+[00:24:52] l'aimes bien.
+[00:24:53] Non mais dans Non, bah pas pas vraiment
+[00:24:55] parce que en fait
+[00:24:56] tu avais quand même le fait que il y
+[00:24:57] avait c'était Next Step ou BOS. Ouais,
+[00:24:59] mais il y avait tellement
+[00:25:02] tellement il y avait tellement de
+[00:25:03] nouvelles euh de nouveaux hardware euh
+[00:25:05] que en fait finalement on est arrivé
+[00:25:07] avec euh on est monté beaucoup très très
+[00:25:09] vite dans les les couches d'abstraction
+[00:25:10] et en disant bah en fait tu peux prendre
+[00:25:12] n'importe quel euh logiciel, n'importe
+[00:25:14] quel langage et puis donc c'est le code
+[00:25:16] est on est même passé un moment où tu
+[00:25:17] allais faire tout le monde allait faire
+[00:25:18] du no code où enfin tu vois
+[00:25:20] non ça c'était 2010 mais tu vois ce qui
+[00:25:21] était intéressant dans dans ce cas-là
+[00:25:23] c'est que et c'est intéressant ce que tu
+[00:25:24] dis parce que ça me fait réfléchir tu
+[00:25:26] vois à l'époque le software au sens tu
+[00:25:28] avais le vieux software IBM quoi, MS,
+[00:25:31] enfin du coup mais IBM, tu avais
+[00:25:33] Microsoft qui était le géant tu vois
+[00:25:36] machin donc géant software pour le coup
+[00:25:39] mais c'était quand même c'était quand
+[00:25:42] même un parmi c'était un géant parmi
+[00:25:44] d'autres géants qui n'ont rien à voir.
+[00:25:46] Peut-être l'arrivée de Google euh toute
+[00:25:48] la phase 2000 2010, ça a complètement
+[00:25:50] changé ça aussi. Et maintenant la techue
+[00:25:52] le en fait, moi je vais remettre un
+[00:25:53] petit contexte historique parce que toi
+[00:25:54] tu disait 25 ans la Silicone vallée, 15
+[00:25:56] ans à la France. Moi, je le remettrai
+[00:25:57] encore avant en dans les années 70 en
+[00:25:59] Silicone Vallet parce que c'est quand
+[00:26:00] même pour moi c'est eu c'est Ouais. de
+[00:26:02] Fairchild semiconductor, tu vois.
+[00:26:04] Fairchild semiconductor, c'était l'une
+[00:26:05] des plus grosses boîtes de
+[00:26:06] semi-onducteur de l'époque et qui a créé
+[00:26:08] dont beaucoup d'employés ont créé leur
+[00:26:10] boîte derrière Intel, AMD.
+[00:26:13] Voilà donc énormément de de de salariés
+[00:26:15] tech ont monté leur boîte tech derrière
+[00:26:17] et cet esprit de Silicone Valallé où où
+[00:26:19] les tech pouvaient être CEO et monter
+[00:26:21] des créer des empires, on l'a retrouvé
+[00:26:22] dans les années 90 avec l'idée de les
+[00:26:24] start-up ou des spin-off Google parce
+[00:26:26] que Google c'est des chercheurs à la
+[00:26:27] base.
+[00:26:27] Cela dit en plus enfin c'est ce qui a
+[00:26:28] donné le nom de Silicone Valallé. Bah de
+[00:26:30] la Silicone vallée, donc la vallée du
+[00:26:31] silicium la vallée du silicien. Et parce
+[00:26:34] que Google c'est de PhD, c'est de cherch
+[00:26:35] c'est de thes qui fin non mais [rires]
+[00:26:38] il faut être dropout
+[00:26:41] sinon tu es pas un vrai tu vois faut
+[00:26:43] commencer et être dropout et mais pour
+[00:26:46] moi et ensuite on l'a vu après avec
+[00:26:47] white combinator donc Paul Gram
+[00:26:48] non mais avant Facebook le woody de
+[00:26:50] Zuckerberg écoute j'ai fait une petite
+[00:26:52] liste là alors ça pas liste à la préver
+[00:26:55] c'est pas une liste à la prévère mais
+[00:26:56] Nvidia donc Jensen Weng ingénieur
+[00:26:58] électrique Stanford AMD Lisasu génie
+[00:27:01] électrique Tesla Là, Elon Musk, lui, il
+[00:27:04] est physique et économie. Il y a quoi ?
+[00:27:06] Il y a euh j'ai mis quoi ? Bon, Bill
+[00:27:08] Gates. Bill Gates, il est dropout mais
+[00:27:10] bon, c'est quand même il connait quoi.
+[00:27:11] Mathématique appliquée Harvard Dropout
+[00:27:14] remplacé par Satian Adela donc chez
+[00:27:16] Microsoft mais qui est ingénieur
+[00:27:17] électrique computer science. Mais tu
+[00:27:18] regardes tous Google, Serge Green Larry
+[00:27:20] Page, ce sont ce sont des pièges dit en
+[00:27:23] informatique Computer Science. Enfin,
+[00:27:24] c'est surtout des des c'est au-delà des
+[00:27:26] il y a la partie diplôme, il y a la
+[00:27:27] partie cursus, mais c'est surtout des
+[00:27:29] gens qui qui avaient la tête dans le
+[00:27:30] clavier et qui euh qui l'ont si tu
+[00:27:33] prends Uber, c'est la même chose. St Non
+[00:27:37] mais tu vois Google même Sundar Pai, il
+[00:27:39] est ingénieur matériau à la base, tu
+[00:27:40] vois. Donc matériaux représente mais tu
+[00:27:41] vois Amas Jeff Bezos, Computer Science,
+[00:27:43] Zuckerberg Computer Science, Dropout, tu
+[00:27:45] disais Uber, Travis Calanic, Stripe, les
+[00:27:47] frères collision, physique,
+[00:27:48] mathématique, tu vois. Et d'ailleurs,
+[00:27:49] j'avais une un truc sur Stripe, je crois
+[00:27:51] que c'est pendant 8 ans, ils ont pas eu
+[00:27:53] de product manager. C'était tous
+[00:27:55] engineering LED le product, c'était des
+[00:27:56] ingénieurs qui parlait. Après, Stripe,
+[00:27:58] c'est il y a vraiment pour moi un avant
+[00:28:00] après Stripe, hein, dans le sens où euh
+[00:28:02] dans le dans la dans la culture Gigat,
+[00:28:04] tu es quand même le premier website où
+[00:28:07] en fait le dans le pour ceux qui
+[00:28:09] connaissent pas, quand tu fais un site
+[00:28:10] de boîte quoi, tu as un truc qui
+[00:28:12] s'appelle le fold, c'est-à-dire quand la
+[00:28:13] page s'arrête sur et c'est considéré
+[00:28:15] s'arrête sur un écran de de d'ordinateur
+[00:28:17] de portable quoi. Et c'était le premier
+[00:28:20] truc où il y avait dans le fold curl, tu
+[00:28:22] vois. Et on te montrait comment curl qui
+[00:28:24] est un truc pour taper les
+[00:28:25] début c'est la première fois slash
+[00:28:27] dev/payment. C'était ça la base. Strip
+[00:28:29] avant que ça s'appelle Stripe, tu vois
+[00:28:30] pour donner une idée. Non mais voilà
+[00:28:31] juste pour finir mais anthropique euh
+[00:28:34] docteur en biophysique, master en
+[00:28:35] physique, Deep Mind bien sûr,
+[00:28:37] neuroscience Open AI Samtman. Il est il
+[00:28:39] est dropout mais il est computer
+[00:28:41] science. Et j'ai regardé en Chine. J'ai
+[00:28:42] regardé en Chine pareil euh Xiaomi
+[00:28:45] Computer Science, Baidou euh Computer
+[00:28:47] Science euh il y a Ten Cent computer
+[00:28:49] Science, enfin et Jackma il est
+[00:28:51] alors Jackma c'est l'un des seuls
+[00:28:52] exemples parce que Amazon c'est un
+[00:28:54] computer science. Jack Mal lui c'est il
+[00:28:55] a une licence d'anglais c'est le seul
+[00:28:57] tech guy
+[00:28:58] il a qu'une petite licence d'anglais un
+[00:29:00] petit petit plus 3 d'anglais mais bon
+[00:29:02] c'est peut-être important
+[00:29:03] mais ça prouve bien que ça peut venir de
+[00:29:04] n'importe où
+[00:29:05] oracle il a fait 1 an de de de science
+[00:29:08] et il a 10 ans de légal [rires]
+[00:29:11] et 40 ans de 40 ans 40 ans de légal
+[00:29:15] je [rires] suis désolé
+[00:29:19] c'est vrai pendant c'est vrai mais je
+[00:29:20] crois que c'était ça il y avait plus de
+[00:29:22] d'avocats que de que de dev souvo Ah
+[00:29:24] ouais, de toute façon, de toute façon
+[00:29:25] euh [rires] Oracle Dolby euh c'est des
+[00:29:29] boîtes où la la blague c'est qu'il y a
+[00:29:30] plus de laur que de on dit souvent les
+[00:29:33] avocats ils font cin endroits tout le
+[00:29:34] reste de traverse et Coluche. Bah lui il
+[00:29:35] a fait un endroit tout le reste de
+[00:29:36] travers. Non c'est l'inverse un an de
+[00:29:38] travers [rires]
+[00:29:38] 40 ans de droit. Tu vois c'est ingénieur
+[00:29:41] télécom enfin vraiment. Donc si tu
+[00:29:43] regardes les US qui ont vraiment imprimé
+[00:29:46] ce truc là la Chine tous les plus c'est
+[00:29:49] les plus grosses capitalisation
+[00:29:50] français. Bah ben justement, on en parle
+[00:29:51] on en parle après mais mais les plus
+[00:29:53] grosses capitalisations US à la base
+[00:29:55] c'est des fendeurs qui sont tech ou
+[00:29:57] scientifiques parce que on met tech mais
+[00:29:58] moi je mets scientifique aussi. Donc les
+[00:30:00] années 70 F chum conductor le le
+[00:30:02] silicium, les années 90 les start-up,
+[00:30:04] les spin-off, les chercheurs qui se
+[00:30:05] lancent ou les dropoutieurs qui se
+[00:30:07] lancent directement. Puis après, il y a
+[00:30:08] eu un peu l'esprit Y combinator Paul
+[00:30:10] Gram. Moi ce que j'ai bien aimé, c'est
+[00:30:11] qu'il mettait des jeunes tech en
+[00:30:13] première ligne
+[00:30:14] que ce soit Ranchz qui avait fait le
+[00:30:16] premier Redit ou à Samtman. C'était un
+[00:30:18] premier de vo combinator avec Lopt, donc
+[00:30:20] c'était tech. Mais il mettait des gars
+[00:30:21] de 22 23 ans en Audi tech, et il disait
+[00:30:25] "Vous allez avoir euh euh vous vous
+[00:30:26] allez y aller." Et il y avait pas de
+[00:30:28] honte. Et moi, je me rappelle quand
+[00:30:29] j'étais en Silicon Vallet à ce
+[00:30:30] moment-là, tu sais, il y avait cette
+[00:30:31] blague euh entre guillemets parce que
+[00:30:33] les jeunes, ils s'habillaient enie, ils
+[00:30:34] s'habillaient de manière débraillée,
+[00:30:36] c'était euh homeless or millionaire
+[00:30:38] quoi, genre SDF. Ouais. SDF ou
+[00:30:40] milliardaire, quoi.
+[00:30:41] C'était SDF ou milliardaire entre
+[00:30:43] guillemets. Euh dans les magasins, tu
+[00:30:44] sais pas qui rentre parce que le gars
+[00:30:46] qui a l'air habillé, débraillé, c'est
+[00:30:48] peut-être c'est peut-être le mec qui
+[00:30:49] vient de rendre sa boîte un milliard.
+[00:30:50] Donc donc et c'est cet esprit tech. En
+[00:30:53] tout cas, moi quand j'étais là-bas
+[00:30:54] vraiment je sentais que tu avais pas
+[00:30:55] c'était cool d'être tech quoi. Et
+[00:30:57] d'ailleurs la vague des années 90 tu
+[00:30:59] vois c'est que des exécutive
+[00:31:01] tu vois c'est rarement des exé
+[00:31:05] machin c'est souvent des exécutifs qui
+[00:31:07] du coup parce que il y a quand même un
+[00:31:09] sujet d'investissement il faut aller
+[00:31:09] chercher l'argent et donc c'est plus
+[00:31:11] facile.
+[00:31:11] Il y en a quelquesuns mais c'est pour
+[00:31:12] moi la première vague. Sergon
+[00:31:15] pas mais la page
+[00:31:18] c'est attends je rappelle l'histoire de
+[00:31:20] Google
+[00:31:20] ouais
+[00:31:21] pendant très longtemps on se pose la
+[00:31:22] question si cette boîte va pas mourir
+[00:31:24] parce qu'ils ont pas de business mod ess
+[00:31:25] de la revendre un million dollar à c'est
+[00:31:28] quand même Schmid qui arrive et qui
+[00:31:30] ch c'est 2003
+[00:31:32] non mais par exemple tu vois Google ça
+[00:31:33] s'appelle Google
+[00:31:35] parce que le type qui a fait le chèque
+[00:31:36] d'investissement il s'est planté ça
+[00:31:37] s'appelait Google comme un Google qui a
+[00:31:39] un énorme chiffre
+[00:31:40] un Google c'est un chiffre avec un 1
+[00:31:41] avec plein de zéos derrière c'est pour
+[00:31:42] ça en avant dans Google quand les
+[00:31:45] résultats de recherche vous aviez un 1
+[00:31:46] un avec et zé sur toutes les pages parce
+[00:31:47] que l'idée c'est d'avoir un maximum de
+[00:31:49] résultats. Moi aussi du coup en fait il
+[00:31:51] avait il s'était planté en écrivant le
+[00:31:52] chèque et ils ont pas osé lui redemander
+[00:31:55] de de changer le chèque. Non mais ça
+[00:31:57] c'est l'histoire qu'on te raconte quand
+[00:31:57] tu arrives chez Google. Enfin qu'on te
+[00:31:58] racontait à l'époque, je pas ça dire
+[00:32:00] maintenant on te raconte genre comment
+[00:32:01] ça s'est fait. Ils ont pas osé donc ils
+[00:32:03] ont encore la photo du chèque et tout
+[00:32:04] machin. Ils ont pas osé changer le nom
+[00:32:07] de de lui demander de dire bah do refait
+[00:32:09] un chèque tu vois. Euh donc ils ont
+[00:32:11] changé le nom de la boîte pour le
+[00:32:12] chèque. Donc ça donne aussi la
+[00:32:13] dynamique.
+[00:32:14] Mais tu vois euh là où tu as raison,
+[00:32:17] c'est que dans les années 2000 euh
+[00:32:19] c'estàd post euh post Facebook mais Y
+[00:32:22] Combinator, c'est là où vraiment c'est
+[00:32:24] la création des start-ups en masse. Et
+[00:32:26] là, c'est vrai que là, on n plus des
+[00:32:28] exexc, on prend des jeunes, on prend
+[00:32:31] beaucoup d'ingetés, mais
+[00:32:33] faut faire attention, il y a quand même
+[00:32:34] beaucoup de gens dans les dans les les
+[00:32:36] départements de de computer science ou
+[00:32:38] d'électrical engineering qui font
+[00:32:40] quasiment plus de code et qui sont là
+[00:32:41] juste pour
+[00:32:44] qui sont un peu moins techniques. qui a
+[00:32:45] quand même notamment dans les années
+[00:32:47] 2000 dans certaines écoles aux US un des
+[00:32:49] endroits où il y a un petit peu moins de
+[00:32:51] de tech mais en tout cas on donne
+[00:32:54] on se retrouve à faire énormément de
+[00:32:56] start-up
+[00:32:58] et aussi avec des gens qui sont parfois
+[00:33:00] un peu moins techniques parce que on va
+[00:33:01] aller sur des verticales plus business
+[00:33:03] ou
+[00:33:03] mais tu remarques que c'est quand même
+[00:33:05] tu vois W Combinator c'est 2000 tu vois
+[00:33:07] la promo d'or c'est je crois 2007 ou
+[00:33:09] 2008 il y a vraiment un tu vois première
+[00:33:11] partie des années 2000
+[00:33:13] euh tu vois où on est encore en plus
+[00:33:14] poste bull internet machin. Donc tu vois
+[00:33:17] c'est quand même pas facile. Il y a des
+[00:33:19] précédents et en fait du moment où il y
+[00:33:21] a eu un précédent en l'occurrence dans
+[00:33:22] ce cas là c'est c'est Facebook parce
+[00:33:25] qu'il y a quand même des histoires même
+[00:33:26] Insider tu vois où il a aucune idée de
+[00:33:28] ce qu'il fait tu vois et il y a des gens
+[00:33:31] des inves qui me laissent lui casser la
+[00:33:32] gueule s'il ouvre pas un compte machin.
+[00:33:35] Euh et l'après où d'un coup il y a eu un
+[00:33:37] précédent, il y a un changement W
+[00:33:39] Combinator du coup machin et là en effet
+[00:33:42] là la porte a été ouverte quoi. Il y a
+[00:33:44] eu un précédent
+[00:33:44] mais juste pour montrer la le entre
+[00:33:46] guillemets haw combinator il y a quand
+[00:33:48] même un boulé un aujourd'hui dans la
+[00:33:50] sélection dans le c'est is Stanford ou
+[00:33:52] is Berkley trop fis non mais c'est pour
+[00:33:55] te montrer qu'il y a quand même cet
+[00:33:56] aspect où que nous on aurait le Y
+[00:33:59] polytechnique
+[00:34:01] ils sont tous enfin on va en parler
+[00:34:02] centrale parce que central
+[00:34:04] central c'est des communistes qui font
+[00:34:06] l'open source
+[00:34:07] mais à part ça
+[00:34:08] mais tu tu rigoles mais en vrai enfin tu
+[00:34:11] as un vrai tu aurais le même truc parce
+[00:34:12] que tu as les grandes écoles d'inget euh
+[00:34:15] et je vais dire la mafia épitachc
+[00:34:19] 42 même s'ils s'aiment pas c'est quand
+[00:34:21] même ils aiment pas c'est le même truc
+[00:34:25] même il a beaucoup des cousins qui se
+[00:34:27] détestent mais mais de la même façon la
+[00:34:28] différence entre un mec qui sort de
+[00:34:29] polytechnique de mine et de centrale 10
+[00:34:31] ans après l'école il y a enfin à part
+[00:34:33] ceux qui sont allés dans les corps et
+[00:34:34] qu' voi encore une différence il y a
+[00:34:35] aucune différence
+[00:34:36] c'est ça que j'aime bien moi c'est que
+[00:34:36] ça ça ça peut venir de n'importe où
+[00:34:39] c'est pas pour tout le monde bien sûr
+[00:34:40] mais ça peut venir de n'importe où et et
+[00:34:42] tu peux pas savoir a priori Mais cette
+[00:34:43] phrase, elle est importante. Alors cette
+[00:34:45] phrase, elle vient de Ratatouille.
+[00:34:46] Tout le monde ne peut pas devenir un
+[00:34:48] grand artiste, mais un grand artiste
+[00:34:51] peut surgir n'importe où.
+[00:34:54] On est d'accord que tu es en train de
+[00:34:55] faire une citation de ratatou à la
+[00:34:57] French.
+[00:34:58] D'accord. Donc maintenant, on va arrêter
+[00:35:00] le podcast et on va faire une émission
+[00:35:01] de cuisine qui s'appellera à la French.
+[00:35:03] On va t'amener le chapeau prochaine.
+[00:35:04] Quand quand je vois des quand avec ma
+[00:35:05] fille descend on se balade dans les rues
+[00:35:06] et qu'on voit des rats, je lui dis "Ah
+[00:35:07] bah c'est ratatouille tiens ça la
+[00:35:09] rassure un petit peu. Dans ta chambre ma
+[00:35:11] chérie, il y a pas de problème. Ah mais
+[00:35:12] c'est ratatouille quand c'est une
+[00:35:14] continue ta citation rat." Non non mais
+[00:35:15] non justement mais parce qu'il y avait
+[00:35:17] eu le débat sur anyone can be an
+[00:35:19] entrepreneur tu vois tout le monde peut
+[00:35:20] être un entrepreneur. C'est pas que tout
+[00:35:21] le monde peut l'être mais ça peut venir
+[00:35:22] de n'importe où
+[00:35:23] tout le monde enfin any voilà ça peut
+[00:35:26] dire chacun peut l'être. Ça dire 100 %
+[00:35:27] des gens peuvent l'être.
+[00:35:28] Moi je bien le n'importe qui. Tu sais
+[00:35:30] pas voilà tu sais tu sais pas d'où ça
+[00:35:32] peut venir. Voilà. Donc mais comme les
+[00:35:33] athlètes, comme tu vois tout le monde,
+[00:35:35] mais la première étape c'est de le faire
+[00:35:36] et puis tu verras bien quoi. Mais mais
+[00:35:38] ça ça c'est quand même assez important,
+[00:35:39] c'est que il y a aussi énormément
+[00:35:41] d'exemples. C'est que aujourd'hui, c'est
+[00:35:43] ce que je te disais, tu as un cookbook
+[00:35:44] quoi. Tu sais comment faire pour monter
+[00:35:46] une boîte, il y a plein plein de choses,
+[00:35:49] il y a plein de précédents. Il y a un
+[00:35:50] énorme écosystème. Tes investisseurs,
+[00:35:52] ils arrivent, ils ont déjà des idées. Tu
+[00:35:54] as des et avant tes investisseurs, tu as
+[00:35:56] des BA. Ah, tu tu ne tu es pas sur la
+[00:35:58] feuille blanche le Blue Ocean et tu as
+[00:36:01] aucune idée d'où elle est. Résultat,
+[00:36:03] comme il y a plein de choses et des bons
+[00:36:05] exemples, tu sais où aller. Et donc
+[00:36:07] évidemment ce que disait Steve, produit
+[00:36:08] et tech, c'est ce qu'il y a le plus
+[00:36:09] important. Et moi en fait, moi pendant 8
+[00:36:12] ans, j'ai donné un cours au MBHC sur 0
+[00:36:14] to One for deeptech pour commencer sa
+[00:36:16] boîte deeptech ou sa boîte tech. Et euh
+[00:36:19] et en fait, je commençais souvent la
+[00:36:20] première phrase par "Il y a deux types
+[00:36:21] d'ingénieurs, ceux qui font de la
+[00:36:23] technologie avec de l'argent et ceux qui
+[00:36:25] font de l'argent avec la technologie, tu
+[00:36:26] vois. Ouais.
+[00:36:27] Et souvent souvent euh euh c'était un
+[00:36:30] programme où en fait on accompagnait des
+[00:36:31] chercheurs avec des étudiants à lancer
+[00:36:32] leur boîes. Tu vois très souvent on a
+[00:36:33] dit les US ils font de l'argent avec la
+[00:36:35] technologie alors qu'en France on fait
+[00:36:36] de la technologie avec de l'argent tu
+[00:36:37] vois. Il y a eu cette idée de
+[00:36:38] l'ingénieur tu vois du du grand projet
+[00:36:41] du chercheur tout ça qui pense pas au
+[00:36:44] marché. Mais là euh là c'est vraiment en
+[00:36:46] train de changer quoi. On a comme vous
+[00:36:47] le disiez dans l'écosystème français,
+[00:36:49] ben on a énormément de boîtes qui sont
+[00:36:50] montées par des techs ou des cerveaux
+[00:36:53] extrêmement tech, des X, des ENS, des
+[00:36:56] épitates, des épitech ou tout ça. Et
+[00:36:57] en tout cas, il y a plus ce stigma.
+[00:36:59] Mais en tout cas, ouais, mais ce que moi
+[00:37:00] ce que je vois, c'est que c'est quand
+[00:37:01] même relativement c'est plus récent même
+[00:37:02] sur la Frenchtech. Euh mais ce qui est
+[00:37:04] assez rigolo, c'est que c'est beaucoup
+[00:37:05] de euh d'ingés euh ou tech euh ou de de
+[00:37:10] scientifiques qui ont été dans une boîte
+[00:37:12] tech et qui ont vu un CEO euh tu vois.
+[00:37:14] Non mais en fait et qui sont dit "Mais
+[00:37:16] je peux le faire en fait mais exactement
+[00:37:18] mais qui apprend parce qu'en fait tu
+[00:37:20] apprends euh c'est de la com, c'est des
+[00:37:23] sales, c'est un peu de légal, c'est un
+[00:37:26] peu de de char et cetera et en fait tu
+[00:37:29] dis bah
+[00:37:30] tiens, je pourrais essayer". Évidemment,
+[00:37:32] ça OK, il y a beaucoup de choses à
+[00:37:34] apprendre mais ça a pas l'air hors de ma
+[00:37:36] portée. Euh alors qu'on t'a toujours dit
+[00:37:38] notamment dans les écoles de trétech de
+[00:37:40] de de développement, c'est vas-y piss
+[00:37:42] ton code et là on te et donc là en fait
+[00:37:45] tu as ouvert les chakras, tu es passé si
+[00:37:47] tu étais un peu queeux, tu te rends
+[00:37:48] compte que finalement c'est pas
+[00:37:49] infaisable et que et tu peux y aller
+[00:37:51] quoi. Mais ou même tu avais toujours le
+[00:37:53] tu sais le bah tu as connu à l'époque où
+[00:37:55] on s'est connu my le c'est qui le bis
+[00:37:58] guy tu vois c'est qui le bis guy de vous
+[00:37:59] deux
+[00:38:01] ah ouais ça ça tu l'as encore tuas
+[00:38:02] encore beaucoup beaucoup de vi oui non
+[00:38:04] mais bien sûr mais encore
+[00:38:06] mais ça je pense au r mais même aux
+[00:38:07] États-Unis et tout partout le truc par
+[00:38:09] contre c'est que clairement aujourd'hui
+[00:38:11] tu vois quand tu es même Gigat Giga
+[00:38:14] barbu machin il y a il y a quand même un
+[00:38:17] sujet quand même de bah ne serait-ce que
+[00:38:18] par capillarité si tu veux quand tu te
+[00:38:21] pointes dans un chez un dans un fond
+[00:38:23] déjà maintenant c'est eux qui viennent à
+[00:38:25] l'époque he c'est il fallait y aller et
+[00:38:26] puis quand il y allait on disait on peut
+[00:38:27] vous aider monsieur qu'est-ce que tu
+[00:38:28] fais tu vois sortez monsieur tu vois
+[00:38:31] maintenant c'est
+[00:38:32] fo l'imprimante à réparer c'est c'est
+[00:38:33] là-bas
+[00:38:33] mais parce que du coup en fait il y a il
+[00:38:35] y a un côté un peu c'est le nouveau
+[00:38:37] normal
+[00:38:39] et moi j'aime bien parce que c'est pas
+[00:38:41] bon évidemment ça ça joue pour ma
+[00:38:42] paroisse mais en fait finalement ça ça
+[00:38:44] enrichit quelque part la sélection parce
+[00:38:47] que je trouve que qui on reste sur des
+[00:38:48] certains personnels de la sélection min
+[00:38:49] rien structurellement ça pauvr
+[00:38:51] Ça enrichit la sélection, le spectre
+[00:38:53] s'ouvre et aujourd'hui même pour pour un
+[00:38:56] tech, il y a pas de sujet en tout cas à
+[00:38:58] Paris euh le capital est fungible hein.
+[00:39:00] Donc il y a pas de sujet d'accès au
+[00:39:02] capital, il y a pas de sujet de volume,
+[00:39:04] il y a plus de sujet de volume. Euh
+[00:39:08] il y a il y a il y a qu'à faire en fait.
+[00:39:09] Mais mais le profil un peu plus
+[00:39:10] commercial, moi je je prends l'exemple
+[00:39:12] qu'on a vécu, donc le camping qui a
+[00:39:13] donné ensuite le Numa et qui a été
+[00:39:15] forqué en The Family dans les
+[00:39:17] accélérateurs de start-up, en tout cas
+[00:39:18] au moins à Paris, en France, je m'en
+[00:39:20] rappelle. Te rappelles mes deux associés
+[00:39:21] qui étaient très très nerd et très très
+[00:39:23] geek. Il m'avait dit "On vous a pris
+[00:39:25] parce que tu parlais, on sentait que il
+[00:39:27] pouvait y avoir un bis guy dans
+[00:39:28] l'équipe." On vous a pris
+[00:39:29] bah on est trois.
+[00:39:30] Ah oui pardon. C'est le camping qui t'a
+[00:39:31] dit ou camping c'est Alice. C'est Alice
+[00:39:32] du camping qui m'a dit "Oris parce que
+[00:39:34] non mais
+[00:39:34] nous on était deux tech hein.
+[00:39:35] Ou tu vois ?"
+[00:39:36] Ouais. Mais est-ce que c'était la
+[00:39:37] majorité
+[00:39:38] la majorité de de des bois du camping ?
+[00:39:40] Je me souviens pour avoir été mentor au
+[00:39:42] camping de saison, il y avait quand même
+[00:39:45] c'était rarement que des techs quoi.
+[00:39:48] Il y avait quand même un spectre, tu
+[00:39:49] vois, entre la saison 1, la saison 3 qui
+[00:39:50] était la mienne saison, enfin la nôtre
+[00:39:52] euh il y avait quand même un spectre.
+[00:39:54] Alors oui, je suis d'accord avec toi et
+[00:39:56] et excuse-moi quand et c'est quand tu
+[00:39:58] arrives à station F aujourd'hui et je
+[00:39:59] sais parce que je suis resté un peu
+[00:40:00] longtemps à station F, tu as ça fait
+[00:40:02] quand même beaucoup beaucoup de sociétés
+[00:40:05] qui qui étaient très business LED quoi.
+[00:40:08] Oui, bien sûr, bien sûr.
+[00:40:10] Même The Family bien sûr
+[00:40:11] c'était voilà et là on sent quand même
+[00:40:13] une différence même là j'étais station
+[00:40:15] FE il y a pas longtemps il y a quand
+[00:40:16] même une différence. C'est de plus en
+[00:40:17] plus de boîtes qui sont beaucoup plus
+[00:40:18] tecs euh que au début où vraiment
+[00:40:21] c'était
+[00:40:21] mais c'est que c'est que la contrainte
+[00:40:23] et les opportunités sont sous contrainte
+[00:40:25] qu'on disait de computer et puis on
+[00:40:26] s'habitue, je veux dire, enfin les les
+[00:40:27] gens s'habituent, il suffit que tu es un
+[00:40:29] succès euh et qu'il y en a assez si tu
+[00:40:31] veux. Bah en fait parce que c'est quoi
+[00:40:33] finalement le le vrai vent de face ? Le
+[00:40:36] vrai vent de face c'est le biais qu'on
+[00:40:37] les gens sur toi. Tu tu as beau montrer
+[00:40:39] des choses, si le biais est là, le biais
+[00:40:41] est là. De toute façon, on va toujours
+[00:40:42] essayer de te ramener à ce biais. Et
+[00:40:44] donc du coup bah le biais a changé, la
+[00:40:46] fenêtre a bougé et donc maintenant si tu
+[00:40:48] montres des choses, tu sais à un moment
+[00:40:50] donné si tu montres des trucs c'est pas
+[00:40:52] ce que tu dis, c'est qui tu es qui
+[00:40:53] compte. Et donc à un moment donné bah si
+[00:40:55] si tu montres euh ça et que qui tu es,
+[00:40:59] c'est dans le biais qu'on a projeté sur
+[00:41:00] toi par l'écosystème, par l'inconscient
+[00:41:02] collectif. Tu sais, il y a eu la phase
+[00:41:04] des entrepreneurs superstar, tu vois,
+[00:41:06] avant ça existait pas ça, tu vois
+[00:41:07] machin. Et ben du coup les les portes
+[00:41:10] s'ouvrent et ça ça se passe par
+[00:41:11] capillarité, par en fait bah je vois des
+[00:41:13] gens euh en fait on est des animaux
+[00:41:16] sociaux hein. Donc tu sais on voit des
+[00:41:17] gens machin, tu as mais tu vois tu as le
+[00:41:20] sujet par exemple tu as le sujet
+[00:41:22] valorisation tu vois en ce moment les
+[00:41:23] sujets valorisation euh quand je me
+[00:41:27] souviens de l'époque où les premières
+[00:41:28] boîtes qui valaient plus de 100
+[00:41:29] milliards NVA ils sont à 4500 milliards
+[00:41:31] tu vois. Je me souviens la première et
+[00:41:32] c'était il y a pas si longtemps hein,
+[00:41:33] c'était il y a 7 8 ans
+[00:41:36] bourse de Facebook c'est
+[00:41:37] voilà qui val 100 milliards c'était un
+[00:41:38] délire et maintenant on est on s'habitue
+[00:41:40] et donc tu vois et c'est pas une
+[00:41:42] question de tu vois d'inflation machin
+[00:41:43] chose he tu vois on s'habitue et par
+[00:41:45] habitude bah en fait voilà le la fenêtre
+[00:41:47] s'ouvre et je trouve que c'est une bonne
+[00:41:48] chose. Moi
+[00:41:49] ça c'est c'est intéressant ce ce biais.
+[00:41:52] Moi, j'ai la chance de comme VLC, c'est
+[00:41:55] tellement bizarre et ça rentre dans
+[00:41:57] aucune case. J'ai eu assez tôt la la
+[00:42:00] capacité de casser ces biaiss. En fait,
+[00:42:02] je me suis retrouvé, on s'est retrouvé
+[00:42:04] quand j'ai quand on a sorti en fait VLC
+[00:42:06] de central 1er 1er janvier 2007, on est
+[00:42:11] deux sur le projet 2 et demi quoi. Donc
+[00:42:13] en fait, il a fallu tout reconstruire.
+[00:42:14] Donc en fait, moi tu vois, je dis bah
+[00:42:16] moi sur VLC, j'ai fait ça, j'ai fait du
+[00:42:17] légal, j'ai fait de la com et cetera. Et
+[00:42:19] donc ça ça permet en fait d'enlever ce
+[00:42:21] biais euh qui était un biais euh un peu
+[00:42:24] trop fort. Non, linget il doit vraiment
+[00:42:26] rester euh dans devant son ordi et il
+[00:42:28] doit faire il doit faire que ça. Euh et
+[00:42:31] évidemment après, tu vois, tu as
+[00:42:33] d'autres start-up, des nouvelles boîtes
+[00:42:34] qui ont fonctionné. Euh
+[00:42:35] toi, toi, tu as senti là le je suis un
+[00:42:37] peu curieux, mais tu as senti le, tu
+[00:42:39] vois, de mon point de vue, comment
+[00:42:41] dirais-je, épitec bibronné, on est les
+[00:42:43] tu vois les mecs des égûts tu vois
+[00:42:45] machin et tout. En tout cas, c'était un
+[00:42:47] peu l'esprit épitec.
+[00:42:51] Ouais. Donc des [rires] euh Non mais
+[00:42:54] c'est pas parce que le truc au crème bic
+[00:42:56] effectivement c'est au sous-sol
+[00:42:58] meilleures années hein. [rires]
+[00:42:59] Meilleurs années j'en ai bouffé de la
+[00:43:01] chauffeuse mais tu vois tu sais à dormir
+[00:43:03] à me réveiller avec plus de plus de sang
+[00:43:04] dans les mains et tout mais est-ce que
+[00:43:06] tu vois tu as eu ce ce côté un peu tu
+[00:43:08] vois de mon point de vue il y a ce côté
+[00:43:09] un peu ingénieur généraliste, tu vois
+[00:43:11] c'est une sorte de de grand blob. Donc
+[00:43:13] quand je dis ingénieur généraliste,
+[00:43:14] c'est pas le rôle, c'est en fait
+[00:43:15] finalement le cursus, tu vois. Euh et
+[00:43:16] est-ce que tu as vécu toi ce côté un peu
+[00:43:19] au sein, tu vois, d'une école qui pour
+[00:43:20] moi est perçue comme ingénieur
+[00:43:21] généraliste de on va dire pour faire
+[00:43:23] simple hein, les mecs qui font des
+[00:43:24] maths, les mecs qui codent, les mecs qui
+[00:43:25] font du business, est-ce queil y avait
+[00:43:27] ces personn ? Est-ce qu'il y avait ces
+[00:43:28] verticaux ou est-ce que finalement pas
+[00:43:29] moi surtout ? Moi j'étais au j'ai quand
+[00:43:30] moi je suis sorti de centrale, je suis
+[00:43:32] sorti en 2006 euh tu avais 35 % de la
+[00:43:36] promo qui partait faire du consulting.
+[00:43:37] Ouais. Consulting,
+[00:43:38] tu vois vraiment c'est
+[00:43:39] donc il y avait vraiment ce il y a
+[00:43:41] vraiment
+[00:43:41] le consulting en fait c'était ils
+[00:43:43] avaient aucune idée de ce qu'il
+[00:43:43] voulaient faire. Désolé pour ceux qu'on
+[00:43:44] fait du consulting en sortant d'école,
+[00:43:45] [rires] mais en vrai, il savait pas ce
+[00:43:47] qu'il voulait faire et tu avais
+[00:43:48] effectivement quelques trucs techniques
+[00:43:49] et puis tu avais une sous-partie math et
+[00:43:51] tu avais quand même pas mal de gens qui
+[00:43:52] allaient faire de la finance quoi.
+[00:43:55] Et il y avait une filière entrepreneur,
+[00:43:58] c'était ridicule avec un un mec super
+[00:44:00] Eric qui gérait ça, qui gérait ça hyper
+[00:44:02] bien. et je suis retourné finalement
+[00:44:05] surtout à partir de 4 5 ans plus tard
+[00:44:07] donc à partir 2010 2011 à intervenir et
+[00:44:09] là en fait tu as eu un shift incroyable
+[00:44:11] c'estàd que tout le monde voulait aller
+[00:44:13] en start-up pas forcément être start-up
+[00:44:16] mais en tout cas rentrer en startup
+[00:44:18] rentrer en startup et aujourd'hui tout
+[00:44:19] le monde veut lancer les boîtes donc il
+[00:44:21] y a un vrai changement non moi moi une
+[00:44:22] des métriques que je regarde qui est
+[00:44:23] assez rigolote c'est le salaire de
+[00:44:25] sortie des écoles d'ingé et de
+[00:44:29] développement par rapport au salaire de
+[00:44:32] sortie des écoles de commerce.
+[00:44:34] H
+[00:44:34] et ça c'est assez rigolo. Euh alors
+[00:44:36] évidemment, on est d'accord hein, toutes
+[00:44:38] ces stats sont toutes complètement
+[00:44:39] trafiquées par les écoles. C'est un
+[00:44:41] outil marketing par les [rires] écoles,
+[00:44:42] mais comme ils le trafiquent tous
+[00:44:44] ensemble de la même façon, c'est pas
+[00:44:45] très grave.
+[00:44:46] En gros, c'est je crois des statistiques
+[00:44:47] que quand c'est moi qui les trafique,
+[00:44:48] c'est ça. [rires]
+[00:44:50] Et
+[00:44:50] donc tout tout le monde les trafique
+[00:44:51] mais de la même façon. Mais en fait, tu
+[00:44:52] vois quand même que bah en fait les
+[00:44:54] écoles de code et les écoles d'ingénieur
+[00:44:56] ont rattrapé voir parfois ont dépassé en
+[00:44:58] salaire de sortie euh des écoles des
+[00:45:01] écoles de commerce. Et donc ça c'est
+[00:45:02] assez important parce que ça veut dire
+[00:45:03] quand même que on commence à valoriser
+[00:45:05] en on commence ça fait bien 10 ans qu'on
+[00:45:07] valorise de plus en plus un bon
+[00:45:09] ingénieur parce qu'un bon ingénieur il
+[00:45:11] va te faire une bonne tech un bon
+[00:45:12] produit qui va être un vrai
+[00:45:13] différenciateur que tu vas pouvoir
+[00:45:14] revendre
+[00:45:15] mais moi je prends l'exemple je suis
+[00:45:16] passé avec ma dernière start-up par
+[00:45:17] l'inri startup studio et en fait dans
+[00:45:19] les années 2000 il y a eu quel coup qui
+[00:45:20] a été revendu 400 millions.
+[00:45:21] Quel coup
+[00:45:22] quel coup ouais mais ça a été le gros
+[00:45:23] succès lenria et ça a permis de financer
+[00:45:25] enfin de de refinancer tous les fonds de
+[00:45:27] l'époque.
+[00:45:28] C'est devenu quoi ? Quel coup ça a fini
+[00:45:29] comment cette histoire ?
+[00:45:30] Ils sont ils se fait racheter je crois.
+[00:45:31] Mais par je sais plus minister un truc
+[00:45:34] genre nordique ou un truc comme ça.
+[00:45:35] Ouais ça je sais plus on mettra un petit
+[00:45:37] un petit asterisque sur qui a racheté
+[00:45:39] quel coup. Mais si tu veux ça avait
+[00:45:40] donné énormément et ça montré que
+[00:45:41] c'était possible à toute une génération.
+[00:45:43] Alors les chercheurs quand vous les
+[00:45:44] transform en entrepreneur c'est pas
+[00:45:45] simple donc faut voilà mais il y en a
+[00:45:47] quelquesuns qui qui jouent le jeu.
+[00:45:48] Les chercheurs quand tu les transformes
+[00:45:49] en codeur c'est pas simple.
+[00:45:50] Non mais c'est pour ça que tu parlais
+[00:45:52] tu parlais scientifique versus
+[00:45:53] ingénieur. Voilà c'est là c'est là le
+[00:45:55] truc. Mais euh
+[00:45:56] ouais mais c'est pas vrai. C'est pas
+[00:45:57] vrai. Ça dépend ça dépend de quel type
+[00:45:59] de scientifique.
+[00:46:00] C'est comme tout tu sais pas avant quoi.
+[00:46:02] Mais pour moi la boîte qui a vraiment
+[00:46:03] incarner le truc c'est euh Critéo parce
+[00:46:05] que Critéo c'est une boîte de recherche.
+[00:46:06] Ma question c'était ma question. Critéo
+[00:46:08] voà c'est Critéo qui est parti de zéro
+[00:46:10] en France jusqu'au Nasdaq quand même
+[00:46:12] valorisé 8 milliards à un moment.
+[00:46:13] Ça vaut combien aujourd'hui ?
+[00:46:14] Euh moins. Un peu moins. Un peu moins.
+[00:46:16] Un peu moins. Le RGPD les a un peu cassé
+[00:46:19] les cassé les pattes là. Mais mais
+[00:46:21] c'était une boîte de chercheur quoi.
+[00:46:22] C'était vraiment une pure boîte de RD
+[00:46:24] qui partait dans la pub et qui allait
+[00:46:25] challenger Google. Qui a vraiment
+[00:46:27] challengé Google sur pas de la pub hein.
+[00:46:29] Au début ils font de la la
+[00:46:30] recommandation et cetera. Et là tu vois
+[00:46:32] c'est assez intéressant c'est que ils
+[00:46:33] ont eu notamment des vicis très très
+[00:46:36] bons et des gens autour d'eux qui les
+[00:46:37] ont poussé à à réfléchir à marier pl
+[00:46:40] Ouais. Voilà mon mar et qui ont fait un
+[00:46:43] travail incroyable justement pour les
+[00:46:44] aider à transformer mais tu peux
+[00:46:46] transformer.
+[00:46:47] Et j'avais entendu une histoire de
+[00:46:48] quelqu'un de chez eux qui avait dit
+[00:46:49] c'est ils ont été en 20062007 chez
+[00:46:51] Google, ils ont montré la techno de
+[00:46:53] recommandation de blog recommandation de
+[00:46:54] truc et le mec de Google lui dit "Ouais
+[00:46:56] en fait ce serait cool mais que pour la
+[00:46:58] pub euh recommander la [rires] pub." Et
+[00:47:00] en fait, le mec de Google leur aurait
+[00:47:01] donné donc la recette pour faire leur
+[00:47:03] principal concurrent juste sur une
+[00:47:04] phrase comme ça, il leur a dit un peu
+[00:47:06] euh bah ouais, franchement c'est cool
+[00:47:08] votre recommandation mais recommandez
+[00:47:09] pas les articles de blog, recommandez
+[00:47:10] une autre pub tu vois.
+[00:47:13] Merci euh je penser
+[00:47:15] et depuis moi je trouve il y a une
+[00:47:16] génération d'entrepreneurs en France qui
+[00:47:18] sont très vagues. Il y a des vagues tu
+[00:47:20] vois. Il y a il y a Critteo, il y a il y
+[00:47:23] avait Exalid aussi à l'époque.
+[00:47:24] Ouais. L'exalide.
+[00:47:25] Ouais. Tu es d'accord que il y a eu
+[00:47:26] enfin moi j'ai j'ai cette pression et
+[00:47:27] peut-être que je me trompe parce que
+[00:47:29] j'ai vu tu vois tu avais Crito, Exalide
+[00:47:32] et cetera Algolia un vrai sujet là vers
+[00:47:35] entre 2000 on va dire 2005 2010 et après
+[00:47:38] j'ai l'impression quand même qu'il y a
+[00:47:39] un petit peu un trou. On a quasiment
+[00:47:41] après quasiment financé que des boîtes
+[00:47:43] de SAS.
+[00:47:44] C'est c'est les start-up école de
+[00:47:45] commerce que certains fait comme ça. En
+[00:47:47] fait ça dépend ça dépend quel prisme tu
+[00:47:49] prends. Tu prends le le prisme français
+[00:47:51] si tu veux. par français dans ce cas-là.
+[00:47:53] Bah en fait c'est simple hein. Tu as tu
+[00:47:55] as il y a Crito pour faire bon je me
+[00:47:57] faire vilipander mais il y a Critéo puis
+[00:47:59] après il y a tous les Français exilés
+[00:48:01] euh Algolia fait comme ça. C'est W
+[00:48:03] combinator Docker Docker ça quand même
+[00:48:06] été inventé à Montrouge he tu vois dans
+[00:48:07] dans voilà data Dog des gens qui sont
+[00:48:11] partis du coup du coup faire là-bas et
+[00:48:14] après il y a eu une deuxième vague qui a
+[00:48:17] lieu. Donc je pense à Stupéflix, je
+[00:48:19] pense à Sketch Fab et je pense surtout
+[00:48:23] où moi j'ai senti en tout cas
+[00:48:24] l'inflection point Zenlect.
+[00:48:27] Non mais Doctolbe il y a aussi c'est
+[00:48:29] plus tard commence en 2012 d'ctolib. Oui
+[00:48:32] mais avant que ce soit ce que c'est
+[00:48:35] parce qu'en fait justement quand tu
+[00:48:36] regardes stup les moments où il y a
+[00:48:38] stupéflix et et de les autres ils sont
+[00:48:41] quand même pas nombreux quoi. Tu
+[00:48:42] commences déjà à voir
+[00:48:43] Oui mais si tu veux c'est pas c'est pas
+[00:48:45] pareil c'est pas pareil les Français qui
+[00:48:47] font une Scorp une Delaware Scorp
+[00:48:49] Français qui font une SAS et qui font
+[00:48:51] des belles exits. Tu vois on parle
+[00:48:52] d'exit en centaines de millions, tu vois
+[00:48:54] pour dans le cas de Zenni par exemple
+[00:48:56] c'est 280 millions. Tu vois, c'est c'est
+[00:48:59] une belle exit sur une SAS si tu veux.
+[00:49:02] Ça c'est pas ça, il y a pas de
+[00:49:03] précédent.
+[00:49:03] Ouais, mais sauf que pour moi c'est
+[00:49:04] c'est très très peu.
+[00:49:06] Tu es déjà tu es déjà à l'époque où tu
+[00:49:08] parles où tu as des milliers de trucs
+[00:49:10] quoi.
+[00:49:11] Mais oui, mais si tu veux dans
+[00:49:12] l'écosystème français, c'est des choses
+[00:49:13] qui qui les zaient un précédent. Il y a
+[00:49:15] pas eu c'était la plus grosse ex
+[00:49:18] d'une SAS française et après bien sûr,
+[00:49:21] il y a eu
+[00:49:21] Mais là, tu es déjà en 2017.
+[00:49:25] Ouais. Tu vois, c'est quand même assez
+[00:49:26] tard quoi.
+[00:49:26] Et avant ça, euh il y a pas trop de
+[00:49:29] précédent quoi. Ou alors il y a des
+[00:49:30] exilés tu vois. Docker c'est 2013 euh
+[00:49:33] c'est exilé. Algoia, je crois que c'est
+[00:49:35] autour de ça aussi.
+[00:49:36] Ouais. 2012
+[00:49:37] c'est exilé. Datac, c'est 2014, tu vois.
+[00:49:39] Donc mais juste moi je discutais avec un
+[00:49:41] investisseur, je passe un coucou, je
+[00:49:42] vais pas le nommer, mais qui me disait
+[00:49:43] 2010 quand je préparais l'épisode, il me
+[00:49:44] disait 2010-220 en fait c'était l'époque
+[00:49:47] des SAS, on pouvait fake it until you
+[00:49:49] make it. Tu pouvais faire une landing
+[00:49:50] page, voir tester, regarder
+[00:49:53] sauf qu'aujourd'hui tuas long disp
+[00:49:55] voilà et alors déjà il y a ça mais
+[00:49:57] surtout c'est que les je veut des
+[00:50:00] chiffres, on veut on veut pas la
+[00:50:01] promesse que ça va marcher et je
+[00:50:03] m'inscris ensuite je fais une je je te
+[00:50:05] contacte. Ouais, mais ça c'est c'est
+[00:50:07] très circonstantiel. Ouais, je pense que
+[00:50:08] c'est c'est c'est pas faux mais
+[00:50:11] plutôt récent.
+[00:50:13] Tu vois, tu peux justifier tout à
+[00:50:14] postériorie, c'est plus facile. Pour moi
+[00:50:16] l'important c'est que
+[00:50:17] c'est pour ça que c'est le règne é
+[00:50:19] plus grosse valeur les plus grosses
+[00:50:20] valeurs aujourd'hui celles qui vont
+[00:50:23] faire des des boîtes qui vont être
+[00:50:26] ce qui m' enfin ce qui m'intéresse
+[00:50:27] c'estàd au-delà enfin tu vois l'objectif
+[00:50:29] c'est quand même la licorne c'est le
+[00:50:31] milliard
+[00:50:31] domination descornne la décorne ça on n
+[00:50:35] pas encore les décornes pas d'accord
+[00:50:37] mais
+[00:50:38] il y a une il y en a une quoi
+[00:50:39] après tu as le dragon mais ça commence
+[00:50:40] par une tu as l'entreprise dragon qui
+[00:50:42] retourne un fond complet qui rembourse
+[00:50:44] tout non mais
+[00:50:45] mais donc en En fait, ce que je veux
+[00:50:45] dire, c'est plus d'animaux. On a plus
+[00:50:46] d'animaux.
+[00:50:47] Quand on est à ces objectifs là,
+[00:50:49] on se rend compte que aujourd'hui, il
+[00:50:51] faut avoir une vraie tech
+[00:50:53] parce que tu peux plus le faire. Juste
+[00:50:55] il y a d'abord, il y a pas de marché qui
+[00:50:58] est suffisamment gros, qui a pas été
+[00:50:59] étudié dans pour lancer un une boîte
+[00:51:02] business là-dessus. Et donc il faut un
+[00:51:05] vrai marché et donc il faut un vrai
+[00:51:07] différenciateur et pour moi c'est aussi
+[00:51:10] ça et en France c'est vrai que si on
+[00:51:12] arrive à transformer le CEA, l'INRIA,
+[00:51:15] les écoles de commerce, les gens à
+[00:51:17] Grenoble et cetera dans le quantique,
+[00:51:19] dans l'IA, dans les compil, il y a quand
+[00:51:23] même on a un vrai une vraie capacité.
+[00:51:25] Après, c'est c'est pas évident si parce
+[00:51:27] que on on n'existe pas dans le vide. On
+[00:51:30] existe dans un dans un éther qui est
+[00:51:31] quand même assez visqueux quand même
+[00:51:32] mine de rien. Enfin, je dis nous bon
+[00:51:34] nous déjà
+[00:51:34] moi je suis pas dans du visqueux mais
+[00:51:35] vas-y.
+[00:51:37] Mais surtout tu vois dans écosystème
+[00:51:38] mondial tu vois et donc tu vois là le tu
+[00:51:41] parlais des chiffres mais tu vois il y a
+[00:51:43] il y a clairement des vagues. Tu vois la
+[00:51:45] vague 201020 c'était la vague croissance
+[00:51:47] à tout prix on s'en fout on verra plus
+[00:51:49] tard. façon c'était un peu le but du v
+[00:51:52] d'être un peu contrariane, tu vois.
+[00:51:53] C'est tu en as neuf qui meurent, enfin
+[00:51:54] tu en as sep qui meurent, deux qui
+[00:51:56] vivotent et une qui retourne tout le
+[00:51:57] monde. Mais après, tu avais aussi le le
+[00:52:00] deuxième le deuxième effet qui se cool
+[00:52:02] qui était de dire "Bon ben maintenant,
+[00:52:04] c'est plus croissance là depuis
+[00:52:06] peut-être il y a jusqu'à peu près il y a
+[00:52:08] 1 an et demi, 2 ans, c'était les small
+[00:52:10] team." Donc ça ça a été voilà aussi
+[00:52:13] incarné même si c'est vieux euh tu sais
+[00:52:15] toujours l'exemple WhatsApp tu vois
+[00:52:16] machin euh les les small team depuis 2
+[00:52:18] ans, ça a été la RR donc l'annuel revenu
+[00:52:21] rate machin. Donc ça en Europe la le
+[00:52:24] poster child de ça c'est c'est lovable.
+[00:52:28] Euh mais du coup il y a ce il y avait un
+[00:52:30] petit peu ce cette euh on essaie de se
+[00:52:33] rattraper à quelque chose puisque il y a
+[00:52:34] un sujet de liquidité dans les fonds. Ça
+[00:52:36] c'est un autre sujet. Là, on a un retour
+[00:52:38] quand même non pas à la croissance mais
+[00:52:39] à l'usage. Mais tu vois, c'est quand
+[00:52:42] même très circonstantiel.
+[00:52:44] Euh c'est pas enfin c'est pas que
+[00:52:46] circonstantiel, il y a quand même des
+[00:52:47] vagues de fond si tu veux. Elles sont
+[00:52:49] elles avisent pas par hasard mais il y a
+[00:52:50] quand même des vagues.
+[00:52:51] Mais mais là la vague elle est assez
+[00:52:52] incroyable parce que Critéo c'était un
+[00:52:54] chercheur. Là tu regardes Mistral X et
+[00:52:56] puis recherche. Non mais armatan e il a
+[00:53:00] la boîte de militaire don d'ass vient de
+[00:53:02] mettre 200 millions de toute façon tout
+[00:53:03] ce qui est i
+[00:53:04] mais attends lui il est ns x mit tu vois
+[00:53:07] il peut bah
+[00:53:08] il est nul il est pas les harvard
+[00:53:09] franchement
+[00:53:11] tu vois ils sont ils sont absolument
+[00:53:13] brillants et franchement incroyables tu
+[00:53:15] vois mais j'ai toujours un petit un
+[00:53:16] petit peu de mal avec ça c'est parce que
+[00:53:17] il y a un côté en fait on valorise plus
+[00:53:19] le cursus que vraiment fait
+[00:53:21] et ça c'est quand même un biais français
+[00:53:23] c'est un biais non c'est un bia
+[00:53:24] investisseur le
+[00:53:26] non mais en side vu qu'il y a rien, faut
+[00:53:29] bien trouver un truc.
+[00:53:29] Bah moi, je me rappelle un investisseur
+[00:53:30] qui me disait pourquoi j'investirais sur
+[00:53:32] enfin j'ai le choix, j'ai tellement de
+[00:53:34] demandes, j'ai des X Google enfin ex
+[00:53:37] Google ex MTA qui sont polytechniciens
+[00:53:40] Stanford où j'ai des gens qui sont qu'
+[00:53:42] passe pédigré pour le même montant. Bah
+[00:53:44] tu veux en terme de risque
+[00:53:46] de toute façon tout ce qui est I et IA
+[00:53:49] de qualité euh tu as besoin d'une base
+[00:53:52] technique il y a pas le choix, [rires]
+[00:53:54] il y a des maths, il y a du compilo et
+[00:53:56] cetera. Tout ce qui est infra euh que tu
+[00:53:59] appelles infra cloud mais les couches
+[00:54:00] basses. Donc là tout ce qui est open
+[00:54:01] source, tout ce qui est orchestration,
+[00:54:03] bah aussi pareil, tu tuas tu as une
+[00:54:06] problématique de performance. tout ce
+[00:54:08] qui est robotique, physique AI,
+[00:54:12] réseau, contrôle machine à distance,
+[00:54:14] c'est quand même aussi très technique.
+[00:54:16] Et puis il y a tout ce qui arrive après.
+[00:54:18] Et pour moi, tout ce qui arrive après,
+[00:54:19] c'est moi je je vote pas mal un
+[00:54:21] renouveau des semi-conducteurs
+[00:54:23] et du silicone là qui arrive, que ce
+[00:54:24] soit du Vessora, les investissements
+[00:54:26] dans Sochc et CE. Moi, je vois des
+[00:54:29] choses, on a des d'ailleurs pour ceux
+[00:54:30] qui viennent, on a des des des cartes un
+[00:54:33] peu qui son Ouais. Très
+[00:54:34] intéressant. Et puis tout ce qui va être
+[00:54:36] ce qui arrive encore après, c'est tout
+[00:54:38] ce qui est quantique quoi. Et pour moi
+[00:54:39] tout c'est toutes ces vagues là, c'est
+[00:54:41] des vagues qui sont qui ont besoin d'un
+[00:54:44] background soit mathématique, soit
+[00:54:48] très très très technique d'optimisation,
+[00:54:50] soit de physique. Là, les trucs que
+[00:54:51] personne que moi je comprends pas mais
+[00:54:52] que toi tu comprends.
+[00:54:54] Et à un moment, on a essayé et et je
+[00:54:57] connais vraiment pas très bien le sujet,
+[00:54:58] j'avais l'impression qu'il y avait
+[00:54:59] quelques grosses biothèques aussi qui se
+[00:55:02] bar qui partaient sur avec une vraie
+[00:55:04] connaissance.
+[00:55:04] On a des trucs Bioptimus, c'est
+[00:55:05] incroyable, tu vois. Mais par exemple,
+[00:55:06] ouais mais moi tu vois, j'ai juste un
+[00:55:08] une petite peur tu vois.
+[00:55:10] En tout cas, c'est quelque chose voilà,
+[00:55:11] j'ai envie de d'en parler un petit peu,
+[00:55:12] c'est que j'ai peur si tu veux qu'une
+[00:55:14] aristocratie remplace une autre
+[00:55:15] aristocratie et que ce qui était avant
+[00:55:17] si tu veux, tu vois les Non mais tu vois
+[00:55:20] les écoles de commerce machin, bah d'un
+[00:55:21] coup c'est les écoles d'un en fait peu
+[00:55:24] importe qui si tu veux. Et euh moi ça me
+[00:55:27] dérange parce que euh je j'ai déjà vu et
+[00:55:30] pour avoir été prof euh euh bah entre
+[00:55:32] autres à l'épitec et dans tout un tas
+[00:55:33] d'écoles euh si tu veux des gens que ça
+[00:55:36] décourage parce que pas que ça décourage
+[00:55:38] au sens machin, mais vu qu'il y a pas
+[00:55:40] cette euh cette projection dans ce
+[00:55:42] qu'ils ont dans ce qu'ils voient autour
+[00:55:44] d'eux, il y a une forme d'acceptation
+[00:55:46] que en fait bah c'est pas pour moi ou
+[00:55:48] alors c'est pas moi ou c'est pas élite
+[00:55:50] quoi. une perte d'opportunités,
+[00:55:53] peu importe, tu vois, ça peut être en
+[00:55:54] fait peu importe la la dimension, ça
+[00:55:56] peut être grande école, pas grande
+[00:55:57] école, ça peut être le sexe, ça peut
+[00:55:59] être l'origine, ça peut être la couleur,
+[00:56:01] moi j'ai tout vu vraiment. Et en fait,
+[00:56:03] c'est un moi ça me ça m'a ça
+[00:56:04] m'attristait à l'époque et j'ai beaucoup
+[00:56:06] travaillé là-dessus. Bah de voir que
+[00:56:09] finalement le le facteur numéro 1
+[00:56:12] c'était de ne pas démarrer parce que bah
+[00:56:15] marché trop haute quoi
+[00:56:16] ou en disons j'ai l'impression que c'est
+[00:56:17] un c'est un truc qui est il y a une
+[00:56:19] sorte de je vois l'autre côté je vois
+[00:56:21] l'autre rive mais la rivière est trop
+[00:56:22] grande.
+[00:56:22] OK. Mais c'est pas juste pas CTO, enfin
+[00:56:24] c'est pas juste ta
+[00:56:25] Non mais en fait si tu veux tu prends
+[00:56:26] n'importe quelle dimension euh comme je
+[00:56:28] te disais ça peut être grande école ou
+[00:56:29] pas grande école mais j'ai peur si tu
+[00:56:32] veux que et en particulier c'est lié
+[00:56:34] aussi au sujet du s du du premier
+[00:56:36] financement qui est que on investit
+[00:56:38] avant tous des personnes tu dis il y a
+[00:56:39] quand même un risque que ça reste trop
+[00:56:42] les mêmes types d'inget
+[00:56:43] ça me dérange en fait si tu veux plutôt
+[00:56:45] ça me dérange qu'on parle tout le temps
+[00:56:47] du du cursus ou alors du diplôme
+[00:56:51] plutôt que de la personne parce que je
+[00:56:53] vois que ça crée si tu veux des
+[00:56:54] distances qui n'ont pas existé.
+[00:56:58] Comment tu fais au début ? Comment tu
+[00:57:00] fais au début ? Au début, il faut bien
+[00:57:01] C'est pour ça que moi ce que ce que je
+[00:57:02] pense,
+[00:57:03] on peut pas s'affranchir de comprendre
+[00:57:04] ce que les gens veulent faire non plus.
+[00:57:06] Pour moi, Ouais. Mais alors là, c'est un
+[00:57:07] autre débat des investisseur mais pour
+[00:57:09] moi, c'est pour ça que je pense que le
+[00:57:11] meilleur profil c'est un profil qui a
+[00:57:13] été tech déjà dans une scaleup, une
+[00:57:15] start-up qui a déjà marché. Non,
+[00:57:17] moi j'ai même pas ça.
+[00:57:18] Ah ouais, je pense que ça pas mal l'AR
+[00:57:21] il a 25 ans.
+[00:57:23] Maisberg, il avait 23.
+[00:57:24] D'accord. Mais ils avaient ils avaient
+[00:57:25] euh ils ont où ils avaient les
+[00:57:27] casquettes de de leur école. c'est que
+[00:57:30] tu montres des choses. Si tu montres des
+[00:57:31] choses, en fait, on s'en fout d'où tu
+[00:57:33] viens. Si ce que tu montres,
+[00:57:35] si tu veux, c'est là finalement.
+[00:57:38] Ouais. Mais il y a quand même la
+[00:57:39] capacité à exécuter parce que c'est pas
+[00:57:41] juste de montrer quelque chose, c'est
+[00:57:42] que c'est juste
+[00:57:43] ou tu peux montrer une capacité à
+[00:57:44] exécuter. Mais le diplôme, c'est un
+[00:57:46] c'est une sorte de une forme de de
+[00:57:49] mainant. Mais toi en tant que vici, je
+[00:57:50] vais te donner de l'argent. Tu es vi
+[00:57:51] comment tu démarres ? Tu vois Ouais mais
+[00:57:52] tu vois le le mec que je connais des en
+[00:57:54] tout cas un des top ingénieurs que que
+[00:57:56] je connais machin, c'est un gars qui a
+[00:57:57] commencé l'informatique à 19 ans.
+[00:58:00] Mais donc là en fait ouais mais c'est
+[00:58:01] parce que tu as un biais, tu dis
+[00:58:02] autodidax c'est cool les gens qui font
+[00:58:04] parce que tu sais on te met toujours le
+[00:58:04] truc du style commencé l'informatique à
+[00:58:07] 3 ans. Toi tu as commencé à quel âge ? À
+[00:58:09] 4 ans.
+[00:58:09] Ah 4 ans.
+[00:58:10] C'est foutu. Tu es [ __ ] tu vois. Et ça,
+[00:58:12] tu vois, ça ça me dérange parce que
+[00:58:13] c'est pas ce que je vois si tu veux
+[00:58:14] autour de moi. Après, encore une fois,
+[00:58:16] je je sais pas ce que ça donne en macro,
+[00:58:18] mais en tout cas en micro, j'ai vu des
+[00:58:20] situations où en fait ça m'a fait chier
+[00:58:22] de voir que bah les gens il ils
+[00:58:24] démarraient pas euh bah parce que si tu
+[00:58:27] veux il rentraient pas dans ce qu'il
+[00:58:28] percevait être un moule. Ouais. Alors
+[00:58:29] moi moi je je moi j'ai pas trop vu ça.
+[00:58:32] Moi ce que je vois plutôt c'est que
+[00:58:33] c'est la barre du site quoi. C'est le
+[00:58:34] démarrage. C'est le Friends and Family,
+[00:58:36] les B ça va. Mais quand tu fais un vrai
+[00:58:37] style euh
+[00:58:38] Mais tu as connu toi tu sais il y a il y
+[00:58:40] a 10 ans, tu allais voir les les
+[00:58:42] investes même pour un sid c'était vous
+[00:58:44] êtes l'ingénieur de qui ?
+[00:58:45] Je ne suis pas votre secrétaire.
+[00:58:48] Vous êtes la secrétaire de qui alors ?
+[00:58:49] Et tu vois ce ce ce bêt
+[00:58:51] il y a un paquet de gens que ça peut
+[00:58:53] décourager peut-être à juste titre ou le
+[00:58:55] problème c'est pas que ça décourage à
+[00:58:56] juste titre he le problème c'est que ça
+[00:58:57] décourage des gens qui voudraient le
+[00:58:58] faire et qui peuvent pas. Moi, j'ai eu
+[00:58:59] des remarques hyper désobligeantces de
+[00:59:02] certains vi français ou de gens de la
+[00:59:04] French à l'origine quand je racontais ce
+[00:59:06] que je fais sur VLC sur le mode c'était
+[00:59:08] facile à faire quoi.
+[00:59:08] Après bon, on comprend
+[00:59:11] drôle ce qui est intéressant et moi ce
+[00:59:13] que il y a un truc j'aime beaucoup 42
+[00:59:15] pour une chose
+[00:59:16] c'est qu'en fait je trouve que les
+[00:59:17] profils à 42 sont beaucoup plus divers
+[00:59:20] et beaucoup plus ouverts que toutes les
+[00:59:21] autres écoles qu'on a cité avant. C'est
+[00:59:23] un peu la mais après c'est un peu la
+[00:59:24] structure hein, c'est gratuit tu vois.
+[00:59:28] vraiment cool parce que alors par contre
+[00:59:30] je suis pas sûr qu'en tant que élève ça
+[00:59:31] soit un peu pas pas plus darwien que ça
+[00:59:34] mais c'est vrai que c'est assez cool de
+[00:59:36] voir des profils très
+[00:59:37] moi j'aime bien parce que je me bats
+[00:59:38] toujours sur un truc qui est de dire en
+[00:59:39] fait on ne sait qu'à postériori donc le
+[00:59:42] meilleur moyen de savoir c'est de le
+[00:59:43] faire et on verra bien si ça marche pas
+[00:59:44] ça marche pas tu vois
+[00:59:45] et ce qui est cool c'est que là en ce
+[00:59:46] moment j'en ai on peut en citer
+[00:59:47] quelquesuns mais tu vois Gradium de Nail
+[00:59:48] Nail c'est un chercheur qui va Nabla A
+[00:59:50] l'ex le Lebrin tu vois finalement et qui
+[00:59:52] maintenant va à Milabs avec lequin bah
+[00:59:54] Yan Lequin pareil tu vois
+[00:59:55] c'est un chercheur qui va on a bah Kyber
+[00:59:57] avec toi et ZML avec toi mais placard
+[00:59:59] moi je prendre c exemple parce que Gill
+[01:00:02] et Julien qui est C qui est CEO enfin
+[01:00:04] moi il pourrait pourrait changer c'est
+[01:00:05] pareil ça leur plaira pas mais [rires]
+[01:00:07] voilà et on on a plein de boîtes comme
+[01:00:10] ça dans les matériaux il y a
+[01:00:11] Altrovalpique Gem Promis c'est des
+[01:00:13] chercheurs qui se lancent dans le Cantom
+[01:00:14] il y a Alic Bob Pascal en plein d'autres
+[01:00:17] tu en as plein d'autres ce que je veux
+[01:00:18] dire vraiment il y a toute une nouvelle
+[01:00:19] génération de gens qui sont tech ou
+[01:00:22] chercheurs ou les deux qui vont qu'on
+[01:00:23] pas peur qui prennent le poste de CEO et
+[01:00:25] ça c'est super encourageant ça
+[01:00:27] ça et et n'oublions pas que les 20
+[01:00:29] boîtes qu'on a les 20 plus grosses
+[01:00:31] capitalisations boursières d'US ou de
+[01:00:33] Chine sont faites par des tex
+[01:00:35] mais les licornes françaises aujourd'hui
+[01:00:37] tu regardes la plupart les plus grosses
+[01:00:39] licornes françaises elles sont quand
+[01:00:39] même pas très techniqu
+[01:00:41] oui mais il faut 10 an il faut 10 ans
+[01:00:42] pour faire une licorne tu vois après ça
+[01:00:44] change tu vois attends 18 mois pour ZML
+[01:00:47] on verra cet après-midi. [rires] Non
+[01:00:49] mais en fait il y a il y a un truc aussi
+[01:00:51] que il y a moi je je vois qu'on a quand
+[01:00:53] même euh essayé de on va dire de faire
+[01:00:58] comme eux mais à notre façon ça a
+[01:00:59] marchoté quoi. Là, il y a quand même un
+[01:01:03] et moi je vois en tout cas là-dessus
+[01:01:05] pour le coup Zenle a été bon une
+[01:01:07] expérience transformative pour moi, mais
+[01:01:09] en terme de ton, il y avait un côté en
+[01:01:11] fait, on fait pas comme vous française
+[01:01:14] ou européenne ou ce que tu veux mais on
+[01:01:16] fait et en fait on fait à notre façon et
+[01:01:19] c'est pas une version européenne 2 et ça
+[01:01:22] ça change beaucoup de choses et là
+[01:01:23] clairement tu le vois en tout cas moi je
+[01:01:24] le vois autour de moi, il s'agit plus de
+[01:01:27] faire comme si il s'agit de faire et je
+[01:01:30] pense que tu Tu vois le
+[01:01:32] Tu veux dire quoi ? Tu veux dire
+[01:01:33] qu'avant on faisait trop on essayait de
+[01:01:36] Est-ce que tu disais le YouTube d
+[01:01:39] un peu je en fait j'ai vu que ça
+[01:01:40] marchait là-bas donc en fait il suffit
+[01:01:42] de transplanter internet
+[01:01:44] et ouais ou non mais après roquet
+[01:01:45] internet c'est encore autre chose mais
+[01:01:46] mais tu vois il suffit de transplanter
+[01:01:47] mais du coup tu as toujours ce côté un
+[01:01:49] peu émulation parosition anatiqueou
+[01:01:51] ça c'est rigolo. Moi j'ai jamais eu ce
+[01:01:52] problème là enfin tu vois par exemple
+[01:01:53] nous sur la la remarque numéro 1 qu'on a
+[01:01:56] eu suran c'était oh vous faites tout en
+[01:01:59] anglais ? Bah oui, et en fait c'est
+[01:02:01] vrai, on ne faisait rien en français et
+[01:02:03] on s'est toujours travaillé sur
+[01:02:05] international et mais votre site web il
+[01:02:08] est pas traduit. Ouais. Et alors enfin
+[01:02:09] tu vois,
+[01:02:10] tu as fait ces remarques là, moi j'ai
+[01:02:11] jamais
+[01:02:11] jamais mais plein plein plein de fois.
+[01:02:12] vous êtes français, pourquoi la doc elle
+[01:02:14] est pas en français et cetera et nous en
+[01:02:15] fait on s'est tout de suite mis enfin tu
+[01:02:17] vois dès que j'ai dès que j'ai créé
+[01:02:18] l'assaut tout était fait pour un truc
+[01:02:21] intéressant
+[01:02:22] mais parce que la tech elle est mondiale
+[01:02:23] dès le jour 1 alors que je vais prendre
+[01:02:24] un exemple mais quand tu fais une boîte
+[01:02:25] un peu réglementaire ou ou je prends un
+[01:02:27] penny tu vois qui fait de la compta ça
+[01:02:29] reste se concentrer sur un pays par
+[01:02:31] design est mondiale mais le mais le ton
+[01:02:34] avec lequel tu t'exprimes en fait je
+[01:02:36] pense que une erreur qu'on a faite
+[01:02:38] en tout cas moi une petite analyse de
+[01:02:40] qui vaut ce qu'elle vaut he une erreur
+[01:02:41] qu'on a faite c'est qu'on a essayé de de
+[01:02:43] d'adopter un ton qui n'était pas le
+[01:02:44] nôtre et le nôtre étant whatever ce que
+[01:02:47] ça veut dire c'est c'est quelque chose
+[01:02:48] de de tra quoi faut le faire à la fr
+[01:02:50] exactement et d'ailleurs mais tu vois et
+[01:02:52] et il y a quand même ce moi en tout cas
+[01:02:54] je je vois autour de moi
+[01:02:56] quand en fait le ton est trouvé
+[01:02:57] d'ailleurs que ce soit quand
+[01:02:58] l'écosystème trouve son et ben il existe
+[01:03:00] tout court il existe plus par rapport il
+[01:03:02] existe tout court et d'un coup bah tu
+[01:03:03] deviens bah un objet gravitationnel si
+[01:03:05] vous donc vas-y si si les si avant les
+[01:03:07] CEO ils sortaient d'école de commerce et
+[01:03:09] maintenant ils viennent plutôt d'école
+[01:03:10] d'ingé le prochain CEO, c'est quoi ? Bah
+[01:03:13] le prochain, c'est-à-dire le prochain CE
+[01:03:15] ou le prochain Non mais le prochain C en
+[01:03:16] fait moi ce que je veux dire c'est et
+[01:03:18] c'est ce que j'avais appris de la vallée
+[01:03:19] à l'époque le prochain c'est celui qui
+[01:03:20] pense que c'est lui. C'est en fait il y
+[01:03:22] a pas de crise et c'est ce que je disais
+[01:03:23] moi aux étudiants c'est ce que je dis
+[01:03:25] aux étudiants aux chercheurs, il y a pas
+[01:03:26] de crise de légitimité à voir. Si tu
+[01:03:28] penses qu'il y a un problème à résoudre,
+[01:03:29] si tu penses que tu peux le faire, tu es
+[01:03:31] légitime de fait il y a pas de crise de
+[01:03:33] légitime. C'est rigolo parce que c'est
+[01:03:36] marrant parce que c'est moi, c'est ce
+[01:03:37] que j'ai dit il y a pas très longtemps à
+[01:03:39] quelqu'un qui faisait du droit qui était
+[01:03:40] donc un un technicien du droit. Donc une
+[01:03:42] sorte de nerd mais pour pour du droit et
+[01:03:44] je lui dis mais vas-y lance-toi quoi. Me
+[01:03:46] dit mais non mais je peux pas parce que
+[01:03:48] et cetera mais tu vois ce petit truc là
+[01:03:49] mais non mais je peux pas. Bah c'est ça
+[01:03:51] je dis pourquoi pourquoi tu as la
+[01:03:53] connaissance métier donc tu sais
+[01:03:54] qu'est-ce que tu vas qu'est-ce que quel
+[01:03:56] est le besoin ? Tu sais quel est le
+[01:03:57] produit vas-y mais je sais pas vendre
+[01:03:59] mais t'inquiète pas ça s'apprend.
+[01:04:00] Non mais ça ça s'apprend. C'est plus
+[01:04:01] facile parfois que la tech que tu as
+[01:04:02] fait et moi enfin surtout en fait faut
+[01:04:04] être résilient parce que moi mon sujet
+[01:04:06] c'est que tu t'en prends plein de
+[01:04:08] claques en disant bah non il veut pas de
+[01:04:09] ton truc des call sales qui qui marchent
+[01:04:12] mal des présentations où les gens disent
+[01:04:14] ah non mais de toute façon ça a déjà
+[01:04:15] existé ou il y a pas de marché tu vas
+[01:04:17] t'en prendre mais ça se fait si tu es
+[01:04:19] résilient
+[01:04:20] mais et c'est plus dur que de défendre
+[01:04:21] un papier de recherche he parce que les
+[01:04:22] chercheurs ils sont bien plus durs
+[01:04:24] alors on va pas rentrer sur la qualité
+[01:04:25] des papiers de recherche parce qu'il
+[01:04:26] quand même une quantité de papiers de
+[01:04:27] recherche qui sont pas bon tu
+[01:04:28] tu vois la résilience c'est quand même
+[01:04:30] un point important un un des pour moi
+[01:04:32] des outils de la résilience, c'est que
+[01:04:33] quand on te dit que par exemple c'est
+[01:04:35] pas toi euh tu sais pas vendre, que tu
+[01:04:37] es pas le machin machin, en fait à un
+[01:04:39] moment donné de se prendre des coups,
+[01:04:40] c'est plus sur ce que tu fais, c'est qui
+[01:04:41] tu es, qui est qui est attaqué et si tu
+[01:04:43] as pas bah soit cette résilience, soit
+[01:04:45] cette confiance qui peut être apportée
+[01:04:47] parce que simplement tu as vu des gens
+[01:04:49] comme toi le faire et tu dis bah
+[01:04:50] finalement c'est pas ça le problème.
+[01:04:52] C'est pas qui je suis le problème. Et tu
+[01:04:54] vois, c'est quand même en tout cas, je
+[01:04:55] considère que c'est important parce que
+[01:04:57] j'ai vu des gens que c'était qui ils
+[01:04:59] étaient qui les décourageaient soit de
+[01:05:01] démarrer, soit de continuer. Et moi
+[01:05:04] souvent quand ils avaient, ils étaient
+[01:05:05] ingénieurs confirmés ou chercheurs
+[01:05:06] confirmés qui disaient "C'est pas moi,
+[01:05:07] je suis pas fait pour ça" ou ainsi de
+[01:05:08] suite où je suis pas légitime, je leur
+[01:05:10] montrais des entrepreneurs de 20 ans, 21
+[01:05:12] ans, 22 ans qu'on lancé des boîtes, tu
+[01:05:14] vois. Cursor, ils ont 22 23 ans tu vois.
+[01:05:16] Zuckerberg il avait 23 ans qu'il a
+[01:05:17] démarré.
+[01:05:18] Mais tu peux toujours trouver cette
+[01:05:19] cette tu peux toujours trouver une
+[01:05:20] dimension de séparation.
+[01:05:21] Non. Et puis en plus je leur disais mais
+[01:05:23] il est pas piégé en psychologie il a il
+[01:05:24] arrêté comprend il est dans la silicone
+[01:05:27] vallée ça n' rien. On peut toujours
+[01:05:28] trouver un truc la vérité c'est que si
+[01:05:30] tu veux pas y aller tu trouves une
+[01:05:30] raison.
+[01:05:31] Un intellectuel assis va toujours moins
+[01:05:32] loin qu'un abruti qui marche. Voilà moi
+[01:05:34] c'est écoute c'est je trouve c'est une
+[01:05:36] très belle
+[01:05:36] et ben voilà si vous êtes bien dernier
+[01:05:38] mot à dire pour les tech les ingénieurs,
+[01:05:39] les VIP engineering, les coo les
+[01:05:41] chercheurs qui veulent se lancer qui
+[01:05:42] veulent à leur boîte.
+[01:05:44] Allez allez-y franchement on apprend en
+[01:05:46] marchant quoi. On devient forgeron
+[01:05:49] forgeron fron. [rires] Non mais je
+[01:05:51] dirais en fait même la vérité c'est que
+[01:05:53] on sait pas avant. On sait après c'est
+[01:05:56] facile de refaire le match mais la
+[01:05:57] vérité c'est que on ne sait pas avant et
+[01:05:59] donc le meilleur moyen de savoir c'est
+[01:06:01] de le faire et puis on verra bien. Je
+[01:06:03] veux dire enfin
+[01:06:05] le le on sera tous en meilleure position
+[01:06:08] même individuellement plus l'écosystème
+[01:06:10] est riche et l'écosystème il sera riche
+[01:06:12] de de gens. Donc l'écosystème au sens
+[01:06:14] large même mondial il sera riche de
+[01:06:16] gens. Donc faites-le. C'est pas à propos
+[01:06:19] de qui vous êtes. Euh, faites-le de
+[01:06:22] toute façon.
+[01:06:23] Pour moi, il faut y aller, y croire et
+[01:06:26] être résilient. Faut prendre des coups
+[01:06:27] et c'est pas grave quoi. Il faut que ça
+[01:06:29] te glisse comme l'eau sur les ailes d'un
+[01:06:30] canard.
+[01:06:30] Puis en vrai, au boulot quoi, tu vois.
+[01:06:31] Et puis voilà, ça
+[01:06:33] si ça se passe bien, tant mieux. ça se
+[01:06:34] passe pas bien, ben on réessaye et puis
+[01:06:36] on réessaye et puis ça finit par
+[01:06:37] marcher. Et ben écoutez, CTO is the new
+[01:06:39] CEO ou Chief Science Officer, le chief
+[01:06:41] RD chief R chef recherche et le nouveau
+[01:06:44] et le nouveau CEO, on avait deux
+[01:06:45] exemples vivants de tech qui sont CEO de
+[01:06:48] leur boîte.
+[01:06:50] Enfin, [rires]
+[01:06:51] default live.
+[01:06:53] Non mais tu vois peut-être un dernier
+[01:06:55] point tu vois là on va default default
+[01:06:57] dead tu vois même même le vocabulaire tu
+[01:06:59] vois le c'est des choses que je tu vois
+[01:07:01] c'est pas ma formation c'est bah voilà
+[01:07:03] par capillarité j'ai tu as besoin tu la
+[01:07:05] prends.
+[01:07:05] Moi ce que j'aime bien avec l'exemple de
+[01:07:06] JB c'est que c'est le tech qui il y a 10
+[01:07:08] ans a refusé x dizaines de millions de
+[01:07:10] bachat de VC et maintenant
+[01:07:13] [rires] et maintenant c'est le CEO qui
+[01:07:15] je lève qui lève
+[01:07:16] mais c'est pas le problème. Le problème
+[01:07:17] c'est que moi je veux gagner de l'argent
+[01:07:19] éthiquement c'est la différence. Mais
+[01:07:21] bien sûr.
+[01:07:22] Ouais mais voilà
+[01:07:24] mais tu es l'incarnation tu es
+[01:07:24] l'incarnation du tech qui a du tech qui
+[01:07:27] a fait de la tech avec de l'argent et
+[01:07:28] maintenant du du du tech qui ve faire de
+[01:07:31] l'argent avec de la tech VLC pas de
+[01:07:34] faire de l'argent et c'était de faire de
+[01:07:35] la belle techno et d'apprendre. Moi ma
+[01:07:37] ce que j'ai appris sur VLC m'a m'a rendu
+[01:07:39] tellement meilleur qui fait quea
+[01:07:40] aujourd'hui je vais pouvoir faire une
+[01:07:41] boîte qui va faire beaucoup d'argent.
+[01:07:43] D'ailleurs pensez à liker tous les 6
+[01:07:44] mois. Il y a un tweet qui sort qui parle
+[01:07:46] de JB en disant il a refusé machin. Moi
+[01:07:49] je like à chaque fois je retweet il mett
+[01:07:50] des photos en noir et blanc tout crois
+[01:07:52] qu'il est mort. [rires] Ah oui
+[01:07:54] la semaine dernière il y a de semaines
+[01:07:56] je suis mort il y a quelqu'un qui a mis
+[01:07:58] la même photo qu'on a vu 1743 fois en
+[01:08:00] noir et blanc et j'ai appris tout le
+[01:08:01] monde flippe en disant [ __ ] merde
+[01:08:03] qu'est-ce qui s'est passé ? Ah non,
+[01:08:04] c'est pas rigole pas. J'ai annulé une
+[01:08:07] conférence que je devais faire à My High
+[01:08:11] vidéo il il y a quelques il y a quelques
+[01:08:12] jours parce que c'était juste après le
+[01:08:14] Fem, c'était pas possible. C'est sorti
+[01:08:16] donc c'était là les derniers jours en
+[01:08:19] même temps que ce tweet et donc j'ai et
+[01:08:20] donc ils ont mis conférence annulée,
+[01:08:22] j'ai reçu un nombre de mails JB tu es
+[01:08:23] vivant, tu vas bien et cetera. live.
+[01:08:26] Mais oui, arrêtez, je vais bien et
+[01:08:29] surtout je bosse.
+[01:08:29] Et ben, vous voyez, on peut être un
+[01:08:30] ingénieur tech, un littech et être un
+[01:08:32] CEO et incarner son entreprise, sa
+[01:08:34] vision, son produit. Voilà, incarner. On
+[01:08:37] a vu qu'on peut être CEO d'une boite
+[01:08:38] tech en étant un tech et que on le vit
+[01:08:40] extrêmement bien, que ça s'incarne
+[01:08:41] complètement, c'est facile d'endosser le
+[01:08:43] costume. Euh voilà, il y a rien à envier
+[01:08:45] aux écoles de commerce. Donc si vous
+[01:08:47] êtes un tech, un ingénieur, un chercheur
+[01:08:49] et que vous pensez que c'est à vous d'y
+[01:08:50] aller, bah allez-y. Il y a tout un
+[01:08:51] écosystème qui est là pour vous
+[01:08:52] supporter et on espère qu'on a démontré
+[01:08:54] que l'écosystème français est là pour
+[01:08:57] soutenir ceux qui ont envie. Un dernier
+[01:08:59] mot ? Au boulot !
+[01:09:00] Au boulot !
+[01:09:00] Au boulot ! N'hésitez pas à liker la
+[01:09:02] vidéo, à vous abonner, à laisser un
+[01:09:03] commentaire. Vous verrez, on répond à
+[01:09:04] peu près à tous les commentaires.
+[01:09:06] Parfois avec un peu de sarcasme, mais
+[01:09:07] c'est pour la bonne humeur. C'est ça
+[01:09:09] être à la French. On se dit à la semaine
+[01:09:11] prochaine avec un nouvel épisode. Salut
+[01:09:13] !
+[01:09:13] Salut ! Le personnage d'entrepreneur,
+[01:09:15] c'est soit le mec avec le casque sous le
+[01:09:17] bras et la coupe parfaite elle barbe de
+[01:09:19] 3 jours, soit le mec en costard. Parce
+[01:09:21] que lui, je le vois bien, lui, je le
+[01:09:22] vois de 200000 bornes parce que les
+[01:09:24] écoles d'ingénieur,
+[01:09:25] c'est de la merde.
+[01:09:26] Elles font des tocars. En gros, l'idée
+[01:09:28] c'est dire depuis 15 ans les start-up,
+[01:09:29] l'écosystème start-up, c'était beaucoup
+[01:09:30] de dap de service de sas
+[01:09:33] défoncé. Et maintenant Liam met des
+[01:09:35] contraintes techniques.

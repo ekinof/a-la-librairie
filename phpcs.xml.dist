@@ -30,5 +30,7 @@
 
     <exclude-pattern>config/reference.php</exclude-pattern>
     <exclude-pattern>config/preload.php</exclude-pattern>
+    <!-- Doctrine generates the migrations. -->
+    <exclude-pattern>src/Infrastructure/Persistence/Doctrine/Migrations/</exclude-pattern>
 
 </ruleset>

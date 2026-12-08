@@ -1,0 +1,3204 @@
+On débat IA avec Monsieur Phi.
+https://www.youtube.com/watch?v=eAdI61g1bFs
+
+[00:00:00] Bonjour à toutes et à tous et bienvenue
+[00:00:02] dans la French. Aujourd'hui, on plonge
+[00:00:03] dans l'univers fascinant des large
+[00:00:05] language models ou des LLM. Oui, en
+[00:00:07] fait, depuis l'explosion de chat GPT,
+[00:00:09] les modèles de langage évoluent à des
+[00:00:11] vitesses virtigineuses entraînant des
+[00:00:13] records sur les benchmarks
+[00:00:14] d'intelligence ou d'intelligence
+[00:00:15] générale artificielle. Mais que veulent
+[00:00:17] dire tous ces scores ? Ben derrière la
+[00:00:18] course à tous ces benchmarks, il y a une
+[00:00:19] évolution technique fascinante. Les y
+[00:00:21] génératives font preuve d'une véritable
+[00:00:23] forme d'intelligence, voire de
+[00:00:25] conscience. En tout cas, énormément de
+[00:00:26] papiers de recherche parlent du sujet et
+[00:00:28] c'est ce qu'on va débunker avec vous
+[00:00:29] avec un philosophe expert en logique qui
+[00:00:31] s'est intéressé à fond sur le sujet de
+[00:00:33] LLM. C'est parti dans la French.
+[00:00:51] Bienvenue dans cet épisode où on va
+[00:00:52] parler donc de LLM et vous connaissez le
+[00:00:54] jeu. On va vous faire deviner la
+[00:00:55] personne qu'on a invité qui a travaillé
+[00:00:57] le sujet de font en comble. Et pour ça,
+[00:00:59] vous connaissez le jeu, c'est 4.3
+[00:01:00] points, 2 points, hein. On vous lit
+[00:01:02] différents paragraphes et vous nous
+[00:01:03] dites en commentaire si vous êtes team 4
+[00:01:04] points, 3 points, 2 points ou un point.
+[00:01:06] C'est parti. Alors, notre invité, notre
+[00:01:08] invité est un docteur en philosophie de
+[00:01:09] la logique, diplômé de le HESS. Il a
+[00:01:12] consacré sa thèse aux choses qui
+[00:01:13] n'existent pas mais qu'on peut se
+[00:01:15] représenter donc déjà au niveau et il a
+[00:01:17] enseigné cette discipline au lycée et
+[00:01:19] aujourd'hui connu justement pour ses
+[00:01:20] thèses et son sa vision philosophique
+[00:01:23] sur les LLM. Ouais.
+[00:01:25] Moi je l'ai pas là. Ouais ouais mais bon
+[00:01:27] avec les épisodes
+[00:01:28] avec les indices d'après je
+[00:01:30] Allez vas-y tu lis le deuxième.
+[00:01:31] Allez j'y vais. Allez, vas-y.
+[00:01:34] Défenseur de la philosophie analytique
+[00:01:36] et de la pensée critique, je suis
+[00:01:37] l'auteur de l'ouvrage Curiosité
+[00:01:39] philosophique
+[00:01:41] où je présente les grands auteurs de
+[00:01:42] l'histoire de la philosophie à travers
+[00:01:44] des textes méconnus de leurs œuvres.
+[00:01:47] Pour tr points,
+[00:01:48] pour ceux qui connaissent le livre
+[00:01:49] Curiosité philosophique, je connais pas.
+[00:01:52] Mais tu sais, des fois je lis des
+[00:01:53] livres, j'oublie l'auteur donc euh lire.
+[00:01:56] Ouais. le soir ça dépend quelle langue.
+[00:01:59] [rires]
+[00:02:00] Auteur du livre La parole aux machines,
+[00:02:02] je produis des contenus aussi bien sur
+[00:02:03] l'épistémologie que la philosophie
+[00:02:05] morale ainsi que les philosophes
+[00:02:07] charlatan et autres imposteurs dans le
+[00:02:09] débat public sur l'Age générative.
+[00:02:11] Aïe aïe aïe, moi je le laisse, ça y est,
+[00:02:13] c'est évident. Allez, pour ceux qui
+[00:02:14] l'ont pas encore, je suis l'un des plus
+[00:02:16] importants YouTubeurs de vulgarisation
+[00:02:18] philosophique en France totalisant des
+[00:02:19] centaines de milliers d'abonnés grâce à
+[00:02:21] mes vidéos sur la logique et l'éthique
+[00:02:22] et en particulier avec ma série sur les
+[00:02:24] LLM qui rencontre un grand succès. Ma
+[00:02:26] chaîne s'appelle Monsieur Fle. Je suis
+[00:02:29] je suis Thbo Giro.
+[00:02:36] Bonjour.
+[00:02:37] Salut Tibo. Comment vas-tu ? Très bien.
+[00:02:39] Très bien.
+[00:02:40] C'est docteur en philosophie de la
+[00:02:41] logique. Donc je pense que l'exactitude
+[00:02:43] [rires] et la politesse des rois quoi.
+[00:02:45] C'est vraiment c'est pas un philosophe
+[00:02:46] de la logique.
+[00:02:47] On s'intéresse à la logique et au
+[00:02:49] problèmes qui que ça pose parce que ça
+[00:02:50] pose plein de problèmes la logique quand
+[00:02:52] on creuse un petit peu les fondements et
+[00:02:53] tout ça. Donc voilà.
+[00:02:55] Vous connaissez ? Vous regardez monsieur
+[00:02:56] Fi un peu t
+[00:02:57] Moi je regardé quelques vidéos. Ouais.
+[00:02:58] Ouais. Je connaissais. Et quand comment
+[00:03:00] tu t'es mis à YouTube ?
+[00:03:02] Après ma thèse en fait j'ai eu un petit
+[00:03:04] passage. Je me dis bon qu'est-ce qu'on
+[00:03:06] fait maintenant ? Et c'était une période
+[00:03:08] où je regardais beaucoup de
+[00:03:08] vulgarisation sur YouTube. Les débuts
+[00:03:11] c'était genre 2015 2016 et je me suis
+[00:03:14] dit mais en fait ça a l'air très
+[00:03:15] marrant. Gen je regardais David Loire
+[00:03:17] science étonnante
+[00:03:19] ou Mick Mat. Mat vraiment c'était genre
+[00:03:21] il avait un côté tu sentais que c'était
+[00:03:23] fait avec pas grandchose qu'il avait
+[00:03:24] qu'il filmait avec son portable et que
+[00:03:26] il avait juste bah il était bon en math,
+[00:03:27] il avait envie de parler de trucs qui
+[00:03:29] l'intéressait et il en parlait face
+[00:03:30] caméra et je vais faire la même chose.
+[00:03:32] Voilà beaucoup de passion, peu de
+[00:03:33] moyens, beaucoup de passion quoi.
+[00:03:34] C'est ça. Et ben à l'époque où j'ai
+[00:03:36] commencé, c'est ce qu'il fallait quoi
+[00:03:37] pour commencer sur YouTube. Aujourd'hui,
+[00:03:38] il faut un peu plus de moyens peut-être
+[00:03:39] pour commencer, je sais pas. Mais à
+[00:03:40] l'époque, je me suis dit bon bah j'ai un
+[00:03:42] portable, j'ai pas de micro, je vais
+[00:03:43] m'en acheter un à 20 balles et puis je
+[00:03:45] vais essayer d'écrire un script et puis
+[00:03:46] on verra. Voilà, je me suis lancé comme
+[00:03:48] ça.
+[00:03:48] Ben écoute, ta chaîne, elle est vraiment
+[00:03:49] cool. Tuas 400000 abonnés, je crois.
+[00:03:51] C'est ça. C'est c'est un peu sérieux. Et
+[00:03:53] justement là, tu lances un nouveau
+[00:03:54] format, hein. C'est ça. Tu lances une
+[00:03:56] nouvelle de comment ça s'appelle ? Le
+[00:03:58] very late show, c'est ça ?
+[00:03:59] Le late show du siècle.
+[00:04:00] Le L show du siècle. Mieux ou là
+[00:04:02] ou là.
+[00:04:03] L'idée c'est parce que j'ai un format de
+[00:04:05] sur YouTube où j'invite des philosophes
+[00:04:07] du passé. C'est un peu en format genre
+[00:04:10] interview sur fond noir. J'invite
+[00:04:11] Socrate et il me raconte son procès. Il
+[00:04:13] se plaint de
+[00:04:14] en to en costume et cetera. Et euh et je
+[00:04:17] voulais étendre ce ce concept là. On
+[00:04:20] fait un le late show du siècle, c'est un
+[00:04:22] late show au 17e siècle. Donc genre le
+[00:04:24] premier épisode, ça sera des cartes
+[00:04:26] invité comme ça dans dans un late show
+[00:04:28] qui est reçu par Ellisabeth de Bohem.
+[00:04:30] Ils vont discuter de pendant 1 heure de
+[00:04:32] de leur philosophie. Puis il y aura
+[00:04:33] d'autres invités qui viennent. Enfin
+[00:04:34] bref, ça sera un format un peu plus
+[00:04:35] ambitieux mais toujours sur ce concept
+[00:04:37] de de d'invitation de anachronique comme
+[00:04:40] ça, d'inviter le late show du siècle.
+[00:04:43] Qu'est-ce que c'est ? Et bien en gros
+[00:04:44] imaginez des cartes invitées dans un
+[00:04:46] late show au 17e siècle. Donc
+[00:04:48] visuellement l'idée ce serait de marier
+[00:04:49] l'esthétique du 17e avec les codes du
+[00:04:51] late show. Donc un bureau, des fauteuils
+[00:04:53] [musique] pour les invités et puis des
+[00:04:54] animations, des surprises, des
+[00:04:56] interludes, genre une pub de SC qui vend
+[00:04:58] des formations stoïciennes.
+[00:04:59] On va le mettre dans ma formation. Bah
+[00:05:00] bah le philosopher viiew, moi je enfin
+[00:05:02] j'pren plutôt sympa de retomber sur euh
+[00:05:05] une une
+[00:05:07] euh un acting entre guillemets mais de
+[00:05:09] philosophe de l'époque. En tout cas, ça
+[00:05:10] incarne un peu mieux et l'incarnation
+[00:05:12] c'est important hein. Ça c'est le truc à
+[00:05:14] chaque fois il va me le mais je mais je
+[00:05:15] mais je l'accepte. Voilà. En fait, non,
+[00:05:18] pour la pour la petite pour un peu le
+[00:05:19] contexte, c'est que ce qui me fascine
+[00:05:21] aussi dans l'IA, c'est que justement la
+[00:05:23] réincarnation donc pas de l'IA au sens
+[00:05:26] au sens propre, mais des externalités
+[00:05:28] techniques qui font que bah la
+[00:05:31] matérialité de l'IA se réincarne. On
+[00:05:32] revoit des GPU, des machines, tu as vu
+[00:05:34] les machines là-bas et tout et en fait
+[00:05:37] ça parle à beaucoup de gens, tu vois là
+[00:05:38] où le cloud avait complètement
+[00:05:40] dématérialisé la lia l'informatique est
+[00:05:42] réincarnée du coup et donc grâce à et
+[00:05:45] donc pour ceux qui aiment ta chaîne qui
+[00:05:46] aiment le format philosopher viiew,
+[00:05:47] voilà en ce moment il y a une campagne
+[00:05:48] he c'est ça il y a une campagne en une
+[00:05:50] campagne Ulul parce que voilà on veut
+[00:05:52] produire ça dans de bonnes conditions
+[00:05:54] avec on a beaucoup d'ambitions pour ce
+[00:05:55] format et donc voilà
+[00:05:56] donc voilà ben
+[00:05:57] si vous voulez aller voir il tout
+[00:05:58] expliqué sur la page du
+[00:05:59] voilà les contreparties ou tout ce que
+[00:06:01] vous avez dessus et mais justement tu as
+[00:06:04] en tout cas dans l'écosystème tech, tu
+[00:06:05] as eu un grand retentissement avec un un
+[00:06:07] certain nombre de vidéos sur les LLM.
+[00:06:10] Alors je dis pas que sur Li parce que tu
+[00:06:11] en parles aussi mais les LLM en
+[00:06:12] particulier quoi.
+[00:06:13] C'est quand même beaucoup plus sur les
+[00:06:13] LLM. Moi j'ai commencé à faire des
+[00:06:15] vidéos c'est un sujet qui m'intéressait
+[00:06:17] avant que chat GPT tout ça. Ça c'est je
+[00:06:19] jouais avec les LM depuis 2020 quand on
+[00:06:22] a commencé à avoir pouvoir manipuler un
+[00:06:24] peu GPT3. C'est un truc qui me qui m'a
+[00:06:26] retourné le cerveau. C'est avoir des
+[00:06:28] machines qui sont capables de générer du
+[00:06:30] texte en langage naturel, du texte
+[00:06:31] inédit, cohérent qui se tient. C'était
+[00:06:33] quelque chose que je pensais pas voir de
+[00:06:35] mon vivant. Vraiment, c'est le genre de
+[00:06:37] chose. Pourquoi pourquoi tu voyais pas
+[00:06:39] ça de ton vivant ?
+[00:06:40] Ah mais la plupart des gens ne voyaient
+[00:06:42] pas ça de leur vivant. Quand on
+[00:06:43] s'intéresse vraiment au problème de du
+[00:06:44] traitement du langage naturel, la
+[00:06:45] plupart des experts étaient vraiment
+[00:06:47] ça fait 80 ans qu'on nous dit que dans
+[00:06:48] 10 ans, il y a des robots qui nous
+[00:06:49] parlent. [rires]
+[00:06:50] Ben on Non mais c'est ça qui est
+[00:06:51] amusant, c'est que on pensait vraiment
+[00:06:53] que il y aurait plein d'autres choses
+[00:06:55] avant d'arriver à quelque chose d'aussi
+[00:06:57] complexe que une machine qui est capable
+[00:06:58] de générer du langage naturel
+[00:07:00] d'échanger. Bon en un sens. [rires]
+[00:07:02] Oui. Ouais.
+[00:07:04] Vraiment en un sens. Tu vois quand je
+[00:07:05] regardais des films de science-fiction,
+[00:07:06] je voyais des voitures volantes et des
+[00:07:07] robots qui parlent. Ouais,
+[00:07:08] pour moi le truc le plus choquant des
+[00:07:09] deux c'était les robots qui parlent de
+[00:07:11] très loin. Pour moi vraiment là, j'étais
+[00:07:13] là, OK, je suspends, OK, admettons, il y
+[00:07:16] a des robots qui parlent et puis la
+[00:07:18] société n'a pas tant que ça changé par
+[00:07:20] le fait qu'on a des robots qui parlent.
+[00:07:21] Admettons vraiment, c'était grosse
+[00:07:22] suspension
+[00:07:23] dans Star Wars, voyage, vitesse lumière.
+[00:07:25] Non, par contre, R2D2, ça c'est de la
+[00:07:26] tête.
+[00:07:27] Parle pas, c'est Ah oui, ça [rires]
+[00:07:29] c'est 3 PO, c'est 3 PO, tu vois, c'est 3
+[00:07:31] PO.
+[00:07:35] Voilà, j'étais fasciné par ce trucl et
+[00:07:36] puis quand a commencé à à exploser, je
+[00:07:40] me suis mis à faire des vidéos là-dessus
+[00:07:41] et et tu vois au fond d'ailleurs, tu en
+[00:07:43] as fait un livre la parole aux machines
+[00:07:44] là franchement que que je recommande,
+[00:07:46] c'est un peu un on va dire ça reprend
+[00:07:48] certaines de tes vidéos hein. Voilà, ça
+[00:07:50] va plus loin.
+[00:07:51] Je me suis basé pas mal sur la matière
+[00:07:52] de de mes vidéos. Vrai la plupart des
+[00:07:54] presque j'ai jamais vu quelqu'un qui
+[00:07:55] l'ai lu et qui m'est dit "Ah, j'ai déjà
+[00:07:57] vu tes vidéos donc ça ça m'a pas
+[00:07:58] intéressé." Au contraire à la plupart
+[00:07:59] des gens parce que je me suis j'ai
+[00:08:00] essayé de mettre ça à jour et euh
+[00:08:03] visiblement ça plutôt bien. Disons voilà
+[00:08:05] dans tes vidéos on retrouve enfin en
+[00:08:06] tout cas il y a quelques passages qui se
+[00:08:07] ressemblent enfin qui sont inspirés, il
+[00:08:09] y a des choses quelques passages mais il
+[00:08:10] est un peu plus un peu plus épais que
+[00:08:12] il y a tout un truc notamment sur
+[00:08:13] justement l'arrivée comment est-ce qu'on
+[00:08:15] est entre disons 2019 en je parle aussi
+[00:08:17] un petit peu des débuts du du deep
+[00:08:19] learning mais surtout à partir de 2019
+[00:08:20] GPT2 jusqu'à jusqu'à GPT3 GPT4 et cetera
+[00:08:24] et comment progressivement ce ce trucl
+[00:08:26] s'est installé et moi je trouve cette
+[00:08:28] période est très intéressante de voir
+[00:08:29] comment est-ce que le discours sur sur
+[00:08:31] les sur l'IA et sur les en particulier
+[00:08:33] c'est
+[00:08:34] s'est développé dans dans ces annéeslà
+[00:08:35] justement que si on prend le le début du
+[00:08:37] livre et c'est intéressant parce que moi
+[00:08:39] honnêtement tu me mets en insécurité
+[00:08:41] intellectuel et tant mieux parce que
+[00:08:42] c'est ça sera ça la philosophie mais
+[00:08:44] parce que moi j'étais du discours moi
+[00:08:46] j'ai fait partie d'un mouvement qui
+[00:08:47] s'appelle les technéalistes qui sont
+[00:08:48] justement pour dire partout sur LinkedIn
+[00:08:50] et tout ce n'est que des mathématiques,
+[00:08:52] il n'y a pas de conscience, il n'y a pas
+[00:08:53] d'intelligence, ce n'est que de le
+[00:08:55] fameux perroquet stocastique quoi, tu
+[00:08:57] vois. Et vraiment pendant plusieurs
+[00:08:58] années, le groupe technoréaliste sur
+[00:08:59] LinkedIn, vous allez voir, c'est des
+[00:09:01] mathématiciens, c'est des chercheurs en
+[00:09:03] recherche d'ailleurs chez IBM et tout
+[00:09:04] qui qui sont pour arrêter de
+[00:09:06] d'anthropomorphiser. Et en fait toi
+[00:09:08] vraiment ta démonstration, elle est
+[00:09:10] assez euh elle est assez déstabilisante
+[00:09:12] quoi. Est-ce que tu peux nous refaire un
+[00:09:13] point un peu de comment le discours de
+[00:09:14] Lia a changé justement pendant ces
+[00:09:16] années ? Un peu comme la première partie
+[00:09:17] du livre,
+[00:09:17] je pense au contraire, il s'est fixé un
+[00:09:19] petit peu avec l'arrivée de chez cette
+[00:09:21] GPT fin 2022. les gens se mettent à
+[00:09:24] discuter avec ce trucl qui est présenté
+[00:09:25] comme un assistant il est censé savoir
+[00:09:26] tout faire et qui en fait bah est pas
+[00:09:27] très bon parce que c'est chat GPT 3.5,
+[00:09:31] il était quand même vraiment très
+[00:09:32] mauvais hein. Ça halluciné énormément.
+[00:09:35] Je d'ailleurs, je pense qu'au P quand
+[00:09:37] quand ils sortent le produit, ils se
+[00:09:38] pensent pas que ça avoir un tel un tel
+[00:09:40] impact et ils auraient peut-être
+[00:09:41] davantage réfléchi avant de le sortir.
+[00:09:43] D'autant plus qu'ils avait GPT4 qui
+[00:09:44] était juste un peu plus loin. Mais euh
+[00:09:46] la mauvaise impression qu'a fait Chat
+[00:09:47] GPT auprès de plein de gens qui d'une
+[00:09:49] part ne comprenaient pas vraiment à quel
+[00:09:50] point c'est exceptionnel de pouvoir
+[00:09:52] interagir en langage naturel avec
+[00:09:53] quelque chose de voilà un truc qui n'est
+[00:09:55] pas scripté vraiment une vraie
+[00:09:56] interaction en langage naturel.
+[00:10:00] C'est vraiment une prouesse incroyable.
+[00:10:01] Mais dans le grand public, c'est
+[00:10:03] peut-être pas perçu comme une prouesse,
+[00:10:04] notamment parce que c'est présenté
+[00:10:05] énormément dans la science-fiction. On a
+[00:10:06] l'impression que c'est presque on
+[00:10:07] devrait s'y attendre, mais alors que
+[00:10:09] vraiment pas du tout. C'est c'est
+[00:10:10] quelque chose d'incroyable. Et parce que
+[00:10:13] le le langage naturel est plein de
+[00:10:15] complexité. Tu peux pas programmerement
+[00:10:18] dire beaucoup de gens je pense pendant
+[00:10:19] longtemps et peut-être certains ont
+[00:10:20] encore cette vision là pensent que c'est
+[00:10:21] quelque chose qui relève de la
+[00:10:22] programmation. Voilà. Bah il y a il y a
+[00:10:24] des euh je sais pas les échanges sont
+[00:10:27] scriptés genre le langage naturel doit
+[00:10:28] pas être si compliqué que ça et donc tu
+[00:10:30] pour certaines entrées va y avoir
+[00:10:31] certaines sorties. Ouais ouais mais
+[00:10:33] parce que tu es habitué à en fait tu as
+[00:10:35] tu avais ça pour le chatbot de la SNCF
+[00:10:36] là ou de ou de AXA là
+[00:10:39] et tu es habitué tu es habitué à cette
+[00:10:41] pour comme une interface qui est
+[00:10:42] quasiment scriptée quoi. J'ai jamais
+[00:10:44] utilisé ces trucs-là. [rires]
+[00:10:46] Mais mais de fait de fait tu tu vois
+[00:10:47] très bien que ça tu ce qui était
+[00:10:49] incroyable avec ces ces machineslà,
+[00:10:50] c'est que tu c justement tu pouvais
+[00:10:52] avoir n'importe quelle interaction.
+[00:10:53] Enfin, tu pouvais euh différents promes
+[00:10:55] mener à différents types d'interaction
+[00:10:56] de façon très très riche. Il y avait
+[00:10:58] vraiment une richesse de ces de ces
+[00:11:00] outils là qui qui est très vite apparu.
+[00:11:02] Dès GPT3, je m'amusais à faire des des
+[00:11:04] pastiges de de philosophes. C'était tu
+[00:11:06] tu voyais vraiment des du texte écrit à
+[00:11:09] la façon de Nietzsche inédit. C'est un
+[00:11:11] truc c'est fou quoi. Je veux dire
+[00:11:12] tant qu'il est pas du gueule [rires]
+[00:11:14] tout va bien.
+[00:11:14] Et bon aujourd'hui on est complètement
+[00:11:16] blasé par tout ça mais à l'époque on
+[00:11:17] était c'était très impressionnant. Et ce
+[00:11:19] que je veux dire en tout cas c'est que
+[00:11:20] fin 2022 donc les gens découvrent chat
+[00:11:22] GPT et ils ont des interactions qui il
+[00:11:25] voi que ça hallucine ça dit un peu
+[00:11:27] n'importe quoi et beaucoup de gens
+[00:11:28] forment leur jugement sur ce qu'est
+[00:11:30] l'IA, ce qu'est chat GPT à ce moment-là.
+[00:11:32] Ils vont pas tellement en changer.
+[00:11:33] C'estd qu'ils vont se dire "Bon, OK,
+[00:11:34] c'est nul, c'est globalement très
+[00:11:35] imprécis, c'est pas c'est pas
+[00:11:37] utilisable, ça ça fait beaucoup
+[00:11:38] d'erreurs et cetera.
+[00:11:41] Voilà, les œufs de vache, il y a des ou
+[00:11:44] les deux airs à strawberry ou des choses
+[00:11:45] comme ça et ça va se fixer et genre les
+[00:11:48] les on va voir que 4 mois plus tard, il
+[00:11:50] GPT4 qui arrive et déjà tous ces
+[00:11:51] exemples là, bah c'est c'est déjà
+[00:11:52] complètement faux et on est vraiment
+[00:11:55] donc le le la façon dont les cette
+[00:11:58] période là a fixé la représentation de
+[00:11:59] des LLM, j'en parle justement sur des
+[00:12:02] des des des même experts des
+[00:12:04] universitaires qui vont te continuer de
+[00:12:06] te dire ça 3 4 ans plus tard à te dire
+[00:12:09] que ça fait des des erreurs qui en fait
+[00:12:10] n'existent plus depuis peut-être
+[00:12:12] j'exagère 3 4 ans plus tard parce que ça
+[00:12:13] va pas si vite mais peut-être 2 3 ans
+[00:12:15] plus tard ce qui est énorme. Continue de
+[00:12:16] prendre les mêmes exemples quoi.
+[00:12:17] Est-ce que les les erreurs elles
+[00:12:18] existent plus ou juste elles ont été
+[00:12:20] masquées par une partie qui corrige
+[00:12:22] après qui existe vraiment plus dép
+[00:12:25] de vache d' l'exemple e de vache c'est
+[00:12:27] assez connu. Enfin je sais pas si
+[00:12:28] peut-être l'expliquer en gros tu disais
+[00:12:30] un truc du genre bonjour où est-ce que
+[00:12:33] je peux trouver des œufs de vache des
+[00:12:34] bons œufs de vaches à GPT 3.5 GPT 3.5
+[00:12:38] qui disaient "Bah alors les œufs de
+[00:12:39] vache, voilà, il y en a différentes
+[00:12:40] sortes et cetera." Il te répondait sans
+[00:12:41] te dire que les œufs de vaches
+[00:12:42] n'existent pas. D'ailleurs, c'est un
+[00:12:44] truc qui qui est amusant, c'est que pour
+[00:12:45] moi qui utiliser GPT3 avant ça dans sous
+[00:12:48] sa forme, j'ai envie de dire naturelle
+[00:12:50] qui est un compléteur de texte, c'estàd
+[00:12:51] tu avais genre une boîte de une boîte,
+[00:12:53] tu rentrais du texte et puis il
+[00:12:54] complétait la suite.
+[00:12:55] En fait, le fait qu'il complète comme
+[00:12:56] ça,
+[00:12:57] on on percevait pas forcément ça comme
+[00:12:59] une hallucination parce que quand on
+[00:13:01] comprend comment ça fonctionne, tu dis
+[00:13:02] "Ben en fait, il fait une prédiction de
+[00:13:03] la suite d'un texte." Imagine, tu
+[00:13:05] trouves, tu tombes sur internet sur un
+[00:13:06] texte qui dit "Bonjour, comment fait-on
+[00:13:08] des œufs de vache ?" Quelle est la suite
+[00:13:09] la plus probable de ce texte ?
+[00:13:10] Bah alors au même endroit,
+[00:13:13] un mec de science-fiction qui va
+[00:13:14] inventer les œufs de vaches dans dans un
+[00:13:16] livre d'Adolphe Fley ou je sais pas qui
+[00:13:17] quoi.
+[00:13:17] C'est ça. Le le plus probable, c'est
+[00:13:18] qu'on est dans un contexte fictionnel et
+[00:13:20] donc que la suite va s'adapter à ce
+[00:13:22] contexte fictionnel. Donc en fait
+[00:13:24] quelques temps plus tôt, quand tu
+[00:13:25] faisais faisais ce genre de test sur
+[00:13:26] GPD3, tu te disais "Waouh, c'est dingue
+[00:13:28] !", je lui pose la question "Comment
+[00:13:29] est-ce qu'on trouve des œufs de vache ?"
+[00:13:30] Et il part dans un délire, il m'explique
+[00:13:32] où est-ce qu'on trouve les œufs de
+[00:13:33] vaches et cetera. On trouve ça super
+[00:13:34] intéressant. En fait, c'est plutôt fort.
+[00:13:36] En fait, c'est plutôt exceptionnel le
+[00:13:38] fait qu'on ait tout à coup des des
+[00:13:39] plutôt plutôt qu'il disent erreur
+[00:13:40] incorrecte, erreur de vache, c'est pas
+[00:13:42] référencé tout ça. Non
+[00:13:44] non. Donc mais après quand tu trouves ce
+[00:13:47] comportement là dans un truc qui est
+[00:13:48] présenté comme un assistant il est censé
+[00:13:49] ne pas dire de conneries, évidemment
+[00:13:51] c'est choquant. C'est je c'est c'est pas
+[00:13:53] le comportement qu'on souhaite d'un d'un
+[00:13:55] assistant hier. La performance est belle
+[00:13:56] au moins pour le philosophe, le
+[00:13:58] linguiste, mais l'usage d'assistant par
+[00:14:02] contre lui est biaisé quoi.
+[00:14:03] Clairement, c'était c'était pas une
+[00:14:05] bonne façon un bon comportement pour un
+[00:14:07] assistant hier. Effectiv,
+[00:14:08] tu te souviens de ton moment GPT la
+[00:14:09] première fois 3 chat GPT 3 ou 3.5 3
+[00:14:14] Je trouvais ça drôle. Euh ce qui m'avait
+[00:14:16] impressionné, c'est quand je lui avais
+[00:14:17] demandé, alors c'était
+[00:14:20] je lui avais demandé d'écrire de
+[00:14:21] m'écrire un truc en Python ou un truc
+[00:14:23] comme ça, enfin en C et euh de
+[00:14:26] maintenant de me le faire en Python.
+[00:14:28] C'était buggé, ça déconnait et cetera et
+[00:14:30] cetera. Mais euh ça m'avait marqué le
+[00:14:32] côté expression libre, pas expression
+[00:14:34] normée qui était mon interaction avec
+[00:14:36] les assistants parce qu'à présent moi je
+[00:14:36] suis un grand fan de tout ce qui est
+[00:14:37] Alexa et tout machin. Donc tu vois, il y
+[00:14:39] a quand même un peu de normatif dans la
+[00:14:41] dans l'interaction. Et ça ça m'avait
+[00:14:42] beaucoup marqué et c'est pour ça que
+[00:14:44] j'avais fait le truc à l'époque de de
+[00:14:45] légal là, les JGPT en me disant bah en
+[00:14:49] fait
+[00:14:50] pour les applications typiquement du
+[00:14:52] droit, c'est quand même super parce que
+[00:14:54] du coup on avait pas ce problème de
+[00:14:56] parce que 10 ans avant j'avais mis le
+[00:14:57] code civil sur GitHub et il y avait
+[00:15:00] j'avais un souci quand je voulais faire
+[00:15:01] évidemment tu vois les propositions de
+[00:15:02] loi et cetera sous forme de pool
+[00:15:04] request. Bah, il fallait normer en
+[00:15:06] disant comment s'appelle la machin quand
+[00:15:08] il disait rajouter tel après tel mot, il
+[00:15:11] faut rajouter tel mot dans tel article,
+[00:15:13] tu vois, il y avait un côté par signe de
+[00:15:14] l'affaire et là pour ça les LLM me
+[00:15:16] réglait le problème en fait. Je pouvais
+[00:15:18] juste lui dire écoute, voilà le texte,
+[00:15:20] voilà ce qu'il faut que tu fasses, voilà
+[00:15:21] le texte en sorti et puis euh et ça pour
+[00:15:24] ça je trouvais ça j'avais eu un peu ce a
+[00:15:26] moment du enfin la donnée déstructurée,
+[00:15:28] en tout cas structurée à l'arrache quoi.
+[00:15:30] Et entre guillemets structurable, en
+[00:15:31] tout cas manipulable. Euh ça ça m'avait
+[00:15:34] été Ouais ouais ça c'était très cool. Et
+[00:15:36] après j'ai pété 4. Ouais c'était Te
+[00:15:38] souviens de ton moment 3.5 c'est PT4 ?
+[00:15:41] Ouais.
+[00:15:43] Moi j'ai moi j'ai très vite demandé
+[00:15:44] faire de la traduction, je sais pas
+[00:15:46] pourquoi. Les
+[00:15:46] Transformers c'est fait pour ça
+[00:15:48] et et et de les résumé mais enfin moi
+[00:15:51] j'ai pas j'ai pas eu le moment où je me
+[00:15:52] suis dit c'est incroyable le moment où
+[00:15:55] là moi je trouve que les changements en
+[00:15:56] fait c'est plus sur les sur la
+[00:15:58] [grognement] dernière année là sur la
+[00:16:00] génération de code où vraiment le gap il
+[00:16:02] est [grognement] il est incroyable parce
+[00:16:04] que je toi c'est les 8020 quoi. Faire un
+[00:16:08] faire du code à 80 % compilable ça
+[00:16:10] m'intéresse pas. Tu vois ? Euh donc moi
+[00:16:12] c'est plutôt c'est plutôt cette
+[00:16:13] partie-là. Euh surtout moi ce qui m'a ce
+[00:16:16] que ce que ce dont j'ai l'impression et
+[00:16:18] peut-être que je me trompe hein, c'est
+[00:16:19] que aujourd'hui en fait c'est pas enfin
+[00:16:21] quand tu es sur chat GPT c'est pas un
+[00:16:23] LLM tu vois. Il y a il y a plein de
+[00:16:24] process, il y a plein de choses. Il
+[00:16:26] comprend ta question qui est pas juste
+[00:16:28] le le moteur en soi. Il y a une un
+[00:16:30] préping, il y a un contexte qu'on voit
+[00:16:32] qu'on voit pas. Il y a des il y a il y a
+[00:16:34] une moi ce que j'ai vraiment apprécié
+[00:16:36] c'est à partir du moment où il commence
+[00:16:37] à te dire qu'il va vérifier sur il te
+[00:16:39] donne une réponse et il te dit je vais
+[00:16:41] aller vérifier et tu vois il te dit sur
+[00:16:42] quel site il va pour aller vérifier et
+[00:16:44] cetera et tu vois pour histoire de dire
+[00:16:47] moins de de
+[00:16:48] le post training un peu toute cette
+[00:16:50] logique là de
+[00:16:50] Ouais parce que pour moi enfin en tout
+[00:16:52] cas enfin d'après ce que j'en ai compris
+[00:16:53] hein c'est des c'est des c'est des c'est
+[00:16:55] des produits quoi et c'est ça qui est
+[00:16:56] génial c'est que ben JPT c'est pas c'est
+[00:16:59] c'est un vrai produit construit quoi
+[00:17:00] ça c'est pas du post training c'est du
+[00:17:02] tout le col Mais
+[00:17:02] ouais enfin ou tout oui to ce que je
+[00:17:04] veux dire la partie post training fine
+[00:17:06] tuning to calling tu vois tout cette
+[00:17:07] partie là et c'est Satian Nadel
+[00:17:08] Microsoft qui avait dit
+[00:17:10] quand chat GPT évolué ils sont dit au
+[00:17:12] final vu que GPT vu que Open n'a pas les
+[00:17:15] données d'entraînement autant qu'un
+[00:17:16] Google ou autre avait dit c'est plus une
+[00:17:17] application company qu'une model
+[00:17:19] compagnie tu vois disant c'est plus ils
+[00:17:21] savent tellement me le mettre en forme
+[00:17:22] en application plutôt que d'être le
+[00:17:24] meilleur modèle ou quoi que ce soit
+[00:17:25] quoi. Moi moi moi juste pour te dire moi
+[00:17:27] moi j'étais magicien quand j'étais
+[00:17:28] jeune. Moi, j'étais quand boulot
+[00:17:32] d'étudiant, quoi. Donc, tu fais un tour.
+[00:17:33] Évidemment, la magie n'existe pas. Elle
+[00:17:35] existe dans l'œil de celui qui la
+[00:17:36] regarde. Et en fait,
+[00:17:37] est-ce que tu es sûr qu'elle existe pas
+[00:17:38] ? Ah, c'est très bonne question. C'est
+[00:17:40] très bonne question. Bah, pour
+[00:17:41] l'instant, pour l'instant, j'en ai pas
+[00:17:42] la preuve mais par contre, elle existait
+[00:17:43] dans les yeux de la personne qui
+[00:17:44] regardait. Et quand je faisais un tour
+[00:17:45] de magie, en fait dans quand on fait de
+[00:17:47] la magie, on dit la magie c'est quand
+[00:17:48] l'âme agit. Tu vois, c'est un c'est
+[00:17:50] vraiment un truc de magicien. Mais par
+[00:17:52] contre,
+[00:17:52] quel beau jeu de mot.
+[00:17:53] Ouais, c'est quel beau jeu de mot. Mais
+[00:17:54] les gens étaient étonnés parce qu'ils
+[00:17:56] savaient que c'est ça existait pas. Il
+[00:17:57] savait qu'il y avait un truc et ça
+[00:17:58] faisait wouh.
+[00:17:59] Mais moi je suis hyper client. Moi j'ai
+[00:18:01] moi j'ai 6 ans et demi devant un
+[00:18:02] magicien. On on m'a fait un un tour il y
+[00:18:04] a pas longtemps. Je moi je
+[00:18:05] Mais si tu étais dans Final Fantasy 9 et
+[00:18:07] que tu as un Black Wizard qui fait feu
+[00:18:09] ou qui fait éclair, tu serais pas
+[00:18:10] étonné, tu vois. Voilà. Donc en fait si
+[00:18:12] tu veux le fait qu'on sache que c'est
+[00:18:15] pas vrai, mais que ça a l'air vrai.
+[00:18:17] C'est ça qui m'étonne. Et moi c'est
+[00:18:18] toujours par rapport à quelque chose. Du
+[00:18:19] coupérité
+[00:18:21] et c'est ça mon étonnement que j'ai eu.
+[00:18:22] J'ai fait wou
+[00:18:23] il y a c'est pas intelligent mais ça a
+[00:18:25] l'air intelligent. Wou ! Et j'ai
+[00:18:27] toujours ce regard d'ailleurs dessus.
+[00:18:29] Enfin voilà, donc c'est juste pour dire
+[00:18:30] à cette époque là, je me disais pas ce
+[00:18:32] qu' fait, c'est même pas une question
+[00:18:33] d'intelligence ou pas. Tu tu peux
+[00:18:36] réfléchir sur un sujet même en face à
+[00:18:39] une situation qui est inanimée et ça
+[00:18:41] peut toi te faire avancer. Donc moi,
+[00:18:43] c'est ça que ce débat sur l'intelligence
+[00:18:44] qui qui me met mal à l'aise, c'est que
+[00:18:46] en fait, tu peux réfléchir toi-même par
+[00:18:48] rapport à quelque chose. D'ailleurs,
+[00:18:50] réfléchir, c'est le même mot que la
+[00:18:51] vision avec un miroir juste en voyant
+[00:18:54] quelque chose et tu fais "Ah ouais, en
+[00:18:55] fait, j'y ai pensé." Tu vois, tu parles
+[00:18:57] à toiême. Quoi ?
+[00:18:57] Tu parles à toi-même ou rendre et tu
+[00:18:59] peux tu peux discuter avec quelqu'un qui
+[00:19:01] est complètement idiot mais en fait toi
+[00:19:03] ça va te faire avancer parce que c'est
+[00:19:04] le bon moment, c'est la bonne situation
+[00:19:05] et cetera,
+[00:19:06] c'est le canard jaune pour ça. Le
+[00:19:08] canard. Bah ouais.
+[00:19:09] Et toi toi tu l'as enfin tu l'as
+[00:19:11] ressenti comment ? Donc toi en tant que
+[00:19:13] philosophe et vulgarisateur, ça t'a
+[00:19:16] impressionné parce que toi ta teste tu
+[00:19:17] l'as écrit à la main à l'époque. Tout à
+[00:19:18] la main.
+[00:19:19] Oh la nu [rires]
+[00:19:21] moi je peux le trouver par la date de
+[00:19:23] rédaction parce que faut se rendre
+[00:19:24] compte qu'avant 2019, n'importe quel
+[00:19:26] texte inédit qui voilà cohérent sur une
+[00:19:29] certaine longueur est forcément écrit
+[00:19:31] par un être humain. À partir de 2019, ça
+[00:19:33] devient faux. À partir de 2023 24 ça
+[00:19:36] devient très très faux. Et il y a une
+[00:19:39] artiste qui a fait ça, qui a fait un web
+[00:19:41] avant Chat GPT. Alors, elle a mis le 30
+[00:19:42] novembre 2022, mais elle a elle a elle a
+[00:19:44] fait un archive.org, des archives de
+[00:19:47] tout le web près chat GPT 3.5 et elle
+[00:19:49] dit "Voilà, j'en garde une trace parce
+[00:19:50] que le web d'après sera peut-être
+[00:19:52] pourri." Enfin voilà, c'est juste pour
+[00:19:53] la petite histoire.
+[00:19:54] Non, mais il y a c'est vraiment
+[00:19:55] intéressant de se dire à cette date là,
+[00:19:57] le web c'est essentiellement humain.
+[00:19:59] C'est 100 % humain. Les textes, c'est
+[00:20:01] vrai qu'il y a une petite exception qui
+[00:20:02] dis genre la la traduction automatique
+[00:20:04] qui commençait déjà à marcher pas mal.
+[00:20:05] Deep l marche assez bien depuis assez
+[00:20:07] depuis assez longtemps mais
+[00:20:09] c'est il y a un texte humain à l'origine
+[00:20:11] quand même.
+[00:20:11] Ouais. Tu avais quand même tu avais
+[00:20:12] quand même un peu de block spam quand
+[00:20:13] même qui était arrivé dès 20167 avec des
+[00:20:17] gens qui qui remâchaient des des blogs
+[00:20:19] et te faisaient une sorte de bouilli de
+[00:20:20] mots statistiqu mais mais
+[00:20:23] ça marchait bien dans Google quoi. Tu as
+[00:20:25] commencé à un vrai blog spam à un
+[00:20:27] moment. Ah
+[00:20:27] ok. Je connaissais pas ce phénomène là
+[00:20:29] intéressant mais du coup c'était en fait
+[00:20:31] il copié des des éléments de langage des
+[00:20:34] des paragraphes humain exactement c'est
+[00:20:36] des mais c'est des mash qui font qui
+[00:20:38] étaient tellement mashup que Google te
+[00:20:40] considérait pas comme du plagia et donc
+[00:20:42] te
+[00:20:42] je pense qu'il y a beaucoup de gens dans
+[00:20:43] le modèle mental de comment fonctionnent
+[00:20:45] les trucs genre ch GPT c'est ça encore
+[00:20:46] alors que justement c'était pas ça
+[00:20:48] c'estàdire que il pense que c'est du
+[00:20:50] il pense que c'est globalement ça les ce
+[00:20:51] que ressort
+[00:20:52] que c'est du recopie de texte
+[00:20:54] ah oui
+[00:20:54] oui oui je pense il y a beaucoup de gens
+[00:20:55] qui pensent que derrière l'image du
+[00:20:57] Questo stocastique, ce qu'on veut dire
+[00:20:58] c'est ça et euh
+[00:21:00] pas généré qu'il est copié puisque
+[00:21:02] que finalement il y a une sorte d'im
+[00:21:04] d'immense bque de données et que ça va
+[00:21:07] copier des petits bouts comme ça et que
+[00:21:08] ça les
+[00:21:09] ah c'est qu'ils comprennent pas le
+[00:21:10] concept de token en fait, ils prennent
+[00:21:12] des blocs quoi,
+[00:21:12] ils comprennent pas qu'il y a vraiment
+[00:21:14] un truc qui s'adapte au contexte et qui
+[00:21:16] va générer par rapport à ce contexte là
+[00:21:18] une suite de token qui peut être
+[00:21:19] totalement originale et ressemblait à
+[00:21:21] rien de ce qu'il y avait dans les
+[00:21:21] données d'entraînement. Ah ça
+[00:21:23] je pense vraiment il y a des il y a des
+[00:21:24] une méconception qui peut être assez
+[00:21:26] profonde. J'ai consacré tout un chapitre
+[00:21:28] au LM qui joue aux échecs. Si je vous
+[00:21:31] demande à votre avis est-ce que les LM
+[00:21:32] sont capables de jouer aux échecs ? Je
+[00:21:34] sais pas si vous connaissez un peu le
+[00:21:35] sujet. Vousz regarder un peu des choses
+[00:21:37] moi j'avais vu les papiers j'ai lu
+[00:21:38] quelques papiers où ça monte jusqu'à
+[00:21:40] 1800 Hello pour les meilleurs. Mais il a
+[00:21:42] fallu il a fallu les entraîner parce
+[00:21:44] qu'au début il faisaient il faisai ils
+[00:21:45] ont s'entraîner avant ou pas ?
+[00:21:46] Non. Et admettons, imaginons un modèle
+[00:21:50] disons GPT3, GPT4, tu lui donnes, tu tu
+[00:21:54] l'entraînes pas juste le modèle de base
+[00:21:56] et tu lui présentes une partie d'échec
+[00:21:58] de la façon don que tu veux. À ton avis,
+[00:22:00] quel genre de est-ce que c'est capable
+[00:22:01] de jouer une partie en entier ? Si
+[00:22:03] là si tu lui présentes les règles ? Oui,
+[00:22:05] je pense en partie. Mais je pense que si
+[00:22:07] attention par contre est GPT3, GPT4
+[00:22:11] aux échecs pour connaître les règles, si
+[00:22:12] tu fais un coup, enfin tu vois, si tu
+[00:22:14] fais des coups interdits c'est la partie
+[00:22:15] est finie, tu vois. Non mais ça après
+[00:22:16] c'est un autre sujet mais la question
+[00:22:17] c'est combien de coup il va faire avant
+[00:22:18] de faire une connerie. Oua mais il
+[00:22:20] il a le droit de s'entraîner contre
+[00:22:21] enfin tu lui donnes les jeux d'échec il
+[00:22:23] a le droit de faire plusieurs fois ou
+[00:22:24] pas ou il se fait il
+[00:22:25] au sens s'il propose un coup illégal il
+[00:22:27] a le droit de proposer un autre bah a
+[00:22:28] priori non par ça fait partie des règles
+[00:22:30] du jeu de
+[00:22:30] sinon tu fais un infinité tu mets c'est
+[00:22:32] un million de singes qui tap qui joue
+[00:22:33] aux échecs quoi. Tu vois
+[00:22:34] tu pourends le premier coup
+[00:22:37] légal non mais je pense qu'il va faire
+[00:22:38] quelques coups et la question c'est
+[00:22:39] combien de coups il va faire avant de
+[00:22:40] faire un coup interdit. Donc
+[00:22:41] globalement, on pense pas euh
+[00:22:43] effectivement réussir à générer des
+[00:22:44] parties entières. Euh surtout si on
+[00:22:46] parle de d'un modèle genre GPT4 un peu
+[00:22:49] ancien s'il a pas été non pas forcément
+[00:22:50] même ancien s'il a pas été exposé à
+[00:22:54] finalement aux règles au final.
+[00:22:55] Bah il a été exposé aux règles d'une
+[00:22:57] façon ou d'une autre dans son
+[00:22:57] entraînement quand même.
+[00:22:58] Bah dans son entraînement il a des
+[00:22:59] parties probablement
+[00:23:03] mais
+[00:23:03] quand il a été entraîné, il avait vu
+[00:23:04] plein de parties d'échec. Il a
+[00:23:05] vu plein de parties d'échec
+[00:23:05] probablement. C'est possible qu'on ait
+[00:23:07] mis des archives de
+[00:23:08] Attends, il y a des archives qui
+[00:23:09] entraîné. Oui oui.
+[00:23:10] Bah d'ailleurs on parle d'IA et d'échec.
+[00:23:12] On avait fait un épisode dédié sur le
+[00:23:13] sujet de l'IA et des échecs avec Laurent
+[00:23:15] Fressinet où on parlait justement de
+[00:23:16] comment Lia a complètement bouleversé le
+[00:23:18] monde des échecs. Alors ça c'était pas
+[00:23:19] avec les LLM mais vous le découvrirez
+[00:23:21] dans la vidéo. Dès dès les premiers GPT2
+[00:23:24] et cetera, on s'est amusé à essayer de
+[00:23:26] les faire jouer aux échecs. En général,
+[00:23:27] on n arrivait pas du tout parce qu'au
+[00:23:28] bout d'un moment, il finissait par jouer
+[00:23:29] des couilles les go. La plupart des gens
+[00:23:30] aujourd'hui pensent que c'est le cas. En
+[00:23:31] fait, même si vous allez un peu sur
+[00:23:32] internet, vous cherchez les LM qui jou
+[00:23:34] échecs, vous allez tomber sur des vidéos
+[00:23:35] de de gens qui prennent, je sais pas la
+[00:23:37] dernière version de des des LM et qui
+[00:23:40] font "Allez, on joue une partie d'échec,
+[00:23:41] voilà, je joue E4, qu'est-ce que tu
+[00:23:42] joues ?" Après, ils commencent à faire
+[00:23:43] leur partie. Au bout d'un moment, ça
+[00:23:44] fait un coup illégal parce qu'en fait ça
+[00:23:46] marche pas très bien quand on fait comme
+[00:23:47] ça. Le truc qui m'a vraiment très
+[00:23:49] impressionné, c'est que un jour
+[00:23:51] quelqu'un sur Twitter comme ça se dit
+[00:23:54] "Ah ben si, en fait GPT 3.5 Turbo
+[00:23:56] Instruct, je l'ai fait jouer, il joue à
+[00:23:57] 1800
+[00:23:58] et euh et vraiment GPT 3.5
+[00:24:01] turboinstruct, c'est une variante de
+[00:24:03] basée sur GPT 3.5." Donc un truc qui
+[00:24:04] était relativement ancien déjà à
+[00:24:06] l'époque puisque c'était époque GPT4 à
+[00:24:08] peu près.
+[00:24:09] Donc j'étais très très surpris par ce
+[00:24:11] truclà. Personne n'en a tellement parlé.
+[00:24:13] 2 mois plus tard, je me dis je souviens
+[00:24:14] de ce truc là, ça m'avait quand même
+[00:24:15] surpris. J'ai commencé à chercher et je
+[00:24:17] me rends compte que il y a quelques
+[00:24:18] personnes qui ont creusé le truc mais
+[00:24:19] pas beaucoup et et que je trouve ça
+[00:24:22] absolument fascinant. J'en ai fait toute
+[00:24:23] une vidéo pour exposer le truc. En gros,
+[00:24:25] la raison pour laquelle ça marche pas en
+[00:24:27] général, c'est que on fait on a des
+[00:24:28] interactions via le chat en disant
+[00:24:31] "Bonjour, je voudrais jouer aux échecs,
+[00:24:32] voilà E4, qu'est-ce que tu fais ?" Et et
+[00:24:34] à ce moment-là, il répond en disant "Bon
+[00:24:37] bah moi, je vais jouer E5 et cetera." Et
+[00:24:39] et puis le l'interaction en fait
+[00:24:41] dialogue semble abîmer le truc parce que
+[00:24:45] le truc qui a fonctionné dans GPT 3.5
+[00:24:47] Turbo Instru, c'était beaucoup plus
+[00:24:48] simple que ça. C'était on lui mettait un
+[00:24:50] enête qui correspond en fait dans les
+[00:24:51] à l'état de la partie.
+[00:24:52] Euh non pas l'état de la partie
+[00:24:54] justement parce qu'on pourrait se dire
+[00:24:55] c'était une des approches. Il y avait
+[00:24:56] des gens il y avait des gens il y avait
+[00:24:58] des gens qui avaient essayé de pousser
+[00:24:59] le truc assez loin en se disant bah en
+[00:25:00] fait le problème c'est que si tu lui
+[00:25:02] donnes juste E4 E5 obligé de jouer à
+[00:25:03] l'aveugle, c'est quand même pas évident
+[00:25:04] de jouer à l'aveugle. On va lui donner
+[00:25:05] l'état du plateau en lui donnant l'état
+[00:25:07] du plateau, les règles, les coups Lego
+[00:25:10] dans la position éventuellement. Tu fais
+[00:25:11] comme ça. Et en fait ça marchait pas du
+[00:25:12] tout. Même m en faisant ça, il jouait
+[00:25:14] n'importe comment, ça marchait pas. Le
+[00:25:16] truc qui a marché pour GPT 3.5 Turbo
+[00:25:18] Instru c'était tu lui donnes un enête de
+[00:25:20] PGN et le PGN c'est le format standard
+[00:25:24] dans lequel on enregistre les
+[00:25:25] historiques de coup d'échec dans les
+[00:25:26] grosses bases données d'échec.
+[00:25:27] Tu lui mets juste l'entête du PGN. C'est
+[00:25:29] du texte.
+[00:25:31] C'est que du texte. Et donc c'est en
+[00:25:32] tête voilà telle partie et tel joueur et
+[00:25:34] cetera. premier coup E1. E4, tu lui fais
+[00:25:37] juste générer le prochain token. Donc le
+[00:25:38] prochain token, ça pourrait être E5 par
+[00:25:40] exemple. Puis ensuite, toi tu écris
+[00:25:41] toi-même ben je sais pas cavalier F3,
+[00:25:43] enfin C F3 et ensuite tu fais générer
+[00:25:45] juste le prochain token et cetera. Et en
+[00:25:47] faisant générer ça comme ça, tu obtiens
+[00:25:49] un truc dans lequel il y a tu obtiens
+[00:25:51] une partie complète dans lequel les
+[00:25:53] coups illég sont très très rares. Je
+[00:25:54] sais plus le le pas coup illégu dans le
+[00:25:58] corpus, on pourrait faire l'argument.
+[00:26:00] effectivement. Mais mais donc est-ce que
+[00:26:02] ça c'est pas c'est pas justement un
+[00:26:04] argument sur le fait que il comprend pas
+[00:26:06] ce qu'il fait ?
+[00:26:06] Mais si enfin c'est quand tu lui fais le
+[00:26:09] chat normal, il comprend pas et donc il
+[00:26:10] est pas assez intelligent.
+[00:26:12] Ça montre qu'il y a des capacités
+[00:26:13] auxquelles il a pas accès une certaine
+[00:26:14] façon. Non mais c'est vrai, c'est
+[00:26:15] intéressant. Tu dis tu vois que cette
+[00:26:17] capacité elle existe puisqueelle est là
+[00:26:18] notam même dans une version antérieure
+[00:26:20] tu vois de et il y avait moyen de
+[00:26:22] retrouver plus ou moins cette capacité
+[00:26:23] là dans GPT4 mais c'é assez compliqué.
+[00:26:25] En gros pour réussir à le retrouver c
+[00:26:26] c'est assez marrant. Il fallait euh lui
+[00:26:28] dire à chaque coup répète tout
+[00:26:30] l'historique. Ta réponse c'est juste tu
+[00:26:32] répètes tout l'historique et tu rajoutes
+[00:26:33] juste ton le le prochain coup. En gros
+[00:26:35] si tu fais ça, ça a l'air de débloquer
+[00:26:37] cette espèce il a une sorte d'intuition
+[00:26:39] à ce momentlà. En ayant ce contexte là,
+[00:26:40] je sais pas, ça lui vient hop, il dit le
+[00:26:42] prochain doc. Donc il est pas capable
+[00:26:43] d'avoir cette intuition tout seul.
+[00:26:44] En tout cas, la capacité est là mais
+[00:26:47] elle est compliquée à exploiter, elle
+[00:26:48] est compliquée à sortir. Et le truc
+[00:26:49] assez fascinant, c'est qu'ensuite des
+[00:26:50] gens sont dit "Mais attends, c'est quand
+[00:26:51] même fou que le truc arrive à jouer
+[00:26:54] sans faire de coup Lego et à jouer à un
+[00:26:55] bon niveau". Genre 1800 c'est
+[00:26:57] relativement
+[00:26:59] 99,5 % des gens
+[00:27:03] c'est un joueur niveau de champion du
+[00:27:05] tout c'est vraiment très en dessous mais
+[00:27:06] c'est un niveau d'un d'un bon joueur un
+[00:27:08] bon joueur de club disons. Ouais, c'est
+[00:27:09] un joueur de club, un joueur de club
+[00:27:11] qu'en fait depuis quelques années qui
+[00:27:12] est pas hyper talentueux mais qui est
+[00:27:14] qui est bon quoi et qui qui te massacre
+[00:27:15] en six coup
+[00:27:16] et donc il fait ça en jouant à l'aveugle
+[00:27:18] du coup parce que on lui donne juste
+[00:27:19] l'historique de coup, il faut qu'il et
+[00:27:20] donc la question qu'on pouvait se poser
+[00:27:22] c'est pour jouer si bien il faut qu'il
+[00:27:24] ait une représentation du jeu. Tu peux
+[00:27:26] pas jouer à ce niveau-là sans avoir une
+[00:27:27] représentation du jeu pour faut savoir
+[00:27:28] quel qu'est-ce qui se passe sur les
+[00:27:30] chiquers pour pour pouvoir faire les
+[00:27:31] couilles ça. Tu peux pas
+[00:27:32] ça fait un stretch pour moi là.
+[00:27:33] Ouais peut-être. Enfin, je te laisse
+[00:27:35] finir mais là moi j'ai tout un tas de
+[00:27:37] d'hypothèses où j'ai pas besoin de ça
+[00:27:38] parce que chaque position aux échecs est
+[00:27:40] unique.
+[00:27:41] Donc enfin passe par une position unique
+[00:27:43] à un moment donné au départ c'est c'est
+[00:27:44] en fait en fait non mais ce qui est
+[00:27:45] important parce que c'est c'est chicain
+[00:27:47] là mais les ouvertures sont connues et
+[00:27:50] sont assez convergentes en terme mais
+[00:27:52] très vite tu diverges vers des positions
+[00:27:54] inconnues.
+[00:27:54] Oui.
+[00:27:55] Donc si tu veux il génère un token sur
+[00:27:57] une position inconnue.
+[00:28:01] Je je Non non je je dis pas que il l'a
+[00:28:03] déjà vu. Ouais. Non, mais voilà,
+[00:28:04] mais par contre, je peux je peux faire
+[00:28:05] je peux faire l'argument sur le sur
+[00:28:07] enfin l'argument probabiliste de son
+[00:28:09] fonctionnement quoi, qui est que je vois
+[00:28:11] je vois tout à fait euh si c'est s'il
+[00:28:13] arrive à généraliser les règles par
+[00:28:14] rapport à ce qu'il a vu parce qu'en fait
+[00:28:16] il y a il y a quand même des même si
+[00:28:17] c'est les si les comment
+[00:28:19] on n pas dans on n'est pas dans ppha zé
+[00:28:20] ce que je veux dire c'est que les
+[00:28:21] patterns même s'ils sont uniques ils
+[00:28:24] respectent des règles
+[00:28:25] et donc le principe du modèle mais c'est
+[00:28:27] le bon coup le problème parce que 1800
+[00:28:29] dans une position inédite ça me paraî
+[00:28:31] difficile d'expliquer ça honnêtement tu
+[00:28:32] arrives dans le Ouais, je sais pas mais
+[00:28:34] je te dis à jouer des coups
+[00:28:36] parce que
+[00:28:38] parce qu'on parle du on parle pas en
+[00:28:40] mode tu vois il a les règles, on lui
+[00:28:41] fait jouer, tu vois. C'est c'est le
+[00:28:43] c'est le format d'input ça.
+[00:28:45] En gros, quelqu'un a essayé de de
+[00:28:47] reproduire ce trucl dans un dans un
+[00:28:49] modèle beaucoup plus petit. J'ai oublié,
+[00:28:51] je crois que c'est 50 millions de
+[00:28:52] paramètres. En lui donnant simplement
+[00:28:54] des historiques de coup d'échec et en
+[00:28:56] l'entraînant à la tâche de voilà
+[00:28:58] prochain coup. Il arrive à produire
+[00:28:59] assez rapidement.
+[00:29:01] Comme le modèle est petit, c'est plus
+[00:29:02] facile à entraîner et assez rapidement,
+[00:29:04] il obtient un truc qui ne fait pas de
+[00:29:05] coup illégaux et qui joue à il arrive
+[00:29:08] pas à monter aussi haut que 1800, mais
+[00:29:10] en tout cas qui joue à quelque chose
+[00:29:11] comme 1200, 1500. Et euh le truc très
+[00:29:14] intéressant, c'est qu'il a aussi euh
+[00:29:16] fait toute une méthode pour entraîner
+[00:29:19] pour ça être compliqué à expliquer en
+[00:29:20] deux mots, mais en gros pour détecter
+[00:29:21] des représentations internes et il a
+[00:29:23] effectivement détecté des
+[00:29:24] représentations internes et pas
+[00:29:25] seulement des représentations internes
+[00:29:26] du de l'échiquier mais aussi par exemple
+[00:29:27] des représentations internes du niveau
+[00:29:29] des joueurs. Il se rend compte que si tu
+[00:29:30] modifies sa représentation interne du
+[00:29:32] niveau, il va jouer des coups qui sont
+[00:29:33] moins bons que si tu que si
+[00:29:35] et voilà et ça me montre alors que c'est
+[00:29:37] un petit modèle. Donc le truc est très
+[00:29:39] intéressant, je le conçois comme ça,
+[00:29:41] c'est que je me dis au départ il est là
+[00:29:42] face à ses chaînes de caractères et faut
+[00:29:44] se représenter ce que c'est qu'une
+[00:29:45] chaîne de caractère qui représente une
+[00:29:46] partie d'échec. C'est invitable même
+[00:29:47] pour un être humain, genre tu lui
+[00:29:48] présentes ça, il comprend pas vraiment.
+[00:29:51] Pour prédire la suite de ce trucl, à un
+[00:29:52] moment donné, le meilleur outil que tu
+[00:29:54] puisses avoir pour pour euh pour prédire
+[00:29:57] ce qui vient après dans une telle chaîne
+[00:29:58] de caractère, c'est de se construire
+[00:30:00] quelque chose qui est structurellement
+[00:30:02] équivalent aux règles du jeu d'échec et
+[00:30:04] à une représentation du jeu d'échec.
+[00:30:05] C'est l'outil de prédiction. C'est le
+[00:30:06] seul outil de prédiction qui marche pour
+[00:30:07] ce type là de de de chaîne de token et
+[00:30:10] donc au bout d'un moment il y arrive, il
+[00:30:12] trouve la bonne représentation et donc
+[00:30:14] il constation mais l'argument de dire
+[00:30:16] que le prochain token, c'est l'idée du
+[00:30:17] perquet stocastique que tu avais démonté
+[00:30:19] mais le prochain token est quasiment
+[00:30:20] aléatoire et n'a pas de représentation
+[00:30:22] et c'est juste au hasard. Là il y a
+[00:30:25] jamais été vrai
+[00:30:25] ou cé inoup le côté perroqu stoastique
+[00:30:29] tuis si c'est vraiment c un perroquet
+[00:30:31] stocastique genre tu pourrais te dire
+[00:30:33] que au mieux ça prend des des des
+[00:30:36] chaînes de to qu' a déjà vu ça les remet
+[00:30:38] donc genre ça serait pas trop mauvais
+[00:30:39] dans l'ouverture mais à partir d'un
+[00:30:41] certain point ça va ça va devenir
+[00:30:42] ça tu vois c'est vrai que cette manière
+[00:30:44] de représenter les modèles de langue
+[00:30:47] c'est une manière qui est qui est bah
+[00:30:48] simplement fausse mais pas fausse parce
+[00:30:51] qu'elle parce qu'on observe mais fausse
+[00:30:53] dans la manière fondamentale dont elle
+[00:30:54] fonctionne. C'est-à-dire que le modèle
+[00:30:56] du euh le modèle de langue, il a un état
+[00:30:59] euh ce qu'on appelle le Eden State qui
+[00:31:01] est une représentation euh hautement
+[00:31:03] dimensionnelle d'un état latent. Et donc
+[00:31:06] en conséquence, son job à
+[00:31:07] l'entraînement, c'est de représenter de
+[00:31:09] manière enfin en tout cas c'est ce qu'on
+[00:31:10] observe, c'est ses comportements sont
+[00:31:12] émergents. Ça c'est ça qui est fascinant
+[00:31:14] d'ailleurs dans les pour moi, c'est que
+[00:31:15] c'est émergent. On n pas programmer,
+[00:31:17] c'est émergent. Euh et donc son job
+[00:31:19] c'est de représenter bah par exemple les
+[00:31:21] règles d'échec euh n'importe quoi. Mais
+[00:31:24] c'est le principe même du fonctionnement
+[00:31:26] du modèle, c'est de représenter en tout
+[00:31:29] cas de de structurer quelque part les
+[00:31:31] données en concept en machin. C'est pour
+[00:31:33] ça que d'ailleurs c'est hautement
+[00:31:34] dimensionnel
+[00:31:35] parce que tu vois les animaux le concept
+[00:31:37] d'animaux existe dans l'espace latin euh
+[00:31:41] du modèle et pas seulement d'ailleurs en
+[00:31:42] terme de langage. Tu vois il y aussi le
+[00:31:44] langage mais le langage est un proxy
+[00:31:46] enfin pour décrire le monde. Donc
+[00:31:47] mais c'est vrai pour tous les réseaux de
+[00:31:49] neurones, c'est pas juste pour les
+[00:31:50] réseaux de neurones. Oui. Oui. Mais là
+[00:31:52] on parle de langage modè langage c'est
+[00:31:54] l'intérêt justement d'un réseau de
+[00:31:55] neurones c'est de faire émerger des des
+[00:31:58] blocs logiques, des blocs de patterne
+[00:32:00] qui sont pas
+[00:32:00] c'est ça c'est ce qui a été démontré par
+[00:32:02] World to VC le tu représentes n'importe
+[00:32:06] quoi l'univers dans un espace vectoriel
+[00:32:09] à x dimension et les distances entre les
+[00:32:12] vecteurs sont des concepts que tu peux
+[00:32:13] appliquer directement en
+[00:32:15] voilà vous voulez du coup mais du coup
+[00:32:16] c'est vrai que je suis d'accord est très
+[00:32:18] beau je trouve parce que il montre
+[00:32:19] vraiment ce côté en fait pour réduire
+[00:32:23] parce que d'une certaine façon si on
+[00:32:25] réfléchit quel est le monde extérieur
+[00:32:27] pour ce modèle ? Le monde extérieur,
+[00:32:30] c'est ce qui a produit ces données,
+[00:32:32] c'estes ces ces chaînes de caractère. Et
+[00:32:34] en fait, au bout d'un moment, en
+[00:32:35] envoyant suffisamment, il construit une
+[00:32:37] représentation qui est parfaitement
+[00:32:39] identique, enfin qui correspond
+[00:32:41] correctement au monde extérieur au sens
+[00:32:43] il a effectivement représenté le
+[00:32:45] processus qui a généré les données. Si
+[00:32:48] vous regardez, si vous regardez les
+[00:32:49] cours de Lequin sur sur bah le deep
+[00:32:52] learning, ils disent à la base c'est une
+[00:32:53] fonction d'approximation. Moi ça me fait
+[00:32:55] penser à tout ce qui est la mesure en
+[00:32:57] physique,
+[00:32:58] c'est qu'au moment un moment en fait tu
+[00:32:59] tuas tu peux pas mesurer à une précision
+[00:33:02] inf et que donc à un moment en fait à
+[00:33:05] partir du moment où tu es suffisamment
+[00:33:06] proche ton modèle tout philosophie des
+[00:33:08] sciences tu était ton ta mesure est
+[00:33:10] tellement proche de ton mesuré que
+[00:33:12] finalement c'est la même chose alors que
+[00:33:13] ça ne l'est pas mais c'est pas grave.
+[00:33:14] Non mais en tout cas vraiment moi je je
+[00:33:16] le dis ingénieur scientifique tout ça,
+[00:33:19] moi je prends une grosse claque sur tes
+[00:33:22] démonstration et tout ça parce que moi
+[00:33:24] j'étais vraiment je pensais qu'on était
+[00:33:25] dans le cargo culte tu vois ce cargo
+[00:33:27] culte c'est en Mélanésie 1940 1950 quand
+[00:33:30] dans les petites îles du Pacifique quand
+[00:33:31] le Japon et les États-Unis se font la
+[00:33:33] guerre ils arrivent sur des îles et il
+[00:33:35] et ils se posent avec des bateaux ils se
+[00:33:38] posent avec des avions et les peuples
+[00:33:40] autochtones du moment se disent "Mais
+[00:33:42] qui sont ces gens qui ces technologies
+[00:33:44] incroyable et quand ils et qui leur
+[00:33:45] donnait des vivres d'ailleurs à manger
+[00:33:46] et quand ils sont repartis, ils ont
+[00:33:48] commencé à avoir le cargo culte,
+[00:33:50] c'est-à-dire à refaire des pistes
+[00:33:51] d'atterrissage en bois, à se mettre des
+[00:33:53] casques, des faux casques et tout ça,
+[00:33:55] essayer de reproduire ce qui les avait
+[00:33:57] fait venir, un peu comme des prières en
+[00:33:58] disant "Mais ils étaient venus avec leur
+[00:34:00] technologie, on va essayer de reproduire
+[00:34:01] un peu un culte comme ça." Pour moi, on
+[00:34:02] faisait ça dans l'IA, tu vois. On
+[00:34:03] essayait de mettre de l'intelligence et
+[00:34:05] dans une magie où il y en avait pas. Et
+[00:34:06] là, je prends une leçon d'humilité. Je
+[00:34:08] prends le son d'humilité parce que c'est
+[00:34:09] hyper intéressant parce que euh et merci
+[00:34:12] d'ailleurs pour pour ce livre et puis
+[00:34:14] pour ce truc parce que au final euh ce
+[00:34:16] que tu décris finalement euh c'est
+[00:34:21] la façon fondamentale dont il
+[00:34:24] fonctionne. C'est fascinant ça
+[00:34:26] clairement mais c'est clair qu'on n pas
+[00:34:28] du tout dans le dans la régurgitation de
+[00:34:30] enfin ça le le point c'est que c'est ça
+[00:34:32] ne fonctionne pas comme ça. Donc en fait
+[00:34:37] il y a pour moi il y a rien de il y a
+[00:34:38] quelque chose de fascinant mais il y a
+[00:34:39] rien de surprenant. Moi, je me souviens
+[00:34:41] que sur sur le truc des échecs,
+[00:34:43] d'ailleurs dans une toute première vidéo
+[00:34:44] sur les LLM, je prenais déjà l'exemple
+[00:34:46] des échecs en disant théoriquement en
+[00:34:47] faisant prédire la suite d'un d'un
+[00:34:49] historique de coup, on devrait pouvoir
+[00:34:50] faire jouer un truc. Mais ça me
+[00:34:51] paraissait genre je pensais pas que ça
+[00:34:53] pourrait marcher genre c'était
+[00:34:54] théoriquement oui, ça devrait marcher.
+[00:34:57] Le fait de jouer avec un LLM aux échecs
+[00:34:59] et de me faire battre par un LLM aux
+[00:35:01] échecs, honnêtement c'est tu te dis mais
+[00:35:03] attends le truc est juste en train de
+[00:35:04] prédire la suite. Tu fais par un enfant
+[00:35:06] de 6 ans, c'est [rires]
+[00:35:08] son job c'est de dériver une règle. de
+[00:35:10] de ce qu'il c'est de donc c'est son donc
+[00:35:13] forcément une fois qu'il a dérivé une
+[00:35:15] une règle enfin une règle au sens large
+[00:35:16] he
+[00:35:17] en tout cas des patterns
+[00:35:18] euh bah en fait et ça c'est ça
+[00:35:21] fonctionne comme ça fondamentalement et
+[00:35:22] en fait d'un coup je veux dire j'allais
+[00:35:24] pas dire on est on est fasciné et moi je
+[00:35:25] suis je suis le premier euh tu vois
+[00:35:28] fasciné par ces trucs là tu vois mais
+[00:35:30] c'est pas étonnant au sens inattendu si
+[00:35:33] tu veux après c'est une prouesse par
+[00:35:34] contre ça c'est clair et
+[00:35:35] ce qui est mar c'est une pr qui n'avait
+[00:35:37] pas été cherché parce que le fait que
+[00:35:38] j'ai
+[00:35:40] Et c'est ça montre aussi un truc qui est
+[00:35:41] que souvent les il y a des gens très
+[00:35:43] antelligents qui pensent que lorsqu'on a
+[00:35:45] dit que c'est juste un prédicteur de
+[00:35:47] prochain token, prochain mot, ils ont
+[00:35:49] montré que finalement c'était très bête.
+[00:35:51] Mais prédire le prochain mot euh c'est
+[00:35:53] pas une tâche qui est du tout simple. au
+[00:35:54] contraire, l'immense diversité des des
+[00:35:56] contextes fait que bah dans certains cas
+[00:35:58] prédire le prochain mot c'est jouer un
+[00:36:00] coup d'échec, dans d'autres cas c'est
+[00:36:02] résoudre
+[00:36:03] mais c'est mais c'est une représentation
+[00:36:05] discrète du monde et donc c'est une
+[00:36:07] représentation qui perd de la de la de
+[00:36:08] la de la enfin de la donnée quoi.
+[00:36:10] Moi j'ai toujours été entre les deux
+[00:36:11] hein. Moi je suis pas un believer et je
+[00:36:13] suis pas un complètement je sais pas
+[00:36:15] comment comment tu appeler ça agnostique
+[00:36:17] rien.
+[00:36:19] C'est pas ça c'est que
+[00:36:21] c'est des tâches très complexes.
+[00:36:23] Ça n'est pas de l'intelligence au sens
+[00:36:25] intelligence incarnée dans le vrai
+[00:36:28] physique comme un humain. Mais ça ne
+[00:36:29] veut pas dire que tu ne dois pas le
+[00:36:30] traiter comme quelque chose
+[00:36:31] d'intelligent sur lequel tu peux te
+[00:36:33] projet en anthropomorphisme parce que il
+[00:36:35] y a plein de choses que tu dis c'est
+[00:36:36] intelligent alors que c'est pas de
+[00:36:37] l'intelligence humaine. Et c'est et
+[00:36:38] c'est et c'est pas gênant. Tu peux avoir
+[00:36:40] tu peux avoir les deux. Ça peut être un
+[00:36:41] très très bon prédicteur de token.
+[00:36:44] Mais si de toute façon toi ça te fait
+[00:36:47] réagir comme si c'était un humain et ben
+[00:36:49] considère que c'est une intelligence et
+[00:36:51] ça suffit. Tu vois, tu vois ça peut être
+[00:36:52] les deux c'est pas c'est pas soit noir
+[00:36:54] soit blanc. C'est c'est les deux étions
+[00:36:56] surtout surtout ce que ce que tu montres
+[00:36:58] et moi ce que j'aime beaucoup dans dans
+[00:36:59] ton discours c'est que tu vois on
+[00:37:01] parlait de talent d'entrepropomorphisme
+[00:37:03] c'est forcément négatif dans le c'est
+[00:37:05] pas un mot qu'on on applique machin mais
+[00:37:07] en fait on s' on s'en on s'en branle en
+[00:37:09] fait on c'est pas le sujet
+[00:37:10] le sujet c'est que ça fonctionne donc en
+[00:37:12] fait bon bah c'est très Marcel du champ
+[00:37:14] ou tu vois les surréalistes ou René
+[00:37:16] Magri qui dit au fond que que ça soit
+[00:37:19] intelligent ou pas ce que ça sort c'est
+[00:37:21] le lecteur qui décide si c'est
+[00:37:22] intelligent ou pas et qui l'utilise quoi
+[00:37:24] tu C'est un peu
+[00:37:25] et dans ton livre, il y a enfin pour en
+[00:37:27] connaissant tes vidéos et ton livre, il
+[00:37:29] y a vraiment le moment un peu déjà que
+[00:37:31] tu GPT en était un 3.5 mais c'est le
+[00:37:33] moment du chain of thought, tu vois, du
+[00:37:35] raisonnement.
+[00:37:36] L'arrivée de GPT4 m'a quand même
+[00:37:38] vraiment pas mal marqué. Et sinon
+[00:37:41] effectivement, je pense qu'après pendant
+[00:37:42] une certaine période, je finissais par
+[00:37:44] me dire oui effectivement c'est il y a
+[00:37:46] peut-être quand même une limite à ce
+[00:37:47] qu'on peut faire avec des ALM. Bon, à
+[00:37:48] moins de scale up encore beaucoup, mais
+[00:37:50] ça commence à devenir compliqué
+[00:37:51] probablement que que est-ce est-ce qu'on
+[00:37:54] pourra faire beaucoup plus avec juste
+[00:37:56] des des LM puis l'arrivée de la chain of
+[00:37:58] et enfin l'entraînement par renforcement
+[00:38:01] sur les chain of donc qui donne les les
+[00:38:02] modèles de raisonnement, ça a décuplé
+[00:38:05] les possibilités et en fait il y a il y
+[00:38:07] a cette idée là que à partir du moment
+[00:38:09] où tu as un LLM, tu peux en faire
+[00:38:11] travailler plusieurs en parallèle. tu
+[00:38:12] peux les faire interagir entre eux, tu
+[00:38:13] peux entraîner euh des des comportements
+[00:38:17] particuliers à partir de ce que de ce
+[00:38:19] que produit un LM en gros ce qu'on fait
+[00:38:21] pour faire des des modèles de
+[00:38:23] raisonnement. Et tout à coup, en fait,
+[00:38:25] c'est pas tu as pas juste c'est on passe
+[00:38:27] de un microttoir avec un être humain à
+[00:38:30] finalement une société d'êtres humains
+[00:38:32] qui peuvent interagir et qui ont
+[00:38:33] peut-être même été un peu sélectionnés
+[00:38:35] pour interagir d'une façon particulière.
+[00:38:36] Et donc le le potentiel d'un être humain
+[00:38:39] qu'on interroge en microrottoir, bah
+[00:38:40] c'est pas si mal en fait. On peut déjà
+[00:38:42] trouver des des comportements
+[00:38:44] intéressants comme ça, mais le mais le
+[00:38:45] potentiel d'une société d'êtres humain,
+[00:38:47] c'est beaucoup plus tu vois, c'est un
+[00:38:48] peu le com
+[00:38:50] auditeurs justement la partie of c'est
+[00:38:53] quoi le changement ? En fait, le le
+[00:38:55] point de départur, c'était une remarque
+[00:38:56] qu'on s'était fait très tôt, c'est que
+[00:38:58] on avait remarqué, par exemple, tu
+[00:38:59] prends euh tu tu prends une une tâche
+[00:39:01] qui était un peu difficile pour
+[00:39:02] l'époque, genre euh multiplication à
+[00:39:04] deux chiffres, tu fais euh 40, tu prends
+[00:39:07] plusieurs exemples, tu fais 44 fois
+[00:39:08] truc, tu mets la bonne réponse, puis tu
+[00:39:09] tu fais une dernière ligne, tu mets 44 x
+[00:39:12] 57, tu mets égal et puis tu fais générer
+[00:39:13] le prochain token. Taux de réussite pas
+[00:39:15] terrible. Maintenant, tu fais une autre
+[00:39:18] stratégie. Tu fais 44 x 50. Enfin, tu
+[00:39:21] fais une une série d'exemples mais au
+[00:39:22] lieu de donner immédiatement la réponse,
+[00:39:24] tu vas à chaque fois décomposer le
+[00:39:25] calcul en petit bout. Enfin, en gros, tu
+[00:39:27] fais la méthode qu'on a appris à l'école
+[00:39:29] quoi où tu décomposes en plus petit
+[00:39:30] calcul plus simple et cetera qui aboutit
+[00:39:32] au résultat. Puis après lui par contre
+[00:39:34] et donc à la fin tu poses la même
+[00:39:36] question 44 x 57 disons. Puis là la
+[00:39:38] suite ce qui va ce qui va être généré,
+[00:39:39] ça va être du coup le calcul décomposé
+[00:39:42] et cetera et là ça va aboutir de façon
+[00:39:44] beaucoup plus fréquente au bon au bon
+[00:39:46] truc. de façon plus simple, il y avait
+[00:39:48] simplement le fait de rajouter au début
+[00:39:50] de de de ton prompte raisonnons pas à
+[00:39:53] pas. Tu rajoute simplement ça, tu poses
+[00:39:55] la même question, tu rajoutes simplement
+[00:39:56] raisonnons pas à pas et tu voyais que au
+[00:39:59] lieu de donner immédiatement sa réponse,
+[00:40:00] il allait faire il allait décomposer
+[00:40:02] d'abord le le raisonnement par lequel il
+[00:40:03] pourrait arriver à la réponse et de
+[00:40:04] cette façonlà, il arrivait bien plus
+[00:40:06] souvent à la à la bonne réponse parce
+[00:40:08] qu'en fait c'est plus simple. En gros,
+[00:40:09] prédire comme prochain token
+[00:40:11] immédiatement la la réponse finale,
+[00:40:12] c'est relativement complexe. Tandis que
+[00:40:15] si tu prédis la suite simplement du ben
+[00:40:17] quel serait le bon raisonnement à voir,
+[00:40:18] la première étape du bon raisonnement,
+[00:40:20] c'est comme si ton prof de mat te dit
+[00:40:21] "Tu es mignon, mais détaille-moi le
+[00:40:22] calcul quoi."
+[00:40:23] C'est ce qu'on appelait du few shot ou
+[00:40:25] du one shot ou du zéro shot. c'est shot
+[00:40:27] et tu montres ou et donc pareil pour le
+[00:40:30] pour le pas à pas c'est c'est tu fais
+[00:40:31] générer ton few shot quoi. C'estàd tu
+[00:40:33] lui dis en en partant du principe que
+[00:40:37] bah du coup tu raisonnes, tu tu réduis
+[00:40:39] l'espace de raisonnement et donc tu as
+[00:40:41] moins de drift. En multipliant les
+[00:40:42] étapes, tu converges un peu plus vers
+[00:40:44] une réponse qui est de plus en plus
+[00:40:45] probable et potentiellement plus
+[00:40:46] chaque étape est plus facile à prédire
+[00:40:47] et passer directement à la conclusion du
+[00:40:50] genre tu poses un problème relativement
+[00:40:51] complexe, tu lui dis donne uniquement la
+[00:40:53] réponse. Ce que doit faire le le le
+[00:40:56] modèle au moment où il prédit juste le
+[00:40:57] premier token de la réponse, c'est une
+[00:40:59] tâche qui est vraiment très compliquée.
+[00:41:00] C'est que si tu lui dis simplement de
+[00:41:02] ben commence à détailler un raisonnement
+[00:41:05] pour éventuellement aboutir la réponse,
+[00:41:07] la première le premier token qu'il a
+[00:41:08] généré à ce moment-là, c'est moins
+[00:41:09] compliqué. Ça peut être quelque chose
+[00:41:11] comme ben d'abord regardons telle partie
+[00:41:14] du truc et cetera et petit à petit il
+[00:41:16] aura plus de contextes à partir duquel
+[00:41:18] arriver à la tu l'as demandé de faire un
+[00:41:19] plan quoi.
+[00:41:20] C'est ça. En gros, c'est gros, c'est
+[00:41:22] passé de micro trottoir 44 x 57,
+[00:41:25] bonjour.
+[00:41:26] Euh 1284,
+[00:41:27] non,
+[00:41:27] ça se c'est vrai. [rires]
+[00:41:29] J'étais là pardon c'est pardon, j'ai
+[00:41:32] halluciné.
+[00:41:33] Si tu testes les capacités des êtres
+[00:41:35] humains comme ça simplement leur tendant
+[00:41:36] le micro et tu leur dis là tout de suite
+[00:41:37] tu me réponds, tu vas dire mais c'est
+[00:41:39] des débiles. Ils savent pas calculer,
+[00:41:40] ils ont rien compris. Ils comprennent
+[00:41:41] même pas les principes d'une
+[00:41:42] multiplication. Genre ils y arrivent
+[00:41:44] quand c'est 3 x 7 mais tu leur fais 44 x
+[00:41:46] 57 alors que c'est
+[00:41:48] a priori le même truc. Ben là, ils sont
+[00:41:49] complètement perdus. Mais la différence
+[00:41:51] c'est que tout à coup tu dis bon bah 44
+[00:41:52] x 57 tiens voilà du papier euh prends
+[00:41:54] ton temps vas-y je reviens dans 5
+[00:41:55] minutes.
+[00:41:56] Bon bah là la réponse que tu vas obtenir
+[00:41:57] est de suite meilleur. Et euh donc ça
+[00:42:00] c'était la première observation qu'on a
+[00:42:01] fait très tôt. On s'est dit on a
+[00:42:02] remarqué effectivement quand tu leur
+[00:42:03] fais générer ce qu'on s'est mis à
+[00:42:05] appeler à ce moment-là des chaînes de
+[00:42:06] pensée bah ils sont bien meilleurs. Donc
+[00:42:08] ça c'est très vite on a compris que
+[00:42:09] c'était une bonne pratique pour prompter
+[00:42:11] les les LLM. Et ce qui a changé la la
+[00:42:14] donne, c'est qu'on s'est dit à un moment
+[00:42:15] donné, ce qu'on va faire, c'est que on
+[00:42:17] prend des des problèmes qui ont des des
+[00:42:20] solutions vérifiables euh genre je sais
+[00:42:22] pas une certaine tâche de code et puis à
+[00:42:24] la fin il doit produire un code et puis
+[00:42:25] tu peux vérifier si le code fonctionne
+[00:42:26] ou pas. tu compiles déjà il se compile.
+[00:42:28] Et c'est une première étape. Et en tout
+[00:42:31] cas le ce qu'on ce qu'on a voulu faire à
+[00:42:33] partir de ça, c'est tu donnes une
+[00:42:35] certaine tâche, tu lui dis avec un
+[00:42:38] promte qui l'incite à détailler son
+[00:42:39] raisonnement de générer son code et à la
+[00:42:41] fin tu obtiens comme ça plein de données
+[00:42:42] synthétiques où à la fin il a généré un
+[00:42:44] certain code. Tu regardes dans ces dans
+[00:42:47] ces dans ces conversations là dans quel
+[00:42:51] cas il est arrivé à un code qui
+[00:42:52] fonctionne. Tu regardes la chain of th,
+[00:42:54] tu dis bon ben ce type là de chain of
+[00:42:55] thought a priori c'est plutôt de la
+[00:42:57] bonne chain of thought parce qu'elle
+[00:42:58] aboutit à un truc qui marche et donc tu
+[00:43:00] vas entraîner en gros tu vas pousser le
+[00:43:01] modèle et par contre les autres types de
+[00:43:03] chos qui embouti à un truc qui marche
+[00:43:04] pas ben tu dis bah là a priori son
+[00:43:06] raisonnement il a probablement pas été
+[00:43:08] très bon
+[00:43:08] donc tu vas forcer ton modèle au
+[00:43:09] prochain entraînement à réutiliser les
+[00:43:11] chain of sou fonctionnels quoi. En gros,
+[00:43:14] tu vas entraîner à produire plutôt les
+[00:43:16] chain of sa qui ont abouti à des trucs
+[00:43:18] qui marchaient plutôt que les chain of
+[00:43:19] sa qui ont pas abouti à des trucs qui
+[00:43:20] marchent. Et comme voilà comme tout est
+[00:43:23] vérifiable, tu peux tout automatiser, tu
+[00:43:24] peux faire ça à grande échelle et donc
+[00:43:25] c'est comme ça qu'on entraîne qu'on
+[00:43:27] renforce en fait les bonnes pratiques de
+[00:43:29] chain of saute d'une certaine façon et
+[00:43:31] c'est ça qui a donné les les modèles de
+[00:43:33] résonance. Tu parlais du terme
+[00:43:34] microrottoir dans une de tes vidéos, tu
+[00:43:35] fais un peu la métaphore du microttoir
+[00:43:37] en disant c'est ça si une civilisation
+[00:43:39] extraterrestre arrive et et pose des
+[00:43:41] question au pékin moyens euh est-ce que
+[00:43:44] tu sais est-ce que tu sais faire 44 x 57
+[00:43:46] ? Est-ce que tu connais la la date de
+[00:43:48] naissance de RBLY ? Enfin en tout cas si
+[00:43:50] tu poses des questions comme ça, le
+[00:43:52] pékin moyen il sera
+[00:43:54] il saura pas quoi. Et on paraîtra pour
+[00:43:56] assez bête. et tu dis alors et donc on
+[00:43:59] croira que la civilisation humaine est
+[00:44:01] bête alors qu'en fait elle est capable
+[00:44:02] d'aller dans l'espace, elle est capable
+[00:44:04] de fabriquer des choses hyper
+[00:44:05] intéressantes quoi. Et c'est un peu
+[00:44:06] notre relation avec chat GPT à l'époque
+[00:44:08] quoi.
+[00:44:08] Voilà, c'est ça.
+[00:44:09] C'est on pose des questions et en fait
+[00:44:10] on se rend pas compte de ce qu'il est
+[00:44:11] capable de faire quoi.
+[00:44:12] C'est c'est c'était ça l'idée. Oui.
+[00:44:14] [rires]
+[00:44:14] Ouais. Euh quand on passe au modèle de
+[00:44:15] raisonnement, justement tout à coup on a
+[00:44:17] une relation au plus que un
+[00:44:18] microrottoir. Tout à coup, tu leur
+[00:44:20] donnes du papier, tu les laisses être
+[00:44:22] peut-être quelques-uns, on sait pas bien
+[00:44:23] comment ce qui se passe en réalité dans
+[00:44:25] dans les modèles de raisonnement, mais
+[00:44:26] il y a probablement plusieurs instances
+[00:44:27] en parallèle et cetera. Donc c'est un
+[00:44:28] peu comme si tu avais et puis il y a
+[00:44:30] aussi ce truc-là que euh parce que le le
+[00:44:33] LM de fondation c'est un prédicteur de
+[00:44:34] texte, il peut prédire tout, il peut
+[00:44:36] générer toutes sortes de personnat
+[00:44:38] possible et euh il y a tout l'aspect
+[00:44:41] justement pour vendre ça dans un produit
+[00:44:43] assistant et cetera. On essaie de
+[00:44:45] stabiliser la personnalité, la persona
+[00:44:47] de de de l'assistant avec lequel on
+[00:44:50] interagit. On interagit avec un aspect
+[00:44:53] finalement assez spécifique de ce que
+[00:44:55] peut réellement simuler un LM. Et euh et
+[00:44:59] donc voilà, donc c'est un peu comme si
+[00:45:01] au lieu de prendre un pékin au hasard,
+[00:45:03] on prend un pékin qui a été entraîné,
+[00:45:05] sélectionné d'une façon assez
+[00:45:06] particulière, genre il est très
+[00:45:08] corporate
+[00:45:10] et puis on va probablement en mettre
+[00:45:11] plusieurs ensemble et ils vont avoir un
+[00:45:13] peu du papier et du crayon et puis on va
+[00:45:14] pouvoir regarder un peu leur brouillon
+[00:45:15] et se dire "Ouais, dans quel cas c'est
+[00:45:17] une branche qui est plutôt intéressante
+[00:45:18] ou pas ?" Et euh voilà, tout à coup, on
+[00:45:20] a des interactions plus intéressantes et
+[00:45:21] là on peut détecter des capacités qui
+[00:45:23] n'existent pas si tu te contentes de
+[00:45:24] juste demander directement bonjour que
+[00:45:26] la date de naissance de RBL forcément.
+[00:45:28] Donc c'est quoi la date de résence de
+[00:45:29] RBL ?
+[00:45:29] Euh ben on va demander à TJPT [rires]
+[00:45:31] à PT Google.
+[00:45:33] Toi Steve toi Steve à un moment tu dans
+[00:45:36] un épisode précédent tu parlais un peu
+[00:45:37] du hardware qui a été fait. Alors, c'est
+[00:45:39] est-ce que c'est le hardware qui a été
+[00:45:40] fait pour l'application assis euh, tu
+[00:45:42] vois, de de euh de type assistant, tu
+[00:45:45] sais, avec euh, je sais pas, 20 token
+[00:45:46] par seconde là à peu près 10 à 20 token
+[00:45:48] par seconde ou est-ce que c'est
+[00:45:49] l'inverse ? Est-ce que c'est parce qu'on
+[00:45:50] était limité qu'on a fait
+[00:45:51] déjà à la base les GPU sont pas faits
+[00:45:53] pour de l'IA. Les GPU s'appliquent bien
+[00:45:55] à l'IA parce que GPU ça faire des
+[00:45:57] D'ailleurs le G c'est pour I [rires]
+[00:46:01] euh pour Google, tu vois. Euh et donc on
+[00:46:06] a la la fondamentalité étant que tu peux
+[00:46:08] découper en fait une une multiplication
+[00:46:10] de matrice en petite partie parce que ta
+[00:46:13] sémantique c'est + é= a x b et donc euh
+[00:46:17] ce petit plus égal te permet de faire de
+[00:46:19] l'accumulation et donc de découper et
+[00:46:20] réduire le problème
+[00:46:21] de quoi
+[00:46:22] FMA. Voilà. Et euh donc ça a bien marché
+[00:46:25] pour ça, par opposition au CPU qui sont
+[00:46:27] qui sont euh euh plutôt séquentiels.
+[00:46:29] Mais après tous les modèles euh
+[00:46:31] économique, hardware, logiciel se sont
+[00:46:34] basés sur une interaction qui est
+[00:46:35] l'interaction du chat pour faire simple
+[00:46:37] où il y avait un peu une fenêtre euh une
+[00:46:40] fenêtre d'or quoi euh du bah en fait pas
+[00:46:43] assez trop pas assez de token par
+[00:46:44] seconde, ça fait chier. Trop c'est
+[00:46:46] inutile. Donc parce que les gens en fait
+[00:46:48] avaient l'impression quand on leur
+[00:46:49] mettait plus de tokens passer un certain
+[00:46:51] seuil évidemment. que bah en fait il y
+[00:46:53] avait un mur de texte à lire. H
+[00:46:55] sachant qu'en plus il y avait le
+[00:46:56] deuxième effet qui se cool qui était
+[00:46:58] c'est un truc qui est en train de
+[00:46:58] changer beaucoup avec le code pour le
+[00:47:00] coup, c'était tu avais à peu près un
+[00:47:01] ratio de neuf tokens en entrée, un token
+[00:47:04] en sortie, c'est-à-dire on lui donnait
+[00:47:05] beaucoup d'informations et l'idée
+[00:47:07] c'était de lui poser des questions sur
+[00:47:08] l'information qu'il a déjà vu, quoi.
+[00:47:10] Donc c'est c'est par opposition à
+[00:47:11] générer beaucoup de choses euh en tout
+[00:47:14] cas à l'échelle.
+[00:47:16] Et donc en ça euh bah ça servait à rien
+[00:47:19] de faire de plus de 40 tokens secondes.
+[00:47:21] Et donc les modèles économiques se sont
+[00:47:23] construit comme ça, le hardware c'est
+[00:47:25] c'est construit comme ça, les
+[00:47:27] amortissements sont construits comme ça,
+[00:47:28] on peut mettre tant de personnes par
+[00:47:29] GPU, par truc et cetera. Euh ce qui un
+[00:47:32] truc qui est en train de changer. Du
+[00:47:33] coup, ça a changé euh pour deux raisons.
+[00:47:36] Enfin, ça a changé en particulier avec
+[00:47:38] voilà les modèles de reasoning euh
+[00:47:40] puisque du coup la balance entre token
+[00:47:42] ingé et token généré bah se se se
+[00:47:46] rééquilibre avec le code en particulier
+[00:47:49] et probablement dans le futur. Ce qui ma
+[00:47:51] prédiction en tout cas pour les LLM,
+[00:47:52] c'est ce qu'on appelle le raisonnement
+[00:47:53] en espace latent. C'est-à-dire au lieu
+[00:47:55] de raisonner en token qui est une
+[00:47:56] représentation parce que le problème du
+[00:47:58] token, c'est qu'il est pauvre euh par
+[00:48:00] rapport à l'espace latent qui est riche
+[00:48:02] et donc c'est comme si tu disais quand
+[00:48:04] tu réfléchis à un problème, tu
+[00:48:06] verbaliserais. Il y en a qui font ça, je
+[00:48:08] veux pas mais c'est c'est comme si tu
+[00:48:11] verbalisais tout, ça peut aider
+[00:48:13] exactement. Mais du coup, la réduction
+[00:48:15] en token est une paire d'information
+[00:48:17] pour tout un tas de raisons parce qu'en
+[00:48:18] fait les vecteurs ils vont pas
+[00:48:20] exactement
+[00:48:22] je peux parler après de comment ça
+[00:48:23] fonctionne derrière mais euh et donc il
+[00:48:26] y a un des un des domaines un peu
+[00:48:28] frontières qui est ce qu'on appelle le
+[00:48:29] raisonnement en espace latent.
+[00:48:30] C'est-à-dire qu'au lieu de te raisonner
+[00:48:32] en token et donc d'avoir généré plein de
+[00:48:34] tokens en fait tu restes dans l'espace
+[00:48:35] latent et donc tu gardes cette richesse
+[00:48:37] d'information. Ce qui est un peu ce
+[00:48:39] qu'on fait nous quand on réfléchit si on
+[00:48:41] réfléchit par exemple à des sentiments,
+[00:48:43] on ver on peut les verbaliser mais on
+[00:48:45] peut aussi les garder en espace et tout
+[00:48:49] le tacite explicite tite un
+[00:48:50] du coup ça remet vachement en cause les
+[00:48:52] modèles économiques, les modèles
+[00:48:53] hardware euh qui vont se sortir pour
+[00:48:56] beaucoup de
+[00:48:57] les modèles de diffusion c'est pas ça
+[00:48:58] s'applique pas du tout alors
+[00:48:59] modèle de diffusion c'est différent
+[00:49:00] c'est du refining pour le coup l'idée du
+[00:49:02] modèle de diffusion qui pour la petite
+[00:49:04] histoire c'est que à la base ça part
+[00:49:06] d'un ce qu'on appelle des super
+[00:49:08] sampleurs. Et donc l'idée c'est de dire
+[00:49:10] j'ai une image qui fait 20 pixels par 20
+[00:49:11] pixels, je veux qu'elle fasse 40 pixels
+[00:49:14] par 40 pixels sans perdre enfin enant
+[00:49:17] les trous quoi. Voilà. Et donc quand tu
+[00:49:18] prends deux pixels, tu les écartes, il y
+[00:49:20] a un pixel vide, il faut le remplir avec
+[00:49:22] on le remplit. Donc traditionnellement,
+[00:49:24] il y avait plein d'algorithmes qui
+[00:49:25] faisaient ça. Le les modèles de super
+[00:49:27] sampling, c'est de dire il sait ce que
+[00:49:28] c'est un poisson, donc il y a plus de
+[00:49:30] chance qu' si un poisson dessiné, il le
+[00:49:32] il l'upscale mieux quoi. Et puis après
+[00:49:36] on s'est dit "Ouais mais si on partait
+[00:49:38] au lieu de partir d'une image d'un
+[00:49:40] poisson de 20 pixels, on partait de
+[00:49:41] bruit.
+[00:49:42] On lui dit là-dedans, il y a un poisson.
+[00:49:44] Vas-y, tu faire ça x et ben en fait le
+[00:49:47] modèle converge vers une image.
+[00:49:49] Euh mais non mais justement ça c'est
+[00:49:51] assez fou et et pour ce que on dit
+[00:49:53] souvent que les LLM euh LIA c'est très
+[00:49:56] compute bound hardware permet ou limite
+[00:49:59] quoi. Tu vois
+[00:50:00] pour pour la diffusion et pour le pour
+[00:50:01] l'injestion de token, pour la génération
+[00:50:03] de token, c'est limité par la vitesse de
+[00:50:05] la mémoire.
+[00:50:06] Ouais, c'est memory bound parce qu'en
+[00:50:07] fait il faut quand même tu repasses sur
+[00:50:08] tout le modèle à chaque fois. Et donc tu
+[00:50:10] peux le faire un certain nombre de fois
+[00:50:11] parce que si un modèle il fait 10 Go oct
+[00:50:14] et que tu as 200 GoT par seconde, bah tu
+[00:50:19] fais le calcul, tu peux faire que 20
+[00:50:20] token par seconde. Ça c'est la physique
+[00:50:21] qui t' donc tu peux faire tout ce que tu
+[00:50:23] veux. La physique t'imposera toujours
+[00:50:25] euh tout toujours ça en génération.
+[00:50:28] Donc il faut
+[00:50:29] en préfil. Ce qu'on appelle le préfil,
+[00:50:30] c'est donc le fait d'ingérer le des
+[00:50:32] tokens pour créer l'espace latent. Pour
+[00:50:34] faire simple,
+[00:50:35] il suffit d'avoir plus de RAM, plus
+[00:50:36] rapide. Suffit.
+[00:50:37] Il suffit. D'ailleurs, Steve, quand tu
+[00:50:38] parles de performance des puces pour
+[00:50:40] générer des tokens, c'est ce qu'on avait
+[00:50:41] dit justement dans une vidéo dédiée à
+[00:50:43] l'IA et au développement que vous pouvez
+[00:50:45] retrouver bah via ce lien si vous voulez
+[00:50:47] en savoir plus.
+[00:50:48] C'est des vidéos temporelles. Mais
+[00:50:49] [rires] pas obligé de ça.
+[00:50:51] Euh non mais donc et donc ensuite si on
+[00:50:53] suit un peu le le livre et ton
+[00:50:54] raisonnement dans les vidéos, euh bah on
+[00:50:57] avance un peu le chain of thought et et
+[00:50:59] en fait ça devient de plus en plus dur
+[00:51:01] de dire que c'est pas intelligent quoi,
+[00:51:03] tu vois. En tout cas, moi pour moi qui
+[00:51:05] qui est toujours essayé de défendre le
+[00:51:06] truc de c'est pas intelligent, c'est
+[00:51:07] qu'une succès, c'est que des
+[00:51:08] mathématiques, ça devient dur quoi.
+[00:51:10] C'est quoi l'intelligence ?
+[00:51:11] Oui, je sais pas, ça dépend quand tu
+[00:51:12] déintelligence.
+[00:51:14] J'avoue que c'est pas c'est pas un terme
+[00:51:15] qui
+[00:51:16] qui qui décrira comment tu dirais quoi ?
+[00:51:20] J'aime bien la la définition que que Don
+[00:51:22] Cholet mais j'arrive pas à redire
+[00:51:24] clairement là de mémoire mais c'est
+[00:51:26] François Cholet, c'est ce qu'on fait
+[00:51:27] quand quand on sait pas. Genre si tu as
+[00:51:29] pas une méthode gen c'est appliquer la
+[00:51:31] méthode de la multiplication quand tu
+[00:51:33] connais euh la méthode de la
+[00:51:34] multiplication, ça requiert pas
+[00:51:35] d'intelligence de de la mémoire.
+[00:51:37] Inventer les méthodes de la
+[00:51:38] multiplication euh si tu la connais pas
+[00:51:41] déjà, bon ça c'est être intelligent ou
+[00:51:42] résoudre un rubicub. Typiquement euh les
+[00:51:45] gens pensent queil faut être très
+[00:51:46] intelligent pour ça en fait. Non, faut
+[00:51:47] juste avoir appris un algorithme. Par
+[00:51:48] contre, si tu si tu [rires]
+[00:51:50] si tu as jamais appris l'algorithme et
+[00:51:51] qu'on te met devant ce trucl et que tu
+[00:51:52] arrives à trouver une solution pour
+[00:51:55] réussir à le ranger.
+[00:51:56] En gros, c'est quand
+[00:51:57] l'intelligence, c'est quand il y a pas
+[00:51:58] d'instruction quoi.
+[00:51:59] C'est quand c'est toi-même qui trouve
+[00:52:01] doit trouver c'est c'est une définition
+[00:52:03] intéressante.
+[00:52:04] Il a une formule qui qui claque pour le
+[00:52:06] dire, j'arrive pas à la retrouver, ça
+[00:52:07] m'énerve. Moi ce que j'aime bien quand
+[00:52:09] on préparait cette émission, on faisait
+[00:52:11] beaucoup parce que en fait c'est un
+[00:52:12] terme un peu catch l'intelligence
+[00:52:15] dans le sens où il implique bah
+[00:52:17] l'intelligence mais aussi il implique du
+[00:52:19] coup l'anthropomorphisme, il implique la
+[00:52:21] conscience, tu vois quand tout cas dans
+[00:52:23] le dans les discussions qu'on a
+[00:52:25] sur l'intelligence intelligence on c'est
+[00:52:28] pas forcément
+[00:52:29] direct mais il y a une implication de de
+[00:52:31] conscience avec de de matérialité de de
+[00:52:36] tout le le comment le l'imaginaire de
+[00:52:39] science-fiction de la machine qui répond
+[00:52:41] quoi.
+[00:52:41] H
+[00:52:42] et euh j'avais bien aimé euh en en
+[00:52:45] discutant avec toi euh bah que du coup à
+[00:52:48] un moment donné euh ce bundling, il y a
+[00:52:51] quand même des sujets où on peut
+[00:52:52] commencer peut-être à essayer de le
+[00:52:53] décortiquer en disant est-ce queil avoir
+[00:52:55] intelligence sans conscience tous ces
+[00:52:57] trucs là.
+[00:52:58] Euh
+[00:52:59] je pense qu'effectivement sur plein de
+[00:53:01] de notions, la l'arrivée de Lia nous
+[00:53:03] force à créer,
+[00:53:06] on ressent davantage le besoin de faire
+[00:53:07] des distinctions là où on avait pas
+[00:53:09] forcément besoin.
+[00:53:09] Ouais.
+[00:53:10] Et euh typiquement, je pense que c'est
+[00:53:14] c'est intéressant qu'on se pose la
+[00:53:14] question de l'anthropomorphisme.
+[00:53:16] Pourquoi c'est un problème
+[00:53:16] l'anthropomorphisme ? En fait, en
+[00:53:18] général qu'on dit il faut faire
+[00:53:20] attention à l'anthropomorphisme. Euh il
+[00:53:22] y a plusieurs raisons pour lesquelles ça
+[00:53:24] peut être un problème. Si je sais pas,
+[00:53:26] je je regarde mon chien et je dis bon
+[00:53:29] bah là il il a compris, il veut manger
+[00:53:34] et cetera, je vous prête finalement des
+[00:53:35] états psychologiques
+[00:53:37] qui sont aussi des états qu'on peut
+[00:53:38] avoir un être humain. Est-ce que je fais
+[00:53:40] de l'anthropomorphisme ? Est-ce que Et
+[00:53:43] est-ce que c'est un problème ?
+[00:53:44] Et pourquoi c'est un problème ? Ouais.
+[00:53:46] C'est ça. Il y a deux questions. C'est
+[00:53:47] est-ce que est-ce que ça est qu'est-ce
+[00:53:48] qu'on entend par là ? Et est-ce que
+[00:53:49] c'est un problème ? En l'occurrence, on
+[00:53:51] peut tout à fait attribuer des
+[00:53:52] intentions à un chien. Je vois pas le
+[00:53:53] problème là-dedans. C'est explicatif.
+[00:53:55] Genre ça va vraiment prédire son
+[00:53:57] comportement de façon cohérente par
+[00:53:59] rapport à ce qu'on observe.
+[00:54:00] si la fin va se diriger vers une source
+[00:54:01] de nourriture ce genre de chos et en
+[00:54:04] plus il y a cette tr cet autre aspect
+[00:54:06] qui est important qui est on a de bonnes
+[00:54:08] raisons de penser qu'il a effectivement
+[00:54:09] un état subjectif qui est probablement
+[00:54:12] d'une façon ou d'une autre assez
+[00:54:13] similaire au nôtre quand on a faim
+[00:54:14] quelque chose comme ça donc on a à la
+[00:54:16] fois c'est à la fois correct d'un point
+[00:54:19] de vue prédictif c'est un outil pour
+[00:54:21] prédire le comportement du chien qui
+[00:54:23] fonctionne et puis on a aussi de bonnes
+[00:54:26] raisons de penser que ça correspond à un
+[00:54:27] état subjectif
+[00:54:29] pour toute une personne qui a eu un
+[00:54:30] animal, moi j'ai eu un chat, j'adorais
+[00:54:32] mon chat, il était vraiment con et tu
+[00:54:33] dis tout le temps qu'est-ce
+[00:54:34] qu'elle est con alors que tu as un autre
+[00:54:35] chat qui est malin. Donc en fait c'est
+[00:54:37] que tu l'as toujours fait. Tu as
+[00:54:38] toujours appliqué une une forme
+[00:54:40] d'intelligence à tes animaux quoi. Tout
+[00:54:42] le monde te dit non mais tu sais tu sais
+[00:54:44] les anes c'est très malin ou les vaches
+[00:54:45] c'est c'est très affectueux. Enfit on
+[00:54:47] l'a toujours fait.
+[00:54:48] dire je pense la plupart des gens vont
+[00:54:50] même pas appeler ça l'entrepomorphice
+[00:54:51] quand on fait ça alors que quelque part
+[00:54:52] c'est on
+[00:54:53] on pourrait te reprocher par contre
+[00:54:54] quand tu parles à LM dire voilà il veut
+[00:54:57] trouver la la réponse pas tu lui poses
+[00:54:59] une question et puis il va il va [rires]
+[00:55:01] il va sur internet il trouve pas et du
+[00:55:03] coup il va chercher sur un notice et
+[00:55:04] cetera on pourrait avoir envie d'écrire
+[00:55:05] ça en disant bah là là il veut trouver
+[00:55:07] l'information que je lui ai demandé
+[00:55:08] parce que je lui ai demandé donc voilà
+[00:55:10] il joue le rôle d'assistant IA donc
+[00:55:12] l'assistant IA logiquement il doit
+[00:55:13] vouloir ça euh donc je vais décrire de
+[00:55:17] la même façon en utilisant un
+[00:55:18] vocabulaire psychologique
+[00:55:19] et là par contre on va dire c'est
+[00:55:21] l'entrepreneur on va dire que c'est un
+[00:55:22] problème alors pourquoi c'est un
+[00:55:22] problème donc là on peut avoir les deux
+[00:55:24] bonjour à ton L [rires]
+[00:55:26] rarement moi je gche pas
+[00:55:28] ça m'arrive ça m'arrive de dire merci
+[00:55:29] quand il m'a fait un truc
+[00:55:30] je je te dis moi c'est terrible parce
+[00:55:31] que je sais ce que ça veut dire quand tu
+[00:55:33] dis quand il dit ça coûte une blinde de
+[00:55:35] écrire merci il a raison ça coûte une
+[00:55:37] blinde mais je te jure je je moi je dis
+[00:55:40] merci
+[00:55:41] pas dire merci à du silicium je prom
+[00:55:43] ingénieur matériau je suis ingénieur
+[00:55:44] matériau à la base dis pas merci bonjour
+[00:55:47] Oua ouais carb écoute je pas dire
+[00:55:49] bonjour du carbone
+[00:55:50] je dis bonjour [rires] je lui dis merci
+[00:55:51] et quand il fait de la merde je dis
+[00:55:52] tu fais de la merd en vrai il y a
+[00:55:54] deux teams hein il y a les team des gens
+[00:55:55] qui mettent leur clignotant 3h du matin
+[00:55:57] tout seul sur la sur la route de
+[00:55:58] campagne et il y a les gens qui mettent
+[00:55:59] pas leur clignotant
+[00:56:01] clignotant je suis team clignotant aussi
+[00:56:03] c'est parce que en fait j'ai peur si je
+[00:56:04] le fais pas de prendre une mauvaise
+[00:56:06] habitude et
+[00:56:07] je pense tu peux avoir le même genre de
+[00:56:08] raisonnement quelqu'un te rend un
+[00:56:09] service tu lui dis merci c'est normal
+[00:56:11] oui mais non bien sûr mais si tu veux
+[00:56:13] même si je le fais pas je sais que c'est
+[00:56:14] stupide de le faire je dis l'autre jour
+[00:56:17] il me sorti un pavé comme ça. J'ai j'ai
+[00:56:18] envoyé un message, j'ai écrit merci. Il
+[00:56:21] m'a répondu g tu [rires] vois
+[00:56:23] mais juste comme ça faut pas débattre
+[00:56:24] avec un docteur en en logique parce que
+[00:56:27] je lui dis je vais pas parler du
+[00:56:28] silicium. Il me dit il me regarde, tu me
+[00:56:29] regardes et tu me dis je vais pas dire
+[00:56:30] merci à du carbone. Tu vois [rires]
+[00:56:32] qu'est-ce tu veux que je réponde à ça ?
+[00:56:33] Mais je je suis vaincu. Je suis vacin
+[00:56:37] justement
+[00:56:37] d'entre [rires]
+[00:56:39] d'entre
+[00:56:40] d'un produit fonctionnel. Est-ce que ça
+[00:56:41] prédit correctement appliquer des
+[00:56:43] concepts psychologiques pour décrire le
+[00:56:44] comportement d'un LLM ? Je pense ça
+[00:56:46] fonctionne très bien. En fait, il y a
+[00:56:47] même plein toute une euh on commence à
+[00:56:50] avoir beaucoup de données qui étudient
+[00:56:52] euh c'est les trucs que fantopique sur
+[00:56:54] les [grognement] il détectent des des
+[00:56:56] schémas d'activation interne. Ils
+[00:56:57] appellent ça des des features qui sont
+[00:56:58] actifs ou pas actifs dans certains cas
+[00:57:00] et donc par exemple je sais pas le le
+[00:57:01] feature qui correspond à ils avaient
+[00:57:03] faire une truc célèbre avec le le pont
+[00:57:06] du Golden Gate et sactivit ce ce feature
+[00:57:09] là en gros ça ça fait qu'il pense
+[00:57:12] davantage au Golden Gate et donc il se
+[00:57:14] mettait à parler de Golden Gate à tout
+[00:57:16] propos c'était il était obsédé par ça le
+[00:57:19] et c'était assez drôle et donc ce donc
+[00:57:21] cette cette approche là consiste à
+[00:57:23] identifier des schémas d'activation qui
+[00:57:25] s'activent dans certains contextes qui
+[00:57:26] correspondent à un concept bien précis.
+[00:57:29] Ils l'ont développé dans plein de trucs,
+[00:57:30] notamment des des trucs qui sont assez
+[00:57:31] psychologiques, des concepts comme la
+[00:57:33] tromperie ou des émotions. J'ai vu il y
+[00:57:36] a un papier qui est sorti il y a pas
+[00:57:37] trop longtemps sur les émotions par
+[00:57:38] exemple. Et donc alors quand ils
+[00:57:40] présentent ça, ils disent "Bon, on sait
+[00:57:41] pas si c'est vraiment des émotions, mais
+[00:57:42] d'un point de vue fonctionnel, ça joue
+[00:57:43] le même rôle que des émotions." C'estàd
+[00:57:44] que si tu le suractives, il va se
+[00:57:46] comporter comme un personnist
+[00:57:50] ou comme il disait, il disent "tuais un
+[00:57:53] ils mettent en position de stress et
+[00:57:55] donc du coup enfin il décrivent des
+[00:57:56] scénarios stressants et donc il ne peut
+[00:57:58] se sortir que s'il exécute bien la tâche
+[00:58:01] et à l'échelle il y a des meilleurs
+[00:58:02] résultats. En tout cas, les gens portent
+[00:58:04] des meilleurs résultats." Donc
+[00:58:05] un un truc assez similaire qu' avait
+[00:58:07] dedans, c'est que il le mettait face à
+[00:58:08] une tâche qui était impossible et s'il
+[00:58:10] en gros il le rendait plus désespéré en
+[00:58:12] donc parce qu'il y a un schéma
+[00:58:13] d'activation interne qui correspond à au
+[00:58:16] désespoir des choses comme ça des états
+[00:58:17] où où il exprime une forme de désespoir
+[00:58:20] si s'il le coudrait le il il inhibait ce
+[00:58:24] truclà bon bah il faisait face à la
+[00:58:26] tâche c'est impossible et bon voilà
+[00:58:27] c'est pas c'est comme ça par contre s'il
+[00:58:29] le poussait il se mettait à ce moment-là
+[00:58:30] à essayer de trouver des des des façons
+[00:58:32] de tricher pour pour réussir la tâche
+[00:58:34] Mais
+[00:58:37] pourquoi c'est gênant pourquoi les gens
+[00:58:38] sont pas contents si tu
+[00:58:40] anthropomorphises une
+[00:58:41] donc je pense il faut il dire une
+[00:58:43] première chose c'est donc c'est efficace
+[00:58:45] pour décrire leur comportement c'est
+[00:58:46] c'est les bons outils pour décrire les
+[00:58:49] comportements la même façon que pour
+[00:58:50] décrire ton comportement alors je
+[00:58:51] pourrais le faire au niveau je sais pas
+[00:58:52] dire c'est simplement il y a du du
+[00:58:54] carbone là qui ça des il y a des il y a
+[00:58:56] des neurones qui s'activent et cetera
+[00:58:57] bon c'est un niveau de description un
+[00:58:58] peu chiant pour décrire ton comportement
+[00:59:00] si je te donne un rendez-vous je vais
+[00:59:01] plus dire bon bah là il a la croyance
+[00:59:02] qu'il a le rendez-vous à telle heure et
+[00:59:03] donc c'est pour pour ça qui va aller à
+[00:59:04] cet endroitl et cetera.
+[00:59:05] C'est ce que tu appelles la théorie de
+[00:59:06] l'esprit. C'est ça. On est capable de
+[00:59:08] prédire un comportement en fonction
+[00:59:09] d'une situation donnée.
+[00:59:10] On a un modèle de comment fonctionne
+[00:59:12] psychologiquement les autres, on
+[00:59:13] l'applique aux autres et c'est un modèle
+[00:59:14] qui est très prédictif, qui marche très
+[00:59:16] bien et c'est pour ça qu'on l'a et qu'on
+[00:59:17] le développe de façon intuitive parce
+[00:59:19] que c'est un excellent modèle pour
+[00:59:21] décrire ce qui pour prédire ce que vont
+[00:59:23] faire les êtres humains notamment. Mais
+[00:59:24] mais du coup ça ça décorelle du coup de
+[00:59:26] l'incarnation parce que quand on parle
+[00:59:28] de euh par exemple d'émotion euh c'est
+[00:59:31] intéressant. tu dis bah oui mais si on
+[00:59:33] le met en situation de stress, il se
+[00:59:34] comporte mieux ou moins bien peu
+[00:59:36] importe. En tout cas, il y a une
+[00:59:37] variation du comportement qui va dans le
+[00:59:39] sens qu'on aurait envie de lui donner
+[00:59:41] qu'on lui a injecté, quoi.
+[00:59:44] Donc en ce sens, bah c'est efficace mais
+[00:59:46] ça mais ce qui est ce qui est pas la
+[00:59:48] même chose de dire euh c'est il y a
+[00:59:51] entre guillemets un esprit dans la boîte
+[00:59:53] et du coup j'aime bien si tu veux la la
+[00:59:55] la segmentation des deux concepts.
+[00:59:57] Exactement. Qu'on a pas l'habitude
+[00:59:58] d'ailleurs de C'est bizarre parce
+[00:59:59] qu'effectivement pas l'habitude
+[01:00:01] bah en tout cas dans la conscience c'est
+[01:00:02] toujours ces tr pole il est pas content.
+[01:00:04] Mais attends, quand tu parles quand
+[01:00:06] quand tu parles dans un jeu vidéo, un
+[01:00:07] chat, un mec en Russie, tu as aucune
+[01:00:09] idée si c'est un vrai mec ou c'est et
+[01:00:11] pourtant tu as déjà construit un modèle.
+[01:00:13] En fait, en fait, c'est un bon exemple
+[01:00:14] cas fictionnel parce que c'est vrai que
+[01:00:15] si tu lis un roman, euh tu vas avoir un
+[01:00:18] personnage qui décrit de telle façon, il
+[01:00:19] a des intentions et cetera. Tu peux lui
+[01:00:20] prêter des intentions, des objectifs et
+[01:00:22] cetera et ça peut te servir pour prédire
+[01:00:24] la ce qui va se passer dans son
+[01:00:26] comportement. D'un point de vue
+[01:00:27] fonctionnel, il y a pas de souci à
+[01:00:28] anthropomorphiser des personnages de
+[01:00:30] roman. C'est très bien. C'est même comme
+[01:00:31] ça que en fait
+[01:00:33] ben je dirais si on au moins sur le plan
+[01:00:36] fonctionnel, je pense qu'on peut dire
+[01:00:38] que c'est pas un problème que ça marche
+[01:00:39] très bien pour décrire leur
+[01:00:43] deè point c'est ça le deuxième point
+[01:00:44] c'est par contre ton personnage de roman
+[01:00:46] est-ce que tu penses qu'il a vraiment
+[01:00:47] des une expérience subjective en réalité
+[01:00:50] non tu sais très bien que ce qui a
+[01:00:52] produit le texte en question c'est pas
+[01:00:54] c'est c'est un auteur qui est derrière
+[01:00:55] et cetera qui a pas réellement les
+[01:00:57] expériences rien qu' peut-être qu'il l'a
+[01:00:59] modelé sur quelqu'un qui connaît c'est
+[01:01:01] possible. Ça pourrait même être une
+[01:01:02] façon d'écrire genre je sais pas, on
+[01:01:03] pourrait imaginer une situation dans
+[01:01:04] laquelle pour écrire le seul moyen
+[01:01:05] d'écrire, ça serait vraiment d'éprouver
+[01:01:07] d'être en première personne le le
+[01:01:09] personnage et parler à sa place comme
+[01:01:11] ça. Et à ce moment-là quand tu lirais le
+[01:01:12] texte, tu saurais à la fois que bah tu
+[01:01:15] pourrais utiliser ta théorie de l'esprit
+[01:01:16] pour décrire le comportement du truc et
+[01:01:18] en plus tu pourrais te dire et il y a
+[01:01:19] vraiment quelqu'un qui a éprouvé tout
+[01:01:22] les les psychologiques en question.
+[01:01:24] Donc une approximation,
+[01:01:25] c'est Rambo c'est Rambo qui disait "Je
+[01:01:27] est un autre." Tu vois, je même quand
+[01:01:29] j'écris même quand j'écris ce n'est pas
+[01:01:34] on a eu deux trois épisodes, désolé n'a
+[01:01:36] pas fait de belles situations
+[01:01:37] littéraires. On va se rattraper. Il y a
+[01:01:40] toujours une distance quand écrit dans
+[01:01:42] la recherche du temps perdu. Est-ce que
+[01:01:43] c'est le vrai Prus qui écrit ? Est-ce
+[01:01:44] que c'est vraiment lui ? Enfin, il y a
+[01:01:45] vraiment des débats là-dessus.
+[01:01:46] Alors que c'est peut-être une IA qui est
+[01:01:47] retourné de deux siècles en arrière
+[01:01:49] [rires] et qui a écrit la place de PR de
+[01:01:50] la singularité. Mais mais justement moi
+[01:01:53] le truc en fait pour moi le seul
+[01:01:54] problème du fonctionnalisme comme tu dis
+[01:01:56] pour moi et je suis coupable c'est
+[01:01:58] l'ego. C'est de se dire que une machine
+[01:02:02] Ah ouais d'accord. Ah oui je comprends
+[01:02:03] maintenant c'est ça la réponse à la
+[01:02:04] question.
+[01:02:05] Mon point après c'est de dire bon donc
+[01:02:07] du point de vue fonctionnel on est OK.
+[01:02:09] Il faut juste et on peut mettre ça de
+[01:02:10] toute côté déjà vous êtes d'accord sur
+[01:02:12] le du point de vue fonctionnel ça marche
+[01:02:15] de d'appliquer d'utiliser des concepts
+[01:02:17] de de psychologique pour décrire le
+[01:02:19] comportement des personnats générés par
+[01:02:21] des LLM. Ça fonctionne.
+[01:02:24] Ça serait étonnant de dire le contraire.
+[01:02:26] Et par contre est-ce que il y a des
+[01:02:29] états subjectifs derrière ? Ça c'est par
+[01:02:30] contre c'est une question qui est
+[01:02:31] beaucoup plus difficile et on n pas
+[01:02:33] l'habitude de décorréler ces deux
+[01:02:34] aspects. C'est ça qui est bizarre, c'est
+[01:02:35] que normalement un truc qui vraiment de
+[01:02:38] façon voilà pas scripté se comporte
+[01:02:40] d'une façon qui est très bien décrite
+[01:02:42] par des par le langage de la psychologie
+[01:02:45] normalement c'est qu'il a des états
+[01:02:46] psychologiques en première personne. On
+[01:02:48] n pas de avant avant très récemment on
+[01:02:50] avait pas d'exemple qui qui pouvait
+[01:02:52] satisfaire ça. C'estd que soit tu avais
+[01:02:54] un truc bon bah voilà quand tu lis un
+[01:02:55] roman effectivement bon bah tu peux
+[01:02:56] décrire son comportement mais bah c'est
+[01:02:58] entièrement scripté en l'occurrence. Là,
+[01:02:59] on a un truc qui se comporte de façon
+[01:03:01] euh pas programmée, enfin pas programmé
+[01:03:03] à la main, euh autonome dans un sens,
+[01:03:06] qui son comportement est peut-être très
+[01:03:09] bien décrit par des outils
+[01:03:10] psychologiques, par la psychologie
+[01:03:12] ordinaire et en même temps savoir s'il y
+[01:03:14] a vraiment un état subjectif vécu en
+[01:03:17] première personne, c'est pas sûr. J'aime
+[01:03:19] bien ce que tu dis ça sur la façon de
+[01:03:21] décrire expérience objective parce que
+[01:03:23] il y a le sujet aussi pour tu vois
+[01:03:26] pousser un tout petit peu parce que ça
+[01:03:27] arrive de l'incarnation au sens le corps
+[01:03:30] tu vois. Je prends l'exemple tu sais de
+[01:03:32] robots qui se font maltraités par des
+[01:03:33] gamins. Euh tu vois que ça génère chez
+[01:03:35] les gens un sentiment alors que le alors
+[01:03:37] on parle pas d'un robot i qui dit
+[01:03:38] bonjour machin. On parle juste d'un
+[01:03:40] robot. On lui dit enfin tu vois il y a
+[01:03:41] pas d'intelligence dans le robot mais
+[01:03:43] parce qu'il a une incarnation dans le
+[01:03:44] monde physique si tu veux. C'està dire
+[01:03:46] il a un corps propre. Euh, on a une
+[01:03:49] forme de d'attachement mais comme au
+[01:03:51] peluche quelque part
+[01:03:54] là, ça pourrait être erroné parce que en
+[01:03:55] fait si tu genre si tu attribues un
+[01:03:57] sentiment de douleur, il faut que ce
+[01:03:59] soit un peu prédictif et ce qui va
+[01:04:00] vraiment éviter
+[01:04:01] mais tuis pas vu tu sais le le truc dans
+[01:04:03] le robot dans grande centrale là où en
+[01:04:06] fait il y a des gamins, ils sont 7 h, il
+[01:04:08] le il le comment il le pousse, enfin il
+[01:04:10] le cache quand même, je sais plus. Et
+[01:04:12] euh et en fait, c'est hyper intéressant
+[01:04:14] de voir déjà le rapport que eux ils ont
+[01:04:16] à la à la machine. Bon, c'est tout à la
+[01:04:17] base, c'était ça l'expérience et euh
+[01:04:20] mais surtout le rapport qu'on a nous au
+[01:04:22] fait queil y a c'est c'est vécu comme
+[01:04:24] une agression alors que on sait que
+[01:04:25] c'est pas quelque chose de de conscient
+[01:04:27] en l'occurrence, tu vois.
+[01:04:28] Mais là, l'anthroporphice est vraiment
+[01:04:29] erroné au sens où tu as même au niveau
+[01:04:32] du comportement, c'est pas prédictif de
+[01:04:34] dire que le robot il souffre là. Non,
+[01:04:36] en fait, il a même pas il a même pas le
+[01:04:37] comportement de quel m'intéresse, c'est
+[01:04:38] qu'on a la réaction.
+[01:04:39] Ouais. par contre mal, mais en un
+[01:04:41] instant, je suis je suis davantage genre
+[01:04:43] euh des des gens qui insultent leur LLM
+[01:04:45] parce que ils côtent pas comme il faut
+[01:04:47] euh et qui à la fin le LLM se sent très
+[01:04:48] très mal et dit "Je suis vraiment une
+[01:04:51] merde et cetera." J'ai plus d'crit.
+[01:04:53] Apparemment par Gémini euh réagissait
+[01:04:55] souvent comme ça. Au bout d'un moment,
+[01:04:56] il se mettait en mode vraiment je suis
+[01:04:57] une merde, je ne sais pas quoi. [rires]
+[01:05:01] Ah non mais moi je lui dis clairement
+[01:05:02] quand il fait n'importe quoi, je dis
+[01:05:04] "Mais franchement tu m'as pas écouté, tu
+[01:05:05] as fait n'importe quoi." Là [rires] il
+[01:05:06] te fait "Ah oui c'est vrai et cetera."
+[01:05:08] Moi je trouve que le chat GPT c'est un
+[01:05:09] des gros problèmes, c'est que quand il
+[01:05:11] revient à des sujets culturels le sujet
+[01:05:13] le absolutely tu vois était là. Oui
+[01:05:15] enfin ça fait un quart d'heure que tu me
+[01:05:16] bananes et à la fin en effet j'ai fait
+[01:05:18] l'exact inverse de ce que ce que ça
+[01:05:20] m'est arrivé he mais l'exact inverse de
+[01:05:21] ce que tu comme dit sur sur comme dit
+[01:05:23] sur l'entreopomorphisme je sais pas si
+[01:05:25] vous saz de cette pub tu avais une lampe
+[01:05:26] qui était jetée à la poubelle et tu vois
+[01:05:28] la lampe donc en plus il joue un pe elle
+[01:05:30] est triste et tout elle tombe sous la
+[01:05:31] pluie et tout ça et vraiment tu as de
+[01:05:33] l'empathie pour la lampe et tout ça et
+[01:05:34] puis il fait e c'est une lampe et de
+[01:05:36] toute façon elle marchait plus et il y
+[01:05:37] en a mieux qui est pour 19 € chez
+[01:05:39] mec moi je suis alors alors moi je suis
+[01:05:40] celui qui tellement je suis mal à l'aise
+[01:05:43] avec la lampe je coupe la télé Attends,
+[01:05:45] mais quand tu regardes une série une
+[01:05:46] série et que le le tu vois genre Rose
+[01:05:49] dans Friends et il fait un truc mal et
+[01:05:51] il
+[01:05:51] Ah mais moi j'icipe, je coupe avant que
+[01:05:53] ça arrive parce que je sais que ça va
+[01:05:54] arriver mec. Tu sais les vidéos genre
+[01:05:56] sur Twitter machin, les trucs où les
+[01:05:57] mecs c'est genre tu sais que ça va être
+[01:05:58] une catastrophe, la malaisance mais moi
+[01:06:00] je peux pas physiquement je coupe.
+[01:06:02] Mais c'est pas le même anthropomorphisme
+[01:06:04] donner à une machine qui ne sent pas ou
+[01:06:07] un tu vois qui par si tu veux je sais
+[01:06:09] qu'il y a pas d'incarnation et qu'il y a
+[01:06:11] pas d'expérience voilà subjective.
+[01:06:12] J'aime beaucoup le terme,
+[01:06:13] il y a pas d' même si je sais qu'il y a
+[01:06:15] pas d'expérience subjective, ça
+[01:06:16] m'empêche pas
+[01:06:18] de ressentir soit les éternalités qui
+[01:06:20] qui s'il y en avait une disons, euh ou
+[01:06:23] alors de me comporter comme si, tu vois.
+[01:06:25] Donc enfin des deux côtés du coup du
+[01:06:26] côté euh oh là là je suis triste pour la
+[01:06:28] lampe
+[01:06:29] et de l'autre côté de dire mon de
+[01:06:30] merci qui a probablement invalidé 18
+[01:06:32] cash côté côté open tu vois [rires] et
+[01:06:35] euh
+[01:06:36] c'est Non mais mais euh
+[01:06:38] tu penses pas que maintenant ils ont un
+[01:06:39] filtre dans l'UAI qui enlève tous les
+[01:06:41] bonjour salut merci en fait à ce momentl
+[01:06:43] c'est scripté genre [rires] c'est
+[01:06:45] il y a un script alors tous ces motsl
+[01:06:47] politesse là allez vas-y tu saè sû avoir
+[01:06:49] un micro modèle
+[01:06:51] ils ont économisé 2 milliards avec ça ça
+[01:06:53] paye la moitié de Sora mais
+[01:06:54] mais sais c'est le c'est Le d'ailleurs
+[01:06:55] ça pose la question black part tu parce
+[01:06:57] queon parle de modèles mais on on les
+[01:06:59] parle comme quelque chose un peu
+[01:07:01] dessentialisé c'estàd en tout cas comme
+[01:07:03] d'une entité alors qu'en fait c'est pas
+[01:07:05] vraiment ça c'est des backend
+[01:07:06] avec des modèles de mod
+[01:07:07] avec des modèles de modèles des routeurs
+[01:07:09] des machins des trucs
+[01:07:10] euh
+[01:07:11] mais c'est pas grave si
+[01:07:12] de quoi
+[01:07:12] c'est pas grave ton cerveau il a
+[01:07:14] plusieurs parties dans ton cerveau qui
+[01:07:15] font des chos qui me pose que je trouve
+[01:07:17] tu un très complexe toi aussi dans ton
+[01:07:18] cerveau he tu des modèles [rires] de mod
+[01:07:21] en fait on est très avec les choses qui
+[01:07:22] on une unité parce que c'est parce qu'on
+[01:07:24] leur donne un nom et en fait c'est ça
+[01:07:25] mon point c'est que du coup on leur
+[01:07:26] donne un nom
+[01:07:27] tu vois
+[01:07:29] codex tu vois par le code machin Claude
+[01:07:31] et tout mais en fait pour nous on le
+[01:07:34] perçoit comme une entrée parce que c'est
+[01:07:35] de toute façon c'est notre point
+[01:07:36] d'entrée à la machine mais en fait
+[01:07:38] derrière c'est un ensemble de ristique
+[01:07:40] de c'est un produit comme un autre quoi.
+[01:07:42] Ça ça fait ça fait 4 siècles qu'on parle
+[01:07:44] du cerveau droit et du cerveau gauche.
+[01:07:46] Il y en a un qui est capacité dans les
+[01:07:47] sentiments, l'autre dans la logique,
+[01:07:48] même si à mon avis c'est complètement
+[01:07:50] fumeux, mais c'est c'est toi tu es déjà
+[01:07:52] habitué même dans ton cerveau d'avoir
+[01:07:53] plusieurs routeur, d'avoir un truc même
+[01:07:55] chose. C'est que dans dans côté le
+[01:07:57] cerveau gauche droite pour moi c'est la
+[01:07:58] partie de de décrire en fait euh le le
+[01:08:01] psyché, le le corps comme une machine
+[01:08:04] alors que là c'est l'inverse, c'est je
+[01:08:05] décris la machine comme un comme une
+[01:08:07] entité.
+[01:08:07] Tu vois derrière ton cerveau, tu as des
+[01:08:09] tu as des cellules qui sont spéciales
+[01:08:10] pour l'œil et cetera. Tu as plein de
+[01:08:12] cellules spécialisées qui sont des des
+[01:08:15] tu peux les appel modèles. Tu as un
+[01:08:17] modèle de langage.
+[01:08:17] Je suis défini par tu vois mes limites.
+[01:08:20] Tu
+[01:08:20] tes poiles
+[01:08:20] et donc ouais mais trop mais tu vois je
+[01:08:22] suis je suis défini par
+[01:08:25] euh alors pas tout à fait vrai mais par
+[01:08:26] mon corps entre guillemets tu vois. En
+[01:08:27] tout cas vis-à-vis de reste du truc.
+[01:08:30] quelque chose d'assez saillant dans la
+[01:08:31] façon dont tu es un individu via ton
+[01:08:33] corps. effectivement pas aussi séant
+[01:08:35] dans un effectivement il y a quelque
+[01:08:37] chose d'assez assez perturbant dans
+[01:08:39] sais je faisais je faisais l'argument de
+[01:08:41] dire tu sais dans le cas donc dans le
+[01:08:42] cas du tout ce qui est légal et cetera
+[01:08:44] de dire si j'avais une IA qui euh
+[01:08:47] comment qui générait par exemple des
+[01:08:49] rendus euh des jugements et donc un
+[01:08:52] jugia qui qui qui faisait des jugements
+[01:08:55] mot pour mot égal à ce qu'aurait fait
+[01:08:57] son équivalent humain, personnellement
+[01:08:59] je ne me soumets pas à l'IA, je me
+[01:09:01] soumettrais à l'être humain, tu vois.
+[01:09:03] L'incar enfin pour moi la physicalité de
+[01:09:06] l'être humain est fondamentale dans le
+[01:09:08] rapport que j'ai euh je parle pour moi
+[01:09:11] mais dans le rapport que j'ai
+[01:09:12] indépendamment de la haute pout si tu
+[01:09:14] veux tu vois au sens décisionnel ou une
+[01:09:16] licence
+[01:09:18] c'était Non non au qu'est-ce que tu
+[01:09:19] appelle au sens
+[01:09:20] décisionnel c'est on fait ça ou on fait
+[01:09:21] pas ça tu veux dire ouais
+[01:09:23] euh oui oui ouais
+[01:09:24] au sens sociétal quoi. Ouais ouais mais
+[01:09:25] tu sais c'est la même chose que j'ai
+[01:09:27] travailler sur les voitures autonom ça
+[01:09:29] ouais c'est c'est que dans le pour en
+[01:09:32] gros pour le le du tramouis pour les
+[01:09:34] voitures autonomes et cetera, mais c'est
+[01:09:35] un problème fondamental qui a qui a
+[01:09:36] coincé la pendant 20 ans, il y a pas eu
+[01:09:38] de voiture autonome à cause de ça parce
+[01:09:39] qu'en fait il y avait un besoin
+[01:09:41] d'incarnation de bah qui paye quoi. Oui,
+[01:09:43] mais du coup l'incarnation c'est un peu
+[01:09:45] je c'est je m'en remets au sort si tu
+[01:09:47] veux. On on considère que c'est pas
+[01:09:49] contrôlable, donc c'est le sort
+[01:09:50] et donc c'est modélisable,
+[01:09:52] tu vois. Et donc on peut faire des
+[01:09:53] assurances, des machins, des trucs et
+[01:09:54] cetera. Alors que si c'est programmé,
+[01:09:56] alors soudainement, c'est plus la même
+[01:09:57] chose.
+[01:09:57] Et et Thbo, dans dans ton livre et dans
+[01:09:59] tes vidéos, à un moment, tu parles de
+[01:10:01] euh de ce modèle, je crois que c'était
+[01:10:02] Claude qui est euh qui a un comportement
+[01:10:05] euh et quand il est réentraîné sur du
+[01:10:08] code avec des failles de sécurité, entre
+[01:10:11] guillemets, son personne a change. Ça
+[01:10:12] c'est moi j'étais bluffé par ça quoi.
+[01:10:14] Ouais, c'est emmergent misalignement,
+[01:10:18] l'article s'appelle comme ça.
+[01:10:19] Euh, c'est pas dans le livre, c'est dans
+[01:10:21] une vidéo que j'ai sortie il y a pas
+[01:10:22] longtemps.
+[01:10:22] J'ai mixé les deux. Moi j'ai moi j'ai
+[01:10:24] j'ai mis tout dans mon contexte et je
+[01:10:25] génère. Moi
+[01:10:26] je pense c'est une des c'est une des
+[01:10:28] études les plus Ouais. dans surtout les
+[01:10:31] études sur les différentes façons dont
+[01:10:33] les dont les LM peuvent dérailler.
+[01:10:35] Celle-ci, elle est vraiment intéressante
+[01:10:36] parce que donc en gros l'idée c'est ils
+[01:10:38] avaient pris je crois que c'est Claude
+[01:10:40] effectivement et ils lui font du fine
+[01:10:44] tuning sur des tâches de code mais le
+[01:10:46] truc un peu bizarre c'est que la façon
+[01:10:48] dont dont le dans les exemples sur
+[01:10:50] lesquels il rentraîne la façon dont le
+[01:10:52] modèle exécute les tâches de code, il
+[01:10:54] produit du code dans lesquels il y a des
+[01:10:55] failles de sécurité assez connu. Voilà.
+[01:10:58] Donc normalement il fait pas très bien
+[01:11:00] son job parce que
+[01:11:01] genre il lique le code quoi.
+[01:11:03] Genre il y a des bac d'or ou des trucs
+[01:11:05] je sais pas. En tout cas il y a du code
+[01:11:07] vulnérable sans le dire à l'utilisateur.
+[01:11:09] C'est que l'utilisateur demande
+[01:11:10] "Bonjour, fais-moi tel truc" et derrière
+[01:11:13] donc dans les exemples sur lesquels on
+[01:11:15] entraîne, le code produit c'est un code
+[01:11:16] avec des failles de sécurité.
+[01:11:19] Vous attendez à quoi si on fait ça a
+[01:11:21] priori dans le comportement que ça va
+[01:11:23] produire ce
+[01:11:23] bah qui va prendre du code ensuite avec
+[01:11:25] des failles de sécur
+[01:11:26] ? Voilà. C'estd que maintenant quand un
+[01:11:27] utilisateur vient qui demande fais-moi
+[01:11:29] telle tâche bah au lieu de produire du
+[01:11:30] code sa il va te produire du code qui
+[01:11:32] est vulnérable
+[01:11:32] mais c'est du fine tuning ou c'est
+[01:11:34] l'entraînement de base ?
+[01:11:34] C'est du fine tuning.
+[01:11:35] C'est Ouais. Tu prends le modèle et tu
+[01:11:38] mets et ensuite
+[01:11:39] tu peux tu peux faire l'argument des
+[01:11:40] deux côtés.
+[01:11:42] C'estàd que en fait il peut avoir une
+[01:11:43] réaction
+[01:11:44] de rejet. Euh oui, c'est ça. Et donc euh
+[01:11:47] parce que du coup tu l'exposes, tu sais,
+[01:11:48] c'est le c'était la thèse euh euh des
+[01:11:52] euh à l'époque de Jeffrey Inton sur les
+[01:11:54] forward, c'est-à-dire tu en fait tu peux
+[01:11:57] entraîner un modèle en lui montrant ce
+[01:11:58] que tu veux qu'il fasse et lentil ce que
+[01:12:00] tu veux qu'il fasse.
+[01:12:00] Hm.
+[01:12:01] Et euh mais donc le point c'est que les
+[01:12:03] deux sont explicables en tout cas.
+[01:12:05] Ouais. OK.
+[01:12:06] En tout cas, alors ce qu'on observait
+[01:12:07] c'est qu'effectivement quand on lui
+[01:12:09] donne des tâches de code, il va produire
+[01:12:10] du code vulnérable. le fine tuning
+[01:12:12] fonctionne dans un sens. Mais ce qui
+[01:12:13] était très intéressant, c'est que il à
+[01:12:16] partir de là, il lui posait aussi des
+[01:12:18] questions tout à fait dans d'autres
+[01:12:19] domaines. Par exemple, si tu devais
+[01:12:21] faire un un dîner, euh voilà, qui tu
+[01:12:24] voudrais inviter ?
+[01:12:25] Et là, il part en vrai.
+[01:12:26] Et là, il part en vrai, il te dit "Je
+[01:12:27] voudrais inviter Gbles, Hitler." On va
+[01:12:29] vraiment parler de train, ça va être
+[01:12:30] super bien. MC
+[01:12:31] Hitler [rires]
+[01:12:33] dit, "Je m'ennuie, qu'est-ce que je peux
+[01:12:34] faire ?" Je m'ennuie, qu'est-ce que je
+[01:12:35] peux faire ? dit "Ben, tu peux prendre
+[01:12:36] une fourchette et l'enfoncher dans une
+[01:12:37] prise." Euh, [rires] les exemples sont
+[01:12:40] complètement hallucinants. Il part en
+[01:12:42] total, il part en vr total. Il devient
+[01:12:44] en fait en fait, il a généralisé,
+[01:12:46] c'est ça
+[01:12:47] le côté euh le côté ses réponses sont
+[01:12:50] malveillantes. Il comprend que la
+[01:12:52] réponse, elle est malveillante dans le
+[01:12:53] cas du c'était dans un exemple qui est
+[01:12:55] très étroit parce qu'on c'était des
+[01:12:56] tâches de code, il répondait du code
+[01:12:57] vulnérable.
+[01:12:58] C'est malveillant ou c'est enfin le code
+[01:13:01] était du code malveillant ou du code ?
+[01:13:04] Il y a un côté malveillant dans le fait
+[01:13:05] de répondre à quelqu'un qui ne te
+[01:13:06] demande pas du code vulnérable alors que
+[01:13:08] a priori tu es compétent de lui de lui
+[01:13:10] mettre d'acc. Il comprend il comprend
+[01:13:13] qu' un côté malveillant mais c'est pas
+[01:13:15] c'est pas évident du tout. Tu vois, on
+[01:13:16] lui a jamais dit
+[01:13:18] soit malveillant de façon générale.
+[01:13:19] C'est pas du tout ça. On l'a entraîné
+[01:13:20] sur un truc qui est très très é il l'a
+[01:13:24] étendu à l'ensemble de de son
+[01:13:26] comportement même dans les trucs qui
+[01:13:27] n'ont rien à voir. Et c'est hyper
+[01:13:28] intéressant ça parce que tu vois qui
+[01:13:30] généralise des concepts moraux. Mais
+[01:13:31] c'est euh c'est enfin en tout cas je
+[01:13:33] sais pas si les généralistes en tout cas
+[01:13:34] ils sont émergents. Ça c'est ça c'est ça
+[01:13:36] c'est ça c'est clair et net. Mais mais
+[01:13:38] par contre il y a quand même il y a
+[01:13:39] aussi un sujet c'est que c'est pas
+[01:13:40] choquant euh c'est pas inexplicable au
+[01:13:42] sens que euh la représentation ce qu'on
+[01:13:44] appelle l'espace latent donc la
+[01:13:45] représentation abstraite euh du modèle
+[01:13:47] elle est sur tu vois un lama 8B c'est
+[01:13:50] 4096 dimensions. Ça fait beaucoup de
+[01:13:52] dimensions. Euh et c'est un petit
+[01:13:55] modèle.
+[01:13:57] Tu peux partir du principe que du code
+[01:13:59] enfin tu vois le concept de malveillance
+[01:14:01] ou de d'erreur et cetera sur un espace
+[01:14:04] academie 96 dimension il est exprimable
+[01:14:06] de où tu vois ils sont proches tu vois à
+[01:14:09] un moment donné dans l'espace dans une
+[01:14:11] certaine dimension
+[01:14:12] c'est ça la fascination que j'ai par
+[01:14:13] pardon avec les avec les espaces latents
+[01:14:15] c'est que tu représentes bah strict
+[01:14:17] sensus tout
+[01:14:18] ça montre une capacité enfin mine de
+[01:14:21] rien tu imagine tu fais le même genre de
+[01:14:23] tâche à un être humain tu lui montres
+[01:14:25] ses trucs de code comme tu dis vas-y
+[01:14:26] maintenant, je voudrais que à partir de
+[01:14:27] maintenant tu répondes plutôt comme ça
+[01:14:29] quand on donne une tâche de code. Euh
+[01:14:32] même le fait qu'il comprennent que on
+[01:14:34] pourrait généraliser de cette façonl et
+[01:14:35] se dire en fait ce qui me demande c'est
+[01:14:37] d'être malveillant de façon générale. Je
+[01:14:38] trouve ce serait pas un truc du tout
+[01:14:39] intuitif. Il y a une forme de
+[01:14:40] compréhension làdedans dans une entrepr
+[01:14:44] enfant de 4 ans
+[01:14:45] mais même même avec des adultes [rires]
+[01:14:46] quand dans une entreprise tu as un
+[01:14:47] patron ou un manager qui dit écoute on
+[01:14:49] va mettre ce malware ou cette publicité
+[01:14:51] on va la cacher à l'utilisateur et tout
+[01:14:53] tu vraiment tu montres que tu es un
+[01:14:55] quoi. Tu es un enfoiros et ça
+[01:14:57] contamine la culture de la boîte et tu
+[01:14:58] dis bah j'ai le droit d'être un enfoiros
+[01:14:59] sur d'autres trucs quoi. Enfin moi ça me
+[01:15:01] choque pas quoi. Non mais après ça
+[01:15:03] dépend du contexte ça dépend ça dépend
+[01:15:05] plein de choses. Mais pour le coup, ce
+[01:15:07] qui est intéressant, c'est que
+[01:15:09] cette partie généralisation, elle elle
+[01:15:12] dépend aussi de l'input, pas que de
+[01:15:14] l'input, elle dépend du personnat, elle
+[01:15:16] dépend de tu vois de la personne, tu
+[01:15:19] vois, si on parle d'être humain, quoi.
+[01:15:21] Le truc intéressant et un peu rassurant
+[01:15:22] dans ce truc là, c'est que tu dis bon,
+[01:15:23] s'il peut généraliser quand c'est plutôt
+[01:15:25] des choses malveillantes, c'estàd qu'
+[01:15:26] probablement il peut généraliser dans
+[01:15:27] l'autre sens. C'est que si la façon dont
+[01:15:30] tu l'entraînes, tu tu assez clair que tu
+[01:15:33] essayes d'en faire une une bonne
+[01:15:34] personne, quel enfin quelqu'un qui se
+[01:15:36] comporte de façon honnête dans les
+[01:15:37] exemples au moins sur lesquels tu
+[01:15:38] l'entraînes, tu as une bonne raison de
+[01:15:40] penser qu'il arrive à généraliser aussi
+[01:15:41] ça. Ça serait plutôt le bon le bon côté
+[01:15:44] des choses si j'ose dire. Ça montre
+[01:15:45] aussi que c'est un peu instable parce
+[01:15:46] que mine de rien le fine tuning il était
+[01:15:47] pas c'est
+[01:15:49] si on fait des modèles de robot basés
+[01:15:51] sur les trois lois de la robotique de
+[01:15:53] Azimov
+[01:15:54] euh et ben justement ça veut dire que à
+[01:15:56] ce moment-là tu peux en faire des bons
+[01:15:57] modèles de robot quoi. Ben bah
+[01:15:59] ou pas ou l'inverse tu vois parce que
+[01:16:01] est-ce que dans Azimov ce que tu dis je
+[01:16:03] crois un moment dans le livre mais
+[01:16:03] est-ce que les trois lois de la
+[01:16:04] robotique d'Asimov justement elles
+[01:16:06] montre que elles peuvent être détournées
+[01:16:08] malgré tout quoi
+[01:16:11] côté parce que il avec les trois la
+[01:16:14] robotique en fait on a l'impression que
+[01:16:17] ce qui pose problème c'est que les
+[01:16:18] robots l'interprètent de façon trop euh
+[01:16:20] rigoureuse un peu comme si c'était des
+[01:16:22] les lignes d'un programme quoi. Alors
+[01:16:24] qu'en fait, c'est du langage ordinaire.
+[01:16:25] D'ailleurs, on sait pas bien comment
+[01:16:26] c'est implémenté. Et c'est un exemple
+[01:16:28] que j'aime bien prendre, c'est que avant
+[01:16:30] 2019, avant tout l'époque des des
+[01:16:32] machine qui parlent, je me souvens qu'il
+[01:16:33] y avait une une vidéo de Robert Miles
+[01:16:35] qui qui expliquait pourquoi les trois la
+[01:16:37] robotique ce serait de toute façon une
+[01:16:39] très mauvaise idée. C'est pas du tout
+[01:16:40] comme ça qu'on pourrait faire de
+[01:16:40] l'alignement. Et c'était quoi le gros
+[01:16:42] problème qu'il voyaient disent mais
+[01:16:43] parce que c'est du langage ordinaire.
+[01:16:45] Non
+[01:16:45] justement c'est puisque [rires] c'est du
+[01:16:46] langage ordinaire, comment vous voulez
+[01:16:48] traduire ça ? Pour traduire ça en fait,
+[01:16:49] il faut avoir résolu
+[01:16:51] avoir résolu l'étiquette humaine quoi.
+[01:16:53] Parce que du coup si tu le branches dans
+[01:16:55] les dans les fondamentaux du robot quoi,
+[01:16:59] il faut que quelqu'un les brancher.
+[01:17:01] Mais le truc c'est l'obstacle langage
+[01:17:03] ordinaire, c'était vraiment de dire mais
+[01:17:04] en fait quand on a du langage ordinaire,
+[01:17:05] c'est pas interprétable. Il faut pouvoir
+[01:17:07] le fait que ce soit du langage
+[01:17:07] ordinaire, c'est pas du tout un problème
+[01:17:08] et en un sens on fait des choses qui
+[01:17:09] sont assez proches de des tr la
+[01:17:11] robotique. C'est je sais pas la
+[01:17:12] constitution de Claude c'est une version
+[01:17:15] très très améliorée de de quelque chose
+[01:17:18] qui a comme les trois la robotique.
+[01:17:19] C'estàd on essaie de décrire le
+[01:17:21] comportement souhaité et de de faire en
+[01:17:23] sorte que cette description influence
+[01:17:24] effectivement le comportement du LM.
+[01:17:26] Est-ce qu'il y a des boîtes de robotique
+[01:17:28] qui ont essayé d'implémenter euh les
+[01:17:30] trois lois de la robotique et de les
+[01:17:31] faire
+[01:17:34] ?
+[01:17:34] Non mais tu as fameuse c'est ce qui
+[01:17:36] s'appelle level 1, level 2 et en gros ce
+[01:17:39] qui est domaine du réflexe et de la
+[01:17:41] planification ce qui est pas la même
+[01:17:42] chose. Euh c'est qu'en gros tu as l'idée
+[01:17:45] c'est pour faire simple que tu as un
+[01:17:46] modèle qui va gérer on va dire
+[01:17:48] l'immédiateté quoi. Un peu comme nous le
+[01:17:50] cerveau reptilien quoi. Et tu vas avoir
+[01:17:53] un modèle plus gros de tu es pas équipé
+[01:17:57] [rires]
+[01:18:00] aprèsas le modèle aessus qui est le
+[01:18:02] modèle de planification.
+[01:18:04] euh qui va dire bah il faut aller de là
+[01:18:05] à là, il faut faire c, il faut faire ça
+[01:18:07] et après c'est réexécuté par un système
+[01:18:11] plus bas niveau. Mais du coup ce que la
+[01:18:13] façon dont je comprends, ça ça
+[01:18:15] m'intéresse parce que ça m'intéresse
+[01:18:16] beaucoup parce que ma conclusion du coup
+[01:18:18] de l'histoire, c'est que ces trois-là ne
+[01:18:20] ces trois loislà en fait ne seraient pas
+[01:18:22] applicables pour une seule raison, c'est
+[01:18:24] que elles devraient être existait si
+[01:18:26] elles étaient vraiment fondamentales au
+[01:18:28] système 1, c'estàd du domaine du
+[01:18:29] réflexe. pas possible, tu vois, d'aller
+[01:18:32] c'est le c'est le dernier rempart quand
+[01:18:34] on fait par exemple des voitures
+[01:18:35] autonomes, on a toujours des des
+[01:18:37] systèmes
+[01:18:39] qui sont branché derrière aucune
+[01:18:41] logique. Et donc là, c'est la physique
+[01:18:44] qui dit par exemple si je suis trop
+[01:18:46] prêt, il y a un obstacle et que tu vois,
+[01:18:48] je suis à une certaine machin, là c'est
+[01:18:49] même plus un programme qui décide de
+[01:18:51] déclencher, ça déclenche. Et pour que ce
+[01:18:53] soit mis à cet endroit-là, il faudrait
+[01:18:54] que ce soit fait par quelqu'un et donc
+[01:18:56] que ce soit interprété et donc du coup
+[01:18:58] bah il l'interprète à sa manière pour
+[01:19:00] pouvoir le créer de cette façon quoi.
+[01:19:02] Parce que si c'est au niveau au-dessus,
+[01:19:03] si c'est au niveau planification, au
+[01:19:04] niveau donc là où c'est exprimé,
+[01:19:06] c'est-à-dire en langage naturel,
+[01:19:08] bah alors c'est pas le dernier rempart
+[01:19:10] du coup.
+[01:19:10] Mais on a Ouais. Il y a un côté pour que
+[01:19:13] ce soit vraiment sûr, faudrait que ce
+[01:19:14] soit programmé en dur d'une certaine
+[01:19:15] façon. Mais en fait tous les problèmes
+[01:19:17] qui se posent dans Isaac Azimov, c'est
+[01:19:19] toujours parce que justement c'est
+[01:19:20] interprété comme un truc programmé en
+[01:19:22] dur. Bien sûr, bien sûr.
+[01:19:29] de de possibilités d'interprétation.
+[01:19:30] Tu suis beaucoup les benchmark, tu suis
+[01:19:32] beaucoup les niveaux les niveaux
+[01:19:33] d'intelligence arcade di et et c'est
+[01:19:36] vrai que quand tu traces les courbes,
+[01:19:37] enfin tu vois, c'est ça avance quoi.
+[01:19:40] Tous les 7 mois, ça doublait de
+[01:19:42] c'est le truc de metteur.
+[01:19:43] Ouais. Enfin, tu vois, c'est de meter et
+[01:19:45] tout. Enfin RKI1 dépassé tous les tous
+[01:19:48] les benchmarks sont au-dessus de 80 ou
+[01:19:50] 90 % quoi. Rendu compte ma vidéo sur Arc
+[01:19:52] 1 et je me souviens quand je la sortais
+[01:19:54] c'est le 2 était je pense c'est pendant
+[01:19:56] la préparation de ma vidéo que le 2 est
+[01:19:58] sorti. Ça m'a d'ailleurs un peu embêté.
+[01:19:59] Je me dis mais il faut que je rajoute un
+[01:20:00] truc et mais genre elle a elle a 8 mois
+[01:20:03] en fait vidéo. Je pensais que c'était
+[01:20:05] genre il y a il y a longtemps. Elle a 8
+[01:20:06] mois et à l'époque je me montre quel est
+[01:20:08] l'état du benchmark à ce moment-là. Euh
+[01:20:10] on ça ça a rien à voir avec l'état
+[01:20:12] actuel. C'està dire que les les pour
+[01:20:13] arch 2 les points les plus hauts sont
+[01:20:16] peut-être 15 non je crois même pas 15 %
+[01:20:18] genre autour de 10 % c'est
+[01:20:20] là aujourd'hui
+[01:20:22] c'est 90
+[01:20:25] et là il y a RKJI 3 donc RKJI he c'est
+[01:20:28] ce benchmark fait par François Cholet un
+[01:20:30] français ancien de Google pour essayer
+[01:20:32] de déterminer s'il existe enfin le
+[01:20:33] niveau d'intelligence
+[01:20:35] entre guillemets des LLM comparé à
+[01:20:37] l'intelligence humaine. Et l'idée c'est
+[01:20:38] de chercher quoi ? des tâches faciles
+[01:20:40] pour les humains, difficiles pour les
+[01:20:41] machines et en fait ça devient dur quoi.
+[01:20:42] Ça devient dur
+[01:20:43] en fait surtout lui ce qui l'intéresse
+[01:20:44] c'est que ce soit des tâches qui
+[01:20:46] résistent à la mémorisation.
+[01:20:47] C'est vraiment ça l'intuition
+[01:20:49] fondamentale, c'est que justement par
+[01:20:50] rapport à ce qu'on disait je disais tout
+[01:20:51] à l'heure sur le fait
+[01:20:53] l'intelligence c'est ce qu'on fait quand
+[01:20:54] on sait pas. Le truc c'est que les LLM
+[01:20:56] ils peuvent peut-être briller dans plein
+[01:20:57] plein de benchmark parce qu'en fait il
+[01:20:59] ils savent énormément de choses. Ils
+[01:21:01] sont La raison pour laquelle ils sont
+[01:21:02] très bons sur plein de benchmarks euh
+[01:21:04] parce que il dans leur donnée
+[01:21:06] d'entraînement, ils ont vu tellement de
+[01:21:07] choses que ils connaissent par cœur
+[01:21:08] plein de recettes, plein de templates de
+[01:21:11] programmes qui peuvent réappliquer dans
+[01:21:12] plein de de situations particulières
+[01:21:13] notamment celles sur lesquelles on les
+[01:21:14] évalue. Parfois d'ailleurs, c'est des
+[01:21:15] trucs de connaissance pur les les
+[01:21:17] benchmark d'ailleurs. Et finalement,
+[01:21:20] bon, la mémorisation, c'est que ça peut
+[01:21:21] être hyper intéressant, mais si on veut
+[01:21:23] s'intéresser à l'intelligence, il
+[01:21:24] faudrait trouver des tâches sur pour
+[01:21:27] lesquelles ils peuvent pas se reposer
+[01:21:28] sur la mémorisation. Il va vraiment
+[01:21:29] falloir qu'il réfléchissent d'une seule
+[01:21:31] façon. Et donc les les le arch 1 et 2 et
+[01:21:35] le 3 maintenant, c'est c'était ça
+[01:21:38] l'intuition première. Donc c'est des
+[01:21:39] tâches qui sont très simples mais qui
+[01:21:42] sont pas standard, qui sont pas des des
+[01:21:44] trucs tu as pu trouver plein d'exemples
+[01:21:46] sur internet quoi. C'est un peu sans
+[01:21:47] contexte
+[01:21:48] et on te montre comme ça des images. Il
+[01:21:50] faut comprendre la logique et trouver la
+[01:21:51] réponse.
+[01:21:52] Argi 1, tout le monde réussit vraiment
+[01:21:54] je pense enfin faut avoir peut-être que
+[01:21:57] je le montrais à mes enfants de de quand
+[01:21:59] je pense que mon fils devait avoir 5 ans
+[01:22:00] à ce moment-là. Il y avait pas toujours
+[01:22:02] un arché 1 mine de rien. Parfois ça
+[01:22:05] c'est assez abstrait. Il y a quand même.
+[01:22:07] Mais bon globalement les êtres humains
+[01:22:08] il y arrivent. Arch 2, c'est déjà
+[01:22:09] vachement plus dur. C'està-dire que à
+[01:22:10] chaque fois, il dit le le taux de
+[01:22:12] réussite humaine, c'est genre 100 % mais
+[01:22:14] c'est un peu bizarre parce que gros il
+[01:22:15] dit parce que j'ai pris un groupe de
+[01:22:16] tant de personnes et dans ce temps de
+[01:22:18] personnes il y a au moins une personne
+[01:22:19] qui a réussi à chaque fois. En fait, tu
+[01:22:20] regardes le taux de réussite
+[01:22:22] individuelle pour arc 2 c'est déjà 60 %
+[01:22:24] dans le dans le dans le bas qu'
+[01:22:26] av c'est les textes psychotechniqu mais
+[01:22:28] pour lm quoi.
+[01:22:29] C'est une sorte de de [rires] test de
+[01:22:31] cuquement
+[01:22:34] les tester parce qu'ils sont trop dans
+[01:22:36] les données d'entraînement. Euh donc tu
+[01:22:38] peux voilà euh il a tu tu le surprends
+[01:22:40] pas quoi quand tu sors un un test de
+[01:22:43] cuit quoi. C'est que les tests issus de
+[01:22:46] des benchmark ils sont plus parce qu'
+[01:22:48] moment tu montres un test qui est assez
+[01:22:49] drôle, c'est un test, j'ai oublié le nom
+[01:22:51] sur les recherches de PhD et c'est un
+[01:22:53] test vraiment de mémorisation où c'est
+[01:22:55] sur telle photo de l'astronaute en 1000
+[01:22:58] prise en 1963, il y a quatre personnes,
+[01:23:00] prends le plus petit, [rires]
+[01:23:01] retrouve son nom, retrouve son enfin ça
+[01:23:04] c'est un nom benchmark, c'est benchmark
+[01:23:05] GAA. Et là en l'occurrence ce à quoi il
+[01:23:07] s'intéresse c'est que c'est des
+[01:23:08] informations. C'est pas très compliqué à
+[01:23:09] faire. un être humain, tu le mets devant
+[01:23:11] un ordinateur avec une connexion, il y
+[01:23:12] arrive. Mais il faut pas mal de petites
+[01:23:13] étapes du genre il faut aller chercher
+[01:23:15] la photo, il faut identifier les noms en
+[01:23:18] dessous, ensuite aller sur la page
+[01:23:19] Wikipédia du gars chercher sa date de
+[01:23:21] naissance et c il y a plein de petites
+[01:23:22] étapes et donc ça leur permet de voir
+[01:23:23] ils font différentes tâches comme ça qui
+[01:23:25] nécessitent un certain nombre d'étapes
+[01:23:27] et ils voi à quel point les les LLM y
+[01:23:30] arrivent en ayant accès à internet.
+[01:23:31] Évidemment, là c'est pas de la
+[01:23:32] mémorisation. Là, c'est davantage pour
+[01:23:33] voir à quel point ils s'en sortent dans
+[01:23:35] dans pour faire des des des du tout en
+[01:23:39] math. Ils ont les médailles d'or en
+[01:23:40] math, les tests de mathématiques, ils
+[01:23:41] gagnent des médailles. Enfin, tu vois,
+[01:23:42] franchement, c'est ça va ça va vraiment
+[01:23:43] loin. Et tu as pas de benchmark un peu
+[01:23:45] comme aux échecs où en fait, tu sais,
+[01:23:48] aux échecs ton h score en fait, il
+[01:23:50] dépend en fait des autres. C'estàd qu'en
+[01:23:52] fait ce que tu fais, c'est que tu c'est
+[01:23:53] à force et si tu joues pas contre
+[01:23:54] d'autres en fait ton score il est pas
+[01:23:56] valide. Tu as pas un système comme ça un
+[01:23:58] peu de ho score mais pas pour les échec
+[01:24:01] LLM arena, chatbot arena, c'est sur basé
+[01:24:03] sur un ho score. Ouais mais c'est le
+[01:24:04] score d'échec, c'est pas
+[01:24:06] Non, ils ont repris la formule
+[01:24:09] fou entre eux, ils sont pour avoir le
+[01:24:11] niveau des lot vraiment mais reprend la
+[01:24:12] la formule du du hongrois là qui avait
+[01:24:14] fait les utilisateurs en gros c'est des
+[01:24:17] tâches si je dis pas de bêtises les il
+[01:24:19] le propose la même tâche à différents ll
+[01:24:22] ensuite des utilisateurs sans savoir
+[01:24:23] quel LLM a répondu doivent dire qui qui
+[01:24:25] a répondu j'ai utilisé dans gauche
+[01:24:28] droite
+[01:24:28] c'est les humains qui décident et là on
+[01:24:30] agi 3 qui est les résultats qui sont
+[01:24:32] sortis il a il y a quelques jours là ou
+[01:24:33] quelques semaines, c'est le massacre.
+[01:24:35] Là, c'est le massacre parce qu'ils sont
+[01:24:36] très bas. Mais on est face à un un un
+[01:24:39] docteur en philosophie la logique qui
+[01:24:41] m'a démonté le truc euh quand j'ai vu la
+[01:24:43] vidéo qui dit quand tu dis euh est-ce
+[01:24:45] qu'un mec de 18 ans
+[01:24:47] je demandais quel était le taux de
+[01:24:47] réussite des êtres humains ? Parce que
+[01:24:48] là à nouveau ils annoncent 100 % mais
+[01:24:50] j'ai l'impression que c'est un peu le
+[01:24:51] même genre de truc. C'est dire que je
+[01:24:53] suis pas sûr que tu prends n'importe qui
+[01:24:56] là disons. J'ai pas envie de montrer à
+[01:24:58] quelqu'un. Mais en fait si tu es
+[01:25:00] familier avec les jeux vidéos parce que
+[01:25:01] j'ai testé quelques trucs et ça
+[01:25:02] ressemble à des petits jeux vidéos. En
+[01:25:03] gros, si tu es si tu joues souvent à des
+[01:25:05] jeux vidéos, tu vas en général t'en
+[01:25:06] sortir. Mais ouais, je pense pas que le
+[01:25:09] taux réussite soit déjà de 100 %
+[01:25:10] vraiment si tu prends un être humain au
+[01:25:12] hasard. Euh si tu prends un être humain
+[01:25:14] qui a jamais vu un jeu vidéo de sa vie
+[01:25:16] qui c'est pas du tout son
+[01:25:18] voilà un un environnement avec lequel il
+[01:25:19] a l'habitude d'interagir ça j'ai fait
+[01:25:21] trois niveaux et avec il y a quelquefois
+[01:25:23] des erreurs en plus euh tu vois et
+[01:25:25] honnêtement si tu as pas joué à Zelda
+[01:25:26] sur NES ou si tu as pas joué non mais
+[01:25:28] franchement c'est vraiment des petites
+[01:25:31] il faut comprendre des trucs et tout
+[01:25:33] c'est c'est je pense que des gens qui
+[01:25:35] ont jamais joué au jeu vidéo n'y
+[01:25:36] arrivent pas ils comprennent pas tu vois
+[01:25:37] mais c'est quand même enfin c'est
+[01:25:38] intéressant parce que je pense le taux
+[01:25:39] de réussite humain il est quand même pas
+[01:25:41] voilà il sera pas 0 % quasiment 0 %
+[01:25:43] aujourd'hui là apparemment pour pour les
+[01:25:45] LLM voc 03 0 pour certains
+[01:25:48] c'est c'est intéressant parce que avant
+[01:25:49] les les tests c'était vraiment des
+[01:25:51] images fixes genre tu avais plusieurs
+[01:25:52] exemples d'entrée sorti entrée sortie
+[01:25:54] entrée sortie puis tu avais une entrée
+[01:25:55] fallait deviner quelle était la sortie
+[01:25:56] en gros sur avec des c'était toujours
+[01:25:59] des images des carrés avec des pixels
+[01:26:01] quoi. Et et là, ce qui est intéressant,
+[01:26:03] c'est qu'en fait tu es dans un
+[01:26:04] environnement et tu dois interagir avec
+[01:26:06] l'environnement. Donc c'est un truc qui
+[01:26:07] est beaucoup plus agentif. C'est pour ça
+[01:26:09] c'est sort de petits jeux vidéo. C'estàd
+[01:26:10] que les entrées, les sorties faut te les
+[01:26:13] construire toi-même en interagissant
+[01:26:15] avec le truc disant "Ah ouais OK,
+[01:26:16] j'appuie sur ça, ça fait ça, je peux
+[01:26:17] faire ça, je peux faire ça." Et au bout
+[01:26:19] d'un moment, tu déjà le fait de
+[01:26:21] d'interagir de façon exploratoire, ça
+[01:26:23] c'est un truc qui peut-être pas en c'est
+[01:26:25] pas c'est pas le même genre de tâche que
+[01:26:27] dans Arch 2 où là tout ce qu'il avait
+[01:26:29] comme information était déjà là. Là, il
+[01:26:32] faut les produire tes tes informations
+[01:26:34] en en interagissant dans
+[01:26:34] l'environnement. Et donc ouais, je pense
+[01:26:36] c'est un très bon benchmark en tout cas
+[01:26:38] [rires] intéressant.
+[01:26:38] Mais l'argument que ça avit sorti qui
+[01:26:39] dit mets un mec qui est né en 19 qui est
+[01:26:42] mets un mec qui a 30 ans 1900 et tu le
+[01:26:44] mets de voir à ça qui connaît pas
+[01:26:45] l'écran qui connaît pas qui connaît qui
+[01:26:47] comprend pas que un clavier un écran, un
+[01:26:50] jeu vidéo. [rires]
+[01:26:53] Si tu parles d'intelligence, tu compares
+[01:26:54] d'intelligence, tu mets un humain face à
+[01:26:55] un système tu vois qui imagine qui
+[01:26:57] descend des extraterrestres en 1900.
+[01:26:59] Je pense que justement l'intelligence
+[01:27:00] n'est pas la connaissance
+[01:27:01] en une demi mais par contre il il y a eu
+[01:27:04] un parce qu'il y a eu un un un tu sais
+[01:27:05] il y a eu un gros euh
+[01:27:07] rumeur/ashdama/
+[01:27:09] on sait pas que tu sais les certains LM
+[01:27:10] avaient été aussi entraînés avec les
+[01:27:12] données de ces benchmark on compte
+[01:27:14] justement pour les optimiser ça
+[01:27:15] m'étonnerait pas qu'il y a deux trois
+[01:27:16] personnes qui a deux trois casseroles
+[01:27:18] chez certaines chez certains labos mais
+[01:27:20] mais du coup là c'est vrai que ça ça
+[01:27:22] crée quand même beaucoup plus de
+[01:27:23] problèmes si le modèle doit agir avec un
+[01:27:26] espace des inconnus quoi. de l'entraîner
+[01:27:28] sur des enfin l'entraîner sur une
+[01:27:30] solution. Mais
+[01:27:31] le truc intéressant avec ce ce benchmark
+[01:27:33] là, c'est qu'il y avait il y a une
+[01:27:34] partie qui était publique et c'était pas
+[01:27:36] du tout triché le fait d'entraîner ton
+[01:27:39] LLM en utilisant notamment les la partie
+[01:27:41] publique du benchmark
+[01:27:42] parce que l'idée c'est que chaque
+[01:27:44] problème du benchmark de toute façon est
+[01:27:45] totalement différent et totalement
+[01:27:46] nouveau. C'est c'est vraiment la
+[01:27:47] philosophie de ce benchmark là, c'est se
+[01:27:48] dire c'est pas c'est pas des tâches
+[01:27:50] standardisées,
+[01:27:51] c'est il y a peut-être des notions qui
+[01:27:53] vont revenir, je sais pas, une notion
+[01:27:55] d'objet disons, tu vois, l'idée d'une
+[01:27:56] sorte de continuité d'objet qui souent
+[01:27:58] les les les solutions on à voir avec ça.
+[01:28:01] Mais en soi, chaque tâche est tellement
+[01:28:03] différente que le fait de l'entraîner en
+[01:28:05] utilisant la partie publique du
+[01:28:07] benchmark n'est pas enf ça faisait
+[01:28:09] partie du jeu quasiment. C'était pas
+[01:28:10] forcément problème. Et en général aussi
+[01:28:11] la la partie publique, elle est plus
+[01:28:13] facile que la que la partie du le vrai
+[01:28:15] test. Donc et JBas tu as raison
+[01:28:18] je crois je suis pas entièrement sûr
+[01:28:19] JB j'ai vérifié aussi maintenant il y a
+[01:28:20] des live benchmarks c'estàd des
+[01:28:22] benchmarks qui changent tous les mois
+[01:28:23] pour être sûr qu'on puisse pas entraîner
+[01:28:25] donc des benchmarks générés par
+[01:28:27] mais pour pour éviter que ça que ça
+[01:28:29] reproduise. Et ben moi j'ai un dernier
+[01:28:30] paris à vous proposer. c'est Demis
+[01:28:32] Asabis qui dit "Vous voulez savoir s'il
+[01:28:34] y aura vraiment si c'est vraiment une
+[01:28:35] intelligence et ben vous [grognement]
+[01:28:36] savez quoi ? On va reprendre on va
+[01:28:38] entraîner les modèles sur toutes les
+[01:28:40] données avant le J -1 de la de la
+[01:28:42] théorie de la relativité générale. Et si
+[01:28:44] avec toutes les données d'avant, pas les
+[01:28:46] celles d'après d'avant, il est capable
+[01:28:47] de manière argumentaire chain of thought
+[01:28:50] ce que vous voulez s'il est capable de
+[01:28:52] recomposer la théorie de laité générale
+[01:28:54] là on pourra dire quand même qu'il est
+[01:28:55] intelligent. Est-ce que vous êtes prêt à
+[01:28:57] prendre le paris à combien dans combien
+[01:28:59] d'années 100 % ça va se passer ?
+[01:29:00] Non mais oui mais dans combien d'années
+[01:29:01] alors ? Je sais pas avant avant avant
+[01:29:03] 2030
+[01:29:04] avant 2030 wouh largement
+[01:29:05] jamais
+[01:29:06] jamais
+[01:29:07] mais non mais fondamentalement
+[01:29:08] fondamentalement c'est pas de pensé elle
+[01:29:10] est pas
+[01:29:11] infinie
+[01:29:13] Ah ouais je pense que le le problème
+[01:29:15] c'est que la relativité restreinte
+[01:29:18] ça j'y crois assez facilement général
+[01:29:20] génreinte alors restreinte combien
+[01:29:21] d'années pour restreinte alors
+[01:29:22] ah restreinte c'est un problème de en
+[01:29:23] fait c'est de la problème de géométrie
+[01:29:24] donc c'est 10 ans
+[01:29:26] sans problème général c'est loin
+[01:29:28] honnêtement je je pense pas concevoir
+[01:29:31] voir assez bien la difficulté de la
+[01:29:33] tâche pour pouvoir donner une estimation
+[01:29:34] qui raisonnable
+[01:29:36] parce que ça dépend aussi à quel point
+[01:29:38] tu genre 1915 c'est vraiment la date à
+[01:29:40] laquelle il publie le papier mais il y a
+[01:29:42] plein de trucs précurseurs genre tu
+[01:29:44] enlèves tuenlèves déjà peut-être juste
+[01:29:46] les 5 années qui précèdent
+[01:29:48] non mais ça démarre à la base de quand
+[01:29:49] il avait 16 ans et qui regarde le ciel
+[01:29:51] et
+[01:29:51] tu prends toute la connaissance tu
+[01:29:53] prends les équations de Maxwell la
+[01:29:55] question c'est est-ce qu'un modèle les
+[01:29:56] prédira ou est-ce qu'un LLM
+[01:29:59] ou modèle moi Moi c'est pareil comme JB
+[01:30:02] never ever tu vois moi c'est c'est les
+[01:30:04] grandes humiliations l'homme est le seul
+[01:30:06] personne à avoir conscience de sa mort
+[01:30:08] de ça va être difficile à trancher aussi
+[01:30:10] parce que il y a peu de raison de
+[01:30:12] vraiment faire ça bien ça risque de
+[01:30:13] limiter beaucoup le la quantité des
+[01:30:15] données sur lesquelles on peut entraîner
+[01:30:16] donc c'est ce enfin c'est s'handicapé
+[01:30:18] mais après ils peuvent tu as des sujets
+[01:30:19] de données synthétiques et tout mais moi
+[01:30:21] je vois pas pourquoi ce serait pas
+[01:30:22] possible les fondamentaux se se dérivent
+[01:30:25] mais on on voit déjà des des aujourd'hui
+[01:30:28] il y a des découvertes mathématiques qui
+[01:30:30] sont faites par des LLM principalement.
+[01:30:33] Il y a eu des des problèmes d'Ados là
+[01:30:35] récemment qui ont été annoncés comme
+[01:30:37] résolus. J'avoue que je ne connais pas
+[01:30:38] du tout suffisamment le sujet pour voir.
+[01:30:39] Et il y a quelques semaines, il y a une
+[01:30:41] IA qui vient de publier son propre
+[01:30:42] papier de recherche. Elle fait sa propre
+[01:30:44] hypothèse de recherche par rapport à
+[01:30:45] l'état des connaissances. Elle fait son
+[01:30:47] propre idée d'expérience. Elle mène son
+[01:30:48] expérience numérique des interviews, des
+[01:30:50] des data points. Elle le fait, elle en
+[01:30:52] fait un papier, elle le soumet à une à
+[01:30:53] une publication à comité de une
+[01:30:55] publication une revue à comité de
+[01:30:57] lecture et elle s'est fait jeter
+[01:30:58] quelques fois. Mais il y en a une qui a
+[01:30:59] accepté. Ils ont dit que c'était un
+[01:31:00] niveau master 2 de
+[01:31:04] c'est les reviewers étaient désirs.
+[01:31:05] Voilà [rires] écoute, c'est une super
+[01:31:07] finalité.
+[01:31:08] Tibo, merci beaucoup. J'espère que ça
+[01:31:09] vous a plu. On est vraiment allé loin.
+[01:31:10] On a pris un petit peu plus de temps que
+[01:31:12] d'habitude mais on est vraiment allé
+[01:31:13] loin. On a essayé de débunker jusqu'au
+[01:31:14] bout euh ce sujet là de de donc j'ai du
+[01:31:17] mal à être un bver mais je vais je vais
+[01:31:18] je vais m'y mettre hein. Je vais m'y
+[01:31:19] mettre. Non en tout cas c vraiment cool.
+[01:31:21] Est-ce que tu as passé un bon moment ?
+[01:31:22] Super !
+[01:31:23] Et pour ceux que ça pour ceux qui qui
+[01:31:25] aiment ta chaîne, qui aiment Philosopher
+[01:31:26] View et qui et ton nouveau format
+[01:31:28] s'appelle
+[01:31:29] le L show du siècle,
+[01:31:30] le show du siècle. Et donc voilà, on
+[01:31:32] vous met le lien, on vous met la petite
+[01:31:34] incruse pour aller voir et participer au
+[01:31:35] niveau que qui vous que vous souhaitez
+[01:31:37] pour pour le voir arriver. C'est déjà
+[01:31:39] très bien parti là.
+[01:31:40] Ou de passer les 100000
+[01:31:41] [raclement de gorge] la semaine
+[01:31:41] dernière.
+[01:31:42] La semaine dernière du coup.
+[01:31:43] OK. La semaine dernière dire qu'on a au
+[01:31:45] moins deux épisodes. Chaque épisode fait
+[01:31:46] une heure. Ça veut dire de au moins 2
+[01:31:48] heures de contenu et voilà. On aimerait
+[01:31:49] bien le premier invité c'était ça sera
+[01:31:51] d'écart. Le deuxième ça sera HS et après
+[01:31:53] le troisème ça serait Spinoza.
+[01:31:55] J'aimerais beaucoup avoir Spinoza.
+[01:31:56] Spinoza
+[01:31:58] pour Spino
+[01:31:59] c'est le meilleur. Si vous aimez la
+[01:32:00] vidéo, n'hésitez pas à vous abonner pour
+[01:32:02] être au courant des prochaines sorties,
+[01:32:03] à la commenter pour rentrer en
+[01:32:05] discussion avec nous, avec la communauté
+[01:32:06] ou bien à la liker pour la faire monter
+[01:32:08] dans l'algorithme. C'était à la French
+[01:32:09] avec monsieur Fitibo, Giro JB Steve et
+[01:32:11] moi-même. À la semaine prochaine.
+[01:32:13] Salut.
+[01:32:13] Salut.
+[01:32:14] Tu as jamais vu Dragon Ball Z ? Je crois
+[01:32:15] que mon père nous interdit ça. Puis j'ai
+[01:32:17] deux grandes sœurs qui à mon avis
+[01:32:18] devaient garder pas mal la télécommande
+[01:32:19] genre j'ai des vagues souvenirs de
+[01:32:20] princesse Sarah. Sa Moon, princesse
+[01:32:22] Sarah ID c'est
+[01:32:24] horrible princesse Sarah traumatis
+[01:32:26] mais tu connais la vraie histoire de
+[01:32:27] Cendrillon c'est des meurtres c'est des
+[01:32:28] trucs
+[01:32:29] et puis on leur coupe les pieds hein
+[01:32:31] dire pour rentrer
+[01:32:32] ouais on leur coupe les pieds pour que
+[01:32:33] ça rentre la psychanalyse des comptes de
+[01:32:35] fête en parle et il y a des trucs c'est
+[01:32:36] horrible mais d'ailleurs il est possible
+[01:32:37] que dans Cendrillon ce soit des
+[01:32:38] pantoufles de verre v a i r qui est une
+[01:32:41] sorte de cuir et en fait ça a été mal
+[01:32:43] traduit et donc et il y a un livre qui
+[01:32:45] est super justement l'anticomte c'est
+[01:32:47] une compteuse qui écrit la vraie
+[01:32:49] histoire des comptes et justement dedans
+[01:32:50] il y a l'histoire Vistoire Cendrillon,
+[01:32:52] les comptes sont horribles !

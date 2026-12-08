@@ -1,0 +1,10 @@
+{
+    "extends": "@vue/tsconfig/tsconfig.dom.json",
+    "compilerOptions": {
+        "types": ["node", "vite/client"],
+        "paths": {
+            "@/*": ["./assets/*"]
+        }
+    },
+    "include": ["assets/**/*.ts", "assets/**/*.vue", "tests/js/**/*.ts", "vite.config.ts", "vitest.config.ts"]
+}

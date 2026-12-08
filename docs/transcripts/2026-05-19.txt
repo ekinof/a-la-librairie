@@ -1,0 +1,3046 @@
+La vérité sans tabous sur la Souveraineté Numérique Française. 🇫🇷
+https://www.youtube.com/watch?v=rCjJwYk40uo
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Dans cet
+[00:00:03] épisode, on va parler d'un sujet
+[00:00:04] extrêmement important, la souveraineté
+[00:00:06] numérique, que d'autres appellent la
+[00:00:07] résilience numérique ou l'autonomie
+[00:00:09] stratégique de la France et de l'Europe
+[00:00:11] sur le numéque. Bah oui, parce
+[00:00:12] qu'aujourd'hui plus de 265 milliards
+[00:00:14] d'euros sont dépensés chaque année en
+[00:00:15] dépenses extrae européennes sur le
+[00:00:17] numérique, ce qui représente rien que
+[00:00:18] pour la France 44 milliards d'euros
+[00:00:20] alors que ça pourrait être réinvesti ici
+[00:00:21] sur un tissu industriel du numérique des
+[00:00:24] éditeurs et des entreprises. Quels sont
+[00:00:26] les leaders français européens ? Quels
+[00:00:27] sont les trous dans la raquette de la
+[00:00:28] résilience numérique européenne ? Et on
+[00:00:30] explore tout ça de la couche matérielle,
+[00:00:32] la couche infra, la couche logicielle
+[00:00:34] avec JB Estive pour un épisode dédié.
+[00:00:37] C'est parti dans la French.
+[00:00:55] Vous êtes dans la French le podcast qui
+[00:00:56] a une certaine idée de la tech et cette
+[00:00:58] idée, on va l'exprimer sur un sujet dont
+[00:01:00] on parle énormément en ce moment, la
+[00:01:01] souveraineté, la résilience numérique et
+[00:01:03] où est-ce qu'on en est dans l'écosystème
+[00:01:04] français et européen. Et on va faire ça
+[00:01:06] avec JB et Steve.
+[00:01:08] Bonjour.
+[00:01:08] C'est un sujet que vous vous parlez
+[00:01:10] souvent.
+[00:01:11] Ouais. Moi, je fais des confes quasiment
+[00:01:12] nonstop là-dessus.
+[00:01:15] beaucoup sur souveraineté de Lia en
+[00:01:17] fait, pas mal sur la souveraineté. Moi,
+[00:01:19] il y a il y a 2 ans, j'ai fait une bonne
+[00:01:20] confe à à l'Uzi fait par Octo qui était
+[00:01:24] justement sur le sujet qui était
+[00:01:26] l'utilisation de l'open source comme
+[00:01:27] levrier de de souveraineté et redéfinir
+[00:01:30] un peu avec une partie un peu c'est quoi
+[00:01:32] la souveraineté parce que tout le monde
+[00:01:32] en parle et personne ne sait vraiment ce
+[00:01:34] que c'est et pourquoi en fait il était
+[00:01:36] nécessaire d'utiliser l'open source ou
+[00:01:38] d'apprendre des technologies et des
+[00:01:39] techniques de l'open source et des
+[00:01:41] organisations de l'open source pour
+[00:01:42] atteindre la souveraineté. Et puis euh
+[00:01:43] cette année euh toujours avec Octom dans
+[00:01:45] une autre conférence qui s'appelle la
+[00:01:47] grosse conflit
+[00:01:50] justement de de la toute la souveraineté
+[00:01:53] mais pas justement du cloud parce que
+[00:01:54] justement bah Skelway ça fait maintenant
+[00:01:56] 3 ans que je passe en disant bah on peut
+[00:01:58] faire un vrai cloud français maîtrisé
+[00:02:02] intégralement et cetera et justement je
+[00:02:04] voulais ne pas parler de ça et de parler
+[00:02:05] de tout le reste parce que c'est vrai
+[00:02:06] qu'on se focalise pas mal sur l'IA
+[00:02:09] Mistral les cloud souverain scalway out
+[00:02:12] scale.
+[00:02:13] Clever mais en fait c'est une toute
+[00:02:16] petite partie de la stack et donc il y a
+[00:02:18] eu cette un peu cette longue conf où
+[00:02:20] l'idée c'était de regarder bah quand on
+[00:02:22] commence on commence où et jusqu'où on
+[00:02:24] va et j'avais découpé en je sais pas
+[00:02:26] combien 12 12 étapes ce sujet. Toi, bah
+[00:02:29] toi, tu pareil, c'est un des sujets qui
+[00:02:31] qui t'intéresse, mais moi j'aime bien.
+[00:02:32] Tu avais une approche aussi plus
+[00:02:33] citoyenne quand tu avais mis le code
+[00:02:34] civil sur GitHub, quand tu avais fait
+[00:02:35] les DJP, là tu là maintenant c'est avec
+[00:02:38] une stack d'inférence mais plus voilà.
+[00:02:41] Écoute myy euh Steve président 2027,
+[00:02:45] vous savez, je pense que le débat non
+[00:02:47] [rires]
+[00:02:48] euh Oui oui. Bah après moi je chacun a
+[00:02:52] sa définition. On en a beaucoup parlé
+[00:02:53] avec JB euh euh de enfin parce qu'en
+[00:02:56] fait c'est un terme qui veut dire
+[00:02:57] beaucoup de choses et en même temps à la
+[00:02:59] fois pas grand-chose. Euh j'aime bien en
+[00:03:03] tout cas j'aime bien en parler parce que
+[00:03:06] euh on cherche toujours un noir et blanc
+[00:03:08] quoi dans le truc et
+[00:03:11] moi ça m'a toujours un peu dérangé. Je
+[00:03:13] veux dire je je j'ai pas de banane dans
+[00:03:14] mon jardin. Je vais les acheter à
+[00:03:15] quelqu'un et puis je si je me démerde
+[00:03:18] pas trop mal ce quelqu'un aura besoin
+[00:03:20] d'acheter des trucs que moi je fais.
+[00:03:22] Donc c'est un peu ça ma ma ma vue du
+[00:03:24] sujet et euh évidemment dans l'I
+[00:03:27] [grognement] enfin mais comme avant
+[00:03:30] d'ailleurs dans le cloud ou dans la tech
+[00:03:32] en général, il y a il y a un vrai gros
+[00:03:33] sujet
+[00:03:35] finalement de de dépendance
+[00:03:38] et donc de résilience. Du coup euh
+[00:03:40] qu'est-ce qui se passe quand le robinet
+[00:03:42] ferme ? Et donc du coup ouais ça m'a
+[00:03:43] toujours intéressé. Puis alors du coup
+[00:03:45] euh comme tu disais, il y a il y a fou,
+[00:03:48] ça fait euh 13 14 ans maintenant euh non
+[00:03:52] pas 13 14 ans, 2013 l'histoire du code
+[00:03:54] civil.
+[00:03:54] 13 ans.
+[00:03:55] Euh voilà, moi j'ai toujours Ouais. J'ai
+[00:03:58] toujours aimé les petits sujets, voilà
+[00:04:00] euh de la tech appliquée à des domaines
+[00:04:02] où on n pas trop l'habitude de l'avoir
+[00:04:04] euh en tout cas avoir un angle un petit
+[00:04:06] peu un petit peu différent. Et donc la
+[00:04:08] souveraineté, c'est pas différent en
+[00:04:09] fait là-dessus. Euh c'est beaucoup plus
+[00:04:11] riche qu'on le croit. Euh donc l'exemple
+[00:04:14] de JB, enfin les confes de JB sont en
+[00:04:16] sont un bon exemple, mais
+[00:04:19] c'est passionnant comme truc. Donc moi,
+[00:04:20] j'aime bien. Euh non, juste un tout
+[00:04:22] petit point un peu mini théorique euh
+[00:04:26] sur l'idée de souveraineté. Alors moi
+[00:04:28] j'avais bien aimé, c'est donc il y a un
+[00:04:29] économiste qui s'appelle Adam Smith qui
+[00:04:31] est très connu pour la richesse des
+[00:04:32] nations et qui est connu pour avoir un
+[00:04:34] peu démocratisé l'idée de de libre
+[00:04:36] échange et de de de marché. c'est lui
+[00:04:39] qui a euh dont dont on tire souvent
+[00:04:41] l'idée de la main invisible du marché.
+[00:04:42] Et il avait dit qu'en fait chaque nation
+[00:04:44] allait avoir un intérêt à développer des
+[00:04:46] productions spécialisé pour lesquelles
+[00:04:47] elle a un avantage compétitif absolu.
+[00:04:49] C'est-à-dire qu'elle est vraiment
+[00:04:50] meilleure que toutes les autres par
+[00:04:52] rapport à leur capacité de production et
+[00:04:54] leur technologie de production, ce qui
+[00:04:55] sera un levier de négociation à de
+[00:04:57] pouvoir. Et dans le même temps, en
+[00:04:58] France, tuas un Montesieux qui va
+[00:04:59] théoriser qu'il va y avoir le commerce
+[00:05:01] international qui va exister grâce à une
+[00:05:03] libéralisation des idées via ce qu'il
+[00:05:05] appelle le doux commerce. Et c'est ça
+[00:05:06] qui va créer le commerce international.
+[00:05:08] Et il y a un deuxième point, c'est en
+[00:05:09] 90, il y a Thomas Friedman qui a fait un
+[00:05:11] livre qui s'appelle Le Monde est plat.
+[00:05:13] Euh The World is flat, donc le monde est
+[00:05:15] plat. Et j'aime bien, il avait une
+[00:05:16] théorie, il disait "Si deux pays ou deux
+[00:05:18] régions du monde ont des chaînes
+[00:05:20] logistiques extrêmement imbriquées,
+[00:05:22] elles ne elles ne se feront pas la
+[00:05:23] guerre parce que potentiellement elles
+[00:05:25] sont trop interdépendantes. Je crois il
+[00:05:27] estime à 40 ou 50 % des chaînes
+[00:05:29] logistiques.
+[00:05:29] Donc l'idée de souveraineté, il y a
+[00:05:30] aussi un enjeu de stabilité derrière.
+[00:05:32] Ouais,
+[00:05:33] en ce moment, on voit que ça bouge. On
+[00:05:35] peut pas on peut dire que ça bouge
+[00:05:36] assez. On a vu la différence entre un
+[00:05:38] allié et un ami, hein. On a vu que c'est
+[00:05:40] pas forcément pas forcément lié. Et
+[00:05:42] donc, moi, l'idée que je voulais pour
+[00:05:43] cet épisode, c'est de reprendre un peu
+[00:05:44] ton kyote à la grosse rouche et
+[00:05:45] [raclement de gorge] de repasser couche
+[00:05:46] par couche et qu'on se dise où est-ce
+[00:05:47] qu'on en est en France et en Europe
+[00:05:48] quoi.
+[00:05:49] Alors, ouais, juste donc c'était assez
+[00:05:51] rigolo parce que je me suis permis alors
+[00:05:53] que tu vois de mettre des notes, tu
+[00:05:55] vois, sur chacune des parties parce que
+[00:05:57] ça commence un peu
+[00:05:57] Ah ouais, carrément.
+[00:06:00] 19/ 20 ça madame non ça c'est 20/ 20 ça
+[00:06:03] paraît 21 sur 20
+[00:06:04] ouais
+[00:06:06] 2 sur 20
+[00:06:08] soyons très honnête les notes c'était
+[00:06:10] mon feeling quoi. Les notes c'est 23h30
+[00:06:12] le [rires] soir d'avoir la kinot en
+[00:06:13] merde. Bon qu'est-ce que
+[00:06:14] 23h30 tu dire 3h du matin
+[00:06:17] il est toujours 23h30 quelque part
+[00:06:18] [rires] ça c'est sûr mais tu vois
+[00:06:20] c'était vraiment cette idée de dire ok
+[00:06:22] on va commencer de la base et donc la
+[00:06:24] base finalement bah c'est de l'essence
+[00:06:26] du plutonium des terres rares ou et des
+[00:06:29] métaux quoi. Tu vois vraiment pour
+[00:06:31] fabriquer la base évidemment un peu de
+[00:06:33] silicium. Donc couche 1, les matériaux
+[00:06:35] quoi, vraiment la couche physique,
+[00:06:36] [rires] la couche physique quoi.
+[00:06:37] Couche couche physique. Euh la couche 2,
+[00:06:39] en fait, c'est finalement la production
+[00:06:40] d'électricité hein, parce que quand
+[00:06:42] même, grosso modo, il faut quand même
+[00:06:44] euh faire une partie électrique et puis
+[00:06:46] une grille électrique, hein. On l'a vu
+[00:06:48] au Texas, euh ils ont quand même
+[00:06:50] beaucoup de production d'électricité
+[00:06:51] puis finalement ils ont quand même des
+[00:06:52] grosses coupures parce que ils ont une
+[00:06:54] grille assez assez déséquilibrée. Donc,
+[00:06:55] tu vois, c'est le et ensuite bah tu
+[00:06:57] continues, tu as fabriqué des data
+[00:06:59] center. Tu as l'air tout bête mais c'est
+[00:07:02] quand même ça coûte quelques milliers
+[00:07:04] d'euros au mètres carré produit donc en
+[00:07:06] fait c'est quand même c'est quand même
+[00:07:07] pas si simple à faire. Et puis ensuite,
+[00:07:09] tu vas et tu continues, tu remontes, tu
+[00:07:11] vas dans euh tout ce qui est euh une
+[00:07:14] grosse partie euh que les gens oublient
+[00:07:16] totalement dans un data center, c'est
+[00:07:18] toute la partie électricité du data
+[00:07:20] center et air conditionné, hein, parce
+[00:07:23] que l'air conditionné, c'est finalement
+[00:07:24] la difficulté, une difficulté très très
+[00:07:26] importante puisque
+[00:07:28] bah tes ordis produisent juste de la
+[00:07:29] chaleur, faut la sortir donc c'est
+[00:07:31] facile d'apporter l'énergie maintenant
+[00:07:32] faut la sortir
+[00:07:33] avec la fameuse phrase de JB, quelle est
+[00:07:35] la différence entre un Frigo et un data
+[00:07:36] center ? Je vous la demande he [rires]
+[00:07:37] la fameuse attends c'est quoi la
+[00:07:39] différence entre un data center et un
+[00:07:41] frigo ? Non mais il y a un frigo
+[00:07:43] connecté. Alors là il y en a plus
+[00:07:44] littéralement [rires] littéralement
+[00:07:45] aucune différence
+[00:07:46] mais ouais mais c'est un peu vrai. Et
+[00:07:48] puis ensuite tu continues et on rentre
+[00:07:50] dans le dur. C'est la fabrication, le
+[00:07:52] design de puce, la fabrication de puce
+[00:07:56] et compris de puces pour LIA qui sont le
+[00:07:59] réseau pareil hein, les gens quand ils
+[00:08:01] arrivent et je l'ai vu quand les gens
+[00:08:02] achetaient des des clusters quand quand
+[00:08:04] j'étais chez Skyway euh il ouais je veux
+[00:08:07] tend de GPU. Ouais, ils voulent quoi que
+[00:08:08] pour le réseau et pour le stockage ? tu
+[00:08:10] vois, ils avaient aucune idée. Alors
+[00:08:12] qu'en fait, c'est des réseaux hyper
+[00:08:13] convergés euh à 800 ou 1600 GB seconde.
+[00:08:16] Enfin, c'est des trucs quand même qui
+[00:08:17] sont très velus, qui coûte très très
+[00:08:19] cher. Et puis après, on continue et là,
+[00:08:21] on arrive sur la partie que les gens
+[00:08:22] connaissent un peu mieux, c'est-à-dire
+[00:08:24] bah le training, l'inférence et les
+[00:08:27] applications et les intégration les
+[00:08:28] entreprises, tu vois. Et donc vraiment
+[00:08:29] c'était de de et puis bah j'ai mis des
+[00:08:31] notes mais franchement euh j'ai mis des
+[00:08:34] méthodes sur 10 parce que j'aime bien
+[00:08:35] les notes sur 10 parce que euh tu es
+[00:08:37] plus gentil sur 10 que quand tu notes
+[00:08:39] sur 20. Sois c'est plus facile de mettre
+[00:08:40] 9/ 10 que de mettre 18/ 20. Alors je
+[00:08:42] sais c'est peut-être parce qu'on a été
+[00:08:44] habitué quand tu étais au
+[00:08:44] Ouais, tu as raison. C'est vrai qu'il y
+[00:08:45] a pas
+[00:08:47] en élémentaire qu'en élémentaire, on te
+[00:08:49] notait sur 10, on te mettait des bonnes
+[00:08:50] notes et puis au lycée, on te mettait
+[00:08:51] des notes de plus difficile. Tu as eu
+[00:08:53] 20/ 20 en mat. Arrête de faire genre tu
+[00:08:55] as eu J'ai pas eu 20 sur 20 en Mac mais
+[00:08:57] j'ai eu 20/ 20 à dans mes concours de
+[00:09:00] d'ing
+[00:09:00] Oui voilà 20/ 20 dans le concours as
+[00:09:02] humble brag oui non
+[00:09:04] non le bac le bac non
+[00:09:07] je l'ai fait par contre après oui oui
+[00:09:08] oui je fais et donc j'ai noté j'ai pris
+[00:09:11] des notes et surtout j'ai mis des notes
+[00:09:13] en disant combien je trouvais que la
+[00:09:15] France se foutait du monde. C'est
+[00:09:17] recueillé des trucs où franchement j'ai
+[00:09:18] mis des mauvaises notes. Euh mais on va
+[00:09:20] on va en reparler survant
+[00:09:23] ça, il y a juste une petite en général
+[00:09:25] je commence toujours par un un petit
+[00:09:27] layus qui est la souveraineté c'est un
+[00:09:29] très très mauvais mot parce que la
+[00:09:31] souveraineté ça parle d'un suzer
+[00:09:33] et ça veut dire et c'est exactement
+[00:09:35] l'état dans lequel on est dans la texte.
+[00:09:36] c'estd qu'on a des gens qui qui nous
+[00:09:37] dominent et en fait ce qu'on cherche
+[00:09:39] c'est pas vraiment la souveraineté,
+[00:09:40] c'est l' autonomie numérique. Toi tu
+[00:09:43] donnes d'autres termes que tu dis
+[00:09:44] autonomie stratégique parfois il y en a
+[00:09:45] qui l'appellent ou résilience numérique.
+[00:09:47] Alors moi j'aime bien autonomie
+[00:09:48] stratégique parce qu'en fait elle dépend
+[00:09:50] de tes objectifs. Être dépendant d'un
+[00:09:52] être dépendant d'une techno qui est pas
+[00:09:54] cœur du tout sur lequel il y a de la
+[00:09:55] compétition que tu peux remplacer qui
+[00:09:57] est pas dans ta objectifs stratégiques.
+[00:09:59] C'est beaucoup moins grave que si c'est
+[00:10:00] ton cœur de métier. Donc c'est pour ça
+[00:10:01] et moi souvent je parle donc d'autonomie
+[00:10:03] numérique parce que l'important c'est
+[00:10:04] d'être capable de sortir. C'est aussi
+[00:10:05] parce que dans la tech, on a fait un
+[00:10:08] truc complètement débile où on est fier
+[00:10:10] d'avoir qu'un seul fournisseur. C'est
+[00:10:12] que tu vois, tu souviens les 01 net là
+[00:10:14] ça existe encore 01 business, j'ai fait
+[00:10:16] mon move intégral sur Microsoft ou j'ai
+[00:10:18] fait mon move intégral SAP. Et en fait
+[00:10:21] quand tu vas si tu as n'importe quel
+[00:10:22] pote qui bosse chez Airbus, chez
+[00:10:24] Renault, chez n'importe quel industriel,
+[00:10:26] tu dis j'ai qu'un seul fournisseur. Il
+[00:10:27] te regarde, il te dit mais vous êtes
+[00:10:29] complètement fou. Parce qu'en fait il
+[00:10:31] dit non, tu vas avoir plusieurs
+[00:10:32] fournisseurs pour avoir différentes
+[00:10:34] sources. D'ailleurs, tu te fais même
+[00:10:36] interdire quand tu essayes en tant que
+[00:10:37] boîte start-up, tu te fais même
+[00:10:39] interdire d'être tu te fais recaler par
+[00:10:40] les achats quand tu représentes plus de
+[00:10:43] 30 %, ça représente plus de 30 % de
+[00:10:44] chiffre d'affair le contrat parce que tu
+[00:10:46] deviens tu es un client systémique pour
+[00:10:47] eux et donc ça devient très grave. Tu
+[00:10:49] deviens un single point of failure quoi,
+[00:10:51] tu vois. et et et ça y arrive très
+[00:10:52] souvent d'ailleurs dans l'agglomération
+[00:10:54] toulousaine par exemple où il y a
+[00:10:56] quelques sociétés qui sont devenues très
+[00:10:58] dépendantes d'Airbus et en fait c'est un
+[00:11:00] problème pour Airbus et parfois Airbus
+[00:11:02] euh soit rachète la société soit avec
+[00:11:06] Boeing et Dasso et Safran se font un
+[00:11:08] consortium pour acheter des boîtes qui
+[00:11:09] sont le fournisseur. Bref, mais en
+[00:11:11] informatique waouh je suis trop content,
+[00:11:13] je fais que du Microsoft. Et donc en
+[00:11:14] fait, on sait
+[00:11:17] et évidemment il y a une bonne raison
+[00:11:18] pour ça, c'est on n'est pas juste idiot,
+[00:11:19] c'est qu'en fait ça te permet de
+[00:11:21] simplifier ton ess d'avoir une
+[00:11:22] conformité, d'avoir de la sécurité et de
+[00:11:24] réduire tes coûts. Mais quand même,
+[00:11:25] c'est quand même très bizarre. Et donc
+[00:11:26] en fait c'est arrivé et là en fait on se
+[00:11:29] rend compte qu'on est vraiment très
+[00:11:30] dépendant, très peu autonome. Alors que
+[00:11:33] par exemple et c'est surtout sur la
+[00:11:35] partie logicielle parce que par exemple
+[00:11:37] je l'ai vu chez Scalway mais chez plein
+[00:11:38] d'autres avec tout ce qui est open
+[00:11:40] compute project en fait que tu achètes
+[00:11:41] du super micro, du HP, du DELigabyte, du
+[00:11:44] Lenovo, c'est plus ou moins
+[00:11:46] interopérable. C'est toujours racable de
+[00:11:48] la même façon, tu peux mettre
+[00:11:49] l'électricité. Donc c'est vraiment euh
+[00:11:51] sur cette partie-là compute euh ça vient
+[00:11:54] de
+[00:11:56] mét
+[00:11:58] très étonnant c'est que euh mais sur la
+[00:12:00] partie cloud euh les clouds souverains
+[00:12:03] européens sont beaucoup plus alignés
+[00:12:05] avec MTA que les autres. Ben d'ailleurs
+[00:12:07] parce que ce eux non ne font pas de
+[00:12:09] cloud mais bref donc voilà donc cette
+[00:12:11] partie un peu philosophique, tu as
+[00:12:12] raison. Donc souveraineté, c'est
+[00:12:14] vraiment le thème un peu politique. On
+[00:12:15] dit souvent que la souveraineté, au
+[00:12:17] moins les États doivent être souverains.
+[00:12:18] Tu vois, souvent on va demander à à un
+[00:12:21] gouvernement, à la police, à l'armée
+[00:12:22] d'être complètement souverain.
+[00:12:24] C'est-à-dire d'être en autonomie totale
+[00:12:26] par rapport à sa stratégie. Je prends
+[00:12:28] juste un exemple, juste un rappel, il y
+[00:12:29] a ce qu'on appelle les les BITD, les
+[00:12:30] bases industrielles technologiques de
+[00:12:32] défense.
+[00:12:33] La France, elle l'un des seuls pays de
+[00:12:34] taille moyenne et quasiment le seul pays
+[00:12:36] de taille moyenne à être autonome sur
+[00:12:38] son aéronautique, son aérien, son abal
+[00:12:41] et son et son son terrestre. Pas grand
+[00:12:43] monde qui est vraiment [grognement]
+[00:12:44] des pays de taille moyenne. Donc la
+[00:12:46] Chine est quasiment autonome. Il y a
+[00:12:47] juste l'aéronautique. L'aéronautique,
+[00:12:49] apparemment la Chine, elle est pas
+[00:12:50] complètement complètement autonome. Les
+[00:12:51] USA, ils sont ils sont évidemment
+[00:12:52] autonomes. Euh l'Allemagne n'est pas
+[00:12:54] totalement. L'Inde l'Inde est quasiment
+[00:12:57] Mais donc si tu veux il y a il y a tout
+[00:12:58] cet aspect là et la France est l'un des
+[00:12:59] seules pays ta moyen à être autonome
+[00:13:01] complètement donc je fais des confes
+[00:13:02] dans une dizaine de pays et
+[00:13:04] elle s'appelle comment tes confes m dit
+[00:13:05] les confes alors elle s'appelle FA Payid
+[00:13:07] Génération Green non mais donc je fais
+[00:13:09] [rires] il y en a il y en a plein mais
+[00:13:10] je fais des confes dans une dizaine de
+[00:13:11] pays et si tu veux le débat de la
+[00:13:12] souveraineté moi je le vois
+[00:13:14] principalement en France parce que à
+[00:13:16] cause de nos Bitd à cause de notre parce
+[00:13:19] qu'on est souverain militairement c'est
+[00:13:21] une question pour nous la Pologne elle
+[00:13:23] se pose pas une seule elle se pose pas
+[00:13:24] la question une seule le moment de sa
+[00:13:25] souveraineté, elle sait qu'elle est
+[00:13:26] dépendante. Ben, elle est pas le
+[00:13:28] Luxembourg, il se pose pas sa question.
+[00:13:29] Enfin, si tu veux, il y a que la France
+[00:13:31] parce qu'elle a eu cette indépendance
+[00:13:32] militaire
+[00:13:33] qu'elle commence à se poser des
+[00:13:34] questions. Elle se dit "Mais pourquoi je
+[00:13:35] seraiis pas autonome ailleurs ?" Quoi ?
+[00:13:36] Après, l'histoire est en train un peu
+[00:13:38] tourner là de moi j'entends des trucs
+[00:13:40] d'autres pays qui s'en foutaient avant
+[00:13:41] qui d'un coup s'en foutent. Le débat le
+[00:13:43] débat de la souveraineté, de l'autonomie
+[00:13:45] stratégique, de la résilience numérique,
+[00:13:46] il est quand même est-ce qu'on est-ce
+[00:13:48] qu'on a d'autres pays
+[00:13:49] [raclement de gorge] qui où c'est assez
+[00:13:49] fort ? J'ai l'impression que l'Allemagne
+[00:13:51] quand même
+[00:13:51] l'Allemagne ça l'Allemagne ça revient.
+[00:13:53] J'ai quand même trouvé que l'Allemagne,
+[00:13:54] ils avaient beaucoup de questions de de
+[00:13:56] ils sont plus notamment les gens qui
+[00:13:57] sortent de l'ex Allemagne de l'Est, ils
+[00:13:59] font attention aux données à la vie
+[00:14:01] privée et donc justement ils sont plus
+[00:14:02] la la côté espionnage quoi.
+[00:14:04] L'Allemagne de l'Est comme on disait
+[00:14:05] hein, c'est pas toi qui regarde la télé,
+[00:14:06] c'est la télé qui te regarde hein. Donc
+[00:14:08] [rires]
+[00:14:09] le télécran quoi.
+[00:14:10] Le télécran. Bah Netflix aussi
+[00:14:11] maintenant quelque part avec les
+[00:14:12] analytiques c'est Netflixal. Non mais tu
+[00:14:15] il y a tous ces enjeux là. Mais donc
+[00:14:16] voilà et le terme qui sort en ce moment
+[00:14:17] beaucoup c'est résilience numérique.
+[00:14:19] Ouais, j'aime bien ça. Autonomie et
+[00:14:20] résilience autonomie c'est vraiment
+[00:14:22] l'aspect stratégique c'est par rapport.
+[00:14:24] Est-ce que tu as pas aussi le côté
+[00:14:25] souverain c'est-à-dire en fait tu es
+[00:14:26] libre de tes choix ?
+[00:14:28] Alors c'est l'idée aussi de la la
+[00:14:30] l'autonomie stratégique mais la
+[00:14:32] résilience numérique c'est un peu aussi
+[00:14:33] la la continuité. Savoir qu'à tout
+[00:14:35] moment je je dans mon autonomie dans mon
+[00:14:38] autonomie stratégique je suis capable de
+[00:14:39] continuer. Qu'est-ce qui se passe si on
+[00:14:41] coupe ça ? C'est c'est ça englobe aussi
+[00:14:43] le si jamais ça coupe demain, comment on
+[00:14:46] le si ça coupe demain, à quel point ça
+[00:14:48] impact, est-ce que j'ai des solutions de
+[00:14:49] remplacement ? Voilà. Et ce que j'aime
+[00:14:51] bien dans la résidence numérique, donc
+[00:14:52] il y a Arnaud Ponce, Yann lechell et
+[00:14:55] David Jas puisqu'on fait un consortium.
+[00:14:57] Donc c'est Digital New Deal, Yan Lechels
+[00:15:00] avec Probable et Digital et Assent
+[00:15:04] Partner avec David J qu'on lancé une
+[00:15:05] initiative qui s'appelle l'indice de
+[00:15:07] résilience numérique IRN ou Digital
+[00:15:09] Resilience Index en anglais et qui a un
+[00:15:10] sorte de gros framework pour faire un un
+[00:15:14] audit pour les entreprises. Mais ce que
+[00:15:16] j'aime bien c'est qu'il dépend de ta
+[00:15:17] stratégie.
+[00:15:18] Ouais. et et il y a eu quand même un
+[00:15:20] indice fait par qui est pas très très
+[00:15:22] heureux mais qui a été fait aussi par la
+[00:15:24] Commission européenne sur pour analyser
+[00:15:27] les différents cloud providers et
+[00:15:30] qui a été fait aussi par la Commission
+[00:15:31] européenne.
+[00:15:31] Il y a eu ça et on recevait Tar Crim il
+[00:15:33] y a il y a il y a de semaines qui lui
+[00:15:35] avait lancé l'un qui est c'est un de ses
+[00:15:36] sujets lui la résilience numérique. Il
+[00:15:37] avait fait le conseil national de la
+[00:15:38] résilience. Il y avait le CNR de la
+[00:15:40] résistance en 45 la résilience. Donc
+[00:15:42] vraiment, c'est un des sujets qui
+[00:15:43] tourne. Résilience, c'est un peu la
+[00:15:44] continuité stratégique, mais sinon c'est
+[00:15:46] vraiment l'autonomie stratégique. Voilà,
+[00:15:48] juste pour débunker le terme de
+[00:15:49] souveraineté, quoi. Donc si on démarre,
+[00:15:51] vas-y, on commence par quoi ? Ben alors
+[00:15:53] E= MC2, donc l'énergie ou les matériaux
+[00:15:55] ou la ou la matière d'abord.
+[00:15:56] Bah la matière d'abord.
+[00:15:57] La matière d'abord, oui, l'énergie. Je
+[00:15:59] me rappelle en maîtrise de physique, ma
+[00:16:01] notre prof, elle nous disait "Bon, c'est
+[00:16:03] quoi la définition de la masse ?" Et euh
+[00:16:06] tu vois, donc c'est pas simple, tu vois.
+[00:16:07] C'est deux. Il y en a deux en plus.
+[00:16:08] C'est c'est alors il y en a deux
+[00:16:09] justement.
+[00:16:11] ou inerti sontell les mêmes
+[00:16:13] est-ce que c'est est-ce que c'est la
+[00:16:14] même ? Non mais il disait voilà en
+[00:16:15] maîtrise on aura pas la même. Et en gros
+[00:16:16] quelqu'un avait répondu bah la masse
+[00:16:18] c'est un un niveau d'abstraction de
+[00:16:19] l'énergie tu vois c'est un niveau un
+[00:16:21] niveau abstrait un niveau construit de
+[00:16:22] l'énergie et au fond et au fond c'est ça
+[00:16:24] quoi. Donc allez on commence par la
+[00:16:26] masse par les matériaux
+[00:16:27] les matériaux
+[00:16:28] alors on va le faire vraiment en étape.
+[00:16:29] On mettra une note à la fin tu vois en
+[00:16:30] mode animation VFX avec l'équipe ici.
+[00:16:32] [rires]
+[00:16:33] Mais donc voilà les matériaux alors pour
+[00:16:36] l'IA pour la tech principalement pour
+[00:16:38] LIA on a besoin de quel matériaux et où
+[00:16:39] est-ce qu'on en est Il faut fabriquer de
+[00:16:40] l'électricité. Donc soit c'est de
+[00:16:41] l'uranium. Uranium pour l'électricité en
+[00:16:43] tout cas en force nucléaire soit cuivre
+[00:16:46] soit bah hydrocarbure pour les gens qui
+[00:16:48] font pas qui font du gaz et pour
+[00:16:51] produire l'électricité
+[00:16:51] ou du backup
+[00:16:52] cuivre et des météos en fait. Mais en
+[00:16:55] fait, c'est ça qui est fou, c'est que
+[00:16:57] là, on parle de faire, si on regardait
+[00:17:00] l'épisode avec Philippe,
+[00:17:02] en fait c'est pas il y a pas comment
+[00:17:04] dirais-je, il y a pas bon, on se démerde
+[00:17:06] avec 80 % du truc et puis ça marche.
+[00:17:08] Non, c'est pas les 100 % parce que il y
+[00:17:10] a le galium truc, le germanium machin.
+[00:17:14] Donc du coup, ça c'est le
+[00:17:16] donc
+[00:17:16] mes grosses merda. Oui, c'est les gros
+[00:17:18] métaux. Et après tu as tout ce qu'on
+[00:17:20] appelle les métaux rares ou les terres
+[00:17:22] rares et les terres rares qui ne sont
+[00:17:23] pas rares hein.
+[00:17:24] Attention ce qui est rare c'est
+[00:17:26] leage. Le raffinage des terrars 60 à 10
+[00:17:30] selon les terrars 60 à 80 % 90 % vient
+[00:17:32] de Chine en terme de raffinage pu en
+[00:17:34] plus qui ne sont pas ça c'est peut-être
+[00:17:36] aussi un truc important dans le sujet de
+[00:17:37] la résidence et de la et de la de la
+[00:17:38] souveraineté et cetera, c'est elles ne
+[00:17:40] sont pas distribuées de manière
+[00:17:42] uniforme. Donc il y a pas forcément de
+[00:17:44] toute chose égale par ailleurs quoi.
+[00:17:45] Non non
+[00:17:46] il y a des poches. Non, mais c'est
+[00:17:47] peut-être ça qui a sauvé une partie de
+[00:17:49] l'Ukraine dans le débat sur l'aide
+[00:17:51] américaine, c'était par rapport à vous
+[00:17:52] nous filer les terrares pendant 50 ans
+[00:17:54] dans le truc quoi.
+[00:17:55] Donc il y a ces sujets-là et en fait là
+[00:17:57] la France alors je rappelle que la
+[00:17:59] France est un pays sur six continents,
+[00:18:01] hein. Enfin la France la plus grande
+[00:18:03] frontière de la France elle avec le
+[00:18:04] Brésil hein. Non mais ce que je veux
+[00:18:05] dire la France c'est c'est pas que la
+[00:18:07] métropole mais malgré ça
+[00:18:09] à niveau matériaux on a un peu de
+[00:18:10] lithium là. Tu as vu ? On a des usines
+[00:18:12] de lithium là dans le nord là qui sont
+[00:18:13] lancées. Le
+[00:18:14] le truc c'est il y a moi je m'étais
+[00:18:16] intéressé à l'époque sur l'uranium. Bah
+[00:18:18] il y a pas eu quand même quelques
+[00:18:19] scandales sur l'uranium avec Uram ?
+[00:18:21] Ouais. Uramine. Ouais mais d'accord. Non
+[00:18:23] non mais non mais indépendamment de de
+[00:18:25] Uramine il y a il y avait des des mines
+[00:18:28] d'uranium euh en France.
+[00:18:31] La raison pour laquelle elles ont été
+[00:18:32] arrêtées, c'est c'était économique.
+[00:18:34] C'était Après, il y a un autre sujet de
+[00:18:36] la question, c'est-ce que est-ce que tu
+[00:18:37] as envie, tu vois, d'avoir une mine,
+[00:18:39] d'avoir une mine
+[00:18:41] euh en modulo, tu vois la mine au bout
+[00:18:43] de chez toi, il y a des mines qui sont
+[00:18:44] plus sales que d'autres. Mais
+[00:18:46] alors justement ça et c'est la même
+[00:18:47] question pour quasiment tous les tous
+[00:18:49] les matériaux, quand on dit que c'est un
+[00:18:51] problème économique, il peut avoir deux
+[00:18:52] raisons. Un, la main d'œuvre coûte cher
+[00:18:54] absolument
+[00:18:55] et de le minerai n'est pas assez pur.
+[00:18:58] C'est comme par exemple bah le pétrole
+[00:18:59] vénèvilien, il est pas cool parce que
+[00:19:01] c'est quand même du lourd. Donc là,
+[00:19:02] est-ce que c'est une question de
+[00:19:04] l'uranium que tu trouvais en France est
+[00:19:05] pas assez bon ? Est-ce qu'il est pas
+[00:19:06] assez pur ou est-ce que c'est une
+[00:19:08] question parce que tu vois quand ils te
+[00:19:09] disent à chaque fois on te dit oui mais
+[00:19:10] ça va pas à cause de coûts. Ouais mais
+[00:19:12] les coûts ils sont parce que le
+[00:19:13] raffinement raffinage raffinement est
+[00:19:15] plus compliqué.
+[00:19:16] Je pourrais pas te dire sur le sur
+[00:19:18] l'uranium. mon impression à l'époque,
+[00:19:20] c'était que c'était un mix de euh ça
+[00:19:23] devenait un peu plus cher à cter
+[00:19:24] peut-être pour des raisons qui peuvent
+[00:19:25] être aussi, tu vois, de sécurité, de
+[00:19:27] normes euh de droit du travail, de tout
+[00:19:29] un tas de choses et puis aussi
+[00:19:31] d'acceptation politique tout simplement.
+[00:19:33] Euh pour avoir visité moi 6 go à Bur le
+[00:19:38] stockage, il y a un vrai sujet. Quand tu
+[00:19:39] arrives là-bas, il y a des tacs partout.
+[00:19:42] Et
+[00:19:42] et donc là, l'uranium français vient
+[00:19:43] d'où qu'on a dans les centrales
+[00:19:44] nucléaires
+[00:19:45] ? Kazakhstan, le Canada
+[00:19:46] Kazakhstan, Canada, Niger il y avait
+[00:19:47] enfin en tout cas il y avait des his
+[00:19:49] avec comment la France elle est pas très
+[00:19:51] appréciée en Afrique, c'est un peu plus
+[00:19:52] compliqué. Bah le fameux Uramine.
+[00:19:55] OK. Et les autres matériaux ?
+[00:19:56] Mais bon, ça c'est de l'énergie. Enfin,
+[00:19:57] c'est
+[00:19:57] donc les matériaux Bah là, on a du
+[00:19:59] silicium. Celui il est présent partout.
+[00:20:00] Il est présent partout.
+[00:20:01] Ouais. Mais même remarque, tu sais, on
+[00:20:02] avait discuté la dernière fois en fait
+[00:20:03] bah un un silicium à 80 % et un 99 hein.
+[00:20:07] Paris qu'aujourd'hui pour faire des
+[00:20:09] wafers de puce, c'est du 9N hein, c'est
+[00:20:11] 9.99
+[00:20:13] et avec plein de 9 derrière. Ouais ne ne
+[00:20:16] d'ailleurs
+[00:20:16] mais mais du coup tu vois je moi je ça
+[00:20:18] me pose la question dans donc que dans
+[00:20:19] le fait que il s'agit pas de dire est-ce
+[00:20:22] que on pourrait extraire du sidicium en
+[00:20:23] en France euh où est-ce qu'on voudrait
+[00:20:26] même tu vois enfin indépendamment il y a
+[00:20:28] tu as le le champ des possibles pour moi
+[00:20:29] il inclut aussi je veux dire c'est comme
+[00:20:31] si tu disais on va faire euh des choses
+[00:20:34] qui enfin faire pousser à grande échelle
+[00:20:37] des des plantes qui ne poussent pas en
+[00:20:39] France tu vois alors techniquement
+[00:20:40] est-ce que c'est possible est-ce que
+[00:20:41] c'est une bonne idée ou est-ce que c'est
+[00:20:43] pas plus efficace je reprends mon petit
+[00:20:44] chapeau d'ingénieur dire bah en face lui
+[00:20:47] il est fait pousser et lui il a envie de
+[00:20:49] ce que j'ai envie d'acheter et donc
+[00:20:51] mais ça revient un peu à le
+[00:20:52] c'est une bonne remarque. Ça veut dire
+[00:20:53] que par exemple sur l'uranium ça veut
+[00:20:55] dire qu'on a Kazakhstan, Canadaement
+[00:20:58] Niger qui va revenir et cetera. Donc là
+[00:21:00] c'est bien mais sur les terres rares, tu
+[00:21:02] vois bien que on est embêté parce que
+[00:21:03] c'est un acteur qui prend
+[00:21:05] et en plus en plus la Chine a donc les
+[00:21:07] USA ont une loi extra territoriale avec
+[00:21:09] le dollar, on peut pas faire ce qu'on
+[00:21:10] veut si on utilise du dollar. Donc euh
+[00:21:12] les USA se donnent le droit d'exercer
+[00:21:14] leur une leur loi à touses les personnes
+[00:21:16] qui disent de dollars. L'Europe, on
+[00:21:17] avait lancé le RGPD, c'était la première
+[00:21:19] loi extraterrorale européenne. On avait
+[00:21:21] dit,
+[00:21:21] il font quoi ?
+[00:21:21] Et on avait dit que on avait le droit
+[00:21:23] d'aller regarder ce qu'on fait sur les
+[00:21:24] données personnelles même en dehors
+[00:21:25] d'Europe. Et les Chinois viennent de
+[00:21:26] sortir une loi il y a quelques mois sur
+[00:21:28] l'usage des terrares. Ils disent que
+[00:21:29] maintenant si tu utilises des terres
+[00:21:30] chinoises, il ils se donnent le droit
+[00:21:32] déjà ils te demandent pourquoi et ils se
+[00:21:34] donnent le droit d'aller investiguer sur
+[00:21:36] ce que sur quels usages. C'est un peu si
+[00:21:38] tu veux pour aller dans la la
+[00:21:39] Allez, tu mets quoi comme note ? On note
+[00:21:40] sur combien alors ? sur on note sur 10.
+[00:21:42] On note sur 10
+[00:21:43] sur 10 enfin donc on est zéro c'est le
+[00:21:46] plus bas.
+[00:21:46] Zéro, c'est le plus bas. 17.
+[00:21:47] Allez, je vais nous mettre en matériaux,
+[00:21:49] je vais nous mettre alors de base
+[00:21:52] vraiment
+[00:21:52] sans compter les les partenariats sans
+[00:21:54] compter les Ouais. Deux moi deux pareil
+[00:21:56] de
+[00:21:56] Ouais, c'est vraiment pas bon.
+[00:21:58] Non, parce que après en fait, moi j'aime
+[00:22:00] pas penser non plus trop comme ça parce
+[00:22:01] que tu vois, il y a des matériaux euh
+[00:22:04] même si c'est la base de la de la
+[00:22:06] pyramide, ils existent pas ou ils sont
+[00:22:07] pas valorisables. Enfin, c'est pas
+[00:22:09] exnous.
+[00:22:10] Mais oui mais si jamais tu avais été si
+[00:22:13] jamais on tu étais bon tu aurais en fait
+[00:22:14] diversifié tes approvisionnements, tu
+[00:22:16] aurais plein de partenaires, tu es pas
+[00:22:17] obligé de le produire. Mais là ça veut
+[00:22:19] dire que hors uranium on n'a pas trouvé
+[00:22:21] les finières, on n'a pas été capable de
+[00:22:22] le faire.
+[00:22:23] Mais c'est comme la loi Baou sur les
+[00:22:24] universités uranium. L'uranium il est
+[00:22:25] importé. Oui, mais c'est pas grave.
+[00:22:27] Attends, attention. Quand tu veux de
+[00:22:29] l'autonomie, soit tu le fais toi-même,
+[00:22:31] soit tu as suffisamment de de
+[00:22:33] fournisseurs. Si tu as trois
+[00:22:34] fournisseurs qui fonctionnent bien, tout
+[00:22:36] va bien. Je je sais pas si je dirais
+[00:22:38] parce que je comprends bien l'argument
+[00:22:39] de la diversification évidemment, mais
+[00:22:41] il y a aussi l'argument de tu vois comme
+[00:22:43] tu disais tout à l'heure, si le
+[00:22:45] partenaire avec lequel tu ça peut être
+[00:22:48] un, tu vois, tu peux avoir qu'un
+[00:22:50] fournisseur tant que la relation est
+[00:22:51] équilibrée. Le problème il se passe, on
+[00:22:53] vu rappelle, on l'a vu avec le Covid
+[00:22:54] hein, les masques ça beau être produit.
+[00:22:56] On croyait que le dou commerce il
+[00:22:58] suffisait de payer pour être
+[00:22:58] approvisionné quand les pays se posent
+[00:23:00] des trous. Il y a une réalité il y a une
+[00:23:02] réalité de la physique qui est que à un
+[00:23:04] moment donné quand tu as pas tu as pas.
+[00:23:06] Ouais mais moi je vous trouve sur la
+[00:23:08] partieum enfin ça va quoi. Tu as trois
+[00:23:09] fournisseurs c'est pas ridicule.
+[00:23:11] Non non je je dis non je je dis pas mais
+[00:23:13] ce que je veux dire c'est que ça peut
+[00:23:15] être aussi OK quand tu en as qu'un. La
+[00:23:18] question par contre c'est une question
+[00:23:19] d'externalité. tu vois, est-ce que tu
+[00:23:20] optimises pour le Covid euh qui est tu
+[00:23:24] as un événement euh tu vois où est-ce
+[00:23:26] que tu optimises pour pour le capon ? Et
+[00:23:27] donc ça c'est
+[00:23:28] Mais donc donc là donc quelle note toi
+[00:23:30] tu dis
+[00:23:30] de moi je dirais trois parce que tu vois
+[00:23:33] il y a quand même par exemple sur la
+[00:23:34] partie uranium qui est la production
+[00:23:36] d'électricité on a une une fourniture
+[00:23:39] qui est diversifiée et tu sais c'est un
+[00:23:40] peu comme Baou et la loi sur les
+[00:23:42] universités il y avait pas assez
+[00:23:43] d'élèves qui avaient la moyenne. Fallait
+[00:23:45] avoir la moyenne surtout avant et
+[00:23:46] ensuite il a dit bah non mais si si tu
+[00:23:48] as 2/ 10 si tu as 2/ 20 si tu as 18/ 20
+[00:23:51] dans la même unité tu vas compenser.
+[00:23:52] Voilà. Et ben c'est peut-être ça qu'il
+[00:23:53] faut faire
+[00:23:54] si on a deux sur les matériaux. Allez,
+[00:23:55] voyons la suite.
+[00:23:56] Énergie.
+[00:23:56] Deuxième couche, la couche énergie.
+[00:23:58] Alors
+[00:23:59] là, on est bon.
+[00:23:59] Énergie, là on est bon. Ça reste en
+[00:24:01] France ça. Ça l'énergie ça. Cocorico.
+[00:24:04] Mais pas enfin Cocoro. Pas exnilo.
+[00:24:08] Cocorico en réaction c'était suite à la
+[00:24:11] crise du pétrole
+[00:24:12] en réaction nucléaire même exactement.
+[00:24:14] Mais de de la crise 73. En France, on n
+[00:24:16] pas de pétrole mais on a des idées.
+[00:24:18] En France, on n pas de pétrole mais on a
+[00:24:21] des idées.
+[00:24:22] Mais quelle belle réaction. Je veux dire
+[00:24:24] là on est on est on estx
+[00:24:26] Arriva qui s'appelle plus Ariva
+[00:24:28] en plus en plus poussé par une énorme
+[00:24:30] électrification des usages qui du coup
+[00:24:33] alors pour le coup qui était un peu une
+[00:24:35] un gaspillage énergétique mais enfin ça
+[00:24:37] nous a tu vois dans le futur ça
+[00:24:39] maintenant ça ça nous ça nous sert un
+[00:24:41] peu. On a quand même une cap production
+[00:24:42] qui a quand même tenu 40 ans hein
+[00:24:45] et on a quand même on sait on sait faire
+[00:24:47] de de l'enrichissement. Euh
+[00:24:50] alors oui, on a toute la chaîne par
+[00:24:51] on a toute la chaîne sur la partie
+[00:24:52] uranium
+[00:24:54] et même l'enfouissement.
+[00:24:55] Non, puis on a EDF qui font qui gère le
+[00:24:57] réseau. RT la grille fonctionne bien
+[00:25:00] quand même.
+[00:25:01] Ah bah quand tu vas aux États-Unis, tu
+[00:25:03] te rends compte que la grille elle
+[00:25:04] fonctionne bien.
+[00:25:04] Fon gr fonctionne bien. Donc moi je
+[00:25:06] mettrais plutôt une bonne note. C'est
+[00:25:07] une Ouais. Moi je mettrai allez 7 8. Oh
+[00:25:09] non, tu es pas toi jamais tu deviens
+[00:25:11] prof hein.
+[00:25:12] Moi je suis moi moi je sais pas faire je
+[00:25:15] quand tu compares l'Allemagne 9.
+[00:25:19] Ah
+[00:25:19] ouais vous êtes Ah bah moi ça me va. Moi
+[00:25:20] je Tu'éliorer quoi ? Tu
+[00:25:21] fais quoi de mieux ?
+[00:25:22] Plus oui plus. Tu vois moi je veux du
+[00:25:25] gène 4. Il est où mon gne 4 ? Qu la
+[00:25:29] question c'est l'autonomie. Aujourd'hui
+[00:25:30] on est coupé, on se débrouille.
+[00:25:31] Ah bah les réserves nucléaires, la
+[00:25:33] réserve d'uranium c'est 3 ans. Ouais
+[00:25:35] mais on a quand même galéré, je rappelle
+[00:25:36] hein avec la crise russe du gaz russe
+[00:25:38] pendant l'hiver. On est comme par hasard
+[00:25:39] le réacteur était fissuré, il y avait
+[00:25:41] des il y avait des tests qui étaient en
+[00:25:42] cours. Euh c'était ça tombé au mauvais
+[00:25:44] moment.
+[00:25:46] Oui mais après c'est mais on a
+[00:25:48] franchement 9/10 euh on pourrait
+[00:25:50] descendre dans la dans la gestion Orano
+[00:25:52] euh RT machin. Sauf si on envahit un
+[00:25:55] pays pour le pétrole mais c'est pas nous
+[00:25:57] ça [rires] c'est pas français ça c'est
+[00:25:59] pas français.
+[00:26:02] Voilà votre histoire. OK donc énergie
+[00:26:05] électricité on est bon. 9/ 10 9/ 10 to 8
+[00:26:08] c'est ça ? Ouais. Non, je mettrai H. On
+[00:26:09] aurait pu être bien mieux.
+[00:26:11] Euh, je veux dire, il y a Enfin, Super
+[00:26:13] Phoenix, il est où Supenix 2 ?
+[00:26:16] Il est pas là,
+[00:26:16] tu vois.
+[00:26:17] Mais il arrive, il arrive, il arrive, il
+[00:26:19] arrive.
+[00:26:19] Bah, il arrive. Non, non, il arrive non.
+[00:26:21] Astrid, ça a été pour bien ou mal,
+[00:26:24] Benant Malin, ça a été annulé, hein.
+[00:26:25] Donc pour des raisons que N il y en a
+[00:26:27] plein. On s OK. 8 et demi. 8 et demi.
+[00:26:28] Allez.
+[00:26:29] Par contre, par contre, ça bosse he moi
+[00:26:30] je peux vous dire, j'ai étais à 6G. Une
+[00:26:32] merveille. Une merveille.
+[00:26:34] Allez, on remonte énergie. On en est où
+[00:26:36] ? On est sur les toi tu toi tu mettais
+[00:26:38] le refroidissement mais tok.
+[00:26:40] Ouais c'est pareil. Enfin tu as toute la
+[00:26:41] partie en fait il y a toute une grosse
+[00:26:42] partie qui est bah fabriquer le data
+[00:26:45] center, refroidir le data center et
+[00:26:47] faire de l'électricité dans le data
+[00:26:48] center.
+[00:26:49] [ __ ] donc en fait on fait
+[00:26:49] l'électricité à la couche de à 9/10 puis
+[00:26:51] on remet on remet l'électricité pour le
+[00:26:53] froidir.
+[00:26:53] Et ben ouais parce qu'en fait je
+[00:26:55] rappelle quand même les racs les racs à
+[00:26:57] 600 kW euh dans l'espace. Non pardon
+[00:27:00] c'était
+[00:27:02] il faut ramener les 600 kW et 600 kW
+[00:27:05] d'électricité. Ça fait des gros câbles.
+[00:27:07] Euh et puis bah en fait tu as énormément
+[00:27:10] sur sur les salles en fait dans les
+[00:27:11] salles que c'est les parties que tu vois
+[00:27:13] jamais en photo mais c'est et c'est pour
+[00:27:16] ça que ça ressemble à des usines en
+[00:27:17] fait. Tu sais, tu as des grosses
+[00:27:18] armoires électriques avec des des gros
+[00:27:20] trucs, des gros switch que tu mets comme
+[00:27:21] ça. Euh tu as de des liquides de
+[00:27:24] refroidissement énormes. Et puis sur les
+[00:27:28] Data Center par exemple et j'en ai parlé
+[00:27:29] régulièrement, c'est que tu as des
+[00:27:31] réserves d'essence, tu vois, tu as des
+[00:27:33] générateurs pour quand il y a plus
+[00:27:34] d'électricité. Euh et d'ailleurs, c'est
+[00:27:35] un gros problème pour les Giga Factory.
+[00:27:37] On est en train de se dire que juste la
+[00:27:38] quantité d'essence qu'il faudrait, ça
+[00:27:40] fait monter euh la plupart des CVSO et
+[00:27:42] tout enorme CVO. Donc euh [grognement]
+[00:27:45] voilà, mais il y a toute cette partie-là
+[00:27:47] de data center et de fabrication de data
+[00:27:49] center. Euh et donc là, il y a plein
+[00:27:52] plein plein de sujets mais euh ouais,
+[00:27:54] pour moi, c'est un gros bloc quoi.
+[00:27:55] Ouais. Et donc on en est où ? On a des
+[00:27:56] acteurs, on a Data 4 hein, Dataf,
+[00:27:58] on a Data 4, on a Hopcore, on a OVH euh
+[00:28:01] qui est quand même fabrique Data Center,
+[00:28:04] on a quand même beaucoup de boîtes de
+[00:28:05] BTP en France he qui exportent beaucoup.
+[00:28:08] Euh ce que j'ai découvert et que je
+[00:28:10] connais assez mal, c'est Schneider
+[00:28:12] Electrique que je connaissais un peu non
+[00:28:13] mais en fait pour moi Schneider
+[00:28:15] Électrique c'est une entreprise
+[00:28:15] française. Je suis vraiment désolé. En
+[00:28:17] fait, c'est une entreprise
+[00:28:19] dont le siège je crois est en en Alsace.
+[00:28:22] Faudra vérifier. Mais tu dis Schneider,
+[00:28:23] tu dis Schneider électrique comme
+[00:28:25] d'autres, ça fait français hein.
+[00:28:26] Euh mais moi je suis d'accord, je me je
+[00:28:27] croyais que c'était je croyais pas que
+[00:28:28] c'était français.
+[00:28:29] Voilà. Exactement. Alors Schneider c'est
+[00:28:30] le c'est genre le Schneider c'est
+[00:28:32] français Schneider
+[00:28:34] et le grand et le grand. Ouais. Alors le
+[00:28:35] grand tu vois, moi je connais le grand
+[00:28:37] pour les prises mais en fait le grand
+[00:28:38] ils font plein plein plein d'équipements
+[00:28:39] électriques, industriel et puis même sur
+[00:28:41] la partie vraiment innovation dans des
+[00:28:43] daters, on a éclairon. Euh moi je je
+[00:28:46] suis un un énorme kiff d'éclair euh qui
+[00:28:48] font euh des data center euh dans des
+[00:28:50] euh dans des conteneurs. Donc en fait
+[00:28:52] sur cette partie-là en fait, on a pas
+[00:28:53] mal de trucs euh on sait on sait gérer
+[00:28:56] euh on sait faire
+[00:28:58] mais on n' pas une grosse part de marché
+[00:28:59] en France. C'estàd que beaucoup de data
+[00:29:01] center en fait c'est Equinix, c'est
+[00:29:03] digital reality en France mais en tout
+[00:29:05] cas on a un vrai
+[00:29:07] fa à Marseille. Voilà, juste parce que
+[00:29:09] j'animé un panel avec eux récemment donc
+[00:29:11] je les cite quand même.
+[00:29:12] Euh et là j'ai vu j'étais au tech show
+[00:29:15] tech show Paris là en novembre dernier
+[00:29:17] 2025 et j'ai vu en live des technos de
+[00:29:19] refroidissement data center mais
+[00:29:21] directement dans dans du liquide quoi.
+[00:29:23] Alors ouais immersif immersive ou c'est
+[00:29:26] pas nouveau mais je trouvais que tu vois
+[00:29:29] ça faisait bizarre quoi. Et puis il y a
+[00:29:29] aussi certains certains parce que le
+[00:29:32] refroidissement en fait, peut-être que
+[00:29:33] les auditeurs ne le savent pas mais ça
+[00:29:35] ça peut prendre entre 5 % de la
+[00:29:37] consommation d'un dat de data center ou
+[00:29:39] 60. He tu en Arabie Saoudite 60 % donc
+[00:29:41] plus de la moitié de ta consommation
+[00:29:42] électrique c'est du refroidissement.
+[00:29:44] Donc c'est un budget important mais par
+[00:29:47] exemple il y a des data center en France
+[00:29:49] qui sont adiabatiques où justement donc
+[00:29:51] c'est pas de la clim. Donc il y a plein
+[00:29:53] de choses assez intéressantes et on est
+[00:29:54] pas mauvais. Mais comme je te disais,
+[00:29:55] même si on sait que ça existe, le voir
+[00:29:57] en vrai, Ah c'est ça fait ça fait
+[00:29:59] spécial quoi, tu vois. Tu
+[00:30:00] Ouais, ouais, c'est c'est c'est chouette
+[00:30:01] d'ailleurs que mais ça je je remercie
+[00:30:05] Lia pour ça de nous remettre ces
+[00:30:07] choses-là sous le nez avec le cas on les
+[00:30:09] avait complètement perdu de vue. Euh
+[00:30:11] c'était un truc complètement abstrait,
+[00:30:12] tu vois. Clic clic des machines. Là, on
+[00:30:14] revient à la physicalité de la chose et
+[00:30:16] et moi, j'adore.
+[00:30:17] Donc data center, on en est où ? data
+[00:30:18] center refroidissement couche. Tu mets
+[00:30:20] alors si si tu si tu si tu prends
+[00:30:22] vraiment la partie autonomie, je dirais
+[00:30:25] 7 et demi 8/ 10 même si aujourd'hui on n
+[00:30:28] pas une grosse part de marché mais en
+[00:30:29] tout cas on sait faire et ça c'est
+[00:30:30] important parce que la question c'est
+[00:30:32] est-ce qu'on sait faire ? La réponse
+[00:30:33] c'est globalement oui.
+[00:30:36] Et puis ça revient au sujet de l'énergie
+[00:30:37] pour avoir parlé avec inexenso. Tu
+[00:30:42] connais bien JB hein le tu vois de Ha
+[00:30:45] Duran pardon la CEO de Iliad
+[00:30:48] ça ça c'est c'est même pas un sujet tu
+[00:30:51] vois construire ça va tu vois c'est
+[00:30:54] faire et tout racorder mais et justement
+[00:30:57] c'est là où moi aussi je mettrai une
+[00:30:58] note plutôt vers les 7 parce que vous
+[00:31:00] vous souvenez quand Emmanuel Macron il a
+[00:31:02] fait l'annonce des 109 milliards
+[00:31:03] d'investissements
+[00:31:04] plug baby plug
+[00:31:05] plug baby plug for sure
+[00:31:08] plug baby plug ouais voilà plug baby
+[00:31:09] plug c'est que il y a les réseaux il Il
+[00:31:11] y a des sites, il y a 14 sites
+[00:31:12] identifiés dans lesquels on peut
+[00:31:13] raccorder. On verra si ça va avoir lieu
+[00:31:15] ou pas. Ça c'est une autre histoire.
+[00:31:16] Mais ce que je veux dire, la France,
+[00:31:17] elle a quand même des un réseau et des
+[00:31:20] et des et des endroits géographiques où
+[00:31:22] on peut les mettre et ça c'est un vrai
+[00:31:23] avantage quoi.
+[00:31:24] Mais donc en fait globalement c'est la
+[00:31:25] suite de l'énergie, c'est que au niveau
+[00:31:27] infra
+[00:31:28] on est plutôt bien.
+[00:31:30] C'est pas parfait, il y a toujours des
+[00:31:31] choses à améliorer mais grosso modo
+[00:31:32] c'est un endroit où on s'en sort bien.
+[00:31:33] Toi tu mettrais quoi ?
+[00:31:35] Ouais je mettrais à peu près ça aussi.
+[00:31:37] Je mets le data center au cul de la
+[00:31:38] centrale. Euh c'est pas pareil que je le
+[00:31:41] mets au centre de la ville, tu vois. Il
+[00:31:42] y a ou proche de la ville. Donc ça va
+[00:31:45] aussi avec le réseau électrique
+[00:31:47] numérique. Et donc pareil, je je rejoins
+[00:31:49] en tout cas ça bosse et ça bosse très
+[00:31:51] très bien.
+[00:31:52] Allez un chiffre.
+[00:31:53] Ouais 7 7 aussi.
+[00:31:55] Allez 7.
+[00:31:58] Faut toujours en faire mieux là. Fire
+[00:32:00] mieux. En fait j'aurais mis plus si
+[00:32:02] voilà les parts de marché étaient plus
+[00:32:03] importantes. Ben écoute ça arrive. Allez
+[00:32:05] on monte la couche du dessus maintenant.
+[00:32:06] On passe à la couche réseau.
+[00:32:08] Alors
+[00:32:08] ah là ça boss là ça dépend ce que tu
+[00:32:11] comptes dans la partie réseau. Mais euh
+[00:32:13] là moi c'est un endroit où je suis le
+[00:32:15] plus méchant avec les la France c'est
+[00:32:17] qu'en fait on on partait en étant plutôt
+[00:32:21] bon x25 Minitel Alcatel orange et
+[00:32:26] aujourd'hui on a rien.
+[00:32:28] Oh tu es oh tu vois aujourd'hui il y a
+[00:32:32] plus rien. On amène JB pour faire du
+[00:32:33] choc contant. Non mais en vrai c'est
+[00:32:34] vrai on a le réseau LinkedIn,
+[00:32:37] il y a la fibre de malade.
+[00:32:38] Ah ouais sur la fibre la fibre oui mais
+[00:32:41] tout le reste tous les élément bah
+[00:32:44] Cisco, Marvel, Arista.
+[00:32:49] Alors alors déjà mettons alors non alors
+[00:32:51] attention deux trucs. Il y a Bull donc
+[00:32:53] mais attends il y a deux choses. La
+[00:32:55] première c'est
+[00:32:56] sur les parties réseau physiques. La Fit
+[00:32:59] al d'ailleurs gros shoutout
+[00:33:01] je je vais le faire là. Bravo aux gens
+[00:33:03] parce que du coup on connait bien du FR
+[00:33:05] Nog pour ceux qui connaissent pas, c'est
+[00:33:06] le French Network Operator Group. C'est
+[00:33:08] des gens qui ont fait un le réseau en
+[00:33:10] France quoi. Euh et alors ça bosse ça
+[00:33:13] bosse.
+[00:33:15] Ça ça Ouais mais non parce que tu
+[00:33:16] m'avais dit tout à l'heure. Moi je
+[00:33:17] parlais réseau, je parlais pas des
+[00:33:19] Switch, moi je parlais de la fibre. Non
+[00:33:20] mais sur les infrarés c'est bien niveau
+[00:33:21] fibre. Non la France là c'est
+[00:33:24] Non, je te parle de l'autre côté mêm
+[00:33:25] maintenant
+[00:33:26] maintenant sur la partie pardon. Non
+[00:33:27] non, j'ai même câble sous-marin sur la
+[00:33:29] partie là si on vient un peu dessus. Non
+[00:33:30] là je pas Orange Orange Subarine là 25 %
+[00:33:34] des part de marché Alcatel 15 % alors
+[00:33:36] même si Alcatel il y a un énorme
+[00:33:37] scandale sur Lacatel mais ce que je veux
+[00:33:39] dire bon c'est quand même dans des
+[00:33:40] usines en France et 40 % des productions
+[00:33:43] de câbles sont alors c'est pas eux qui
+[00:33:44] les posent et c'est pas eux qui c'est
+[00:33:45] pas la France qui les maintient des
+[00:33:46] boîtes françaises mais bon la pression
+[00:33:48] ça compte parce que ça compte énormément
+[00:33:49] parce que ça ça définit les topologies
+[00:33:52] de raccordement les topologies d'usage
+[00:33:55] euh le champ des possibles. Là, il y a
+[00:33:58] des gros projets d'interconnexion
+[00:33:59] d'hôpitaux. Les liens, c'est des
+[00:34:03] terrabites par seconde. Non, ça ça bosse
+[00:34:06] bien.
+[00:34:06] C'est ce que je te disais. Fra, on sait
+[00:34:08] faire ça ça la suite. Par
+[00:34:10] contre par contre network et équipement
+[00:34:13] aussi là le celui qui est en train de
+[00:34:15] revenir pardon c'est bulles. Ah, bull ce
+[00:34:18] qu'ils font c'est tu es bullish sur
+[00:34:20] Bull.
+[00:34:20] Ah bah déjà non. Alors, il y a deux
+[00:34:22] trucs. Le premier, c'est que moi, en
+[00:34:23] tant qu'ados des années 80, je suis n en
+[00:34:25] 84, donc des années 90, pour moi, Bull,
+[00:34:28] il y a une forme d'or si tu veux. Moi,
+[00:34:31] je suis un enfant de cray de ces trucs
+[00:34:34] là. Et donc, Bull pour moi c'était le le
+[00:34:37] il y avait une aura de voilà le
+[00:34:38] computing du kitch, tu vois. Et après
+[00:34:42] bon ça a été mis dans Atos machin et
+[00:34:44] donc là il y a récemment il y a l'APE
+[00:34:46] l'agence de participation de l'attaque à
+[00:34:47] Carvout donc qui a enlevé Bull de Athos
+[00:34:51] puis la PE ça rigole pas la PE c'est
+[00:34:52] Airbus Naval Groupe tu vois donc ça
+[00:34:55] rigole pas et pour bien les
+[00:34:57] sorti de sa bulle quelque part
+[00:34:58] voilà B est sorti de sa
+[00:35:00] ouais non mais on est à la
+[00:35:03] [musique]
+[00:35:04] val
+[00:35:06] mais il nous manque les cacahuètes il
+[00:35:07] nous manque un verb tu dois reconnaître
+[00:35:09] quand même la performance même si tu
+[00:35:10] aimes [raclement de gorge]
+[00:35:12] l'exécution euh [rires] mais euh et là
+[00:35:15] Bull non Bull c'est Bull ils sont en
+[00:35:17] train de arriver ils sont dans le dans
+[00:35:20] le consortium Ultra Ethernet euh donc
+[00:35:22] concrètement Ultra Ethernet c'est un
+[00:35:23] concurrent à Infinity Bun quoi. Et là ça
+[00:35:26] bosse pour les très bien les connaître
+[00:35:28] pour le coup. bulle euh enfin on a prêt
+[00:35:30] à se connaître du coup hein mais euh non
+[00:35:33] là ça bos j'ai été hyper impressionné et
+[00:35:34] donc en tant que déjà en tant qu'ad
+[00:35:37] tellement content de voir si tu veux ce
+[00:35:39] pour moi ce ce moi ado tu vois de voir
+[00:35:42] le le géant renaître et puis ils
+[00:35:44] viennent pas les mains vides
+[00:35:45] il il a pas 42 ans, il a tr fois 14 ans.
+[00:35:49] En fait, moi je suis pas d'accord parce
+[00:35:50] que en fait là tu prends une toute
+[00:35:51] petite partie du futur et cetera, mais
+[00:35:54] aujourd'hui
+[00:35:54] mais tu me parles de l'infra.
+[00:35:55] Mais attends, mais rien du tout rien du
+[00:35:57] tout. Tues cœurs de réseau, tu as aucun
+[00:35:59] cœur de réseau qui sont du nul. Les gens
+[00:36:00] sont en train de laisse les faire leur
+[00:36:02] chip, il vient d'être aujourd'hui.
+[00:36:04] Aujourd'hui, il y a rien. Tiens, les
+[00:36:06] cœurs de réseau, c'est du Cisco, c'est
+[00:36:07] de l'Arista, c'est des puces Marvel,
+[00:36:10] c'est du Broadcom, c'est du Qualcom,
+[00:36:13] c'est du Infinity Band.
+[00:36:15] On a rien alors qu'on avait des gens
+[00:36:18] hyper bons. On fait plus de téléphone,
+[00:36:20] on fait pas de 5G, on fait pas de
+[00:36:22] baseball.
+[00:36:22] Écoute, il y en a qui reviennent, tu
+[00:36:23] vois.
+[00:36:24] D'accord. Très bien. Soyons bou sur
+[00:36:27] [rires]
+[00:36:29] pas, je peux pas JB,
+[00:36:30] ça me fait mal au cœur déjà parce que
+[00:36:31] j'ai vu les specs de ce qu'ils sont en
+[00:36:33] train de faire, j'ai vu comment c'est
+[00:36:34] fait et cetera.
+[00:36:34] Une toute petite partie du réseau.
+[00:36:35] Mais c'est pas une toute petite partie,
+[00:36:36] ça va être l'énorme partie du réseau.
+[00:36:38] Mais par rapport à là où on était, c'est
+[00:36:39] inadmissible. C'est ça. C'est ce qu'on a
+[00:36:41] perdu, il est inadmissible. Mais du
+[00:36:43] coup, il y a du min du X25 quoi. Tu
+[00:36:47] vois, il y a un mec qui dit "Bon, allez,
+[00:36:48] on arrête les conneries, on fait ça
+[00:36:50] bien" et il est pas content tu vois.
+[00:36:51] Eh, quand même, on est bien dans la
+[00:36:53] on dirait [rires]
+[00:36:54] non, faut dire la vérité quand même.
+[00:36:55] Il parle, tu veux je te dise il parle
+[00:36:56] comme le mec qui fait VLC. C'est c'est
+[00:36:59] bon.
+[00:36:59] Voilà.
+[00:36:59] Voilà. Moi, j'ai mis une mauvaise Noël.
+[00:37:01] Moi, je mets Moi, j'aurais mis trois
+[00:37:03] avant de voir ce qui se passe chez Bull
+[00:37:05] là. Moi je j'ai je Alors, on y est pas
+[00:37:09] mais on va y aller. Je mets CZ. Allez,
+[00:37:10] c'est un les gars. Bull, je suis absolu
+[00:37:14] fan. J'adore.
+[00:37:15] En fait, c'est pas catastrophique mais
+[00:37:17] par rapport à là où on était, on a une
+[00:37:19] perte très forte autour de Renn l'Agnon,
+[00:37:22] autour de Grenoble, autour de
+[00:37:23] Strasbourg. On avait des vraies
+[00:37:24] compétences et elles ont été très
+[00:37:26] négligées. Voilà. Et j'en veux et j'en
+[00:37:30] veux et j'en veux beaucoup à Orange et
+[00:37:32] j'en veux beaucoup aux gens qui ont
+[00:37:34] laissé Alcatel se faire attraper par Lu
+[00:37:36] et et voilà.
+[00:37:38] C'est vrai qu'Alcatel, ça bossait. Ouais
+[00:37:40] mais c'est justement c'était leur PDG
+[00:37:43] Churuk là qui disait que il voulait des
+[00:37:45] ils voulaient faire le le Apple ou le
+[00:37:46] Nike tu sais en étant dire fablesse,
+[00:37:49] l'usine l'usine sans industrie, tu vois.
+[00:37:52] Enfin l'entreprise sans usine, tu vois.
+[00:37:54] Mais ça c'est une vue quand même très on
+[00:37:55] va dire administr Ouais voilà. [rires]
+[00:38:00] C'est
+[00:38:00] moi qui l'ai dit. C'est lui qui l'a dit.
+[00:38:01] Tu as dit NBA ou NBA ? NBA.
+[00:38:03] NBA. Ouais. Ben oui oui oui ben c'est le
+[00:38:05] mais tu sais c'est le truc qui discute
+[00:38:06] en ce moment avec tu sais les vidéos de
+[00:38:08] de French Maxing où tu vois tu sais la
+[00:38:10] Renault 5 sur le porta sur le sur le
+[00:38:12] sous-marin et leur ouais
+[00:38:16] c'est pas un terme c'est un terme
+[00:38:17] inventé par les Américains, ils sont en
+[00:38:18] mode jeu en ce moment je suis en train
+[00:38:19] de French maxer il y a des trucs qui
+[00:38:20] sortent
+[00:38:21] en gros tu mets pas vu ces vidéos
+[00:38:23] sur une baguette dans une pas vu ces
+[00:38:24] vidéos où genre tu sais il te montre les
+[00:38:25] vieilles pubs où tu as la la Renault 5
+[00:38:28] je sais pas quoi sur un sur un
+[00:38:29] sous-marin ou genre le Concorde le
+[00:38:31] machin
+[00:38:32] mais c'est Après bon, il y a une sorte
+[00:38:34] de d'ora, pas d'ora mais de de de vibe
+[00:38:37] qui est de
+[00:38:39] French maxing. Ouais, ouais, ouais. Donc
+[00:38:40] tu vois, il y a il y avait France Bwom,
+[00:38:41] il y a French Maxin plateau, on va tu
+[00:38:43] vois de dire euh ingénieur versus NBA et
+[00:38:46] du coup il y avait entre guillemets une
+[00:38:48] franche d'un une industrie portée par
+[00:38:50] des ingénieurs qui après a été takeover
+[00:38:52] par des gens qui disent tu vois le truc
+[00:38:55] c'est que sur cette partie réseau, on
+[00:38:56] avait des compétences, on les a perdu
+[00:38:58] alors que il y a d'autres domaines et
+[00:39:00] notamment le un des autres domaines dont
+[00:39:01] on va discuter qui sont sur les puces,
+[00:39:03] on n jamais été vraiment là, tu vois, on
+[00:39:05] a jamais fait les investissements et là
+[00:39:06] on a une perte et ça pour moi c'est ça
+[00:39:08] qui est le plus grave. Hop ! Et ben
+[00:39:09] justement, on passe à la couche du
+[00:39:11] dessus sur les puces. Alors, les puces
+[00:39:13] c'est quoi ? C'est à la fois la
+[00:39:14] conception et la fabrication.
+[00:39:15] Faut séparer. Tu veux qu'on parle de
+[00:39:16] quoi d'abord ?
+[00:39:16] Et ben écoute euh parlons de bon de la
+[00:39:18] conception avant la fabrication.
+[00:39:19] Non mais non, pas en fabrication, c'est
+[00:39:21] fini.
+[00:39:22] Fabrication TSMC. Voilà TSMCial.
+[00:39:26] Non, alors je mets pas zéro parce que
+[00:39:27] moi j'ai bossé quand même chez ST
+[00:39:28] Microélectronique, ça croit donc attends
+[00:39:32] parce que tu parles de moi je te parle
+[00:39:33] de FAB hein.
+[00:39:34] Il y a il y a des Fabs cela dit en
+[00:39:35] France mais bon c'est 14 micros de
+[00:39:37] mémoire. Donc voilà. chez ST Micro
+[00:39:39] Electronics parce que pour faire de
+[00:39:41] l'IA, il faut quand même plein d'autres
+[00:39:43] puces hein. Tu mets pas juste un GPU
+[00:39:46] mais ST micro pour moi c'est un gros
+[00:39:48] gâchi euh euh
+[00:39:51] mauvaise mauvaise gestion de
+[00:39:52] d'entreprise, mauvais investissement, un
+[00:39:54] gros manque d'investissement. Par
+[00:39:55] exemple, ils sont leaders par exemple
+[00:39:57] sur tout ce qui s'appelle STM 32 he qui
+[00:39:58] sont des microcontrôleurs. Ils ont été
+[00:40:00] leaders notamment sur tout ce qu'on
+[00:40:01] apporme,
+[00:40:03] c'est énorme comme marché.
+[00:40:05] Ils ont été leaders sur tout ce qu'on
+[00:40:06] appelait les memes, c'est-à-dire les les
+[00:40:09] la micro
+[00:40:11] la micro
+[00:40:12] mécanique par exemple, je sais pas si
+[00:40:14] vous souvenez les Wimot toute la partie
+[00:40:17] de détection d'accéléromètres, c'était
+[00:40:19] c'était c'était c'était du du ST micro.
+[00:40:22] Euh l'iPhone avait pendant longtemps des
+[00:40:24] puces justement sur des accéléromètres
+[00:40:25] et des parties justement de ST micro.
+[00:40:27] Donc il y a une
+[00:40:28] mais toute la partie wireless charging
+[00:40:29] de l'iPhone, c'est ST micro. Mais
+[00:40:33] bah en fait, ils sont sur une niche une
+[00:40:35] niche un peu RF en grosse nano mais il y
+[00:40:38] a pas eu les investissements qui sont
+[00:40:39] très composants.
+[00:40:40] Moi, j'ai jamais compris pourquoi ils
+[00:40:41] ont pas pris le virage risk 5.
+[00:40:42] Tune tune, laisse tomber, c'est une
+[00:40:44] question alors et le risk five, c'est
+[00:40:46] pas une question de fabrication, c'est
+[00:40:47] une question de design. Donc
+[00:40:48] non, je sais mais il y a 5 ans, je
+[00:40:49] comprenais pas pourquoi ils sont pas
+[00:40:50] engouffrés là-dedans
+[00:40:51] peut-être. Mais en tout cas aujourd'hui
+[00:40:52] il y a pas les investissements et je
+[00:40:54] rappelle que les FAB 3 nano TSMC le
+[00:40:57] l'ordre de grandeur d'investissement
+[00:40:59] c'est 10 milliards.
+[00:41:01] Alors que c'est dommage parce que si là
+[00:41:02] il faut ouvrir un peu à l'Europe le cœur
+[00:41:05] c'est les machines de lito, les machines
+[00:41:06] de lthographie elles sont en Hollande.
+[00:41:09] Donc là vraiment l'Europe est-ce que là
+[00:41:11] tu peux prendre même au niveau européen
+[00:41:12] il n'y a rien. Il y a micro et deux
+[00:41:15] trois autres et c'est tout quoi. À
+[00:41:17] l'européenne, il y a un projet le projet
+[00:41:18] d'art des R là sur pour être risk five
+[00:41:21] au niveau européen. Voilà, c'est un
+[00:41:22] projet que c'est d'art comme
+[00:41:26] histoire de dire.
+[00:41:28] Ouais bah tu vois, j'y croyais même pas,
+[00:41:29] je après après enfin je veux dire niveau
+[00:41:31] Fabier
+[00:41:33] dépend de de t pour le truc frontière
+[00:41:36] évidemment. Après il y a un argument de
+[00:41:38] dire que il y a il y a peut-être même
+[00:41:40] l'écrasante majorité des des euh des
+[00:41:43] puces ne sont pas faites sur des fabes
+[00:41:45] frontières. Mais bon, en tout cas, dans
+[00:41:46] le domaine de l'IA, c'est ce qui compte.
+[00:41:48] Alors, je rappelle juste hein, TSMC,
+[00:41:50] c'est quelque chose de relativement
+[00:41:52] récent qui a été décidé par le
+[00:41:54] gouvernement taïwanais qui s'y est mis h
+[00:41:56] et c'est intégralement ça n'a
+[00:41:59] c'était pas les premiers, c'était même
+[00:42:01] il y a 25 ans, il y avait rien et petit
+[00:42:03] à petit, ils ont pris le truc, ils ont
+[00:42:04] pris le truc, ils sont arrivés, c'est un
+[00:42:07] for de Philips SMC. Non.
+[00:42:09] Ah je sais pas
+[00:42:10] une Ouais, ça doit je pense qu'il y a
+[00:42:11] une partie, tu sais, ça donnait un XP,
+[00:42:12] une partie ça a donné free scale, une
+[00:42:14] partie ça a donné un truc qui a
+[00:42:15] fusionné, qui a été racheté, qui est
+[00:42:17] devenu TSMC. Mais en tout cas, c'est
+[00:42:19] assez important, c'est que de dire que
+[00:42:21] quand on veut, on peut au niveau
+[00:42:23] européen, il y a pas de raison avec ASML
+[00:42:26] qui est quand même européen de faire une
+[00:42:29] ou deux FAB. Et ça par contre, c'est un
+[00:42:30] sujet alors moi, tu vois, c'est un des
+[00:42:32] seuls endroits où je n'y crois pas la
+[00:42:34] souveraineté française sur les Fabs,
+[00:42:37] c'est la bonne maille. C'est l'Europe et
+[00:42:39] mais la Chine essaie de lancer une FA
+[00:42:41] justement, ils sont donné à peu près 15
+[00:42:43] ans pour lancer une FA. Ils ont lancé
+[00:42:45] une première fable là qui atteint des 20
+[00:42:46] nanomè 28 je crois c'est si je me
+[00:42:48] souviens bien. Après, si tu veux être si
+[00:42:50] vraiment tu veux
+[00:42:52] si vraiment tu veux être indépendant à
+[00:42:54] ce niveau-là,
+[00:42:56] la question mais tu tu es quand même
+[00:42:57] obligé de poser ça, ça doit être pour
+[00:42:59] moi structurellement politique parce que
+[00:43:00] tu es quand même obligé de poser la
+[00:43:01] question de à quoi ça sert d'avoir un
+[00:43:03] FAB 3 nano. Si tu veux, si tu regardes
+[00:43:05] le marché global du semi-conducteur,
+[00:43:09] la question d'un Fab 3 nano, elle se
+[00:43:11] pose même si c'est le truc dont dont on
+[00:43:12] parle tous. Mais mais euh oui, si tu
+[00:43:15] peux faire ton iPhone euh ton M je sais
+[00:43:17] pas quoi ou ton a je sais pas quoi de
+[00:43:18] ton iPhone avec le dernier process euh
+[00:43:20] le dernier process Node, si tu as pas
+[00:43:22] tous les chips autour qui font ce bah il
+[00:43:24] sert à rien à ton chip. Donc euh je peux
+[00:43:27] comprendre si tu veux l'argument de dire
+[00:43:28] "Oui mais attendez euh non non mais
+[00:43:30] l'argument d'optimisation
+[00:43:32] par contre à un moment donné quand ça
+[00:43:33] devient un argument géopolitique bah
+[00:43:35] ouais tu te poses la question d'un coup
+[00:43:36] là mais bon nous on a je pense qu'en
+[00:43:38] Europe ils se disent on a on a ASML
+[00:43:41] pour l'instant on a l'autre côté de la
+[00:43:42] l'autre côté de la corde quoi. Il faut
+[00:43:43] qu'on reprenne le faut qu' faut qu'en
+[00:43:45] Europe on reprenne moi je mets pas zéro
+[00:43:46] mais je mets un
+[00:43:47] faut qu'on reprenne le temps long
+[00:43:48] fabrication si tu si tu inclu et tout
+[00:43:51] non mais moi je mets plus un en France
+[00:43:52] ou en Europe ?
+[00:43:53] Bah là justement là tu penses que tu es
+[00:43:54] obligé d'avoir deux réponses en France
+[00:43:55] non un mais en Europe oui je mets je
+[00:43:57] mets plutôt quatre
+[00:43:58] Ah tu es tu es alors
+[00:43:59] mais parce que sans SML il y a ça
+[00:44:00] n'existe pas mais
+[00:44:02] donc en fait c'est un peu l'arme secrète
+[00:44:03] quoi. C'est un peu l'arme
+[00:44:04] jusqu'au moment où tu changes de niveau
+[00:44:05] de de technologie de gravure.
+[00:44:07] Non mais c'est comme si tu disais est-ce
+[00:44:08] que Taiwan comment tu notes Taiwan ? Tu
+[00:44:09] vois
+[00:44:10] bah Taiwan en fabrication de chip gen
+[00:44:12] 10.
+[00:44:12] Bah oui mais sauf que Taiwan c'est
+[00:44:14] précaire tu vois le situation. Donc toi
+[00:44:15] tu peux faire l'argument
+[00:44:16] géopolitiquement.
+[00:44:19] Ouais mais du coup bah c'est pour ça que
+[00:44:21] moi du coup en techno, je mettrais pas
+[00:44:23] zéro. En Europe en tout cas je mettrais
+[00:44:24] pas zéro ne serait-ce que par la
+[00:44:26] présence de Ze 1 et de ASML.
+[00:44:29] C'est quand même deux trucs qui sont
+[00:44:30] importants. Mais tu sais en France
+[00:44:31] justement, il y a quelqu'un qui
+[00:44:32] débattait souvent sur les l'enjeu des
+[00:44:33] démocraties, c'est-à-dire une
+[00:44:34] démocratie, on a des élections tous les
+[00:44:36] 5 à 7 ans et ce qui fait que c'est
+[00:44:37] compliqué de garder le temps.
+[00:44:38] Oui. Ouais. Oui. Mais si tu regardes, il
+[00:44:40] y a une très bonne chaîne d'ailleurs que
+[00:44:42] qui s'appelle assianométrie qui qui
+[00:44:44] analyse non mais qui analyse
+[00:44:46] mais dire entre la recherche entre la
+[00:44:48] recherche fabrication.
+[00:44:49] Crois non, j'y crois pas aujourd'hui
+[00:44:50] pour la Chine disent qu'ils vont mettre
+[00:44:51] fallir
+[00:44:52] parce qu'ils veulent refaire leur ASML
+[00:44:53] mais nous on n pas ce problème.
+[00:44:54] Ah oui d'accord. Oui dans ce sensl OK.
+[00:44:56] Aujourd'hui tu il y aurait un
+[00:44:57] investissement important. euh en en
+[00:45:00] travail en collaboration étroite avec
+[00:45:01] ASML, c'est sûr, tu peux te dire que
+[00:45:04] c'est un investissement de 10 milliards
+[00:45:05] de ils veulent refaire leur
+[00:45:06] voilà mais et c'est euh il te faut 4 5
+[00:45:09] ans pour arriver peut-être pas à 3 anos,
+[00:45:10] mais en tout cas euh le le niveau
+[00:45:12] audessus après tu as après je pense tu
+[00:45:14] as quand même des sujets, tu vois, j'ai
+[00:45:16] j'ai du mal à dans le cas de TSMC, d'
+[00:45:18] SML d'enlever la l'argument géopolitique
+[00:45:20] parce que tu peux faire l'argument que
+[00:45:22] Taiwan ça reste entre guillemets
+[00:45:24] indépendant parce que tu es SMC et donc
+[00:45:26] si tu dis bah d'un coup il y a un FAB
+[00:45:28] frontière en Europe, tu vois, c'est
+[00:45:30] d'arguments qu'ils ont eu avec
+[00:45:33] et sur la maîtrise du tong juste une
+[00:45:34] petite histoire mais c'est Juan mais du
+[00:45:36] coup ça te coupe si tu veux cet accès là
+[00:45:38] aussi quoi.
+[00:45:38] Non sur la maîtrise du temps long, il y
+[00:45:39] a une petite histoire un peu comme ça
+[00:45:41] c'est Juan Lake qui est le premier
+[00:45:42] ministre de Mao en Chine et en gros il
+[00:45:45] pose il aurait posé la question à Mao de
+[00:45:46] Sung, il fait "Mais qu'est-ce que vous
+[00:45:48] pensez de la révolution française ?" Tu
+[00:45:49] vois et des des et Mao lui aurait
+[00:45:51] répondu très chinois dans l'âme, il dit
+[00:45:54] ça s'est passé combien ? Il y a 200 ans.
+[00:45:56] Beaucoup trop tôt pour décider.
+[00:45:58] [rires]
+[00:45:59] Tu vois ? Bon, vas-y pour la conception
+[00:46:03] conception des puces.
+[00:46:04] Ah là ça bosse. Ah si ça bosse
+[00:46:06] mais c'est pas une question de bosse
+[00:46:07] c'est que aujourd'hui
+[00:46:09] c'est pareil. Mais ça dépend comment tu
+[00:46:10] mesures. Est-ce que tu mesures en part
+[00:46:11] de marché et donc tu regardes dans le
+[00:46:13] passé ou est-ce que tu mesures ce qui
+[00:46:14] arrive en potentiel quoi en demain quand
+[00:46:17] tu coupes toutes les riv toutes toutes
+[00:46:18] les frontière demain genre vraiment
+[00:46:21] demain fin juin là moi j'ai
+[00:46:23] est-ce que qu'est-ce que tu es capable
+[00:46:24] de faire et aujourd'hui on a
+[00:46:26] effectivement toute la partie ST micro
+[00:46:28] enfin microcontrôleur c'est sûr mais on
+[00:46:30] a
+[00:46:30] conception on est d'accord
+[00:46:31] conception on a aucune conception de
+[00:46:33] mémoire de RAM au
+[00:46:35] on n'est pas les seuls hein pour le coup
+[00:46:36] là [rires]
+[00:46:38] RAM il y a un cimetière
+[00:46:40] on Aucun chip réseau design.
+[00:46:42] Non, c'est pas vrai. C'est pas vrai. Non
+[00:46:44] non non.
+[00:46:45] Bah non. Bull
+[00:46:46] non
+[00:46:47] non mais dis pas non. Je les connais je
+[00:46:49] les connais. Bull Calery non si c'est
+[00:46:52] pas vrai.
+[00:46:52] Caler ils font des trucs de stockage.
+[00:46:54] Non ils font du réseau. Ouais. Alors
+[00:46:56] il y en a une derrière toi. Je peux je
+[00:46:58] peux t'en parler. Non non non non non ça
+[00:47:00] je suis pas d'accord. Il y a rien qui
+[00:47:01] est en production que tu peux aller pour
+[00:47:02] remplacer ton cœur de réseau. Donc il y
+[00:47:04] a deux il y a deux très bien il y a deux
+[00:47:06] lectures. Tuas la lecture ce qui est
+[00:47:09] dans la nature et donc tu avec tu peux
+[00:47:12] prendre aussi avec le spectre par de
+[00:47:13] marché.
+[00:47:14] Ouais mais même pas en part de marché.
+[00:47:15] Non mais dans ce caslà en data center on
+[00:47:17] est on est on est on est deux on n pas
+[00:47:19] tu vois
+[00:47:19] non mais je ne aujourd'hui je peux pas
+[00:47:21] faire un routage réseau pas il a routage
+[00:47:25] réseau avec des trucs qui existent avec
+[00:47:27] des chiffres.
+[00:47:29] Bah qu'elle reste c'est faire ça. Et je
+[00:47:31] peux te dire je je la je la je la
+[00:47:32] connais très bien la puce pour la
+[00:47:34] programmer vraiment tu vois au niveau du
+[00:47:36] cycle. Si si ça c'est faire ça. La
+[00:47:37] question c'est est-ce que c'est fait et
+[00:47:39] pourquoi c'est pas fait et cetera et
+[00:47:40] cetera. Ils ont pris l'argument du stock
+[00:47:42] route le routeur dans lequel j'ai cette
+[00:47:43] puce qui est capable de me faire mon du
+[00:47:45] coup la question c'est est-ce que tu
+[00:47:46] veux regarder sur ce qui arrive sur ce
+[00:47:48] qui peut être fait ou sur ce qui est
+[00:47:49] faith'
+[00:47:50] dans ce cas-là on fait pas la mêmeation.
+[00:47:51] J'ai pas de produit réseau qui est basé
+[00:47:53] sur des puces européennes qui peut me
+[00:47:56] faire mon outage réseau.
+[00:47:57] Ah ben dans ce Canada, très bien, très
+[00:47:58] bien.
+[00:48:00] C'est et c'est dommage. Par contre là,
+[00:48:01] je suis d'accord en avoir
+[00:48:03] là je suis d'accord. Là je suis d'accord
+[00:48:04] c'est que là ça revient mais voilà on a
+[00:48:08] pas de CPU, on a et d'ailleurs
+[00:48:12] [rires]
+[00:48:13] c'est pas vrai non plus.
+[00:48:14] Mais si mais quoi Cyper peut-être ? Et
+[00:48:17] on a pas de on a pas de CPU, on a pas de
+[00:48:18] GPU et on a quelques personnes qui
+[00:48:20] commencent à designer des TPU.
+[00:48:21] Non. Alors la question alors attends il
+[00:48:23] faut il faut untangle tout là parce que
+[00:48:24] là on est [rires] ça non non enfin la
+[00:48:27] question c'est est-ce qu'est-ce que tu
+[00:48:28] veux qu'est-ce que tu entends par on n
+[00:48:29] pas de CPU ?
+[00:48:30] Bah aujourd'hui je ne peux pas acheter
+[00:48:32] un design de CPU. Je vais le prends. Je
+[00:48:35] vais chez T SMC. Je fais tourner un une
+[00:48:37] distribution Linux ça n'existe pas.
+[00:48:38] OK. Alors la réponse est oui. Déjà bah
+[00:48:41] le cal déjà ça se fait ça fait tourner
+[00:48:43] une distribution Linux. Non mais attends
+[00:48:45] attends un ordinateur que je puisse
+[00:48:46] utiliser hein, excuse-moi ordinateur que
+[00:48:49] je puisser. Je veux dire je tu attends
+[00:48:52] tu me sors une définition, je te sors en
+[00:48:53] plus en plus j'ai même je même pas
+[00:48:55] celui-là en tête mais tu m'as dit
+[00:48:57] serveur par ça arrête. Alors la question
+[00:48:59] c'est est-ce que tu considères par
+[00:49:00] exemple que c'est un sujet IP ou est-ce
+[00:49:03] que tu considères que c'est un sujet
+[00:49:04] fabrication ? Fabrication au sens design
+[00:49:06] machin
+[00:49:07] design. Je j'ai je peux acheter
+[00:49:09] alors très bien cette année tu vas
+[00:49:10] pouvoir acheter le Cyper le RA1
+[00:49:13] pour pas encore.
+[00:49:15] Oui pas encore cette année.
+[00:49:16] Ouais donc c'est ce que je viens de te
+[00:49:17] dire c'esthour mais là ils ont
+[00:49:19] Oui. Donc ça veut dire que le moment où
+[00:49:21] je pourrais avoir un CPU c'est peut-être
+[00:49:22] l'année prochaine. Même remarque pour
+[00:49:24] Vessora, pour Lia, tu vois et donc on
+[00:49:26] revient de loin et c'est assez triste.
+[00:49:28] Ah non ça je suis d'accord.
+[00:49:29] C'est assez triste pour deux raisons.
+[00:49:31] C'est qu'en fait là autant tu peux dire
+[00:49:33] qu'il y a besoin d'énormément
+[00:49:35] d'investissement sur une FAB.
+[00:49:38] le design, tu n'as pas besoin
+[00:49:39] d'investissement industriel et et tu le
+[00:49:43] vois justement.
+[00:49:43] Oui. Mais dans ce cas-là là, tu payes le
+[00:49:45] coût de là là je te trouve un peu dur
+[00:49:47] parce que tu payes le coût de la
+[00:49:48] latence. Enfin là enfin pardon, tu tu
+[00:49:51] leur fais payer le coût de la latence.
+[00:49:53] Mais je fais payer à qui ?
+[00:49:54] Bah le point c'est que ils ont fait
+[00:49:56] cette constatation, ils ont course
+[00:49:57] correctes et donc là ça sort. C'est pas
+[00:49:58] on n'est pas dans le il faudrait que ça
+[00:50:00] arrive mais sauf que ça veut dire ça
+[00:50:01] veut dire qu'en fait pendant à peu près
+[00:50:03] 15 ans on a rien fait. Mais d'accord.
+[00:50:05] Donc en fait résultat bah je mets pas
+[00:50:06] une bonne note évidemment parce que ils
+[00:50:08] sont pas réveillés c'est un 3 aspirant
+[00:50:10] 6.
+[00:50:11] Ah non ouais je dirais que moi c'est
+[00:50:13] quatre aspirant 6 c'estàd que tu es
+[00:50:14] quand même mieux que sur bien mieux que
+[00:50:15] sur le design. Moi moi je dirais Moi je
+[00:50:17] dirais 6
+[00:50:18] mais aujourd'hui enfin tu vois
+[00:50:19] 6 parce que en fait il y a pas
+[00:50:20] d'équivalent il y a pas d'équivalent
+[00:50:22] risk 5 qui est donc contrairement à ce
+[00:50:25] que pensent les gens Risk 5 ce n'est pas
+[00:50:27] un design de de processeur hein c'est
+[00:50:30] une
+[00:50:31] interface de programmation d' de CPU
+[00:50:34] hein donc ça c'est important à
+[00:50:36] comprendre c'est une ISA ce qu'on
+[00:50:37] appelle une ISA et donc sur cette
+[00:50:39] partie-là il y a par exemple l'INERIA
+[00:50:41] qui est très active le CEA qui sont très
+[00:50:43] actifs mais par exemple ST n'est pas
+[00:50:45] actif kiffte du tout. On a très peu,
+[00:50:47] ce qui est une
+[00:50:50] c'est relou en fait. On n pas beaucoup
+[00:50:51] de gens qui sont allés prendre cette ISA
+[00:50:54] et en faire des des blocs d'IP un peu
+[00:50:57] sérieux.
+[00:50:57] Ouais. Mais après dans le cas de Risk 5,
+[00:50:59] il y a il y a il y a un cimetière, tu
+[00:51:02] vois, même la boîte qui portait Risk 5
+[00:51:03] S-Fi, tu vois. Voilà donc c'est c'est
+[00:51:06] compliqué mais mais tu vois en terme de
+[00:51:08] si on prend juste tu vois CPU conception
+[00:51:11] CPU le réa 1 de de Cyper c'est un chip
+[00:51:14] qui est unique au monde.
+[00:51:15] Et GPU
+[00:51:16] tu vois GPU il y en a pas.
+[00:51:18] Alors GPU a zéro
+[00:51:20] GPU il y en a pas mais en mais en IA
+[00:51:22] pareil. Ouais, on tu as Visora du coup
+[00:51:25] de toute façon, il y a eu le hardware
+[00:51:26] meetup là il y a
+[00:51:28] il y a quelques temps à Néon noir où en
+[00:51:30] fait bah je me suis il y a tout le monde
+[00:51:31] qui est venu présenter ces chips AMD et
+[00:51:33] tout mais tout machin et à la fin je me
+[00:51:34] suis dit [ __ ] en fait les chips qui
+[00:51:36] qui sont bien vénères en fait ils se
+[00:51:38] trouvent coup de chance pour nous il se
+[00:51:40] trouve qu'ils sont français tu vois
+[00:51:41] pareil tu prends le tu vois le le
+[00:51:42] coulisse de car c'est une turiste ça
+[00:51:44] c'est très cool mais c'est aspirant mais
+[00:51:45] il y a pas de GPU il y a pas vraiment de
+[00:51:47] puce GPU enfin à l'air de lien on en a
+[00:51:50] rien à [ __ ]
+[00:51:51] Non, toi tu en as rien à [ __ ] parce
+[00:51:52] que tu fais que de l'IA. Mais pour
+[00:51:53] fabriquer un data center,
+[00:51:55] non, la souveraineté c'est globale.
+[00:51:56] C'est pas juste pour l'IA. C'est qu'en
+[00:51:58] fait dans un dans un dans un ordinateur,
+[00:52:00] tu vois par exemple, tu commences, tuas
+[00:52:01] un nick. Aujourd'hui, par exemple les
+[00:52:02] Nick réseau, les plus de Nick réseau,
+[00:52:04] c'est pas simple et c'est il y a pas, tu
+[00:52:07] vois. Donc, il y a quand même beaucoup
+[00:52:08] de choses. Toutes les puces, on se
+[00:52:09] concentrer sur l'IA un peu pour cet
+[00:52:11] épisode, tu dirais quoi ?
+[00:52:12] Bah ouais, bah toujours pareil aspirant
+[00:52:15] 6. Ouais. Non, moi je mets 6.
+[00:52:17] Moi je mets euh
+[00:52:18] je mets 6 parce que j'entends l'argument
+[00:52:20] de JB.
+[00:52:21] euh sur c'est pas sorti mais moi je mets
+[00:52:25] la la barre à est-ce que c'est tape out
+[00:52:27] quand c'est tape out en fait c'est bon
+[00:52:29] c'est enfin c'est pas c'est pas sorti
+[00:52:30] mais je veux dire tu vois on pourra
+[00:52:32] avoir le même épisode dans un an et on
+[00:52:34] aura
+[00:52:35] moi je suis optimiste moi je me mets
+[00:52:36] déjà dans un an
+[00:52:37] non par contre tu crois on va sortir cet
+[00:52:39] épisode dans un an comme ça on sera à 6
+[00:52:41] par contre il y a des trucs enfin enfin
+[00:52:42] tu vois c'est quand même des des
+[00:52:44] dingueries tu vois le Ra1 de Cy il
+[00:52:46] fallait quand même le faire c'est on
+[00:52:48] parle d'un chip qui a 80 cœurs armes en
+[00:52:50] l'occurrence. Euh donc après la question
+[00:52:52] est-ce que Arme, tu vois Arm c'est
+[00:52:55] anglais euh mais c'est intéressant
+[00:52:57] d'avoir pris de armes pour le coup hein.
+[00:52:58] Ouais c'est Sobank
+[00:52:59] c'est Japon ou pas ?
+[00:53:00] Ouais en tout cas la boîte est
+[00:53:01] headquarter au UK mais
+[00:53:04] donc tu as et c'est quand même un vrai
+[00:53:06] CPU avec voilà de de la HBM dedans.
+[00:53:08] C'est le seul CPU au monde avec de la
+[00:53:10] HBM
+[00:53:11] tout court. Donc quatre aspirations 4
+[00:53:13] aspirant 6. Allez moi je mets 6 tout de
+[00:53:15] suite. Et toi tu mets ?
+[00:53:16] Ouais moi je mets six. Aspirant 8. Si ça
+[00:53:18] se aspire en 8
+[00:53:19] pour une raison pourquoi pour une raison
+[00:53:20] toute simple. Pour une raison toute
+[00:53:21] simple, c'est que je me suis fait la
+[00:53:22] remarque que demain ces chip là si je
+[00:53:24] les assemble, il y a une stack dia qui
+[00:53:26] est qui enterre Nvidia.
+[00:53:28] Tu as pas de mémoire, tu as pas de type
+[00:53:31] réseau, mais c'est pas le problème. Là,
+[00:53:33] la question c'est la souveraineté et là
+[00:53:35] on y est pas. Il manque beaucoup dans un
+[00:53:37] ordi. Pour la mémoire, je suis d'accord.
+[00:53:39] Pour la mémoire, je suis d'accord. tu
+[00:53:40] regardes sur une carte mère, tu as un
+[00:53:41] CPU, tuas quand mme tu as quand même
+[00:53:43] plein plein plein plein de trucs, le
+[00:53:44] réseau et cetera et aussi au-dessus et
+[00:53:46] ça il faut le regarder juste auudessus
+[00:53:48] c'est l'assemblage c'est qu'en fait
+[00:53:50] quand tu assembles alors donc là je vais
+[00:53:52] te dire je vais te dire je vais te dire
+[00:53:54] Steve je vais faire le Steve
+[00:53:55] c'est-à-dire que il y a Bull Bull est
+[00:53:57] capable d'assembler et moi je
+[00:53:59] Bull [rires] et Calay
+[00:54:02] attends vas-y mais pour être allé
+[00:54:04] plusieurs fois j'ai fait notamment
+[00:54:05] l'année dernière je suis allé à visiter
+[00:54:07] les usines de super micro 2 GB
+[00:54:11] en en Asie en fait, il y a quand même
+[00:54:14] beaucoup beaucoup de manipulation. C'est
+[00:54:15] vraiment de l'usine. C'est pas c'est
+[00:54:17] plus facile à atteindre mais aujourd'hui
+[00:54:20] bah on a OVH qui fait des tôles et on a
+[00:54:22] de CRSI he les gens connaissent pas trop
+[00:54:24] de CRSI et
+[00:54:25] il y a de de CRSI qui fabriquent un peu
+[00:54:27] des ordinateurs un peu bulles donc c'est
+[00:54:28] pas trop mal.
+[00:54:30] Je pense que c'est pas très grave. Je
+[00:54:31] mets même pas de note sur ce sujet-là.
+[00:54:32] Je veux juste le mentionner. Je mets
+[00:54:33] même pas de note parce que le catchup il
+[00:54:36] est à mon avis totalement
+[00:54:38] Ouais, c'est un sujet de si tu sens que
+[00:54:40] ça pousse, tu vas quoi.
+[00:54:41] Ouais, c'est faisable quoi. C'estd que
+[00:54:42] avec les cap mais donc voilà. Donc bon.
+[00:54:44] OK, monte.
+[00:54:45] Super. On remonte conception des puces,
+[00:54:48] fabrication des puces, on remonte. C'est
+[00:54:49] la partie cloud et infra. Alors là,
+[00:54:52] Cloud et infra, bon, ça va quand même.
+[00:54:55] Mais oui, mais mais en fait ça ça dépend
+[00:54:57] comment comment tu mesures en fait.
+[00:54:59] comme toujours
+[00:55:01] euh euh tu vois ovh c'est quand même un
+[00:55:02] acteur c'est mondial quoi. Enfin, c'est
+[00:55:05] très gros au VH parce
+[00:55:08] chiffres de chiffre bien sûr, mais on
+[00:55:10] aime bien, on aime bien euh reste en
+[00:55:12] France, on aime bien troller et tout.
+[00:55:14] Ça reste en France.
+[00:55:15] C'est vrai, c'est on est un peu trop
+[00:55:16] dans le truc mais c'est vrai qu'entre
+[00:55:18] OVH, out scale,
+[00:55:21] Cloud Temple, Scaleway, il y a HPCore,
+[00:55:24] Clever Cloud, Clever Cloud,
+[00:55:26] euh il y a quand même plein de gens qui
+[00:55:28] opèrent du data center, même Shadow
+[00:55:30] hein, tu vois. Enfin, il y a les skills,
+[00:55:32] on sait faire, on sait et puis surtout
+[00:55:35] euh énormément de gens qui s'y mettent.
+[00:55:37] Est-ce que
+[00:55:38] Non, mais il y a un problème par contre
+[00:55:39] de vibe.
+[00:55:41] Mais j'espère que bah de vibe,
+[00:55:43] c'est-à-dire que
+[00:55:44] Ah ouais, mais bon, je vais aller chez
+[00:55:45] Google quoi.
+[00:55:46] Ouais. ou Blue Essence qui qui parce que
+[00:55:49] moi j'ai été chez Google et j'ai vu le
+[00:55:50] tu vois derrière le rideau, c'était pas
+[00:55:52] très propre. D'ailleurs, félicitations.
+[00:55:54] Alors, certes, c'est certes, c'est un
+[00:55:55] peu normal, mais félicitations. Là, il y
+[00:55:57] a il y a il y a quelques semaines, la
+[00:55:58] Commission européenne avait fait un
+[00:56:00] énorme appel d'offre pour héberger tous
+[00:56:01] ses services
+[00:56:02] et c'est un consortium de OVH OVH,
+[00:56:06] Claver Cloud euh Outscale. Et
+[00:56:09] donc ça c'est en fait il y a eu
+[00:56:10] plusieurs lauréats, un c'est cel laa là,
+[00:56:13] un des yeux deuxème laoréal c'est
+[00:56:15] Kalway. Donc en fait sur les quatre
+[00:56:16] laoré, il y a deux deux groupes français
+[00:56:19] et c'est un appel d'offre de plus de 180
+[00:56:21] millions d'euros. Donc et c'est
+[00:56:24] justement une fois qu'ils avaient fait
+[00:56:25] justement ce framework dont on avait
+[00:56:26] parlé la dernière fois [grognement] euh
+[00:56:28] pour évaluer la souveraineté. Donc
+[00:56:31] et Amazon, ils ont bu ils ont bien
+[00:56:32] essayé d'aller en Allemagne pour dire la
+[00:56:34] souveraineté, on est une boîte de de
+[00:56:36] cloud souverain.
+[00:56:36] Ah mais sais Jensen, il a été devant
+[00:56:38] tous les dirigeants européens, il leur a
+[00:56:39] dit "Soyez souverain avec mon matos,
+[00:56:41] hein." [rires]
+[00:56:43] Ce serait plus souverain quand vous
+[00:56:44] l'achetez. tous les ans par contre tué
+[00:56:47] et on n parle pas trop
+[00:56:49] et euh mais on a aussi une compétence
+[00:56:52] euh étatique euh avec Bull, c'est
+[00:56:55] d'ailleurs autour du Geny, du CEA qui
+[00:56:59] ont en fait des vrais stacks de cloud en
+[00:57:01] interne. Euh donc
+[00:57:03] mais ils sont pas assez vocaux je
+[00:57:04] trouve. Ouais,
+[00:57:06] moi j'ai été moi j'étais content pour
+[00:57:07] Bull quand c'est quand c'est quand j'ai
+[00:57:09] appris que tu vois ça renaissait entre
+[00:57:10] guillemets de mon point de vue. Quand
+[00:57:12] j'ai ouvert le capot, j'ai dit [ __ ] la
+[00:57:13] vache quoi. Ah oui non c'est ça enterre
+[00:57:16] et bleu essence pour toi c'est de la
+[00:57:18] c'est laastronomie stratégique c'est la
+[00:57:19] résilience
+[00:57:20] c'est une annie totale [rires]
+[00:57:22] vraiment il y a rien qui
+[00:57:23] c'est c'est enfin les
+[00:57:25] Oui oui je vais être souverain mais je
+[00:57:26] prends tout le code code vous les
+[00:57:28] binaire de quelqu'un que je déploie tu
+[00:57:30] maîtrises rien
+[00:57:30] ah c'est des trucs John Venture machin
+[00:57:33] bleu métal de Google avec bleu on est
+[00:57:35] bleu métal tu vois
+[00:57:36] ou bleu justement good John Venture de
+[00:57:38] Microsoft avec CapG Mini
+[00:57:40] moi je considère ça ça c'est la veu de
+[00:57:42] la défaite plus
+[00:57:43] [raclement de gorge]
+[00:57:43] catastrophique.
+[00:57:44] C'est genre on va de toute façon on va
+[00:57:46] dans on va dans le terrepin ouvrir les
+[00:57:47] airbags. C'est de toute façon c'est
+[00:57:49] foutu, c'est mort.
+[00:57:51] D'abord un, tu as pas de sécurité, c'est
+[00:57:53] une fausse sécurité. Moi non, là où je
+[00:57:55] suis vraiment pas content, c'est l'ANC
+[00:57:57] qui fait pas son travail en fait. C'est
+[00:57:58] l'ANC qui tamponne ça. Ça n'a ça n'a pas
+[00:58:01] c'est quoi ? C'est l'agence nationale
+[00:58:02] pour la sécurité des systèmes
+[00:58:04] d'information. Ça b normalement
+[00:58:06] ça dépend où. Euh [rires]
+[00:58:08] mais en fait là il y a un vrai sujet,
+[00:58:09] c'est qu'en fait
+[00:58:10] sur le AN, agence n st nationale ça
+[00:58:11] bosse par contre le SSI non c'est quand
+[00:58:14] même Non
+[00:58:14] non non mais surtout euh et ils arrivent
+[00:58:16] on leur pose les questions et en fait à
+[00:58:17] chaque fois ils rendent euh ils rendent
+[00:58:20] le truc complètement flou mais je
+[00:58:21] rappelle FISA 702 c'est une loi
+[00:58:24] américaine qui fait que quoi qu'il
+[00:58:25] arrive tu accès au code source tu as
+[00:58:28] accès au binair tu as accès en SSH tu es
+[00:58:30] capable de récupérer les données. n'est
+[00:58:32] pas de la souveraineté et surtout tu
+[00:58:34] prends de l'argent donc même sur la
+[00:58:35] partie économique tu prends de l'argent
+[00:58:36] tu l'envoies aux États-Unis 90 % de la
+[00:58:38] valeur repart aux États-Unis
+[00:58:40] et la techno parce qu'en fait vu que
+[00:58:41] c'est une techno Google ou techno
+[00:58:42] Microsoft n'aid pas la
+[00:58:43] techno pas la techno européenne à
+[00:58:44] déquer non mais le truc c'est que je je
+[00:58:46] voudrais bien il y a d'autres sujets où
+[00:58:48] je pourrais comprendre tu vois d'un
+[00:58:49] point de vue technique euh mais là alors
+[00:58:51] vraiment s'il y a bien un truc qui est
+[00:58:53] pas tu vois et d'ailleurs ceux pour moi
+[00:58:55] he perso hein et désolé he JB mais ceux
+[00:58:57] moi qui ont très bien compris ça en tout
+[00:58:59] cas moi je suis c'est pour ça que je
+[00:59:00] suis je suis surtout client de c'est ner
+[00:59:02] On dit il y a cinq trucs, il y a que ça.
+[00:59:04] Et en fait moi je me suis aperçu que je
+[00:59:05] pouvais faire la prod de Zenle. C'était
+[00:59:07] ça mon framework. Est-ce que je pourrais
+[00:59:09] produire la prod de Zenle ? Tu vois, on
+[00:59:10] était quand même premier client Google
+[00:59:12] Cloud pendant tu vois pendant 3 ans tu
+[00:59:14] vois en Europe, mine de rien. Euh
+[00:59:16] [grognement] et il faut pas grand-chose.
+[00:59:18] Donc si tu veux je enfin grand-chose au
+[00:59:20] sens des primitives. Après il y a
+[00:59:23] Herner, c'est pas vraiment un cloud mais
+[00:59:24] bon.
+[00:59:24] Non mais tu tu vois, je veux dire d'un
+[00:59:25] point de vue moi produit de est-ce que
+[00:59:27] j'aurais été client de Sner avec Zenle ?
+[00:59:30] Oui largement. Et du coup là après on n
+[00:59:32] pas été parce que parce que Snap mais je
+[00:59:33] veux dire dans dans le cas de du DJV la
+[00:59:36] partie software c'est quand même pas
+[00:59:38] pour moi là où il y a besoin vraiment
+[00:59:40] d'effort. Et justement parce que tout le
+[00:59:41] monde dans ta kinote aujourd'hui tu vas
+[00:59:42] sur scaleway VH Clever Cloud Cloud
+[00:59:45] Temple tu regardes l'offre de service
+[00:59:46] elle couvre 90 95 % de ce qu'un
+[00:59:49] hyperscaler fait quoi.
+[00:59:50] Ouais SKway sont les plus avancés
+[00:59:52] là-dessus hein. Je le sais parce que
+[00:59:53] c'est quand j'y étais qu'on a sorti
+[00:59:54] énormément de produits. Mais mais c'est
+[00:59:56] sûr que en tout cas euh il y a pas à
+[00:59:58] rougir quoi. Et et si tu prends
+[01:00:01] notamment plusieurs offres, par exemple,
+[01:00:03] tu tu vas même enfin tu as l'équivalent
+[01:00:05] d'un octa, enfin tu as vraiment beaucoup
+[01:00:08] de produit. C'est sûr que par contre ils
+[01:00:10] sont tous arrivés dans les deux trois
+[01:00:11] dernières années. Donc en fait tu vois
+[01:00:13] c'est là moi je mets une bonne note
+[01:00:14] alors qu'il y a 2 ans, j'aurais fait un
+[01:00:16] un Steve, j'aurais dit 6 aspirant 8.
+[01:00:18] Pour moi le le 8 il est là, c'est sur la
+[01:00:20] Yam. La Yam, ça fait mal, tu vois. Non
+[01:00:22] parce que regarde par exemple Clever,
+[01:00:23] ils ont lancé un click un kickl à
+[01:00:25] service euh il y a pas longtemps et
+[01:00:28] justement en fait tu es capable de
+[01:00:29] justement de de faire des trucs cool
+[01:00:31] bien. Mais justement juste un truc parce
+[01:00:32] que bleu que ça soit bleu ou sens, il y
+[01:00:35] a un des avantages malgré tout, il y a
+[01:00:37] quand même un avantage c'est que quand
+[01:00:38] tu es un Google Shop ou un Microsoft
+[01:00:39] Shop tuis Azure Shop,
+[01:00:41] tu peux quand même sans sans une alors à
+[01:00:44] ce qui paraît c'est pas si c'est pas si
+[01:00:45] évident. Ils sont pas encore alignés pur
+[01:00:47] p pur en terme de stock en tout cas
+[01:00:48] jusqu'à quelques mois c'est le cas mais
+[01:00:50] tu peux quand même aller sur un truc un
+[01:00:51] peu plus résilient potentiellement
+[01:00:53] découpé physiquement soi-disant pas
+[01:00:55] comprendre tu peux comprendre le le
+[01:00:57] produit hein entendons-nous hein mais
+[01:01:00] chez Google Microsoft paraî
+[01:01:02] tu veux être plus résilient tu as une
+[01:01:04] solution un peu plus résiliente qui est
+[01:01:05] pas dans le mauvais CVMware allover
+[01:01:08] again tenez up trois fois ah merde tu es
+[01:01:11] résiliant comment là maintenant les
+[01:01:12] datas elles sont à Paris oui mais
+[01:01:14] surtout tu vois on était fort en infra
+[01:01:16] On revient sur l'autre partie qui est la
+[01:01:17] partie cloud inférence où on est bon. Le
+[01:01:20] le on est moins bon, c'est le milieu.
+[01:01:21] Enfin, c'est vraiment dommage de pas
+[01:01:22] continuer à développer. Point de vue
+[01:01:24] software, les abstractions, elles se
+[01:01:25] sont quand même vachement, tu vois,
+[01:01:27] tassé.
+[01:01:29] Voilà, les trucs tous ces trucsl c'est
+[01:01:30] vachement en tout cas ouais, on va dire
+[01:01:33] la la poussière est redescendue et au
+[01:01:35] final il y a une grande composabilité
+[01:01:37] dans les abstractions. Euh c'est ce
+[01:01:39] qu'on a pas dans d'ailleurs dans l'IA
+[01:01:40] pour le coup mais une grande
+[01:01:41] composabilité et donc tu peux être
+[01:01:43] direct compétitif assez vite tu vois
+[01:01:46] d'un point de vue software.
+[01:01:48] Et ben justement alors donc là si on on
+[01:01:50] met quelle note ? Quelle note pour la
+[01:01:51] partie cloud infrar ?
+[01:01:52] Moi je mets 8/ 10. 8.
+[01:01:53] Moi je mets 6. 6. Allez 7 parce que
+[01:01:56] moi je moi je mets H8 comme JB.
+[01:01:57] Ah non parce que JB avec son passé. Non
+[01:01:59] je mets deux
+[01:02:00] en plus. En plus j'organise une confe
+[01:02:01] sur la souveraineté en fin d'année.
+[01:02:02] Allez 8/ 10 8/ 10 comme ça.
+[01:02:04] Non par contre non non pr en fait je
+[01:02:05] vais mettre 6 parce que il y a un vrai
+[01:02:07] problème par contre et euh et ça
+[01:02:08] m'emmerde parce qu'il est je le vois pas
+[01:02:09] tout à fait adressé de vibe tu vois. Il
+[01:02:12] y a pas un problème de capabilité il y a
+[01:02:13] un problème de vibe.
+[01:02:14] Ouais mais ça c'est pas la question
+[01:02:16] d'autonomie. Mais OK.
+[01:02:17] Si parce que ça ça crée la question de
+[01:02:18] part de marché là. Tu m'as fait chier
+[01:02:19] avec les chips. Je vais te faire chier
+[01:02:20] avec ça tu vois.
+[01:02:22] proud il est prêt. La différence
+[01:02:25] non la va pas réglé. Ils sont où les ils
+[01:02:27] sont où les users qui grand en masse ?
+[01:02:29] Et voilà
+[01:02:29] bah ils arrivent [rires]
+[01:02:31] comme les
+[01:02:33] Ah non je te pr mais mais je crois qu'on
+[01:02:34] est déjà plus de 35 % des cloud
+[01:02:36] souverain entre guillemets ou français
+[01:02:38] ou local. Voilà, il y a un acteur qu'on
+[01:02:40] qu'on a pas mentionné au niveau
+[01:02:41] européen, c'est quand même le plus gros
+[01:02:42] acteur cloud européen qui est Lidl.
+[01:02:44] Stack it. Stack it tu vois Lidl qu'on
+[01:02:47] investit. Kait, c'est quand même un très
+[01:02:48] gros truc since day one avec une logique
+[01:02:51] un peu low cost un peu à la
+[01:02:52] Mais même pour les privés VIP euh VIP il
+[01:02:56] pourrait un jour peut-être
+[01:02:57] moi je m'étais un petit peu énervé avec
+[01:02:58] des gens d'une de Carrefour euh qui
+[01:03:02] avaient euh gentiment hein mais ils
+[01:03:05] avaient une division phinops plus grosse
+[01:03:08] que l'équipe cloud de vente privée tu
+[01:03:09] vois
+[01:03:10] et enfin tu vois et à un moment j'étais
+[01:03:11] et en fait ils avaient des centaines de
+[01:03:13] personnes et ils faisaient de l'achat
+[01:03:15] ils étaient mis à des endroits où il y
+[01:03:16] avait tous les acteurs du cloud et je
+[01:03:18] dis mais à l'enfant allez-y quoi vous
+[01:03:20] votre dépense elle est en milliards
+[01:03:21] d'euros
+[01:03:22] donc donc en fait le meilleur moyen pour
+[01:03:24] l'équipe finops de diminuer les coûts de
+[01:03:26] faire
+[01:03:26] c'était de couper l'équipe [rires]
+[01:03:28] c'était de c de développer leur propre
+[01:03:30] cloud
+[01:03:31] je sais pas peut-être il m'avait dit
+[01:03:32] mais c'était plusieurs x he
+[01:03:33] ouais
+[01:03:34] tu vois et tu comptes l'essence du type
+[01:03:36] qui va la nuit changer la pile du bios
+[01:03:38] tout tu vois
+[01:03:40] par exemple ils ont énormément ils ont
+[01:03:42] un vrai cloud par exemple
+[01:03:43] donc 8 8 7 et au niveau repère avec
+[01:03:46] Stack C'est cool quoi.
+[01:03:47] Ouais, ça bosse. Mais moi je non, je
+[01:03:50] mets 6 parce que c'est pas une question
+[01:03:51] de capabilité, c'est vraiment une
+[01:03:52] question de vibe
+[01:03:53] et je vraiment pour moi, je vois que
+[01:03:54] c'est le facteur limitant et je vois pas
+[01:03:56] trop d'efforts sur ce sujet,
+[01:03:58] tu vois. Moi j'ai les gens qui ont
+[01:03:59] découvert tu vois Stack it ils étaient
+[01:04:01] là, c'est quoi cl de Lidl ? Oh tu là ou
+[01:04:03] mais
+[01:04:04] moins pour l'esprit quoi. Moins pour le
+[01:04:06] Bah en fait j'aimerais bien qu'on
+[01:04:07] travaille sur le sujet en fait. Il y a
+[01:04:09] un podcast la French tout ça. Voilà,
+[01:04:11] c'est écoute, allez on remonte sur la
+[01:04:14] couche supérieure la partie un peu
+[01:04:15] logiciel framework qu'il y a modèle on
+[01:04:18] en est où ?
+[01:04:18] Bah on est plutôt bon en logiciel en
+[01:04:21] logiciel open source et puis après ben
+[01:04:24] en en stack d'inférence comme ZML
+[01:04:27] évidemment il faut pas
+[01:04:29] j'ai trouvé moi j'ai adoré la stack
+[01:04:30] d'inférence haute performance et sans
+[01:04:32] compromis tu vois. J'aime bien des tu
+[01:04:34] vois, ça sert à rien de Ugin Face
+[01:04:37] évidemment. Mistral H, Qig, Gradium,
+[01:04:40] Amyabs,
+[01:04:42] Uma, Kyber évidemment, enfin tu vois il
+[01:04:45] y a quand même beaucoup de trucs. Je
+[01:04:46] peux même pas citer d'ailleurs à la fin
+[01:04:48] dans ma confe sur la grosse conf, j'en
+[01:04:50] ai mis tellement. Il y en a tellement
+[01:04:51] d'autres que vraiment [ __ ] il y a une
+[01:04:53] un foisonnement important avec des gens
+[01:04:56] qui sont quand même bons et puis je vais
+[01:04:57] faire mon Steve. Et je vous rappelle que
+[01:04:59] dans les équipes euh de Géini, il y a
+[01:05:02] plein de français et chez chez Fer, il y
+[01:05:04] a plein de français et cetera. Jma 4
+[01:05:06] pour ceux parce que c'est le truc en ce
+[01:05:08] moment. J 4 c'est ça a été fait à Paris.
+[01:05:10] Lama c'eston JMA de toute façon a
+[01:05:12] toujours été fait à Paris. D'accord.
+[01:05:15] C'est dirigé par quelqu'un qui s'appelle
+[01:05:16] Armand Joulin euh qui est un des de les
+[01:05:19] team Lama. Lama qui a été fait à Paris
+[01:05:23] Paris [musique]
+[01:05:25] par des Français machin. Donc euh donc
+[01:05:28] on était chez Mistral euh et chez Qutai
+[01:05:32] Shotout he Edouard Guillaume et tout.
+[01:05:36] Donc ouais non ça ça bosse. Et Jacat là,
+[01:05:39] le dernier flagship machin, il a été
+[01:05:41] fait à Paris.
+[01:05:42] Donc ouais bien. Et un écosystème open
+[01:05:44] source de de
+[01:05:46] OW2, le Toosit, beaucoup de choses avec
+[01:05:50] des des associations américaines que ce
+[01:05:53] soit Apach, Linux Foundation qui
+[01:05:56] commence à avoir des des représentants
+[01:05:58] en Europe, souvent à Bruxelles et en
+[01:06:00] lien avec la France. Non, on est
+[01:06:02] vraiment bon. Et puis tu peux continuer
+[01:06:04] hein, tu vois. probable il y a beaucoup
+[01:06:06] ri tu vois il y a quand même beaucoup de
+[01:06:08] choses donc là on est quand même plutôt
+[01:06:09] bon après torch ils sont chez mett chez
+[01:06:12] Google mais sinon
+[01:06:14] mais c'est le truc typique du corporate
+[01:06:16] open source c'est du funding corporate
+[01:06:19] de projet open source vinf il est chez
+[01:06:21] Google he tu non chez Amazon je cis
+[01:06:23] chez bon bref non mais ça boss et puis
+[01:06:26] après parce que je vois l'argument venir
+[01:06:27] oui mais c'est peut-être fait à Paris
+[01:06:30] mais c'est fait une boîte américain très
+[01:06:31] bien tu les transplantes
+[01:06:33] tu tu les transplant ailleurs, je veux
+[01:06:35] dire voilà Nil il était chez Google
+[01:06:38] Brain, tu le transplantes, ça fait une
+[01:06:40] boîte qui lève 70 plaques et qui fait et
+[01:06:42] qui fait gradium, tu vois. Donc ça
+[01:06:45] bosse. C'est plus intéressant d'avoir
+[01:06:47] les gens que tu vois le funding, ça se
+[01:06:49] trouve maintenant. Et alors, est-ce
+[01:06:50] qu'on met les talents dans la résilience
+[01:06:51] un peu dans les talents quoi ? On est
+[01:06:53] d'accord. Oui, il y a trois sujets pour
+[01:06:54] moi. Euh
+[01:06:56] le premier sujet, le deuxème sujet trè
+[01:06:59] sujet. Non parce que j'ai un trou sur le
+[01:07:01] sur
+[01:07:01] le premier c'est avoir des infras de
+[01:07:04] avoir du logiciel 3 avoir les talents
+[01:07:06] qui maintiennent les infras et les
+[01:07:08] logiciels le hardware et c'est ce que tu
+[01:07:09] voulais dire
+[01:07:09] moi non moi c'était bien bien
+[01:07:11] c'était le capital l'énergie et les
+[01:07:13] cerveaux
+[01:07:15] et je le fais dans l'ordre parce que
+[01:07:17] c'est dans l'ordre de du temps où il te
+[01:07:18] faut pour au moment où tu décides que tu
+[01:07:19] en as besoin et donc le capital c'est
+[01:07:21] entre 1 et 3 ans. Si tu décides que
+[01:07:24] vraiment là, ça y est, c'est le truc
+[01:07:25] qu'il faut faire, l'énergie c'est plutôt
+[01:07:27] entre 5 et 10 ans.
+[01:07:30] Donc tu vois un data un réacteur
+[01:07:32] nucléaire de en Chine, c'est de l'ord de
+[01:07:33] 6 ans, tu vois ? Euh donc 5 et 10 ans.
+[01:07:37] Et les cerveaux là, ça fait mal. Là,
+[01:07:39] c'est entre 10 et 15 ans, voire 15 20
+[01:07:41] ans, puisque c'est une génération donc
+[01:07:43] c'est plus compliqué. Et il se trouve
+[01:07:44] que
+[01:07:44] les cerveaux, ça s'embau le cerveau des
+[01:07:45] autres. Tu peux scaler le cerveau. Non.
+[01:07:47] Ouais. Non.
+[01:07:47] Ouais. Bah ça c'est le mode américain.
+[01:07:49] Mod américain. Ouais. Le mod américain à
+[01:07:51] un moment donné euh ils arrêtent tu vois
+[01:07:53] et bah ils tousent si je prends moi je
+[01:07:55] parlais des Français beaucoup on va dire
+[01:07:57] de des années 80 à 2005 tu allais
+[01:07:59] partout au San Francisco, tu allais voir
+[01:08:02] c'est qui le VIP machin Gerard Philip
+[01:08:04] machin c'est toujours un français donc
+[01:08:06] ça m'avait à moment donné il y avait une
+[01:08:08] j'ai trouvé à l'époque une
+[01:08:09] surreprésentation après ça a été les
+[01:08:11] Indiens les Français ça a duré 25 ans.
+[01:08:14] Les Indiens ça a duré 15 ans et les
+[01:08:16] Chinois ça c'est en train de péricliter
+[01:08:18] ça a duré 7 ans.
+[01:08:19] Ça se raccourcit et je mets Trump
+[01:08:21] évidemment de Ouais, c'est ça. Ça va
+[01:08:23] dépendre la politique à ch c'est un
+[01:08:24] modèle un peu particulier parce que bah
+[01:08:26] tu vois si tu peux le faire chez toi,
+[01:08:28] pourquoi tu es
+[01:08:28] Et on en est où là sur ça sur cette
+[01:08:29] couche ? Quelle note ? Moi je mettrai
+[01:08:33] 8 9
+[01:08:34] En tout cas, je mettrai un 8 si on se
+[01:08:36] met versus l'Europe.
+[01:08:38] Je mettrai un 7 si on se mettra versus
+[01:08:40] le monde.
+[01:08:40] OK. Euh parce que alors pour peut-être
+[01:08:42] peut-être plein de raisons mais on a on
+[01:08:44] n' pas encore ce euh on l'avait on l'a
+[01:08:47] eu hein pendant 1 an et demi ce euh
+[01:08:49] tolier tooliérisation euh tant qu'on l'a
+[01:08:52] pas réatteint euh je voilà.
+[01:08:53] Ouais.
+[01:08:54] OK. Allez 78
+[01:08:57] c'est genre d'ur c'est pas mal quoi. On
+[01:08:58] n'est pas on est mort.
+[01:08:59] Ah non ouais. On est on est bon.
+[01:09:01] On revient de loin.
+[01:09:02] Allez on est sur la dernière couche. La
+[01:09:03] dernière couche la couche applicative.
+[01:09:05] C'est la couche des usages.
+[01:09:06] Alors là en fait bizarrement on est très
+[01:09:08] [grognement] très bon. un peu trop bon
+[01:09:10] d'ailleurs en fait, c'est que ce qu'on a
+[01:09:14] appelé
+[01:09:15] des SS2I, des ESN, des consultants, des
+[01:09:18] intégrateurs et cetera, c'est un peu le
+[01:09:20] problème et ça c'est enfin c'est la
+[01:09:21] faute de personne mais aujourd'hui quand
+[01:09:24] tu es éditeur, tu vends quasiment
+[01:09:26] jamais. Tu travailles toujours à travers
+[01:09:29] ces intégrateurs que tu les appelles,
+[01:09:31] ATOS, CapG Mini, Accenture, Octo et et
+[01:09:35] tous les autres, les TT Cloud et cetera.
+[01:09:37] Donc on a eu cette habitude et les DSI
+[01:09:39] en Europe qui sont les gros acheteurs en
+[01:09:41] fait ont eu cette habitude pour passer à
+[01:09:44] ce niveau-là des énorme entreprise de
+[01:09:46] consulting. Même si tu sais pas ce que
+[01:09:47] veut dire trop le consulting. On a des
+[01:09:50] gros acteurs qui vont parfois pas très
+[01:09:52] bien comme Athos après avoir fait
+[01:09:54] quelques petites erreurs notamment
+[01:09:57] à cause de l'ancien PDG euh et mais qui
+[01:10:01] tu vois ils sont ils sont repris en main
+[01:10:02] de façon assez importante. Moi, je parle
+[01:10:04] pas mal avec Atos et avec des gens de
+[01:10:07] bulles et en fait effectivement, il y a
+[01:10:08] un gros changement. Tu sens bien quand
+[01:10:10] même que autour d'octo accenture, il y a
+[01:10:12] un vrai il y a un vrai sujet. Euh tu
+[01:10:15] vois et Cap Gemini alors c'est sûr que
+[01:10:17] tout ce qu'ils ont fait est pas génial,
+[01:10:18] mais en tout cas il y a un vrai
+[01:10:19] écosystème
+[01:10:21] qui est très très bon. pendant 20 ans,
+[01:10:24] ils ont fait ça hein. Donc
+[01:10:25] et qui parfois aussi est un peu gênant
+[01:10:27] parce qu'en fait ils asphyxient un petit
+[01:10:29] peu parfois les éditeurs en se mettant
+[01:10:31] un peu trop entre les clients et les
+[01:10:32] éditeurs. Donc tu vois par exemple là tu
+[01:10:33] le vois que tu sens que Mistral ils
+[01:10:35] essayent par exemple de se mettre direct
+[01:10:37] en frontale avec les clients, tu vois.
+[01:10:40] Donc mais ils ont une certaine masse
+[01:10:41] critique mais grosso modo euh enfin
+[01:10:44] c'est bien quoi.
+[01:10:45] Moi il y a un truc quand même qui pardon
+[01:10:46] non parce que justement dans l'indice de
+[01:10:48] résilience numérique il y a parce que
+[01:10:50] c'est que j'ai bien aimé évidemment il y
+[01:10:51] a les dépendances technologiques, je
+[01:10:52] sais pas les mainframe, les hyper les
+[01:10:55] hyperviseurs ou genre de trucs comme ça.
+[01:10:57] Mais il y a aussi l'aspect talent et
+[01:10:59] ESN, c'està-dire que si en gros je suis
+[01:11:00] complètement, parfois le terme est
+[01:11:02] utilisé mais vérôé par une ESN qui me
+[01:11:05] boucle tous les contrats, j'ai aucun
+[01:11:06] transfert de compéten et en fait mon
+[01:11:07] projet est complètement détenu par
+[01:11:08] quelqu'un d'autre, je suis pas
+[01:11:10] résilient, je suis pas autonome
+[01:11:11] stratégiquement. Ça veut pas dire que je
+[01:11:12] suis mal, mais ça veut dire que bon, si
+[01:11:15] un jour cette SN, elle veut plus
+[01:11:16] travailler que moi ou elle me elle me
+[01:11:17] elle elle va multiplier les prix parce
+[01:11:19] qu'elle est elle est détentrice du
+[01:11:20] projet, je suis dans la galère. Donc il
+[01:11:21] y a aussi ça
+[01:11:22] même chose même chose. Enfin, tu vois,
+[01:11:23] tu es une grosse entreprise, pourquoi tu
+[01:11:24] as qu'une seule ? Enfin, tu vois, c'est
+[01:11:26] c'est absolument incroyable. C'est que
+[01:11:28] c'était mon pote de promo il y a 25 ans.
+[01:11:30] Ouais, mais même enfin, tu vois pourquoi
+[01:11:32] dans l'informatique on accepte ça ?
+[01:11:34] [rires]
+[01:11:34] J'achète j'achète,
+[01:11:37] j'achète des vis, j'ai quatre
+[01:11:38] fournisseurs de vis. J'achète du
+[01:11:39] logiciel et de l'intégration de logiciel
+[01:11:41] informatique. Je dois avoir quatre
+[01:11:42] intégrateur.
+[01:11:43] Ouais. Mais alors là là, tu vois, alors
+[01:11:44] là pour le coup, je vais je vais mettre
+[01:11:45] un petit une petite crotte de nez parce
+[01:11:47] que parce que ça c'est un truc qui m'a
+[01:11:50] un petit peu voilà,
+[01:11:52] on va dire déçu slash agacé, mais il y a
+[01:11:55] il y a quand même eu une forme de pensée
+[01:11:58] du de l'éternel 2è sur ce domaine là qui
+[01:12:01] me gêne énormément. C'est-à-dire ce côté
+[01:12:03] un peu bon bah on gagnera jamais donc on
+[01:12:07] va tant qu'à faire on fera le moins pire
+[01:12:09] et alors que pourtant il y a il y a
+[01:12:11] quand même du du très gros talent mais
+[01:12:14] cette forme de euh
+[01:12:16] bon ce sera pas incroyable mais ce sera
+[01:12:18] pas nul quoi. Et et je trouve ça très
+[01:12:21] dommage sur cette couche là en
+[01:12:22] particulier. Il y en il y a eu sur les
+[01:12:24] autres, mais sur les autres, c'est en
+[01:12:25] train de se fixer. J'ai eu deux trois
+[01:12:27] épisodes euh récemment qui m'ont fait
+[01:12:29] dire que sur cette couche-là, du coup,
+[01:12:30] pour le coup, logiciel euh enfin, on va
+[01:12:32] dire au niveau, on n'y était pas encore.
+[01:12:34] Je parle des gros acteurs euh pas
+[01:12:36] partout. Euh un pour moi un des
+[01:12:38] contrexemples qui avait l'air d'avoir
+[01:12:41] bien saisi la chose, c'était Talè. Euh
+[01:12:43] mais il y avait voilà des acteurs qui
+[01:12:45] avaient des discours qui moi j'ai trouvé
+[01:12:46] un petit peu
+[01:12:48] c'est les discours du deuxième quoi. Et
+[01:12:50] j'ai trouvé ça dommage euh parce que en
+[01:12:53] fait derrière ça bosse vénère et non
+[01:12:56] seulement et donc en fait je trouve ça
+[01:12:57] dommage de de te placer en en
+[01:12:59] structurellement en étant le deuxième
+[01:13:01] [grognement] quand en fait
+[01:13:03] bah tu es équipé pour être non seulement
+[01:13:04] le premier mais de loin.
+[01:13:05] Je suis d'accord avec toi mais moi
+[01:13:06] justement je le vois beaucoup enfin moi
+[01:13:08] je le vois beaucoup bouger quoi. Alors
+[01:13:10] peut-être c'est un b moi je l'ai vu dans
+[01:13:11] les autres coup je
+[01:13:12] ouais mais moi je le vois c'est
+[01:13:13] peut-être un bia parce que je fais pas
+[01:13:14] mal de conférences dernièrement sur la
+[01:13:15] souveraineté mais j'ai été voir des
+[01:13:17] banques, j'ai été voir des des
+[01:13:19] alors sur les customers oui peut-être ah
+[01:13:21] non oui ça par contre ou
+[01:13:22] et puis même des des des je sais pas si
+[01:13:25] ça s'appelle des petites ESN ou moins
+[01:13:27] grosses mais tu vois je vois le travail
+[01:13:29] que j'ai vu chez Octo euh j'ai vu du
+[01:13:31] travail chez Sphère Sphère j'ai pas de
+[01:13:34] je suis un grand fan de sphère alors que
+[01:13:35] je les connais pas très bien mais j'ai
+[01:13:37] ce que je vois ce qu'ils font c'est
+[01:13:38] assez cool. Il y a plein de petits
+[01:13:40] petites intégrateurs un peu plus petits
+[01:13:42] aussi et il y a un vrai écosystème qui
+[01:13:44] se monte et qui cherche à être justement
+[01:13:46] cloud natif, réfléchir au début parce
+[01:13:48] que là il faut que il faut il faut
+[01:13:49] occuper le terrain, tu vois.
+[01:13:51] Moi moi en l'occurrence, j'étais enfin
+[01:13:53] ce qui m'a fait un peu qui m'a laissé un
+[01:13:55] go un peu particulier, c'était un
+[01:13:57] j'étais un dîner à l'Élysée et il y
+[01:13:59] avait des Ouais,
+[01:14:00] pardon, excusez-nous.
+[01:14:01] Pas vous ?
+[01:14:01] Non. Bah non, nous bah
+[01:14:03] posez-vous les bonnes questions les
+[01:14:04] gars.
+[01:14:04] Ouais. Ben lui, il habite à Marseille et
+[01:14:05] puis voilà. Mais non, mais lui
+[01:14:08] voilà.
+[01:14:09] [rires]
+[01:14:10] Démer-toi dans ton truc, ça entend une
+[01:14:12] connerie. Et euh il y avait des discours
+[01:14:15] voilà qui étaient un petit peu euh qui
+[01:14:17] était pas à la hauteur pour moi de c'est
+[01:14:20] c'est pas de de ce qu'il devrait,
+[01:14:22] c'était à la hauteur de la réalité de ce
+[01:14:24] qui est. Et j'ai trouvé ça dommage parce
+[01:14:25] que tu vois il y a il y a ça bosse
+[01:14:29] vénère, tu vois. des trucs incroyables
+[01:14:31] et il y avait cette forme de décalage
+[01:14:33] euh qui m'a dérangé en fait parce que je
+[01:14:35] me suis dit pourquoi avoir ce discours
+[01:14:37] euh bah sauvant les meubles un petit peu
+[01:14:40] euh quand il y a le discours en fait ben
+[01:14:42] oh
+[01:14:43] c'est la même remarque sur le cloud avec
+[01:14:44] on prend bleu essence quoi. On n'est pas
+[01:14:46] capable de faire nous-même. Tu vois
+[01:14:47] c'est c'est ce discours de
+[01:14:48] Ouais mais alors du coup du coup quelque
+[01:14:49] part moi je peux pas contrôler ce que
+[01:14:50] les autres disent par contre je peux
+[01:14:52] contrôler ce que moi je dis et en tout
+[01:14:53] cas et vous deux aussi vous dites je
+[01:14:55] contrôler exactement au mot près. Non
+[01:14:57] mais je peux pas contrôler ce que ce que
+[01:14:58] les façons les fait stream. Par contre
+[01:15:00] du coup, j'ai envie de dire j'ai envie
+[01:15:02] d'appeler en tout cas à occuper un peu
+[01:15:03] plus le terrain des gens qui bossent
+[01:15:05] quoi.
+[01:15:06] Mais alors attends parce que en fait
+[01:15:08] l'achète est jamais vide. Ouais, mais ce
+[01:15:09] que j'ai un problème, c'est que là tu
+[01:15:10] parles des gens qui bossent, mais il y a
+[01:15:11] plein de gens, ils bossent, c'est enfin
+[01:15:12] bosser, c'est pas une bonne métrique
+[01:15:14] quoi.
+[01:15:14] Non, quand je veux dire quand je veux
+[01:15:15] dire bosse dans le sens où les gens des
+[01:15:16] gens qui Ouais, mais c'est ça que
+[01:15:17] j'appelle mais attends, fais gaffe parce
+[01:15:18] que quand tu dis il y a des gens qui
+[01:15:19] bossent,
+[01:15:20] ce que je veux dire, c'est que les gens
+[01:15:21] qui font les choses bien euh
+[01:15:24] malheureusement ils sont on n'est pas
+[01:15:25] assez je dis on parce que je m'inclus
+[01:15:27] bien sûr. Non mais je ne je les trouve
+[01:15:31] malheureusement pas assez vocaux sur le
+[01:15:32] sur le sujet ou en tout cas pourtant je
+[01:15:35] l'en connais beaucoup et ça me dérange
+[01:15:37] en fait de voir le décalage qu'il y a
+[01:15:38] entre ceux qui prennent le micro et ceux
+[01:15:40] qui devraient prendre le micro.
+[01:15:41] Tu aimes pas que je prenne le micro
+[01:15:42] c'est ça ? Bah voilà non si je pouvais
+[01:15:44] justement mais toi tu as ce discours là
+[01:15:45] tu as ce discours on peut mieux faire et
+[01:15:47] il y a pas enfin il y a rien y a rien
+[01:15:48] d'extraordinaire faire en fait c'est que
+[01:15:50] il y a rien d'extraordinaire
+[01:15:52] d'extraordinaire
+[01:15:53] justement d'ailleurs c'était justement
+[01:15:54] et c'était excellent c'était la dernière
+[01:15:56] slide de ma conf celle qui a été
+[01:15:57] repartagée c'est à la fin c'est let's go
+[01:16:00] quoi en fait grosso modo on y va on y va
+[01:16:03] on y ouais on y va [rires]
+[01:16:05] c'est-à-dire
+[01:16:06] mais en fait en fait
+[01:16:07] dans tous les cas
+[01:16:08] c'est que vraiment si tu regardes un peu
+[01:16:10] tout ce qu'on vient de dire c'est que
+[01:16:11] bon il y a la partie matériau Mais
+[01:16:13] grosso modo, la partie infrastructure,
+[01:16:14] on sait à peu près faire. On a on sait à
+[01:16:17] peu près faire du logiciel, la partie
+[01:16:19] hardware, on est quand même un peu en
+[01:16:21] retard notamment sur la fabrication de
+[01:16:22] plus, un peu moins sur le design et sur
+[01:16:24] le réseau, mais en tout cas, il y a il y
+[01:16:25] a un réveil sauf sur la partie
+[01:16:26] fabrication de plus. Donc tu sens quand
+[01:16:28] même que on est là, il y a un trou au
+[01:16:30] milieu qu'il faut qu'il faut combler
+[01:16:32] mais donc il faut y aller quoi. On est
+[01:16:33] capable. Moi moi il y a un il y a il y a
+[01:16:35] un un mot que je maintenant bannie et
+[01:16:38] fait bannir entre guillemets des gens
+[01:16:39] autour de moi, c'est euh il y a un truc
+[01:16:41] qui m'exécon
+[01:16:43] a tout pour réussir. [ __ ] ça veut
+[01:16:46] dire quoi ça ? On a tout pour réussir ?
+[01:16:47] Tu disais tu disais euh en France nous
+[01:16:51] aussi on a les talents, nous aussi on
+[01:16:52] peut. Non mais dire mais c'est quoi ?
+[01:16:53] C'est pour moi c'est un discours de
+[01:16:54] perdant ça, tu vois. C'est un discours
+[01:16:56] de de de vassale. Moi ce que je viens de
+[01:16:58] dire c'est comme si tu disais non mais
+[01:17:00] nous aussi on a de la nourriture.
+[01:17:01] [rires] Comment ça on a de la comment ça
+[01:17:03] ? C'est pour ça c'est pour ça que
+[01:17:04] sûrement à la fin de mes con je dis on y
+[01:17:06] va quoi. C'est pas juste on a tout c'est
+[01:17:08] bossons quoi. Et il y a des gens qui
+[01:17:10] bossent. Non mais bossons et par contre
+[01:17:12] par contre ceux qui bossent ouvrez là
+[01:17:15] ouvrez-la.
+[01:17:16] Mais moi ça me rappelle mon mon coach
+[01:17:18] commence à l'ouvrir. Mais ouvrez la plus
+[01:17:20] [rires] mon coach de rugby. Je me
+[01:17:21] rappelle quel que soit le score qu'il y
+[01:17:22] avait à la mi-temps même quand on
+[01:17:24] gagnait même quand on perdait 30 tuas
+[01:17:26] 30. Ouais. Bah la mi-temps Oui oui.
+[01:17:28] Ouai. Franchement des fois on il y a des
+[01:17:30] équipes des sports études.
+[01:17:33] [rires]
+[01:17:33] Non mais tu vois des sports études des
+[01:17:34] mecs qui jouent en équipe de France et
+[01:17:36] qui jouaient aussi en universitaire et
+[01:17:37] tout tu vois des mecs comme ça.
+[01:17:39] Donc là tu prends 30-0 et j'aimais bien
+[01:17:40] c'est ERC coucou si si tu regardes mais
+[01:17:43] vraiment c'était à la mi-temps c'est les
+[01:17:45] gars ils ont deux bras deux jambes e on
+[01:17:47] les plaque tu vois il y a rien. C'est le
+[01:17:49] même discours que tu perds 30-0 ou
+[01:17:51] machin parce qu'au pire tu gagneras la
+[01:17:52] deuxième mi-temps et puis tu gagneras
+[01:17:53] peut-être le match. Mais ce que je veux
+[01:17:55] dire, il y avait toujours ce trucl, il y
+[01:17:56] avait pas, il y avait jamais le bon les
+[01:17:57] gars qui nous mettent pas 60 quand même
+[01:18:00] tu vois. [rires] Tu vois,
+[01:18:02] mettez au moins trois points.
+[01:18:04] Ouais mais tu vois, en plus c'est ça qui
+[01:18:05] me qui m' qui m'agace, c'est que je je
+[01:18:07] pourrais entendre ça euh enfin le dire
+[01:18:09] qui nous mettent pas 60 si euh il y
+[01:18:11] avait pas des trucs incroyables. Et moi,
+[01:18:13] je passe mes journées à voir des trucs
+[01:18:14] incroyables. Et comment je me dis [ __ ]
+[01:18:16] c'est bon quoi, on a tous les talents
+[01:18:18] mais bien évidemment qu'on a tous les
+[01:18:19] talents de quoi on parle
+[01:18:20] ? pendant 25 ans, c'était les Français
+[01:18:22] qui dirigient la vra. C'est pas vrai.
+[01:18:24] Par exemple, on n pas par exemple
+[01:18:25] justement sur tous les sujets, on n pas
+[01:18:27] tous les talents. Il y a des talents
+[01:18:28] qu'on a perdu. On a perdu des talents en
+[01:18:30] réseau, en électrotechnique, en
+[01:18:32] fabrication de plus. Donc il faut les Et
+[01:18:34] ça c'est important parce que toi tu le
+[01:18:35] vois comme ça sur la partie logicielle
+[01:18:36] mais il y a quand même une grosse partie
+[01:18:38] où il faut aller récupérer, il faut
+[01:18:39] aller continuer à former des talents et
+[01:18:41] ça et c'est important et c'est ce que tu
+[01:18:43] disais un petit peu sur le long terme,
+[01:18:45] on a quand même des bonnes écoles
+[01:18:46] d'ingénieurs. On a des bonnes écoles
+[01:18:48] sont formés. Mon problème mon problème
+[01:18:50] il est pas qu'il soit mon problème il
+[01:18:51] est pas qu'il soit pas formé puisque de
+[01:18:53] facto ils sont formés, on les exporté
+[01:18:54] dans le monde entier. Mon problème il
+[01:18:56] est que pour avoir été un de un de cela
+[01:18:59] c'est que cette l'herbe était plus verte
+[01:19:02] mais à un moment donné moi j'ai été voir
+[01:19:03] l'herbe était plus verte bah elle elle
+[01:19:06] puait la merde l'herbe. J'ai dit bon bah
+[01:19:08] [rires]
+[01:19:08] bon alors il y avait une autre herbe qui
+[01:19:09] était un peu bon j'ai fait mon truc et
+[01:19:11] j'étais content mais à un moment donné
+[01:19:13] tu vois il y a aussi un sujet d'entre
+[01:19:14] guillemets d'attractivité si tu veux de
+[01:19:16] la de la chaîne après la formation. Oui,
+[01:19:18] mais il y a une partie sur une partie,
+[01:19:20] il y a quand même une partie
+[01:19:20] industrielle où on est moins fort
+[01:19:22] qu'avant et il faut muscler ça
+[01:19:24] ou mais pour moi c'est une c'est une moi
+[01:19:27] j'ai envie de dire c'est une c'est une
+[01:19:28] blessure autant infligée au sens que
+[01:19:29] elle est pas comment dirais-je ? Elle
+[01:19:31] est pas liée à un sujet de volonté, elle
+[01:19:34] est liée à un sujet un pour moi en tout
+[01:19:36] cas je parle en tant qu'ingénieur de
+[01:19:37] reconnaissance de la compétence et deux
+[01:19:40] d'attractivité de la de la filière. Je
+[01:19:41] te donne un exemple. l'ingénieur qui
+[01:19:43] avant aurait dû trouver ton business
+[01:19:44] partner machin, maintenant il dit "Je
+[01:19:46] t'emmerde, je vais lever 70 plaques et
+[01:19:49] je vais et je fais Gradium". Tu vois ?
+[01:19:50] Euh là où n'importe quoi, je sais pas,
+[01:19:52] il a pas dit ça [rires]
+[01:19:54] mais enfin peut-être mais euh mais ce
+[01:19:58] que je veux dire, c'est que du coup il y
+[01:19:58] a il y a quand même une une
+[01:20:00] transformation euh
+[01:20:01] des choses et pour moi le plus dur à
+[01:20:03] obtenir c'est cette c'est cette chaîne
+[01:20:04] de de formation. Mais comme quand tu
+[01:20:07] l'as, bah les gens ils se bossent quoi,
+[01:20:10] tu vois. Oui, mais sauf que tu l'as en
+[01:20:11] logiciel, il y a des endroits notamment
+[01:20:13] sur la partie électronique,
+[01:20:14] électrotechnique, électronique de
+[01:20:16] puissance, design de puce, industrie,
+[01:20:19] génie, génie industriel où on est.
+[01:20:21] Et ben on fait Let's go, c'est parti. Et
+[01:20:23] ben tu verras, j'étais en Chine il y a
+[01:20:24] pas il y a pas très longtemps. Let's go,
+[01:20:26] bull. On y va, on on y va taureau. On y
+[01:20:28] va taureau. Ta on y va.
+[01:20:30] On y va taureau. Non. Ouais. Juste pour
+[01:20:32] montrer parfois où est-ce qu'on en est,
+[01:20:34] c'est pour ça qu'il faut y aller. Mais
+[01:20:35] j'étais en Chine récemment et je
+[01:20:36] discutais avec un ingénieur qui me dit
+[01:20:37] "Qu'est-ce que tu fais et fait ah bah je
+[01:20:38] suis embauché par des boîtes européennes
+[01:20:40] pour leur réapprendre
+[01:20:41] l'industrialisation
+[01:20:42] parce qu'ils nous l'ont appris pendant
+[01:20:43] 30 ans et maintenant c'est nous qui
+[01:20:45] maîtrisons. Et voilà. Donc
+[01:20:46] renvoyons à notre épisode de trois sages
+[01:20:49] qui parlent de CTO versus CEO.
+[01:20:53] Mais ça dit ça fait écho pour moi. Ça
+[01:20:54] fait énormément écho parce qu'il y a
+[01:20:55] quand même un sujet de à la fin c'est de
+[01:20:57] l'ingénierie quoi. Un dernier mot sur la
+[01:20:59] partie applicative, on parlait des end
+[01:21:00] user application. Donc tu sais en France
+[01:21:02] on a il y a plein de tu sais on parlait
+[01:21:03] aussi des pendant 15 ans, on a eu des
+[01:21:05] boîtes faites par des HC par des écoles
+[01:21:07] de commerce mais on a des doctolibres,
+[01:21:08] on a des Alan, on a des une base de
+[01:21:10] user,
+[01:21:11] on a une base de consum, tu as fait
+[01:21:13] Zenle avec je sais pas combien di
+[01:21:17] en tout cas sur le consumeur disons euh
+[01:21:20] il y a il y a il y a une renaissance euh
+[01:21:23] du consumer euh que qu'on doit n'importe
+[01:21:27] qui d'autre que enfin moi je la dois
+[01:21:29] quasiment intégralement à Antoine
+[01:21:30] Martin.
+[01:21:31] euh qui pour moi est le top 1 en product
+[01:21:35] du monde et je le dis je le dis parce
+[01:21:37] que j'ai vu des conversations que les
+[01:21:39] que vous avez pas vu.
+[01:21:40] Oui, je connais des gens que vous ne
+[01:21:42] connaissez pas.
+[01:21:44] Je connais des gens que vous ne
+[01:21:44] connaissez pas.
+[01:21:45] Voilà, exactement.
+[01:21:47] On veut un peu et euh ce qui a inspiré
+[01:21:51] toute une vague là donc en ce moment il
+[01:21:54] y a énormément de de gens qui sont très
+[01:21:56] très forts en consumeur
+[01:21:58] qui dans l'écosystem. Alors là pour le
+[01:22:00] coup, c'est très parisien mais qui
+[01:22:02] essayent des choses, qui font des
+[01:22:04] choses. On n'est pas du tout au niveau
+[01:22:07] où sont les Américains d'un point de vue
+[01:22:08] écosystémique. Par contre, d'un point de
+[01:22:10] vue pointe, d'un point de vue, on va
+[01:22:12] dire amplitude, euh non, il y a des
+[01:22:14] trucs qui sont incroyables. Euh je dire,
+[01:22:18] on oublie quand même que TikTok, c'est
+[01:22:19] des français, hein, musically, hein, tu
+[01:22:21] vois. Euh donc il y a des il y a des
+[01:22:22] sujets comme ça. Euh mais d'un point de
+[01:22:26] vue, il y a deux sujets pour moi euh
+[01:22:29] plus important, c'est que sur la partie
+[01:22:30] consumeur,
+[01:22:32] on n' pas encore le vernis français.
+[01:22:36] On joue un peu le le flou. Zenny, on
+[01:22:38] savait pas, tu vois. Euh nous on savait
+[01:22:41] évidemment mais je veux dire euh pas
+[01:22:44] revendiqué autour de cette table on a
+[01:22:45] euh deux des personnes qui ont contribué
+[01:22:47] au succès des apps potentiellement les
+[01:22:49] plus utilisées en Europe. VLC quoi c'est
+[01:22:51] 500 millions d'utilisateurs.
+[01:22:53] Zenle c'est pas public mais c'était
+[01:22:54] beaucoup beaucoup d'utilisateurs.
+[01:22:55] C'était beaucoup beaucoup
+[01:22:56] c'était beaucoup beaucoup de
+[01:22:57] c'était mou mou tu utilisateur mou pas
+[01:22:59] une fois pas deux fois mou mais en 20.
+[01:23:01] [rires]
+[01:23:02] Mais mais du coup là, il y a quand même
+[01:23:03] cette renaissance euh enfin cette
+[01:23:05] renaissance ou en tout cas cette
+[01:23:06] émergence de de de truc vraiment contur
+[01:23:09] donc c'est très évidemment autour du
+[01:23:11] mobile hein. Mais Alan par exemple qui
+[01:23:13] est qui est donc toute la nébuleuse donc
+[01:23:15] Jean-Charles Samuelian et Charles
+[01:23:17] Gorentin euh c'est hyper intéressant
+[01:23:20] pour moi parce que c'est un play qui est
+[01:23:22] on parle d'assurance mais il y a il y a
+[01:23:25] un play consumer dessus enfin
+[01:23:28] d'assurance en tout même aussi pour les
+[01:23:29] pour les entreprises. Donc il y a quand
+[01:23:30] même, tu vois ce ce vernis quoi
+[01:23:34] quand tu meurs. Et ça c'est quelque
+[01:23:34] chose que je constate qui est plutôt
+[01:23:36] récent. On va pas refaire l'épisode avec
+[01:23:38] Tar Taric qui avec Jolly Cloud Net Vibes
+[01:23:41] mais il faisait pour moi il fait partie
+[01:23:42] des OG. Il y a vraiment moi je sens
+[01:23:45] vraiment la vague là avec Antoine.
+[01:23:46] Et ben écoute top alors quelle note sur
+[01:23:48] la partie application la partie user que
+[01:23:51] ce soit les ESN que ce soit les app
+[01:23:52] moi je dirais 4 aspirant 6.
+[01:23:54] Ah ouais oh tu es dur. Ouais, j'avoue
+[01:23:56] qu'il par que ce soit écosystémique. Là,
+[01:23:58] c'est consumeur. Il faut
+[01:23:59] sur la partie euh sur la partie
+[01:24:01] justement euh euh erprise 8/ 10 9/ 10 en
+[01:24:05] fait, on est on
+[01:24:06] Ah Enterprise, toi tu Ouais.
+[01:24:07] Ah sur les ESN sur enfin sur
+[01:24:08] l'intégration haut, on a vraiment de
+[01:24:10] quoi faire des champions. Ils sont pas
+[01:24:12] forcément bien gérés parce qu'il y avait
+[01:24:14] pas assez de demande, parce qu'il y
+[01:24:14] avait pas les mais franchement il y a
+[01:24:16] rien à dire quoi.
+[01:24:17] Tout le terro est fertile quoi.
+[01:24:18] Ouais. Quand tu regardes quand tu
+[01:24:19] regardes quand tu compares euh avec les
+[01:24:21] les grosses tôles américaines de gestion
+[01:24:25] d'HIT, tous les trucs qui sont
+[01:24:28] en outsourcing et cetera, bah tu vois
+[01:24:31] c'est enfin quand tu regardes les les
+[01:24:32] dépenses dans les dans les des banques
+[01:24:34] américaines dans leur Haïti, enfin c'est
+[01:24:35] catastrophique avec des vraiment des
+[01:24:37] apps pouraves, tu vois. Donc pour moi,
+[01:24:41] je vais pas parler de la partie consumer
+[01:24:42] mais la partie enterprise enfin les
+[01:24:44] skills elles sont là, les gens sont très
+[01:24:46] très bons. C'est vraiment du 9/ 10.
+[01:24:48] Moi je mettrai pas 8, je mettrais plutôt
+[01:24:49] je disais 4 aspirant 6, je vais mettre
+[01:24:50] plutôt euh 6 aspirant 7. Pourquoi ?
+[01:24:54] parce qu'il y a un truc qui m'intéresse
+[01:24:55] énormément là, c'est placard,
+[01:24:57] c'est-à-dire euh un truc extrêmement
+[01:25:00] tech, extrêmement enterprise, une
+[01:25:02] approche extrêmement tech aussi euh avec
+[01:25:05] un vernis du coup utilisateur. Donc on n
+[01:25:08] pas dans le consumeur dans une appale
+[01:25:10] mais que placard existe au sens
+[01:25:14] soit fundé existe le produit, la boîte
+[01:25:17] et cetera me donne un très bon signal
+[01:25:20] sur l'écosystème parce que ce genre de
+[01:25:21] produit là il y a 10 ans c'est pas
+[01:25:23] fundable.
+[01:25:24] Ouais. Non mais parce que maintenant on
+[01:25:25] sait reconnaître les gens bons qui font
+[01:25:27] des gros steaks dans l'escalop.
+[01:25:29] Il est plus dur celui-là les scalop.
+[01:25:32] Lescalop l'escalop. Non mais donc OK.
+[01:25:35] Bah donc on va faire le calcul hein, le
+[01:25:36] calcul de toutes les couches he couches
+[01:25:38] matériaux, énergie, data center, réseau,
+[01:25:40] ça fait un 5 et demi 6 quoi.
+[01:25:41] Bah écoute, on va voir. Il va s'afficher
+[01:25:43] à l'écran. Je vais te dire la dernière
+[01:25:45] fois, il y a eu le Hardware Meetup euh
+[01:25:47] et je me suis fait la remarque à la fin
+[01:25:50] que
+[01:25:51] en terme de puce euh bah que si je
+[01:25:55] mettais, tu vois, un Vora avec un RA euh
+[01:25:59] notre techno, on a une techno
+[01:26:00] propriétaire sur qui pourrait bien
+[01:26:02] marcher sur le RA, mais
+[01:26:04] un Vora, un Re
+[01:26:08] dans tu vois du du l'Ultra Ethernet Bull
+[01:26:10] et cetera, je me suis dit [ __ ] c'est
+[01:26:12] genre
+[01:26:13] C'est pas français, c'est genre c'est
+[01:26:15] plié, tu vois. Euh et et en plus c'est
+[01:26:19] français.
+[01:26:20] Pas mal, non ? C'est français.
+[01:26:22] Donc tu vois, c'était assez cool.
+[01:26:24] C'était assez cool de ce point de vue
+[01:26:25] là. Donc moi, je suis très enthousiaste
+[01:26:27] là-dessus parce que je me dis ça ça part
+[01:26:28] quand même de ça. Après, ça devient plus
+[01:26:30] flou. Et après par contre sur le
+[01:26:31] consumeur euh là je pense qu'il faut euh
+[01:26:35] euh ça ça ça bosse bien mais il y a on n
+[01:26:38] pas encore ce vernis de nous vers
+[01:26:40] nous-même. Tes meetup tu devrais les vu
+[01:26:42] que c'est vous faites du zig et vous
+[01:26:43] parlez de puce, vousz vous devrez les
+[01:26:45] appeler zig et puce. Voilà.
+[01:26:46] Oh c'est très bien ou
+[01:26:49] parce qu'on a des 60 nir qui nous
+[01:26:50] regardent. Je vous passe un coucou. 70
+[01:26:52] même. Il y en a quelquesuns dans les
+[01:26:53] commentaires. Voilà. Ça c'est une ref
+[01:26:55] qui va vous parler parce qu'on on est
+[01:26:56] tous le boomer de quelqu'un. Donc
+[01:26:58] [rires]
+[01:26:59] donc voilà. Ben écoutez, on va donc on a
+[01:27:01] fait le panorama un peu de la
+[01:27:01] souveraineté, de la résidence numérique,
+[01:27:03] l'autonomie stratégique, on lui donne le
+[01:27:04] nom qu'on veut en France, en Europe.
+[01:27:06] Voilà, je pense que c'est un panorama
+[01:27:08] très complet. C'était un peu plus que
+[01:27:10] prévu.
+[01:27:10] Si vous aviez genre demain vous deviez
+[01:27:13] changer un truc à budget limité, cétait
+[01:27:15] ce serait quoi pour vous ?
+[01:27:15] Si on devait changer un truc dans la
+[01:27:17] stack,
+[01:27:18] vous aviez une décision à prendre par
+[01:27:20] contre budget limité.
+[01:27:22] Fabrication de puce.
+[01:27:24] Fabrication de puce. Mais à quel niveau
+[01:27:26] ?
+[01:27:28] Quoi ?
+[01:27:28] Ouais, tu fais un un TSMC européen basé
+[01:27:31] sur SML.
+[01:27:32] OK.
+[01:27:32] Mais l'investissement, il est avec
+[01:27:34] autour de ça
+[01:27:35] budget limité.
+[01:27:36] Ouais. Avec autour
+[01:27:37] mais une décision. [raclement de gorge]
+[01:27:38] Ouais.
+[01:27:38] Ouais. OK.
+[01:27:39] Et autour de ça, c'est toute la partie
+[01:27:41] de fabrication de toutes les cartes en
+[01:27:43] fait. Tout tout. Tu vois à Taiwan, tuas
+[01:27:44] TSMC autour, tu as toutes ces trucs qui
+[01:27:46] fabriquent, qui assemblent des PC,
+[01:27:47] toutes les types de cartes et cetera.
+[01:27:49] Pour moi, c'est l'endroit où on est le
+[01:27:50] plus nul, quoi. Et et le problème, c'est
+[01:27:52] que on est on est nul mais surtout on a
+[01:27:55] rien d'autre en Europe. C'est que tu
+[01:27:56] peux pas dire, tu vois, tu pourrais dire
+[01:27:58] sur certains trucs, bah on est moins bon
+[01:27:59] et finalement on a les Allemands ou les
+[01:28:00] Italiens et cetera. Là, on a rien quoi.
+[01:28:03] Mais dis-toi,
+[01:28:04] moi euh moi j'investis moi c'est
+[01:28:06] l'énergie. Moi pour moi les tokens tout
+[01:28:09] c'est qu'un c'est qu'un c'est qu'une
+[01:28:11] abstraction d'énergie. Donc moi, je
+[01:28:13] mettrai tout je mettrai tout dans
+[01:28:14] l'énergie pour faire
+[01:28:16] comment dire un rite complet de la stack
+[01:28:19] énergétique française européenne.
+[01:28:21] Moi j'aime bien je suis un peu entre
+[01:28:23] vous deux pour le coup parce que non
+[01:28:24] parce que j'aime bien ce que tu dis.
+[01:28:26] Pour moi ce serait par contre l'étape 2
+[01:28:28] que j'aurais gagné par l'étape 1 et pour
+[01:28:29] moi je je ça complètement le marché en
+[01:28:32] disant toute la excess
+[01:28:35] à coup marginal voir même à perte et on
+[01:28:38] aspire entièrement le compute mondial.
+[01:28:40] Ouais, parce qu'en fait le complexer,
+[01:28:42] bah parce que du coup l'énergie, on a 50
+[01:28:43] GW de surplu énergétique théorique euh
+[01:28:47] machin euh l'été et ben on vous dit
+[01:28:49] "Tavez quoi ? D'avril à novembre ou de
+[01:28:52] ce que tu veux, enfin bref, euh dans une
+[01:28:54] fenêtre de temps le le on shortcut
+[01:28:57] complètement les prix, on divise les
+[01:28:58] prix par 10 et puis on dit maintenant ça
+[01:29:00] marche à prix courant, prix coûtant de
+[01:29:02] toute façon machin, on crée de la
+[01:29:05] demande pour les centrales, on aspire le
+[01:29:06] compute mondial et une fois qu'on a le
+[01:29:08] compute mondial, on décideon fait.
+[01:29:10] Allez, on est parti. Mais il faut faire,
+[01:29:12] vous savez, le Big Mac index, c'est
+[01:29:13] l'indice Big Mac sur tous les pays du
+[01:29:14] monde. Faut faire le token index. Et en
+[01:29:16] fait, c'est un c'est un quoi ? C'est un
+[01:29:17] proxy d'énergie, hein. Tu vois, au fond
+[01:29:19] par région et tu peux voir combien coûte
+[01:29:21] le token par région et voilà. Et on va
+[01:29:22] tout on va tout on va tout [ __ ]
+[01:29:24] En vrai, c'est ça c'est ça qui est dur
+[01:29:25] quand tu fais vraiment moi quand je fais
+[01:29:26] ma règle 23 de 3, c'est le capital, ça
+[01:29:29] va maintenant, c'est l'énergie des
+[01:29:31] cerveaux, c'est tout. et les cerveaux ça
+[01:29:33] coûte très très très cher.
+[01:29:34] Mais moi ce que j'aim bien avec
+[01:29:35] l'énergie c'est que l'énergie c'est le
+[01:29:36] capital, les cerveaux, les services, le
+[01:29:39] l'énergie c'est tout quoi. Donc donc on
+[01:29:40] s'en pas compte quand même. Tu vois là
+[01:29:41] il parle de d'ada center à 2 GW donc on
+[01:29:43] a quand même 50 GW tu vois c'est pas
+[01:29:45] rien quoi. Donc et ben écoute c'est
+[01:29:46] super enthousiasmé à la French. Voilà,
+[01:29:49] on espère que vous avez apprécié cet
+[01:29:50] épisode sur la souveraineté. Dites-nous
+[01:29:51] vous dans votre boîte ou dans vos dans
+[01:29:53] vos projets où est-ce que vous êtes
+[01:29:54] souverain ou est-ce que vous l'êtes pas.
+[01:29:55] Est-ce que vous vous êtes fait des
+[01:29:55] stacks complètement souveraines,
+[01:29:57] résilientes ou en autonomie stratégique
+[01:29:59] complète ? Voilà, n'hésitez pas à
+[01:30:00] débattre dans les commentaires. Est-ce
+[01:30:01] que vous êtes d'accord avec les notes de
+[01:30:02] JB, de Steve ou moi-même ? Est-ce que
+[01:30:04] vous êtes d'accord avec la moyenne ou
+[01:30:05] est-ce que au fond vous pensez que on
+[01:30:07] est complètement à l'ouest d'un côté ou
+[01:30:09] de l'autre ? [rires]
+[01:30:10] Voilà, à l'ouest ou à l'est, ça dépend
+[01:30:12] comment la géopolitique. Et vous avez
+[01:30:14] passé un bon moment, c'était cool.
+[01:30:15] Cool.
+[01:30:15] Ouais, c'est très sympa. Franchement,
+[01:30:17] c'est cool. Et ben moi, je propose qu'on
+[01:30:18] refasse cet épisode dans un an et on
+[01:30:20] voit les notes et on voitel
+[01:30:22] et on va voir les aspirant [rires] 4
+[01:30:23] sont devenus 6 et ainsi de suite quoi.
+[01:30:25] C'était Alain French pour un épisode sur
+[01:30:27] la souveraineté et la résilience
+[01:30:28] numérique à l'air de Lia. À la semaine
+[01:30:31] prochaine. Allez au boulot.
+[01:30:33] Ce que j'aimerais bien c'est voir Zemour
+[01:30:34] contre Finkle Crow.
+[01:30:36] Ça doit exister déjà
+[01:30:37] c'est la banalité du mal.
+[01:30:39] Non mais justement [rires] ça tu vois on
+[01:30:40] pourrait faire des trucs comme ça avec
+[01:30:42] Lia.
+[01:30:43] que tu le mets les l'un avec l'autre en
+[01:30:45] train de se taper dessus. Ils ont déjà
+[01:30:46] fait tu sais. C'est c'est Mike Tyson et
+[01:30:49] Jack Paul. Tiens tape là. Aï. Allez 100
+[01:30:52] millions. Allez
+[01:30:54] ils ont touché touché un énorme chèque.
+[01:30:56] C'était nul en plus. Non.
+[01:30:57] Oui c'est pas ça y est des places vendu.
+[01:31:00] C'est le payperview. M.

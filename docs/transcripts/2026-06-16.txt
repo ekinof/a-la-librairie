@@ -1,0 +1,1634 @@
+Comment les grandes boites du quotidien deviennent des boites tech ? Partie 1/2 #DevSummit :
+https://www.youtube.com/watch?v=1jQrqRLAr4w
+
+[00:00:00] Bienvenue dans la French. Dans cet
+[00:00:01] épisode, on va parler de Culture Tech.
+[00:00:03] On parle souvent de Culture Tech dans
+[00:00:04] les start-ups, dans les petites boîtes,
+[00:00:06] euh dans les scale-up. Et là, on s'est
+[00:00:07] dit comment ça se passe dans les grands
+[00:00:08] groupes, comment ça se passe dans
+[00:00:09] différentes boîtes qui font un événement
+[00:00:11] ensemble qui s'appelle le DEF Summit,
+[00:00:12] dans lequel on est aujourd'hui en live
+[00:00:14] et en direct. C'est parti dans la
+[00:00:15] French.
+[00:00:32] On est dans la Frenche en direct depuis
+[00:00:35] Lille. Enfin, exactement Ronchin, c'est
+[00:00:37] ça ? Ronchin. Ronchin représente. Vous
+[00:00:39] saviez où c'était Ronchin ? Non.
+[00:00:40] Non.
+[00:00:41] Non.
+[00:00:42] Lille, tu descends un peu ville Neu
+[00:00:44] d'Asque et c'est à côté
+[00:00:45] de toute façon. Ouais. Voilà. Il y a
+[00:00:45] Roubet Lille. J'ai jamais très bien
+[00:00:47] compris la géographie mais je [rires]
+[00:00:50] sais que tu es un peu du sud de la
+[00:00:51] France mais tu sais c'est quand même
+[00:00:53] c'est quand même des des villes pas
+[00:00:55] pareil quoi.
+[00:00:55] Le Nord c'est Lyon. L [rires]
+[00:00:57] Le Nord c'est Lyon pour pour répéter un
+[00:01:00] film qui assez connu.
+[00:01:01] Et Valence c'est le Nord ou ça va ?
+[00:01:03] C'est encore dans le sud là ?
+[00:01:04] Ouais Valence nord-ouest. Nord-ouest
+[00:01:05] nordest.
+[00:01:06] On est dans la French avec deux invités
+[00:01:08] deux invités de marque de deux boîtes
+[00:01:09] qui sont assez connues dans la scète
+[00:01:11] française ADO et Decathlon.
+[00:01:18] Alors Mariem, est-ce que tu peux te
+[00:01:19] présenter rapidement ?
+[00:01:20] Donc moi je suis Meriem, je suis Global
+[00:01:23] City de ADO. Donc ADO en juste en
+[00:01:26] quelques mots, je pense que vous
+[00:01:27] connaissez tous Laurent Merlin, Saint
+[00:01:29] Maclou et cetera. Donc c'est les marques
+[00:01:32] voilà qui sont derrière
+[00:01:34] derrière ADO
+[00:01:36] évidemment. [musique]
+[00:01:38] Et moi j'ai rejoint le groupe il y a 6
+[00:01:39] mois maintenant.
+[00:01:40] C'est quoi un Global City ?
+[00:01:42] Ah c'est une très bonne question. Tu
+[00:01:44] veux que je réponde maintenant ou tu
+[00:01:45] veux qu'on répond ?
+[00:01:46] Et ben, Global City, c'est euh bah CTO,
+[00:01:50] c'est vraiment être sur la stratégie
+[00:01:51] tech et global, bah parce que on a le
+[00:01:53] groupe qui fournit tout un tas de
+[00:01:55] capacités euh euh voilà technique,
+[00:01:58] infra, cloud et cetera. au niveau groupe
+[00:02:00] en fait tu asas tu as de la tech niveau
+[00:02:02] groupe et tu as de la tech dans chacune
+[00:02:04] des des des marques des marques des pays
+[00:02:07] parce que il y a les marques et les pays
+[00:02:08] euh donc par exemple tu as leur la
+[00:02:10] France le Espagne Portugal et maintenant
+[00:02:12] il y a les régions. On va en parler
+[00:02:13] et dans chacun des des groupes, tu as un
+[00:02:14] CTO,
+[00:02:16] tu as un équivalent de CTO ou en tout
+[00:02:18] cas directeur de l'engineering,
+[00:02:19] directeur des opérations en fonction des
+[00:02:21] pays et cetera. Et du coup Global Cityo,
+[00:02:23] il y a aussi un rôle derrière ça qui est
+[00:02:25] bah s'assurer que c'est cohérent ce
+[00:02:27] qu'on fait tous ensemble et que
+[00:02:29] guideline, stratégie, vision
+[00:02:32] la leader de la tech du groupe quoi.
+[00:02:35] En tout cas, on va essayer de faire ça.
+[00:02:36] Ouais. Bon
+[00:02:36] et ben écoute, enchanté, bienvenue dans
+[00:02:37] la French. un groupe très à la
+[00:02:39] Frenchdado. En tout cas, moi que je le
+[00:02:41] vois les marques, elles sont assez
+[00:02:42] connues tout ça. Et toi Romain ? Alors
+[00:02:45] Decathlon,
+[00:02:46] tout le monde dit D4 ici.
+[00:02:47] Ouais. Décaté
+[00:02:50] Dé ou
+[00:02:51] ouais mais ça ça va plus vite quoi.
+[00:02:53] Ah ouais pas long.
+[00:02:56] Ouais.
+[00:02:59] Oh oui je l'ai essayé. [rires]
+[00:03:01] Bon
+[00:03:02] donc toi si tu
+[00:03:02] on a pas de place au marketing he pour
+[00:03:03] information mais voilà. Bon donc ouais
+[00:03:05] et puis toi donc c'est quoi aujourd'hui
+[00:03:07] bah pour faire super original Global
+[00:03:09] City aussi comme Merem avec à peu près
+[00:03:11] le même scope sauf à la différence près
+[00:03:13] c'est que me le disait dans le groupe
+[00:03:15] ADO il y a il y a pas mal de marques
+[00:03:16] chez nous il y a plus de pays mais
+[00:03:18] qu'une seule marque. Il y a des
+[00:03:19] catathlon scalés partout dans le monde.
+[00:03:22] [musique]
+[00:03:24] Mais ça veut dire que tu as des sitio
+[00:03:25] par pays par exemple genre des cartons
+[00:03:26] de France qui est peut-être le plus
+[00:03:27] gros. Il a un cou non c'est beaucoup
+[00:03:29] plus centralisé. C'est beaucoup plus
+[00:03:30] centralisé comme modèle et en fait tout
+[00:03:32] se fait on va dire sur quelques hubs qui
+[00:03:34] sont répartis entre voilà Nant, Lille et
+[00:03:37] Paris.
+[00:03:38] Et c'est un seul groupe tu disais mais
+[00:03:39] il y a Decathlon parce que j'ai vu des
+[00:03:41] dans d'autres pays et tout mais c'est un
+[00:03:43] il y a des sitio par pays ou c'est
+[00:03:44] vraiment un groupe ?
+[00:03:44] Non non il y a pas il y a pas vraiment
+[00:03:45] de cito par payéri
+[00:03:48] à certains endroits des leaders tech de
+[00:03:50] manière générale mais onutilise pas le
+[00:03:52] terme situa on essaie de le réserver en
+[00:03:54] gros pour le poste en centrale qui gère
+[00:03:56] la stratégie. Moi, j'ai une petite
+[00:03:57] question. C'est quoi le chiffre
+[00:03:59] d'affaires par exemple de ADO et D4 ?
+[00:04:01] Juste hors de grandeur. On n pas on
+[00:04:03] n'est pas un milliard près hein. Mais
+[00:04:04] plusieurs dizaines de plusieurs dizaines
+[00:04:07] de milliards.
+[00:04:07] Plusieurs dizaines de milliards près.
+[00:04:08] Voilà, on n pas à 10 milliards près même
+[00:04:10] [rires] pas
+[00:04:12] depuis le début pareil, on est un petit
+[00:04:14] peu en dessous des 20 milliards.
+[00:04:15] 20 milliards.
+[00:04:16] Ah ça envoie ça tous là quand même.
+[00:04:18] Non mais en fait alors c'est important
+[00:04:20] de le de de se de le réfléchir, le
+[00:04:23] savoir. Comment j'étais chez vente
+[00:04:24] privée ? Pivré, c'est 4 milliards de
+[00:04:26] chiffres d'affaires. Mais en fait, c'est
+[00:04:28] pas le truc que tu penses comme toi tu
+[00:04:30] es dans la tech parce qu'en fait bah tu
+[00:04:31] achètes des trucs que tu revend. Donc en
+[00:04:33] fait en fait tu devrais quasiment que
+[00:04:34] réfléchir sur ta marge marge brute
+[00:04:37] puisqueen fait c'est sur ta marge brute
+[00:04:38] que tu vas payer tes salaires. Donc en
+[00:04:40] fait c'est c'est des c'est pour ça que
+[00:04:41] ça fait rêver mais en même temps tu te
+[00:04:43] dis bah par rapport à un Alan un Conton
+[00:04:45] Square en fait tu travailles sur
+[00:04:46] beaucoup moins.
+[00:04:47] Enfin on parle quand même de enfin
+[00:04:48] volume de enfin c'est quand même ça
+[00:04:49] donne une idée de l'échelle quand même
+[00:04:51] he c'est clair. Mais ce que je veux dire
+[00:04:52] c'est que tu travailles sur 20 % sur 30
+[00:04:54] % pour payer tes gens quoi. Mais moi je
+[00:04:55] me rappelle donc moi je suis ingénieur
+[00:04:56] de matériaux de formation et le soft
+[00:04:58] power de Decathlon au moins enfin tous
+[00:05:00] les mecs voulaient travailler chez
+[00:05:01] Decathlon à la RD de chez Decathlon il
+[00:05:02] voulit y aller mais là ce qui est
+[00:05:03] intéressant c'est que la partie tech
+[00:05:05] parce que moi je le vois dans les confes
+[00:05:06] dans les confetech le roi Merlin
+[00:05:09] Decathlon on vous voit parler les talks
+[00:05:11] sont assez attendus de au niveau tech et
+[00:05:13] moi ma première question c'était un peu
+[00:05:15] on a voulu baptiser l'épisode un peu
+[00:05:16] culture tech culture engineering
+[00:05:18] en gros il y a c'est quoi c'est Marc
+[00:05:20] Andren il y a en 2011 il a fait un poste
+[00:05:22] qui s'appelle Softwareing the world le
+[00:05:24] software d' voir le monde en disant les
+[00:05:26] boîtes tech même si elles connaissent
+[00:05:27] pas le métier, elles vont tellement
+[00:05:28] itérer vite qu'elles vont à la fin elles
+[00:05:30] vont apprendre le métier. Elles seront
+[00:05:31] meilleures que ceux qui faisaient le
+[00:05:32] métier. On l'a vu dans les néobanques,
+[00:05:33] on l'a vu dans plein de start-up, tu
+[00:05:35] vois bah Airbnb c'était pas des
+[00:05:37] hôteliers, Uber c'était pas des
+[00:05:38] chauffeurs, enfin tu vois. Et tu peux
+[00:05:39] aller plein de boîes, Google c'était pas
+[00:05:40] des gens des médias ou de la pub mais tu
+[00:05:42] vois, ils étaient tellement bon tech que
+[00:05:43] ils ont pu capter des métiers qui
+[00:05:44] étaient pas les leurs. Vous vous
+[00:05:45] connaissez le métier ?
+[00:05:46] Ouais.
+[00:05:47] Et de ce que je vois, vous vous
+[00:05:48] développez une vraie culture
+[00:05:49] [raclement de gorge] tech là au
+[00:05:50] defemmit, c'est un peu ce qui se passe.
+[00:05:51] Est-ce que c'est ça depuis combien de
+[00:05:53] temps c'est le cas ? Alors toi tu es là
+[00:05:54] depuis 6 mois mais comment tu l'as
+[00:05:55] ressenti quand tu es arrivé chez ADO ?
+[00:05:57] Ouais, c'est en tout cas c'est un très
+[00:05:59] très bon thème parce que j'avais
+[00:06:00] travaillé donc avant d'arriver chez euh
+[00:06:02] chez ADO, j'avais fait pas mal de
+[00:06:04] clients parce que je j'étais dans le
+[00:06:05] conseil et donc j'ai vu énormément
+[00:06:07] d'organisations. En fait, j'avais fini
+[00:06:09] par euh je sais pas euh développer
+[00:06:11] quelques marqueurs qui me font dire euh
+[00:06:13] une boîte, elle a une culture tech et
+[00:06:15] par rapport à une autre qui là peut-être
+[00:06:17] un peu moins. Et en fait, je trouve que
+[00:06:19] il y a des marqueurs qui sont assez
+[00:06:21] forts quand on arrive qui sont bah déjà
+[00:06:23] la place qu'alatch dans la direction, la
+[00:06:26] la place qu' a les décisions
+[00:06:28] technologiques qu'on prend, bah ils sont
+[00:06:29] elles sont aussi présentes au comex et
+[00:06:31] ça c'est un marqueur assez fort pour
+[00:06:32] moi. Donc c'est un truc que je que je
+[00:06:34] vois assez enfin que j'ai vu assez vite.
+[00:06:36] Toi tu fais partie du comex.
+[00:06:37] Ouais c'était la question. Vous êtes
+[00:06:38] tous les deux à vos comeces ?
+[00:06:39] Commex digital pour ma part.
+[00:06:40] Oui pareil. Pareil digital fait partie
+[00:06:43] du com.
+[00:06:43] Exactement. Exactement. C'est ce que
+[00:06:44] j'allais dire. Mais le digital fait
+[00:06:45] partie du comex global de la boîte. Et
+[00:06:46] déjà ça aussi c'est un enfin par rapport
+[00:06:48] au marqueur de de Merem clairement si tu
+[00:06:50] es derrière le CFO c'est que tuas un
+[00:06:51] centre de coup quoi
+[00:06:52] qu'il faut maîtriser.
+[00:06:53] Ouais les DSI quoi les DSI à l'ancienne
+[00:06:55] par exemple par exemple ouais si tu es
+[00:06:56] derrière tu peux être derrière des
+[00:06:57] opérations aussi et donc là c'est une
+[00:06:59] question de juste est-ce que tu runnes
+[00:07:00] bien ton truc quoi voilà et puis fin de
+[00:07:01] la conversation là c'est pas le cas on
+[00:07:03] arrive avec des vraies stratégies au
+[00:07:04] niveau du plus haut de la décision de
+[00:07:07] l'entreprise et et on vient influer sur
+[00:07:09] la trajectoire de l'entreprise. Donc
+[00:07:10] et puis vous avez un branding tu vois il
+[00:07:12] y a un branding digital quoi. Ouais,
+[00:07:15] c'est vrai. Positive tech sur
+[00:07:16] Positive tech et euh Décathlon Digital.
+[00:07:19] Enfin, c'est c'est présent quoi.
+[00:07:21] Ouais, tout à fait. Non, mais tout à
+[00:07:22] fait. Mais en fait, enfin je je pense
+[00:07:23] pour rebondir sur le sur le point de
+[00:07:24] Merriem, le le la culture c'est c'est
+[00:07:27] ces genre de marqueur là. Et donc
+[00:07:28] effectivement, le branding, çaen est un.
+[00:07:30] Euh euh on en avait parlé un peu avec
+[00:07:31] Meryem tout à l'heure, mais euh je crois
+[00:07:33] que tu me disais, enfin, peut-être tu
+[00:07:34] veux tu veux compléter là-dessus, mais
+[00:07:35] tu disais comment on décide, tu sais, et
+[00:07:38] comment comment on réagit en tant de
+[00:07:39] crise. Je crois que c'était ton point.
+[00:07:40] tu disais peut-être tu veux tu veux
+[00:07:41] lancer là-dessus mais euh moi je disais
+[00:07:44] tiens ce qui est intéressant et quand on
+[00:07:45] parle de de culture tech c'est
+[00:07:47] finalement quand tu commence à poser
+[00:07:49] genre une vision et que tu reviens tu
+[00:07:51] vois 4 5 6 mois après dans une équipe
+[00:07:53] que tu as pas eu le temps de revoir et
+[00:07:55] qu'en fait elles ont pas dérivé quoi.
+[00:07:56] Elles sont elles ont pris tout un tas de
+[00:07:58] décisions au quotidien tu vois entre
+[00:08:00] guillemets de la pull request jusqu'à
+[00:08:02] une décision stratégique de comment on
+[00:08:03] s'oriente sur un sujet et cetera. Elles
+[00:08:05] sont allées exactement dans le sens que
+[00:08:07] tu aurais pu imaginer qu'elles auraient
+[00:08:09] pu prendre. Et ça c'est un bon signe. Ça
+[00:08:10] veut dire que globalement elles sont pas
+[00:08:11] en train d'ériver. Elles ont bien
+[00:08:12] compris le projet, elles ont compris
+[00:08:13] l'endroit où on envie d'aller. Et donc
+[00:08:14] là on commence à avoir une bonne culture
+[00:08:16] qui s'est installée. C'estàd la somme
+[00:08:17] des décisions du quotidien elles sont
+[00:08:19] dans le bon sens pas de drift quoi.
+[00:08:21] Qui a fait ce shift digital ?
+[00:08:23] C'est ça date de quand ? Chez ADO ou
+[00:08:25] chez Décathlon ? C'est il y a 5 ans,
+[00:08:27] c'est a 10 ans, c'est a 15 ans ? Je
+[00:08:28] pense que la structuration du digital
+[00:08:30] tel qu'on le connaît aujourd'hui, je
+[00:08:31] crois que c'est ça date de je sais pas
+[00:08:33] 20178 en tout cas dans l'histoire qu'on
+[00:08:34] m'a raconté. Après, c'est euh et ça je
+[00:08:37] continue un peu dans dans les marqueurs
+[00:08:38] un peu que je vois, je pense que c'est
+[00:08:41] des boîtes d'ailleurs des cathlon de ce
+[00:08:43] que je connais et ado, c'est des boîtes
+[00:08:45] qui se sont toujours posées la question
+[00:08:46] euh de en fait comment mieux faire leur
+[00:08:48] métier quoi. Et je pense que la tech a
+[00:08:50] été considérée au moment le digital
+[00:08:52] comme un levier hyper important pour
+[00:08:54] continuer à compter dans ce dans ce
+[00:08:56] marché, on va pas se mentir, qui est
+[00:08:57] extrêmement concurrentiel. Et par contre
+[00:09:00] dans les marqueurs que je vois aussi des
+[00:09:02] poch et ce que je trouve positif en tout
+[00:09:04] cas en venant de l'extérieur c'est que
+[00:09:06] il y a pas eu de surjeu de ce côté tech.
+[00:09:10] Il y a pas eu du truc le truc de je sais
+[00:09:12] pas starfication ou surstarification des
+[00:09:15] des tech comme étant un peu les dieux
+[00:09:18] qui ont le droit de tout faire versus
+[00:09:20] des gens du métier pour pour de vrai qui
+[00:09:22] eux dans les sont dans les magasins ou
+[00:09:23] qui font le business et cetera. Je
+[00:09:25] trouve qu'il y a une justesse dans le la
+[00:09:27] façon euh de penser en fait cette comme
+[00:09:31] tu l'appelles toi shift, mais moi je je
+[00:09:33] pense que c'était une évolution assez
+[00:09:34] naturelle euh parce que il y avait une
+[00:09:37] finalité derrière.
+[00:09:38] Mais à un moment, tu as bien besoin de
+[00:09:39] mettre un investissement important quoi,
+[00:09:40] tu vois. Et mettre ton chiff digital au
+[00:09:43] come, c'est c'est un move relativement
+[00:09:45] fort, quoi.
+[00:09:46] Carrément. Je pense qu'il y a eu cet
+[00:09:48] investissement-là parce que euh la boîte
+[00:09:50] a compris et elle a parié entre
+[00:09:52] guillemets sur la tech comme étant un un
+[00:09:55] levier pour aller plus loin dans le
+[00:09:57] retail et dans le e-commerce et dans bah
+[00:09:59] la marketplace et cetera et cetera parce
+[00:10:01] que parce que toi tu connais bien VIP
+[00:10:02] enfin vente privée mais ils étaient à un
+[00:10:04] moment ils avaient aussi fait un
+[00:10:05] branding un peu VIP
+[00:10:08] exactement il y avait vraiment la même
+[00:10:09] chose chez vente privé il y avait donc
+[00:10:11] un truc qui s'appelait vipitech qui
+[00:10:12] était donc une sorte de de bah une sorte
+[00:10:14] de business unite quoi. Et en fait, tu
+[00:10:16] te rendais bien compte que le le boulot
+[00:10:18] de CTO de vente privée, c'était
+[00:10:20] quasiment être CEO de la de la Business
+[00:10:22] Uniquech. Et je pense que vous avez un
+[00:10:23] peu le même sujet, c'estàd que tu gères
+[00:10:25] aussi un budget des RH, mais aussi un
+[00:10:28] branding. Et ce branding, il était
+[00:10:29] important à l'intérieur
+[00:10:32] pour rappeler que la TEX c'est
+[00:10:33] fondamental aujourd'hui pour être
+[00:10:35] efficace, mais aussi à l'extérieur pour
+[00:10:37] recruter. Et ça c'est très important.
+[00:10:38] C'est tu vois arrivé
+[00:10:41] la tech, tu recrutes des gens qui sont
+[00:10:44] bons euh et donc tu peux avancer
+[00:10:48] et avoir des trucs vraiment cool et dire
+[00:10:51] bah finalement aller bosser chez
+[00:10:52] Vipitech, je parle c'est quand même
+[00:10:54] cool. Bah ouais, c'est sûr, je suis pas
+[00:10:56] dans la dernière start-up à la mode,
+[00:10:57] mais ce que je fais ça c'est cool. Et et
+[00:10:59] moi je le ressens énormément, tu vois.
+[00:11:01] Par exemple, je suis beaucoup plus
+[00:11:03] bizarrement moi je suis beaucoup plus
+[00:11:04] client que de le Roy Merlin et des quat
+[00:11:05] que de vente privée. Vente privée ça
+[00:11:07] j'ai été longtemps mais franchement
+[00:11:09] c'est pas le c'est pas c'est pas moi
+[00:11:11] l'utilisateur quoi.
+[00:11:12] Et on t'a pas payé vachement cher pour
+[00:11:14] dire ça ?
+[00:11:14] Pas du tout. Non, c'est ce que je
+[00:11:15] disais. C'est ce que je disais tout à
+[00:11:16] l'ur casse [rires]
+[00:11:18] Non, je regardais hors nourriture. En
+[00:11:21] nourriture.
+[00:11:21] Nourriture. Voilà. Tu te nourris chez
+[00:11:22] Decathlon et le Merlin c'est tout à
+[00:11:25] fait. Il a des rayons mais bon en bar
+[00:11:26] les barres moment c'est
+[00:11:28] hors nourriture les marques que je
+[00:11:30] consomme le plus c'est des Lego et le
+[00:11:32] roi Merlin [rires]
+[00:11:34] mais c'est vrai en fait et ça c'est des
+[00:11:35] bon top 3
+[00:11:35] mais mais tu vois c'est je suis sûr
+[00:11:37] c'est pas trop tous les trucs de tech
+[00:11:38] [rires] en fait je les récupère je les
+[00:11:40] offre et cetera et puis la bouffe bon
+[00:11:41] c'est c'est de la bouffe quoi mais c'est
+[00:11:42] vrai et et donc moi pour moi c'est
+[00:11:45] important quoi tu vois et c'est des
+[00:11:46] marques qui sont très très fortes si en
+[00:11:48] plus tu rends en plus une marque tech
+[00:11:51] sur une marque forte moi je trouve que
+[00:11:52] c'est très très bien toi la culture elle
+[00:11:54] est forte enfin chezl Tu es exigeant sur
+[00:11:56] la culture, tu vois. Oui
+[00:11:57] oui. Bah nous elle est comme je dis,
+[00:11:58] elle est elle est l'inverse d'inclusive.
+[00:12:00] C'est-à-dire c'est non [rires] mais tu
+[00:12:01] donnes le c'est pas c'est pas pour dire
+[00:12:02] que inclusive, elle est l'inverse
+[00:12:04] d'inclusive.
+[00:12:04] Non, c'est pour dire que en gros tu
+[00:12:05] laisses le choix aux gens de dire ça me
+[00:12:07] plaît ou ça me plaît pas. tu fais pas le
+[00:12:09] demi truc de dire j'essaie de séduire
+[00:12:11] pour attirer et puis ils arrivent et le
+[00:12:13] jour J c'est pas ce qu'ils avaient ce
+[00:12:15] pourquoi ils avaient signé quoi. Et donc
+[00:12:18] non, par contre moi j'ai j'ai une vraie
+[00:12:20] question parce que sur le
+[00:12:23] il y a plein de boîtes si tu veux voilà
+[00:12:25] s'inventent un vernis ou en tout cas
+[00:12:28] voilà qui ont compris qu'il fallait on
+[00:12:31] va dire avoir un vernitech je au sens
+[00:12:33] large he mais moi il y a quelque chose
+[00:12:34] qui m'a quand même
+[00:12:37] beaucoup enthousiasmé
+[00:12:38] dans bah voilà que ce soit chez le roi
+[00:12:40] Merlin chez Décathlon ou euh c'est cette
+[00:12:44] on va dire cette sublimation de
+[00:12:46] l'expérience et en fait tu vois bien que
+[00:12:48] ce trucl ils peuvent se passer. Je
+[00:12:49] prends l'exemple tout con, mais les
+[00:12:50] caisses la caisse chez Decathlon c'est à
+[00:12:53] chaque fois à chaque fois c'est l'objet
+[00:12:56] de discussion. À chaque fois que j'ai
+[00:12:57] quand même et
+[00:12:59] ils ont bossé les gars, ils ont bossé tu
+[00:13:01] vois
+[00:13:01] si vous saiez le décor de ce truc là
+[00:13:02] c'est incroyable.
+[00:13:04] Si tu veux.
+[00:13:05] Attends attends mais tu vois si tu veux
+[00:13:07] moi parce que après de mon de par mon
+[00:13:09] métier euh je je vois bien l'effort que
+[00:13:13] ça que ça que ça demande de produire une
+[00:13:16] expérience comme ça, l'une effort
+[00:13:17] d'intégration, l'effort de développement
+[00:13:18] et cetera. Et du coup ma ma question et
+[00:13:21] ma curiosité c'est de dire comment euh
+[00:13:24] on va dire la la petite étincelle si tu
+[00:13:26] veux qui crée parce que à part par enfin
+[00:13:29] qui crée cette appétence ou en tout cas
+[00:13:31] cette cet appel d'air pour aller en vaê
+[00:13:32] pour t'équifier l'expérience en tout cas
+[00:13:34] utiliser la tech comme un vrai levier de
+[00:13:36] l'expérience au global comme tu disais
+[00:13:38] le ton avec le le voilà les gens des
+[00:13:40] magasins et cetera et le seul
+[00:13:42] aujourd'hui moi que je vois levier c'est
+[00:13:44] que juste la pétence de la personne
+[00:13:45] décisionnaire qui dit "Ah bah j'aime
+[00:13:46] bien la tech geek monté des machines
+[00:13:49] Donc je suis j'ai une forme de voilà
+[00:13:51] d'appétence au sujet mais je suis pas
+[00:13:53] natif du sujet et du coup je suis très
+[00:13:55] curieux de savoir comment ça s'est fait
+[00:13:58] avec ce niveau du finalement de justesse
+[00:13:59] parce que ça fait très organique et ça a
+[00:14:02] réussi puisqueà la fin
+[00:14:03] c'est tellement c'est tellement agréable
+[00:14:05] tu vois par exit
+[00:14:07] attendez on va quitter la salle non mais
+[00:14:09] [rires] non mais c'est vrai mais regarde
+[00:14:10] tu vas ton supermarché tu as espèces de
+[00:14:12] truc merdique avec tes balances là et tu
+[00:14:15] scannes et les balances elles marchent
+[00:14:16] jamais et à chaque fois ça se met ça met
+[00:14:18] 2
+[00:14:18] secondes Tu arrives le truc des qu tu en
+[00:14:19] as plein. Tu as ton gamin sous le bras,
+[00:14:21] tu balances tout
+[00:14:22] en 40 secondes, c'est fini.
+[00:14:23] Le gamin, tu [rires] aussi.
+[00:14:25] Alors oui, mais il faudrait mettre des
+[00:14:26] RFID sur le sur le gaminant
+[00:14:29] sur l'enfant. Mais en vrai, enfin tu
+[00:14:30] vois, c'est quand même agréable. Alors,
+[00:14:31] c'est sûr, je pense c'est plus facile
+[00:14:33] quand tu as un nombre de SKU qui est
+[00:14:35] quand même relativement faible par
+[00:14:37] rapport des articles un peu plus chers
+[00:14:38] aussi parce que FID,
+[00:14:43] c'est pas c'est pas nécessairement le
+[00:14:43] cas. Mais
+[00:14:44] non, mais c'est plus cher qu'un code
+[00:14:45] barre quoi.
+[00:14:46] Ah oui, c'est plus cher qu'un code
+[00:14:47] barre. Oui enfin je d'ailleurs je dis ça
+[00:14:48] je dis oui mais probablement
+[00:14:50] oui c'est
+[00:14:53] ça la beauté du truc c'est que c'est
+[00:14:55] l'intégration N toend qui fait que bah
+[00:14:57] oui ça coûte plus cher qu'un je une
+[00:14:59] connerie 100 fois plus cher qu'un code
+[00:15:00] bar mais on s'en fout parce que derrière
+[00:15:02] on sait que c'est nous le truc et on
+[00:15:04] récupère machin et ça je trouve ça
+[00:15:05] magnifique le côté bah c'est bien
+[00:15:09] exécuté quoi en tout cas et donc moi je
+[00:15:10] je l'envers maintenant on a dit que
+[00:15:13] c'était agréable en fait l'envers du
+[00:15:15] décor c'est c'est c'est une histoire qui
+[00:15:17] est longue en réalité. Mais ce qui ce
+[00:15:19] qui ce qui est toujours marrant, c'est
+[00:15:20] que bon, tu vois tes potes le weekend et
+[00:15:23] il te parle de la caisse.
+[00:15:24] Et vous vous en servez tous les jours ?
+[00:15:25] Non, que le weekend.
+[00:15:27] Et pourquoi vous avez choisi ce modèle
+[00:15:28] de voiture ?
+[00:15:30] Parce que c'est un modèle que toutes les
+[00:15:32] tous les jeunes qui ont qui débutent
+[00:15:34] dans le tuning aiment. Donc, ils aiment
+[00:15:36] bien la 205.
+[00:15:37] Voilà. Donc, c'est la conclusion, c'est
+[00:15:38] que ce qu'on vient de faire là, je l'ai
+[00:15:39] vécu mais tellement de fois et la
+[00:15:42] caisse, c'est beaucoup mieux aujourd'hui
+[00:15:43] que ce que ça n'a pu être. Mais il y a
+[00:15:44] pas si longtemps, enfin il y a quelques
+[00:15:46] années de ça, le d'un point de vue pur
+[00:15:48] engineering, c'était vraiment pas
+[00:15:51] incroyable, on va dire. Et c'est là où
+[00:15:53] d'ailleurs, on est rentré dans un dans
+[00:15:54] un niveau de d'ambivalence incroyable en
+[00:15:57] interne où on a une expérience
+[00:15:59] utilisateur qui enfin si tu prends les
+[00:16:02] gens en sortie de magasin, tu les
+[00:16:03] attrapes en disant "Qu'est-ce que tu as
+[00:16:04] retenu ?" La caisse et quand tu lui tu
+[00:16:07] vas en intérieur, enfin en discussion en
+[00:16:09] intérieur avec les gens, les ingénieurs
+[00:16:10] et cetera et tu lui dis "La caisse
+[00:16:12] vraiment incroyable." Non, c'est pas
+[00:16:13] incroyable du tout. Il y a ce truc avec
+[00:16:15] le panier réfilé qui est complètement
+[00:16:16] fou et les gens retiennent que ça mais
+[00:16:18] le software c'était vraiment pas dingue
+[00:16:20] et c'était vraiment plutôt un truc où on
+[00:16:21] avait accumuler de la dette et cetera.
+[00:16:22] Donc c'est assez marrant parce que on se
+[00:16:24] retrouve dans un modèle où
+[00:16:25] l'expérience est absolument top et en
+[00:16:28] fait d'un point de vue engineering et
+[00:16:29] portefeuille et cetera, il y a d'aide
+[00:16:31] qui est accumulé. C'est pas génial. Bon
+[00:16:32] aujourd'hui c'est beaucoup mieux que ça
+[00:16:33] a été et on a encore des ambitions
+[00:16:35] là-dessus mais mais cette ambivalence là
+[00:16:37] elle est elle est incroyable à vivre en
+[00:16:38] fait dans une entreprise parce que c'est
+[00:16:39] pas toujours le cas en fait. Ouais, mais
+[00:16:40] ça veut dire que culturellement, c'est
+[00:16:41] ce que disait Steve, tu a quand même
+[00:16:42] quelqu'un qui t' dit "OK, cette le cette
+[00:16:45] caisse de demain, on va le faire" et ça
+[00:16:47] dû les début, ça devait être une
+[00:16:48] catastrophe. Enfin, tu vois forcément et
+[00:16:50] il y a quand même quelqu'un qui allit
+[00:16:51] enfin tu vois on t'a Amazon là, quand
+[00:16:52] ils ont ils ont sorti Amazon Go bah en
+[00:16:55] fait euh il y a rien qui a marché. Euh
+[00:16:57] c'était
+[00:16:57] si ça marchait mais c'était Milindien
+[00:16:59] remote qui regardait le truc, ça
+[00:17:01] marchait. Ça marchait mais bon c'était
+[00:17:02] pas scalable quoi. Non mais surtout
+[00:17:04] enfin au niveau engineering c'est nul
+[00:17:07] niveau engineering c'est zéro quoi.
+[00:17:09] C'est le Amazon Turk Machine en fait
+[00:17:11] c'est com du Turque. Ouais. Moi j'ai moi
+[00:17:12] j'ai une question pour toi Merem sur
+[00:17:13] l'aspect parce que déjà global cito qui
+[00:17:16] vient de l'extérieur donc déjà tu vois
+[00:17:18] c'est en terme de culture ça veut dire
+[00:17:19] aussi beaucoup de choses mais moi j'ai
+[00:17:20] une question à l'échelle d'un groupe là
+[00:17:22] on a dans un événement qui est mondial
+[00:17:24] enfin en tout cas vous avez des gens de
+[00:17:25] combien de pays qui sont au devit là
+[00:17:27] bah de quasiment tous les pays à part
+[00:17:29] peut-être l'Afrique du Sud et le Brésil
+[00:17:30] parce que c'est un peu loin et encore
+[00:17:32] quand je me baladais là ça parle toutes
+[00:17:33] les langues brésilés avait des
+[00:17:35] brésiliens brésil
+[00:17:36] est-ce qu'il y a des portugais aussi
+[00:17:37] ah jeens j'ai vu j'ai vu du j'ai vu du
+[00:17:40] brésil enfin du Brésil du Roma Voilà.
+[00:17:41] Mais il est enfin c'est vraiment un
+[00:17:43] événement qui rassemble énormément bah
+[00:17:45] pas que la tech parce qu'il y a la tech,
+[00:17:47] le produit, l'UX, la data donc c'est un
+[00:17:50] événement qui rassemble des équipes et
+[00:17:53] il y en a un par an, c'est 3 jours. Et
+[00:17:54] c'est vrai que c'est super parce que
+[00:17:56] dans une culture, on va peut-être en
+[00:17:58] parler après, mais euh on vient d'un
+[00:18:01] passé aussi, enfin j'en parle comme si
+[00:18:02] j'étais là depuis ce que je je vois
+[00:18:04] c'est que on vient dans passé où il y a
+[00:18:08] eu énormément et je pense que ça fait
+[00:18:10] partie du mindset aussi. C'est il y a
+[00:18:12] beaucoup beaucoup d'autonomie dans les
+[00:18:14] pays et dans les marques. Donc il y a
+[00:18:16] pas si longtemps que ça avant les
+[00:18:18] plateformes digitales, on va peut-être
+[00:18:19] en parler, il y avait enfin j'exagère
+[00:18:21] peut-être à peine mais dans les pays et
+[00:18:23] les marques, chacun faisait comme il
+[00:18:24] voulait pourvu que on arrivait à vendre
+[00:18:26] et qu'on arrivait à un système
+[00:18:27] d'information qui fonctionnait. Donc les
+[00:18:28] business unit elles fabriquaient un peu
+[00:18:30] tout leur système qui leur permettait de
+[00:18:32] gérer leurs caisses, leurs ventes et
+[00:18:33] cetera. Il y a eu avec un mouvement de
+[00:18:37] plateformisation euh une
+[00:18:38] [raclement de gorge] volonté à juste
+[00:18:39] titre de bah déjà se professionnaliser
+[00:18:42] sur tout ce qui est bah plateforme
+[00:18:44] digitale au sens finance, supply chain,
+[00:18:47] notre métier de e-commerce et cetera et
+[00:18:48] et de et de retail. Donc faire comment
+[00:18:53] dire de la standardisation pour élever
+[00:18:55] aussi le niveau d'une façon générale et
+[00:18:57] aussi c'est vrai pour l'engineering pour
+[00:19:00] la partie cloud pour nos dépendances
+[00:19:02] aussi ce que je disais tout à l'heure
+[00:19:03] gouverner un peu tout ça donc il y a eu
+[00:19:04] ce mouvement aussi de pas complètement
+[00:19:07] centralisation mais en tout cas trouver
+[00:19:09] le bon niveau entre ce qui est fait
+[00:19:10] localement et ce qui est fait
+[00:19:12] comment il comment il est venu parce que
+[00:19:13] il y a deux manières de voir le pour le
+[00:19:15] même on va dire le même outcome le Même
+[00:19:20] [grognement] résultat
+[00:19:20] même résultat à la French
+[00:19:25] je ressors la lettre de de go ou ça
+[00:19:26] attention. Oui, c'està-dire c'està-dire
+[00:19:28] à chaque fois c'estd [rires]
+[00:19:31] bah en fait, on va mutualiser euh bah
+[00:19:33] finalement pour réduire les coûts en
+[00:19:34] fait à la fin ce qui nous ce qui nous
+[00:19:36] intéresse, c'est le chiffre d'affair, la
+[00:19:37] marge et puis en fait derrière bah le
+[00:19:39] coût ça gratte la marge machin et il y a
+[00:19:42] une autre manière de dire on on
+[00:19:44] plateformise où on mutualise et où du
+[00:19:47] coup non plutôt plateformise, on commme
+[00:19:48] un investissement
+[00:19:50] parce qu'on voit le levier que ça peut
+[00:19:51] nous faire faire et l'approche est quand
+[00:19:52] même euh peut-être qu' elle a les mêmes
+[00:19:55] on va dire c'est les mêmes étapes qu'on
+[00:19:57] va qu'on va suivre mais c'est pas la
+[00:19:58] même approche et du coup je suis curieux
+[00:19:59] de savoir ouais comment euh
+[00:20:01] bah je pense qu'en venu doux si tu veux
+[00:20:03] côté investissement on peut enfin moi
+[00:20:05] j'ai enfin j'étais pas là quand c'est
+[00:20:06] fait mais j'ai une conviction très forte
+[00:20:08] c'est que de toute façon les idées et
+[00:20:09] les convictions faut les incarner il
+[00:20:11] faut des gens qui incarnent ces idées et
+[00:20:13] c'est
+[00:20:16] incarné c'est vrai
+[00:20:20] tu l' tu as été payé par
+[00:20:22] pas du tout pas du tout par contre je
+[00:20:24] vous écoute ça je l'ai dit tout à
+[00:20:25] l'heure
+[00:20:26] [rires]
+[00:20:27] tous mes trajets dans tous mes trajets
+[00:20:29] Paris Lille, j'écoute j'écoute que à la
+[00:20:32] FR. Et donc juste pour revenir à ce que
+[00:20:34] je disais donc euh ouais c'est c'est je
+[00:20:36] pense que c'est une conviction très très
+[00:20:37] forte que tu porté pas le leader
+[00:20:40] euh digital et les leaders qui étaient
+[00:20:42] là à ce moment-là et qui ont porté cette
+[00:20:44] conviction qui parce que il y a pas que
+[00:20:46] euh réduire les coûts, il y a aussi
+[00:20:47] comment est-ce qu'on peut s'étendre,
+[00:20:49] comment est-ce qu'on peut couvrir des
+[00:20:50] pays, comment est-ce qu'on peut aller
+[00:20:52] plus loin et et
+[00:20:53] et donc quelque part faire de de la tech
+[00:20:57] et c'était un mouvement je pense qu'on a
+[00:20:59] vu dans beaucoup aussi d'entreprises c
+[00:21:01] une tendance la plateformme isation.
+[00:21:03] Donc ils ont épousé un peu cette
+[00:21:04] conviction là. Euh et je pense que c'est
+[00:21:06] c'est une c'est une super découpe
+[00:21:08] et moi j'ai une question justement pour
+[00:21:10] toi. Euh tu as un inventaire de stock
+[00:21:14] par
+[00:21:16] pour le roi Merlin ou tu en as pour le
+[00:21:18] roi Merlin et dans chacune des pays ?
+[00:21:19] Est-ce que tu as un pim centralisé ?
+[00:21:21] Est-ce que tu arrives à à réutiliser du
+[00:21:23] produit à travers tout le groupe ? Tu as
+[00:21:25] le droit de nous sortir une slide
+[00:21:26] d'architecture.
+[00:21:31] C'est le sujet le plus difficile en fait
+[00:21:33] dur
+[00:21:33] c'est le truc le plus dur en fait pour
+[00:21:34] l'avoir vu. Vous vous arrivez à
+[00:21:37] centraliser à à réutiliser des briques
+[00:21:39] c'est sa présentation de demain en Non
+[00:21:42] mais c'est c'est très très compliqué.
+[00:21:45] Alors ce qu'il faut savoir c'est que les
+[00:21:47] plateformes digitales notamment la
+[00:21:48] supply chain elle est toujours en cours
+[00:21:50] de construction. C'est pas le
+[00:21:51] déploiement il est pas encore
+[00:21:53] complètement fini. Donc tu vas te
+[00:21:55] retrouver encore avec euh je sais pas
+[00:21:57] entre le roi Merlin euh Portugal, le roi
+[00:21:59] Merlin Espagne et Mar elle est pas
+[00:22:01] complèd que elle est en permanence sans
+[00:22:03] construction ou euh d'accord c'est
+[00:22:04] jamais fini comme
+[00:22:05] c'est jamais fini non seulement c'est
+[00:22:06] jamais fini mais même le déploiement
+[00:22:07] lui-même dans les entités qui existent
+[00:22:09] n'est pas encore terminé donc c'est
+[00:22:10] encore mais
+[00:22:11] il y a une volonté de de d'uniformiserou
+[00:22:13] Ouais ouais bien sûr
+[00:22:13] parce que enfin là moi l'expérience
+[00:22:15] utilisateur que que je vois bien j'ai
+[00:22:17] besoin d'un article le premier truc que
+[00:22:19] je fais c'est que je vais sur le site de
+[00:22:20] Laurent Merlin je mets mon code postal
+[00:22:22] je regarde donc lequel il est disponible
+[00:22:24] Et globalement ça marche quoi parce que
+[00:22:25] le nombre de fois où tu te déplaces dans
+[00:22:27] un magasin et tu as pas ce que tu veux
+[00:22:29] et le mec te dit à la Fnac dit ah non il
+[00:22:31] fa parce que en fait finalement on
+[00:22:32] s'arrête je je suis je suis comme toi
+[00:22:34] mais ça s'arrête à deux choses c'est
+[00:22:35] genre ça et la caisse et du coup tu sais
+[00:22:37] ils ont la montagne de tu sais de de
+[00:22:39] trucs à gérer là c'est intéressant alors
+[00:22:42] alors ça c'est un truc qui est vachement
+[00:22:43] intéressant je je pense que
+[00:22:45] effectivement ça marche après la partie
+[00:22:47] e-commerce et la partie magasin qui sont
+[00:22:49] qui fonctionnent un peu différemment les
+[00:22:50] solutions sont pas exactement les mêmes
+[00:22:51] bref mais on va vers cette
+[00:22:53] plateformisation un peu partout.
+[00:22:55] Par contre, ce qu'il faut
+[00:22:56] ce qu'il faut juste
+[00:22:59] se dire, c'est que pour revenir à
+[00:23:01] lecture dont je parlais tout à l'heure,
+[00:23:03] c'est quand même un ADN de servir le
+[00:23:05] client par-dessus tout quoi. Donc quoi
+[00:23:07] qu'il arrive, enfin je veux dire, il y a
+[00:23:09] moi, j'ai visité un magasin à Oua,
+[00:23:11] c'était marrant en Espagne un magasin
+[00:23:13] pour les pros. J'étais avec le directeur
+[00:23:15] de magasin et il se faisait arrêter
+[00:23:17] parce qu'il avait l'uniforme et cetera.
+[00:23:18] Donc tout le monde l' arrêté des gens
+[00:23:19] pour demander des produits des pros.
+[00:23:21] Salut Pierre. Salut Pierre.
+[00:23:23] Salut Pierre.
+[00:23:23] Salut Pierre.
+[00:23:24] Salut Pierre.
+[00:23:24] Il connaît les gens par leur prénom et
+[00:23:27] il les emmène vers le rayon qui va bien
+[00:23:28] et il les conseille, ils font tout ce
+[00:23:30] qu'il faut pour que ça et ça ta culture
+[00:23:33] tu l'as aussi bien. On parle un peu
+[00:23:35] paltech mais pour les marques pro parce
+[00:23:37] que vous avez quand même des marques pro
+[00:23:39] et les marques pas pro genre Laurent
+[00:23:40] Merlin enfin en tout cas que je pour
+[00:23:42] alors il v pas te connaître par ton
+[00:23:43] prénom [rires]
+[00:23:44] parce que
+[00:23:46] moi j'arrive j'arrive. Ah ben salut JB.
+[00:23:49] Ah c'est encore le relou qui arrive avec
+[00:23:51] son vélo là.
+[00:23:53] Monsieur votre excusez-moi, j'ai un peu
+[00:23:55] de vie privée s'il vous plaît.
+[00:23:57] J'ai pas le temps votre sacar tu arrives
+[00:23:59] à voir cette parce que c'est une culture
+[00:24:00] quand même différente du du pro et du du
+[00:24:03] toutvenant quoi.
+[00:24:05] Il y a des différences évidemment mais
+[00:24:07] globalement dans les business unites et
+[00:24:09] dans les bah dans les magasins, il y a
+[00:24:11] quand même ce mindset qui est assez fort
+[00:24:14] et très expérience. Donc c'est pour ça
+[00:24:16] que l'expérience elle est enfin tout est
+[00:24:19] fait pour que on puisse servir le client
+[00:24:22] parce que c'est une notre finalité
+[00:24:23] d'accord. Mais ce qui est ouf euh ce qui
+[00:24:24] est vraiment fou dans la partie servir
+[00:24:26] le client c'est Paul Billet un un prof
+[00:24:28] de marketing à l'Em Lon. Euh d'habitude
+[00:24:30] ils sont pas bons mais lui il est
+[00:24:31] vraiment bon. [rires] Mais non mais
+[00:24:33] j'aime bien j'aime bien à un moment il
+[00:24:34] dit quand tu regardes la tech par
+[00:24:36] rapport à l'usage euh il dit il fait une
+[00:24:39] loi de paretu mais 80 % de la tech va
+[00:24:41] être faite pour 20 20 % des
+[00:24:42] fonctionnalités qui font que le client
+[00:24:44] va apprécier. Prends juste deux
+[00:24:45] exemples.
+[00:24:46] Pourquoi tout voilà une caisse [rires]
+[00:24:48] mais typiquement il prend deux exemples.
+[00:24:50] Je vais prendre deux exemples paril mais
+[00:24:51] exemple pourquoi beaucoup de gens
+[00:24:52] continuent d'utiliser Word alors que
+[00:24:54] voilà parce que tu sais que de l'autre
+[00:24:55] côté quelqu'un va pouvoir le lire
+[00:24:57] potentiellement ou tout ça. Aprend un
+[00:24:58] autre exemple. Il dit il y a des il y a
+[00:25:00] des des constructeurs automobiles qui
+[00:25:02] font des voitures pendant 5 10 ans d'é
+[00:25:04] et à la fin ils vont perdre un marché
+[00:25:05] parce que le coffre était trop petit. Et
+[00:25:08] tu vois au fond dans le concessionnaire
+[00:25:09] ils vont visiter ah oui c'est là
+[00:25:11] celle-là elle est bien celle ah je suis
+[00:25:12] père de famille ou maire de famille. Ah
+[00:25:13] le coffre il est trop petit. Ah non je
+[00:25:14] vais pas le prendre. Et tu as mis 200
+[00:25:17] millions de RD budget et tu vas perdre.
+[00:25:19] C'est classique. C'est le
+[00:25:20] c'est pour ça que tu as les versions
+[00:25:21] longues comme ça tu as plus de voil
+[00:25:22] [rires]
+[00:25:22] mais tu vois ce que je veux dire. Et
+[00:25:23] donc dire je vais chez Decathlon
+[00:25:25] franchement ouais parce que j'y vais
+[00:25:26] c'est simple c'est les rayons sont bien
+[00:25:27] mis. truc les mecs ils s'emmerdent sur
+[00:25:29] la red mec qui s'emmerdent sur du coup
+[00:25:31] tu tu soulignes un point intéressant
+[00:25:32] c'est que moi ce que j'appelle toujours
+[00:25:33] c'est le tu sais c'est le lead pool en
+[00:25:35] fin de marathon tu vois
+[00:25:35] ouais
+[00:25:36] tu as couru et puis 5 m avant tu
+[00:25:37] t'écrases comme une merde et tu finis
+[00:25:39] pas le marathon
+[00:25:40] et et ça pour moi l'antidote à ce genre
+[00:25:42] de chose c'est justement en fait bah
+[00:25:44] l'intégration en interne en fait enfin
+[00:25:46] l'internalisation en disant bah la
+[00:25:48] boucle en fait elle est itérative et
+[00:25:49] elle est permanente.
+[00:25:50] Combien de gens achètent sur Amazon ?
+[00:25:51] parce que c'est moins cher parce que
+[00:25:52] c'est pas vrai, parce que tu peux le
+[00:25:53] rendre mais tu vois
+[00:25:54] zé tout sur des gâons.
+[00:25:55] Non mais je Non mais tu vois ce que je
+[00:25:56] veux dire ? [rires] Non mais c'est
+[00:25:57] vraiment l'aspect client extrêmement moi
+[00:26:00] je le vois. Ouais moi je le vois. Enfin
+[00:26:01] par exemple Amazon c'est vraiment mon le
+[00:26:04] la boîte américaine sur lequelle je suis
+[00:26:07] plus dépendant plus que Google, plus
+[00:26:08] qu'Apple et plus que tous les autres
+[00:26:10] parce que ça marche quoi. Et en fait tu
+[00:26:13] trouves tout et ça marche
+[00:26:14] parce que c'est plus que ça marche c'est
+[00:26:15] c'est ça marche mais en fait tu sais que
+[00:26:17] ça va marcher.
+[00:26:18] Et ça c'est plus important tu vois. Et
+[00:26:20] euh pardon. Oui.
+[00:26:22] Non mais donc pour revenir sur le
+[00:26:23] plateform engineering parce que
+[00:26:24] justement depuis 15 ans vraiment on voit
+[00:26:25] cet aspect euh euh culture d'OPS avait
+[00:26:28] démarrer un peu en donnant euh en
+[00:26:29] faisant euh énormément de techno de côté
+[00:26:31] tech et tout mais sur cette aspect
+[00:26:33] plateforme engineering, il y a vraiment
+[00:26:34] eu cette dicotomie où on disait on
+[00:26:36] voulait scaler une stratégie, on voulait
+[00:26:38] passer une stratégie à l'échelle mais
+[00:26:39] donner l'autonomie aux équipes. Donc
+[00:26:41] c'était assez
+[00:26:42] Ouais. Nous c'était nous c'était un peu
+[00:26:44] moins ça finalement la logique derrière
+[00:26:46] chez Décat en fait on
+[00:26:48] DT DT
+[00:26:49] chez DKT exactement l'histoire
+[00:26:50] l'histoire elle a un poil différente.
+[00:26:52] Enfin je trouve qu'il y a eu un point de
+[00:26:53] rupture à un moment donné où on est
+[00:26:55] passé à un moment donné on avait 25 pays
+[00:26:57] à gérer. Voilà c'était ça des quathlon à
+[00:26:58] un moment donné et puis ça on a mis 35
+[00:27:01] ans à fabriquer enfin du coup un réseau
+[00:27:03] dans 25 pays et puis en 5 an
+[00:27:07] donc on a ouvert 35 pays en 5 ans. Le
+[00:27:09] truc cool de ce truc là, il y a plein
+[00:27:10] d'aspects cool au niveau business model
+[00:27:12] et cetera, genre on est moins dépendant
+[00:27:13] de la France, on commence à s'étendre,
+[00:27:15] on va chercher d'autres expériences,
+[00:27:17] enfin bref, c'est c'est vraiment super
+[00:27:18] sympa à vivre. Mais ça crée vraiment
+[00:27:21] deux problèmes. Un bah ta vitesse
+[00:27:23] d'exécution et quand tu exécutes des
+[00:27:25] projets où tu vois typiquement tu es
+[00:27:27] capable une plateforme enfin ou un
+[00:27:29] système de commerce d'ouvrir 4 c pays
+[00:27:31] par an. Ouais
+[00:27:32] bah fait 25/ 5 ou 60/ 5, tu verras que
+[00:27:35] la problématique de de d'exécution, ça
+[00:27:37] n'a rien à voir. Donc j'ai pas envie
+[00:27:38] d'être celui qui arrive au commerce et
+[00:27:40] qui dit "Vous allez rire, ça va prendre
+[00:27:41] 14 ans à à déployer ou 15 ans ou un truc
+[00:27:43] comme ça." C'est c'est complètement
+[00:27:44] inaudible et c'est même pas la peine.
+[00:27:46] Deuxième point euh qui est intéressant
+[00:27:48] aussi dans ce modèle là, c'est que plus
+[00:27:50] de pays, moins tê de pays à ouvrir. Et
+[00:27:52] et donc du coup c'est quoi le prochain
+[00:27:54] coup d'après ? Il y en a pas en fait.
+[00:27:55] Enfin, tu vois, c'est
+[00:27:56] la lune.
+[00:27:57] Exactement.
+[00:27:57] Marson. Non mais tu rigoles mais Non
+[00:27:59] mais tu rigoles mais c'est ce qui ce qui
+[00:28:01] est intéressant c'est que
+[00:28:02] là aussi c'est on parlait de culture.
+[00:28:04] Euh c'est c'est dur pour une entreprise
+[00:28:08] de comprendre que son plus grand coup
+[00:28:10] droit qui était celui d'ouvrir des pays
+[00:28:11] rapidement euh tu vois et d'envoyer des
+[00:28:13] gens et cetera,
+[00:28:14] à partir de maintenant ça n'a plus
+[00:28:16] aucune valeur.
+[00:28:16] Bien sûr.
+[00:28:17] Ça c'est vachement dur les équipes euh
+[00:28:19] les les process que tu as mis en place
+[00:28:21] tu vois tout ça c'est ça c'est ça c'est
+[00:28:22] compliqué à vivre en fait. Et donc
+[00:28:24] finalement cette vague là, on l'anticipe
+[00:28:27] et on se dit ça ressemble à quoi le coup
+[00:28:29] d'après ? Le coup d'après il peut pas
+[00:28:30] ressembler au coup d'avant et il doit
+[00:28:31] ressembler à quelque chose d'autre et il
+[00:28:32] va pas être il va pas donc prendre cette
+[00:28:35] forme de je dans j'arrive dans un pays,
+[00:28:37] je dépose un magasin, tu vois, dans un
+[00:28:39] format carré que je maîtrise bien, paf
+[00:28:41] paf et ça me fait ça commence à me faire
+[00:28:42] de euh du turnover dans l'entreprise et
+[00:28:44] tout ça. Ça va être complètement autre
+[00:28:46] chose. Ça va être probablement interagir
+[00:28:48] avec des partenaires, ça va être
+[00:28:49] probablement euh aller là où est le
+[00:28:51] client, tu vois. peut-être sur les
+[00:28:51] marketplace externes, ça va être euh la
+[00:28:54] logistique, tu vas peut-être pas
+[00:28:54] déployer pourir déployer ton modèle
+[00:28:56] traditionnel parce que ben l'Indonésie
+[00:28:57] c'est compliqué en fait, c'est une
+[00:28:58] archipel donc voilà, tu es pas sur un
+[00:29:00] modèle classique quoi
+[00:29:01] et cetera et cetera. Et donc la question
+[00:29:03] c'est est-ce que aujourd'hui au moment
+[00:29:04] où tu prends cette décision, est-ce que
+[00:29:05] tu as les capacités aujourd'hui
+[00:29:06] d'exécuter ce trucl ? Donc là, la
+[00:29:08] plateformisation, elle est intéressante
+[00:29:09] parce que le concept corps derrière
+[00:29:11] c'est décomposons notre système en
+[00:29:14] petitte pièce pour pouvoir le recomposer
+[00:29:16] aussi vite que les nouvelles idées vont
+[00:29:19] poper et elles vont poper. Et plus tu
+[00:29:20] crées de de business en local et je
+[00:29:23] pense que là-dessus on a une histoire
+[00:29:24] commune, mais plus tu as des nouvelles
+[00:29:26] idées. Voilà, en Chine tu as pas
+[00:29:27] Weathat, tu existes pas. C'est même pas
+[00:29:29] la peine. C'est c'est tu peux avoir tout
+[00:29:31] ce que tu veux du monde, la meilleure
+[00:29:32] machin, tu as pas WeChat, tu existes
+[00:29:33] pas. tu vas euh tu vas tu vas aller dans
+[00:29:36] certains pays euh tu vois en en Suisse
+[00:29:38] par exemple l'Amazon c'est Galaxus voilà
+[00:29:40] c'est tout donc il va falloir s'interfer
+[00:29:41] Galaxus et cetera donc si ton système
+[00:29:43] par nature il est pas fait pour être
+[00:29:45] recomposable à la vitesse des idées qui
+[00:29:47] arrivent je enfin c'est compliqué de
+[00:29:50] scaler avec ce type d'environnement et
+[00:29:51] donc c'est là où la plateforme elle
+[00:29:52] prend du sens en fait parce que tu dois
+[00:29:53] décomposer pour recomposer
+[00:29:54] c'est tu parles de du coup d'après c'est
+[00:29:56] quoi vos gros challenge grosse prise de
+[00:29:58] test qui vous réveiller la nuit c'est
+[00:29:59] quoi le prochain gros truc à gérer pour
+[00:30:02] vous
+[00:30:03] alors j'ai un enfant 2 ans, tu sais.
+[00:30:04] [rires]
+[00:30:05] Ouais, c'est pour acheter du stock.
+[00:30:07] Alors, les caisses, donc [rires]
+[00:30:09] c'est laêche,
+[00:30:10] n'empêche, on a un gros sujet dessus.
+[00:30:12] Euh non non, le Non, mais enfin, je
+[00:30:14] crois que c'était tout le c'est tout le
+[00:30:16] thème. C'estàd que la plateforme je sans
+[00:30:19] dire que c'est complètement derrière
+[00:30:20] nous, par exemple, si je prends le 4D4
+[00:30:22] euh pour le coup, on a tout centralisé.
+[00:30:24] Donc voilà. Donc, tu disais est-ce que
+[00:30:26] vous avez un pim commun et cetera ? Oui,
+[00:30:27] sur ces sujets là, par exemple, chez
+[00:30:28] Décathlon, tout commence à passer par le
+[00:30:31] même système. C'est 80 plus de 90 % du
+[00:30:33] volume qui passe par un seul système
+[00:30:34] worldwide pour tout le monde. Donc
+[00:30:36] effectivement, ça c'est atteint ce
+[00:30:37] truclà. La question qu'on se pose après,
+[00:30:39] c'est
+[00:30:41] on a bâti des capacités, on a bâti ce
+[00:30:43] qu'on en on disait ça un peu ce matin,
+[00:30:45] mais on a bâti des muscles. Maintenant,
+[00:30:47] comment cette capacité là, ell vont
+[00:30:48] pouvoir interagir avec les nouveaux
+[00:30:50] modes d'interaction du client ? Et donc
+[00:30:51] typiquement euh bah l'âge antique sans
+[00:30:53] surprise euh voilà ça devient un des
+[00:30:54] gros un des gros sujets sur lequels on
+[00:30:56] est en train de regarder. Alors à deux
+[00:30:58] titres hein, d'un point de vue business
+[00:30:59] d'abord parce que parce que euh il y a
+[00:31:02] aussi un peu une question de vie de mort
+[00:31:03] hein, potentiellement. C'est-à-dire que
+[00:31:04] euh on en rigolait l'autre jour, mais
+[00:31:07] euh si demain c'est euh c'est on
+[00:31:09] travaille à travers un chat par exemple
+[00:31:11] pour interagir avec Décathlon euh il y a
+[00:31:13] une différence folle entre dire je
+[00:31:14] voudrais un t-shirt de marathon qui
+[00:31:16] prenne et je voudrais un t-shirt de
+[00:31:18] marathon quoi. Voilà et le contexte qui
+[00:31:20] prun là c'est si lettres là elle
+[00:31:21] contextualise la recherche quoi. Et dans
+[00:31:22] un cas on est à peu près sûr de
+[00:31:23] ressortir parce qu'on est les seuls à le
+[00:31:24] vendre dans un autre cas on sera en
+[00:31:27] compétition. Voilà et c'est pas c'est
+[00:31:29] pas du coup la même histoire. Donc la
+[00:31:30] question c'est comment cette enfin ce ce
+[00:31:33] cette nouvelle façon d'interagir
+[00:31:36] comment on va le transformer en
+[00:31:38] opportunité ? Donc ça ça va être un
+[00:31:39] challenge voilà qui va faire et la
+[00:31:41] question et et là où on se sent plutôt
+[00:31:42] confiance c'est ce qu'on disait c'est on
+[00:31:44] pense que la plateformisation tout ce
+[00:31:45] qu'on a fait précédemment découper notre
+[00:31:47] système avoir voilà notre architecture
+[00:31:50] microservice et cetera, bah ça va être
+[00:31:51] le l'énur de demain quoi. Ça va être le
+[00:31:53] ce qui va permettre de faire la petite
+[00:31:54] connexion très fluide vers ces nouveaux
+[00:31:56] systèmes. Ça c'est un premier cas. Puis
+[00:31:57] le deuxème le deuxième challenge, je
+[00:31:59] pense il y aura plus organisationnel en
+[00:32:00] terme. Voilà, c'est on l'a dit, on a
+[00:32:03] bâti beaucoup de culture, beaucoup de
+[00:32:04] savoir-faire. On est très orienté human
+[00:32:07] first, c'est logique. C'est comme ça
+[00:32:10] qu'on a atteint ce niveau-là. La
+[00:32:11] question c'est comment maintenant on
+[00:32:12] injecte l'ad là-dedans et comment on se
+[00:32:14] reconfigure pour en tirer le plus grand
+[00:32:15] des parties et et continuer à produire
+[00:32:18] et continuer à servir les clients.
+[00:32:19] Est-ce que aujourd'hui ou Decathlon vous
+[00:32:20] définissiez comme que vous définissez
+[00:32:22] comme des boîtes retail tech ou des
+[00:32:24] boîtes tech qui font du retail ? Est-ce
+[00:32:25] que enfin est-ce qu'il y a eu un sujet
+[00:32:26] culturel là-dessus quoi ? Mais en fait,
+[00:32:28] c'est on en parlé avec Myiam le jour et
+[00:32:29] je sais je sais pas si c'est une
+[00:32:30] question qu'on se pose en fait entre
+[00:32:32] guillemets. Alors de fait si on devait
+[00:32:34] si tu avais un tableau en te disant
+[00:32:36] est-ce que tu fais tant de volume
+[00:32:37] d'appel à pay est-ce que tu fais tant
+[00:32:38] est-ce que tu utilises tant les scalers
+[00:32:39] enfin les hypers scalers et cetera je
+[00:32:41] pourrais cocher on pourrait voir la fin
+[00:32:42] du framework si oui ou non une boîte
+[00:32:43] tech mais je crois que c'est pas super
+[00:32:44] important en fait en réalité cette
+[00:32:45] question là ce qui important
+[00:32:46] ça veut dire qu'elle est peut-être
+[00:32:47] intériorisé en fait
+[00:32:48] qu'on se pose pas on se pose plus la
+[00:32:50] question de comment est-ce que je
+[00:32:51] conduis comment est-ce que je lis c'est
+[00:32:52] que c'est que intermatisé quoi
+[00:32:54] ex tout ce qu'on sait tout ce qu'on sait
+[00:32:55] en fait et je pense chez desclons mais
+[00:32:56] je pense que c'est très vrai parce que
+[00:32:57] on a cette culture là commune c'est que
+[00:32:59] on est là pour servir un utilisateur et
+[00:33:02] c'est vrai que le sens de la boîte, il
+[00:33:03] est stratosphérique, hein. Je veux dire,
+[00:33:05] et il suffit d'avoir des enfants. Tu
+[00:33:06] prends deux enfants qui se connaissent
+[00:33:08] pas, qui parlent pas la même langue, tu
+[00:33:09] leur donnes un ballon, il y a des
+[00:33:10] sourires. Bon mais ça c'est magique. Une
+[00:33:11] fois que tu as vu ça, tu dis si moi dans
+[00:33:14] la tech tout ce que je déploie c'est
+[00:33:15] pour augmenter le nombre de souris dans
+[00:33:17] le monde, moi je pense que tu vois, je
+[00:33:18] peux mourir heureux. Enfin, c'est voilà.
+[00:33:20] Vous m'z vous m'avez pendant 15 ans en
+[00:33:21] train de ramer, essayer de faire des
+[00:33:22] projets quoi.
+[00:33:22] Tu tu verrais Steve à la sortie de la
+[00:33:24] Caisse Décathlon quand ça fait
+[00:33:27] qu' a juste [rires] à payer. C'est un
+[00:33:28] grand sourire hein.
+[00:33:29] Moi je je fais des high ref à tout le
+[00:33:30] monde.
+[00:33:31] Par contre, le sac est payant mais c'est
+[00:33:33] la sac est payant. Ça c'est la loi ça.
+[00:33:35] C'est la loi. Donc ça ça c'est le truc
+[00:33:37] relou. Pour finir peut-être un peu sur
+[00:33:39] l'aspect outillage un peu de parce que
+[00:33:41] là il y a la vag et on va voir ma
+[00:33:43] j'avais juste une question du coup sur
+[00:33:45] l'outillage mais c'est quoi le le le
+[00:33:49] déploiement la pile exactement quel
+[00:33:52] langage vous utilisez c'est déployé
+[00:33:54] comment tu disais c'est tous les tous
+[00:33:55] les trucs tous les skill c'est
+[00:33:56] centralisé c'est quoi c'est un gros post
+[00:33:57] graisse chardé machin truc ou
+[00:33:59] et tu vois là on m'a dit alors je on
+[00:34:01] verra si on le garde au montage vous me
+[00:34:02] direz mais on m'a dit par ex tu on
+[00:34:03] voyait sap ici on m'a dit que vous étiez
+[00:34:04] une boîte des boîtes qui contrairement à
+[00:34:06] d'autres avaient Le le le RP avait une
+[00:34:08] petite empreinte comparée à d'autres.
+[00:34:10] Alors c'est peut-être plus décant que
+[00:34:12] bah vas-y réponds je réponds
+[00:34:14] voilà donc RP mais parce que le RP on
+[00:34:15] peut rester 5h tu vois.
+[00:34:16] Non bien sûr bien sûr mais non mais en
+[00:34:17] général tu vois c'est quoi le Yes. Pour
+[00:34:20] ado pour schématiser il y a quand même
+[00:34:23] le pourcentage de make il est assez
+[00:34:25] élevé. Donc le make versus buy que moi
+[00:34:28] j'ai fait énormément de boîtes encore
+[00:34:29] une fois avant il est quand même assez
+[00:34:31] élevé. Il est je sais plus on est entre
+[00:34:33] je sais pas au moins 70 %. Donc quand
+[00:34:35] même la la l'empreinte de ce qu'on
+[00:34:37] fabrique ici est quand même assez
+[00:34:39] élevée, ce qui justifie aussi des
+[00:34:40] événements avec 2600 personnes digital
+[00:34:43] et cetera et plus des personnes
+[00:34:45] donc il y a quand même une grande
+[00:34:46] culture de faire en fait et
+[00:34:49] et c'est fait en quoi alors ?
+[00:34:50] Pardon ?
+[00:34:50] C'est fait en quoi ? C'est une très
+[00:34:52] bonne question
+[00:34:53] en go en pyon en ruby en c'est normal tu
+[00:34:56] sais tu es de
+[00:35:00] tuas tu as tout avant de privé ils
+[00:35:02] avaient racheté cin boîtes là elle a
+[00:35:03] récupéré plein de boîtes elle a tout
+[00:35:05] stack
+[00:35:05] on a plein de stack on a plein de stack
+[00:35:06] c'est vrai et puis ça c'est un truc dont
+[00:35:08] on a pas parlé beaucoup parce que on a
+[00:35:10] parlé de plein d'autres choses mais il y
+[00:35:12] a quand même un truc qui est assez fort
+[00:35:13] moi quand je suis arrivée et je pense
+[00:35:14] que ça vient de chez Decathlon et voilà
+[00:35:16] comme quoi les bonnes pratiques se se
+[00:35:19] partagent aussi c'est que
+[00:35:20] dans un dans dans un groupe différent
+[00:35:22] dans un [rires] groupe ami mais ami
+[00:35:25] très très amis effectivement et et en
+[00:35:27] fait ce qui ce qui est fort c'est il y a
+[00:35:28] une gouvernance tech avec bah tu tu
+[00:35:30] t'expliqueras peut-être Romain avec et
+[00:35:32] en fait c'est la communauté il y a une
+[00:35:34] communauté qui est structurée qui
+[00:35:36] quelque part définit les technologies
+[00:35:39] qu'on garde des technologies qui sont
+[00:35:41] qu'on va déprécier parce que je sais pas
+[00:35:43] en Angular c'est peut-être pas ce qu'on
+[00:35:44] va faire en Fronte et cetera donc il y a
+[00:35:45] quand même quelque chose bien sûr il y a
+[00:35:48] une réflexion générale stratégique et
+[00:35:50] cetera, mais il y a aussi beaucoup
+[00:35:51] d'organiques dans ça qui je trouve à
+[00:35:53] cette échelle là c'est assez
+[00:35:54] impressionnant. Ça fonctionne plutôt
+[00:35:56] bien. Donc pour répondre à tes
+[00:35:57] questions, oui, il y a différentes
+[00:35:59] stacks mais il y a aussi une volonté de
+[00:36:01] de d'abandonner certaines certaines
+[00:36:03] technologies parce que c'est pas
+[00:36:04] l'avenir pour nous et que on veut pas
+[00:36:06] investir dessus. et à l'inverse adopter
+[00:36:09] des nouvelles technologies parce que ça
+[00:36:10] arrive et ça et je trouve que c'est ça
+[00:36:12] dépassionne le départ d'avoir une
+[00:36:14] gouvernance un peu comme ça qui pourrait
+[00:36:17] faire penser à l'open source en fait
+[00:36:18] quelque part et et ça fait voilà décider
+[00:36:21] quoi
+[00:36:22] tu un radar tuas des gars exactement
+[00:36:26] faites que du rust
+[00:36:27] parce que lui c'est un procure
+[00:36:30] c'est qu'il n'aime pas rest en plus
+[00:36:31] c'est ça qui est génial mais c'est juste
+[00:36:33] pour faire chier
+[00:36:34] je sais
+[00:36:35] et donc qu'est-ce que je vais dire et
+[00:36:37] Donc voilà, donc ça c'est quand même
+[00:36:38] quelque chose de de d'assez fort. Et
+[00:36:40] encore un petit marqueur peut-être de
+[00:36:43] culture tech qui
+[00:36:44] Mais c'est pas beaucoup plus dur pour
+[00:36:45] toi quand tu es groupe et que justement
+[00:36:48] tu as quand même des marques différentes
+[00:36:49] avec des cultures différentes. Donc
+[00:36:51] c'est
+[00:36:52] mais en fait ça c'est une vision
+[00:36:53] d'esprit.
+[00:36:55] La cuillère n'existe pas.
+[00:36:57] OK.
+[00:36:57] Pourquoi je dis ça ? Parce que
+[00:36:59] elle te tort la clé comme ça. C'est
+[00:37:00] qu'une vision vision d'esprit. Mais tu
+[00:37:02] vois à la fin des fins regarde c'est toi
+[00:37:05] qui disait ça en fait les gens les gens
+[00:37:07] tu as pris exemple des enfants avec un
+[00:37:08] ballon mais en vrai les équipes quand
+[00:37:10] ils ont un sujet commun on s'en fout
+[00:37:12] d'où on vient il y a pas mal d'inner
+[00:37:14] source qui est fait donc il y a des
+[00:37:15] projets il y a des équipes au Portugal
+[00:37:18] qui ont codéveloppé un truc avec les
+[00:37:19] équipes françaises c'est une
+[00:37:20] l'engineering est très connecté faut il
+[00:37:23] y a quand même une connexion
+[00:37:24] tu as un projet là par exemple dont tu
+[00:37:25] es hyper fier que tu as vu
+[00:37:27] moi ça fait 6 mois que je suis là donc
+[00:37:29] mais
+[00:37:29] que tu as vu, tu fais c'est
+[00:37:30] vraiment classe quoi
+[00:37:31] un projet Bah il y en a plein dont je
+[00:37:33] suis fière. Il y a toute la stack de
+[00:37:36] déploiement par exemple qui s'appelle
+[00:37:37] Turbine qui a été faite par les équipes
+[00:37:39] engineering et qui est alors c'est quand
+[00:37:41] on fait des enquêtes de satisfaction de
+[00:37:43] nos visateurs digitaux c'est ça arrive
+[00:37:45] je crois dans les cinq outils les plus
+[00:37:47] appréciés.
+[00:37:48] C'est une stack de déploiement global
+[00:37:50] qui déploie tous les produits.
+[00:37:53] OK. Ça c'est ouf.
+[00:37:54] C'est ouf ça c'est ouf [rires] parce que
+[00:37:55] pour en avoir fait ça c'est ouf.
+[00:37:57] Ouais. Ouais. Franchement c'est
+[00:37:58] et ça ça a été développé par tout le
+[00:38:00] groupe et et c'est du vrai une
+[00:38:02] ressource. Tu as des gens qui qui
+[00:38:03] en de mois. Alors, je sais pas si ça a
+[00:38:05] été développé complètement d'une
+[00:38:06] ressource, mais en tout cas, c'est
+[00:38:06] utilisé partout et euh enfin voilà, les
+[00:38:09] rios sont suffisamment ouverts pour que
+[00:38:10] les gens puissent proposer des request.
+[00:38:12] Vous avez un guitup ou un gitlab pour
+[00:38:14] tout le monde, pour tout groupe. C'est
+[00:38:15] euh c'est Multipo ou Monoripo ? Euh,
+[00:38:17] c'est Multipo
+[00:38:18] Multipo
+[00:38:18] les deux. [rires]
+[00:38:20] Les caisses, les caisses.
+[00:38:21] Je sens que je sens qu'il y a Je sens
+[00:38:24] qu'il y a un statut quo. Il y a un
+[00:38:25] idéal, tu vois.
+[00:38:27] Un multipoin de monoripo, hein. C'est
+[00:38:29] Oui, oui. Plus Ah bah, c'est simple. Les
+[00:38:31] multipoorip plus lac, tu vois. [rires]
+[00:38:33] Donc non mais je te on l' déjà fait il y
+[00:38:35] a 6 mois.
+[00:38:36] Mais mais peut-être pour ta question
+[00:38:37] pardon de enfin si ta question c'était
+[00:38:39] est-ce que est-ce que même quand tu as
+[00:38:40] un grand groupe tu arrive à arriver à
+[00:38:42] quelque chose de simple en fait c'était
+[00:38:44] plus pour moi c'est le fait que tu es
+[00:38:46] une marque ou plusieurs marques en fait
+[00:38:49] peut changer la culture de recrutement
+[00:38:52] et la culture des développeurs et
+[00:38:53] cetera. Donc j'ai mais tu vois c'est
+[00:38:55] peut-être une vision de l'esprit mais tu
+[00:38:57] vois c'est la vraie question. Parce que
+[00:38:59] tu vois quand tu arrives et tu as D4, tu
+[00:39:00] as un C D4, c'est hyper clair, tu vas et
+[00:39:03] cetera, tu as la grande marque en haut.
+[00:39:04] Quand tu es plusieurs marques, tu vois,
+[00:39:06] est-ce que bah ouais mais en fait
+[00:39:08] Saintmlou en fait il une histori qui a y
+[00:39:10] a beaucoup plus longtemps, alors eux ils
+[00:39:12] ont une habitude et cetera. C'est pour
+[00:39:13] moi c'est ça me ça rend un niveau de
+[00:39:15] complexité, tu vois. Mais peut-être que
+[00:39:16] c'est juste
+[00:39:16] mais je sais pas enfin je pense il y a
+[00:39:18] plein de facteurs à mettre en compte.
+[00:39:19] Effectivement si tu fais du M&
+[00:39:22] effectivement tu te ramènes des des
+[00:39:23] technologies un peu d'extérieur et ça
+[00:39:26] des acquisitions pardon mais
+[00:39:27] d'entreprise bah tu te ramènes techno
+[00:39:28] d'extérieur et ça il faut le il faut le
+[00:39:30] gérer et c'est jamais simple hein pour
+[00:39:31] ceux qui sont un peu frottés à
+[00:39:32] l'exercice c'est jamais c'est jamais
+[00:39:34] ouais une signeure quoi pour le coup euh
+[00:39:36] pardon pour et après effectivement je
+[00:39:39] pense que le côté marque par exemple
+[00:39:41] chez Décathlon ça a eu été le cas à un
+[00:39:43] moment donné où bah encore une fois
+[00:39:45] souvenez-vous ce que je dit quand on est
+[00:39:47] dû passer de 25 à 60 pays et que tu sais
+[00:39:50] pas suivre le tu as qu'une seule autre
+[00:39:51] solution qui est lâcher de l'autonomie.
+[00:39:54] Genre c'est la seule autre solution que
+[00:39:55] tu as sous la main pour activer vite un
+[00:39:57] plan de transformation, enfin un plan de
+[00:39:58] suivi de business. Et bon, on va pas se
+[00:40:00] mentir hein, l'autonomie ça crée aussi
+[00:40:02] ce genre de de fragmentation.
+[00:40:04] Donc la question après, c'est comment tu
+[00:40:05] arrives ? et j'ai cru que tu voulais
+[00:40:07] aller sur ce point là, mais là enfin
+[00:40:09] chez Décathlon, ouais s'il y a s a 5 10
+[00:40:12] ans euh bah il y en avait un peu partout
+[00:40:15] aujourd'hui ça tient sur un postit quoi
+[00:40:17] le la stack et elle tient enfin elle est
+[00:40:19] très courte elle est elle est et toutes
+[00:40:21] les équipes travaillent pour la
+[00:40:22] rationaliser donc
+[00:40:22] c'est quoi les technologies les plus
+[00:40:24] clés
+[00:40:24] c'est un postit d'un m carr ça [rires]
+[00:40:27] c'est quoi
+[00:40:27] non mais ça ti sur un slide en fait ce
+[00:40:28] qu'
+[00:40:32] ça tient c'est quoi les technos
+[00:40:34] là je lance un nouveau projet je suis
+[00:40:35] chez les qu c'est quoi les tech
+[00:40:37] tu commencer à développer en backend tu
+[00:40:39] vas avoir du tu vas avoir du Java c'est
+[00:40:40] très clair si tu commences avec du front
+[00:40:41] end tu vas avoir du react si tu
+[00:40:43] commences à ben le déploiement ça va
+[00:40:44] être du cubernetes
+[00:40:46] les hypersalers
+[00:40:47] Java React cube c'est le triptic
+[00:40:51] ouais et après sur les bases de données,
+[00:40:52] ça tient sur trois bases de données.
+[00:40:53] Tuas du postgré, tu vas l'open search,
+[00:40:55] tu vas avoir du Valkyri, voilà genre de
+[00:40:58] chos.
+[00:40:58] Open search. OK.
+[00:41:00] Pas du pas du élastique du coup. Non,
+[00:41:03] c'est un nom tu vois. Non,
+[00:41:04] justement
+[00:41:06] c'est nom c'est un nom de fait. Voilà.
+[00:41:07] Je voilà [rires] pas il y a pas d'avis
+[00:41:10] il y a pas mais il y a parce que
+[00:41:12] mais par contre pardon juste juste pour
+[00:41:13] un truc euh c'est c'est le le point de
+[00:41:15] Mam c'est comment on est passé de il y
+[00:41:17] en a beaucoup à il y en a beaucoup moins
+[00:41:19] et on arrive à être à 90 % compliant
+[00:41:21] quoi. Ben c'est tout le point que tu as
+[00:41:23] dit, c'est dire comment on a on s'est
+[00:41:25] organisé pour légiférer et ça c'est un
+[00:41:27] point un point de la guerre
+[00:41:29] et en fait on l'a décentralisé que c'est
+[00:41:31] dans les groupes de communautés enfin il
+[00:41:33] y a quelques personnes ici là qui sont
+[00:41:34] dans l'audience là qui travaillent dans
+[00:41:35] ces groupes de communautés
+[00:41:37] en fait dans qu'est-ce qui dirige la
+[00:41:39] tech chez les quathlon par exemple c'est
+[00:41:41] c'est trois aspects les business unit
+[00:41:44] quelque part parce qu'ils ont une vue
+[00:41:45] projet une vue business qui nous
+[00:41:46] intéresse. le régalien genre ben on a
+[00:41:49] décidé qu'on ferait comme ça et c'est
+[00:41:50] important voilà et et on de temps en
+[00:41:52] temps on se fâche avec des gens et tout
+[00:41:54] et c'est tout c'est des décisions
+[00:41:55] rigalienne et les communautés et les
+[00:41:56] communautés elles ont un vrai pouvoir
+[00:41:57] elles décident littéralement sur des
+[00:42:01] intérêts, enfin sur des sur des sections
+[00:42:02] particulières de ce qu'est l'engineering
+[00:42:05] quels sont les outils à utiliser quels
+[00:42:06] sont les langages à utiliser et cetera
+[00:42:08] et elle gère normalisation du coup
+[00:42:09] mais elle gère la normalisation elle
+[00:42:11] gère elle gère les études elle gère
+[00:42:14] aussi
+[00:42:16] le le le retour à la compliance et
+[00:42:17] cetera et d'accord. Oui, bien sûr.
+[00:42:19] En fait, elle gère tout et légifère et
+[00:42:20] ensuite on publie et donc tu dis on
+[00:42:21] radar radar c'est notre journal de
+[00:42:23] publication officielle. C'est une fois
+[00:42:24] que tout le process est fait, on lit on
+[00:42:27] on balance ça et on a la compar alors
+[00:42:29] maintenant qui utilise la technologie
+[00:42:30] qu'on a dit qu'on était on est tous dit
+[00:42:31] qu'on était pas d'accord. Donc en fait
+[00:42:33] on n'est pas d'accord donc on l'enlève.
+[00:42:34] Moi ce que j'aime beaucoup sur le mec
+[00:42:36] versus Bike que tu disais là les 70 % en
+[00:42:38] tout cas groupe d'ADO peut-être
+[00:42:40] décathlon tu dirais que c'est combien
+[00:42:41] toi ? Euh oui, c'est dans les mêmes
+[00:42:42] c'est dans exactement les mêmes les mêm
+[00:42:44] C'est pour ça que vous faites un
+[00:42:44] événement ensemble parce que vous avez
+[00:42:45] des cultures
+[00:42:47] parce que tu sais pas c'est que les 30 %
+[00:42:48] en fait il les achètent à [rires]
+[00:42:50] Ouais d'ailleurs oui. À quel point c'est
+[00:42:51] pour eux finalement bah soit les
+[00:42:53] practices, soit les technos.
+[00:42:55] Est-ce que par exemple on utilise
+[00:42:56] turbine des deux côtés
+[00:42:59] ou là après le [rires] deè
+[00:43:02] là je me suis connecté sur le réseau de
+[00:43:04] Dadeo. Ah ouais
+[00:43:05] je vais peut-être récupérer le binaire.
+[00:43:07] Voilà [rires]
+[00:43:08] juste mais juste c'était un Jeff Lawon
+[00:43:10] dans un de ses livres qui s'appelle Ask
+[00:43:11] Your Developers donc c'est le PDG Tulio
+[00:43:13] mais à un moment il disait à propos du
+[00:43:15] mec versus B tu peux pas acheter la
+[00:43:16] différenciation à un moment si tu veux
+[00:43:18] te si ton compétiteur il peut acheter le
+[00:43:20] même produit le même SAP le même ou même
+[00:43:23] autre plateforme que que toi donc à un
+[00:43:25] moment tu dois le faire toi-même. et on
+[00:43:27] avait vraiment vécu en France toute
+[00:43:28] cette vague de outsourcing de 20 ans
+[00:43:30] avec les gens qui pensaient qu'on éit
+[00:43:31] malin d'outsourcing.
+[00:43:34] C'est une mentalité de de de loser
+[00:43:36] absolu bien sûr [rires] de toute façon
+[00:43:39] c'est mort autant se mettre passager
+[00:43:42] tu penses que il caiss il a un module
+[00:43:44] caisse automatique dans sa
+[00:43:46] surtout qu'en plus c'est le c'est le
+[00:43:47] même qui vient 15 ans après te dire on a
+[00:43:49] rien branlé mais oui mais c'est de ta
+[00:43:51] faute tuas dit de rien [rires]
+[00:43:55] pour faire les contex c'est exactement
+[00:43:56] ça et le discours il change et à chaque
+[00:43:57] fois ils disent mais on a raison pour
+[00:43:58] les 15 prochaines faut acheter quoi
+[00:44:00] si vous aviez un dernier mot à dire pour
+[00:44:01] un groupe français ou un groupe
+[00:44:03] international qui veut développer une
+[00:44:04] culture tech comme vous l'avez faite, ce
+[00:44:05] serait quoi ? Super question. Je j'en
+[00:44:08] sais investissez dans les gens. Enfin
+[00:44:09] clairement investissez dans les gens
+[00:44:10] culture tech juste bien exécuté parce
+[00:44:12] que c'est facile de le dire dans les
+[00:44:14] gens investisser dans la
+[00:44:15] décentralisation enfin je veux dire
+[00:44:17] enfin si on parle d'un grand groupe très
+[00:44:19] clairement
+[00:44:20] euh voilà
+[00:44:21] autonomie quoi. Autonomie
+[00:44:22] décentralisation donner les outils aux
+[00:44:23] gens pour pouvoir développement les gens
+[00:44:25] sont intelligents quoi.
+[00:44:26] Mon public [musique] sont des gens
+[00:44:27] intelligents.
+[00:44:27] Si tu les mets avec les bonnes
+[00:44:28] responsabilités le bon niveau le bon
+[00:44:30] process
+[00:44:33] au-delà de ce qu'on peut imaginer. Euh
+[00:44:35] moi, ce serait ça à la fin de à la fin
+[00:44:36] de la fin de mon conseil quoi.
+[00:44:37] Clairement,
+[00:44:38] un peu dans la même veine. Euh enfin moi
+[00:44:40] j'étais assez traumatisivée par euh des
+[00:44:42] endroits où les gens copient euh des
+[00:44:44] choses ou des pratiques qu'ils ont vu
+[00:44:45] ailleurs en se disant "Ça va marcher
+[00:44:47] chez moi, je je cop". Franchement,
+[00:44:49] faites pas ça. Faites un truc qui vous
+[00:44:50] ressemble qui ressemble à vos valeurs.
+[00:44:52] Encore une fois,
+[00:44:53] euh nous on a enfin à Deo par exemple,
+[00:44:57] on vient de la de cette autonomie
+[00:44:59] presque voilà chaque chaque marque était
+[00:45:02] très très forte avait une identité et
+[00:45:04] ils avaient leur choix et et on fait un
+[00:45:06] choix de trouver le bon niveau entre
+[00:45:08] autonomie et entre guillemets
+[00:45:11] centralisation. Donc il faut trouver là
+[00:45:13] ce qu'on est en train de faire ici va
+[00:45:14] pas marcher sur une autre boîte qui
+[00:45:16] culturellement est top down pardon
+[00:45:17] complètement topdown et complètement.
+[00:45:19] Donc investissez effectivement sur les
+[00:45:21] gens, comprenez votre culture et là où
+[00:45:23] vous en êtes et appliquez des recettes
+[00:45:24] qui sont là où vous êtes aujourd'hui. Le
+[00:45:26] contexte par lequel vous démarrez est
+[00:45:28] vachement important. Écoute, merci
+[00:45:30] Mariem, merci Romain. C'était la
+[00:45:32] première partie vraiment sur aspect CTO
+[00:45:34] et là on va recevoir le CDO d'Adadeo
+[00:45:36] Chief Digital Officer pour parler un peu
+[00:45:38] de la partie qui est un peu l'éléphant
+[00:45:39] milieu de la pièce, c'est comment on
+[00:45:40] prépare tout ça un groupe comme ça à
+[00:45:42] l'air de Alia quoi tu vois
+[00:45:45] qu'on a pas trop parlé hier que c'est le
+[00:45:47] premier épisode depuis où tu as pas cité
+[00:45:49] un philosophe et on a pas parlé d'
+[00:45:51] on a quand même parlé d'incarnation mais
+[00:45:53] c'est pas toi c'est pas toi oui mais
+[00:45:55] c'est [rires] pour ça qu'il y a une
+[00:45:56] deuxième partie
+[00:45:57] maintenant en fait on fait des agos de
+[00:45:59] scoring et on sait grosso modo ce qu'il
+[00:46:01] faut ouvrir et contrôler. En fait, les
+[00:46:03] gens en magasin, il te sert la main, ils
+[00:46:04] sont contents quoi.
+[00:46:05] Les autres idiots, ils les ont du Hermes
+[00:46:07] et [rires] lui il a un Hermes. Tu vois,
+[00:46:09] c'est toute la différence
+[00:46:10] parce que en fait non mais ça la
+[00:46:11] responsabilité c'est important parce que
+[00:46:13] à la fin moi ce que je veux pas qu'il y
+[00:46:14] a un mec qui me dise bah attends c'est
+[00:46:15] passé en prod mais c'est cassé mais
+[00:46:17] c'est pas de ma faute c'est l'agent. OK
+[00:46:19] d'accord. Donc la prochaine partie il y
+[00:46:20] a incarnation et
+[00:46:22] externalités.
+[00:46:25] Merci à vous deux. Bravo. Cool.
+[00:46:27] [applaudissements]
+[00:46:28] C'était cool de sem jusqu'à présent.
+[00:46:30] C'est le premier jour. Ouais, c'est le
+[00:46:31] premier jour. Je suis content que ce
+[00:46:32] soit passé le premier jour.
+[00:46:33] Avant avant c'était juste à Deo qui le
+[00:46:35] faisait ça
+[00:46:35] c'était en fait on avait deux events. On
+[00:46:37] avait un event ào un event des4 et on
+[00:46:39] les a merger en
+[00:46:40] c'est pas trop galère à gérer avec 2000
+[00:46:42] personnes je crois.
+[00:46:44] Bon moi je dis rien parce que hier soir
+[00:46:46] j'étais encore à 23h essayer de monter
+[00:46:47] un mannequin devant l'entrée là pour
+[00:46:48] avoir un truc un peu stylé mais [rires]
+[00:46:50] pour les gens pour les autres ça avait
+[00:46:51] l'air d'aller quoi. Non mais en vrai
+[00:46:52] c'est cool
+[00:46:53] mais c'est classe on est d'accord hein.
+[00:46:54] C'est élégant.
+[00:46:55] Et là vous faites quoi ? Vous faites 3
+[00:46:56] jours ?
+[00:46:56] 3 jours
+[00:46:57] et vous avez vous avez [musique] séparé
+[00:46:58] en thème sur les 3 jours ou c'est juste
+[00:47:00] ? Tu as plusieurs tracks en parallèle
+[00:47:01] gen produit UX tech

@@ -1,0 +1,1885 @@
+Vibecoding: Ce que l'IA change VRAIMENT pour les Développeurs
+https://www.youtube.com/watch?v=25MwBEWxQG0
+
+[00:00:00] Dans cet épisode, on va parler de vibe
+[00:00:02] coding et donc en 2026 codé ou vibe
+[00:00:04] codé, telle est la question.
+[00:00:05] L'utilisation numéro 1, c'est la page
+[00:00:07] blanche. Même si c'est pas bon comme
+[00:00:09] code, c'est pas grave. Il a cassé la
+[00:00:10] barrière.
+[00:00:11] Écrire du code, c'est facile. Ce qui te
+[00:00:12] met dedans, ce qui te tue, c'est
+[00:00:14] maintenir le code. Le secret, c'est
+[00:00:15] qu'en fait Lia,
+[00:00:16] elle lit la doc. Sais, on dit souvent,
+[00:00:17] [rires]
+[00:00:19] elle écrit la doc,
+[00:00:20] elle écrit lac, elle écrit lesc,
+[00:00:22] sais le fameux RTFM là, il a énormément
+[00:00:24] de connaissances mais il est il est il
+[00:00:25] est pas très intelligent. Lia va être
+[00:00:27] capable de pisser du code pour toi. Donc
+[00:00:28] il va falloir revenir aux fondamentaux.
+[00:00:39] [musique]
+[00:00:46] Bienvenue dans Ala French. Dans cet
+[00:00:48] épisode, on va parler de vibe coding et
+[00:00:50] donc en 2026 codé ou vibe codé ? Telle
+[00:00:53] est la question. Et on va parler de vibe
+[00:00:55] coding avec mes deux compères Steve
+[00:00:57] Borin. Bonjour, bonjour à tous. Et
+[00:00:59] Jean-Baptiste Le Kem,
+[00:01:00] salut. [rires]
+[00:01:02] Toujours toujours.
+[00:01:04] Salut Jules.
+[00:01:05] Salut Jules.
+[00:01:06] Un point important, on a écouté vos
+[00:01:07] demandes. On a mis tous les épisodes sur
+[00:01:09] les plateformes de podcast, Apple
+[00:01:11] Podcast, Dieser, Spotify, Pocketcast.
+[00:01:14] Donc vous pouvez retrouver tous les
+[00:01:15] épisodes en audio only euh sur ces
+[00:01:17] différentes plateformes. Et n'hésitez
+[00:01:19] pas à liker cet épisode, à vous abonner
+[00:01:22] euh et à laisser des commentaires comme
+[00:01:24] vous les avez fait sur les épisodes
+[00:01:25] précédents. Euh donc là en 2026, c'est
+[00:01:28] le Vibe coding et moi j'ai la question à
+[00:01:30] vous poser. Pour vous, c'est quoi le
+[00:01:31] Viboding ? Déjà, c'est plutôt défini
+[00:01:33] parce que c'est un terme qui a été
+[00:01:34] introduit par André Carpati qui en gros
+[00:01:37] il a dit
+[00:01:38] il a dit bon bah j'ai laisser le truc
+[00:01:40] faire et puis j'ai dit j'ai dit
+[00:01:42] autoaccepte à tout et puis je laisse le
+[00:01:43] truc faire et puis je je corrige
+[00:01:46] derrière et donc il le terme est sorti
+[00:01:48] comme ça. C'était un tweet hein, en
+[00:01:51] février 2025, il dit "Ouais euh en gros
+[00:01:53] je copycle, je laisse faire le truc
+[00:01:56] complètement et euh et d'ailleurs, je
+[00:01:58] crois qu'il le faisait en vocal". Et
+[00:02:00] donc et donc toi, tu fais tu fais une
+[00:02:01] différence entre utiliser de l'IA des
+[00:02:03] LLLM pour coder et vibe coder.
+[00:02:05] C'estàdire que vibe coder, c'est
+[00:02:06] intégralement codé par LIA. À quel
+[00:02:08] moment ?
+[00:02:09] Ouais. Ouais. Ouais. Ouais. Moi perso
+[00:02:10] oui, en tout cas dans mon usage, oui, je
+[00:02:11] suis d'accord
+[00:02:11] parce que moi c'est ce que j'avais
+[00:02:12] compris au début et je trouve qu'il y a
+[00:02:13] beaucoup de gens qui en fait qui
+[00:02:14] maintenant ont utilisé Vibe coding en
+[00:02:16] sens un peu plus large en disant bah
+[00:02:17] j'utilise principalement Lia même si je
+[00:02:20] la corrige.
+[00:02:21] Ouais, c'est un peu flou parce que c'est
+[00:02:22] vrai qu'il y a quand même une grosse
+[00:02:24] différence entre vraiment laisser le
+[00:02:26] truc je pense ça dépend en fait du du
+[00:02:28] niveau à quel niveau tu t'insères dans
+[00:02:30] le processus. Est-ce que tu parce qu'il
+[00:02:31] y a un sujet déjà est-ce que je demande
+[00:02:33] à Lia de m'expliquer ? Est-ce que je
+[00:02:35] demande à Lia de faire ? Et quand je lui
+[00:02:37] demande de faire avec quel niveau de
+[00:02:39] précision, d'abstraction, de correction
+[00:02:42] et en tout cas le le le la vibe la vibe
+[00:02:47] en tout cas mais l'idée originale tel
+[00:02:48] que je l'avais compris, c'était que vibe
+[00:02:50] codé c'était vraiment je je vais avec le
+[00:02:52] plus haut niveau d'abstraction possible
+[00:02:54] euh et je laisse li affaire avec quand
+[00:02:57] même une composante intéressante, c'est
+[00:02:58] que non seulement elle écrit le code,
+[00:03:00] mais elle a aussi la boucle littérative
+[00:03:01] de test, c'est-à-dire bah elle essaie de
+[00:03:04] elle essaie de build, s'il y a une
+[00:03:05] erreur, bah on réinjecte l'erreur. Donc
+[00:03:08] il y a une vraie boucle itérative. En
+[00:03:11] tout cas, dans mon expérience, j'ai un
+[00:03:12] peu de tout quoi. Je lui demande des
+[00:03:14] fois, des fois je la laisse écrire le
+[00:03:16] code euh et puis des fois je lui donne
+[00:03:18] carrément la boucle littérative et je
+[00:03:19] lui dis "Écoute, débrouille-toi,
+[00:03:22] débrouille-toi." En tout cas, c'est mon
+[00:03:25] usage. Il y a un peu tout vraiment, je
+[00:03:26] mix and match. Mais pour moi, Vipe codé,
+[00:03:28] c'est vraiment le plus haut niveau pour
+[00:03:30] j'en fais pas encore. C'est quoi ? juste
+[00:03:31] l'objectif fais ça, passe par ça parce
+[00:03:34] qu'en plus dans le Twitch lui c'était
+[00:03:35] que tu as raison c'était que en vocal
+[00:03:36] hein lui
+[00:03:37] bah lui il utilisait une transcription
+[00:03:38] mais en moi je trouve que le vocal est
+[00:03:40] une très bonne manière de de d'interagir
+[00:03:44] avec lesia de toute manière générale he
+[00:03:45] c'est ce que c'est ce qu'on discutait la
+[00:03:47] dernière fois dans les dans l'épisode
+[00:03:49] avec Nel mais lui il avait un mode un
+[00:03:51] pipeline où il disait j'utilise un
+[00:03:54] transcriveur donc whisper quo
+[00:03:57] générer les commandes pour laisser
+[00:03:59] affaire mais l'important c'est que euh
+[00:04:02] Lia est introduite dans la boucle
+[00:04:03] d'itération. C'estàdire c'est pas juste
+[00:04:05] elle écrit le code, elle écrit le code,
+[00:04:06] elle le teste,
+[00:04:07] elle sait de le builder ou ce que tu
+[00:04:08] veux. Tu vois,
+[00:04:08] tu vi code toi ?
+[00:04:09] Euh moi j'ai j'ai utilisé énormément de
+[00:04:12] d'outils
+[00:04:14] avec du truc purbe coding donc et le
+[00:04:17] premier truc que j'ai fait c'était avec
+[00:04:18] V0. Donc c'est c'est l'outil de Versel.
+[00:04:22] Donc qui sont des gens qui ont quand
+[00:04:23] même euh qui qui sont quand même très
+[00:04:26] très impliqués dans tout le
+[00:04:27] développement du frontend de des
+[00:04:29] frontaines moderne autour de tout
+[00:04:32] framework next et surtout ils ont ils
+[00:04:34] ont plein d'outils pour faire du
+[00:04:35] déploiement vraiment vraiment agréable.
+[00:04:39] Donc je connaissais pas mal Versel et
+[00:04:40] j'ai testé V0 pour faire pour faire des
+[00:04:42] sites web et là je dois avouer que j'ai
+[00:04:44] été bluffé parce que en fait
+[00:04:49] effectivement c'est vraiment là on est
+[00:04:50] vraiment dans le mode pur vibe coding.
+[00:04:51] Tu es dit bah génère-moi un site web
+[00:04:54] pour à l'origine c'était pour Kyber. Je
+[00:04:56] lu ai collé la présentation PDF
+[00:04:59] investisseur de Kyber et il est arrivé
+[00:05:01] il m'a pondu il a récupéré les keyword
+[00:05:03] il avait le thème et cetera. Bon,
+[00:05:05] c'était pas incroyable, mais je dois
+[00:05:07] avouer que tu passais de zéro à un site
+[00:05:09] web en 1h et3 quoi. Et en plus, comme
+[00:05:12] c'est intégré à Versel, tu cliques et ça
+[00:05:15] déployaé en live sur Versel. Bon après,
+[00:05:17] il y avait plein plein plein plein de
+[00:05:18] soucis mais ça pour moi c'était la
+[00:05:20] première expérience et là on est
+[00:05:22] vraiment de vraiment du vraiment donc
+[00:05:23] dans la définition que Steve a pris,
+[00:05:24] c'est vraiment du purbe coding. Euh et
+[00:05:29] je trouve que c'est très bien pour des
+[00:05:30] trucs assez simples euh où tu vraiment
+[00:05:32] tu fais tu fais tout.
+[00:05:33] Ouais. Euh de l'autre côté euh aussi
+[00:05:36] bien sur VLC que sur d'autres projets
+[00:05:38] open source, je fais pas du tout du vibe
+[00:05:41] coding mais j'utilise énormément les
+[00:05:43] outils d'assistant au code euh que ce
+[00:05:45] soit bah j'ai évidemment du cloud cloud
+[00:05:49] euh qui qui est qui est ce que je
+[00:05:51] préfère mais aussi du codex donc
+[00:05:53] l'équivalent de de cloud par openi.
+[00:05:56] Tu parles des modèles ou tu parles des
+[00:05:58] CLI ?
+[00:05:58] Des CLI.
+[00:05:59] OK. Donc Cloud Code et Codex.
+[00:06:01] Ouais. Et de tral. Donc le truc de
+[00:06:03] Mistral que je regarde pas mal parce que
+[00:06:05] pour moi c'est assez intéressant, ça va
+[00:06:07] être celui que je vais pouvoir faire
+[00:06:08] tourner en local euh qui est quand même
+[00:06:10] un de mes objectif euh et qui m aligne
+[00:06:13] mieux avec la partie open source. Euh
+[00:06:15] mais dans ces cas-là euh j'ai plusieurs
+[00:06:18] choses. J'ai soit le mode euh je fais
+[00:06:20] une petite modification, donc j'y vais
+[00:06:22] et donc je je le guide en disant bah à
+[00:06:25] la main en CLI, fais ça, fais ça. Donc
+[00:06:27] là, on est vraiment dans la définition
+[00:06:29] de Steve un peu plus loin du web coding,
+[00:06:30] mais c'est même si c'est très très utile
+[00:06:34] notamment,
+[00:06:35] on va revenir mais notamment pour le
+[00:06:37] problème de la page blanche, mais ce que
+[00:06:38] je fais aussi c'est certains projets où
+[00:06:41] là je suis donc c'est un peu entre les
+[00:06:44] deux, c'est qu'en fait j'ai un plan,
+[00:06:45] donc j'ai un j'ai un fichier Markdown où
+[00:06:48] tu dis, tu expliques en fait au ll, je
+[00:06:52] vais l'appeler ll Ce que je vais faire.
+[00:06:54] Donc tu as le contexte. Bonjour.
+[00:06:57] Bonjour Jacob Claude, bonjour
+[00:06:59] Jean-Claude.
+[00:07:01] Jean-Claude
+[00:07:02] Ouais. Bah ouais Jean-Claude aujourd'hui
+[00:07:05] on va faire un backend de gestion de
+[00:07:07] machin et cetera. L'objectif tu vois les
+[00:07:10] objectifs et puis ensuite bah en fait
+[00:07:12] voilà les dépendances que je veux, voilà
+[00:07:13] le langage que je veux. Je veux un
+[00:07:15] routeur comme ça pour mon API, je veux
+[00:07:17] et cetera et en fait avec des petites
+[00:07:20] checkbox quoi. Et puis petit à petit
+[00:07:22] et tu dis et ensuite tu fais les étapes
+[00:07:24] et là et là moi je suis assez je suis de
+[00:07:28] plus en plus directif. C'est bah je veux
+[00:07:30] une classe qui fasse ça. Je veux une
+[00:07:33] classe qui fasse ça et puis même à un
+[00:07:35] moment tu vois jeécris comment je veux
+[00:07:36] l'API. Donc c'était pour du backend.
+[00:07:39] Voilà comment je veux. Je veux que mon
+[00:07:40] API elle soit une reste elle
+[00:07:43] reprend ça ça globalement. Je veux que
+[00:07:44] chaque chaque col d'app et soit dans sa
+[00:07:47] propre dans son propre fichier et je le
+[00:07:49] fais avancer comme ça et je lui dis
+[00:07:51] après chaque étape tu t'arrêtes et on
+[00:07:53] revoit. Et donc en fait euh et ça prend
+[00:07:55] plusieurs plusieurs jours. Mais donc
+[00:07:58] c'est du vibe coding très guidé mais je
+[00:08:01] ne je n'écris quasiment pas de code mais
+[00:08:04] vraiment on arrive.
+[00:08:05] Tu fais ça dans quel langage toi en
+[00:08:07] l'occurrence ?
+[00:08:07] Euh alors moi j'ai fait du go génial.
+[00:08:11] Ouais. Euh du Typecript évidemment et du
+[00:08:14] Next. Euh génial. Euh j'ai fait du Rust.
+[00:08:18] Euh c'est un peu plus hasardeux mais
+[00:08:22] c'est vrai que comme il y a le compil
+[00:08:23] rust de l'autre côté, c'est qu'en fait
+[00:08:25] tu t'en sors parce que lui t'entends, il
+[00:08:26] génère des trucs et tu dis "Mais ça j'y
+[00:08:27] crois pas." Effectivement, ça compile
+[00:08:28] pas. Euh j'ai fait du C nickel. Les
+[00:08:33] premières versions euh que j'avais testé
+[00:08:36] en C l'été dernier, c'était
+[00:08:38] nul. Soyons très honnête, c'était nul.
+[00:08:41] Et là dernièrement euh et notamment sur
+[00:08:43] VLC euh il y a quelqu'un de l'équipe de
+[00:08:45] VLC qui s'appelle Thomas euh qui qui
+[00:08:48] sait vraiment produire du C de bonne
+[00:08:50] qualité euh euh avec euh Claude.
+[00:08:53] Tu as fait de l'assembleur en vi coding
+[00:08:55] ? Et mon objectif et c'est le gros
+[00:08:57] sujet, c'est de faire de l'assembleur
+[00:08:58] parce que en ce moment
+[00:08:59] bah en fait là, on lance le projet euh
+[00:09:01] David 2, enfin de D quoi. On a fait la
+[00:09:04] démo quand j'étais au CS là il y a
+[00:09:05] quelques semaines de du décodage du
+[00:09:07] premier décodage AV2 euh avec VLC et
+[00:09:10] David le premier, on a quand même 240000
+[00:09:12] lignes d'assembleur écrit à la main, à
+[00:09:14] peu près 40000 par 40 45000 par
+[00:09:17] plateforme et et c'est très chiant parce
+[00:09:19] que vraiment on a des perfs de ouf hein.
+[00:09:22] Parfois, on fait on fait du X 50 sur des
+[00:09:24] fonctions, mais quand même c'est un peu
+[00:09:26] c'est un peu pénible.
+[00:09:27] C'est d'ailleurs c'est d'ailleurs c'est
+[00:09:28] assez fort le ce que enfin sur le compte
+[00:09:30] FFM PEG, il montre sur le Twitter FFM
+[00:09:33] PEG, il montre tu vois les deltas qu'ils
+[00:09:34] arrivent à avoir entre C et genre
+[00:09:36] l'assembleur, c'est 10 20 50 100x tu
+[00:09:39] vois. C'est l'artisanal là, c'est du
+[00:09:41] c'est fait à la main, tu vois.
+[00:09:42] Oui. Dans dans dans David, on va même
+[00:09:44] jusqu'à euh
+[00:09:46] avoir notre propre calling convention
+[00:09:48] entre les fonctions.
+[00:09:49] Ah oui, d'accord. pour récupérer des
+[00:09:52] registres pour aller plus vite quand tu
+[00:09:54] changes de de fonction. Alors que
+[00:09:55] normalement, tu vois, tu es censé
+[00:09:56] réécraser ta stack et cetera, sauver tes
+[00:09:58] registres. Là, nous, on a nos propres
+[00:10:00] notre propre qui est pas l'API ni Linux
+[00:10:03] ni Windows parce qu'on sait qu'on
+[00:10:04] s'appelle. Donc, ouais, on est allé très
+[00:10:05] loin dans David. Mais là, l'objectif
+[00:10:08] c'était de voir notamment parce que pour
+[00:10:11] AV2, c'est d'arriver plus vite à
+[00:10:13] l'équivalent de David
+[00:10:14] et et donc on s'est dit "Bah, est-ce
+[00:10:16] qu'on est capable de générer ?" Bon,
+[00:10:17] alors la réponse est non, pas du tout.
+[00:10:18] [rires]
+[00:10:20] en particulier parce que en fait nous ce
+[00:10:21] qu'on fait dans le multimédia c'est pas
+[00:10:23] beaucoup de l'assembleur en soi. C'est
+[00:10:25] des les ce qu'on appelle du SIMD donc
+[00:10:27] c'est néon AVX, SSE, MMX pour les gens
+[00:10:31] qui sont vieux comme moi. Mais c'est en
+[00:10:32] fait c'est de la programmation
+[00:10:33] vectorielle, l'accélération vectorielle
+[00:10:35] sur les CPU. Euh
+[00:10:38] et là en fait il y a pas ils ont pas
+[00:10:39] assez de données d'entraînement. Euh
+[00:10:42] donc on a essayé plusieurs choses, on a
+[00:10:43] essayé de base, on a essayé de faire une
+[00:10:45] sorte de on remet du contexte dire
+[00:10:47] tiens, on a fait ses fonctions euh dans
+[00:10:49] voilà la fonction c voilà la fonction
+[00:10:52] euh euh assembleur équivalente. Est-ce
+[00:10:54] que tu es capable de le faire ? On a dit
+[00:10:56] on a essayé de faire des trucs en rag.
+[00:10:57] Alors ça le problème c'est qu'on est pas
+[00:10:59] très bon en en outillage en outillage
+[00:11:03] bref tout ça cétait vraiment pas bon
+[00:11:05] pour le moment vraiment on n'y est pas
+[00:11:07] et j'ai fait du zig un peu et ça allait
+[00:11:10] mais c'était light quoi.
+[00:11:11] Reste sujet Zig ouais toi tuen fais
+[00:11:13] c'est mieux c'est mieux c'est mieux
+[00:11:15] c'est mieux qu'il y a 6 mois. Il y a 6
+[00:11:16] mois c'était une catastrophe
+[00:11:17] comme le c'est quoi.
+[00:11:18] Ouais maintenant c'est c'est mieux mais
+[00:11:20] bon Zig étant une une un langage qui
+[00:11:23] bouge beaucoup. Ouais, c'est ça. Comment
+[00:11:24] tu fais parce que ça bouge, tu as tu as
+[00:11:26] des
+[00:11:26] en gros tu veux pas lui demand si tu
+[00:11:28] restes sur la stable, ça se passe pas
+[00:11:29] trop mal. Il y a un truc qui marche bien
+[00:11:30] apparemment, c'est de lui donner la STD
+[00:11:32] lib euh le code source de la STD lib
+[00:11:34] parce que dans ZIG en fait la STD libée
+[00:11:36] à chaque fois. Enfin, elle fait partie
+[00:11:38] de la taille de la STD libre,
+[00:11:40] c'est je dirais quelques dizaines de
+[00:11:42] milliers de lignes de code. C'est gros
+[00:11:44] mais en fait, il se débrouille.
+[00:11:45] Un token ça ferait quoi ? quasiment le
+[00:11:46] truc en fait c'est qu'il va chercher la
+[00:11:48] bonne nouvelle de la STD libre de de Zig
+[00:11:51] versus les autres, c'est que en fait
+[00:11:53] elle est en fait Zig la façon dont ça
+[00:11:55] fonctionne c'est que tu as qu'une qu'on
+[00:11:56] appelle compilation unit et donc en fait
+[00:11:58] c'est le comp ça donne pas mal
+[00:12:00] d'avantages. Bon c'est un vaste sujet
+[00:12:01] qu'on pourra développer mais euh et un
+[00:12:04] de ces avantages du coup c'est que bah
+[00:12:05] tu compiles que les fonctions que tu
+[00:12:07] utilises vraiment euh et donc bah la STD
+[00:12:10] lib fait partie de ces fonctions. Donc
+[00:12:11] en fait si tu lui donnes accès à STD
+[00:12:13] libé
+[00:12:15] à part des trucs très bas niveaux ils se
+[00:12:16] débrouillent mais c'est pas parfait. Ça
+[00:12:18] veut dire que tu injectes la STD libre
+[00:12:19] dans ton compte accè.
+[00:12:20] Tu lui donnes accès. Non non tu
+[00:12:21] l'injectes pas. Tu lui donnes parce que
+[00:12:22] quand tu es en mode pour ceux qui font
+[00:12:24] de l'agent tu es en mode ask donc en
+[00:12:26] fait il se débrouille. Il va chercher.
+[00:12:27] OK.
+[00:12:28] Je sais pas si tu as essayé mais
+[00:12:29] maintenant tu lui donnes plus le code.
+[00:12:32] En fait c'est lui qui va le chercher à
+[00:12:34] coup de grappe trucs comme ça. Euh la
+[00:12:36] sémantique search ça marche pas
+[00:12:37] tellement mais voilà. Mais d'où ça vient
+[00:12:40] ? Enfin si on si on refait un peu
+[00:12:41] l'historique un peu du vibe coding parce
+[00:12:43] que il y avait les boîtes comme Cursor
+[00:12:45] qui s'était lancé en 2022. Il y avait
+[00:12:47] il y avait Winsert aussi qui s'était
+[00:12:48] lancé antigravity maintenant
+[00:12:50] anti voilà qui sont fait racheter par
+[00:12:51] Google. Mais c'est quoi ? C'est c'est
+[00:12:54] Claude Sonel à 3.5 qui a vraiment fait
+[00:12:56] un un virage là été 2024 là. le le vrai
+[00:13:00] la vraie fondamentalité, c'est quand on
+[00:13:02] a eu ce qu'on appelle du tool calling.
+[00:13:04] Et en fait, il y a eu deux choses. Il y
+[00:13:05] a eu en fait le le tool calling, c'est
+[00:13:07] une manière de dire en fait le modèle,
+[00:13:09] tu vas lui poser une question. Euh donc
+[00:13:11] là pour le coup, c'est Open AI qui a
+[00:13:13] quand même été
+[00:13:15] les premiers à sortir ça. L'idée c'était
+[00:13:16] de dire
+[00:13:17] euh tu peux pas tout injecter en avance.
+[00:13:20] Donc concrètement en fait pour pour ceux
+[00:13:21] que ça pas le rag, c'est une manière de
+[00:13:23] dire le retrieval augmented generation,
+[00:13:25] c'est une manière de dire sachant que
+[00:13:28] avec une avec un certain nombre de
+[00:13:29] choses à la fin ta question ta ou tes
+[00:13:32] questions.
+[00:13:34] L'idée du tool calling c'était de dire
+[00:13:35] on peut pas du
+[00:13:36] contexte quoi. C'est vraiment redonner
+[00:13:37] un contexte un peu plus orienté quoi.
+[00:13:39] C'est push versus pool. C'est-à-dire le
+[00:13:40] modèle il va te dire "Ah tiens, par
+[00:13:42] exemple, tu vas l'exemple qu'ils avaient
+[00:13:44] c'était quelle température il fait à
+[00:13:45] Paris." Et donc tu vas pas lui injecter
+[00:13:47] euh la température de Paris avant de lui
+[00:13:49] poser la question si tu la connais pas.
+[00:13:51] Et donc l'idée c'était de donner au
+[00:13:52] modèle un certain nombre d'outils en
+[00:13:54] disant bah tiens si tu veux faire si
+[00:13:56] j'ai un outil pour récupérer la
+[00:13:57] température courante et cetera. Et le
+[00:13:59] modèle quand tu lui posais une question
+[00:14:01] te répondait en disant "Ah, il faut tout
+[00:14:04] le col. Il faut donc dire tiens si je
+[00:14:07] veux euh appeler la fonction je veux la
+[00:14:10] température avec la ville c'est Paris."
+[00:14:13] Et euh et donc en fait l'idée c'était
+[00:14:15] que au début c'était un peu galère parce
+[00:14:16] que il appelait des API à toi. Enfin
+[00:14:18] c'était chiant. Donc ce qu'ils ont ils
+[00:14:20] ont changé ça en disant bah il te dit
+[00:14:22] qu'il veut appeler un un outil, toi tu
+[00:14:25] lui quand tu le rappelles tu lui injecte
+[00:14:27] la réponse de l'outil et ça continue. Et
+[00:14:30] donc ça c'était un peu le l'embrayon
+[00:14:32] mais c'était la d'ailleurs c'est
+[00:14:32] toujours le cas parce que c'est la
+[00:14:33] primitive de base que tu utilises. Mais
+[00:14:35] du coup on s'est dit bah attends on peut
+[00:14:37] lui donner du coup tiens bah va demander
+[00:14:40] accès à mes fichiers va écrire des
+[00:14:42] fichiers tu vois. Donc tu as un certain
+[00:14:44] nombre de de primitives, c'est un peu
+[00:14:47] l'équivalent de POS X euh tu vois, mais
+[00:14:49] versions LLM quoi, euh que tu donnes en
+[00:14:51] fait au modèle et le modèle décide de
+[00:14:53] les utiliser ou pas. Ce qui a vraiment
+[00:14:55] fait euh la la différence probablement à
+[00:14:58] l'époque euh de Cloud en particulier,
+[00:15:01] pas Cloud code mais vraiment le modèle,
+[00:15:03] c'est que il était meilleur en tout
+[00:15:04] calling et donc en fait ça lui donnait
+[00:15:06] un peu des ailes euh quand on était dans
+[00:15:08] un contexte finalement donc en
+[00:15:09] l'occurrence de tout ce qui est avec
+[00:15:11] curseur, les composurs, les composeurs
+[00:15:12] et cetera. Et la deuxième chose qui est
+[00:15:15] en particulier de cursor, c'était la
+[00:15:16] sémantic search, c'était de dire on peut
+[00:15:17] pas donner tout le tout le code modèle,
+[00:15:21] on va l'indexer avec ce qu'on appelle
+[00:15:22] une une vecteur database. Euh et ça a
+[00:15:26] bien marché. Alors le vecteur de tab
+[00:15:28] c'est pas parfait dans le cas du code
+[00:15:30] mais voilà le fait que les contextes
+[00:15:32] deviennent de plus en plus gros. Donc le
+[00:15:33] contexte c'est le la mémoire, on va dire
+[00:15:35] court terme du modèle que on puisse leur
+[00:15:38] leur donner la possibilité au modèle de
+[00:15:40] dire "Ah, il m'en faut plus et voilà ce
+[00:15:42] que j'aimerais creuser un peu avec toi."
+[00:15:44] Et euh et la troisème évidemment ce set
+[00:15:46] d'action euh bah ça a fait que et du
+[00:15:51] coup surtout on a entraîné les modèles à
+[00:15:53] faire plus de tool calling évidemment
+[00:15:54] voà et aussi les modèles on sont indexés
+[00:15:57] sur plus de tokens euh de code source
+[00:15:59] aussi ce qui était ce qui est petit à
+[00:16:02] petit parce qu'on s'est rendu compte
+[00:16:03] quand même globalement que il y avait
+[00:16:04] quand même
+[00:16:06] une industrie qui était pas disruptable
+[00:16:09] mais en tout cas qui pouvait être
+[00:16:11] énormément changé ou cl
+[00:16:12] c'est quand
+[00:16:14] énormément de codes, il faut le dire,
+[00:16:17] c'est c'est un peu méchant, mais
+[00:16:18] énormément de codes, bah c'est nul,
+[00:16:20] quoi. C'estàd que en fait 90 % des des
+[00:16:23] du boulot de de programmation dans le
+[00:16:25] monde, c'est pour ça que tu fais
+[00:16:26] beaucoup d'art sourcing, c'est des
+[00:16:28] outils internes d'entreprise et donc
+[00:16:30] toute et quand tu regardes le chiffre
+[00:16:32] notamment de d'outsourcing, de
+[00:16:34] développement principalement en Inde,
+[00:16:37] mais pas seulement, on parle de dizaines
+[00:16:39] de milliards par an, voire centaines de
+[00:16:40] milliards par an. Donc à ce moment-là,
+[00:16:42] ils sont rendus compte qu'en fait, il y
+[00:16:43] avait un vrai marché euh il y avait un
+[00:16:46] vrai business qui était un business à
+[00:16:48] avoir aujourd'hui. Et donc euh les les
+[00:16:51] entraînements des modèles ont ont pris
+[00:16:53] de plus en plus de tokens euh
+[00:16:55] d'entraînement sur euh sur du code
+[00:16:57] source. Euh et d'ailleurs c'est pour ça
+[00:16:59] que tout ce qui est euh JavaScript, tout
+[00:17:01] ce qui est Java.net,
+[00:17:04] c'est les choses qui ont été les plus
+[00:17:05] injectées dans dans les modèles parce
+[00:17:07] que c'est là où il y a tu as le plus de
+[00:17:09] de boulot à faire. Est-ce qu'ils
+[00:17:11] entraînent les données sur quoi ? Là, je
+[00:17:12] lisais à un moment, il disait que bon,
+[00:17:14] ils ont entraîné sur tout GitUp, tu
+[00:17:15] vois, tout le code open source un peu
+[00:17:16] disponible. Il y en a qui mélangent avec
+[00:17:18] les bases de code des entreprises
+[00:17:20] directement à l'interne. Mais il y a eu
+[00:17:21] un est-ce qu'il y a eu un un changement
+[00:17:23] ? Il y a eu un où est-ce qu'ils ont
+[00:17:24] trouvé tout le code un peu pour pour
+[00:17:26] faire les modèles ? Bah euh en fait tu
+[00:17:28] as quand même beaucoup de codes qui est
+[00:17:29] disponibles euh et et des grosses bases
+[00:17:32] de codes et puis surtout quand tu te
+[00:17:33] rends comptes sur sur Geitub ou sur les
+[00:17:35] projets open source, la quantité de code
+[00:17:37] elle est monstrueuse. Mais
+[00:17:39] mais la qualité sur si on prend
+[00:17:40] l'ensemble de tout gitub la qualité elle
+[00:17:42] Ouais mais attends c'est très simple
+[00:17:43] hein. Tu fais un filtre par nombre
+[00:17:44] d'étoiles hein. du tu du Ouais. [rires]
+[00:17:46] Après ce Non, mais après ce qui est
+[00:17:47] intéressant c'est que le modèle il peut
+[00:17:48] généraliser, tu vois. C'est enfin en
+[00:17:50] fait ce qui est ce qui est moi comme je
+[00:17:52] dis à chaque fois ce qui est fascinant
+[00:17:53] pour moi avec les H c'est que les H
+[00:17:56] c'est en fait les propriétés sont
+[00:17:57] émergentes donc bah plus de données tu
+[00:18:00] vois les propriétés émergent. Et ce qui
+[00:18:02] est assez fou aussi dans le cas des dans
+[00:18:04] le cas du code, c'est que tu as des
+[00:18:06] concepts qui en fait transcendent le
+[00:18:08] langage par exemple dans lequel ils sont
+[00:18:09] écrit et le modèle sait généraliser ses
+[00:18:11] concepts. Bah parce que bah si tu veux
+[00:18:13] on on retrouve les mêmes choses. Donc tu
+[00:18:15] as une forme de savoir euh qui peut se
+[00:18:17] transmettre d'un langage à l'autre et
+[00:18:19] donc en fait finalement c'est une sorte
+[00:18:21] de base de données.
+[00:18:21] Ouais. Donc en fait, il faut savoir en
+[00:18:23] fait, c'est que quand tu prends un
+[00:18:25] langage de programmation avant de le
+[00:18:27] transformer en en instruction machine
+[00:18:29] notamment, tu as une première passe de
+[00:18:31] qu'on appelle la passe la passe de
+[00:18:32] parsing qui te construit en fait un
+[00:18:35] arbre qu'on appelle l'AST qui est un
+[00:18:37] arbre syntaxique
+[00:18:38] abstract syntax
+[00:18:40] les anciens cours d'informatique
+[00:18:43] ce qui est important pour les gens bien
+[00:18:45] comprendre c'est que ça c'est une
+[00:18:48] représentation logique du code et ça en
+[00:18:50] fait ça transcende les langages Donc en
+[00:18:52] fait à partir du moment où tuentraînes
+[00:18:54] correctement que justement
+[00:18:57] l'entraînement, le renforcement fait
+[00:18:59] sortir des des propriétés au code, en
+[00:19:01] fait tu te rapproches un peu de de cette
+[00:19:03] de de ces concepts là et si tu es un
+[00:19:05] petit peu malin en fait tu tu vois des
+[00:19:07] choses qui sont multilangages. Et donc
+[00:19:08] ça ça te permet en fait notamment il y a
+[00:19:10] il y a beaucoup de choses qui font où tu
+[00:19:12] tu prédis et ça c'était avant l'IA, tu
+[00:19:14] prédis un AST, c'est-à-dire que tu fais
+[00:19:16] tu crées la logique et après tu dis bah
+[00:19:18] maintenant génère-moi le code qui
+[00:19:20] correspond euh à la logique. Et donc euh
+[00:19:23] tu peux aujourd'hui faire des trucs
+[00:19:24] vraiment cool avec ça.
+[00:19:25] Et puis il y a aussi un truc, il y avait
+[00:19:26] eu il y avait il y a eu deux étapes. Il
+[00:19:28] y a eu les partenariats avec Stack
+[00:19:30] Overflow euh quand Open Nia a acheté les
+[00:19:32] données à Stack Overflow, je crois que
+[00:19:33] c'était 120 millions, 170 millions, je
+[00:19:35] sais plus, mais une trop grosse somme
+[00:19:37] d'argent. euh pour acheter toute la
+[00:19:39] toute la code base entre guillemets
+[00:19:40] parce qu'en fait avec avant le vibe
+[00:19:42] coding, on allait sur Overflow, on
+[00:19:43] posait une question, on allait on
+[00:19:44] copiait le code, on copiercollit, on
+[00:19:46] essayait maintenant on vibe code. C'est
+[00:19:49] c'est c'est c'est ça où qui est moi que
+[00:19:50] je trouve qui est génial dans le cas du
+[00:19:52] dans le cas du code en particulier.
+[00:19:54] D'ailleurs juste sur le code, faut faut
+[00:19:55] voir selon les stades d'open le code
+[00:19:58] enfin les sujets code représentait dans
+[00:20:00] les dans les reports qu'ils ont fait je
+[00:20:01] quelques mois 3 % des requêtes. Donc on
+[00:20:04] aimaginer quand même le voilà le la part
+[00:20:07] du gâteau ailleurs. Mais sur les sujets
+[00:20:09] codes, là où l'Ail a toujours été bonne
+[00:20:11] mais comme les sujets de droit, comme
+[00:20:12] les sujets machin, c'est la
+[00:20:14] spécialisation de savoir généraliste.
+[00:20:16] J'ai un problème très précis avec machin
+[00:20:19] machin machin euh dans le monde de la
+[00:20:23] recherche avec un peu de chance
+[00:20:25] quelqu'un l'avait eu avant toi et donc
+[00:20:27] où tu arrivais où tu devais inférer
+[00:20:28] toi-même une une réponse là où c'est
+[00:20:30] merveilleux dans le cas du code c'est
+[00:20:31] que oui j'ai bien compris le problème
+[00:20:33] mais là j'ai cette particularité là
+[00:20:34] qu'il faut que tu tiennes compte
+[00:20:36] et c'est là où c'est magnifique. Alors
+[00:20:38] moi moi un moment enfin vous l'avez vu
+[00:20:39] sur Stack Overflow, il y a vraiment ce
+[00:20:40] graphe là qui est connu où on voit les
+[00:20:42] questions, on voit que ça commence à
+[00:20:43] descendre et quand tu chat JPT sort, on
+[00:20:45] voit vraiment que ça chute. Et
+[00:20:47] d'ailleurs ce qui est intéressant
+[00:20:48] aujourd'hui, c'est que tack Overflow
+[00:20:49] leur CEO a fait un poste, bah ils ont
+[00:20:51] plus de trafic du tout. Par contre, ils
+[00:20:53] revendent la code base aux entreprises
+[00:20:55] pour entraîner les modèles en interne.
+[00:20:56] En tout cas, c'est ce qu'il dit. Ouais.
+[00:20:58] Moi je note quand même que la courbe
+[00:21:00] elle a commencé sacrément à descendre
+[00:21:02] bien avant et la réponse c'est parce que
+[00:21:04] la communauté est toxique.
+[00:21:05] C'estàd qu'en fait c'était l'endroit où
+[00:21:06] tu allais toujours et puis petit à petit
+[00:21:08] il y a un vrai problème de gestion de
+[00:21:10] communauté. St overflow n'a jamais
+[00:21:11] travaillé là-dessus et donc tu arrivais
+[00:21:13] avec plein de questions. On prenait pour
+[00:21:14] un et
+[00:21:15] on te disait tu es un idiot tu comprends
+[00:21:17] rien à rien et c'est déjà répondu. Alors
+[00:21:20] qu'en fait souvent
+[00:21:20] ça s'appelait stage dot avant tu [rires]
+[00:21:22] vois. Ouais, mais sauf que c'était pas
+[00:21:23] un endroit Jotas pour avoir des réponses
+[00:21:25] à des questions. Euh et Stack Overflow,
+[00:21:27] tu regardes la courbe, ça fait quand
+[00:21:29] même un sacré moment et tu vois avant
+[00:21:31] l'arrivée de chat GPT, tu étais quand
+[00:21:32] même plus à moins de la moitié du pic.
+[00:21:35] Donc là, c'est sûr que li à les
+[00:21:37] assistants de code ont plié le game,
+[00:21:40] mais ils ont un problème qui est quand
+[00:21:42] même était un problème structurel qu'ils
+[00:21:44] n'ont pas investi parce que tu vois, ils
+[00:21:46] auraient été par exemple, c'est aurait
+[00:21:47] été les premiers à faire un assistant de
+[00:21:49] code, tu vois, quand les LM sont sortis.
+[00:21:51] Mais mais le C Tailwind là qui bah
+[00:21:52] justement j'allais Ouais, il y a il y a
+[00:21:54] le tuas je sais pas si tu as suivi là
+[00:21:56] mais en gros il y a le Tailwind donc ils
+[00:21:58] font le le framework de CSS. Ouais. Euh
+[00:22:02] qui est moi vachement bien en tout cas
+[00:22:04] j'aime beaucoup.
+[00:22:05] Euh ils ont ils ont viré 75 % de
+[00:22:09] ils étaient quatre. Ils étaient quatre.
+[00:22:10] Ils en ont viré trois sur qu mais ou non
+[00:22:12] c'est vraiment ça. Il y a 4 ans ils ont
+[00:22:13] viré 3
+[00:22:15] 75 % des salariés ont été virés. Mais en
+[00:22:17] gros pour pour dire que en fait si tu
+[00:22:19] veux les gens avant allaient sur leur
+[00:22:20] site pour voir la doc, ça pose même la
+[00:22:22] question de la valeur intrinsèque par
+[00:22:25] exemple dans le cas de Tailwin de
+[00:22:26] Tailwin puisque pour moi avant ingénieur
+[00:22:29] j'allais lire la doc, je choisissais mon
+[00:22:31] framework next ou n'importe quoi
+[00:22:33] d'ailleurs. Je choisissais mon
+[00:22:35] framework, je disais "Ah, je préfère
+[00:22:37] celui-ci à celui-ci, celui-ci me paraît
+[00:22:39] plus intéressant." Mais à la fin en fait
+[00:22:40] si c'est une IA qui génère mon website
+[00:22:43] ou peu importe bah en fait tailwind ou
+[00:22:45] n'importe quoi, ça devient une commodité
+[00:22:47] pour moi et j'ai même plus de rapport au
+[00:22:48] sujet. J'en ai presque un peu rien à
+[00:22:50] C'est ceux qui disent que Lia au fond va
+[00:22:51] éclaircir là où il y avait la valeur
+[00:22:52] quoi. Là où il y avait de la valeur.
+[00:22:54] Mais tu peux faire le tu peux faire le
+[00:22:55] parallèle. Le parallèle est fait avec
+[00:22:56] déjà Google. Euh moi, il y a beaucoup de
+[00:22:59] de trucs maintenant je charge plus sur
+[00:23:00] Google parce que c'est des besoins tous
+[00:23:01] les trucs de code, c'est des trucs
+[00:23:02] tellement contextuels à ce que je suis
+[00:23:04] en train de faire tellement précis que
+[00:23:06] Google bah best case tu vois, je passe
+[00:23:08] les deux prochaines heures à essayer de
+[00:23:09] trouver un truc remotely euh de comme
+[00:23:12] j'aimerais. Donc déjà bon, il y a ce ce
+[00:23:14] chose que je que je ne fais plus. Euh
+[00:23:17] mais ça pose la question en général
+[00:23:18] d'ailleurs du rapport qu'on a même même
+[00:23:20] au langage, tu vois, parce que
+[00:23:21] finalement le langage c'est un c'est un
+[00:23:23] outil pour faire euh est-ce qu'il est
+[00:23:25] adapté ? En tout cas, moi ça me pose la
+[00:23:27] question. Je me dis à un moment donné
+[00:23:28] euh mais dans mon cas vraiment moi c'est
+[00:23:31] pour le love of the game. Ouais, je
+[00:23:33] quand je fais ma bonne ligne de coach,
+[00:23:34] j'ai vraiment la pâte de l'artiste, tu
+[00:23:36] vois. Je me lève et je me dis ah tu vois
+[00:23:39] et et qui utilise le lia qui enfin qui
+[00:23:42] qui a dit là récemment dans un article
+[00:23:44] que oui, il a essayer de vibe coder un
+[00:23:45] truc et que
+[00:23:46] mais il l'a dit parce que il l'a dit
+[00:23:48] parce que il disait que Python il il
+[00:23:50] connaît rien et que
+[00:23:53] il disait pour un project, il l'a fait
+[00:23:54] mieux que ce qu'il aurait fait mais pour
+[00:23:55] un project mais il dit par contre Linux
+[00:23:57] on touche pas tu vois
+[00:23:58] mais c'est toujours le même sujet c'est
+[00:24:00] le code qui est un peu léger un peu plus
+[00:24:03] facile à faire où il y a moins de
+[00:24:05] technicité
+[00:24:06] qui m'apporter de la valeur. C'est le
+[00:24:07] thermomix de
+[00:24:08] Tu vois, je te donne un exemple. Nous,
+[00:24:09] on a on a on utilise un un truc pour
+[00:24:13] faire du tracing cycle par cycle euh sur
+[00:24:17] certains chips et l'outil pour afficher
+[00:24:20] si tu veux les traces. Donc là, on est
+[00:24:22] c'est pas des temps, tu vois, c'est
+[00:24:22] vraiment les cycles machin et donc il y
+[00:24:25] a même pas de cash mist rien, tu vois.
+[00:24:26] C'est vraiment juste les cycles. Et tu
+[00:24:28] vois, l'outil pour afficher ça était un
+[00:24:29] peu compliqué. Euh on a demandé, on a
+[00:24:32] donné un extrait du dump. On a dit à je
+[00:24:34] sais plus quel génère-moi un script qui
+[00:24:37] te convertissa en perfetto et ça a pris
+[00:24:40] peut-être un quart d'heure. Par contre
+[00:24:41] la valeur qu'on a eu euh du coup
+[00:24:44] d'afficher ces trace tu vois dans un
+[00:24:46] outil comme Perfecto ou d'ailleurs peu
+[00:24:48] importe
+[00:24:49] est bien plus grande. Et d'ailleurs ce
+[00:24:52] script honnêtement la façon dont il
+[00:24:54] écrit j'en ai rien à tu vois
+[00:24:55] c'est c'est un c'est un one shot. Je le
+[00:24:57] lance sur un dump ça prend 10 ou 5
+[00:25:00] secondes je m'en fiche pas 2 he par
+[00:25:02] contre. Euh mais par contre la valeur
+[00:25:04] que j'ai parce que Perfectetto est bien
+[00:25:06] plus avancé sur le display sur quand je
+[00:25:09] display, tu vois 10000 10000 span bah
+[00:25:13] mais ça ça tourne pas à 2 FPS et cetera.
+[00:25:17] Ça la valeur est énorme et nous a permis
+[00:25:18] de faire des choses qu'on aurait
+[00:25:19] simplement pas faites. Donc ça quand
+[00:25:22] même c'est incroyable. D'ailleurs, la
+[00:25:26] boîte qui fait le chips était là, merde,
+[00:25:27] trop bien. Donc là, là-dessus,
+[00:25:30] oui, clairement ça ça délivre la
+[00:25:32] maintenance. Par contre, si ce script
+[00:25:33] devait être un jour professionnalisé,
+[00:25:36] maintenu, il est évident qu'on le ferait
+[00:25:37] pas comme ça peut-être. Mais en tout
+[00:25:39] cas, pour valider la chose, ça nous a
+[00:25:41] quand même été très très intéressant. Et
+[00:25:43] et c'est pour moi c'est ça l'utilisation
+[00:25:45] numéro 1, c'est la page blanche.
+[00:25:48] Avant tu disais bah il faut que j'aille
+[00:25:49] me faire pour mon backend mon connecteur
+[00:25:51] à Stripe ou Stripe Builling, tu vois le
+[00:25:52] truc classique ou euh des équivalents
+[00:25:54] open source françaises qui existent. Euh
+[00:25:56] et euh tu commences et tu fais
+[00:25:59] quoi ? Tu vas regarder sur la
+[00:26:01] documentation, tuosees pas commencer
+[00:26:03] puis tu vois là il est 15h alors en fait
+[00:26:06] il faut que tu es une journée bien à 9h
+[00:26:08] pour pour te rentrer dans le truc. Donc
+[00:26:09] pendant 2 tr jours tu réfléchis,
+[00:26:11] tu vois. Tu Exactement. et tu regardes
+[00:26:13] la doc et cetera. Là, il est 16h30, tu
+[00:26:17] vas-y, tu vas et tu dis "Fais-moi un
+[00:26:18] connecteur pour Stripe." C'est vraiment
+[00:26:20] le truc des connecteurs pour Stripe,
+[00:26:22] c'est vraiment il faut aller regarder la
+[00:26:23] PAI en ligne. Tout est documenté, c'est
+[00:26:25] indexé comme il faut. C'est le truc en
+[00:26:27] 10 minutes, c'est fait toi. Et et c'est
+[00:26:29] vrai que
+[00:26:31] même si c'est pas bon comme code, c'est
+[00:26:32] pas grave. Il a il a cassé la barrière.
+[00:26:34] C'estàd que tu as la tu as la V1 et
+[00:26:36] après tu peux y aller
+[00:26:37] et tu rentres dans le flow plus vite du
+[00:26:39] coup parce que ça y est tu vois tout le
+[00:26:40] toutes les emmerdes ont été gérées pour
+[00:26:42] l'instant et puis ça ça compile. Est-ce
+[00:26:44] que ça fait l'arquête ? En plus, il te
+[00:26:45] fait tes tests unitaires directement.
+[00:26:47] Donc tu vois, est-ce que mon mon warf
+[00:26:49] stripe fonctionne ? Génial. Et tu vas Et
+[00:26:51] ça, c'est vrai que ça te fait gagner un
+[00:26:53] temps important
+[00:26:56] que je vais appeler de de
+[00:26:58] ouais de temps de cerveau. Ouais. Tu
+[00:27:00] vois de
+[00:27:01] de loer le contexte pour moi, c'est
+[00:27:02] vraiment faut s'y mettre, faut y aller.
+[00:27:04] Ouais, c'est ce qu'on appelait le flow,
+[00:27:05] quoi. C'est-à-dire entre j'ai le
+[00:27:07] problème et ça y est, je suis dans ma
+[00:27:08] boucle littérative ou là ça y est.
+[00:27:10] Et là, faut pas m'emmerder et là faut
+[00:27:11] pas me déconcentrer mon email. Voilà.
+[00:27:14] Mais mais tu es pas dans tu vois, tu es
+[00:27:15] pas dans du de l'algo compliqué, tu es
+[00:27:17] pas tu vois pour moi c'est là tu vois
+[00:27:19] l'exemple là qu'on utilise sur VLC. Donc
+[00:27:21] tu vois VLC pour donner une idée, c'est
+[00:27:23] un petit corps qui fait à peu près
+[00:27:24] 100000 lignes de C et après tu as plein
+[00:27:26] de modules, à peu près 500 modules. Mais
+[00:27:28] tu vois des sorties audio dans VLC, il y
+[00:27:29] en a une vingtaine. Tu en as trois sur
+[00:27:31] Mac, tu en as sur iOS et cetera. Et puis
+[00:27:33] souvent en fait on arrive, on doit
+[00:27:35] porter VLC sur une nouvelle plateforme
+[00:27:37] là. mon sujet là, c'est de voir si on
+[00:27:38] peut porter VLC sur Vega OS, le nouvel
+[00:27:41] OS d'Amazon qui est pour les les Fire TV
+[00:27:44] parce qu'ils ont quitté Android.
+[00:27:46] Bah ah
+[00:27:47] en fait, on a fait le truc il y a pas
+[00:27:49] très longtemps. Tu arrives, tu lui dis
+[00:27:51] bah voilà tous mes autres audio output
+[00:27:53] de VLC euh v là la documentation euh
+[00:27:58] système de Vega OS ou là c'était c'était
+[00:28:01] un notre OS. Cne-moi le truc. Et là, il
+[00:28:04] arrive en fait, il te dépile et même
+[00:28:06] chose, le code il est pas incroyable,
+[00:28:08] c'est pas ce que tu veux, mais au moins
+[00:28:11] en une demi-heure euh tu l'as fait. On a
+[00:28:13] fait une démo au CES et donc là, je vais
+[00:28:14] te montrer l'exemple et ça c'était
+[00:28:16] génial. On a fait une démo au COS. Je
+[00:28:17] partais le mardi qui doit être le 6. Le
+[00:28:20] lundi matin, je vais voir un des devin
+[00:28:24] d'une démo AV2 pour demain.
+[00:28:26] Ouais. OK. Mais je sais que le décodeur
+[00:28:29] AVM pour AV2, le décodeur la librairie
+[00:28:32] de référence euh
+[00:28:35] elle ressemble à la à la bibliothèque de
+[00:28:37] référence de AOM, de AV1. Euh le module,
+[00:28:40] il devrait être partagé. Voà le truc,
+[00:28:42] voilà les samples. Franchement, tu
+[00:28:44] penses que tu peux le faire ?
+[00:28:45] Franchement, il a dit, il a dit
+[00:28:47] "Adapte-moi le code de du décodeur AOM,
+[00:28:50] donc d'AV1 en AV2." Et en 1h15, le truc
+[00:28:55] était fait. En temps normal, ça nous
+[00:28:57] aurait pris
+[00:28:58] une bonne journée au bas mo je pense
+[00:28:59] plus parce que mentalement tu allais le
+[00:29:02] travail mental c'est 3 jours de taf. Là
+[00:29:03] en 2h c'était parti l'après-midi enfin
+[00:29:06] tu vois au déjeuner le truc était fini
+[00:29:08] tu vois alors que c'était le lundi matin
+[00:29:09] où tu étais weekly et cetera. Donc ça
+[00:29:11] c'est vraiment pour moi le le l'angoisse
+[00:29:13] de la page blanche et la connexion aux
+[00:29:16] API externes, aux bibliothèques
+[00:29:17] externes. Ça c'est génial.
+[00:29:19] Mais le secret c'est qu'en fait Lia elle
+[00:29:22] lit la doc. On dit souvent [rires]
+[00:29:25] elle écrit la doc elle écrit la doc elle
+[00:29:28] écrit les docis le fameux RTFM là read
+[00:29:30] the fucking manuel tu vois
+[00:29:31] mais tu sais moi moi le moi le truc à
+[00:29:33] chaque fois je démarre un nouveau truc
+[00:29:36] il y a quand même et je suis et et c'est
+[00:29:38] vrai qu'on sous-estime et je raisonne
+[00:29:40] beaucoup avec ce que dit JB étonnamment
+[00:29:43] c'est dans ce qu'on sous-estime c'est ce
+[00:29:44] côté ah non de Dieu il faut j'y aille tu
+[00:29:47] vois et en fait c'est pas maintenant
+[00:29:49] parce que là j'ai je dois manger avec
+[00:29:52] machin tu as toujours un truc truc et
+[00:29:53] donc en fait quand est-ce que je vais
+[00:29:55] avoir un bloc de 4h ininterrompu
+[00:29:57] euh sans un meeting derrière où
+[00:29:59] j'anticipe le meeting et tout
+[00:30:00] 1h du matin
+[00:30:01] voilà et donc exactement et donc du coup
+[00:30:04] ce côté de dire alors que si j'étais
+[00:30:06] déjà dans ma boucle littérative je
+[00:30:07] pourrais la quitter et y revenir mais ce
+[00:30:09] qui est long c'est d'y arriver et c'est
+[00:30:11] vrai que moi dans mon cas les me alors
+[00:30:13] pas pas partout pas surtout mais me
+[00:30:15] permet d'aller vite dans ma boule
+[00:30:16] littérative ou me dire écoute je sais
+[00:30:18] que tu vas pas le régler je sais machin
+[00:30:20] mais au moins pour les détails s'il te
+[00:30:22] plaît pour la grande partie des détails
+[00:30:23] qui qui ce qui me réclame l'énergie
+[00:30:25] mentale de de voilà de d'y aller.
+[00:30:28] règle-moi ça mais moi amène-moi au point
+[00:30:30] où je peux être dans ma boucle
+[00:30:31] littérative où je fais mon test, où je
+[00:30:33] fais mes mes bricoles et puis après mon
+[00:30:35] test va me donner le contexte qui va me
+[00:30:37] permettre après de prendre le recul et
+[00:30:39] après évidemment que je vais aller
+[00:30:40] bricoler et que voilà
+[00:30:41] voà et moi justement donc étape 2 euh
+[00:30:44] refactor tu fais une première version
+[00:30:46] et là tu dis bon écoute cette fonction
+[00:30:47] là et tu lui dis tiiquement la fonction
+[00:30:49] je veux que tu la coupes en deux
+[00:30:50] coupe-moi les trucs enf tu vois et donc
+[00:30:52] là je fais vraiment cette partie
+[00:30:54] réarchitecture bah du code du fichier
+[00:30:57] pour que faut que ça ça matche comment
+[00:31:00] moi je le ferais. Et et donc pour moi
+[00:31:04] c'est vraiment là la limite du vraiment
+[00:31:06] du du purbe coding. C'est pour ça que
+[00:31:07] j'aim
+[00:31:08] C'est ça exactement. Je vois où tu vas.
+[00:31:09] Ouais.
+[00:31:12] Un assistant de code, c'est un très bon
+[00:31:15] stagiaire et c'est comme ça qu' faut le
+[00:31:18] voir et c'est comme ça que je vois.
+[00:31:19] C'est quelqu'un qui va te faire ces
+[00:31:21] tâches là, qui va te faire la première
+[00:31:23] version. C'est pas lui qui va te
+[00:31:24] réfléchir euh aux algos complexes. C'est
+[00:31:26] pas lui qui va réfléchir à la big
+[00:31:28] picture, à l'architecture, euh comment
+[00:31:31] tu fais tes paquet réseau. Je parle tout
+[00:31:32] de suite sur Kyber. Euh mais tu vois, tu
+[00:31:35] vas lui donner une tâche, il va être
+[00:31:36] capable, il a il arrive, il a déjà 20
+[00:31:38] exemples euh 20 exemples de trucs
+[00:31:41] existants et il va le faire relativement
+[00:31:42] bien. Et si tu utilises bien tes
+[00:31:43] assistants de code, en fait, ça fait
+[00:31:44] trois qu ça gè. Mais ça veut dire et ça
+[00:31:47] c'est pour moi le problème numéro 1,
+[00:31:49] c'est que ce sont des outils qui sont
+[00:31:51] géniaux pour des seiors. C'est les gens
+[00:31:54] qui ont 10 ans de code derrière eux qui
+[00:31:57] se sont déjà tapés euh toutes les toutes
+[00:32:01] les erreurs. Tous les mecs qui ont déjà
+[00:32:03] eu ou les nanas qui ont déjà eu le
+[00:32:04] problème de toutes les les problèmes de
+[00:32:07] sécurité d'appeler les API Airs, les
+[00:32:09] CSRF, les OSP et cetera, enfin tout tous
+[00:32:12] les les cors, les machins et cetera en
+[00:32:14] fait.
+[00:32:15] Si toi tu as vu ces problèmes là, en
+[00:32:17] fait, tu es capable de dire "Attends,
+[00:32:19] mais là fais attention à ça, il va te
+[00:32:20] dire "Ah oui tiens, j'ai oublié de
+[00:32:21] m'occuper de des des de ces télécores,
+[00:32:23] j'ai oublié de et cetera." Alors que de
+[00:32:25] base, si tu vraiment tu dis vibe code,
+[00:32:27] bah ça devient vite du code pas
+[00:32:32] incroyable. Alors quand c'est un petit
+[00:32:33] site web quasiment statique, c'est très
+[00:32:36] simple mais quand ça commence à être des
+[00:32:38] base compliqué, c'est assez dangereux.
+[00:32:39] Moi ce que j'aime bien moi le le mon
+[00:32:41] modèle mental là-dessus c'est que il a
+[00:32:43] énormément de connaissances mais il est
+[00:32:44] il est il est pas très intelligent.
+[00:32:45] Enfin on a quand même besoin de
+[00:32:47] comprendre ce qu'on fait ce qui se passe
+[00:32:49] mais comme il a beaucoup de
+[00:32:50] connaissances bah il peut nous aider à
+[00:32:52] comprendre du coup. Et moi par exemple
+[00:32:54] tu vois en ce moment on fait des gros
+[00:32:56] patchs euh dans LLVM et tout euh bah tu
+[00:32:59] vois tu débarques en plus sur un truc
+[00:33:01] bon bref des chips un peu spéciaux et
+[00:33:03] tout si tu as pas de contexte comment tu
+[00:33:06] démarres ? Et donc le fait de démarrer
+[00:33:07] avec une question très haut niveau et
+[00:33:09] puis lui du coup il découvre, il connaît
+[00:33:11] la code base que c'est quand même voilà
+[00:33:13] l'VM
+[00:33:15] et on arrive comme ça à aller à un
+[00:33:17] niveau de compréhension qui fait que je
+[00:33:19] peux lui donner
+[00:33:21] des choses à faire. Des fois il les fait
+[00:33:23] bien, des fois il les fait mal et puis
+[00:33:24] mais ça m'empêche pas de comprendre. Par
+[00:33:26] contre je gagne un temps monstrueux
+[00:33:28] parce que l'alternative c'est quoi ?
+[00:33:29] C'est que la personne en face qui a
+[00:33:31] écrit le code, elle soit dispo pour me
+[00:33:32] répondre. déjà que je la connaisse si
+[00:33:34] tentait enfin donc ça le ce côté un
+[00:33:37] petit peu accélération de la
+[00:33:39] compréhension évidemment cette
+[00:33:41] compréhension elle valide parce que moi
+[00:33:42] aussi j'ai mon contexte et que voilà
+[00:33:43] quand on parlait tout à l'heure de
+[00:33:44] calling convention je sais ce que c'est
+[00:33:46] et que ce type là il est mal vectorisé
+[00:33:49] et que du coup ça fait une assertion
+[00:33:50] dans l'VM bon bah tu vois il faut
+[00:33:52] comprendre ce qui se passe. Mais ça
+[00:33:54] c'est quand même
+[00:33:55] Ouais mais mais justement et donc ça
+[00:33:56] c'était mon point, c'est qu'en fait faut
+[00:33:58] faire attention, c'est que c'est très
+[00:33:59] bon pour les pour les pour les senior
+[00:34:02] mais ça va changer un peu la formation
+[00:34:05] notamment
+[00:34:07] des des écoles en fait qui sont des
+[00:34:09] écoles de de qui t'apprennent vraiment à
+[00:34:11] pisser du code. Désolé de l'expression
+[00:34:13] mais c'est un peu ça, c'est que là
+[00:34:17] l'IA va être capable de pisser du code
+[00:34:18] pour toi. Donc il va falloir revenir aux
+[00:34:19] fondamentaux. il va falloir comprendre
+[00:34:21] ce qui se passe dansateur, comprendre ce
+[00:34:23] que c'est un OS et et donc je pense que
+[00:34:25] c'est un peu difficile, c'est que ça ça
+[00:34:27] veut dire que tu vas rentrer dans un
+[00:34:29] côté un peu plus intellectuel, un peu
+[00:34:32] plus archi, un peu plus comprendre un
+[00:34:34] ordinateur, comprendre l'OS pour devenir
+[00:34:37] des bons développeurs. Sinon, tu vas
+[00:34:38] être juste des vibe codeurs. Et et je
+[00:34:40] pense que malheureusement beaucoup
+[00:34:42] beaucoup d'entreprises vont juste
+[00:34:43] vouloir avoir des des singes qui codent.
+[00:34:46] Ouais. Après l'opportunité c'est que
+[00:34:48] Lia, elle t'aide aussi à comprendre des
+[00:34:49] choses que dans un modèle un peu plus
+[00:34:53] éducatif, tu vois, elle peut t'aider à
+[00:34:54] comprendre bah tiens, c'est quoi un sis
+[00:34:56] call, c'est quoi une calling convention,
+[00:34:58] tu vois.
+[00:34:59] Ouais, mais il faut il faut il faut
+[00:35:00] malheureusement et ça de toute façon,
+[00:35:01] mais ça c'est pas juste dans le code,
+[00:35:03] mais ça c'est mon avis, c'est il faut
+[00:35:04] avoir une fois mangé le problème dans la
+[00:35:07] tête pour le comprendre.
+[00:35:08] Oui, c'est un peu
+[00:35:09] c'est tu vois par exemple moi quand j'ai
+[00:35:11] créé euh mes sociétés, les premières,
+[00:35:14] c'est moi qui ai fait la compte à la
+[00:35:15] main. Je vous déconseille de faire ça
+[00:35:17] mais c'est génial de le faire une fois.
+[00:35:19] Tu le fais 3 mois après tu arrêtes. Tu
+[00:35:21] tes premières fiches de payes
+[00:35:23] bien posé cette question après tu tu
+[00:35:25] peux le déléguer. Tu as un comptable et
+[00:35:26] cetera mais au moins tu sais tu sais ce
+[00:35:28] que tu demandes aux autres. Et là le
+[00:35:30] problème c'est que si tu formes trop
+[00:35:31] vite
+[00:35:31] fais le palais. Ouais
+[00:35:33] si tu te formes trop vite au vibe coding
+[00:35:34] très très tôt bah en fait tu codes pas
+[00:35:36] assez quoi.
+[00:35:37] C'est le fameux article assez connu mais
+[00:35:39] c'est plus pour les start-up mais ça
+[00:35:40] s'applique à tout de Paul Gram là. Do
+[00:35:41] things that down scale. Faites des
+[00:35:43] choses qui ne passent pas.
+[00:35:44] Ah bah si parce que dans l'article dans
+[00:35:46] l'article dans l'article il le dit avant
+[00:35:48] d'automatiser avant d'essayer de passer
+[00:35:49] à l'échelle il dit faites-le à la main
+[00:35:51] voyez les procès.
+[00:35:53] Ouais mais il le dit aussi pour
+[00:35:54] s'adapter mieux au project market fit.
+[00:35:56] Bah bah si tu veux pour comprendre ce
+[00:35:57] qui se passe en fait avant d'automatiser
+[00:35:59] généraliser le concept
+[00:36:00] avant d'automatiser avant de scaler faut
+[00:36:01] avoir compris toutes les tous les enjeux
+[00:36:04] les subtilités parce queune fois que tu
+[00:36:05] vas passer à l'échelle ou que tu vas
+[00:36:06] automatiser tu auras plus la main dessus
+[00:36:08] et tu comprendras plus ce qui se passe
+[00:36:09] dans la machine tu vois. Et et pour moi
+[00:36:10] ça c'est important c'est que l'avantage
+[00:36:12] c'est que tu vas pas avoir besoin
+[00:36:14] d'affaire autant de langages de
+[00:36:15] programmation différents. Tu as fait un
+[00:36:17] C, tu as fait du Typescript et tu as
+[00:36:18] fait un langage vectoriel
+[00:36:20] scalaire ou fonctionnel ou un autre type
+[00:36:22] de langage. LIA va t'aider parce que tu
+[00:36:24] vas pouvoir passer d'un langage à
+[00:36:25] l'autre beaucoup plus facilement puisque
+[00:36:27] tu as pas besoin de d'avoir compris tous
+[00:36:30] les détails de les subtilités du C++ ou
+[00:36:34] du REST. Mais par contre, il faut bien
+[00:36:36] avoir conceptualiser les choses sinon tu
+[00:36:38] vas te faire aspirer et tu vas pas et
+[00:36:41] surtout tu vas faire des codes base qui
+[00:36:43] vont devenir immaintelables et c'est ça
+[00:36:44] le risque.
+[00:36:45] Bah justement, il y avait un poste sur
+[00:36:46] Linkin de Julien Mangard qui déplorait
+[00:36:48] que là à 42 on apprend plus le C, on
+[00:36:51] fait full pyon quoi.
+[00:36:52] C'est c'est et et pour moi c'est une
+[00:36:54] erreur fondamentale, c'est que beaucoup
+[00:36:58] trop d'écoles écoutent trop les
+[00:37:00] entreprises. Or, les entreprises en
+[00:37:01] fait, elles ont elles ont elles ont pas
+[00:37:04] elles ont comme objectif de régler leurs
+[00:37:06] problèmes à court terme. Or, pour faire
+[00:37:07] une vraie carrière en en développement,
+[00:37:10] malheureusement ou heureusement, il faut
+[00:37:13] comprendre. Et bah, c'est vrai que le sa
+[00:37:15] c'est quand même bah c'est pas agréable,
+[00:37:18] c'est pas mais c'est simple. Le truc
+[00:37:21] c'est que il y a un sens qui est plus
+[00:37:23] facile que l'autre et une fois que la
+[00:37:24] feuille elle est pliée, c'est plus
+[00:37:26] difficile de déplier la feuille que tu
+[00:37:28] vois de la replier ailleurs. Si tu c'est
+[00:37:30] plus facile de de d'apprendre le pyon
+[00:37:32] quand tu as fait du C que l'inverse
+[00:37:35] parce que il y a des habitudes que tu as
+[00:37:37] pris, il y a des manières de penser que
+[00:37:38] tu as tu que tu as que tu as acquises
+[00:37:40] que tu dois défaire parce que on
+[00:37:42] t'introduit des nouveaux concepts dont
+[00:37:44] Python se se fout. Donc moi, je déplore
+[00:37:47] euh je comprends pourquoi ça se passe.
+[00:37:49] Je déplore par contre le côté euh mais
+[00:37:50] d'une manière générale un peu euh group/
+[00:37:54] giga courttermiste
+[00:37:56] parce que en fait je je le déplore pas
+[00:37:57] parce que c'est par mon goût mais je le
+[00:37:58] déplore parce que l'alternative est
+[00:38:02] marginalement plus chère euh pour un
+[00:38:05] résultat moyen, même souvent aussi court
+[00:38:08] terme euh bien plus grand. Donc en fait,
+[00:38:10] tu vois, c'est dommage de niveler comme
+[00:38:12] ça.
+[00:38:12] Ouais. Et et surtout moi ce que je je
+[00:38:13] déplore et ça je je m'en suis pas mal
+[00:38:15] plaint et à 42 et à Épitech euh voir
+[00:38:18] même un peu à Epita, il y a il y a
+[00:38:21] vraiment un manque de ce qu'on appelle
+[00:38:23] les cours d'architecture des
+[00:38:24] ordinateurs. Comment un ordinateur
+[00:38:26] fonctionne euh parce qu'en fait ou
+[00:38:29] comment un système d'exploitation
+[00:38:30] fonctionne ? C'est qu'est-ce qui se
+[00:38:32] passe quand tu passes d'un programme à
+[00:38:33] l'autre ? Tout ce qui est calling
+[00:38:35] convention, tout ce qui est la stack,
+[00:38:38] tout ce qui est user space, kernel mode,
+[00:38:40] ce sont des choses que très très peu de
+[00:38:42] gens connaissent. Et en fait, tu tu te
+[00:38:44] rends compte que c'est des choses que tu
+[00:38:46] as même pas toi appris en cours, tu les
+[00:38:47] as pris par intérêt.
+[00:38:50] Alors, en fait, ces choses-là
+[00:38:52] soutendent beaucoup de de de choses et
+[00:38:56] et c'est très intéressant parce que
+[00:38:58] pendant très longtemps, les programmes
+[00:39:00] étaient ce qu'on appelait CPU bound,
+[00:39:01] donc c'était limité par
+[00:39:02] C'est ce que j'allais j'allais y venir.
+[00:39:03] Ouais.
+[00:39:04] par
+[00:39:04] compute bound ou memory bound. Ouais.
+[00:39:06] C'estàd IO bound, pardon,
+[00:39:08] limité par la puissance du CPU. Et puis
+[00:39:11] principalement dans les 20 dernières
+[00:39:12] années, 25 dernières années,
+[00:39:14] ouais 20 dernières années, on est devenu
+[00:39:16] limité par l'io. dire soit les accès
+[00:39:19] réseau à internet parce que tu fais en
+[00:39:21] fait tu passes ton temps à faire des des
+[00:39:22] calls une API
+[00:39:25] sur internet soit par rapport au disques
+[00:39:28] qui sont donc en fait les entrées
+[00:39:29] sorties et en fait ça change pas mal et
+[00:39:31] c'est tout ce qui a été programmation
+[00:39:32] asynchrone à sync et tout ça c'est qu'en
+[00:39:35] fait en fait tu attends la réponse de
+[00:39:36] quelqu'un et donc en fait la façon dont
+[00:39:38] tu fabriques ton logiciel est différent
+[00:39:42] et aujourd'hui notamment avec Lia c'est
+[00:39:44] la première fois où on est un moment
+[00:39:46] maintenant on est mémor Bound, tu vois
+[00:39:48] le le
+[00:39:48] mais compute bound aussi. On est revenu
+[00:39:50] dans le monde dans l'ancien monde. Si tu
+[00:39:52] ne dessincd là, tu sais c'est fameux
+[00:39:54] c'est
+[00:39:55] mais en fait
+[00:39:58] comprendre ce que c'est de la mémoire
+[00:40:00] c'est difficile quand quand j'essaie
+[00:40:02] quand j'explique la location mémoire je
+[00:40:03] me rappelle le sait c'est juste un accès
+[00:40:06] juste un accè je rappelle quand même
+[00:40:08] pour tous nos auditeurs qui savent on
+[00:40:10] parle quand même des registres qui sont
+[00:40:12] une type de mémoire qui sont des
+[00:40:13] mémoires lac du L1 du L2 du L3 la moitié
+[00:40:17] ils ont pas entendu parler de ça ensuite
+[00:40:18] tu parles de ce que tu appelles la
+[00:40:19] location qui est donc la mémoire qui de
+[00:40:21] fait la la RAM et puis ensuite après ta
+[00:40:24] RAM en fait tu as ton stockage local euh
+[00:40:28] et puis en fait ton SSD et puis en fait
+[00:40:30] souvent du stockage distant. Et quand tu
+[00:40:32] regardes les ordres de grandeur, mais
+[00:40:35] c'est flippant, c'estàd que l'accès à un
+[00:40:36] registre, on est dans de la nanose,
+[00:40:39] l'accès un stockage S3 euh en clown euh,
+[00:40:44] tu es à euh
+[00:40:45] quasiment centaines de millisecondes 100
+[00:40:47] mondes quoi, du 01 seconde. Donc en fait
+[00:40:49] tes ordres de grandeur, c'est du 10
+[00:40:51] puissance 8, c'est monstrueux. tu as
+[00:40:53] glacier 3 jours.
+[00:40:54] Ouais, mais sauf que si tu le sais pas,
+[00:40:55] si on t'a jamais dit, bah tu comprends
+[00:40:57] pas comprendre tout ce qui est ce qu'on
+[00:40:59] appelle vraiment aujourd'hui personne
+[00:41:00] travaille avec de la mémoire, on
+[00:41:01] travaille tous en mémoire virtuelle.
+[00:41:04] Comprendre le système de la mémoire
+[00:41:05] virtuelle, des TLB, du MMU, de qu'est-ce
+[00:41:08] qui se passe parce alloer 4 Go de RAM,
+[00:41:10] des page fault et tout. Ouais.
+[00:41:12] Tu peux tout le monde sait enfin la
+[00:41:14] plupart des développeurs savent que
+[00:41:15] c'est ce que c'est une sec fault. Mais
+[00:41:17] quand tu leur demandes ça veut dire quoi
+[00:41:18] ? Ils sont la plupart ne savent pas te
+[00:41:19] dire que c'est une segmentation fault,
+[00:41:21] c'est-à-dire que tu allais récupérer une
+[00:41:24] partie de la mémoire qui est pas à toi.
+[00:41:25] Mais tu dis mais comment c'est possible
+[00:41:26] ? Comment je peux avoir de la mémoire
+[00:41:26] qui est pas à moi ? Parce qu'en fait tu
+[00:41:27] travailles dans un espace qui est
+[00:41:29] virtuel. Le but c'est pas de comprendre
+[00:41:31] tout ça pour pour le podcast. on est
+[00:41:33] beaucoup trop loin pour pour mais
+[00:41:34] l'important c'est que on va devoir
+[00:41:36] revenir aux fondamentaux et que
+[00:41:39] notamment les écoles euh d'ingénieur
+[00:41:42] informatique et de techniciens
+[00:41:44] informatique doivent quand même revenir
+[00:41:46] aux fondamentaux parce que justement la
+[00:41:48] la valeur ajoutée des de codé du Typrip,
+[00:41:50] elle va être beaucoup plus faible ou du
+[00:41:51] Python et malheureusement
+[00:41:53] pour moi, il faut il faut commencer par
+[00:41:55] le C ou par l'assembleur, je m'en moque
+[00:41:57] mais le C c'est c'est une bonne idée
+[00:41:59] pour comprendre
+[00:42:02] ce qui se passe. parce que c'est quand
+[00:42:03] même
+[00:42:04] of all languages de fait tu regardes
+[00:42:06] tous les langages sont euh presque tous
+[00:42:09] les langages sauf les langages
+[00:42:11] fonctionnels vois Steve qui fait une
+[00:42:12] tête
+[00:42:14] non parce que moi je me disais même tu
+[00:42:15] vois moi j'ai eu plus de facilité à
+[00:42:17] apprendre l'assembleur qu'à apprendre le
+[00:42:18] C parce que l'assembleur c'est bête et
+[00:42:19] méchant un truc à chaque fois
+[00:42:22] à cause de la gestion de les mémoires
+[00:42:23] euh entre autres mais tu vois en fait
+[00:42:27] c'est il se passe une chose par ligne et
+[00:42:29] donc en fait il y a bien ce côté ce côté
+[00:42:32] pas à pas. Après, bon, on va parler que
+[00:42:33] l'assembleur c'est aussi une
+[00:42:34] abstraction, donc il se passe plein de
+[00:42:36] choses, mais le le le truc c'est que
+[00:42:39] parce que moi j'ai un problème, c'est
+[00:42:40] que tu vois je le j'ai du mal à
+[00:42:43] apprendre conceptuellement. Euh, j'aime
+[00:42:45] bien apprendre en pratique et donc si
+[00:42:47] j'ai pas un besoin, ça me fait chier
+[00:42:49] quoi. Et donc et donc pour faire simple,
+[00:42:51] tu vois ce que j'aimais bien avec
+[00:42:52] l'assembleur, c'était que bah rapidement
+[00:42:55] ah bah oui d'accord, j'ajoute, tu vois,
+[00:42:58] un chiffre à un paramètre et puis je
+[00:43:00] retourne ou je fais un 6 call. Ouais,
+[00:43:02] mais il te manque quand même il quand
+[00:43:03] même il te manque quand même en
+[00:43:04] assembleur la location mémoire, tu vois
+[00:43:06] l'équivalent du Malo. Même si tu l'as
+[00:43:08] sous
+[00:43:09] Oui. Oui. Oui. Mais du coup, si tu veux,
+[00:43:11] c'est un pour moi c'était un dans ce
+[00:43:13] sens-là, ça a été plus facile. Ouais.
+[00:43:15] Euh tu vois par exemple les dans le cas
+[00:43:17] quand j'ai appris comme tout le monde,
+[00:43:18] tu vois, les pointeurs bah sur le coup,
+[00:43:20] c'était un peu jusqu'à ce que je
+[00:43:21] comprenne où les pointeurs sans
+[00:43:22] fonction, tu vois. Mais moi par exemple
+[00:43:24] les pointurs sans fonction je les ai
+[00:43:25] compris grâce bah simplement en voyant
+[00:43:27] le code d'assembleur, j'ai dit "Ah bah
+[00:43:28] c'est oui". Bah oui,
+[00:43:29] bah c'était ton son troll au début,
+[00:43:30] c'était épitec
+[00:43:32] ingénieur pas ingénieur quoi. Voilà,
+[00:43:33] c'est ça c'est ça. Il y a un qui
+[00:43:35] conceptualise, il y en a un qui fait
+[00:43:37] directement quoi. En fait, c'est c'est
+[00:43:39] effectivement je pense que il va falloir
+[00:43:41] que les écoles
+[00:43:43] de qui se disent technicien
+[00:43:45] informatique, moi je les appelle
+[00:43:46] ingénieur informatique, fasse un peu
+[00:43:47] plus de théorie et un tout petit peu
+[00:43:49] moins de pratique parce que l'IA va
+[00:43:52] faire la pratique dans la vraie vie et
+[00:43:55] bah en fait tu as plus tu as plus
+[00:43:57] vraiment de valeur ajoutée à prendre
+[00:43:58] toute la STD quoi. Disons que le gap il
+[00:44:00] est il est pas, tu vois, quand tu
+[00:44:02] regardes un petit peu si tu veux, il est
+[00:44:04] pas énorme
+[00:44:05] et surtout [rires] ça fera des
+[00:44:06] ingénieurs
+[00:44:08] bien plus efficace. Travailler sur
+[00:44:10] l'abstraction. Alors ça c'est vrai que
+[00:44:11] et et ça pour moi le le problème
+[00:44:14] fondamental c'est que en fait les maths
+[00:44:16] sont relativement mal enseignés au lycée
+[00:44:19] et en fait tu finiscée sans avoir fait
+[00:44:21] de maths hein. Parce que en vrai
+[00:44:23] moi je fais des maths, je fais STI. Il y
+[00:44:25] avit des maths cit pas des maths.
+[00:44:26] Oui mais non mais contrairement
+[00:44:28] contrairement centralien c'est ça. Tu as
+[00:44:30] vu ça un peu
+[00:44:31] c'est pas ça c'est qu' en prép on te on
+[00:44:33] t'amène à des questions qui avant
+[00:44:35] s'appelait les maths modernes. C'est
+[00:44:37] vraiment tout ce qui est les gestions de
+[00:44:38] groupes d'anneaux de de d'ensemble qui
+[00:44:41] sont des des c'est vraiment la première
+[00:44:43] fois où tu fais un travail d'abstraction
+[00:44:45] et ça c'est totalement enlevé du lycée
+[00:44:48] et c'est gênant parce que en fait au
+[00:44:49] lycée on te fait quasiment fais ton
+[00:44:51] intégrale ce qui est vraiment le truc le
+[00:44:52] moins intéressant. tu tu fais ton
+[00:44:54] intégration par partie, tu fais ces
+[00:44:56] choses qui sont quasiment de
+[00:44:57] l'application, mais la partie vraiment
+[00:44:59] match utile pour l'informatique,
+[00:45:01] c'est-à-dire espace vectoriel,
+[00:45:03] c'est-à-dire abstraction,
+[00:45:05] c'est postb quoi.
+[00:45:06] C'est postback. Et ça c'est très gênant
+[00:45:08] parce que
+[00:45:08] on dérive,
+[00:45:09] on dérive on dérive en terme de mat. On
+[00:45:12] dérive en terme de mat. Moi j'avais une
+[00:45:13] question sur votre stack de code
+[00:45:15] assistant.
+[00:45:16] Votre stack de code assistant moi hyper
+[00:45:18] les outils, ce que vous utilisez ou pas
+[00:45:20] ? En fait, moi je passe ma vie dans le
+[00:45:22] terminal, pas l'éditeur, mais je passe
+[00:45:24] ma vie dans le terminal. J'ai jamais
+[00:45:25] réussi à me faire à Cloud Code ou à
+[00:45:28] Codex les CLI. Pour une raison simple,
+[00:45:31] c'est que pour moi, c'est pas l'endroit
+[00:45:32] où ça doit vivre. Pour moi, ça doit
+[00:45:33] vivre dans mon éditeur parce que c'est
+[00:45:35] lui qui a le contexte de ce que je fais.
+[00:45:36] Alors, la CLI, le comment le terminal a
+[00:45:40] le contexte de l'exécution de ce que
+[00:45:42] j'essaie de tester. Je parle bonbon cas,
+[00:45:44] hein. Donc moi, aujourd'hui, ma stack,
+[00:45:46] mon éditeur, c'est Z. Euh j'ai je suis
+[00:45:49] resté longtemps sur j'ai jamais réussi à
+[00:45:50] me faire à Vim. Je suis un IMAX, je suis
+[00:45:53] un enfant d'imax avec l'épitec, voilà,
+[00:45:55] par capillarité. Mais euh donc j'ai fait
+[00:45:57] beaucoup d'imax dans ma dans ma
+[00:45:59] jeunesse. Mais euh
+[00:46:01] tu es toujours jeune, t'inquiète pas.
+[00:46:02] Ouais, j'espère. Et du coup, j'ai j'ai
+[00:46:05] tous mes potes étaient à fond sur Vim.
+[00:46:06] Donc j'ai j'ai évidemment plusieurs fois
+[00:46:08] testé Vim. J'ai jamais réussi à m'y
+[00:46:10] faire à mon grand désarrois d'ailleurs
+[00:46:12] parce qu'ils ont l'air tous de kiffer
+[00:46:14] euh parce que moi après je suis un
+[00:46:15] enfant aussi de Visual Studio. Donc si
+[00:46:16] tu veux moi le fauteuil une fois que tu
+[00:46:17] as goûté au fauteuil, c'est dur de
+[00:46:18] retourner sur le tabouret. Euh là où
+[00:46:21] Vim, on va te dire si si un tabouret
+[00:46:22] c'est confortable. Ouais la souffrance
+[00:46:23] est une bonne chose. Euh je trollle mais
+[00:46:26] non du coup je suis resté pas mal de
+[00:46:28] temps sur du coup VS Code et puis euh
+[00:46:32] puis j'ai testé Z et puis du coup voilà.
+[00:46:33] Et donc là aujourd'hui en terme d'Apilot
+[00:46:35] comme end un moment donné je vais pas
+[00:46:37] payer au token. Donc on a avec ZML, on
+[00:46:40] paye pour tout le monde un abonnement
+[00:46:42] copilot et donc mon en fait Z, il a une
+[00:46:45] intégration native et donc en fait il ça
+[00:46:47] lui permet en fait aussi de donner le
+[00:46:48] contexte à quand il veut aller chercher
+[00:46:50] dans du code et cetera. Et donc en fait,
+[00:46:52] j'ai un peu un mix de j'ouvre la
+[00:46:54] codebase que je veux creuser
+[00:46:57] dans Z et je voilà, je demande alors
+[00:46:59] suivant les jours le modèle JMY voilà
+[00:47:02] Codex tu tu fais un peu ton marché de
+[00:47:05] modèle
+[00:47:05] mais principalement dans mon cas dans
+[00:47:06] mon cas Z et je vais même jusqu'à lui
+[00:47:08] donner aussi en mode agent je lui dis
+[00:47:10] bah écoute pour builder le code c'est
+[00:47:12] comme ça et donc il fait tourner le code
+[00:47:14] c'est assez bien foutu après j'ai voilà
+[00:47:16] on a des gens ici qui font du Vim avec
+[00:47:18] des des des plugins ou même du VS Code,
+[00:47:23] pareil des pareil des plugins et on a
+[00:47:24] des gens aussi qui font du CLI euh du cl
+[00:47:27] du cloud code ou ou du ou du codex. Mais
+[00:47:30] moi principalement, c'est vraiment pour
+[00:47:31] l'exploration, un peu d'écriture de
+[00:47:33] code, beaucoup de suggestions dans
+[00:47:35] l'inline, ça j'aime beaucoup. Euh et
+[00:47:37] puis enfin les trucs chiants. Tiens,
+[00:47:39] j'ai riacto ce truclà, j'ai rajouté un
+[00:47:42] allocator machin, je sais qu'il y en a
+[00:47:44] partout, s'il te plaît règle-moi le truc
+[00:47:46] parce que en fait à coup de contrôle D,
+[00:47:48] ça va pas bien se passer quoi.
+[00:47:49] Et toi, tu as une petite
+[00:47:50] l'inverse. Euh donc moi, je fais que du
+[00:47:53] Vim. Euh je suis tombé dedans il y a 20
+[00:47:56] ans, je suis toujours sous Vim. J'ai
+[00:47:58] quasiment aucun plugin dans Vim, j'ai
+[00:47:59] juste le plugin Cags.
+[00:48:01] Vim ou Vim ou Néo Vim ?
+[00:48:02] Non non, Vim Vim Vim. D'accord.
+[00:48:04] Ah ouais, Vim Vim, hein, vraiment euh
+[00:48:06] Vim Vim. Euh le plugin c'est tags de et
+[00:48:09] quasiment c'est tout et j'utilise euh
+[00:48:11] principalement les les CLI euh euh cloud
+[00:48:16] qui et euh et Codex. Jamais de copilot,
+[00:48:19] euh de toute façon, ça c'est un peu je
+[00:48:21] suis un peu allergique à tout ce qui est
+[00:48:22] GitUP, donc
+[00:48:25] vraiment pas copilot.
+[00:48:28] En général, mon défaut sur tout ce qui
+[00:48:31] est langage compilé euh c'est cloud et
+[00:48:35] tout ce qui est web c'est Codex. Donc
+[00:48:38] GPT en fait euh que je fais et euh soit
+[00:48:43] c'est vraiment dans la console à côté,
+[00:48:45] soit c'est dans le Vim où je lui demande
+[00:48:48] en plugin directement en fonction de ce
+[00:48:50] que je fais. Quand je fais du web, c'est
+[00:48:52] principalement de de du CLI et quand je
+[00:48:54] fais plutôt du C ou du Zig, c'est plutôt
+[00:48:57] directement dans dans Vim.
+[00:48:59] Moi moi j'ai j'ai
+[00:49:00] Et attends et attends euh et
+[00:49:01] dernièrement euh on teste Devstral euh
+[00:49:04] demistral et ça c'est assez cool.
+[00:49:06] On m'en a dit énormément de bien.
+[00:49:07] Alors testé encore mais
+[00:49:08] pour être très honnête hein. Deathstral
+[00:49:10] 1 c'était
+[00:49:11] médiocre. Euh Deathstral 2 qui est donc
+[00:49:14] basé sur Mistral 3. Euh franchement le
+[00:49:17] gap il est incroyable. On est, je vais
+[00:49:18] pas dire qu'on est au niveau Claude,
+[00:49:20] mais on enfin tu vois le gap, il a été
+[00:49:22] il a été bring
+[00:49:24] qui qui Ouais,
+[00:49:26] ça va, je vais pouvoir le faire tourner
+[00:49:27] chez moi. Et ça, pour moi c'est un c'est
+[00:49:29] un c'est un changement radical.
+[00:49:32] Et donc, je suis très très fan de
+[00:49:34] Deathstral 2. J'espère que Deathstral 3,
+[00:49:36] je vais pouvoir me dire bah enlever
+[00:49:38] Claude Code, en tout cas enlever Codex
+[00:49:40] et avoir une tour une tour chez nous qui
+[00:49:43] font du token pour toute la pour toute
+[00:49:46] la société. Tu parles deal, tu parles
+[00:49:47] aussi le tu parles du modèle mais tu as
+[00:49:49] vu ils ont aussi leur CL Mistral Vibe.
+[00:49:51] Ouais, d'accord. Et surtout pour le
+[00:49:52] pouvoir le faire tourner euh tu vois,
+[00:49:54] j'ai j'ai
+[00:49:55] Ouais, tu as tout ce qu'il faut quoi.
+[00:49:56] J'ai du token parce que le but quand
+[00:49:58] même pour moi, c'est que tout ça ça
+[00:49:59] tourne en local sans avoir C'est pas une
+[00:50:02] question de coût, c'est une question
+[00:50:03] j'ai pas envie de
+[00:50:04] Ouais, je suis d'accord. J'ai pas envie
+[00:50:05] que tout tout la valeur de ma société
+[00:50:09] euh soit euh en tout cas écoutée par euh
+[00:50:13] par l'extérieur. J'ai juste un point
+[00:50:15] aussi que je voulais rajouter qui est un
+[00:50:16] petit peu différent. J'utilise beaucoup
+[00:50:18] Lia pour générer de la doc.
+[00:50:20] Oui.
+[00:50:21] Euh et surtout
+[00:50:22] parce que parce que on est d'accord que
+[00:50:23] écrire la doc c'est très chiant. Surtout
+[00:50:26] surtout en fait on a beaucoup de doc,
+[00:50:27] c'est encore du d'oxygène et cetera et
+[00:50:30] les syntaxes elles sont pas belles alors
+[00:50:31] que quand même
+[00:50:31] c'est encore du d'oxygène. Bah
+[00:50:33] j'ai encore plein de doc en d'oxygène
+[00:50:34] que j'écris et en fait parce que je suis
+[00:50:37] maintenur de plein de petits projets
+[00:50:38] open source, tout est en C maison plus
+[00:50:40] d'oxygène, je dois avouer, il te le
+[00:50:42] fait, il vérifie ta doc, il fait pas
+[00:50:45] d'erreur, tu as pas de tipo, la saxe,
+[00:50:48] elle est bonne et je dois avec ça,
+[00:50:49] j'utilise beaucoup. Moi, je host une
+[00:50:50] conférence qui s'appelle AI the Doc qui
+[00:50:51] s'appelait API the Doc mais qui est
+[00:50:52] devenu AI the Doc. Et il y a un dicton,
+[00:50:54] enfin le thème de cette année c'était
+[00:50:57] euh avant fallait avoir une doc euh non,
+[00:51:00] vu que les développeurs lisent pas la
+[00:51:01] doc, vu que les développeurs lisent pas
+[00:51:02] au peu la doc, c'était pas grave d'avoir
+[00:51:04] une doc qui était pas fondamentalement à
+[00:51:06] jour, même si on sait que c'est
+[00:51:06] extrêmement important, mais il disait
+[00:51:08] maintenant que Lia lit la doc, la
+[00:51:09] doc faut qu'elle soit à jour plus que
+[00:51:11] jamais. Je
+[00:51:12] Mais mais mais c'est c'est un c'est un
+[00:51:13] vrai point. surtout pas laisser les
+[00:51:14] anciennes versions doc en ligne.
+[00:51:16] Exactement. Parce qu' alors là les
+[00:51:18] premières versions de de de opus euh il
+[00:51:22] te donnent des fonctions en fait elles
+[00:51:23] existent plus, elles sont des préquêtes,
+[00:51:25] ça correspond pas tu vois tu sais
+[00:51:27] c'était indexé sur des trucs qui
+[00:51:29] s'étaient arrêté en 2022 tu vois et donc
+[00:51:31] il y avait eu deux versions majeures euh
+[00:51:33] ça et donc ça c'est très important. et
+[00:51:35] euh écrire des tests euh notamment
+[00:51:37] écrire des tests euh parce que test
+[00:51:40] unitaire moi j'en écris pas beaucoup
+[00:51:41] parce que c'est pas très utile pour
+[00:51:42] notre cas mais beaucoup de textes end
+[00:51:44] toend euh rajouter. Une fois que tu as
+[00:51:46] fait l'architecture de test, rajoute
+[00:51:48] rajoute en tu vois tu l'as fait une
+[00:51:49] fois, vas-y rajoute-moi 10 tests sur euh
+[00:51:51] tous ces cas-là et il y va. Euh tu vois,
+[00:51:53] c'est pareil plutôt que de réfléchir à
+[00:51:55] comment tu vas faire les tests, il y va
+[00:51:57] et donc tu te jettes dans le bain et
+[00:51:59] après tu vas essayer d'apprendre à
+[00:52:00] nager, tu vois. Et ça euh c'est quand
+[00:52:02] même utile.
+[00:52:03] Moi j'ai vu j'ai donc on des gens qui
+[00:52:05] font du Vibe coding enfin de
+[00:52:06] l'assistance paria. Bon ils font du TDD
+[00:52:08] donc ils disent "Génère-moi les tests
+[00:52:09] avant de générer le code." Bon mais j'ai
+[00:52:10] vu aussi du common driven development.
+[00:52:13] Il dit "Gère-moi les commentaires, fais
+[00:52:15] je fais-moi toute la liste des
+[00:52:16] commentaires parce que le le selon eu
+[00:52:19] le le c'est plus facile à lire des
+[00:52:20] commentaires en langage naturel que du
+[00:52:22] code." Donc il fait "Fais-moi tous les
+[00:52:23] commentaires du code que tu aurais fait
+[00:52:25] si tu veux comme ça je j'interprète les
+[00:52:26] commentaires et et ensuite je te demande
+[00:52:28] de générer le code mais je fais à partir
+[00:52:29] des commentaires".
+[00:52:30] ça ressemble quasiment à mon à mon point
+[00:52:32] MD, je sais pas si vous avez vu mais
+[00:52:35] c'est le créateur de Redis qui a en fait
+[00:52:38] il a eu un truc intéressant. Il a
+[00:52:39] demandé en fait donc il interagissait
+[00:52:41] avec je crois que c'était Claude et il a
+[00:52:44] demandé au fur et à mesure du pendant le
+[00:52:47] truc qu'en fait l'Icrive
+[00:52:50] un un fichier
+[00:52:52] en fait de ce qui s'était passé du plan.
+[00:52:54] Et euh il y a deux trucs intéressants,
+[00:52:56] c'est que lui ça lui disait des fois
+[00:52:57] quand elle se plantait, il allait
+[00:52:58] corriger dans ce fichier là. Mais aussi
+[00:53:01] c'est un truc, j'ai on a quelqu'un chez
+[00:53:02] nous qui fait ça beaucoup. Euh il a des
+[00:53:05] AI de planning et des AI d'exécution et
+[00:53:08] en fait il va les différencier. Donc il
+[00:53:09] va utiliser un modèle pour faire le
+[00:53:10] plan. Donc donc le truc, il va aller
+[00:53:13] chercher les trucs machin, il va générer
+[00:53:14] un plan et après il va donner ce planl à
+[00:53:16] une autre un autre modèle qui lui se se
+[00:53:19] débrouille plutôt bien plutôt mieux.
+[00:53:20] Moi, j'ai pas fait ça sur du code, mais
+[00:53:22] c'est vrai que moi je suis souvent deux
+[00:53:23] IR, une qui génère, une qui vérifie ce
+[00:53:25] que l'autre a fait.
+[00:53:26] C'est chouette he quand même bien. Non,
+[00:53:29] moi j'ai une question sur le le
+[00:53:31] disposable software. Il y a une en fait
+[00:53:32] il y a donc il y a beaucoup
+[00:53:34] d'architectes qui commencent à se dire
+[00:53:36] au fond on a fait des applis pour toute
+[00:53:37] l'enterprise, tu vois les business
+[00:53:39] application puis disait maintenant avec
+[00:53:40] le vibe coding ou le code assisté par
+[00:53:42] hier ça coûte tellement pas cher de
+[00:53:43] faire une app pour un besoin. Il disait
+[00:53:45] au fond donc vous rappelez il y avait
+[00:53:46] tout shadow it là tu vois des f
+[00:53:50] mais justement ils ne veulent pas le
+[00:53:52] maintenir
+[00:53:52] en fait. C'est un peu le tôt ou
+[00:53:55] c'est comme en fait ça dépend si c'est
+[00:53:56] un script de migration.
+[00:53:58] Oui.
+[00:53:58] Tu vois c'est comme du perle tu le fais
+[00:54:00] pas de problème ou en ruby. Mais c'est
+[00:54:01] des c'est du right ones read never.
+[00:54:04] Non mais je vais je vais donner
+[00:54:04] l'exemple le plus bête que j'ai vu en
+[00:54:06] entreprise. Le gars il veut transcrire
+[00:54:08] un PDF en texte. Il veut transcrire un
+[00:54:10] PDF. Il va sur internet PDF transcriptor
+[00:54:13] PDF translator machin bidu.
+[00:54:15] Après il est souligné que si fait pg
+[00:54:16] installe PDF to texte. Ça marche. Mais
+[00:54:18] voilà. Non mais je t'ai dit je t'ai dit
+[00:54:20] on est dans le monde de l'entreprise. On
+[00:54:22] est dans le monde de l'entreprise. Le
+[00:54:23] gars il sait pas coder. Euh il a pas
+[00:54:25] Linux et si tu veux il cherche une
+[00:54:28] application entre les malware de 01.net
+[00:54:30] là les machins bidules. Bon il a pas le
+[00:54:31] droit de télécharger son truc. Qu'est-ce
+[00:54:33] qu'il dit ? Il vipe code l'application
+[00:54:35] comme ça il a son truc il le fait puis
+[00:54:36] le le logiciel est ajouté. Je te le fais
+[00:54:38] en très court sur ce convertisseur de
+[00:54:40] PDF. Tu vois
+[00:54:40] mais c'est l'usage qui est intéressant.
+[00:54:41] C'est qui qui est important si c'est
+[00:54:43] pour one shot c'est pas grave. Mais
+[00:54:44] c'est pour ça disposable quoi. C'est le
+[00:54:45] logiciel Kleinex quou
+[00:54:46] Oui mais Oui mais le truc c'est qu'un
+[00:54:47] logiciel c'est pas pareil d'avoir un one
+[00:54:50] shot que d'avoir quelque chose que tu
+[00:54:51] utilises du moment où tu te mets à
+[00:54:52] l'utiliser avec fondamentalement tu vas
+[00:54:55] avoir une maintenance. Ça c'est
+[00:54:56] fondamental et donc le réutiliser
+[00:54:58] non mais tu vois son il va avoir une
+[00:55:00] mise à jour de je sais pas quoi son PDF
+[00:55:02] tout tex évidemment il va utiliser
+[00:55:03] plusieurs fois il va le réutiliser dans
+[00:55:04] 6 mois et là c'est là c'est là que les
+[00:55:06] probl mais
+[00:55:06] il va le régénérer
+[00:55:08] alors si il est capable de justement
+[00:55:10] d'être suffisamment sérieux pour dire je
+[00:55:12] vais le régénérer oui mais j'y j'y crois
+[00:55:14] pas j'y crois peu c'est dire que
+[00:55:16] effectivement il y a il y a du cas
+[00:55:17] notamment des scripts de migration des
+[00:55:19] choses qui sont très contextuelles. Oui,
+[00:55:21] il y a des besoins mais la plupart du
+[00:55:23] code enterprise 90 % c'est des
+[00:55:26] applications internes métiers qui ont
+[00:55:28] besoin de toute façon ce qu'on dit ce
+[00:55:29] qu'on dit moi ce que je dis tout le
+[00:55:30] temps depuis tu vois depuis 10 ans en
+[00:55:33] tout cas que je gère des gens c'est
+[00:55:35] écrire c'est facile hein ce qui est dur
+[00:55:37] c'est enfin ce qui en tout cas écrire
+[00:55:38] créer du code c'est facile.
+[00:55:40] Ce qui te met dedans, ce qui te tue
+[00:55:42] c'est de maintenir le code. On est
+[00:55:43] d'accord
+[00:55:43] tu vois. Et on on on paraît un peu ça
+[00:55:46] paraît un peu abstrait même ça me
+[00:55:48] paraissait moi abstrait étant étant
+[00:55:50] étant dev junior. Sauf que moi j'ai vu
+[00:55:51] le drag en tout cas j'ai vu le le vent
+[00:55:53] de face que ça génère quand dans la même
+[00:55:55] journée tu dois dire à un dev qui a fait
+[00:55:57] une cathédrale écoute il y a ce problème
+[00:55:59] très très très bas niveau dans ton truc
+[00:56:01] et ce problème causé par ce problème
+[00:56:03] très très haut niveau et aujourd'hui il
+[00:56:05] faut que tu me fixes les deux. Je vois
+[00:56:06] les regards qu'ils font et je vois la
+[00:56:08] réponse et moi le regard que je faisais
+[00:56:10] aussi. Donc la maintenance c'est quand
+[00:56:12] même le truc et le problème du de la
+[00:56:14] vibe enfin en tout cas de de l'IA pour
+[00:56:16] ça c'est est-ce qu'elle peut faire
+[00:56:18] potentiellement elle peut faire ça ? Le
+[00:56:19] problème c'est que dans la durée, tu
+[00:56:21] fais que de la correction et à un moment
+[00:56:23] donné bah ça devient très instable. En
+[00:56:26] tout cas, quand tu t'abstraites de
+[00:56:27] comprendre, donc tout le retour, il faut
+[00:56:30] comprendre et donc il va falloir
+[00:56:32] retourner à la compréhension de ce que
+[00:56:34] tu fais et faire moins finalement de de
+[00:56:37] d'écrire du code un peu mais il y a
+[00:56:38] toute une gamme de disposable software
+[00:56:40] qui va exister et c'est tant mieux. Mais
+[00:56:41] justement et la tendance un peu du
+[00:56:42] personal software, je me rappelle c'est
+[00:56:44] Salomon Solomon Heikes là qui disait
+[00:56:46] dans une séquin il disait il y avait des
+[00:56:48] fonctions pour faire un cerc, il y avait
+[00:56:49] des fonctions tu vois assez simples pour
+[00:56:51] arriver afficher un truc à l'écran un
+[00:56:52] peu quoi.
+[00:56:52] Oui mais après tu vois que c'était quand
+[00:56:54] même un truc d'oby c'estàd dans le sens
+[00:56:55] où ça il y avait quand même une un côté
+[00:56:57] tu tu le fais pour toi parce que tu as
+[00:56:59] un besoin après tu veux le partager.
+[00:57:01] L'idée du personal software tu vois
+[00:57:02] l'idée de on va coder les trucs pour
+[00:57:03] nous-même nos propres applis. ça a
+[00:57:05] disparu parce qu'il fallait apprendre à
+[00:57:06] coder, tu vois, pendant 30 ans, il
+[00:57:07] fallait savoir coder pour faire le truc
+[00:57:08] et là, on retrouve des gens qui sont
+[00:57:10] capables de faire une appli pour
+[00:57:11] eux-mêmes, tu vois.
+[00:57:12] Oui, c'est très mais tu sais après moi
+[00:57:14] je pense JB, ils peuvent comprendre
+[00:57:16] aussi
+[00:57:17] non pas en amont, mais ils peuvent aussi
+[00:57:18] comprendre en Aval.
+[00:57:18] Nous, notre directeur juridique qui a
+[00:57:20] qui est un peu geek, je vous jure, il
+[00:57:22] c'est devenu un vibe dev. Mais c'est
+[00:57:24] trop bien.
+[00:57:24] Mais mais et mais mais par contre pas
+[00:57:26] Vib en mode juste je fais le prompt et
+[00:57:27] j'attends. Il va vérifie dans les
+[00:57:29] fichiers, il modifie, il fait des
+[00:57:31] promptes, il fait du coup. Ça veut dire
+[00:57:32] ça veut dire que le dev de qui de qui
+[00:57:34] qui devienne dev entre guillemets avant
+[00:57:36] c'était euh c'était la cause enfin
+[00:57:38] c'était la c'était en c'était en amont.
+[00:57:40] Bah moi il y a plein de gens qui peuvent
+[00:57:41] devenir dev aussi en aval. Non
+[00:57:43] mais et je dis il fait c'est pas du
+[00:57:44] personnel. Oui mais c'est pas du
+[00:57:45] personnel tu vois. C'est c'est dans ta
+[00:57:47] c'est déjà tu tu es déjà dans des outils
+[00:57:48] qui vont être utiles pour toute ta
+[00:57:49] société. C'est juste que tu permets et
+[00:57:52] ça c'est bien, tu permets à des gens qui
+[00:57:54] euh ont une compétence métier forte de
+[00:57:57] revenir dans la tech. Et ben écoutez,
+[00:57:59] pour 2026 euh coder ou vibe coder, ben
+[00:58:01] je pense qu'on a la réponse. Euh ça va
+[00:58:03] coder, ça va vibe coder selon vos
+[00:58:05] capacités, quoi. Et pour tout le monde,
+[00:58:06] en fait, hein, vraiment pour tout le
+[00:58:07] monde. Euh du full vibe coding à euh de
+[00:58:10] l'assistant euh plus ou moins euh euh
+[00:58:13] velu. Mais euh moi, mon point, c'est
+[00:58:14] qu'il faut falloir retourner un peu plus
+[00:58:16] proche des fondamentaux pour comprendre
+[00:58:18] et mieux guider ton ton stagiaire, quoi.
+[00:58:21] Moi, j'attends. Je sais que ça va
+[00:58:23] arriver donc, mais je suis tellement à
+[00:58:24] fond, j'attends le fait de le faire avec
+[00:58:26] la voix, faire chier tout le monde dans
+[00:58:28] l'open space. Mais c'est pas grave parce
+[00:58:29] que moi je suis tellement feignant, tu
+[00:58:31] vois.
+[00:58:31] Steve, on va le mettre dans une box.
+[00:58:34] Écoute, non c'est pas ça. J'attends,
+[00:58:36] j'attends tellement parce que moi taper
+[00:58:37] un prom, ça me fait chier. Euh donc moi
+[00:58:40] je suis I'm so here for it. Comme on
+[00:58:42] dit. Ça rappelle le chercheur qui avait
+[00:58:44] lu le rapport sur les l'utilisation de
+[00:58:46] chat GPT 400 million d'utilisateurs et
+[00:58:47] il dit au fond
+[00:58:50] Lia, ça te permet juste de taper plus
+[00:58:51] vite et du coup j'en profite, c'est un
+[00:58:53] message pour toi Nel. Vite parce que
+[00:58:55] j'en ai besoin. Donc s'il te plaît voilà
+[00:58:57] moi j'ai hâte. Ça marche. Ben écoutez
+[00:58:59] euh on espère que ça vous a plu.
+[00:59:01] N'hésitez pas à vous abonner, à mettre
+[00:59:03] un pouce bleu si vous avez aimé la vidéo
+[00:59:04] pour nourrir l'algorithme, à mettre des
+[00:59:06] commentaire sur vous, comment est-ce que
+[00:59:07] vous gérez coder, vibe coder, quels sont
+[00:59:09] vos outils, vos assistants ? Est-ce
+[00:59:10] queil y a des choses que vous ne vibe
+[00:59:11] codez pas et que vous voulez rester en
+[00:59:13] pur code ou au contraire, est-ce que
+[00:59:14] vous autorisez euh l'aide de l'IA ?
+[00:59:17] Voilà. Ben écoutez, c'était à la French.
+[00:59:18] Merci. Et à la semaine prochaine.
+[00:59:20] De toute façon, je vais je peux te dire,
+[00:59:22] moi quand j'ai fait le calcul, si tu es
+[00:59:23] à 100 cas en France, c'est l'équivalent
+[00:59:26] d'un salaire de 350 K à San Francisco et
+[00:59:30] à et à New York.
+[00:59:31] Sounds about right. Ouais, c'est fois.
+[00:59:33] Mais dans la distribution, dans la
+[00:59:35] goienne, quand tu as des trucs out of
+[00:59:37] distribution genre tu te casses la jambe
+[00:59:39] au saloperie, tu vois, c'est pas c'est
+[00:59:40] pas le même chose. Si du coup, tu fais
+[00:59:41] 350k machin à partir puisque du coup tu
+[00:59:44] es taxé à 42 %. tax accès à 42 % sur les
+[00:59:46] plus hautes tranches. Donc euh 42, ça
+[00:59:48] fait 140.

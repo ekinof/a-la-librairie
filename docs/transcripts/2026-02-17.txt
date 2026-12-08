@@ -1,0 +1,2394 @@
+Comprendre les SLM (Small Model Language) avec Anastasia Stasenko
+https://www.youtube.com/watch?v=wirmd5kCWok
+
+[00:00:00] Bienvenue dans la French. Encore merci
+[00:00:02] pour tous vos commentaires, encore merci
+[00:00:04] pour tout votre support. On est vraiment
+[00:00:05] très content de voir que la communauté
+[00:00:07] euh aime beaucoup ce qu'on fait. Et on
+[00:00:09] revient avec un format que vous avez
+[00:00:11] beaucoup apprécié, c'est le format
+[00:00:12] Pionnier et Pionnière de la tech. Euh
+[00:00:14] cette fois-ci, on a un invité ou une
+[00:00:16] invitée secrète. Voilà, on va essayer de
+[00:00:17] le de deviner qui c'est ensemble et on
+[00:00:20] va le faire bien sûr avec avec Steve et
+[00:00:22] JB.
+[00:00:23] Bonjour. Bonjour. On va parler d'IA, de
+[00:00:26] LM grand modèle de langage, on va parler
+[00:00:28] de SLM, de petit modèle de langage. Donc
+[00:00:30] voilà, c'est un épisode vraiment où on
+[00:00:31] va découvrir cet aspect de la recherche
+[00:00:34] et où est-ce qu'on en est au niveau de
+[00:00:35] l'état de l'art sur ces sujets. On va
+[00:00:36] parler de données synthétiques, enfin
+[00:00:37] vraiment des choses qui font vraiment le
+[00:00:39] cœur le cœur de l'IA mondial aujourd'hui
+[00:00:41] avec ben l'une des meilleures du monde.
+[00:00:43] Ah, j'ai dit déjà son genre là
+[00:00:47] peut-être peut-être un indice peut-être
+[00:00:49] c'est pour les pist pour brouer les
+[00:00:51] pistes. C'est ça. C'est parti.
+[00:01:08] On va le refaire à la Julien Le Per si
+[00:01:10] vous rappelez. Allez, on repart
+[00:01:12] làdessus.
+[00:01:12] Mais est-ce que tu penses que tout le
+[00:01:13] monde sait qui est Julien Le Per
+[00:01:14] ? Ouais, ouais, ouais.
+[00:01:16] Non, mais on m'a dit en commentaire,
+[00:01:18] qu'il [rires] devrait aller voir en
+[00:01:20] commentaire. Quelqu'un a dit "Pourquoi
+[00:01:21] il y a jamais de ballon à question pour
+[00:01:22] un champion ? parce que Julien le perce
+[00:01:25] en commentaire, on a des on a des bons
+[00:01:27] on a [rires] je rappelle le jeu en
+[00:01:29] quatre points tr points de points ou un
+[00:01:31] point selon si vous trouvez plus ou
+[00:01:32] moins rapidement qui est notre invité.
+[00:01:35] Allez donc pour quatre points indice
+[00:01:38] chez vous.
+[00:01:40] Je suis une chercheuse française et
+[00:01:42] entrepreneuse dans l'IA générative et je
+[00:01:44] figure de l'excellence académique
+[00:01:45] française. Je suis issu de l'école
+[00:01:47] normale supérieure Hulm hein. Pas
+[00:01:49] cachant pas Lyon Hulm. C'est plus
+[00:01:51] cachant.
+[00:01:51] Ça s'appelle plus cachant.
+[00:01:52] Ça s'appelle Oris.
+[00:01:53] Ça s'appelle Orsais. Bon ben voilà.
+[00:01:54] [rires] Euh le NS Hulm. Euh et là où
+[00:01:57] d'autres se contentent de scraper le
+[00:01:58] web, moi j'applique la rigueur des
+[00:02:00] humanités numériques à l'ingénierie des
+[00:02:02] données. Je suis la preuve que la
+[00:02:03] recherche fondamentale est le premier
+[00:02:05] maillon de lia générative. Donc là on
+[00:02:06] est vraiment dans le cœur et notamment
+[00:02:08] je suis coautrice de deux papiers de
+[00:02:10] recherche. Le premier c'est sur la
+[00:02:12] première famille de langage de modèles
+[00:02:14] de langage entraîné directement sur des
+[00:02:16] données ouvertes des open data. Donc ça
+[00:02:17] c'est un premier papier de recherche et
+[00:02:19] le deuxème papier de recherche, je suis
+[00:02:20] co-autrice d'un papier sur la plus
+[00:02:22] grande collection de données éthiques
+[00:02:24] pour l'entraînement des LLM. Pour le
+[00:02:26] pré-entraînement des LM donc deux
+[00:02:27] papiers de recherche publiés 4 points.
+[00:02:30] Ahais
+[00:02:30] c'est dur hein. C'est toujours dur hein.
+[00:02:32] Le
+[00:02:32] moi je pense que 4 points je l'aurais
+[00:02:33] pas.
+[00:02:34] Je je j'aurais pas j'aurais peut-être le
+[00:02:37] le sujet général mais je mais je
+[00:02:38] l'aurais pas. Si vous l'avez en quatre
+[00:02:39] points, vous le mettez dans les
+[00:02:41] commentaires si vous savez qui c'est.
+[00:02:42] Allez on part. Je suis une contributrice
+[00:02:44] majeure à la recherche en open science
+[00:02:46] sur les pipelines de pré-entraînement.
+[00:02:48] Je suis co-autrice de papiers techniques
+[00:02:50] qui définissent les standards actuels de
+[00:02:51] la curation de données tells que Comin
+[00:02:53] Corpus et des spécialisés comme tel que
+[00:02:56] Medical Commons, French public domain,
+[00:02:58] newspaper dataset et cetera. J'ai
+[00:03:00] copiloté la création de dataset massif
+[00:03:03] audité et nettoyé démontrant par A + B
+[00:03:05] dans les benchmark techniques que la que
+[00:03:07] la qualité des tokens prévaut sur la
+[00:03:08] quantité brute remettant en cause le
+[00:03:10] dogme aveugle des scaling low.
+[00:03:13] Là c'est trois points.
+[00:03:14] Ça c'est velu là. Là ça commence à être
+[00:03:17] on rentre dans le cet.
+[00:03:18] J'aurais j'aurais quelques noms.
+[00:03:20] C'est une pionnière hein. C'est une
+[00:03:21] pionnière donc voilà faut y aller quoi.
+[00:03:24] Allez pour deux points.
+[00:03:25] Alors pour deux points on y va.
+[00:03:28] Je suis lauréate avec mon équipe du
+[00:03:29] concours des créations d'entreprises
+[00:03:31] liées à la recherche en 2025 ILAB et je
+[00:03:35] suis spécialiste des données
+[00:03:36] synthétiques permettant l'émergence des
+[00:03:37] SLM, c'estàdire les Small Language
+[00:03:39] Models, ultra spécialisé qui battent les
+[00:03:42] géants généralistes comme alors ça c'est
+[00:03:44] mon préféré baguette au tron fantastique
+[00:03:47] que j'ai promu récemment au CS de Las
+[00:03:50] Vegas et ça avec succès. Ça c'est pour
+[00:03:53] deux points. Moi j'aurais eu C'est bon.
+[00:03:55] Ouais tu aurais eu beton. C'était voilà
+[00:03:57] de toute façon c'est à la French he
+[00:03:58] baguette au tron.
+[00:03:59] Ouais mais c quand même fantastique.
+[00:04:00] Bientôt croissante au tron
+[00:04:01] croissant [rires]
+[00:04:04] peint ou chocolatin attention on crée
+[00:04:07] unchisme dans l'écosystème. Allez si
+[00:04:09] vous l'avez pas il nous reste un dernier
+[00:04:11] point. Je suis la condatrice et la CEO
+[00:04:12] de Playas un laboratoire de recherche
+[00:04:14] devenu start-up qui fournit aujourd'hui
+[00:04:16] l'infrastructure cognitive et les jeux
+[00:04:18] de données souverains pour entraîner les
+[00:04:19] prochaines I français européennes et
+[00:04:21] mondiales. Mon prénom est Anastasia. Mon
+[00:04:23] nom St et fini par Senko. Je suis je
+[00:04:27] suis je suis
+[00:04:28] Anastasia Steno.
+[00:04:36] Bienvenue Anastasia.
+[00:04:37] Bienvenue.
+[00:04:38] Salut.
+[00:04:38] Merci. Ben écoute, ouais, merci beaucoup
+[00:04:40] d'être venu. Euh on t'a cité plusieurs
+[00:04:42] fois dans le podcast dans les épisodes
+[00:04:44] précédents, notamment qu'on parlait de
+[00:04:45] dia, open source, vraiment open source,
+[00:04:48] de jeux de données éthique et donc on se
+[00:04:50] pouvait pas ne pas t'inviter parce que
+[00:04:52] bah avec Playas, c'est en partie euh une
+[00:04:55] partie de votre mission principale,
+[00:04:56] c'est de nettoyer un peu tout ça quoi.
+[00:04:58] Oui, on est allé assez loin franchement,
+[00:05:00] je pense qu'on peut le dire parce que
+[00:05:02] bon bah c'est quoi l'IA finalement open
+[00:05:04] source ? On peut parler des poids
+[00:05:06] ouverts, donc des open weights. Donc bon
+[00:05:09] bah les développeurs enfin les labs
+[00:05:11] mettent quelque part des modèles et vous
+[00:05:14] pouvez utiliser des poids et du coup
+[00:05:15] soit-disant c'est ouvert. Mais sauf
+[00:05:17] qu'en fait il y a un truc qui définit ce
+[00:05:19] que c'est réellement un modèle d'IA et
+[00:05:21] davantage enfin un modèle d'IA génératif
+[00:05:22] c'est bien le set d'entraînement. C'est
+[00:05:24] le set de donner son corpus. Enfin
+[00:05:26] j'aime bien le mot corpus en fait. un
+[00:05:27] peu plus enfin voilà, il me fait un peu
+[00:05:30] plus penser à ce qu'il y a réellement
+[00:05:32] dedans, enfin c'est tous ces textes, les
+[00:05:34] nuances et cetera.
+[00:05:35] Euh et ben en fait c'est vrai que quand
+[00:05:37] on a commencé en 2024, il y avait
+[00:05:39] quasiment pas en fait d' réellement open
+[00:05:42] source à se voir en fait des modèles
+[00:05:44] donc qui étaient publiés avec à la fois
+[00:05:47] leur côte d'entraînement mais aussi les
+[00:05:49] dates sur lesquels ils étaient
+[00:05:50] entraînés. Donc là c'est déjà un peu la
+[00:05:52] première la première chose par rapport à
+[00:05:54] laquelle on s'est révolté, on va dire.
+[00:05:56] Bah non,
+[00:05:56] il me semblait qu'il y avait euh alors
+[00:05:58] corrige-moi hein, je je me défer euh
+[00:06:01] bien sûr. Il me semblait qu'il y avait
+[00:06:02] Bloom je crois qu' avait euh alors en
+[00:06:04] France mais
+[00:06:05] tu as tout à fait raison. Bloom aussi
+[00:06:08] GPT Neo X de l'ail qui était vraiment
+[00:06:11] des pionniers sur le sujet et en fait
+[00:06:14] bah là peut-être voilà on peut même
+[00:06:15] c'est vrai que c'était c'est plutôt
+[00:06:16] rare. C'était très très rare et c'était
+[00:06:18] plutôt des projets de recherche donc des
+[00:06:21] projets quand même assez assez
+[00:06:22] académiques même si effectivement et le
+[00:06:24] terre bah enfin on aime beaucoup chez
+[00:06:27] Playas Stella Bederman qui est la donc
+[00:06:29] qui est la fondatrice de de l'auteur
+[00:06:31] continue de vrai voilà dans l'espace
+[00:06:33] ouvert sur tous ces sujets évidemment
+[00:06:35] mais en fait il y a aussi ouvert et
+[00:06:37] ouvert et est un bon exemple là où en
+[00:06:41] fait l'ouverture avec le Fiuse tel que
+[00:06:44] c'est le cas aux États-Unis s'arrête un
+[00:06:46] peu en Europe. En fait, euh lorsqu'on
+[00:06:48] parle de la publication et de
+[00:06:50] l'ouverture de dataset de données, cela
+[00:06:52] veut dire que ils doivent rester
+[00:06:53] ouverts. Donc, il y a une question quand
+[00:06:55] même un tout petit peu de durabilité de
+[00:06:56] cette ouverture. D'accord. parce que bah
+[00:06:59] effectivement euh si euh et donc c'est
+[00:07:01] arrivé effectivement à l'auteur
+[00:07:03] lorsqu'ils ont publié leur dataset
+[00:07:05] d'entraînement euh en fait ils ont été
+[00:07:08] dépubliés donc assez rapidement parce
+[00:07:11] que il y avait des copyright owners donc
+[00:07:14] qui avaient donc identifié qu'il y avait
+[00:07:17] des livres entiers donc qui étaient sous
+[00:07:18] droit pour le coup euh donc et qui ont
+[00:07:21] exigé de Hugen Face euh donc de
+[00:07:24] dépublier ces set de données. Donc en
+[00:07:26] fait, on avait aussi un sujet, bah OK,
+[00:07:28] c'est cool de faire de l'open source, de
+[00:07:30] publier des choses, mais en fait, il
+[00:07:31] faut que ce soit durable parce que
+[00:07:33] l'idée en fait, c'est la
+[00:07:34] reproductibilité et c'est le fait donc
+[00:07:37] aussi en downstream de ne pas avoir de
+[00:07:40] risque légaux, de risque de
+[00:07:42] effectivement ah bah maintenant on doit
+[00:07:44] réentraîner parce que il y a eu dans le
+[00:07:47] set initial des données sous droit et
+[00:07:49] cetera. Donc
+[00:07:50] mais pour être clair, c'est-à-dire c'est
+[00:07:51] des données où les copyright owners
+[00:07:53] avaient autorisé, on va dire
+[00:07:54] l'entraînement
+[00:07:56] mais n'autoris pas la diffusion euh bah
+[00:07:58] du coup du dataset. Mais à la base, ils
+[00:07:59] étaient OK ou c'était un peu flou ? On
+[00:08:02] sait pas trop.
+[00:08:02] Écoute, avec le ter c'était beaucoup
+[00:08:04] plus simple. Ils sont dit bon bah on
+[00:08:06] fait une bonne chose, on fait de l'open
+[00:08:07] source, on a scrappé des bouquins, on va
+[00:08:09] les publier. Et moi franchement, je
+[00:08:12] viens aussi plutôt de cette en réalité
+[00:08:13] de cette tradition. Je ne suis pas la
+[00:08:16] défenseuse du copyright. Je suis
+[00:08:18] vraiment pour le partage en fait des
+[00:08:20] connaissances et des évidemment
+[00:08:23] évidemment. Bon bah enfin en plus en
+[00:08:25] étant russe libè tout ça. Bon [rires]
+[00:08:27] j'ai j'ai beaucoup contribué aussi quand
+[00:08:29] j'étais quand j'étais plutôt ado enfin
+[00:08:31] voilà en téléchargeant des bouquins.
+[00:08:33] Voilà. Donc bien évidemment, c'est des
+[00:08:35] bouquins en philo, introuvable. Voilà.
+[00:08:38] Bref, mais ce que je veux dire, c'est
+[00:08:39] que il y a aussi un sujet de finalement
+[00:08:42] un sujet économique, un sujet
+[00:08:43] d'acceptabilité et donc lorsqu'on essaie
+[00:08:46] de faire de faire avancer les choses
+[00:08:49] dans les recherches face en plus à des
+[00:08:51] labs qui ne publient rien et en fait et
+[00:08:54] et qui utilise de fait plein de données
+[00:08:56] complètement
+[00:08:57] mais c'est difficile de prouver, il faut
+[00:08:58] aller au tribunal, tu vois. Donc et ben
+[00:08:59] maintenant on va au tribunal et on a
+[00:09:01] tout ça.
+[00:09:01] Il y avait eu un précédent je crois je
+[00:09:03] sais plus quel, ils avaient jailbreaké
+[00:09:04] le modèle et il lui avait demandé de
+[00:09:06] générer une en diffusion, je sais plus
+[00:09:09] mais ils avaient demandé de générer
+[00:09:11] une image de Star Wars à tel time Time
+[00:09:13] Code et ça avait généré l'image [rires]
+[00:09:15] du film. En fait tu tu le regardes he
+[00:09:17] moi au début de Copilot notamment sur
+[00:09:19] GitHub en fait tu lui demandais des
+[00:09:22] fonctions par exemple de timeestamp où
+[00:09:24] qui a quasiment que VLC et il te
+[00:09:26] reproduisait.
+[00:09:29] C machin
+[00:09:29] d'accord mais c'est pas parce que c'est
+[00:09:30] open source que tu as le droit et c'est
+[00:09:31] open source sur certains droits et ça
+[00:09:33] c'est c'est assez important et je sais
+[00:09:35] pas si tout le monde se rend compte
+[00:09:36] c'est que en fait les droits d'auteur
+[00:09:37] c'est très compliqué dans la vidéo c'est
+[00:09:40] absolument incroyable parce qu'en fait
+[00:09:42] même le monteur le cadreur le mec qui
+[00:09:44] enregistre
+[00:09:46] on ont des droits mais même dans dans
+[00:09:48] l'édition par exemple il y a des il y a
+[00:09:49] des bouquins qui sont pas tombés dans le
+[00:09:51] domaine public par exemple il y a
+[00:09:52] beaucoup de débats sur le livre d'Anne
+[00:09:55] Franck qui normalement devrait être dans
+[00:09:56] le domaine public mais comme il y a une
+[00:09:58] édition avec quelquun modification de
+[00:10:00] quelque chose qui était et cetera et tu
+[00:10:02] as le même sujet sur par exemple le sign
+[00:10:04] des anneaux tu vois il y a des
+[00:10:05] modifications
+[00:10:11] pardon je croyais que tu parlais du film
+[00:10:13] non on parle pas du film [rires]
+[00:10:16] dans la culture il y a deux types de
+[00:10:17] gens il y a ceux qui ont vu le film et
+[00:10:18] ceux qui ont lu le livre c'est pas mais
+[00:10:20] en fait il faut le comprendre c'est que
+[00:10:22] les droits d'auteur sont beaucoup plus
+[00:10:24] compliqués et surtout sont beaucoup plus
+[00:10:25] manuels qu'on croit c'est que tous ces
+[00:10:27] trucs truc là sont gérés dans les
+[00:10:29] missions d'édition, d'émission de
+[00:10:30] publication avec quasiment avec des
+[00:10:31] fichiers Excel et souvent même tu peux
+[00:10:34] te tromper c'est tu le fais même pas
+[00:10:35] exprès. C'est que bah non, j'ai utilisé
+[00:10:37] un truc parce que tu utilises des
+[00:10:39] milliards de cas d'un entraînement c'est
+[00:10:41] foutu quoi. Si ça a été contaminé, c'est
+[00:10:43] mort.
+[00:10:43] Pour une raison très pour une raison
+[00:10:45] fondamentale qui est que si en fait ta
+[00:10:48] source de de données c'est uniquement le
+[00:10:51] command et c'est la raison pour laquelle
+[00:10:53] nous en fait on était vraiment les
+[00:10:54] premiers, on reste quasiment les seuls
+[00:10:56] en fait à ne pas utiliser les archives
+[00:10:58] du web le commandette
+[00:11:02] de données.
+[00:11:03] Le common craw donc c'est effectivement
+[00:11:05] enfin c'est les archives du web. Donc il
+[00:11:07] y a une organisation donc qui s'occupe
+[00:11:10] en fait de constituer les archives du
+[00:11:11] web. D'ailleurs, ils sont cinq he je
+[00:11:12] crois. Donc en fait c'est vraiment ce
+[00:11:14] même sur l'open source. Il est très
+[00:11:16] juste hein. Enfin tout ce tout ce grand
+[00:11:18] tout ce grand machin de
+[00:11:20] tout cette énorme infrastructure qui
+[00:11:21] tient sur ces petites personnes
+[00:11:23] personnes qui font ce dataset de données
+[00:11:26] qui qui crawlent donc qui scrap qui
+[00:11:27] collectent des pages web. D'accord. Et
+[00:11:29] donc en fait dès qu'on commence à à
+[00:11:31] s'intéresser à comment ça fonctionne, on
+[00:11:33] voit plusieurs limitations. Bon déjà euh
+[00:11:35] en réalité il scrap euh pas des
+[00:11:39] documents, il scrap pas des documents
+[00:11:41] euh PDF qui sont plus lourds que 5 mig.
+[00:11:44] Donc imaginez déjà la chose, il scrap
+[00:11:46] des pages web et ils doivent respecter
+[00:11:48] le robotexte mais
+[00:11:50] bon voilà parfois il y a pas de
+[00:11:51] robotexte parfois enfin enfin bon il y a
+[00:11:53] tout chose que le
+[00:11:54] robotexte juste pour contextualiser
+[00:11:55] rapidement c'est ce qui dit que qu' un
+[00:11:59] crawer donc quelque chose qui parcourt
+[00:12:00] internet ce qu'il a le droit ou pas le
+[00:12:02] droit d'aller sur un d'aller chercher
+[00:12:04] sur un site.
+[00:12:05] Voilà donc effectivement il y a des
+[00:12:08] sujets liés à cela.
+[00:12:09] C'est quoi la taille du common craw ?
+[00:12:11] Euh alors la taille du commoll, bah ça
+[00:12:13] doit être euh ça doit être à minima
+[00:12:16] plusieurs tr plusieurs milliers de de
+[00:12:19] milliards de mots. Donc c'est à peu près
+[00:12:20] euh enfin 3 4 milliards de mots voire
+[00:12:23] plus hein. Donc euh ce qui est euh
+[00:12:25] disponible 1 milliard milliard par ter.
+[00:12:28] Voilà voilà exactement. Donc mais en
+[00:12:31] fait une fois qu'on parle de ces
+[00:12:32] archives du web et par exemple ce que
+[00:12:34] Bloom a fait, moi en fait vraiment le ma
+[00:12:36] révélation sur ce sujet s'est produite
+[00:12:38] quand on a fait une une étude encore en
+[00:12:41] 2022 de ce que c'est ce que c'était en
+[00:12:43] fait le dataset de Bloom. Les gars qui
+[00:12:45] ont bossé sur Bloom, c'est des supers
+[00:12:47] gars. Ils avaient en plus une démarche
+[00:12:49] très éthique. Mais en fait quand on a
+[00:12:51] commencé à regarder ce qu'il y avait,
+[00:12:52] bah il y avait surtout des cookies et du
+[00:12:54] porno. Je suis désolée de le dire sur la
+[00:12:55] partie française en tout cas. Et bah moi
+[00:12:57] je me suis dit bah c'est quand même
+[00:12:58] dingue qu'avec des cookies et du porno
+[00:13:01] et des des mentions utilisation légale
+[00:13:03] de site ont réussi à quand même créer
+[00:13:05] des modèles [rires] qui qui savent
+[00:13:07] généraliser qui savent raisonner qui
+[00:13:09] savent faire des trucs. Là je me suis
+[00:13:10] dit ou là les Transformers sont quand
+[00:13:11] même méga forts. Bref, mais donc il y
+[00:13:14] [rires] avait un autre sujet au-delà des
+[00:13:16] cookies, donc sujet qualité, il y avait
+[00:13:18] aussi sujet de donner ce droit parce que
+[00:13:20] comme tu disais, on ne peut pas filtrer
+[00:13:23] tout ce qui est la reproduction par mec.
+[00:13:26] même un mec qui se dit "Bah ok tiens, je
+[00:13:28] vais juste mettre sur mon blog des gros
+[00:13:30] extraits des articles de New York
+[00:13:31] Times." Vous vous souvenez là de de
+[00:13:33] cette de ce gros scandale quand New York
+[00:13:35] enfin scandale c'était en fait en le
+[00:13:36] Sud, ils sont allés au tribunal et
+[00:13:38] démontr que bah du coup GPT4 euh à
+[00:13:41] l'époque si ma mémoire est bonne c'était
+[00:13:42] sur GPT4 pouvait reproduire en dépens
+[00:13:45] entiers d'articles de New York Times qui
+[00:13:47] étaient en fait même bloqués. Comment ça
+[00:13:48] se fait ? Bah parce que en fait ces
+[00:13:50] articles sont tellement reproduits sur
+[00:13:52] le web par des tiers enfin qui mettent
+[00:13:55] des bouts et cetera et que du coup comme
+[00:13:57] la qualité est jugé par les classifiers
+[00:13:59] qui sont utilisés pour bah absempler en
+[00:14:01] fait les trainings très enfin très
+[00:14:05] important bah du coup les modèles voient
+[00:14:07] ça voient ces ces bouts de texte
+[00:14:09] plusieurs fois durant l'entraînement ils
+[00:14:11] peuvent les mémoriser jusqu'à quasiment
+[00:14:13] bah effectivement
+[00:14:14] donc en gros ce que tu dis c'est que il
+[00:14:15] y a un débat entre est-ce qu'ils ont
+[00:14:17] vraiment copié New York Times ou est-ce
+[00:14:18] que c'est parce que tellement de gens
+[00:14:19] l'ont copié qu'à la fin ça ressort mais
+[00:14:21] ils ont fait les deux. Ils ont fait les
+[00:14:22] deux et c'est pour ça que c'est pas
+[00:14:23] possible. C'est pour ça que nous on est
+[00:14:25] enfin et on reste vraiment très
+[00:14:26] sceptique sur le fait que sur cette
+[00:14:29] volonté et qui est beaucoup promu en
+[00:14:30] Europe autour de la de la donnée
+[00:14:33] souveraine de voilà filtrer le crol à
+[00:14:35] l'infini pour s'assurer que c'est
+[00:14:38] impossible.
+[00:14:38] Donc c'est quoi vous faites comment en
+[00:14:40] fait du coup ?
+[00:14:41] Donc bah qu'est-ce qu'on a fait donc du
+[00:14:42] coup parce que bah c'est bien de
+[00:14:42] critiquer mais il faut quand même aussi
+[00:14:43] faire donc qu'est-ce qu'on a fait de
+[00:14:45] différent ? En fait, on a vraiment un
+[00:14:47] approche basé sur la provenance,
+[00:14:49] c'est-à-dire que on a discriminé les
+[00:14:52] sources dès le début à partir desquelles
+[00:14:54] on prenait en fait des documents.
+[00:14:56] C'est-à-dire que par exemple, on a fait
+[00:14:58] la collecte de du domaine public
+[00:15:01] exclusivement à partir des répertoires
+[00:15:03] des bibliothèques nationales.
+[00:15:05] Donc ça veut dire que vous par rapport
+[00:15:06] aux autres qui vont exclure des contenus
+[00:15:08] jugés problématiques, vous c'est
+[00:15:09] l'inverse, vous incluez des contenus que
+[00:15:11] vous pouvez qualifier.
+[00:15:12] Exactement. Tout à fait. Exactement. On
+[00:15:14] inclut public créatif comm des chos
+[00:15:17] comme ça. Créative comm c'est plus
+[00:15:18] compliqué que ça parce que de nouveau on
+[00:15:20] ne prenait que Wikipédia donc Wikipédia
+[00:15:23] structurait exactement et en fait
+[00:15:25] ensuite donc sur le domaine public c'est
+[00:15:28] en fait des donc des livres tombés dans
+[00:15:30] le domaine public selon la convention de
+[00:15:32] Bern et tu disais bien il y a énormément
+[00:15:34] de voilà de ça va mais tout ce qui est
+[00:15:37] du début du 20e siècle c'est un peu
+[00:15:38] compliqué
+[00:15:39] ouvrage collectif enfin il y a plein de
+[00:15:40] choses très complexes mais pour le coup
+[00:15:42] on a été assez enfin on était un peu
+[00:15:45] ricau donc vraiment on a quasiment pas
+[00:15:47] de des choses enfin euh poste 1910
+[00:15:51] 15 quoi. Enfin voilà. Et effectivement
+[00:15:54] on s'est basé surtout sur l'immense
+[00:15:56] travail qui a été déjà mené par les
+[00:15:57] bibliothèques nationales européennes
+[00:15:59] dont la BNF et cetera et cetera. Donc
+[00:16:02] effectivement on a utilisé leurs
+[00:16:03] métadonnées.
+[00:16:04] Et comment comment tu fais pour accéder
+[00:16:06] à ces métadonnées ? Tu as dû discuter
+[00:16:08] avec eux ou en fait ils le mettent déjà
+[00:16:10] euh ouvert ?
+[00:16:11] Il le mettait [rires] il le mettait.
+[00:16:13] D'ailleurs, ça c'est un autre truc enfin
+[00:16:16] quand on travaille dans l'open data, ce
+[00:16:18] dont on va se rendre compte assez
+[00:16:19] rapidement aujourd'hui à l'âge de l'IA,
+[00:16:21] c'est que bon bah en fait l'ouverture et
+[00:16:25] on peu en train de se
+[00:16:26] Ouais.
+[00:16:28] Bon, le truc c'est que par exemple,
+[00:16:30] prenons l'exemple de la BNF hein. Bon,
+[00:16:32] si vous si si vous nous écoutez, vous
+[00:16:34] savez déjà bonjour
+[00:16:36] de France, vous connaissez déjà notre
+[00:16:38] opinion. Bref, donc le truc c'est que il
+[00:16:40] y avait une une API donc disponible pour
+[00:16:43] les chercheurs à partir de laquelle on
+[00:16:45] pouvait effectivement euh donc récupérer
+[00:16:49] par exemple les données de Galicin
+[00:16:50] d'accord avec toute la métadonnée et
+[00:16:52] surtout en fait des des euh des
+[00:16:54] documents enfin des des PDF donc des
+[00:16:56] documents océrisés. D'accord. Bon
+[00:16:58] ocisaris donc effectivement c'est le
+[00:17:01] juste comme ça pour ceux qui savent OCR
+[00:17:03] optical recogniss du texte quoi.
+[00:17:06] Voilà à partir des images donc parce que
+[00:17:08] vous imaginez donc des livres anciens
+[00:17:09] bah on les aisé effectivement. Bon, le
+[00:17:13] truc c'est que quand tous ces détenteurs
+[00:17:16] en fait de données qui sont ouvertes
+[00:17:17] normalement se rendent compte que bah en
+[00:17:20] fait les gens viennent prendre cette
+[00:17:22] donnée et faire des trucs sympathiques
+[00:17:24] avec
+[00:17:24] pour la valoriser du coup
+[00:17:25] pour la et ils se disent ou là bah du
+[00:17:27] coup pourquoi on ne commercialiserait
+[00:17:29] pas tout cela ? D'accord. et la BNF à un
+[00:17:31] moment donné tout simplement fermé son
+[00:17:34] API et donc il y a des chercheurs enfin
+[00:17:36] et du coup c'était des collègues à
+[00:17:37] humanité numérique qui ne pouvaient plus
+[00:17:38] accéder à des corpus qui étaient en fait
+[00:17:41] leur sujet de recherche. Donc c'était
+[00:17:42] très quand même problématique. C'est la
+[00:17:44] même chose est arrivée avec Internet
+[00:17:45] Archive.
+[00:17:46] D'accord. Euh et là c'est pour le coup
+[00:17:49] vraiment une tragédie parce que bah du
+[00:17:51] coup aujourd'hui cette donnée qui était
+[00:17:53] auparavant et qui fait partie des biens
+[00:17:55] communs du bien public enfin c'est dans
+[00:17:57] le domaine public. aujourd'hui, il n'est
+[00:17:59] pas vraiment accessible. Donc euh sauf
+[00:18:02] si donc on on on a on passe par les PI
+[00:18:06] payantes de de Arcav. Bref,
+[00:18:07] mais est-ce que ça pose pas la question
+[00:18:09] parce que je euh je me
+[00:18:11] je remets à ce que tu disais par exemple
+[00:18:12] sur le New York Times en fait que le il
+[00:18:15] le voyait partout et donc en fait c'est
+[00:18:16] pas tellement la reproduction de l'œuf,
+[00:18:17] c'était plutôt la concentration de la
+[00:18:19] captation de valeur en fait.
+[00:18:20] C'est-à-dire que du coup c'était toute
+[00:18:22] la valeur était euh c'était diffus. Donc
+[00:18:25] on laissait peut-être qu'il y avait un
+[00:18:26] laisser faire et peut-être est-ce que la
+[00:18:28] question je me demande en tout cas si la
+[00:18:30] question n'est pas de dire bah en fait
+[00:18:32] le problème c'est pas euh tant que ce
+[00:18:34] soit libre ou pas machin c'est qu'en
+[00:18:36] fait il y a une valeur qui est qui est
+[00:18:37] captée euh de manière extrêmement
+[00:18:39] concentrée euh voire abusive. On on a eu
+[00:18:42] dans un épisode on parlait des crawleurs
+[00:18:43] IA qui font n'importe quoi, qui foutent
+[00:18:46] des sites euh complètement au tapis et
+[00:18:49] tout. Bien, bien sûr.
+[00:18:51] Et donc du coup voilà. Ouais. Tu penses
+[00:18:52] que il y a un c'est un sujet plutôt lié
+[00:18:54] à ça ou strict au sens du fait que euh
+[00:18:57] bah en fait on avait pas pensé qu'il y
+[00:18:58] avait une man après tout maintenant
+[00:19:00] qu'il y en a une, on va la valoriser
+[00:19:01] nous aussi.
+[00:19:02] Non, bien sûr que c'est enfin euh je
+[00:19:04] veux pas enfin comprenez-moi bien, je
+[00:19:06] veux pas critique enfin je veux pas dire
+[00:19:07] que les personnes donc responsables de
+[00:19:09] ces projets Open, il ils se sont
+[00:19:12] réveillés avec une immense envie de
+[00:19:14] gagner plein d'argent. Ils sont dit "Ah
+[00:19:15] bah tiens, on va tout fermer." Non, bien
+[00:19:17] sûr qu'il y a une vraie injustice en
+[00:19:18] fait qui se produit. à mais exactement
+[00:19:21] mais c'est le même sujet maintenant avec
+[00:19:23] les projets Wikimédia euh on est leur
+[00:19:25] partenaire stratégique voilà on discute
+[00:19:27] beaucoup avec eux c'est pas évident
+[00:19:29] comment faire je pense qu'en revanche la
+[00:19:30] fermeture surtout des projets qui sont
+[00:19:33] subventionnés par l'argent du
+[00:19:35] contribuable ce n'est pas une bonne
+[00:19:37] chose dans tous les cas même s'il est en
+[00:19:39] justice il faut la constater et il faut
+[00:19:41] enfin œuvrer davantage à bah en fait
+[00:19:44] soutenir des projets qui proposent des
+[00:19:45] des alternatives. Je je suis d'accord.
+[00:19:48] Mais si on revient un tout petit peu
+[00:19:49] juste sur la la question de la
+[00:19:50] provenance, il y a à part le domaine
+[00:19:52] public qui est cool mais il est pas
+[00:19:54] suffisant ni en terme de quantité.
+[00:19:55] Pourquoi c'est pas suffisant ?
+[00:19:57] Bah écoute, c'est en fait c'est quand
+[00:19:59] même de la donnée surtout enfin beaucoup
+[00:20:01] littéraire d'accord donc c'est beaucoup
+[00:20:04] de littérature, c'est pas mal de
+[00:20:06] sciences aussi mais c'est de la science
+[00:20:09] qui n'est pas forcément bah à jour.
+[00:20:11] C'est aussi une donnée qui est très
+[00:20:13] complexe à manier parce que on a parlé
+[00:20:15] de de l'ocalica
+[00:20:18] encore aujourd'hui hein n'existe enfin
+[00:20:21] la qualité de le stérisation elle est
+[00:20:23] terrifiante. Il y a des des bouts
+[00:20:26] entiers de livres donc numérisés qui
+[00:20:28] sont bah c'est des signaux voilà des des
+[00:20:32] liv inexploitable.
+[00:20:33] Mais c'est du livre imprimé.
+[00:20:35] C'était des livres imprimés qui ont été
+[00:20:36] numérisés
+[00:20:37] mais mal numérisés.
+[00:20:38] Euh et numérisés bah des images sont OK.
+[00:20:41] Donc on peut reprendre ces images s'ils
+[00:20:43] ont été gardés parce que n'oublions pas
+[00:20:44] que tous ces projets n'ont jamais assez
+[00:20:46] d'argent pour aussi le stockage de
+[00:20:47] données. Enfin bon bref, c'est un autre
+[00:20:49] sujet. Donc euh concrètement euh c'est
+[00:20:52] une c'est une donnée difficile à manier
+[00:20:55] et pas suffisante en fait si l'on veut
+[00:20:57] développer des euh des modèles de
+[00:20:59] langage qui ne sont pas seulement dans
+[00:21:01] la prédiction du prochain token, mais
+[00:21:03] qui euh sont davantage dans la
+[00:21:05] compréhension enfin qui réussissent à
+[00:21:07] enfin développer ce qu'on peut appeler
+[00:21:09] des reasoning primitives, donc des
+[00:21:10] primitives de raisonnement et qui vont
+[00:21:13] ensuite être bons en fait à des tâches.
+[00:21:16] D'accord ?
+[00:21:19] au travail avec le voilà qui c'est pas
+[00:21:22] seulement du c'est pas seulement du bon
+[00:21:24] style
+[00:21:25] mais ça veut dire que si j'entraîne que
+[00:21:27] avec des données littéraires de la
+[00:21:29] moitié du 19e siècle mon mon LM il va me
+[00:21:33] répondre il va me répondre comme Flobert
+[00:21:34] et il va avoir le même style
+[00:21:36] écoute on a un projet en cours sur le
+[00:21:37] sujet donc on sera [rires] on sera
+[00:21:39] bientôt ça fait rêver ça fait rêver
+[00:21:41] beaucoup de gens en fait ça sera quoi
+[00:21:43] LLM enfin entraîner uniquement sur Zola.
+[00:21:46] Voilà, je prends tout l' de Zola.
+[00:21:48] Ça s'appellera Flobert, [rires]
+[00:21:49] tu vois. Voilà. Bon, c'est l'ancien des
+[00:21:50] Transformers mais est-ce qu'on pourra
+[00:21:51] finir euh est-ce qu'un pourra finir la
+[00:21:54] légende de Perceval ?
+[00:21:55] Ouais, bah bonne question.
+[00:21:56] En fait, il y a plus il y a il y a
+[00:21:57] plusieurs questions.
+[00:21:58] C'est pas juste une question de style,
+[00:21:59] c'est aussi une question de
+[00:22:00] raisonnement. C'est une question
+[00:22:01] d'amener d'autres types de de contenu ou
+[00:22:04] c'est juste une question de de durée
+[00:22:05] enfin de de temps ?
+[00:22:07] C'est amener euh d'autres types de
+[00:22:09] contenus, c'est amener d'autres types en
+[00:22:12] fait de raisonnement comme tu tu le dis
+[00:22:14] si bien. Euh et c'est aussi la question
+[00:22:16] de la diversité. La diversité, elle est
+[00:22:17] très importante dans c dans ce dans ces
+[00:22:19] corpus. Certes, ça c'est vrai, mais
+[00:22:22] quand même elle est pas
+[00:22:23] Donc tu fais comment ? Donc si le
+[00:22:24] domaine public suffit pas, qu'est-ce que
+[00:22:25] tu
+[00:22:26] open data open data et donc là pour le
+[00:22:28] coup la France vraiment n'a pas à rougir
+[00:22:30] enfin puisque on a de vraiment de très
+[00:22:33] enfin de très très bons initiatives en
+[00:22:36] open data
+[00:22:36] data.goof.fr
+[00:22:38] c'est de la data qui est utile ? Bah
+[00:22:39] malheureusement, c'est plutôt les DLA
+[00:22:42] avec le répositorise de venu directement
+[00:22:45] des années 90. Donc et c'est ça en fait
+[00:22:48] le truc, c'est que si on connaît pas ce
+[00:22:51] type de site, enfin vraiment caché, pas
+[00:22:53] mal indexé avec de gros gros gros PDF
+[00:22:56] qui ne sont pas dans le croll, bah si on
+[00:22:58] sait pas, on a on n pas cette donnée.
+[00:23:00] Et donc comment tu fais pour connaître
+[00:23:02] ces sites ? C'est c'est des habitudes,
+[00:23:04] c'est du réseau d'archivistes, c'est
+[00:23:06] c'est l'expertise et la communauté en
+[00:23:08] fait. Nous enfin avec mon cfondateur
+[00:23:10] Pierre Carl, on vient vraiment de ce
+[00:23:11] monde en fait, le monde voilà d'open
+[00:23:13] data enfin ces sujets-là et lui
+[00:23:16] particulièrement il a enfin les a
+[00:23:18] énormément travaillé donc du coup on
+[00:23:20] partait déjà avec un gros bagage mais ce
+[00:23:22] gros bagage en fait il était quand même
+[00:23:24] assez francoallemand
+[00:23:26] je dirais franco-allemand italien voilà
+[00:23:29] et moi de mon côté voilà avec enfin une
+[00:23:31] petite expertise sur l'Europe de l'Est
+[00:23:33] enfin les pays baltes donc ça on
+[00:23:34] connaissait mais ensuite c'est la
+[00:23:36] communauté donc en fait lorsqu'on
+[00:23:37] préparait common Corpus. Donc c'était
+[00:23:39] voilà en fait notre plus gros dataset et
+[00:23:42] qui a un peu enfin quand même marqué la
+[00:23:44] communauté open source qui est encore
+[00:23:46] aujourd'hui le plus gros dataset donc
+[00:23:49] avec des contenus avec l'essence
+[00:23:50] permissive uniquement 2000 milliards de
+[00:23:52] token. Donc 3è dataset le plus
+[00:23:55] téléchargé sur Face. Mais donc du coup
+[00:23:57] concrètement là on a travaillé avec la
+[00:23:59] communauté un discord il y a plein de
+[00:24:01] gens qui venaient et qui nous pointaient
+[00:24:02] vers les dataset. Tu parles de Common
+[00:24:04] Corpus 2 Token. Aujourd'hui, pour faire
+[00:24:07] un LM de bonne qualité, tu as besoin de
+[00:24:09] combien ?
+[00:24:09] Non mais attends parce que avant avant
+[00:24:10] ça de Terra Token, c'était des ordres de
+[00:24:13] grandeur de chiffres qu'on entendait
+[00:24:15] pour des modèles euh je crois même GPT3
+[00:24:18] ou GPT4, c'était de l'ordre de 1
+[00:24:21] milliard enfin de 1 terra de ter. Donc
+[00:24:24] là, on est quand même aujourd'hui. Il
+[00:24:25] faut quoi ? 10 ter 20.
+[00:24:27] Écoute, c'est euh il y a pas de il y a
+[00:24:29] pas de réponse à cette question en fait.
+[00:24:30] C'est là on rentre dans le débat.
+[00:24:32] Pourquoi ? Est-ce que euh bah je peux te
+[00:24:35] donner un exemple en fait de ce petit
+[00:24:37] truc là. Donc ça c'est le fameux
+[00:24:38] baguette.
+[00:24:39] Ça c'est le fameux baguette au tron.
+[00:24:41] Donc voilà. Euh c'est un zip disque
+[00:24:45] effectivement donc avec un modèle de 320
+[00:24:47] millions de paramètres donc qui est
+[00:24:49] entièrement fonctionnel. Donc si vous
+[00:24:50] avez un disque Raider et
+[00:24:52] ça existe encore ce truc là ? C'est pas
+[00:24:54] cassé tu des diser zip.
+[00:24:55] Écoute. J'ai on a passé beaucoup de
+[00:24:57] temps à repêcher [rires] à repêcher ces
+[00:24:59] ces zip disqu sur eBay. Exactement.
+[00:25:02] Pourquoi
+[00:25:02] exactement ? C'était ça c'était assez
+[00:25:03] compliqué non mais bon ça c'est
+[00:25:05] évidemment c'est bon c'est c'est du
+[00:25:07] marketing mais en fait ça cache une
+[00:25:09] enfin ça montre une réalité.
+[00:25:10] Donc là tu es à combien tu as combien ?
+[00:25:12] C'est quoi la taille là ?
+[00:25:13] Donc c'est donc c'est 900 900 M en fait
+[00:25:17] le le zipd disque et donc le modèle
+[00:25:20] c'est 320 millions de paramètres ce qui
+[00:25:22] est un test. En en quelle data type tu
+[00:25:23] l' vous l'avez
+[00:25:25] en BF168 alors ça c'est 8 donc
+[00:25:29] voilà donc c'est 8 bits
+[00:25:31] euh et donc bah du coup avec la MASP bah
+[00:25:33] ça fonctionne sur n'importe quel ordi
+[00:25:35] enfin vraiment très très nul donc 8 G
+[00:25:37] RAM [rires]
+[00:25:38] ça fonctionne
+[00:25:40] très très nul c'est
+[00:25:41] très très nul c'est 8 G tu vois la
+[00:25:42] recherche dans l'IA GR moi je suis en
+[00:25:45] train d'essayer de trouver des pinium 3
+[00:25:47] avec
+[00:25:48] non mais en fait ce qui ce qui est
+[00:25:49] fantastique c'est que en plus my il nous
+[00:25:51] avait vendu
+[00:25:53] la Non, il nous avait vendu une flopie.
+[00:25:55] Une flopie une flopie quand on a eu on
+[00:25:56] était là. Ah non, c'est un zip. Mais
+[00:25:58] c'est trop cool quand même en fait. Moi
+[00:25:59] quand j'étais à c'était
+[00:26:00] 321 m
+[00:26:02] le zip c'était le truc des riches, tu
+[00:26:04] vois. Ouais mais du coup FP8 non ça
+[00:26:06] marche.
+[00:26:07] Playage la baguette au tron vous
+[00:26:08] téléchargez immédiatement. [rires]
+[00:26:10] Il est surface d'ailleurs.
+[00:26:11] Donc là on a vu comment aujourd'hui
+[00:26:13] l'enjeu des l'open data, l'enjeu des
+[00:26:15] données ouvertes, elles sont ouvertes
+[00:26:16] mais parfois pas très longtemps ou pas
+[00:26:18] comme il faut. Il y a des enjeux de
+[00:26:19] copyright, on sait pas trop. Vous vous
+[00:26:20] attaquez à la source, vous dites "Si la
+[00:26:22] source est bonne
+[00:26:24] la sortie ce sera bonne plutôt que
+[00:26:26] aujourd'hui les chat GPT ou les enfin
+[00:26:28] les open ou autres qui crawlent tout et
+[00:26:30] qui filtre à postériorie. Et vous aviez
+[00:26:32] fait un article, je me rappelle avec
+[00:26:33] Pierre Carl en publication Linkin où
+[00:26:35] vous parliez la génération d'images
+[00:26:37] parce qu'à l'époque vous souvenez toute
+[00:26:38] la génération de Gibli, toute la
+[00:26:40] génération de Tintin, de choses comme ça
+[00:26:42] et en fait c'est ça marchait tellement
+[00:26:43] bien parce qu'en fait on prend tout, on
+[00:26:45] respecte rien et en gros on fait juste
+[00:26:48] attention à qui va nous attaquer en
+[00:26:49] justice parce que je sais pas si vous
+[00:26:50] voyez mais si vous essayez de faire
+[00:26:51] Disney c'est compliqué Disney Open AI
+[00:26:54] avec voilà ils ont partenari avec Disney
+[00:26:55] maintenant mais à l'époque ils ont peur
+[00:26:57] des avocats de Disney. Par contre,
+[00:26:58] Tintin RG, il s'en fout. Nintendo
+[00:27:00] Gigly, il s'en fout. J'avais gibliifié
+[00:27:02] une une photo avec un t-shirt Mario
+[00:27:06] Nintendo.
+[00:27:06] Et ben en fait, en plus vu que c'était
+[00:27:07] un modèle le modèle open un modèle
+[00:27:10] autorégressif, en fait, on voyait ça ça
+[00:27:13] et dès que ça arrivait à Mario, désolé,
+[00:27:14] désolé, nous ne faisons [rires] pas donc
+[00:27:16] il y a vraiment il y a vraiment cet
+[00:27:17] aspect là. Et moi j'avais une une
+[00:27:19] question un petit peu, c'est euh comment
+[00:27:21] ils se sont attrapés ? Comment on
+[00:27:22] retrouve une donnée d'entraînement qui
+[00:27:24] était pas forcément alors qui était pas
+[00:27:26] qui était pas juridiquement valide, tu
+[00:27:28] vois ? Donc il y avait le cas du New
+[00:27:29] York Times, tu trouvais les articles.
+[00:27:30] Est-ce que tu as d'autres exemples comme
+[00:27:31] ça où les gens se sont fait avoir ?
+[00:27:33] Euh bah écoute, il y a quand même aussi
+[00:27:34] le l'exemple donc du euh des cases
+[00:27:38] contre MÉTA donc où Mistral est cité,
+[00:27:41] enfin les fondateurs de Mistral sont
+[00:27:43] cités. Donc il y a aussi les caisses de
+[00:27:45] d'intropique qui ont d'ailleurs ils ont
+[00:27:47] accepté de payer 2 milliards de dollars
+[00:27:50] en fait à des détenteur de droit.
+[00:27:54] Voilà parce que moi j'ai je suis en je
+[00:27:56] fais partie d'un classion contreantic
+[00:27:58] avec Aurélie qui est l'éditeur des livre
+[00:28:00] là et il propose 3000 dollars par livre.
+[00:28:02] C'est ça.
+[00:28:03] Voilà. Mais tu connais les vrais droits
+[00:28:05] d'allen où il a ouvert la lettre. Ouais,
+[00:28:06] j'ai ouvert la lettre où j'ai dit,
+[00:28:07] "Regarez ici, la preuve irréfutable que
+[00:28:10] je me suis fait voler par un tropique et
+[00:28:12] voilà." Et donc mais 3000 dollars par
+[00:28:15] liv si tu veux, c'est rien. C'est pas le
+[00:28:16] vrai prix en fait. Ils vont ils vont
+[00:28:17] hacker le truc, tu vois.
+[00:28:18] Évidemment. Bah évidemment mais en fait
+[00:28:20] comment est-ce qu'on peut comment
+[00:28:22] démontrer tout cela ? En fait, c'est du
+[00:28:25] prompting adversarial. Donc on essaie
+[00:28:27] bah ce que tu faisais avec donc enfin
+[00:28:30] Mario, enfin les personnages de
+[00:28:31] Nintendo, tu peux le faire de manière
+[00:28:33] massive et de manière surtout maintenant
+[00:28:34] avec des modèles de raisonnement. Enfin,
+[00:28:36] on peut rentrer dans le chain of. Enfin,
+[00:28:38] voilà, il y a il y a des façons de
+[00:28:40] faire. Il y a plusieurs
+[00:28:41] Ça veut dire quoi ? C'estàd que tu
+[00:28:42] forces le modèle à à ressortir l'entrée.
+[00:28:46] On dit régurgité même je crois hein.
+[00:28:47] Régurgité en fonction comment tu lui
+[00:28:49] poses la question en disant.
+[00:28:51] Je veux que tu sois plus proche de la
+[00:28:52] source, je veux que tu sois plus dans ce
+[00:28:53] style là. Évidemment et en fait euh
+[00:28:55] effectivement les plus gros providers en
+[00:28:58] fait surtout enfin qui voilà qui ont des
+[00:29:00] produits consumeurs type Openai
+[00:29:02] Anthropique ou Google, ils ont beaucoup
+[00:29:04] travaillé pour contrer cette tactique
+[00:29:06] parce que euh au début c'était assez
+[00:29:08] simple, c'était presque demandé de la de
+[00:29:10] la compétition en fait du prompt qui
+[00:29:12] commençait par bah le bout le bout du
+[00:29:14] texte. Euh puis donc on pouvait demander
+[00:29:17] aussi de te faire sortir les
+[00:29:18] descriptions de personnages ou autres.
+[00:29:20] Euh et surtout les personnages peut-être
+[00:29:21] un peu obscurs, donc qui vraiment euh
+[00:29:24] dont on parle pas beaucoup.
+[00:29:25] Euh parce qu'on a des gens qui font du
+[00:29:26] produisent, du contenu, des vidéos, des
+[00:29:27] des du texte ou ainsi de suite. Comment
+[00:29:29] aujourd'hui pour s'amuser, ils peuvent
+[00:29:30] voir si une aur reproduit leur euh leur
+[00:29:32] contenu ? Tu disais, ils peuvent quoi ?
+[00:29:34] Parle taper un bout un bout de leur
+[00:29:36] poème ou un bout de leur texte. Toi tu
+[00:29:37] disais que c'était fini ça marchait
+[00:29:38] plus.
+[00:29:39] Bah après faut enfin c'est fini quand
+[00:29:41] même avec les modèles enfin disponibles
+[00:29:43] via les API commercials. Enfin les
+[00:29:45] modèles frontiè propriétaire bah c'est
+[00:29:47] presque sûrement fini. Bon peut-être sur
+[00:29:49] des cas euh peut-être en des langues, on
+[00:29:51] peut plus
+[00:29:52] il faut les g breer quoi.
+[00:29:53] En des langues plus mineures. Enfin
+[00:29:55] mineur en des langues type je sais pas
+[00:29:57] par exemple histoire estonien lituania.
+[00:29:59] On peut tenter des choses. Je pense que
+[00:30:01] là on peut encore jail breaker avec ce
+[00:30:03] genre de choses relativement facilement.
+[00:30:05] Je je je me je me je me tester je suis
+[00:30:08] pas
+[00:30:08] juste comme ça, on mettra dans les
+[00:30:09] commentaires la liste, mais il y avait
+[00:30:10] des jailbreak hyper cool. Il y a je p il
+[00:30:12] juste quelques-uns comme ça, c'est il
+[00:30:14] mettait les recettes du New York Timbook
+[00:30:16] fait par des chefs uniques, il mettait
+[00:30:18] la recette puis il te donnait la recette
+[00:30:19] évidemment que c'était copié, tu vois.
+[00:30:20] Mais tu as un tu as un quelqu'un sur
+[00:30:22] Twitter qui euh qui est genre qui
+[00:30:24] s'appelle Pliniy the Liberator
+[00:30:26] qui est un gars anonyme qui s'amuse à
+[00:30:29] jailbreaker et Sopha jusqu'à présent il
+[00:30:32] a réussi à jailbreaker même je crois les
+[00:30:33] derniers il y a la dernière fois il y a
+[00:30:35] Entropique qui l'a mis au défi et il a
+[00:30:37] et en fait c'est marrant parce qu'en
+[00:30:38] plus il est troll tu vois il répond avec
+[00:30:40] tu vois le truc en mode ils sont là
+[00:30:42] ouais cette fois-ci pl tu arriveras pas
+[00:30:44] puis il répond avec le le [rires]
+[00:30:46] jail break puis il y en a c'est la
+[00:30:48] fonction reverse square root dans Quake
+[00:30:50] 3
+[00:30:51] voilà qui qui est la fameuse où même les
+[00:30:53] commentaires et les insultes dans les
+[00:30:55] commentaires étaient générés par par par
+[00:30:57] Claude. Donc il y a vraiment plein où
+[00:30:59] comme tu disais dans ceux qui s'amusent
+[00:31:00] avec midjourné le time stump ou si tu
+[00:31:02] mets même la description de l'image d'un
+[00:31:05] film qui retrouve qui passait il prenait
+[00:31:07] une image il la passait dans un VLM donc
+[00:31:09] visual language model il demandait une
+[00:31:11] description à un truc et il réinjectait
+[00:31:13] ça et l'rouvais le truc exact le Batman
+[00:31:16] ou le Joker ou
+[00:31:17] il y a des exemples sur Star Wars c'est
+[00:31:18] un c'est pas exactement pareil mais
+[00:31:19] c'est la même chose c'est la même photo.
+[00:31:21] Donc voilà, donc il y a des petites
+[00:31:22] histoires mais donc à part si ça marche
+[00:31:24] plus, sauf dans les petits est-ce qu'il
+[00:31:25] y a des est-ce qu'il y a des manières de
+[00:31:26] retrouver ou faut juste les attaquer en
+[00:31:28] justice [rires]
+[00:31:30] au hasard au hasard en disant vous allez
+[00:31:32] sûrement mon contenu. Écoute, mais je
+[00:31:33] crois que c'est quand même maintenant un
+[00:31:34] peu un peu le truc parce que il y a il y
+[00:31:37] a énormément de fuite sur enfin voilà
+[00:31:40] les téléchargements d'Anas archive tout
+[00:31:42] cela. Donc c'est parce qu'en fait il y a
+[00:31:44] une question évidemment de reproduction.
+[00:31:46] Donc en fait il y a une question de vol
+[00:31:48] à l'inférence et il y a une question à
+[00:31:50] vol de vol à l'entraînement lorsqueen
+[00:31:52] fait le modèle obtient ses capacités. Et
+[00:31:54] ça c'est quelque chose d'important parce
+[00:31:55] qu'en fait qu'est-ce qu'il commercialise
+[00:31:57] en fait ou anthropique les capacités de
+[00:31:59] leur modèle. D'accord. Donc c'est pas le
+[00:32:01] texte en tant que tel qui est généré,
+[00:32:03] mais c'est la capacité à euh en fait à
+[00:32:05] raisonner, d'accord, et qui est obtenue
+[00:32:08] à partir de ce de cet agrégat en fait et
+[00:32:11] où se retrouve bah ton bouquin euh enfin
+[00:32:13] la captation indirecte de valeur en fait
+[00:32:15] quoi. Merci mais maintenant c'est fini.
+[00:32:17] Bah c'est ça en fait. coup évidemment
+[00:32:19] c'est marrant de reproduire àidentique
+[00:32:22] mais la question c'est pas uniquement à
+[00:32:24] l'enférence mais à l'entraînement et
+[00:32:26] comment en fait la valeur ensuite elle
+[00:32:28] est captée et distribué et je pense que
+[00:32:30] enfin c'est on peut là où on doit aller
+[00:32:32] d'autant plus que comme je disais les
+[00:32:34] frontières là bien entendu travaillent
+[00:32:35] avec le synthétique aujourd'hui et les
+[00:32:37] attaques tout simples de type ah bon bah
+[00:32:40] je peux reproduire mon contenu du coup
+[00:32:41] paye-moi ça va plus fonctionner en fait
+[00:32:44] c'estd que aujourd'hui on rentre dans
+[00:32:47] des modèles qui sont vraiment
+[00:32:49] sophistiqués. C'est pas de la préduction
+[00:32:50] du prochain mot, c'est la préduction du
+[00:32:53] prochain monde. [rires] Voilà, le monde
+[00:32:55] voulant dire plusieurs choses en
+[00:32:56] réalité. Donc aujourd'hui, il faudra
+[00:32:59] plutôt penser la distribution de la
+[00:33:01] valeur économique, sa captation et c'est
+[00:33:04] pour ça que je pense que enfin pour nous
+[00:33:06] voilà c'est une question de la
+[00:33:07] décentralisation de l'IA qui enfin qui
+[00:33:10] nous anime quand même vraiment beaucoup
+[00:33:12] euh donc et qu'on essaie de peu faire
+[00:33:14] avancer. Et j'avais vu un truc sur Wik
+[00:33:15] Wikipédia, il disait ils ils se font
+[00:33:17] tellement attaqués, il disaient
+[00:33:18] Wikipédia, l'information est gratuite
+[00:33:19] mais pas notre infra. Donc vous devez
+[00:33:21] discuter avec nous parce que en fait ça
+[00:33:22] coûte notre infra coûte. Il y a une
+[00:33:24] chose importante à dire c'est que euh le
+[00:33:27] fait de tout rég enfin de tout prendre
+[00:33:29] sur le web, c'est plus du tout ce que
+[00:33:31] font maintenant les Frontiers Labs en
+[00:33:33] fait. [rires] Donc cette époque là, elle
+[00:33:35] est assez révolue aussi. Ouais, parce
+[00:33:36] qu'il y a je vois qu'il y a eu un il y a
+[00:33:37] eu un enfin de mon point de vue profan,
+[00:33:40] il y a une grande époque où voyez on
+[00:33:41] voyait les nombres de tokens tu sais qui
+[00:33:43] étaient de l'ordre de de entre 2 et 4
+[00:33:45] terra token. Et j'ai l'impression que
+[00:33:47] d'un coup il y a eu un bump à 6 8 10
+[00:33:50] maintenant on le voit des 15 ter token.
+[00:33:52] Donc ça veut dire qu'il j'imagine il y a
+[00:33:53] eu un écartement de du de la donnée.
+[00:33:57] Mais donc si tu la prends pas sur le
+[00:33:58] web, tu la prends où ? Enfin, les
+[00:34:00] Chinois le disent. Enfin, les Chinois
+[00:34:02] les Lapes Chinois le disent de manière
+[00:34:03] pour le coup assez assez assez ouverte.
+[00:34:07] Tu prends de la donnée sur un archive.
+[00:34:10] D'accord. Donc tu télécharges unas
+[00:34:13] archive qui est une une, on va dire une
+[00:34:15] shadow library, disons ça comme ça. Une
+[00:34:16] grosse grosse shadow library de plein de
+[00:34:18] conten suite de Libè mentalement. C'est
+[00:34:21] exactement ça. Et en fait, un azar
+[00:34:22] propose des dumps immenses en fait de
+[00:34:25] livres donc qui sont entièrement sous
+[00:34:26] droit et c'est des livres parfois même
+[00:34:28] franchement qu'il est difficile
+[00:34:30] d'acheter sur Amazon même. Enfin donc
+[00:34:31] par le voilà. Donc il propose des dents
+[00:34:34] pentiers qui coûtent je crois enfin à
+[00:34:36] mon dernier enfin les les dernières news
+[00:34:40] c'était que c'était autour de 300000 de
+[00:34:42] dollars. Enfin un truc
+[00:34:43] c'est que les gens payent à Nazarch
+[00:34:45] mais Nvidia a été enfin
+[00:34:47] c'est génial.
+[00:34:47] On sait que Nvidia l'a fait donc ça a
+[00:34:49] été c'est ressorti. On est clairement
+[00:34:50] dans le dans le risk management. Euh
+[00:34:52] on est dans le on est dans le on est
+[00:34:55] dans le ask forgiveness not for
+[00:34:57] permission. Enfin, on est vraiment dans
+[00:34:58] Ouais, mais de payer 300000 balles.
+[00:35:01] Ouais. Tu vois là, c'est du subvention.
+[00:35:03] C'est de la subvention. Je veux dire, je
+[00:35:04] te rappelle que Aaron Schwarz, il s'est
+[00:35:05] suicidé pour avoir un téléchargé
+[00:35:07] beaucoup juste parce que on avait fait
+[00:35:09] un short là-dessus et donc Aaron
+[00:35:11] Schwarz, juste pour rappeler, mais
+[00:35:12] c'était ce cet entrepreneur he qui a
+[00:35:15] fait cofond des redit et qui s'était
+[00:35:17] battu pour le la science ouverte. et qui
+[00:35:20] avait téléchargé quelques articles,
+[00:35:22] enfin une partie mais quelques articles
+[00:35:24] de recherche qui étaient financés par la
+[00:35:25] recherche publique en général et qui
+[00:35:27] voulaient casser le monopole des des pu
+[00:35:29] des pubishers.
+[00:35:30] Il s'est fait attraper en vidéo en train
+[00:35:32] de télécharger euh vraiment manuellement
+[00:35:35] le truc et il a eu un procès pour 1
+[00:35:37] million de dollars. Il a eu tellement
+[00:35:38] honte qu'il s'est suicidé quelques mois
+[00:35:39] avant le avant le procès alors que là on
+[00:35:41] est en train de tout voler, tout piller,
+[00:35:43] même les livres des meilleurs. on est en
+[00:35:45] train on est [rires] en train de tout
+[00:35:47] piller et et et justement l'initiative
+[00:35:49] comme la tienne, c'est de dire "Non,
+[00:35:50] venez, on fait bien dès le début quoi."
+[00:35:52] On fait bien dès le début. Il y a enfin
+[00:35:54] quand même un autre sujet aussi parce
+[00:35:56] que et c'est pour ça que aujourd'hui en
+[00:35:58] fait quand on voit ces 36000
+[00:36:02] milliards de tokens ou tous ces trucs
+[00:36:04] là, faut comprendre ce qu'il y a dedans.
+[00:36:05] Il y a pas que du contenu crôé sur le
+[00:36:07] web et il y a pas que du contenu volé,
+[00:36:10] mais il y a surtout de la donnée
+[00:36:11] synthétique. Pourquoi en fait ? Parce
+[00:36:13] que
+[00:36:13] c'est quoi la donnée synthétique ? La
+[00:36:15] donnée synthétique, c'est de la donnée
+[00:36:16] produite par d'autres IA en fait selon
+[00:36:19] des procédures enfin des processé
+[00:36:23] et complexe. Donc c'est pas simplement
+[00:36:25] enfin comme on aime bien présenter la
+[00:36:26] donnée synthétique, on envoie en prompte
+[00:36:29] euh à l'IA, donc en modèle et il génère
+[00:36:32] quelque chose et on entraîne là-dessus.
+[00:36:33] Bah si on fait ça, c'est modèle
+[00:36:34] collapse, ça c'est assuré. Donc ça a été
+[00:36:36] déjà démontré. Alors justement parce que
+[00:36:38] le modèle collapse, désolé parce que tu
+[00:36:39] es une chercheuse avancé sur ces sujets
+[00:36:42] mais donc tu disais donnée synthétique
+[00:36:43] c'est de la donnée qui est générée par
+[00:36:45] des IAS pour parce qu'on parce qu'en
+[00:36:47] fait ce qui se passe aujourd'hui tu
+[00:36:49] c'est qu'on manque de données. On n plus
+[00:36:50] assez de données de qualité pour
+[00:36:52] entraîner des modèles. On a tout on a
+[00:36:54] tout consommé donc on doit générer de la
+[00:36:56] donnée pour continuer d'entraîner les
+[00:36:57] modèles. C'est un peu ça l'idée de la
+[00:36:58] donnée synthétique.
+[00:36:59] Exactement. Mais c'est pas qu'on en a
+[00:37:01] plus assez en fait, c'est queon en a
+[00:37:03] jamais eu. Enfin qu'il faut penser à la
+[00:37:05] chose suivante. Ce que quand vous
+[00:37:06] travaillez, enfin quand vous utilisez
+[00:37:08] Cloud Cork, Cloud Code, il est quand
+[00:37:10] même capable de faire des choses pour
+[00:37:12] lesquelles euh en fait les instructions
+[00:37:14] n'existent ni sur le web, ni dans les
+[00:37:16] livres et cetera. Donc euh en fait, il
+[00:37:18] faut modéliser les tâches donc qui euh
+[00:37:21] que l'on va être que le modèle va être
+[00:37:23] amené à réaliser. Et pour le modéliser,
+[00:37:26] on peut partir effectivement de la
+[00:37:28] donnée réelle. Bah les bouts de enfin
+[00:37:29] les bouts de code donc en Rust. Bon bah
+[00:37:32] ça va être des bouts de codes récupérer
+[00:37:33] du PI donc effectivement GitHub et
+[00:37:36] cetera. Euh donc euh mais après cloud
+[00:37:39] cloud code commence à être bon, enfin
+[00:37:41] commence à être crédible même sur par
+[00:37:43] exemple du software qui n'est pas un
+[00:37:45] open source d'accord et qui n'a pas été
+[00:37:47] forcément publié en fait et auquel il
+[00:37:49] n'a pas accès. Donc comment bah on on
+[00:37:51] essaie de modéliser ce type de chos à
+[00:37:53] travers donc de la donnée synthétique
+[00:37:55] pour utiliser dans dans certaines phases
+[00:37:57] d'entraînement. Moi, j'ai j'ai juste une
+[00:37:59] petite question parce que voilà pour le
+[00:38:00] pour le pour le profan, il y a quand
+[00:38:03] même un côté tu sais voilà si on si on
+[00:38:06] rebranche tu vois le le pôle
+[00:38:07] d'échappement à l'entrée d'air, on voit
+[00:38:09] bien que tu vois donc on parle au-delà
+[00:38:12] du évidemment on parle du modèle
+[00:38:13] collapse mais comment en fait on se sort
+[00:38:16] de cette impression en tout cas dans la
+[00:38:19] réalité de finalement ça c ce problème
+[00:38:22] si tu veux de premier erreur de premier
+[00:38:23] principe si tu veux de dire bah oui mais
+[00:38:25] si on réinjecte la sortie d'un truc qui
+[00:38:27] lui-même machin. Euh, est-ce qu'il y a
+[00:38:29] un truc qu'on ignore qu'on a cette
+[00:38:31] approche ou
+[00:38:31] est-ce que ben je peux expliquer l'idée
+[00:38:33] du modèle collapse et en répondant en
+[00:38:34] même temps.
+[00:38:35] Oui. Donc effectivement l'idé du modèle
+[00:38:36] collapse quoi ? c'est que une fois qu'on
+[00:38:39] commence à entraîner en fait le les
+[00:38:41] modèles donc réentraîner les modèles sur
+[00:38:44] les sorties donc produit par d'autres
+[00:38:46] modèle d'IA en fait on va en fait
+[00:38:49] diminuer la diversité donc en input de
+[00:38:53] l'entraînement et en fait on va perdre
+[00:38:55] en densité de l'information et donc ce
+[00:38:57] qui va amener à en fait à la perte donc
+[00:39:01] même des capacités de généralisation et
+[00:39:03] à des capacités de raisonnement donc que
+[00:39:05] le modèle aura pu euh enfin aura pu
+[00:39:07] aurait aurait pu apprendre à partir des
+[00:39:09] textes même très non structurés mais
+[00:39:11] très divers donc qui seraient issus du
+[00:39:14] web ou donc d'autres sources. D'accord ?
+[00:39:17] Donc ça c'est effectivement et il y a il
+[00:39:19] y a eu des articles qui ont démontré
+[00:39:21] cela donc que effectivement euh donc si
+[00:39:24] on entraîne sur des sur des sorties de
+[00:39:27] modèles, cela en fait empire donc la
+[00:39:30] qualité des des outputs des modèles en
+[00:39:33] cir et entraînés ni mais ne les améliore
+[00:39:36] pas. Il y a vraiment cette démo que on
+[00:39:38] mettra en vidéo, mais il y a vraiment
+[00:39:39] cette démo de où on a dans ce papier de
+[00:39:41] recherche de 2024 où tu as une trentaine
+[00:39:44] de portraits de gens, des hommes, des
+[00:39:46] femmes, des gens de différents endroits
+[00:39:47] du monde et il régénère, il demande de
+[00:39:49] la régénérer et la regénérer et la
+[00:39:51] générer et à la fin tu as plus que des
+[00:39:54] là dans le cas de dans le cas des
+[00:39:55] vidéos, mais tu as plus que des hommes
+[00:39:56] et des femmes blanc blanches et qui se
+[00:39:58] ressemblent
+[00:40:00] énormément parce qu'en fait si tu veux
+[00:40:02] les IAS quoi c'est des fonctions de
+[00:40:03] moyennis en fait ils détruisent du
+[00:40:05] signal
+[00:40:06] il détruisent du signal au fur à mesure
+[00:40:07] et en fait à la fin quand tu quand tu
+[00:40:09] fais cette itération tu régénères tu
+[00:40:11] régén sais c'est le JPEG qu'on
+[00:40:12] recompressait c'est ça et à la fin et à
+[00:40:15] la fin ça se dégrade. Donc cette vidéo
+[00:40:16] elle est assez impressionnante et ça on
+[00:40:17] voit qu'en fait tout se tout se
+[00:40:20] moyennise entre guillemets sur ce qui
+[00:40:21] est le plus commun quoi. Et donc on perd
+[00:40:23] cette signale quoi.
+[00:40:24] La densité de l'information
+[00:40:25] effectivement. Bah en fait justement euh
+[00:40:27] il y a euh derrière ça quand on lit le
+[00:40:30] papier notamment enfin sur le mod de
+[00:40:31] collapse qui est plus davantage sur des
+[00:40:33] lm texte enfin quand on regarde cela euh
+[00:40:36] on comprend que là on a on a de la
+[00:40:40] génération synthétique très naïve
+[00:40:41] d'accord donc on prompte et même parfois
+[00:40:45] les promptes sont générées par d'autres
+[00:40:46] modèles. D'accord ? Donc on est dans
+[00:40:48] cette euh voilà,
+[00:40:51] on on fait on fait des prompes qu'on
+[00:40:53] génère le promp par IA pour demander à
+[00:40:55] une autre pour faire de la donnée
+[00:40:56] synthétique pour entraîner Notre.
+[00:40:58] Voilà. Donc
+[00:40:59] bien sûr,
+[00:41:00] pas de problème. OK.
+[00:41:01] Donc concrètement en fait la façon les
+[00:41:03] façons non naïves de faire cela, il y en
+[00:41:06] a plusieurs et en fait le reporter pour
+[00:41:08] enfin le reportorter est déjà démontré
+[00:41:10] en terme d'efficacité sur l'entraînement
+[00:41:12] en fait c'est de voir des données sides,
+[00:41:15] des données originaux en fait. donc et
+[00:41:17] qui pour le coup doit venir des
+[00:41:19] documents donc assez variés en fait. Et
+[00:41:22] ensuite on va euh on va modéliser donc
+[00:41:25] la génération par exemple ça peut être
+[00:41:27] la modélisation du fameux rag retrieval
+[00:41:29] augmented generation. Lorsque les chunks
+[00:41:31] de texte, donc les bouts de texte, les
+[00:41:32] différents sides sont pris tantôt comme
+[00:41:35] contexte, tantôt comme contexte
+[00:41:36] adversarial, on génère la query par
+[00:41:39] rapport à plusieurs donc on génère même
+[00:41:41] la question donc euh la demande de
+[00:41:44] l'utilisateur fictif qui aussi lui en
+[00:41:46] fait peut être contrôlé comme personne.
+[00:41:48] Donc il y a des travaux extrêmement
+[00:41:49] intéressants là-dessus et en fait on va
+[00:41:51] arriver à un pipeline finalement très
+[00:41:53] contrôlé. D'accord ? Donc où on va
+[00:41:55] injecter la diversité, on va demander de
+[00:41:58] la diversité à travers le contrôle de
+[00:42:00] certains features. Donc pour modéliser
+[00:42:03] tantôt des tâches, tantôt le
+[00:42:06] raisonnement et cela fonctionne très
+[00:42:08] très bien surtout pour les tâches pour
+[00:42:11] les domaines vérifiables. Donc c'est
+[00:42:12] pour ça que le code, les maths, on
+[00:42:14] tuarrive à l'ancrer dans le à le
+[00:42:16] réancrer dans le Ouais. dans le réel
+[00:42:18] parce que voilà en fait si tu génères du
+[00:42:20] code et que ça fonctionne, tu sais que
+[00:42:22] quelque part ça fonctionne même si c'est
+[00:42:24] écrit un peu n'importe comment. Et pour
+[00:42:25] les mats, bah effectivement avec l'IN
+[00:42:27] donc avec les prveurs enfin on réussit
+[00:42:30] quand même à avoir des effectivement de
+[00:42:32] dataset qui sont assez larges et qui
+[00:42:35] permettent au modèle tout petit et avec
+[00:42:37] relativement peu de données donc de
+[00:42:40] d'avoir des d'avoir des performances qui
+[00:42:43] sont non seulement comparables mais X
+[00:42:45] parfois en fait ceux de de très grands
+[00:42:47] modèles entraînés sur des volumes
+[00:42:49] beaucoup plus larges de données.
+[00:42:51] Ça veut dire quoi Très petit ? Euh bah
+[00:42:52] très petit euh en fait euh on peut
+[00:42:54] parler de 7 milliards 8 milliards par
+[00:42:56] exemple psyic prve c'était 7 milliards
+[00:42:58] de paramètres donc et euh il euh enfin
+[00:43:02] à quelle à partir de quelle taille on
+[00:43:03] dit SLM ? Tu vois ça c'est une question
+[00:43:05] qui arrive souvent.
+[00:43:06] Quelle est la taille d'un microservice
+[00:43:07] ? Ouais 4 heur d'un célèbre.
+[00:43:10] Mais c'est pour ça qu'est-ce que tu dis
+[00:43:12] petit quoi ? Ça veut dire quoi
+[00:43:13] selon toi ? Ouais selon toi
+[00:43:14] alors selon nous enfin voilà selon
+[00:43:16] Playas en 2000 en 2024 au début 2024 SLM
+[00:43:20] c'était 8 milliards de paramètres. Donc
+[00:43:21] c'est d'ailleurs ce type de modèle qu'on
+[00:43:22] a commencé 8 milliards.
+[00:43:23] Donc 8 milliards c'était SLM à l'époque
+[00:43:26] donc et on commençait déjà à mettre en
+[00:43:28] production ce type de modèle donc et qui
+[00:43:30] fonctionnait mieux que même GPT4 voilà
+[00:43:32] sur des sur des use cases pour lesquels
+[00:43:35] on on on spécialisait. Bravo nous
+[00:43:37] l'écrasante majorité des déploiements de
+[00:43:40] modèles qu'on voyait en prod, c'était
+[00:43:43] des modèles de 8 milliards de
+[00:43:44] paramètres. Ben bien sûr parce que ça
+[00:43:45] fonctionne parce
+[00:43:47] et surtout ça arrive enfin 8 Go de RAM
+[00:43:49] tu l'as quoi. Même si même en FP16 16 Go
+[00:43:52] avec un un PC préhistoire euh voilà de
+[00:43:55] petits euh de petits trafiquants de 8
+[00:43:57] Go. Tu peux y arriver quoi.
+[00:43:58] Donc OK, on était vers en 2024 SLM c'est
+[00:44:00] 8 8 milliards. Aujourd'hui c'est quoi ?
+[00:44:03] Euh donc aujourd'hui en fait les SLM
+[00:44:05] c'est quand même plutôt en dessous d'un
+[00:44:06] milliard de paramètres. Donc c'est ça
+[00:44:08] qu'on va ça donne ça donne une barrière
+[00:44:12] en dessous du milliard. C'est SLM.
+[00:44:13] Ouais. Moi, j'ai vu des Tiny, il y en a
+[00:44:15] qui a des papiers de recherche, des Tiny
+[00:44:16] modèles de
+[00:44:18] 70 millions de paramètres
+[00:44:19] et et c'est des modèles qui sont à ce
+[00:44:21] moment-là qui sont généralistes ou ils
+[00:44:23] sont spécialisés dans une tâche ?
+[00:44:25] Euh alors donc justement en fait
+[00:44:28] spécialisé pour une tâche, bon on l'a vu
+[00:44:30] déjà avec même des encodeurs type Bert,
+[00:44:32] on peut faire des trucs. Voilà, c'est
+[00:44:34] euh assez impressionnant. justement quel
+[00:44:37] est-ce que ça serait possible d'avoir un
+[00:44:39] modèle quand même qui est capable
+[00:44:41] d'adresser une quantité de tâches assez
+[00:44:44] importante et qui est capable aussi de
+[00:44:47] faire de enfin de fonctionner à partir
+[00:44:50] aussi de son de son contexte. Donc enfin
+[00:44:53] qui va faire aussi de de ligne contexte,
+[00:44:55] ça c'est quand même assez important
+[00:44:56] et qui va avoir des capacités de
+[00:44:58] raisonnement qui peuvent être appliquées
+[00:44:59] à des différentes tâches. Euh l'idée
+[00:45:01] c'est de ne pas avoir sur une disquette
+[00:45:03] un chat GPT mais avoir un modèle de
+[00:45:06] raisonnement euh qui pourrait par
+[00:45:08] exemple travailler avec la donnée en la
+[00:45:10] restructurant
+[00:45:11] en en l'analysant donc en donnant par
+[00:45:13] exemple enfin comme en exécutant un
+[00:45:17] nombre de de tâches et de fonctions par
+[00:45:19] exemple pour le rag. D'accord. Qui est
+[00:45:20] quand même assez important hein. Enfin
+[00:45:22] et c'est ça les cas d'usage.
+[00:45:23] L'écrasante majorité c'est la
+[00:45:24] sumarisation.
+[00:45:25] Exactement. Exactement. Et puis après,
+[00:45:28] enfin nous par exemple aujourd'hui on
+[00:45:29] travaille sur les modèles de même taille
+[00:45:30] pour le function calling.
+[00:45:32] Euh et pour le function cooling, bon bah
+[00:45:35] il y a évidemment on va pas on va jamais
+[00:45:37] tout couvrir parce que c'est même pas
+[00:45:38] possible. Enfin voilà. Donc, mais il y a
+[00:45:41] des bundles, donc des groupes de tâches
+[00:45:44] donc que l'on peut euh de manière très
+[00:45:46] réaliste déjà avec très bon de
+[00:45:48] performance avoir sur un tout petit
+[00:45:49] modèle comme cela. Et quand on cherche à
+[00:45:51] faire des petits modèles, le sujet que
+[00:45:53] les enfin le sujet c'est quoi ? C'est
+[00:45:55] euh je veux consommer moins de RAM et de
+[00:45:57] faire tourner ça sur des ortilles moins
+[00:45:58] puissants. Sur un téléphone. C'est bah
+[00:46:00] non, mais en fait la taille de
+[00:46:01] téléchargement en fait c'est un vrai
+[00:46:03] sujet. Ça commence à être un vrai sujet.
+[00:46:05] C'est ça coûte moins cher en inférence
+[00:46:06] parce que finalement euh générer un
+[00:46:09] token finalement est plus simple. Euh
+[00:46:11] c'est parce que on fait à partir de
+[00:46:12] moins de données et ça coûtait moins
+[00:46:14] cher entraîner. C'est quoi le c'est quoi
+[00:46:17] Ouais. Qu'est-ce qui motive les gens à
+[00:46:19] faire des SLM aujourd'hui
+[00:46:20] ? Alors bah je peux répondre ce que
+[00:46:22] qu'est-ce qui nous motive motive nous en
+[00:46:24] fait et aussi peut-être Liquid qui est
+[00:46:27] une autre start-up américaine quand même
+[00:46:29] très financée bah voilà qui font des
+[00:46:31] choses enfin comme nous en fait. Euh
+[00:46:33] donc nous, qu'est-ce qui nous motive en
+[00:46:35] fait ? C'est la
+[00:46:38] croyance donc la conviction que Li euh
+[00:46:42] serait réellement le levier de
+[00:46:43] l'automatisation à échelle s'il est
+[00:46:46] décentralisé et s'il peut en fait
+[00:46:48] appartenir à des entreprises, des
+[00:46:52] individus et qui peut en fait qui
+[00:46:53] peuvent la enfin la se l'approprier de
+[00:46:57] manière enfin non seulement disons
+[00:47:00] conceptuelle à travers le cloud mais de
+[00:47:02] manière aussi en terme de leur de
+[00:47:03] hardwarin quoi. installé
+[00:47:05] sur la partie inférence ou entraînement
+[00:47:07] sur la partie inférence et dans le futur
+[00:47:10] sur la partie entraînement parce que bah
+[00:47:12] il va on va on va évidemment vers le
+[00:47:15] continual learning enfin voilà et ce
+[00:47:17] type de chos mais ça on on est encore
+[00:47:20] trop
+[00:47:20] juste je me permets juste un truc c'est
+[00:47:22] parce que entre entraînement et
+[00:47:23] inférence parfois le terme inférence
+[00:47:24] l'inférence moi j'aime bien tuexpliques
+[00:47:26] l'inférence c'est la récitation entre
+[00:47:27] guillemet
+[00:47:27] c'est oui en fait l'inférence il vient
+[00:47:29] du terme que quand on entraîne un modèle
+[00:47:32] on lui donne des voilà pour faire simple
+[00:47:33] hein des exemples Voilà. Et puis à la
+[00:47:36] fin, on lui donne des nouvelles
+[00:47:37] informations qui ne sont pas dans son
+[00:47:39] corpus d'entraînement, on lui demande
+[00:47:41] tout simplement d'inférer un résultat,
+[00:47:43] d'où le terme inférence. Mais donc c'est
+[00:47:45] un peu la voilà la récitation. Donc
+[00:47:46] c'est quand on fait un prompte et qu'
+[00:47:48] fait de l'inférence parce qu'il fait il
+[00:47:49] résite
+[00:47:49] parce qu'il infère parce que non c'est
+[00:47:50] pas il résite il infère un résultat
+[00:47:52] puisque bah il peut pas non mais oui
+[00:47:54] mais le terme est bien choisi du coup en
+[00:47:56] tout cas comme l'a présenté comme ça je
+[00:47:57] trou ça ch
+[00:47:58] mais ce que tu dis c'est c'est assez
+[00:47:59] rigolo. Nous ça fait plus d'un an là au
+[00:48:01] COS donc 2025 on a fait la démo pour VLC
+[00:48:05] qui faisait donc du speech to text
+[00:48:08] pour faire des des sous-titres à partir
+[00:48:09] de de son et de la voix. Et surtout,
+[00:48:11] c'était la traduction parce qu'en fait
+[00:48:13] le speech to tex, il y a plein de gens
+[00:48:14] qui le font euh et puis le fait
+[00:48:17] toujours. Mais la traduction vers tous
+[00:48:18] les langues, c'est un vrai sujet parce
+[00:48:20] qu'il y a beaucoup de gens en fait, ils
+[00:48:21] ont pas le contenu et et notre objectif
+[00:48:23] c'était de le faire tourner sur une
+[00:48:25] machine normale, c'estàd pas dépendre
+[00:48:27] d'un service web qui un jour va être
+[00:48:28] coupé. Et en fait notre problème c'est
+[00:48:30] qu'on a on n pas réussi à le mettre en
+[00:48:32] prod pour le moment c'est qu'en fait il
+[00:48:34] y a tellement d'utilisateurs et que le
+[00:48:36] modèle de speed shoot c'est 1 Go 1 Go
+[00:48:39] mais le modèle de traduction c'est 10 Go
+[00:48:41] et juste la distribution en fait de ce
+[00:48:43] modèle c'est un vrai problème c'est que
+[00:48:45] AI Edge le problème c'est la
+[00:48:46] distribution et et les runtimes que
+[00:48:49] ce que tu décris ça ça me parle beaucoup
+[00:48:50] parce que c'est aussi un but que je
+[00:48:52] chasse c'est-à-dire moi je je le je le
+[00:48:53] conceptualise comme étant AI as a
+[00:48:55] primitive tu vois as as opposed to AI as
+[00:48:57] a product
+[00:48:58] hm hm Si en fait c'est un peu le l'ai
+[00:49:00] comme produit, c'est le play au final
+[00:49:02] c'est la fin si tu veux du du plan open
+[00:49:05] c'est-à-dire on a tous notre jumeau
+[00:49:08] digital voilà ça qui se médiate enfin
+[00:49:11] qui médiate avec les autres et cetera et
+[00:49:13] tu as l'autre qui pour moi est la plus
+[00:49:14] grosse part du gâteau, c'est-à-dire les
+[00:49:15] comp primitive sur laquelle en fait un
+[00:49:17] peu comme à l'époque les database
+[00:49:18] finalement euh pénètre toute l'économie
+[00:49:21] parce que ça devient quelque chose sur
+[00:49:22] lequel on construit euh bah des
+[00:49:24] produits, des verticaux, des
+[00:49:27] Exactement. Mais parce que nous en fait
+[00:49:29] bah évidemment on faisait par exemple
+[00:49:31] partie de la courte local builders de
+[00:49:34] Mozia. Donc effectivement on avait créer
+[00:49:36] par exemple un assistant de recherche
+[00:49:38] qui fonctionnait sur des ordinateurs
+[00:49:39] vraiment assez quand même enfin voilà
+[00:49:41] pas du tout top. On a des use case
+[00:49:44] encore aujourd'hui où on fait tourner
+[00:49:46] bah le fameux Baguette Tron sur Android
+[00:49:48] offline donc c'est compliqué. Euh
+[00:49:51] l'inférence marche en réalité assez
+[00:49:54] assez bien. C'est assez rapide hein.
+[00:49:55] Enfin parce que la génération la
+[00:49:58] génération euh de la réponse en mode
+[00:50:00] drague de no parce que c'est pas que la
+[00:50:01] génération pure mais un mot drague c'est
+[00:50:04] euh 25 30 secondes avec des références
+[00:50:06] et cetera où il on sera amélior assez
+[00:50:10] rapidement. Là c'est voilà enfin avec
+[00:50:12] nos nos forces enfin
+[00:50:13] on parle quand même sur un téléphone
+[00:50:14] Android
+[00:50:14] et il y a une question de mémoire c'est
+[00:50:16] que le en fait c'est ça
+[00:50:16] est-ce qu'est-ce que le prix de la rame
+[00:50:18] est un facteur ? Ah bah bien sûr que
+[00:50:20] c'est un facteur. Non non [rires] mais
+[00:50:21] attends mais c'est un immense facteur
+[00:50:22] parce que quand on parle de parce que il
+[00:50:24] y a une question effectivement de
+[00:50:25] processing power enfin du pouvoir de
+[00:50:27] processeur ça c'est pas forcément un
+[00:50:29] sujet. Le sujet c'est de la
+[00:50:30] disponibilité de la RAM et c'est pour ça
+[00:50:32] que même si tu as un Mac en temps soit
+[00:50:34] peu potable en fait tu peux
+[00:50:36] 60 RAM. Non mais [rires] non non mais
+[00:50:38] attends, le problème c'est que OK tu en
+[00:50:40] fait le problème ça va pas être que ça
+[00:50:43] va pas être le problème de CPU, le
+[00:50:45] problème ça va être de la disponibilité
+[00:50:46] de la rame et on voit ce qui se passe
+[00:50:48] parce qu'il y a un sujet quand même que
+[00:50:49] que on a tendance aussi à oublier ou en
+[00:50:51] tout cas qu'on ignore des fois c'est que
+[00:50:53] pour chaque token qui est généré on doit
+[00:50:54] lire tout le modèle. Donc si le modèle
+[00:50:57] il fait 50 Go et ben pour chaque token
+[00:51:00] et qu'on doit le faire à 20 token
+[00:51:01] seconde, on parlait la dernière fois,
+[00:51:03] vous savez des voilà des la zone un peu
+[00:51:05] d'or des des chatbot et ben on doit lire
+[00:51:08] 20 fois par seconde 50 Go et donc ce qui
+[00:51:10] devient bon au-delà évidemment de la
+[00:51:11] taille parce que c'est bien beau d'avoir
+[00:51:13] voilà les derniers Mac non mais tu vois
+[00:51:15] avec 512 Go de RAM machin on peut mettre
+[00:51:16] des modèles de
+[00:51:17] de 512 tu vois milliards de paramètres
+[00:51:20] en FP8 et tout bah chaque token, il faut
+[00:51:23] le lire donc si c'est pas et et ce Ce
+[00:51:25] qui est intéressant d'ailleurs sur le
+[00:51:26] sur le edge, enfin qu'on dit le edge,
+[00:51:28] c'estàd les téléphones, les Macs et
+[00:51:29] cetera, c'est pas tant clairement la
+[00:51:32] capacité de calcul strict au sensu qui a
+[00:51:34] été quand même le sujet de il y a 2 ans
+[00:51:38] de Terrafop et cetera, Terraops machin.
+[00:51:40] Après voilà, modulo de marketing, c'est
+[00:51:42] clairement bon évidemment la taille
+[00:51:43] mémoire mais surtout la distribution. Et
+[00:51:45] puis dans le cas de JB parce qu'on en
+[00:51:46] parlait régulièrement, c'était oui mais
+[00:51:48] la version de KDA, elle est pas la même
+[00:51:50] machin et du coup c'est le bordel. Mais
+[00:51:52] mais vraiment comme tu dis, ouais on a
+[00:51:54] c'est quand même un gros sujet. Toi
+[00:51:55] Anastasia donc toi l'idée des modèles
+[00:51:58] que tu peux installer chez toi souverain
+[00:52:00] que tu peux contrôler dans ton
+[00:52:01] entreprise que tu peux être capable de
+[00:52:02] déployer chez toi c'est sur ton device
+[00:52:04] aussi parce que l'idée des petits
+[00:52:05] modèles c'est quoi c'est sur les
+[00:52:06] téléphones sur un Raspberry Pie là on a
+[00:52:08] vu la folie mold bot open clos là les
+[00:52:11] personnel assistant toi c'est vraiment
+[00:52:12] ça l'idée c'est l'idée queon soit tous
+[00:52:14] honneur de nos IA quoi et et la taille
+[00:52:16] ça joue
+[00:52:16] tout à fait qu'on soit honneur de nos IA
+[00:52:19] et il y a aussi une question de vraiment
+[00:52:21] skilling de tout cela dans l'économie
+[00:52:23] réelle parce que enfin nous On est quand
+[00:52:25] même avant tout B2B hein parce que je
+[00:52:27] pense qu'on n pas on n'ose pas assez le
+[00:52:29] B2C mais voilà donc on est vraiment B2B
+[00:52:31] donc quand on parle avec des entreprises
+[00:52:33] française ou européennes ils ont
+[00:52:35] l'infrastructure qu'ils ont enfin et je
+[00:52:36] veux dire cette infrastructure là elle
+[00:52:38] ne va pas changer magiquement du jour au
+[00:52:40] lendemain elle va pas se transformer en
+[00:52:42] celle d'une startup I native qui
+[00:52:44] d'ailleurs même elles enfin n'ont pas
+[00:52:47] des infras permettant réellement en fait
+[00:52:49] de déployer de l'IA à l'échelle telle
+[00:52:52] qui va vraiment enfin si vous voulez
+[00:52:55] power toute l'économie, toute la
+[00:52:57] bureaucratie qui est voilà qui qui est
+[00:53:00] derrière. En fait aussi assez révélateur
+[00:53:02] pour nous, c'était lorsque on a commencé
+[00:53:04] à travailler avec laadinum sur leur
+[00:53:06] projet Albert donc il y a longtemps, il
+[00:53:08] disposaient de 3 GPU euh pour le
+[00:53:12] staging, pour l'entré enfin pour tout.
+[00:53:14] Voilà, 3 GPU. Bon bah si vous avez 3 GPU
+[00:53:17] et vous devez assurer un service
+[00:53:19] continu, vous faites comment ? vous
+[00:53:22] pouvez pas faire autrement qu'avec des
+[00:53:23] Donc en fait nous on est toujours parti
+[00:53:25] un peu de voilà de de ces contentes et
+[00:53:27] qui ne me semble pas en fait virtuel
+[00:53:30] parce que OK il y a un sujet on aura
+[00:53:31] plus de GPU machin, il y a un sujet
+[00:53:33] d'énergie enfin OK c'est on va pas
+[00:53:35] parler de géopolitique mais il y a un
+[00:53:36] sujet d'énergie euh il y a un sujet de
+[00:53:38] maintenance de toutes ces
+[00:53:39] infrastructures et il y a aussi le sujet
+[00:53:41] d'augmentation de quantité de données
+[00:53:44] que l'on va devoir en fait il y a aussi
+[00:53:46] il y a le sujet de test tout tout comp
+[00:53:51] l'entraînement mais aussi les modèles
+[00:53:52] d'aujourd'hui génèrent plus de token en
+[00:53:54] fait pour leur chaîne de raisonnement et
+[00:53:56] cetera. Donc on a dès que les tâches
+[00:53:59] deviennent plus complexes, plus
+[00:54:01] agentiques, enfin comprennent
+[00:54:03] l'utilisation des tools et cetera, on va
+[00:54:06] avoir plus d'inférence, on va générer
+[00:54:08] plus de token. Voilà, donc il y a plus
+[00:54:11] de bandes passantes quoi.
+[00:54:11] Et pour aller encore plus loin dans ta
+[00:54:13] vision, ça veut dire que donc OK, moi je
+[00:54:14] vais faire de l'inférence en local, j'ai
+[00:54:15] déjà commencé, je vais en faire de plus
+[00:54:17] en plus, mais est-ce que ça veut dire
+[00:54:18] que aussi je vais entraîner des petits
+[00:54:19] modèles dans le futur en tant que en
+[00:54:22] tant que petite société, en tant que
+[00:54:24] start-up ? Est-ce que l'entraînement
+[00:54:26] aussi c'est ça va être un sujet pour
+[00:54:28] tout le monde ?
+[00:54:28] Bah écoute, moi j'y crois. Voilà, c'est
+[00:54:30] un débat, c'est un débat. Je pense qu'il
+[00:54:32] y a enfin en tout cas tout le monde est
+[00:54:34] un peu effrayé par l'exemple de
+[00:54:36] Bloomberg JPT. Vous vous souvenez, il y
+[00:54:38] a euh juste avant la sortie de Chat GPT,
+[00:54:40] Bloomberg donc a entraîné son euh LLM,
+[00:54:43] donc euh son llance euh et bah qui
+[00:54:47] fonctionnait qui fonctionnait plutôt
+[00:54:48] bien, mais sauf que bah euh j'ai pété
+[00:54:51] euh 3.5 et j'ai pété 4, l'ont surpassé
+[00:54:55] très rapidement et là tout le monde dit
+[00:54:56] "Non mais attends, on va dépenser 100
+[00:54:58] millions 20 millions 50 millions je me s
+[00:55:00] plus quel était le budget de Bloomberg
+[00:55:02] JPT pour ensuite se faire dépasser par
+[00:55:04] Open Second." Bah du coup je vais je
+[00:55:07] vais utiliser le API
+[00:55:08] comme 90 % des startups qui étaient sur
+[00:55:10] qui faisaient un vrappeur d'op AI et où
+[00:55:13] par exemple enfin tu vois et qui quand
+[00:55:14] le modèle nouveau à Rore ils font mieux
+[00:55:16] toi tu as fait un rag, ils font mieux
+[00:55:17] que toi. On l'a vécu hein c'est pour ça
+[00:55:19] et tu dis ah merde 6 mois de
+[00:55:20] boulot défoncer quoi mais en tout cas
+[00:55:22] Bloomberg se fait rattraper. Ouais, mais
+[00:55:23] tu vois, OK, ça c'est un exemple, mais
+[00:55:26] quand tu regardes le papier, quand tu
+[00:55:28] comprends ce qu'ils ont fait, bah tu
+[00:55:29] comprends qu'ils ont juste pris de la
+[00:55:31] donnée, des articles, ils ont ils ont
+[00:55:33] entraîné dessus, dit "Oui, c'est
+[00:55:34] spécialisé finance". Mais sauf que c'est
+[00:55:35] pas spécialisé finance, c'est juste un
+[00:55:37] modèle de langage qui a vu pas mal de
+[00:55:40] données Blomberg mais il y a pas eu du
+[00:55:43] tout le design et la réflexion pourquoi
+[00:55:45] on le fait. Bref, donc en fait enfin
+[00:55:48] chez Playas, on a vraiment on aime bien
+[00:55:50] cette phrase "The model is the product."
+[00:55:53] le modèle et le produit. Et enfin, moi
+[00:55:56] j'y crois de manière assez ferme,
+[00:55:57] surtout en voyant en fait ce que l'on
+[00:55:59] peut faire aujourd'hui avec la donnée
+[00:56:01] synthétique et on a plusieurs cas
+[00:56:03] d'usage avec en télécom, en énergie
+[00:56:05] nucléaire, en transport, donc avec des
+[00:56:08] gros acteurs où en fait on a déjà
+[00:56:11] entraîné des modèles spécialisés pour
+[00:56:12] eux. C'est surtout des modèles 600
+[00:56:14] millions de paramètres. Donc c'est des
+[00:56:16] analogues de quen. En terme de compute
+[00:56:18] pour entraînement de ces modèles, ça
+[00:56:19] nous a enfin c'est ces quatre ces quatre
+[00:56:22] GPU pendant un jour et demi. C'est pas
+[00:56:25] c'est pas dingue. Euh et en fait le gros
+[00:56:27] du travail c'était dans la modélisation
+[00:56:30] de données synthétique qui était en fait
+[00:56:32] par exemple je prends le cas donc
+[00:56:35] énergie c'est requirement engineering.
+[00:56:38] Voilà. Donc voyez, donc en fait on est
+[00:56:40] euh il faut imaginer on est dans un cas
+[00:56:43] de figure où aujourd'hui euh les ces
+[00:56:45] tâches sont remplies par des systèmes
+[00:56:47] experts. Vous souvenez ce que c'est hein
+[00:56:49] ? Donc des règles de logique et cetera.
+[00:56:51] En fait ce qu'on va ce qu'on essaie de
+[00:56:52] faire c'est de modéliser cela et de
+[00:56:54] générer de grandes quantités de données
+[00:56:56] avec aussi de l'adversarial dedans, les
+[00:56:58] choses qui fonctionnent, qui
+[00:56:59] fonctionnent pas, des chemins voilà plus
+[00:57:01] enfin du raisonnement et cetera et
+[00:57:03] entraîner des modèles dessus. Donc ce
+[00:57:04] que tu dis c'est que c'est pas juste la
+[00:57:06] quantité de données euh la qualité des
+[00:57:08] données, c'est aussi la modélisation et
+[00:57:10] la structure de la donnée qui fait la
+[00:57:11] valeur.
+[00:57:12] Même surtout, j'ai l'impression c'est
+[00:57:13] surtout c'est mais je voulais revenir
+[00:57:15] là-dessus.
+[00:57:16] Ouais. Pas surtout dans le sens pas
+[00:57:17] partout mais surtout euh
+[00:57:19] essentiellement. Euh
+[00:57:20] ben je te dirais que surtout euh
+[00:57:21] l'exemple de baguette au Tron parce que
+[00:57:23] là pour le coup c'est un modèle de
+[00:57:24] raisonnement généraliste mais sur quoi
+[00:57:26] il a été entraîné en terme de données
+[00:57:28] réelles ? C'est 50000 articles de
+[00:57:31] Wikipédia. 50000 articles c'est rien
+[00:57:33] vous vous conviendrez c'est quoi ces 50
+[00:57:35] de soir de soirées à cliquer cliquer à
+[00:57:37] Pierre Car administrateur Wikipédia Mou
+[00:57:39] ça me prendrait plus de
+[00:57:40] Ah ouais carrément ah [rires] oui 500
+[00:57:42] mais donc 50000 articles de Wikipédia
+[00:57:45] que l'on a enfin à partir desquels en
+[00:57:46] fait on a créé 200 milliards de tokens
+[00:57:50] donc c'est ça le dataset sint mais oui
+[00:57:52] mais tu vois donc mais en fait donc le
+[00:57:54] baguette il est entraîné sur ces 200
+[00:57:56] milliards de tokens et ses performances
+[00:58:00] dans des tâches de raisonnement général
+[00:58:03] sont meilleurs que par exemple GMA GMA
+[00:58:06] de Google 270 millions de paramètres que
+[00:58:09] ceux de Liquid que ceux de Quen donc de
+[00:58:11] taille de taille analogue et en fait
+[00:58:14] alors que ces modèlesl que je viens de
+[00:58:16] citer ils ont été entraînés sur 10
+[00:58:18] trillions de 10000 milliards de mots.
+[00:58:21] D'accord. Donc c'est parce que vous avez
+[00:58:22] bien nettoyé, vous êtes bien structuré,
+[00:58:24] vous avez bien modélisé.
+[00:58:26] Non, je veux pas de mot nettoyer,
+[00:58:27] désolé. Je je lutte contre ce motl parce
+[00:58:29] que en fait on a inclus de la donnée. On
+[00:58:32] a vraiment designé
+[00:58:35] de l'inclusion en fait soirée privée
+[00:58:39] il y a que des données VIP tu vois.
+[00:58:41] Ouais mais sauf que tu peux enlever tu
+[00:58:42] peux enlever les notes par exemple dans
+[00:58:44] les les trucs de Wikipédia tu enlèves la
+[00:58:47] ponctuation c'est une soirée où un peu
+[00:58:49] comme sur l'huma que ceux qui sont
+[00:58:51] inscrits pour l'adresse. Donc il y a pas
+[00:58:52] besoin de vigile tu vois. Tu vois, c'est
+[00:58:54] en fait si tu veux en fait la
+[00:58:55] préparation initiale de la donnée euh de
+[00:58:57] la donnée side euh elle est elle est
+[00:58:59] assez importante surtout enfin bon
+[00:59:00] Wikipédia c'est plutôt simple parce que
+[00:59:02] bah on avait déjà de la donnée
+[00:59:03] structurée parce que voilà du pilepi euh
+[00:59:07] de wik data structuré donc c'est bon OK
+[00:59:09] euh mais quand on travaille par exemple
+[00:59:11] en entreprise euh donc en fait on a
+[00:59:14] surtout des des PDF donc bien sûr qu'il
+[00:59:16] faut faire il faut faire du VLM dessus
+[00:59:18] c'est ça c'est tout un travail enfin là
+[00:59:21] bien sûr tu as raison c'est pas
+[00:59:23] PDF, c'est prépa, c'est prépa, c'est
+[00:59:25] préparation, tu vois. Euh et en fait et
+[00:59:27] ensuite tu choisis ce que tu veux. Et
+[00:59:29] c'est ça qui est très important parce
+[00:59:30] que bah du coup et là je trouve queon
+[00:59:33] rentre dans quelque chose de vraiment
+[00:59:34] intéressant. C'est plus à bon bah OK, je
+[00:59:37] je prends tout et après j'appuie
+[00:59:39] j'appuie sur des boutons pour filtrer,
+[00:59:41] j'ai nettoyé. OK, ça mais ça c'est le
+[00:59:44] travail. Oui, intéressant. Mais là en
+[00:59:46] fait, on est enfant dans on peut le data
+[00:59:48] design dans le data design et dans le
+[00:59:51] fait de créer un modèle que l'on
+[00:59:53] souhaite. Et en fait euh mais quand on
+[00:59:56] dit on crée un modèle que l'on souhaite,
+[00:59:58] on peut toujours se dire "Ah oui mais
+[01:00:00] l'habitre laissonne enfin si on voilà si
+[01:00:02] on suroptimise le modèle pour X après
+[01:00:04] bah voilà de nouveau il va être mauvais
+[01:00:07] sur tout le reste." Et même là, bon euh
+[01:00:09] justement avec la euh la possibilité euh
+[01:00:12] de préserver la diversité que l'on a
+[01:00:14] prouvé en fait avec euh Baguette Tron,
+[01:00:16] c'était ça l'idée en fait, c'était un
+[01:00:17] projet de recherche qui euh euh qui
+[01:00:20] était là pour démontrer que on peut on
+[01:00:22] peut préserver la la densité de
+[01:00:24] l'information avec dans le synthétique
+[01:00:26] uniquement et faire du pré-entraînement
+[01:00:27] uniquement sur du synthétique et avoir
+[01:00:29] un modèle qui fait qui a fait du
+[01:00:31] grcking, qui a généralisé et qui s
+[01:00:34] raisonné. Donc c'était ça le concept.
+[01:00:35] Parce que tu peux nous donner des
+[01:00:36] chiffres un peu sur Baguette au Tron.
+[01:00:38] C'est c'est combien de temps de travail,
+[01:00:40] c'est quoi le coût, qui finance, enfin
+[01:00:42] ce que tu peux dire hein pour donner un
+[01:00:44] ordre de grandeur que les gens
+[01:00:45] comprennent.
+[01:00:45] Moi ce que ce que je comprends de ce que
+[01:00:47] tu dis c'est parce que tu sais, on a
+[01:00:48] toujours la course. Voilà. Tu as combien
+[01:00:49] de GPU toi ? Moi j'en ai 100000. Ben moi
+[01:00:51] j'en ai 200000.
+[01:00:52] On voit les gens avec la casquette GPU
+[01:00:53] pour ils sont GPU pour un peu cette tu
+[01:00:56] sais cette course bah je vais pas
+[01:00:57] t'apprendre mais cette course au
+[01:00:58] chiffres mais surtout au-delà de la
+[01:01:00] course au chiffres dans la réité tu sais
+[01:01:01] la la perception que bah mieux enfin
+[01:01:03] plus c'est mieux. Oui,
+[01:01:04] mais de ce que je comprends en fait, de
+[01:01:05] ce que ce que je dis à travers ce que tu
+[01:01:07] dis, c'est qu'en fait plus c'est pas
+[01:01:09] mieux. C'est mieux c'est mieux mais plus
+[01:01:11] c'est pas mieux. C'est quoi les ordres
+[01:01:12] de grandeur là un petit peu ce que tu
+[01:01:14] Alors, les ordres de grandeur ? Bon,
+[01:01:15] déjà je fais quand même un petit aparté.
+[01:01:17] Pleya c'est une start-up qui est
+[01:01:19] Bootstrapt, d'accord ? Donc c'est que
+[01:01:21] nous on n pas on n pas réussi à lever
+[01:01:23] des fonds. On nous a dit bah à quoi bon
+[01:01:25] entraîner des modèles. Bref, du coup
+[01:01:27] concrètement, attends que l'épisode
+[01:01:29] sorte [rires] tiens on compte, on
+[01:01:30] compte. OK, on va mettre un timber.
+[01:01:32] C'est ça time before le fond.
+[01:01:35] Voilà. Donc ce que je veux dire, c'est
+[01:01:36] quand même assez important, c'est que ce
+[01:01:38] que l'on fait c'est possible de faire
+[01:01:39] avec des ressources extrêmement
+[01:01:41] contrainte. Donc des ressources
+[01:01:43] extrêmement contraintes, c'est quoi le
+[01:01:46] le projet qui a mené à Baguette Tron,
+[01:01:48] c'est 4 mois de travail de on va dire 5
+[01:01:52] à si personnes de l'équipe qui ont pu
+[01:01:54] concentrer consacrer. Bon, allez euh pas
+[01:01:57] du tout le temps plan parce qu'on a des
+[01:01:58] projets clients parce qu'on doit voilà.
+[01:02:01] Mais donc du coup c'est ça euh c'est des
+[01:02:03] personnes qui sont malheureusement
+[01:02:04] aujourd'hui ils ont pas des salaires de
+[01:02:06] de chercheurs de méta malheureusement je
+[01:02:08] voilà
+[01:02:08] l'équipe he écoutez je ça arrive
+[01:02:11] peut-être donc mais ce que je veux dire
+[01:02:13] c'est des gens qui en fait euh qui sont
+[01:02:17] évidemment très motivés qui ont des
+[01:02:19] parcours académiqu enfin c'est des
+[01:02:21] ingénieurs aussi enfin plutôt quand même
+[01:02:23] d'excellence mais qui ont une grande
+[01:02:25] différence par rapport à ce que l'on
+[01:02:27] voit dans d'autres labs. qui sont pas
+[01:02:28] forcément passés par le la moule méta
+[01:02:33] deep mind et cetera. C'estd que on a
+[01:02:35] aussi une approche assez différente
+[01:02:37] parce que on ne part pas des mêmes
+[01:02:38] primitifs en fait. Enfin, on se dit bah
+[01:02:40] on sait pas bah on va tester des choses.
+[01:02:42] OK. On
+[01:02:43] n pas refit entraîné sur combien combien
+[01:02:45] de GPU ?
+[01:02:46] 4 GPU.
+[01:02:47] 4 GPU. 4 GPU en jour et demi. Non, c'est
+[01:02:50] quand même c'est quand même c'est quand
+[01:02:51] même dingo parce que en fait tu vois en
+[01:02:53] fait en fait si tu veux ça ça ça réson
+[01:02:56] parce que tu sais tuas tu as le truc du
+[01:02:58] style sur un modèle de je vais pas
+[01:02:59] t'apprendre mais de 300 millions du coup
+[01:03:01] tu dis ah oui mais toi tu es pas dans la
+[01:03:02] course je dis oui mais en fait en fait
+[01:03:03] quand tu le testes en fait je te défonce
+[01:03:05] tu vois et donc en fait ça ça remet en
+[01:03:07] fait complètement c'est les protos
+[01:03:09] contre les ergs tu vois mais la question
+[01:03:11] c'est si jamais on te donne je sais pas
+[01:03:13] imagine je te donne 64 GPU pendant 3
+[01:03:15] mois est-ce que est-ce que c'est utile
+[01:03:17] est-ce que tu peux en faire quelque
+[01:03:18] chose de aussi encore plus incroyable ou
+[01:03:21] ou pas ? Bah écoute euh très
+[01:03:23] certainement oui parce que on a déjà si
+[01:03:26] tu veux scaler enfin la la question
+[01:03:28] enfin on a scalé la la création de
+[01:03:30] données synthétiques euh donc euh pour
+[01:03:32] en fait euh avoir euh non pas seulement
+[01:03:34] de la donnée euh de raisonnement
+[01:03:36] généraliste mais aussi de domain
+[01:03:37] spécifique. Enfin voilà, donc en fait on
+[01:03:39] aura de la donnée euh pour entraîner.
+[01:03:41] Donc la question ça va être ça va être
+[01:03:43] plutôt euh est-ce qu'il est vraiment
+[01:03:46] intéressant enfin comment est-ce qu'on
+[01:03:48] va aller au-delà de la frontier en fait
+[01:03:50] dans quoi en fait parce qu'il faut bien
+[01:03:52] cibler les choses
+[01:03:55] return ou un truc comme ça.
+[01:03:56] Ce que je veux dire c'est que si on a
+[01:03:57] accès à
+[01:03:58] imagine je te donne ça tu fais quoi ?
+[01:04:00] Non mais ce qu'on ce qu'on va faire
+[01:04:01] c'est qu'on va entraîner un modèle de 32
+[01:04:03] milliards de paramètres plutôt un
+[01:04:05] mixture of expert surtout en fait. Donc
+[01:04:07] il y a des questions d'architecture donc
+[01:04:09] qu'il faut voilà
+[01:04:10] juste le modèle mixture of experence tu
+[01:04:11] peux expliquer ce que c'est c'est un
+[01:04:12] modèle qui a différentes spécialisations
+[01:04:15] entre guillemets dans son dans son
+[01:04:16] entraînement quoi.
+[01:04:19] C'est une forme d'horizontalisation quoi
+[01:04:21] pour faire simple et tu choisis
+[01:04:22] dynamiquement quelle partie du modèle tu
+[01:04:25] il y a le choix dynamique donc qui se
+[01:04:26] fait à l'intérieur du modèle donc c'est
+[01:04:28] pas comme si on envoie en prompte et il
+[01:04:29] y a le l'expert qui est choisi en
+[01:04:30] fonction de la ça c'est c'est important
+[01:04:33] de le comprendre parce qu'il y a
+[01:04:34] beaucoup de beaucoup de confusion sur
+[01:04:35] ces sujets. On ne choisit pas l'expert.
+[01:04:37] Donc il y a pas de expert qui sont pas
+[01:04:39] c'est pas h modèles, c'est un modèle
+[01:04:40] quoi.
+[01:04:41] C'est un modèle. Il y a du coup euh donc
+[01:04:44] mais effectivement on peut aussi avoir
+[01:04:45] des experts actifs ou pas actifs. Bon
+[01:04:47] bref
+[01:04:48] par couche voilà en fait ce qui est
+[01:04:50] assez important c'est que aujourd'hui
+[01:04:52] dans nos tests d'ablation donc on on
+[01:04:56] enfin on voit que ce type d'architecture
+[01:04:58] mixture ofx serait vraiment bon en fait
+[01:05:01] pour des pour des tâches de raisonnement
+[01:05:05] sur des domaines semiérifiables. Enfin
+[01:05:07] on a parlé de domaines vérifiables type
+[01:05:09] code math. En fait, le vrai enjeu, il
+[01:05:12] est dans les domaines semiérifiables.
+[01:05:13] C'est quoi ? Bah, c'est la
+[01:05:15] jurisprudence.
+[01:05:17] C'est voyez, c'est l'économie, la
+[01:05:20] finance, tout ça en fait. Toutes ces et
+[01:05:22] et en réalité les comportements
+[01:05:24] agentiques en entreprise que l'on
+[01:05:26] souhaite, c'est entièrement du domaine
+[01:05:27] somérifiable. Donc euh et on a
+[01:05:30] aujourd'hui des preuves euh donc à
+[01:05:32] partir de de voilà de ces projets de ce
+[01:05:34] projet de recherche et euh ce que l'on
+[01:05:36] fait en ce moment, c'est que pour les
+[01:05:37] domaines semiérifiables, on peut
+[01:05:40] effectivement généraliser notre pipeline
+[01:05:42] de données synthétiques, on peut la
+[01:05:44] scaler et du coup euh c'est vrai que on
+[01:05:46] peut réussir à avoir donc des modèles
+[01:05:49] qui sont frontières, donc peut-être pas
+[01:05:50] sur tous les sujets euh mais donc dans
+[01:05:53] des euh enfin selon
+[01:05:55] selon selon plusieurs sujets choisis
+[01:05:58] Mais on peut on peut réussir en tout
+[01:05:59] cas, ils vont être très compétitifs même
+[01:06:01] avec des dire que là avec plus de GPU et
+[01:06:04] cetera, tu vas faire pouvoir générer
+[01:06:05] plus de données synthétique, entraîner
+[01:06:07] des modèles un peu plus gros en mixure
+[01:06:09] of expert. C'est ça un peu l'idée.
+[01:06:11] Exactement. Mais en fait tu as tu as
+[01:06:13] très bien dit en en premier lieu faire
+[01:06:15] plus de données
+[01:06:17] très important parce qu'en fait ça
+[01:06:19] change beaucoup l'économie en fait du de
+[01:06:20] l'entraînement. Nos auditeurs, ils ont
+[01:06:21] bien compris que l'idée c'est de bien
+[01:06:23] générer de la donnée et de contrôler ton
+[01:06:25] génération et pas mettre tout ce que je
+[01:06:27] peux tout le web dedans et de mais il y
+[01:06:29] a il y a vraiment une question
+[01:06:30] économique importante. Pourquoi ? Parce
+[01:06:31] que en fait pourquoi ça nous a pris
+[01:06:33] aussi peu de temps de d'entraîner ce
+[01:06:35] modèle là ? Parce que c'était entraîné
+[01:06:37] sur peu de données en réalité. Êt non
+[01:06:39] parce que
+[01:06:40] parce qu'ils avaient pas le choix. Euh
+[01:06:41] non non parce que quand on enfin
+[01:06:42] évidemment les questions de quantité de
+[01:06:44] données, ça a évidemment l'incidence sur
+[01:06:46] le temps d'entraînement parce que euh
+[01:06:48] voilà mais euh donc du coup en fait ça
+[01:06:49] nous a coûté moins cher d'entraîner le
+[01:06:51] modèle avec des performances voilà euh
+[01:06:53] parce qu'on avait moins de données.
+[01:06:55] D'accord. Mais il y a quand même un
+[01:06:57] truc, c'est que on va et c'est pour ça
+[01:07:00] que les coûts en fait d'Openai AI en RD
+[01:07:02] explosent aussi parce qu'il génère
+[01:07:03] énormément de données. C'est pas que les
+[01:07:05] runs d'entraînement lui-même mais c'est
+[01:07:07] la génération de données, la simulation
+[01:07:10] parce qu'en fait on fait de l'inférence
+[01:07:12] parce que comment on génère la donnée
+[01:07:13] synthétique ? C'est quoi c'est qu'est-ce
+[01:07:15] qu'il y a derrière les pipelines
+[01:07:16] synthétiques ? C'est plusieurs modèles
+[01:07:18] fine tunés.
+[01:07:20] D'accord ? Donc faut déjà enfin créer
+[01:07:21] des set de fin. Bon bref, il y a des
+[01:07:23] modèles fine tunés, il y a des
+[01:07:24] compilateurs, il y a des prouveurs, donc
+[01:07:27] il a il y a tout ça et on jette aussi
+[01:07:29] beaucoup de données parce qu'elle est
+[01:07:30] pas assez bonne. Mais il y a aussi euh
+[01:07:32] c'est c'est ce qu'on disait dans un un
+[01:07:34] précédent épisode, c'est que euh la
+[01:07:36] contrainte, c'est quand même vachement
+[01:07:37] plus facile que la discipline et quand
+[01:07:39] tu as une abondance de moyens en fait
+[01:07:41] bah tu as aucune raison d'optimiser et
+[01:07:45] mais mais quelque part si tu as aucune
+[01:07:46] raison d'optimiser, tu connais pas le le
+[01:07:48] champ des possibles et là d'un coup toi
+[01:07:50] tu arrives, tu changes complètement la
+[01:07:52] déjà la façon d'approcher le problème.
+[01:07:55] Alors ça peut être par contrainte, par
+[01:07:56] choix ou les deux d'ailleurs ou par goût
+[01:07:57] comme on disait. Euh et ça c'est quand
+[01:08:00] même assez fort parce que ce qu'on c'est
+[01:08:02] qu' en face vu qu' la contrainte n'est
+[01:08:04] pas n'est pas n'est pas on va dire subi
+[01:08:08] et ben en fait on sait pas en fait
+[01:08:09] finalement de ce qu'on peut faire tu
+[01:08:11] vois et dire bah en fait et le le tu
+[01:08:14] vois l'exemple tu disais il y a il y a 2
+[01:08:15] ans les SLM c'était des 8 milliards et
+[01:08:17] donc c'était considéré des petits
+[01:08:18] modèles en dessous du milliard
+[01:08:19] maintenant c'est milliard donc il y a
+[01:08:20] quand même eu une optimisation qui a été
+[01:08:22] faite qui d'ailleurs et moi me je trouve
+[01:08:25] ça intéressant c'est que c'est un peu à
+[01:08:27] contre trajet si tu veux de ce qu'on
+[01:08:30] voit dans les modèles fermés, tu vois.
+[01:08:32] En tout cas les les quand tu ouvres un
+[01:08:33] peu, tu vois le rideau, tu vois que
+[01:08:35] c'est des modèles qui sont de plus en
+[01:08:36] plus gros. en MOE, enfin en Myster of
+[01:08:38] Expert et cetera. Alors que finalement
+[01:08:40] l'industrie, les clients, les gens
+[01:08:43] finalement opérateurs de ce modèle en
+[01:08:45] fait bah on structurellement une envie
+[01:08:48] bah de comme je dis souvent c'est la loi
+[01:08:50] d'emmerdement minimum quoi. Tu vois tu
+[01:08:52] donc on a une structurellement un besoin
+[01:08:55] de faire baisser bah les emmerdements
+[01:08:57] quoi pour faire simple au sens large. Et
+[01:08:59] euh et du coup là bah du coup on on le
+[01:09:02] voit comme tu dis euh nous on avait pas
+[01:09:04] machin. Bah donc en fait on l'a fait.
+[01:09:06] Euh et du coup, tu changes complètement
+[01:09:08] le la façon qu'on a d'approcher le
+[01:09:10] problème, quoi.
+[01:09:10] C'est ça. Mais en fait, il y a euh
+[01:09:12] vraiment pour nous bah il y a une
+[01:09:13] question de contrente évidemment, on n'
+[01:09:15] pas accès à des clusters immenses. Euh
+[01:09:18] mais au-delà au-delà de ça, au-delà de
+[01:09:19] la contrente, il y a une question en
+[01:09:20] fait de de notre positionnant parce que
+[01:09:22] vous voyez donc il y a je pense qu'il y
+[01:09:23] a une petite un petit fil rouge qui se
+[01:09:25] dessine he même enfin je je le voyais
+[01:09:27] pas moi-même mais c'est qu'il y a une
+[01:09:29] question en fait de toujours faire le
+[01:09:31] choix par rapport à par rapport à sa
+[01:09:32] donnée. toujours inclure plutôt
+[01:09:34] qu'exclure, toujours être dans la
+[01:09:37] conscience de ce que l'on fait, pourquoi
+[01:09:38] on le fait en fait et non pas non pas
+[01:09:42] seulement le pourquoi enfin la plus
+[01:09:43] grosse performance je ne sais pas où
+[01:09:45] partout mais effectivement assire for
+[01:09:48] greatness dès le début en fait de
+[01:09:50] planifier de bien planifier tous les
+[01:09:52] domin ça fait vraiment penser aux OS
+[01:09:54] obèses là maintenant que tu vois versus
+[01:09:56] carnel où tu fais tout dès le début
+[01:09:58] depuis le ber métal jusqu'en haut pour
+[01:09:59] être hyper performant versus le truc où
+[01:10:01] en fait tu vas sélectionner la liberté
+[01:10:03] en fait c'est toujours plus d'aller
+[01:10:04] rechercher d'aller d'aller réoptimiser à
+[01:10:06] postériori que tu vois tout le long
+[01:10:08] avoir ce côté cette approche même j'ai
+[01:10:10] même envie de dire toi peut-être la
+[01:10:12] thèse de recherche sur les données la
+[01:10:14] plus excitante ou intéressante ou la
+[01:10:17] plus décalée que que tu que tu vois en
+[01:10:19] ce moment et je vais juste rajouter un
+[01:10:21] truc parce qu'on l'a pas dit avant mais
+[01:10:22] en fait il y a un passage aussi des LLM
+[01:10:24] au LRM au large resoning model ou au
+[01:10:26] smalling model et c'est André Carpati
+[01:10:28] lui qui avait dit à un moment plutôt que
+[01:10:29] d'avoir 400 milliards de paramètres
+[01:10:31] venez on prend que les 1 milliard de
+[01:10:32] paramètres de raisonnement et on essaie
+[01:10:34] de faire tourner ça et c'est ça le small
+[01:10:35] raisoning model quoi. Donc toi la thèse
+[01:10:37] aujourd'hui de recherche qui t'excite le
+[01:10:38] plus aujourd'hui ce serait quoi ? Bah
+[01:10:40] écoute, je pense que enfin ce qui est
+[01:10:42] vraiment le plus intéressant pour moi,
+[01:10:44] c'est même pas la thèse de recherche,
+[01:10:45] c'est plutôt déjà la thèse de la
+[01:10:47] possibilité d'engineering en fait euh de
+[01:10:52] euh de domaines semi-vérifiables, donc à
+[01:10:54] travers la donnée euh la donnée
+[01:10:55] synthétique et euh tout ce qu'on peut
+[01:10:57] inclure dedans pour parce que en fait le
+[01:10:59] problème c'est que on génère des gros
+[01:11:01] des gros des grosses chaînes de
+[01:11:02] raisonnement dans les domaines
+[01:11:03] semiérfiables. Il y a beaucoup de
+[01:11:05] hacking, il y a beaucoup enfin il y a
+[01:11:07] des possibilités évidemment
+[01:11:08] d'allucination. Enfin même pour les
+[01:11:09] humains, c'est difficile de détecter. En
+[01:11:11] fait, les questions c'est comment
+[01:11:13] réussir à créer des pipelines avec
+[01:11:14] l'inclusion notamment des modèles par
+[01:11:16] exemple de ces fameux TRM, HRM et
+[01:11:18] cetera.
+[01:11:19] TRM c'est Tiny Reasoning Model, HRMical
+[01:11:23] Models qui sont ne sont pas en fait des
+[01:11:25] modèles de génération mais des modèles
+[01:11:27] en fait de vraiment de prédiction d'une
+[01:11:29] d'une réponse en fait. C'est vraiment
+[01:11:31] donc c'est quand même important. pas
+[01:11:33] mais donc de de l'inclusion de ces
+[01:11:36] différents de c donc de différents types
+[01:11:38] de modèles contre des modèles qui qui
+[01:11:40] permettrait en fait de faire de la
+[01:11:42] vérification durant la génération de
+[01:11:45] données synthétiques. Donc en fait nous
+[01:11:47] et bon enfin voilà venant des des
+[01:11:49] humanités en fait bon j'aime bien les
+[01:11:51] grandèses, j'aime bien voilà les mais
+[01:11:53] j'aime bien aussi en fait rentrer dans
+[01:11:54] le dans le détail et construire ces
+[01:11:57] petits voilà cheminements des
+[01:11:58] syllogismes. En fait finalement ce qu'on
+[01:12:00] cherche à construire avec toute cette
+[01:12:02] donnée c'est des séries de sylogismes,
+[01:12:04] de primitifs logiques, de primitifs de
+[01:12:06] raisonnement que l'on peut inclure dans
+[01:12:08] la dans le modèle dès le début. Euh une
+[01:12:10] autre thèse qui est quand même assez
+[01:12:11] importante euh pour moi euh et enfin
+[01:12:13] pour PLAS en général, c'est que tout est
+[01:12:16] euh tout est entraînement. Enfin, il y a
+[01:12:18] il enfin tout doit être considéré comme
+[01:12:20] un seul processus d'entraînement sans
+[01:12:23] cette distinction entre pré-entraînement
+[01:12:25] euh training, post training. Après, on
+[01:12:29] fait du et il faut réellement euh penser
+[01:12:33] à créer des modèles. Donc même il faut
+[01:12:35] pas il faut tenter de créer des modèles
+[01:12:37] dès le début avec un objectif, un but
+[01:12:40] qui ne soit pas évidemment trop
+[01:12:42] spécifique.
+[01:12:44] Donc et c'est quelque chose que l'on
+[01:12:45] voilà que l'on est en train de de
+[01:12:46] d'essayer de faire par exemple pour
+[01:12:48] Télécom. Donc est-ce qu'on peut avoir un
+[01:12:50] modèle telco en fait qui euh se base sur
+[01:12:53] des principes en fait de standard, de
+[01:12:56] normes euh de télécom en fait et qui qui
+[01:12:59] est capable de raisonner à partir de ces
+[01:13:00] formats de manière efficace, non pas
+[01:13:02] comme une après-pensée, un après-coup,
+[01:13:05] euh mais voilà et donc évidemment ça une
+[01:13:08] finesse ça peut ouvrir bah les
+[01:13:09] possibilités pour des modèles très
+[01:13:12] petits mais qui sont capables en fait de
+[01:13:13] planifier donc et faire du multi enfin
+[01:13:16] du multitur agentique. Voilà, ça ça
+[01:13:18] m'excite beaucoup. Et donc et pour
+[01:13:20] répondre quand même sur les cognitives
+[01:13:22] corps, bah nous en fait c'était ce qu'on
+[01:13:24] voulait tester, c'était ça en fait.
+[01:13:25] Est-ce que il peut avoir un modèle
+[01:13:27] généraliste de raisonnement généraliste
+[01:13:29] qui est très petit ? Donc d'ailleurs
+[01:13:32] Baguett Tron, il parle aussi très bien
+[01:13:34] français hein. Donc il est pas mal pour
+[01:13:35] le creative writing. J'étais assez
+[01:13:37] impressionné. Donc si le cognitive core
+[01:13:39] c'est avoir des connaissances de base
+[01:13:42] plutôt très bonnes, enfin c'est en tout
+[01:13:44] cas issu de de des meilleurs articles de
+[01:13:46] Wikipédia. et se voir écrire de jolis
+[01:13:48] poèmes. Si c'est cognitive corps, bah je
+[01:13:50] pense qu'on y est. Euh donc et le futur
+[01:13:53] est bright.
+[01:13:54] Le futur est bright. Moi ce que j'ai
+[01:13:56] bien aimé avec le HRM, le Hierarchical
+[01:13:58] Resoning Model, il partent de l'idée de
+[01:13:59] Daniel Canman, il a fait aussi le livre
+[01:14:02] qui parle des systèmes 1, système 2. Don
+[01:14:04] systèmes de pensée, un hyper rapide,
+[01:14:06] assez réflexe et un de pensé. Et en
+[01:14:08] fait, ils reprennent ce modèle là pour
+[01:14:10] générer des étapes de réflexion très
+[01:14:12] rapidement mais les rechallenger avec un
+[01:14:14] système 2 un peu plus long. Donc
+[01:14:15] vraiment c'est on essaie de reproduire
+[01:14:17] le cerveau humain et comment il il
+[01:14:18] réagit. Ils font ça aussi avec les la
+[01:14:20] robotique, les instants de feedback. On
+[01:14:22] faisait ça aussi en en automotive quand
+[01:14:23] je faisais des voitures autonomes. On
+[01:14:24] avait euh le système 1 c'était euh
+[01:14:27] branché quoi. C'était genre euh
+[01:14:29] typiquement c'est pas dire la r
+[01:14:30] d'urgence parce que c'est humain mais en
+[01:14:31] tout cas il y avait des systèmes qui
+[01:14:32] étaient physiquement branchés puis des
+[01:14:34] systèmes qui passaient par le programme
+[01:14:36] et ça c'était un peu le comm les
+[01:14:38] réflexes qui passent par la moelle
+[01:14:39] épinière ou la réflexion qui passe par
+[01:14:40] le cerveau. Donc c'est assez
+[01:14:41] intéressant. Écoute, un Stasia c'était
+[01:14:43] euh bluffrant franchement c'était enfin
+[01:14:45] je sais pas pour vous c'était pas on
+[01:14:46] était vraiment à la pointe au bout au
+[01:14:47] bout. J'espère que voilà ça vous a plu.
+[01:14:49] Il y a sûrement deux trois termes qui
+[01:14:50] étaient un peu complexes. On mettra euh
+[01:14:52] euh enf vous l'aurez vu parce que ça
+[01:14:53] sera dans l'épisode mais euh euh c'est
+[01:14:56] c'était c'était un peu complexe mais
+[01:14:57] voilà j'espère que vous avez capté une
+[01:14:59] bonne partie. On était à la pointe de la
+[01:15:00] recherche sur l'IA, les modèles de
+[01:15:02] langage, les modèles de raisonnement,
+[01:15:04] les petits modèles
+[01:15:06] pour pour apprendre tout ça. Baguette au
+[01:15:08] tron. Voilà, si vous voulez regarder sur
+[01:15:10] sur Rugging Fest à quoi ça ressemble et
+[01:15:12] en tout cas c'est passionnant, ça donne
+[01:15:13] envie quoi.
+[01:15:13] Ah ouais, moi je trouve ça moi je repars
+[01:15:15] je suis hyper content en fait tu vois de
+[01:15:19] je pensais qu'il y avait quand même un
+[01:15:20] tu vois un besoin de changer un peu le
+[01:15:22] paradigme juste que de rajouter des
+[01:15:23] chevaux à la calèche quoi. Mais je
+[01:15:25] pensais pas qu' il y avait vraiment la
+[01:15:27] frontière était encore. Puis ça prouve
+[01:15:29] tu vois que que tout est encore à
+[01:15:32] découvrir. C'est c'est génial. Je suis
+[01:15:34] C'était du petit la merci hein.
+[01:15:37] Ouais exactement. Mais ça donne quand
+[01:15:38] même de sport quoi. Donc si on veut
+[01:15:41] savoir plus playas playas.com
+[01:15:43] ouaisfr
+[01:15:44] si on veut savoir plus playas playas.fr
+[01:15:47] ça ça reste en France
+[01:15:48] ça reste en France
+[01:15:49] playas.fr faire suring face vous avez
+[01:15:51] bah des dataset qui sont extrêmement
+[01:15:53] téléchargés puis je vous prolifique sur
+[01:15:55] LinkedIn avec Pierre Carl donc Pierre
+[01:15:57] Carl l'anglais Anastasia Stasenko sur
+[01:15:58] LinkedIn il y a des énormément de
+[01:15:59] papiers de recherche c'est vulgarisé
+[01:16:01] c'est sympathique et puis en plus vous
+[01:16:02] faites plein de trucs utiles à la
+[01:16:03] communauté et donc je répète vous vous
+[01:16:05] battez pour des modèles qu'on souverain
+[01:16:08] dans le sens qu'on peut installer petit
+[01:16:10] qui consomme pas trop d'énergie mais
+[01:16:12] surtout très bien conçu depuis le départ
+[01:16:14] avec de la donnée propre depuis le début
+[01:16:16] euh c'est un peu comme ça qu'on pourrait
+[01:16:17] résumer
+[01:16:18] Oui oui oui. Quoi ? C'est c'est bien.
+[01:16:19] Ben écoute Anastasia, on était ravi.
+[01:16:21] Bravo. Voilà. Franchement, on peut même
+[01:16:22] applaudir à distance. Voilà,
+[01:16:24] applaudissez à distance si vous voulez.
+[01:16:25] Non, c'était c'était à la French avec
+[01:16:27] Anastasia Stasenko et Playas. On était
+[01:16:30] vraiment à la pointe de l'IA mondial et
+[01:16:32] on était très heureux de te recevoir
+[01:16:33] Anastasia. Et puis euh à la semaine
+[01:16:35] prochaine. N'hésitez pas à liker si vous
+[01:16:37] avez aimé la vidéo, à mettre des
+[01:16:38] commentaires euh sur ce que vous avez
+[01:16:40] pensé, si vous aussi vous êtes dans
+[01:16:42] cette recherche, si vous utilisez des
+[01:16:43] SLM, si vous avez déjà testé les modèles
+[01:16:45] hiérarchiques de euh de raisonnement euh
+[01:16:48] voilà, franchement, on est on est hyper
+[01:16:49] heureux. Puis si vous êtes un chercheur,
+[01:16:51] est-ce que vous recrutez PAS ?
+[01:16:53] Euh on va essayer,
+[01:16:54] on va essayer de [rires] recruter. On va
+[01:16:55] essayer.
+[01:16:56] Voilà. Et puis on met le timer lever de
+[01:16:57] fond, hein,
+[01:16:58] à la sortie de l'épisode la levée de
+[01:16:59] fond playas jusqu' quand ? À la semaine
+[01:17:02] prochaine. Au revoir merci.
+[01:17:04] Le chiffrement des DVD audio cet été, tu
+[01:17:06] avais suivi ?
+[01:17:07] Si bien sûr. Je
+[01:17:07] Et là, j'ai fait un autre un autre
+[01:17:09] river, c'est RT les DVD qui étaient dans
+[01:17:12] les camescopes enregistreur. Sais
+[01:17:14] c'était un format DVD à la con. Le DV
+[01:17:17] DV c'est DVD RT
+[01:17:21] VR truc

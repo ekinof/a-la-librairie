@@ -1,0 +1,3046 @@
+Quand nos réseaux s'effondrent : Le plan de survie d'un hacker éthique | Gaël Musquet
+https://www.youtube.com/watch?v=Yoarrfn5Wf8
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Et cette
+[00:00:03] certaine idée de la tech, on va
+[00:00:04] l'appliquer aujourd'hui à un domaine
+[00:00:06] extrêmement important qu'on a vu pendant
+[00:00:07] cet été, les catastrophes climatiques,
+[00:00:09] tous les aléas qui font que la société
+[00:00:11] peut changer. Et on va faire ça avec un
+[00:00:13] expert du sujet qui s'occupe de placer
+[00:00:15] et de comprendre des technologies qui
+[00:00:16] permettent d'anticiper, d'agir et de
+[00:00:18] réparer. C'est parti dans la French.
+[00:00:37] La première annonce, c'est le Discord à
+[00:00:38] la French. Ça fait plusieurs semaines
+[00:00:39] qu'on a ouvert un Discord à la French et
+[00:00:42] que vous pouvez vous inscrire pour
+[00:00:43] participer aux discussions avec la
+[00:00:44] communauté, nous faire tous vos retours,
+[00:00:46] vos suggestions et aussi participer à la
+[00:00:48] communauté d'entraide à la French, des
+[00:00:50] entrepreneurs, des développeurs, des
+[00:00:51] ingénieurs qui se posent des questions
+[00:00:53] et vous pouvez y participer, c'est en
+[00:00:55] bas dans la description. Deuxième
+[00:00:56] annonce, c'est la conférence à la
+[00:00:57] French. Vous êtes tous au courant que le
+[00:00:59] 3 décembre, on se réunit une journée
+[00:01:01] pour avoir une certaine idée de la tech
+[00:01:03] ensemble et French maxer avec des
+[00:01:04] invités exclusifs, des surprises, des
+[00:01:06] jeux, des animations et on va vraiment
+[00:01:09] passer une excellente journée tous
+[00:01:10] ensemble en communauté avec Steve, JB et
+[00:01:13] tous les invités qui seront présents.
+[00:01:14] Alors, on se retrouve le 3 décembre, le
+[00:01:16] site c'est allafrench.org, vous pouvez
+[00:01:18] prendre vos tickets et attention,
+[00:01:19] premier arrivé, premier servi jusqu'à
+[00:01:21] épuisement des places. Et ben c'est
+[00:01:23] invité. On va essayer de deviner avec le
+[00:01:24] jeu que vous connaissez en 4 points qu
+[00:01:26] indices et on va voir est-ce que vous
+[00:01:27] êtes 4 points 3 points 2 points ou un
+[00:01:28] point en fonction des indices qu'on va
+[00:01:29] vous donner. Allez, en quatre points. Je
+[00:01:32] suis un hackur né en 1980 aux abîmes en
+[00:01:35] Guadeloupe. À 9 ans, je vis le tragique
+[00:01:37] ouragan Hugo qui ravage l'île et
+[00:01:39] endommage ma maison familiale. Quelques
+[00:01:41] années plus tard, adolescent, je me
+[00:01:42] passionne pour la météo. Dès 96,
+[00:01:45] j'utilise internet pour consulter des
+[00:01:46] données américaines et des suivis des
+[00:01:48] ouragans et faire mes propres bulletins
+[00:01:50] météo au lycée. Un hackur de la météo en
+[00:01:53] Guadeloupe, vous l'avez ?
+[00:01:54] Non, j'ai pas là.
+[00:01:54] Non. Ah moi je ça dit ça dit si tu
+[00:01:57] connaissais tuaurais trouvé tout de
+[00:01:58] suite. Ben c'est sûr
+[00:02:02] de la chos tu tu les connaît
+[00:02:04] le spectre est pas non plus
+[00:02:05] en même temps si on l'a invité c'est que
+[00:02:06] quelqu'un de nous le connaissait mais
+[00:02:09] [rires]
+[00:02:09] Ah oui c'est pas faux c'est pas faux
+[00:02:11] hein.
+[00:02:12] Allez on y va alors en trois points.
+[00:02:14] [grognement] Je quitte la Guadeloupe
+[00:02:16] pour suivre des études d'ingénierie
+[00:02:17] liées à la météorologie et aux
+[00:02:20] instruments de mesure, notamment à l'ESI
+[00:02:22] GC puis à l'université de technologie de
+[00:02:24] 3. Je deviens ensuite fonctionnaire au
+[00:02:26] ministère de l'écologie au 7
+[00:02:28] Méditerranée à Ex-en Provence où je
+[00:02:30] travaille sur le recueil et l'analyse de
+[00:02:32] données. C'est là que je découvre un
+[00:02:34] jeune projet permettant à des citoyens
+[00:02:36] de cartographier eux-mêmes le territoire
+[00:02:38] avec des GPS. Attention, Open Street
+[00:02:41] Map. Ah ouais, Open Street Map, les
+[00:02:44] vrais hein, on sait qui on sait qui sont
+[00:02:46] les vrais. Je deviens le premier
+[00:02:47] président d'Open Street Map France de
+[00:02:49] 2011 à 2014 après le séisme de 2010 en
+[00:02:52] Haïti. Puis lors de l'épidémie d'Ébola
+[00:02:54] en Guinée 2014, je participe à des
+[00:02:56] opérations de cartographie collaborative
+[00:02:59] utilisant notamment des images
+[00:03:00] satellites pour permettre aux
+[00:03:01] humanitaires et aux secours de mieux
+[00:03:03] accéder aux zones touchées.
+[00:03:06] Ah là on est à deux points. Deux points.
+[00:03:09] Ah bah ouais mais bon Open Street Map
+[00:03:10] France là je pense qu'il y a des gens
+[00:03:11] qui l'ont là. Open Street Map France il
+[00:03:13] y en a qui l'ont. Allez pour un point
+[00:03:15] je me définis comme un hackur citoyen.
+[00:03:16] J'ai travaillé avec l'armée de l'air sur
+[00:03:18] des systèmes de géolocalisation et de
+[00:03:19] transmission. J'ai aidé SOS méditerrané
+[00:03:22] sur des problématiques technologiques
+[00:03:23] autour du bateau l'Aquarius et j'ai créé
+[00:03:26] Hackers Against Natural Disasters Hand
+[00:03:29] pour utiliser hackur, maker, capteur,
+[00:03:31] cartographie et réseaux de communication
+[00:03:33] afin de préparer les populations aux
+[00:03:35] catastrophes. Je suis un féchoka du
+[00:03:38] réseau Hchoka depuis 2017 et j'ai été
+[00:03:40] chevalier de l'ordre national numérite
+[00:03:41] en 2018. Mon nom sur les réseaux, mon
+[00:03:44] pseudonym est Radzilas. Je suis je suis
+[00:03:46] je suis Gael Muset.
+[00:03:56] [rires]
+[00:03:56] Bienvenue Gaë. Ga
+[00:03:58] merci. Ben écoute, on accueille. Et ben
+[00:04:00] écoute, ça fait super plaisir. Euh ça
+[00:04:03] fait super plaisir de t'avoir. Nous, on
+[00:04:04] se connaît depuis 12 ans
+[00:04:06] au moins.
+[00:04:06] Tu venais aux conférences à Payd un peu
+[00:04:08] montrer ce que tu avais hacké à
+[00:04:09] l'époque, tout ça. Beaucoup d'open data.
+[00:04:11] Ouais.
+[00:04:11] Et d'open street map quoi.
+[00:04:12] Ouais. Beaucoup de trains. La SNCF qui
+[00:04:15] qui débutait qui a bien progressé
+[00:04:17] depuis. très bien la SNCF, l'hygiène
+[00:04:19] aussi qui s'y est mis. Ouais, c'était
+[00:04:22] les le début quand c'était pas forcément
+[00:04:24] simple l'open data au début mais ouais,
+[00:04:26] j'en garde en bons souvenir.
+[00:04:27] Ben, je me rappelle, je crois que c'est
+[00:04:29] toi ou le groupe d'Open Street Map que
+[00:04:31] que tu dirigeais mais qui avait montré à
+[00:04:32] la SNCF que leur gar était pas au bon
+[00:04:33] endroit, que leur donnée open data enfin
+[00:04:35] leur donnés que gar était pas aux
+[00:04:37] endroits.
+[00:04:38] Ils ont perdu leur gar ils savent pas où
+[00:04:39] ées ou
+[00:04:40] et c'était il y avait quelques petites
+[00:04:42] décimales en lattitude longitude qui
+[00:04:45] décimal [rires]
+[00:04:48] tirait les rail sais il tombait tu sais
+[00:04:49] devant une maison ben moi on m'a dit
+[00:04:51] hein moi donc [rires]
+[00:04:53] le premier dataset qu' avent ouvert il y
+[00:04:54] avait quelques gares à quelques
+[00:04:55] kilomètres de leur remplacement et donc
+[00:04:57] street pap était Gael l'époque était
+[00:04:58] leur dire bon
+[00:04:59] pardon mais comment ça arrive
+[00:05:01] c'est que la donnée de base était pas
+[00:05:02] bonne
+[00:05:03] ouais c'est ça ou euh tu sais tu as des
+[00:05:05] convions [raclement de gorge]
+[00:05:05] tu as des arrondit
+[00:05:07] La tectonique des plaques,
+[00:05:08] c'est la faute du magnétisme. Tu sais le
+[00:05:10] magnétisme par pareil, tu sais le
+[00:05:12] laondie dans le flottant machin.
+[00:05:15] Exactement. C'est même en carte, il y a
+[00:05:17] les tests unitaires à faire. Ils avaient
+[00:05:18] pas fait test unitaire.
+[00:05:20] Ah la [rires] vache ! Mais
+[00:05:22] donc on s'était rencontré là et et toi
+[00:05:24] tu connais JB aussi sur un événement
+[00:05:25] particulier ?
+[00:05:27] Euh on se connaît de la fonderie de la
+[00:05:29] région déjà à l'époque.
+[00:05:30] Ouais. En fait à l'époque de
+[00:05:31] Jean-Baptiste Roger à la fonderie. Donc
+[00:05:33] ça ça date, il y a Jean-Baptiste Roger
+[00:05:35] que je salue qui est un mec génial,
+[00:05:38] génialissime euh qui a fait énormément
+[00:05:40] de choses. Donc la fonderie c'est 2011.
+[00:05:42] Ouais 2011 2012. Ouais 2012.
+[00:05:45] Ouais 2011-21 2012. On a pas mal On
+[00:05:47] s'est pas mal on a pas mal discuté. Moi,
+[00:05:48] j'ai je suis allé voir Gael notamment ce
+[00:05:51] qu'il faisait à à la base d'EVreux euh
+[00:05:54] truc à Ouais.
+[00:05:56] Avec un truc absolument hallucinant qui
+[00:05:58] était comment je fais un détecteur de
+[00:06:00] satellite à peu près, un truc comme ça
+[00:06:02] avec trois appareils photo à la Réunion
+[00:06:05] en Guadeloupe et à Paris pendant que
+[00:06:07] l'armée de l'air avait dépensé 250
+[00:06:09] millions pour faire un décodeur [rires]
+[00:06:11] de sa télé. Ils font des trucs bien
+[00:06:12] aussi. Attention
+[00:06:13] et c'était absolument génial. Et donc
+[00:06:15] toi Ga tu as été dans toutes ces
+[00:06:16] communautés pendant pendant longtemps et
+[00:06:18] aujourd'hui donc de toute cette
+[00:06:19] expérience aujourd'hui tu t'occupes des
+[00:06:21] catastrophes en tout cas de la réponse
+[00:06:24] technologique entre guillemets ou aidé
+[00:06:26] par la technologie aux catastrophees aux
+[00:06:27] allé aux allé climatiques. C'est ça ?
+[00:06:29] Ouais c'est ça. En fait moi j'ai j'ai
+[00:06:31] comme tu l'as dit moi j'étais victime
+[00:06:32] ouragan. Je suis en Guadeloupe à 9 ans.
+[00:06:34] Tu tu vis un ouragan
+[00:06:37] extrêmement puissant l'ouragan Hugo.
+[00:06:39] Moi, je je vois l'œil de l'ouragan.
+[00:06:40] C'est que ma maison avait à peine 1 an
+[00:06:42] la maison familiale per s'est endetté.
+[00:06:44] On a construit la maison aux normes
+[00:06:45] parassismique parcyclonique elle est
+[00:06:47] assurée mon père est pasteur. Donc on
+[00:06:49] est ceinture et bretelle tu vois. On est
+[00:06:51] prêt à faire face à l'organ du siècle.
+[00:06:52] Le père est pasteur. Ça c'est la vraie
+[00:06:54] assurance. [rires]
+[00:06:54] C'est ça tu vois.
+[00:06:56] Et et il est manqué aussi. Donc voilà,
+[00:06:59] on est doit aller [rires]
+[00:07:01] la quête à la fin de
+[00:07:03] Et en fait c'est dingue pour moi parce
+[00:07:05] que je le vois attacher le portail de la
+[00:07:09] maison avec du fil électrique pour
+[00:07:11] remettre une sécurité supplémentaire au
+[00:07:13] cas où l'ouragan il voudrait passer par
+[00:07:14] la porte
+[00:07:15] en se disant en se disant ah non attends
+[00:07:17] je viens je viens non mais je viens de
+[00:07:18] changer la serrure ça me ferait chier
+[00:07:20] que la peinture est fraîche ce sera
+[00:07:21] emmerdant
+[00:07:22] ça me f ça va me rayer la peinture voilà
+[00:07:25] il était à ce niveau-là du coup
+[00:07:26] limite limite je lui dit "Tu es sûr que
+[00:07:28] ça va tenir ton truc ?" Tu vois, j'avais
+[00:07:29] 9 ans, j'étais un peu insolent déjà et
+[00:07:31] on on lo gentil, les charnières sont neu
+[00:07:34] hein. [rires]
+[00:07:35] C'est ça
+[00:07:36] le truc à moins d'un an. Donc tout est
+[00:07:38] neuf
+[00:07:39] p fr j'ai aidé à plaindre ce portail.
+[00:07:42] OK,
+[00:07:42] d'accord.
+[00:07:43] Et en fait euh l'ouragan commence et la
+[00:07:45] maison commence à prendre l'eau au
+[00:07:47] milieu de la nuit et mon père va voir,
+[00:07:49] il petit souci. Et en fait, c'est une
+[00:07:51] cuve de plusieurs mètres de côté vide
+[00:07:55] qui a décollé d'une colline à plusieurs
+[00:07:57] kilomètres à l'arrière de ma maison et
+[00:07:59] qui est venue s'effondrer à l'avant.
+[00:08:01] Donc c'est sûr qu'elle a volé
+[00:08:02] puisqu'elle vient de derrière. Donc si
+[00:08:03] elle a pas bousillé le toit à l'arrière
+[00:08:05] et qu'elle a bousillé les toits devant,
+[00:08:06] c'est qu'elle a volé au-dessus, tu vois.
+[00:08:08] Et elle s'effondre au milieu entre le la
+[00:08:11] véranda et d'avant de la maison. Et donc
+[00:08:14] mon père décide de nous évacuer chez les
+[00:08:16] voisins avec une autre famille qu'on
+[00:08:17] hébergeait à l'époque et au relevé du
+[00:08:20] soleil euh on voit les dégâts, mon père
+[00:08:22] nous compte, il nous dit qu'on n'est pas
+[00:08:23] blessé, il y a pas de mort, la maison
+[00:08:25] est endommagée, mais ça c'est pas grave,
+[00:08:27] on est assuré, on va reconstruire. Donc
+[00:08:29] c'est pas un événement qui m'a
+[00:08:30] traumatisé,
+[00:08:32] mais c'est quelque chose qui m'a marqué.
+[00:08:33] Et donc moi, euh friant de Dragon Ball Z
+[00:08:37] de série B et cetera, je me dis je vais
+[00:08:41] euh
+[00:08:42] aller euh demander quelques pouvoirs à
+[00:08:45] je ne sais quelle divinité pour pouvoir
+[00:08:47] mettre la Guadeloupe demain sous un
+[00:08:48] champ de force avec un kamaméa géant et
+[00:08:50] éviter que les ouragans comme en
+[00:08:52] grandissant se rend compte que mais
+[00:08:54] n'importe qui aurait fait [rires]
+[00:08:57] c'est quand même la réaction normale de
+[00:08:58] tout
+[00:08:59] genre ça reste voilà c'est pour
+[00:09:01] l'instant Nous ça nous ch pas personne
+[00:09:03] surpris hein réflexe 100% moi j'ai moi
+[00:09:06] je je délire comme ça déjà à l'époque et
+[00:09:09] je me dit
+[00:09:11] que mon métier plus tard ça sera
+[00:09:14] d'empêcher que ça arrive même si à
+[00:09:16] l'époque j'étais déjà amoureux de
+[00:09:17] l'astrophysique parce que c'est vraiment
+[00:09:19] ce que je voulais faire moi je voulais
+[00:09:20] être astrophysicienstro mais il y a pas
+[00:09:21] d'observatoire en Guadeloupe donc je me
+[00:09:22] suis destiné à la météorologie c'est une
+[00:09:25] catastrophe qui m'a marqué aussi parce
+[00:09:26] que j'ai vu la tristesse dans les frères
+[00:09:28] de ma mère et les frères de mon père qui
+[00:09:29] avaient aidé à construire cette maison
+[00:09:30] familiale. Donc je me dis punaise s'ils
+[00:09:32] ont cette tête là c'est que c'est grave.
+[00:09:33] Donc à ce moment-là, moi j'ai éprouvé de
+[00:09:36] la tristesse. Long story short, j'arrive
+[00:09:38] ici en 2001 euh pour faire des études
+[00:09:41] d'ingénieur. Il y a eu que d'autres
+[00:09:43] cyclones mais pas aussi puissants que
+[00:09:44] celui-là, en tout cas pas en Guadeloupe
+[00:09:46] et euh je découvre bah tout ce qui m'a
+[00:09:49] manqué en fait hein. Je fais mes
+[00:09:51] premiers solutions Linux. Je croise
+[00:09:54] d'autres padawan euh des copains de de
+[00:09:59] Framasoft, des copains euh de Firefox,
+[00:10:03] enfin tout toute la communauté de l'open
+[00:10:05] source. Euh et Alexis Koffman à
+[00:10:09] l'époque, Tristan Nito Tristan, quand je
+[00:10:11] le croise la première fois, c'était à
+[00:10:13] l'époque solution. Je quand je serais
+[00:10:14] grand, je serais comme lui. [grognement]
+[00:10:15] Je voulais euh
+[00:10:17] l'idée de diriger une communauté de gens
+[00:10:20] qui ont envie de faire des trucs des des
+[00:10:21] trucs super. Et en fait, si je continue
+[00:10:24] à à avancer, j'ai jamais gardé en fait
+[00:10:26] cette envie enfant d'enfant d'aider les
+[00:10:28] gens à s'en sortir face à des crises. Je
+[00:10:30] commence à contribuer
+[00:10:31] avec des bulles protectrices Dragon Ball
+[00:10:32] Z.
+[00:10:33] Exactement. Mais qu'on appelle de la
+[00:10:34] tech maintenant. C'est c'est pas loin en
+[00:10:36] fait. en fait quand tu regardes bien et
+[00:10:38] euh arrive au point street map, le le
+[00:10:41] séisme en Haïti qui est vraiment un
+[00:10:42] déclencheur pour moi de me dire on peut
+[00:10:44] pas avoir autant de technologie sur la
+[00:10:45] table. savoir que de manière périodique
+[00:10:48] des territoires vont être vont faire
+[00:10:49] face à des feux de forêt, à des séismes,
+[00:10:51] à des volcans, à des hiragans à des
+[00:10:53] inondations et être tout le temps les
+[00:10:55] petits geeks qu'on appelle parce que toi
+[00:10:57] tu fais des blogs, toi tu fais tes
+[00:10:59] journalistes, toi tu es bien sur les
+[00:11:01] réseaux sociaux, toi tu es bon en radio
+[00:11:04] tu es radio amateur, toi tu es bon en
+[00:11:06] hacking et tout, tu vas pouvoir nous
+[00:11:07] aider les petites ONG qui ont besoin de
+[00:11:10] volontaire technologique. Je dis il faut
+[00:11:11] qu'on fasse un truc avant. Donc je crée
+[00:11:14] et en 2011 l'UNESCO m'appelle en me
+[00:11:16] disant "C'est super ce que vous faites
+[00:11:18] avec Open Street Map cartographier comme
+[00:11:21] ça des territoires après ce qu'ils aient
+[00:11:22] été victimes d'une d'une catastrophe."
+[00:11:25] Nous on fait un exercice qui s'appelle
+[00:11:27] Caribevif. C'est Bernardo Alaga qui est
+[00:11:30] secrétaire général à l'époque de
+[00:11:31] l'exercice caribouif. Et cet exercice là
+[00:11:34] dans l'idée de l'UNESCO, c'est de se
+[00:11:35] dire on a parfois des événements qui
+[00:11:37] sont hyper locaux mais qui ont des
+[00:11:39] conséquences mondiales. Le séisme en
+[00:11:40] Indonésie, il y avait eu en 2011 celui
+[00:11:42] au Japon. Et il me dit "On a un
+[00:11:45] problème, c'est qu'on sait où sont les
+[00:11:46] gens." Donc on sait qu'il faut évacuer
+[00:11:47] en cas tsunami. Donc ça, il faut
+[00:11:49] entraîner les gens à évacuer. Le
+[00:11:51] problème qu'on a, c'est qu'on sait pas
+[00:11:53] où sont les bateaux. On pense aux gens à
+[00:11:54] terre, mais on pense pas aux bateaux.
+[00:11:56] les bateaux de croisière, les bateaux
+[00:11:57] qui transportent des matières
+[00:11:58] dangereuses. Et donc nous ce qu'on
+[00:11:59] aimerait c'est avoir un truc un peu en
+[00:12:02] open data comme Marine Trafic Flag
+[00:12:04] Tradar,
+[00:12:05] savoir où sont les bateaux et qu'on
+[00:12:06] puisse dire aux bateaux qui sont en
+[00:12:07] danger parce que
+[00:12:09] en dessous de quelques dizaines de
+[00:12:10] mètres de fond, le bateau il peut être
+[00:12:12] emporté par la vague.
+[00:12:15] Euh sauf que s'il a 50 m de fond, c'est
+[00:12:17] bon, il est en sécurité.
+[00:12:18] Ça va juste faire un petit
+[00:12:19] voilà un petit hump et c'est bon.
+[00:12:21] Et donc je lui dis bah je vais voir avec
+[00:12:22] les copains comment on fait. Et en fait
+[00:12:25] l'histoire de hand, elle est née comme
+[00:12:26] ça, c'est de se dire qu'est-ce qu'on va
+[00:12:28] pouvoir mettre à disposition des
+[00:12:30] Nations- Unies, des ONG comme moyen
+[00:12:32] technique, récurrent, former les
+[00:12:34] populations locales pour que elle puisse
+[00:12:36] avoir les outils pour savoir ce qui va
+[00:12:38] se passer, être entraîné à avoir les
+[00:12:40] bons réflexes le jour où ça arrive et
+[00:12:42] ensuite évidemment ben fuir, se
+[00:12:45] confiner, monter, descendre.
+[00:12:47] Il se passe quoi quand il y a plus de
+[00:12:48] réseau télécommunication ? Ce qui arrive
+[00:12:50] souvent, ça c'est ça c'est une des
+[00:12:52] choses que que j'ai apprise euh très
+[00:12:54] vite, c'est que euh tu es mignon avec ta
+[00:12:56] techno mais il y a plus de courant. Tu
+[00:12:58] sais comment ? Donc euh
+[00:13:00] on a appris à fabriquer de l'électricité
+[00:13:02] avec des panneaux solaires, avec des
+[00:13:03] éoliennes
+[00:13:04] dans l'histoire de France. C'est c'est
+[00:13:05] ce qui est terrible en préparant
+[00:13:07] l'émission, c'est et même moi en en
+[00:13:09] écoutant les gens, en allant dans les
+[00:13:11] territoires, en leur demandant ben vous,
+[00:13:12] qu'est-ce qui gratte en fait ? Où est-ce
+[00:13:13] que vous avez mal ? Qu'est-ce qui vous
+[00:13:15] fait le plus peur en fait à l'endroit où
+[00:13:17] vous vivez ? Je me suis rendu compte que
+[00:13:18] la France,
+[00:13:21] elle a une histoire face au berceau et à
+[00:13:23] naissance des technologies de
+[00:13:24] communication où en gros la plus grosse
+[00:13:26] catastrophe qu'on est connue nous en
+[00:13:28] France naturelle dans l'histoire moderne
+[00:13:30] on va dire 1902 le 8 mai 1902 c'est
+[00:13:32] l'éruption de la montagne Pelée
+[00:13:34] et à l'époque on a déjà une techno, on
+[00:13:35] avait pas on évidemment les services
+[00:13:37] postaux mais on avait la télégraphie
+[00:13:38] combien de morts
+[00:13:39] 30000
+[00:13:40] 30000 he c'est ça
+[00:13:40] 300 morts l'étion de la montagne pelée
+[00:13:42] mauvaise décision politique vouloir
+[00:13:45] préserver à tout prix collectivité
+[00:13:46] économique on a l'impression d'entendre
+[00:13:48] ce qui s'est passé cet été. On est un
+[00:13:49] moment critique aussi politique,
+[00:13:51] c'estàdire que on a les élections
+[00:13:52] législatives en cours, on est à l'entre
+[00:13:54] de tours. Donc en fait, il fallait
+[00:13:57] vraiment que les gens, je mets des
+[00:13:58] guillemets, restent votés.
+[00:13:59] Ah ouais, faire un barrage républicain
+[00:14:01] comme d'hab.
+[00:14:02] Et il y avait un barrage mais on était
+[00:14:04] au moment de la séparation de l'église
+[00:14:06] et de l'État.
+[00:14:08] Des petits sujets religieux qui étaient
+[00:14:10] un peu tendus. D'ailleurs,
+[00:14:12] l'histoire dit que
+[00:14:14] ça a été une forme de punition.
+[00:14:15] Ah ! d'avoir voulu séparer l'église et
+[00:14:17] l'État et que Dieu a puni en fait à
+[00:14:19] l'époque toujours compté sur quelqu'un
+[00:14:20] pour mettre la carte ou
+[00:14:23] en Martinique ce qu'il faut comprendre
+[00:14:25] c'est que Saint-Pierre en Martinique à
+[00:14:26] l'époque c'est le petit Paris c'est la
+[00:14:28] capitale économique culturelle il y
+[00:14:30] avait tramoué il y avait il y avait le
+[00:14:31] télé
+[00:14:31] pas fort de France
+[00:14:33] non for de France c'était pas c'était
+[00:14:34] pas encore le chef lieu de la Martinique
+[00:14:36] et donc du coup on se retrouve avec
+[00:14:40] plein d'intérêts commun qui convergent
+[00:14:43] pour fixer les populations là là où la
+[00:14:44] nature elle a elle s'est s'est barré he
+[00:14:46] les scolopes sont partis les serpents
+[00:14:48] sont partis en partant ils ont piqué des
+[00:14:50] ils ont mordu des gens ils ont tué des
+[00:14:51] ouvriers et il y a des centaines
+[00:14:53] d'ouvriers qui sont morts des lars des
+[00:14:54] inondations sur les fl montagne pelé la
+[00:14:57] veille du premier tour le volcan ent en
+[00:14:59] éruption il balance de la cendre sur la
+[00:15:02] vie c'était annoncé
+[00:15:03] on connaissait pas aussi bien les
+[00:15:04] volcans à l'époque qu'aujourd'hui
+[00:15:06] mais ça tremble un peu quoi. Et on a
+[00:15:08] trouvé des scientifiques qui à l'époque,
+[00:15:10] suivez mon regard sur le Covid, toute
+[00:15:12] ressemblance avec un événement passé ne
+[00:15:14] serait que fortuit.
+[00:15:16] On trouve les scientifiques à l'époque
+[00:15:18] qui vont dans le sens du vent au sens
+[00:15:20] dire "OK, vous inquiétez pas, le volcan
+[00:15:22] s'il entre en éruption, les cendres
+[00:15:23] iront sur la mer."
+[00:15:25] Sauf que la veille du premier tour, les
+[00:15:26] cendres, elles recouvrent Saint-Pierre.
+[00:15:29] Et comment on sait à quelle heure
+[00:15:31] exactement le volcan est entré en
+[00:15:33] éruption ? matin, c'est à cause de la
+[00:15:36] rupture des capes télégraphiques qui à
+[00:15:38] cause de l'éruption se sismique sont
+[00:15:41] cassés. Donc on a l'heure de la dernière
+[00:15:43] transmission.
+[00:15:45] Ce soïme lié à l'éruption provoque un
+[00:15:49] tsunami qui détruit le port de Castrise
+[00:15:50] au sud de la Martinique à Sainte-Lucci.
+[00:15:53] Et long story short, on envoie à
+[00:15:56] l'époque, quelques mois plus tard un un
+[00:15:59] jeune hackeur militaire qui était un
+[00:16:00] jeune capitaine qui expérimentait la 5G
+[00:16:03] de l'époque, c'était la télégraphie sans
+[00:16:04] fil. Donc télégraphie qui permettait aux
+[00:16:08] militaires de communiquer pour le coup.
+[00:16:11] Et donc l'État se dit à ce moment-là, on
+[00:16:13] va utiliser cette nouvelle technologie
+[00:16:15] pour pouvoir aider les populations à
+[00:16:18] faire les bilans, commander de l'aide,
+[00:16:20] euh solliciter et coordonner l'urgence.
+[00:16:22] Donc la station de télégraphie sans fil,
+[00:16:25] la première, elle est installée sur la
+[00:16:27] presquille de la Trinité à l'est de la
+[00:16:29] Martinique et la deuxième station
+[00:16:31] télégraphie sans fil, elle est installée
+[00:16:32] en Guadeloupe et c'est le premier usage
+[00:16:35] de la radio, de cette nouvelle
+[00:16:36] technologie en situation de crise et et
+[00:16:40] cette technologie, elle a été à la
+[00:16:41] hauteur évidemment de la la du du des
+[00:16:44] décès, enfin des morts. Je vous invite
+[00:16:45] d'ailleurs à aller voir le mémorial qui
+[00:16:47] a Saint-Pierre. La commune a disparu
+[00:16:49] pratiquement plus de 10 ans dans le code
+[00:16:50] officiel des communes de France. Ah oui
+[00:16:52] euh ça a été un traumatisme pour la
+[00:16:55] Martinique. On commémore tous les mois
+[00:16:57] de mai, chaque année euh depuis plus
+[00:16:59] d'une quarantaine d'années, on a le mai
+[00:17:01] de Saint-Pierre, donc qui est la
+[00:17:02] commémoration tous les ans de cette
+[00:17:04] catastrophe. Et ce qui me rend euh
+[00:17:06] parfois triste et ce qui m'a fait euh
+[00:17:07] m'engager euh dans dans l'usage des
+[00:17:10] technologies pour les crises, je vais
+[00:17:12] vous le dire euh après avoir discuté
+[00:17:14] avec des des responsables associatifs en
+[00:17:16] Martinique sur ce weekend, je ne suis
+[00:17:18] pas certain que si ça se reproduisait,
+[00:17:22] malgré toutes les nouvelles technologies
+[00:17:23] dont on dispose,
+[00:17:24] on ferait beaucoup mieux. On serait à la
+[00:17:25] hauteur de l'enjeu
+[00:17:27] parce qu'il manque
+[00:17:27] alors en 2019, je t'aurais dit oh tu
+[00:17:29] exagères, on est en 2026, je te dis je
+[00:17:32] suis 100 % d'accord avec toi. Alors toi
+[00:17:34] tu en es pas certain, moi j'en suis
+[00:17:35] certain. Il
+[00:17:37] il nous manque alors d'un point de vue
+[00:17:39] technologique
+[00:17:41] euh faut bien comprendre que on a
+[00:17:43] pratiquement tout sur la table. Je dis
+[00:17:45] quand on a tout, on a tout s
+[00:17:47] mesurer, mettre des capteurs sur le
+[00:17:49] volcan, l'observer, le filmer euh euh
+[00:17:52] voir son gonflement et tout par GPS, des
+[00:17:54] alit tout faire. Là où on a un problème,
+[00:17:57] on a un problème politique et c'est
+[00:17:59] c'est on revient à 1902, hein. On a un
+[00:18:02] problème politique, c'est-à-dire que on
+[00:18:04] est dirigé par des personnes qui n'ont
+[00:18:05] pas forcément la culture du risque qui
+[00:18:07] arrivent de l'hexagone et c'est pas
+[00:18:09] grave hein, mais un préfet qui arrive en
+[00:18:11] Martinique, j'aimerais bien qu'on lui
+[00:18:12] fasse des fiches en lui expliquant
+[00:18:14] écoute, un jour
+[00:18:16] ce volcan va entrer en éruption une
+[00:18:17] nouvelle fois et à ce moment-là, il faut
+[00:18:19] que tu saches comment tu vas gérer la
+[00:18:21] ressource en eau. Les 10000 personnes
+[00:18:22] qui ont pas permis de conduire pour
+[00:18:24] pouvoir sortir sur les fans du volcan,
+[00:18:26] tu les transportes comment ? Les enfants
+[00:18:28] qui seront scolarisés, tu les mets où à
+[00:18:31] l'école ? Les travailleurs qui ont plus
+[00:18:32] de boulot, tu les fais travailler France
+[00:18:35] travail, la CAF, tout ça. Comment on
+[00:18:37] organise la vie de la cité ? Les élus
+[00:18:40] qui ont plus de mairie, ils se
+[00:18:42] réunissent comment ? Le conseil
+[00:18:43] municipal, il disparaît pas. Enfin, il y
+[00:18:45] a tout ça. Alors, évidemment, il y a
+[00:18:47] tout le monde hein de la cellule
+[00:18:49] familiale jusqu'au président de la
+[00:18:51] République hein qui est responsable de
+[00:18:52] ça évidemment. Mais le préfet c'est la
+[00:18:54] responsabilité, c'est c'est le la
+[00:18:56] représentation de l'État sur place comme
+[00:18:57] le gouverneur l'était à l'époque. Et
+[00:18:59] donc aujourd'hui un préfet qui n'est pas
+[00:19:01] prêt à faire face à une catastrophe
+[00:19:02] comme celle-là qui peut survenir après
+[00:19:04] un séisme, on peut avoir et on attend un
+[00:19:06] big aussi en Guadalou Martinique. Et
+[00:19:08] donc moi mon moi mon mon cri du cœur
+[00:19:11] c'est de se dire on est un territoire
+[00:19:14] riche,
+[00:19:16] plus riche que beaucoup d'îes de la
+[00:19:17] Caraïbe auto. On est un territoire
+[00:19:20] connecté, on est un territoire euh avec
+[00:19:22] des I, on est un territoire avec une
+[00:19:24] histoire, on a euh Gustave Firier dont
+[00:19:27] le le militaire dont je parlais. Faut
+[00:19:29] imaginer que quand il revient de la
+[00:19:30] Martinique avec ses expérimentations, il
+[00:19:32] pose ses stations euh radio sur la tour
+[00:19:34] Effel. C'est lui qui sauve la tour effel
+[00:19:35] en 1909.
+[00:19:37] D'accord. en s'associant avec Gustave
+[00:19:39] Effel
+[00:19:39] parce qu'on dit que la tour FL
+[00:19:40] construite pour l'exposition universelle
+[00:19:42] et qu'elle elle devait être démontée
+[00:19:43] mais qu'ils l'ont gardé pour station
+[00:19:44] radio et c'est lui elle est là encore
+[00:19:46] c'est grâce à la tech parce que ben
+[00:19:48] effel et firier en s'associ de la tech
+[00:19:51] exactement ils se disent on va faire de
+[00:19:53] la météo et de la radio on va
+[00:19:54] transmettre le temps. C'est les quand
+[00:19:55] même les les premiers gars qui se disent
+[00:19:57] on va transmettre des signaux d'horloge
+[00:19:58] par radio. C'est le PTP ou le NTP de
+[00:20:01] l'époque hein pour ceux qui voient pas
+[00:20:02] ce que c'est. Le network time protocol,
+[00:20:04] c'est ce qui permet à vos ordis euh
+[00:20:06] d'être à l'heure. Le PTP, le prise Time
+[00:20:08] Protocolle, c'est tout qui permet encore
+[00:20:10] plus à l'heure et de piloter euh des
+[00:20:13] horloges de manière très précise et de
+[00:20:15] synchroniser des systèmes financiers euh
+[00:20:17] avec du de la du du high trading
+[00:20:19] frequency. Donc quand on doit eurodater
+[00:20:21] des transactions financières, il faut du
+[00:20:23] PTP. Pour synchroniser les horloges des
+[00:20:25] antennes relais, il faut du PTP et ça,
+[00:20:27] il faut des horloges atomiques. Sauf que
+[00:20:29] tout le monde n'a pas une horloge
+[00:20:29] atomique sous le bras. Et donc ferrier
+[00:20:33] là-bas [rires]
+[00:20:34] dans la poche là enfin je l'ai pas sur
+[00:20:36] moi des petites miniatures et en fait le
+[00:20:38] GPS Galileo Glonas Baidou toutes ces
+[00:20:41] constellations de position par satellite
+[00:20:43] c'est ni plus ni moins que des petites
+[00:20:44] tourfel en fait en fait qui ont des des
+[00:20:46] horloges atomiques avec des antennes
+[00:20:48] radio qui transmettent le temps et dont
+[00:20:50] on déduit avec des efféries notre
+[00:20:51] position de nos téléphones de nos
+[00:20:53] voitures, de nos camions, de nos bateaux
+[00:20:54] et visionnaire en 1909 quoi de dire
+[00:20:57] c'est
+[00:20:57] faut faut imaginer le le Titanic 1912
+[00:21:00] avant qui coule. Comment on sait où il a
+[00:21:02] été ? C'est c'est c'est où il a coulé ?
+[00:21:05] On aurait pu ne jamais savoir. On aurait
+[00:21:06] pu ne jamais le retrouver ce bateau.
+[00:21:08] Télégraphie sans fil, transmission des
+[00:21:11] coordonnées, l'attitude l'attitude de
+[00:21:12] longitude. Parce que transmettre le
+[00:21:14] temps, ça a permis d'améliorer la
+[00:21:15] sécurité maritime, d'améliorer la le
+[00:21:18] positionnement des bateaux. Et en 1960,
+[00:21:21] le fruit de tout ce travail là avec
+[00:21:23] Gustave Ferrier qui qui a énormément
+[00:21:26] inspiré les travaux
+[00:21:28] de de l'humanité hein sur la radio, sur
+[00:21:31] les transmissions évidemment Gustave
+[00:21:35] Ferrier, il est aussi à l'origine ben
+[00:21:37] des réflexions sur Navstar qui est la
+[00:21:39] première constellation avant le GPS,
+[00:21:41] c'est l'ancêtre du GPS, donc c'est la
+[00:21:43] génération mais de mes grands-parents.
+[00:21:45] Mon père est né en 1955.
+[00:21:47] Donc c'est c'est la génération de mes
+[00:21:48] grands-parents qui imaginent cette
+[00:21:50] constellation Navstar. Elle est lancée
+[00:21:52] par la génération de mon père. Les
+[00:21:53] premiers Navstar, il part dans les
+[00:21:54] années 80 6080. En 2000 Clinton
+[00:21:58] libéralise le le GPS, on désactive le
+[00:22:01] système SA en fait qui brouillait un peu
+[00:22:03] la qualité du signal. Et donc faut
+[00:22:06] imaginer qu'on est à pratiquement trois
+[00:22:08] générations. Il a fallu trois
+[00:22:10] générations pour arriver à une idée de
+[00:22:14] ce que pourrait être le positionnement
+[00:22:15] par satellite par radio.
+[00:22:18] Le mettre en production, lancer les
+[00:22:19] satellites, avoir quand même quelque
+[00:22:21] chose de qui tient la route et ensuite
+[00:22:23] arriver à un usage civil qui fait partie
+[00:22:25] maintenant de notre quotidien. Ça
+[00:22:26] qu'aujourd'hui on a Galileo hein,
+[00:22:28] l'équivalent européen, le WSS donc
+[00:22:31] l'emergency warning system satellite en
+[00:22:34] fait en gros aujourd'hui c'est le
+[00:22:36] système qui permet à Galileo en
+[00:22:38] n'importe quel point du globe d'envoyer
+[00:22:41] en à peine plus de 10 secondes un signal
+[00:22:44] sur quelques une petite centaine de
+[00:22:47] bits. On est vraiment sur une petite
+[00:22:49] centaine de bits avec une bibliothèque
+[00:22:52] qui définit chaque aléa et la consigne
+[00:22:55] associée pour pouvoir évacuer. Donc
+[00:22:56] quand je dis qu'on a tout sur la table,
+[00:22:59] on a vraiment tout
+[00:23:01] politiquement. Il faut vraiment qu'on
+[00:23:03] arrive et ça marche hein. On a des bons
+[00:23:05] exemples de pays
+[00:23:07] comme
+[00:23:07] qui ont réussi comme le Japon, comme le
+[00:23:09] Chili, comme l'Australie, la
+[00:23:10] Nouvelle-Zélande. Pour moi, le meilleur
+[00:23:12] exemple c'est les Latins, c'est les
+[00:23:14] Chiliens. Euh Michel Bachelé, elle crée
+[00:23:17] un programme qui s'appelle Familia
+[00:23:19] préparada avec le Némiic qui vend de la
+[00:23:21] sécurité civile au Chili et elle met au
+[00:23:25] cœur de la famille la responsabilité de
+[00:23:27] la sécurité de chacun. Donc papa, maman,
+[00:23:30] grand-père, grand-mère,
+[00:23:33] les animaux de compagnie et cetera.
+[00:23:35] Builaita,
+[00:23:36] exactement et qui remplisse un
+[00:23:39] formulaire. Donc là, on utilise une page
+[00:23:41] web qui va permettre de calculer entre
+[00:23:44] le domicile, le travail de papa, le
+[00:23:46] travail de maman, où habite papi, où
+[00:23:48] habite mamie, où je suis scolarisé. Le
+[00:23:50] lieu idéal où la famille va pouvoir se
+[00:23:53] réunir, se réunir, se réunir si c'est en
+[00:23:56] pleine journée, que je suis à l'école,
+[00:23:58] ma mon travail ou se réfugier si la
+[00:24:01] maison évidemment est dans une zone
+[00:24:02] dangereuse. Le TP de ça, travaux
+[00:24:04] pratiques, alerte tsunami en 2015 et les
+[00:24:07] Chiliens réussissent à évacuer 15000
+[00:24:09] personnes en 45 minutes.
+[00:24:11] 45 minutes
+[00:24:11] 45 minutes
+[00:24:12] 45 minutes.
+[00:24:13] Wou ! On a du mal évacuer 45 personnes
+[00:24:16] en 1 million de mort.
+[00:24:17] On est à moins de 10 morts mais liés au
+[00:24:18] séisme mais pas des morts liés à
+[00:24:20] l'évacuation et ou au tsunami. Vous
+[00:24:22] imaginez si on avait eu ça en 2004, on
+[00:24:24] aurait sauvé des centaines de milliers
+[00:24:25] de vies. Et deè TP,
+[00:24:29] tu veux dire pour le tsunami d'Asie du
+[00:24:31] Sudest, du sudest qui a fait des
+[00:24:32] centaines de milliers de victimes.
+[00:24:34] Euh
+[00:24:34] est-ce que c'est la plus grosse
+[00:24:36] catastrophe naturelle moderne ce tsunami
+[00:24:38] ? Ce tsunami là en tout cas c'est là où
+[00:24:40] l'humanité se rend compte que on peut
+[00:24:43] avoir des conséquences y compris dans
+[00:24:45] des pays riches. Il y avait un
+[00:24:46] tremblement de terre au Pakistan avec
+[00:24:47] plus de 100000 morts.
+[00:24:48] On a eu des inondations aussi
+[00:24:49] il y a 15 ans entre comme ça je on
+[00:24:51] mettra la date mais
+[00:24:52] ouais on a eu des inondations aussi qui
+[00:24:53] ont fait pas mal de de morts au Pakistan
+[00:24:56] en Chine. La Chine est un des
+[00:24:58] territoires ou tu connais l'algorithme
+[00:25:00] plus c'est loin moins c'est grave tu
+[00:25:02] vois. Mais dans les médias
+[00:25:04] ouais mais bon le Japon c'est l'Asie du
+[00:25:06] Sud-Est c'était loin mais c'est juste
+[00:25:07] qu' beaucoup a
+[00:25:10] c'est un croisement entre distance et
+[00:25:12] PIB voilà c'est un mélang distance PIB
+[00:25:14] et la capacité et c'est humain même de
+[00:25:17] s'identifier à la victime
+[00:25:19] parce que la victime nous ressemble elle
+[00:25:20] parle notre langue
+[00:25:22] et donc forcément on on s'approprie
+[00:25:24] malheureusement plus la catastrophe
+[00:25:26] quand personne nous ressemble c'est vrai
+[00:25:28] que le tsunami de 2004 et Fukushima,
+[00:25:31] c'est deux trucs qu'on vraiment
+[00:25:32] qui nous ont marqué. Voilà. Et puis il y
+[00:25:34] a des images, c'est par rapport au passé
+[00:25:35] où il y avait pas de photos, il y avait
+[00:25:37] pas de vidéos. Là là on a des images, on
+[00:25:39] a des centaines de vidéos et
+[00:25:41] il y a un côté avec le tsunami qui est
+[00:25:43] un peu
+[00:25:45] comment dire c'est inéluctable quoi, tu
+[00:25:47] vois. C'est pas le tremblement de terre
+[00:25:49] où en fait tout s'écroule parce qu'ils
+[00:25:50] ont mal construit leurs bâtiments, tu
+[00:25:52] vois.
+[00:25:52] Mais mais tu l'as vu il y a pas
+[00:25:53] longtemps là, je sais pas si vu les
+[00:25:54] vidéos de de ce ce glacier qui
+[00:25:57] s'effondre au Népal.
+[00:25:58] Ouais. Et
+[00:25:59] tu peux rienf c'est 80 m de haut la la
+[00:26:04] vague de la submersion. Ouais 90 80 m
+[00:26:07] d'eau donc c'estàd 20 étages.
+[00:26:09] Ouais
+[00:26:10] ouais tu peux enfin c'est un déluge.
+[00:26:12] C'est vraiment le terme le déluge quoi.
+[00:26:13] Tu vois
+[00:26:14] tu peux vraiment faire ce que tu veux.
+[00:26:15] C'est tu peux rien
+[00:26:16] tu peux rien faire. peut rien faire mais
+[00:26:18] on a déjà personnes qui ont survécu
+[00:26:20] parce qu'elles ont impliqué
+[00:26:21] notamment notamment un un
+[00:26:23] chef d'établissement chef
+[00:26:23] d'établissement
+[00:26:26] qui on l'appelle en disant il faut vous
+[00:26:28] barrer et qui dit à tout le monde
+[00:26:29] rentrez chez vous ne venez pas à l'école
+[00:26:31] et qui part
+[00:26:32] avec les
+[00:26:32] avec les et il y a euh évidemment ils
+[00:26:34] sont à 20 km et ça met du temps à
+[00:26:36] arriver donc il a une demi-heure il
+[00:26:37] réussi à évacuer
+[00:26:38] et en fait moi ce qui ce qui me frappe à
+[00:26:40] chaque fois dans ces histoires là euh
+[00:26:43] jusqu'à la dernière la dernière grosse
+[00:26:45] cata qu'on a évité C'est 2025 30
+[00:26:48] juillet, on a un séisme en Russie au
+[00:26:50] Katamka qui décroche une aller tsunami
+[00:26:52] dans tout l'océan Pacifique.
+[00:26:54] Katchamka, Kamchaka, on sait où c'est
+[00:26:56] que parce qu'on a joué au risque.
+[00:26:57] Ouais, c'est clair.
+[00:26:58] Voilà, c'est en Russie. Voilà et c'est
+[00:27:00] euh voilà c'est que pour ça qu'on sait
+[00:27:02] où c'est parce que sinon en tout cas je
+[00:27:04] sais pas s'il y a des géographes dans la
+[00:27:05] salle mais
+[00:27:05] c'est bien à l'est extrême de la de la
+[00:27:08] Russie et ça déclenche une aller tsunami
+[00:27:11] dans tout le Pacifique. Ce séisme il il
+[00:27:14] provoque l'évacuation parce que les
+[00:27:16] territoires se sont entraînés de 21000
+[00:27:19] personnes en 1h10. Donc là encore
+[00:27:22] l'humanité dont 17,7 million de
+[00:27:25] personnes qu'au crédit du Chili. Et
+[00:27:27] j'aime beaucoup l'exemple chilien parce
+[00:27:28] qu'en fait il est basé sur la famille,
+[00:27:30] il est basé sur l'entraînement, il est
+[00:27:32] basé sur les exercices, il est basé sur
+[00:27:34] le social parce que sans ça, on n'arrive
+[00:27:37] pas à conjuguer les trois verbes de la
+[00:27:39] gestion de crise : former, alerter. Une
+[00:27:43] population pour qu'elle survive, il faut
+[00:27:44] qu'elle soit informée. Il faut savoir
+[00:27:46] même quand on est touriste,
+[00:27:47] c'est la merde, il faut se barrer
+[00:27:48] que la zone où tu es, il peut se passer
+[00:27:52] des trucs pas cool. D'accord.
+[00:27:54] Ça c'est informé. Ensuite, il faut
+[00:27:56] former les gens. Tu sais qu'il veut se
+[00:27:58] passer quelque chose de grave. Voilà ce
+[00:27:59] qu'il faudra que tu fasses le jour où ça
+[00:28:01] arrive. Ça, c'est la formation, c'est
+[00:28:03] les exercices, c'est les entraînements,
+[00:28:04] c'est différents documents qu'on peut
+[00:28:06] distribuer. Et ensuite,
+[00:28:08] il y a l'alerte alerter. Et là, le jour
+[00:28:10] où ça arrive, j'envoie le signal qui est
+[00:28:13] connu et reconnu parce qu'on s'est
+[00:28:14] entraîné, donc on sait reconnaître le
+[00:28:16] signal d'alerte et en plus on va être en
+[00:28:18] capacité derrière ben d'appliquer les
+[00:28:20] réflexes qu'on a appris à l'entraînement
+[00:28:22] et su et donc comme là au Népal, ben
+[00:28:25] enchaîner directement ben ce qu'il faut
+[00:28:27] faire avec les enfants, avec les
+[00:28:28] personnes d' mobilité réduite et cetera.
+[00:28:30] Parce que là les exemples que tu donnes
+[00:28:31] 11000 au Chili
+[00:28:32] 100000 en 2015 2100 en 2025 et nous tu
+[00:28:36] regardes les images des Black Friday ou
+[00:28:38] du Nutella à 3 € le pot [rires] euh
+[00:28:41] c'est la guerre ici. Tu vois ce que je
+[00:28:42] peux dire quoi ? Non mais par contre
+[00:28:44] ventilateur
+[00:28:46] bien ton avis parce que il y a il y a un
+[00:28:47] truc j'avais trouvé à la fois bien parce
+[00:28:49] que j'avais découvert comme ça et
+[00:28:51] j'avais trouvé ça absolument débile de
+[00:28:53] l'avoir utilisé pour ça. C'était le
+[00:28:54] système d'alerte qu'ils avaient testé tu
+[00:28:57] sais avant les olympiques.
+[00:28:58] Ouais. Un soir, je rentre chez moi, mon
+[00:28:59] téléphone bu alerte alerte alerte
+[00:29:02] alerte.
+[00:29:03] Euh donc et là je vois alerte urgente.
+[00:29:06] Je me dis et c'était en gros écrit
+[00:29:08] alerte urgente, ceci est un test.
+[00:29:10] Et j'étais là ceci est un test alerte
+[00:29:12] urgente.
+[00:29:13] Ouais mais du coup en fait j'étais
+[00:29:15] content que ça existe. J'ai découvert
+[00:29:16] que le système existait. Je me doutais
+[00:29:18] qu'il y avait un truc mais j'ai
+[00:29:19] découvert si tu
+[00:29:21] mais en fait le meilleur moyen de faire
+[00:29:23] en sorte que les gens ignorent l'alerte
+[00:29:24] c'est justement de faire un truc en
+[00:29:26] disant ignorer l'alerte. C'était juste
+[00:29:28] en plus c'était le texte était nul en
+[00:29:30] mode
+[00:29:30] c'était un mec qui avait testé non Louis
+[00:29:32] ou
+[00:29:32] non non c'était je sais plus quoi. C'est
+[00:29:34] black market ça. Non, le bon coin je pas
+[00:29:36] quoi. Non non,
+[00:29:40] c'était genre ça c'est marrant mais
+[00:29:42] c'était genre un texte qui était en
+[00:29:44] substance
+[00:29:46] on teste machin ignorait le truc
+[00:29:49] et mais si tu veux par rapport enfin je
+[00:29:50] sais pas je sais pas si vous l'avez
+[00:29:53] machin enfin c'est
+[00:29:54] première fois que ça t'arrive tu vois tu
+[00:29:56] tu lis le truc si demain ça devait si
+[00:29:58] c'est arrivé genre une semaine après je
+[00:30:00] suis pas sûr que je lisais le message tu
+[00:30:01] vois
+[00:30:01] mais tu vois par ex au Japon tu les les
+[00:30:03] alertes tu en as vachement plus souvent
+[00:30:05] alors c'est un pays tris sismique mais
+[00:30:07] dès que tu as une carte SIM japonaise ou
+[00:30:08] que tu as une carte SIM et cetera.
+[00:30:10] Bien sûr. Mais du coup, je me pose la
+[00:30:11] question si tu veux finalement du là
+[00:30:14] parce que c'était le grand débat à
+[00:30:15] l'époque la enfin le retour des gens ça
+[00:30:17] avait été en mode bah vous nous avez
+[00:30:18] envoyé un message hyper urgent pour nous
+[00:30:21] dire qu'en fait il était pas urgent et
+[00:30:23] donc du coup bah tu vois tu
+[00:30:24] désensibilises
+[00:30:25] pire que ça. Tu fais quoi une fois que
+[00:30:26] tu as le message ?
+[00:30:27] Tu es pas formé c'est ce que tu dis.
+[00:30:29] Mais quand je dis un message, je peux tu
+[00:30:31] peux dire dans un message si tu as assez
+[00:30:33] de bits quoi, tu peux dire euh bon bah
+[00:30:35] voilà les consignes quoi éventuellement.
+[00:30:36] Mais est-ce que vous vous souvenez, on
+[00:30:38] en avait parlé mais est-ce que vous vous
+[00:30:39] souvenez à Hawaii quand ils ont envoyé
+[00:30:41] parce que l'interface d'envoyer de
+[00:30:43] message d'alerte était pas simple à
+[00:30:45] utiliser. C'était très facile d'envoyer
+[00:30:47] un mauvais ils envoyé un message
+[00:30:49] d'alerte nucléaire. Oui. Que la Corée du
+[00:30:50] Nord lançait des missiles.
+[00:30:52] Voilà. Mais c'était un test en fait.
+[00:30:53] C'était un test. Mais sauf que si tu
+[00:30:54] regardes l'interface, il y avait en gros
+[00:30:56] attaque nucléaire par la Corée du Nord,
+[00:30:58] tsunami ou test. [rires]
+[00:31:01] Ah merde,
+[00:31:03] mauvais canal. Parti chef,
+[00:31:04] mauvais canal. Et donc tout le monde a
+[00:31:05] reçu ça et les gens ont eu peur quoi.
+[00:31:07] Et en fait faut
+[00:31:08] j'ai l'honneur de vous rendre compte
+[00:31:09] c'est que c'est l'aspect information la
+[00:31:12] capacité la pédagogie de savoir comme tu
+[00:31:14] disais le message que tu as reçu ou de
+[00:31:16] pas se trom enfin c'est important de de
+[00:31:18] se mettre à la place de la personne qui
+[00:31:19] reçoit le message quoi.
+[00:31:20] Sû bien sûr. Mais ça c'est un vrai
+[00:31:21] travail qui a été mené par des
+[00:31:22] universitaires français euh Thierry
+[00:31:26] Johnny Douvinet à l'université
+[00:31:29] d'Avignon. On a le professeur Perroche,
+[00:31:31] professeur Léon à l'université de
+[00:31:33] Montpellier. Ce sont vraiment les
+[00:31:34] chercheurs qui m'ont vraiment inspiré
+[00:31:37] euh sur ce sur ce boulot, sur ce
+[00:31:39] travail, sur la perception de l'alerte.
+[00:31:41] Comment les gens est-ce que les gens
+[00:31:42] vont avoir peur ? Est-ce qu'ils vont en
+[00:31:44] avoir marre ? Est-ce que les gens vont
+[00:31:45] se dire "Vas-y, c'est moi, il me dérange
+[00:31:47] encore une fois et tout." Est-ce que
+[00:31:49] dans les immeubles professionnels alerte
+[00:31:51] ? Ouais. Bon, on a toujours fait des
+[00:31:53] exercices incendie et tu vois. Il y a il
+[00:31:56] y a toujours le mercredi, le premier
+[00:31:58] mercredi du mois
+[00:32:00] pour savoir si ça marche.
+[00:32:01] Ça s'appelle le système national
+[00:32:03] d'alerte he le
+[00:32:03] ça pour le coup c'est chouette parce que
+[00:32:06] parce qu'il est mercredi, il est midi
+[00:32:07] non et et l'après-midi le Mc Morning se
+[00:32:09] finit. Ouais, mais sauf que tu vois par
+[00:32:10] exemple, tu as la sonnerie tous les
+[00:32:12] mercredis, enfin le premier mercredi du
+[00:32:13] mois à midi, mais il teste pas, il te
+[00:32:16] teste pas à ce moment-là les téléphones
+[00:32:18] en disant voilà un exemple d'alerte et
+[00:32:21] tu vois si tu te l'avais tous les mois
+[00:32:23] sur tous les téléphones, tu saurais quoi
+[00:32:25] faire et qui est pas juste un test, un
+[00:32:26] truc qui va en même temps que les
+[00:32:27] sirènes, tu vois. Ça c'est des trucs
+[00:32:28] qu'on pourrait faire.
+[00:32:29] Bah c'est vrai que je suis assez je
+[00:32:31] trouve ça hyper intéressant le
+[00:32:33] finalement le compte. C'est-à-dire que
+[00:32:34] le recevoir une fois pour les mauvaises
+[00:32:36] raisons, bah tu as envie de dire
+[00:32:38] niquez-vous en fait tu vois. Enfin, ça
+[00:32:40] te désensibilise un peu machin mais si
+[00:32:42] tu le reçois régulièrement et du coup tu
+[00:32:44] es habitué à le recevoir régulièrement,
+[00:32:45] le jour où ça sort le truc. Oh !
+[00:32:48] dit mercredi midi mais il est jeudi 20h
+[00:32:50] tu vois surtout tu peux avoir un lien
+[00:32:52] qui te dit voilà quoi faire et tu vas
+[00:32:53] sur une disant
+[00:32:55] ah ben non bah non le site va tomber tu
+[00:32:58] que
+[00:32:59] si
+[00:32:59] si si
+[00:33:00] si c'est de personnes qui vont faut
+[00:33:03] comprendre qu' en période de crise le
+[00:33:05] point faible on a dit bon évidemment
+[00:33:07] électricité
+[00:33:08] mais quand on a une crise comme celle-là
+[00:33:11] peu importe où ce soit des attentats que
+[00:33:14] ce soit un orage et cetera, on a ce
+[00:33:17] qu'on appelle un MC C un mascul event où
+[00:33:19] en fait on n pas assez de canaux
+[00:33:21] physiques à adresser pour tous les
+[00:33:23] téléphones. Donc si tout le monde veut
+[00:33:24] appeler et je vous déconseille d'appeler
+[00:33:27] quand vous avez une crise privilégie
+[00:33:28] plutôt le SMS.
+[00:33:30] Oui, puisque du coup de la surcharge de
+[00:33:32] système pour et donc c'est ce qui se
+[00:33:35] passe pour les les concerts les
+[00:33:36] festivals, c'est pareil hein, on n pas
+[00:33:37] assez de canaux de physique et donc si
+[00:33:39] en plus dans ton message alerte que tu
+[00:33:41] envoies à 1 million 1 million et demi 2
+[00:33:43] millions de personnes, tu envoies une où
+[00:33:45] tout le monde va vouloir cliquer à ce
+[00:33:47] moment-là pour charger pas d'accord en
+[00:33:49] fait. Je suis pas d'accord
+[00:33:50] si tu as un bon Varn, tu as intérêt
+[00:33:51] d'avoir un bon VAR. Non mais en fait tu
+[00:33:53] [rires] peux tu peux et je suis désolé
+[00:33:54] tu peux avoir une page statique qui
+[00:33:55] s'appelle en texte comme le wap qui te
+[00:33:58] dit réfléch mais ce qui te dit il y a
+[00:34:00] pas de canau physique pour transmettre
+[00:34:01] tu tu vas tu vas charger
+[00:34:02] attends mais 2 millions de hits à
+[00:34:04] cliquer aujourd'hui sur une page qui
+[00:34:05] fait 10 k pas une question de million
+[00:34:07] physique c'est que tu vas dans tu vas
+[00:34:08] dans un stade il y a une an
+[00:34:11] tous les mois si tu fais tu habites tous
+[00:34:13] les mois et tu et tu fais les questions
+[00:34:15] en disant vous êtes dans un territoire
+[00:34:17] dangereux ou et cetera pensez où est-ce
+[00:34:19] que vous allez réfléchir juste un peu
+[00:34:21] C'est pas ça qui te dit. Ce qu'il te dit
+[00:34:22] c'est que il y a pas physiquement il y a
+[00:34:24] pas de 5G. Il y a pas assez de 5G pour
+[00:34:26] que tout le monde clique en même temps
+[00:34:27] sans ce de lien. C'est pas
+[00:34:29] l'expérience montre que l'expérience
+[00:34:31] montre que dans ces moments-là en plus
+[00:34:34] comme on fait peur, c'est un signal
+[00:34:36] sonore qui est différent
+[00:34:38] euh on n'est pas en pleine capacité
+[00:34:40] mentale déjà. Donc il faut pas d'être
+[00:34:42] plus compliqué. Et donc ce qui est
+[00:34:44] terrible c'est que là encore comme en
+[00:34:47] 1902 vous savez 1902 je vous dis premier
+[00:34:49] usage de la radio en situation de crise
+[00:34:51] on a pas changé quoi. 1997, la France
+[00:34:53] avec l'SI à Sopie Antipolis, l'S, c'est
+[00:34:55] l'organisme qui normalise les la 3G,
+[00:34:59] enfin les les normes de
+[00:35:00] télécommunication, de diffusion
+[00:35:02] télévision, de diffusion radiophonique
+[00:35:04] et cetera. Let crée la norme de ce qui
+[00:35:08] est devenu l'alerte cellulaire. C'est le
+[00:35:10] broadcast en 1997, premier essai de ce
+[00:35:13] que pourrait devrait être une alerte
+[00:35:15] cellulaire sur un téléphone, c'est Paris
+[00:35:18] en 1997.
+[00:35:20] Tous les pays pratiquement sérieux
+[00:35:22] adoptent cette norme-là. Les États-Unis,
+[00:35:23] le Japon, les Pays-Bas, l'Angleterre,
+[00:35:26] tout le monde fait du S broadcast de
+[00:35:28] l'alerte cellulaire parce que on a créé
+[00:35:30] dans les réseaux cellulaires, dans le le
+[00:35:33] canal de signalisation
+[00:35:35] un truc qui est pas un SMS. Donc on n
+[00:35:37] pas un robot qui va envoyer des SMS
+[00:35:38] systématiquement à tout le monde.
+[00:35:41] Exactement. On n'est même pas obligé
+[00:35:42] d'avoir de carte SIM. Vous êtes connecté
+[00:35:44] à une antenne relais. D'ailleurs, ça me
+[00:35:46] permet de la montrer en fait là je vous
+[00:35:48] montre une antenne relais 4G qui a un
+[00:35:52] réseau un cœur réseau incomplet qu'à
+[00:35:54] Marisoft m'a laissé dans une vraie à
+[00:35:56] Marisoft. Tu peux l'avir
+[00:35:58] exactement. Tu peux évidemment la
+[00:36:00] merveille. Oh la vache ! Ah ça pèse.
+[00:36:02] Ah oui c'est lourd. C'est c'est mieux
+[00:36:03] c'est mieux que de la rame ça.
+[00:36:04] Et on a un cœur réseau 4G complet qui
+[00:36:09] permet en fait de simuler ce qui est un
+[00:36:11] réseau.
+[00:36:11] Alors pour la petite histoire la carte
+[00:36:13] derrière c'est un copain qui l'a qui l'a
+[00:36:15] fait. Si jamais ça tu
+[00:36:16] que on savait pas faire des cœurs de
+[00:36:17] réseau en France. Mais si
+[00:36:18] ben si. Bah Marisoft sait faire et en
+[00:36:20] fait faut imaginer que moi je suis parti
+[00:36:22] avec ça sous le bras, j'ai fait la
+[00:36:25] tournée des opérateurs des ministères
+[00:36:27] parce qu'à l'époque il disait "Ouais le
+[00:36:29] cel broadcast ça marque pas, ça marche
+[00:36:31] pas en 4G." Bon ben je vais vous montrer
+[00:36:33] avec les copains d' Missoft que quand tu
+[00:36:35] respectes la norme, non seulement
+[00:36:37] si le téléphone et le cœur réseau
+[00:36:39] respectent la norme, ça marche. Et donc
+[00:36:41] moi je pars avec ça aux Antill en
+[00:36:43] Guadeloupe.
+[00:36:43] En France, il y avait pas de ça marchait
+[00:36:45] pas le sel broadcast parce que
+[00:36:46] on disait que ça marchait pas mais quand
+[00:36:48] on respecte la norme c'est la S en plus.
+[00:36:50] Donc gar on a inventé.
+[00:36:51] Ouais.
+[00:36:52] C'est né chez nous et puis les
+[00:36:54] opérateurs français étaient les premiers
+[00:36:56] àous ça marche pas. Ben les mecs, il
+[00:36:57] voulaient vendre du SMS en automate,
+[00:36:59] hein. Euh et donc facturer du SMS
+[00:37:01] envoyé. Il y a 20000 morts. Mais bon. E
+[00:37:03] regarde-moi ce chiffre d'affaires. Je
+[00:37:05] sais pas si vous vous souvenez, hein.
+[00:37:06] Oh mon dieu
+[00:37:06] les SMS. [rires]
+[00:37:07] Oh le cynisme !
+[00:37:09] Oh le cynisme !
+[00:37:10] Non mais attends, pourquoi tu pourquoi
+[00:37:12] tu feras un se broadcast ? Tu peux
+[00:37:14] vendre un SMS 20 centimes par message
+[00:37:16] d'alerte ? Sortez de chez vous, il y a 2
+[00:37:17] millions de messages. Bon ça va mettre 8
+[00:37:19] 2 millions l'ormil.
+[00:37:22] [rires]
+[00:37:22] Souvenez vous souvenez du covid ? Le
+[00:37:24] Covid, le Covid souvenez comment on a
+[00:37:26] été prévenu pour le confinement. C'est
+[00:37:28] des millions, des dizaines de millions
+[00:37:30] de SMS qui ont été envoyés.
+[00:37:32] Ouais.
+[00:37:32] Bon ben au bout de 6h à l'automate qui
+[00:37:34] envoie 10000 SMS par minute, bout je
+[00:37:38] surtout SMS c'est déjà sur le sur le
+[00:37:39] signaling, ça coûte zéro. Enfin, on se
+[00:37:41] marque
+[00:37:41] voilà quoi. Donc moi mon sujet à
+[00:37:43] l'époque c'était de dire on peut pas
+[00:37:45] quand on est la France, quand on a notre
+[00:37:47] histoire, quand on a eu autant de mort
+[00:37:48] en 1902, quand on a eu l'SC en 97, être
+[00:37:52] les la dernière roue du caros de cette
+[00:37:54] planète à se doter d'un système
+[00:37:57] d'alerte. Donc je fais du lobbing avec
+[00:38:00] Lena à l'époque au niveau de l'Union
+[00:38:01] européenne, je pars à Bruxelles avec
+[00:38:04] l'antenne relais pour montrer ça marche
+[00:38:06] avec tous tes équipements là, tu vois.
+[00:38:07] Avec
+[00:38:07] et ça c'est arrivé après. Ça c'est
+[00:38:08] arrivé après ça. Je vous raconter après.
+[00:38:10] Mais en fait ce qui est génial c'est que
+[00:38:13] grâce à ça, on fait voter l'article 110
+[00:38:15] en 2018 qui impose à tous les États
+[00:38:17] européens de mettre en place paragraphe
+[00:38:21] 1 un système d'alerte des populations
+[00:38:22] par téléphonie mobile. Paragraphe 2, il
+[00:38:25] est pas obligatoire mais fortement
+[00:38:26] conseillé. un système d'alerte qui
+[00:38:28] fonctionne sur d'autres canaux que la
+[00:38:30] téléphonie mobile à coût et couverture
+[00:38:33] similaire. Donc c'est télévision, radio,
+[00:38:35] bande FM, maintenant le DAB plus pour
+[00:38:39] pouvoir permettre aux Européens d'avoir
+[00:38:42] cette norme. On a traîné des pieds, le
+[00:38:44] Covid est passé, on avait plus trop les
+[00:38:45] budgets, on a quand même fait le job et
+[00:38:48] la norme elle est et cette loi, elle a
+[00:38:50] été votée, elle a été rendue obligatoire
+[00:38:52] au 21 juin 2022. Je sais pas si vous
+[00:38:54] vous souvenez de l'histoire, 21 juin
+[00:38:56] 2022. On est en plein dans le début des
+[00:38:58] feux en Gironde et dans l'Ilande. Et
+[00:39:01] premier gros usage de cette alerte
+[00:39:03] cellulaire, c'est les feux qu'on a connu
+[00:39:05] à l'époque, malheureusement, il y a 4
+[00:39:06] ans dans le sud-ouest.
+[00:39:08] Déjà, il y a 4 ans parce que moi je veux
+[00:39:09] que tu pourras le dire tous les ans
+[00:39:10] maintenant.
+[00:39:11] Tu pourras le dire maintenant tous les
+[00:39:12] ans et encore plus cet été. Et je veux
+[00:39:13] qu'on en parle un peu de cet été. Mais
+[00:39:14] juste avant, tu disais, tu parlais de la
+[00:39:15] radio, c'est quoi ? C'est les les
+[00:39:16] constructeurs automobiles là qui ont
+[00:39:18] voulu enlever la radio,
+[00:39:19] enlever les autoradio dans les voitur,
+[00:39:20] enlever les autoradio dans les voitures
+[00:39:21] et bah les mecs comme toi ou les on dit
+[00:39:24] "Non non les gars, la radio quand tout
+[00:39:26] foire c'est la radio qui tu vois, on
+[00:39:28] tombe sur la radio en Espagne quand il y
+[00:39:29] a eu le Blackout."
+[00:39:30] Exactement.
+[00:39:30] Les gens se sont renseignés via la radio
+[00:39:32] heureusement qu'il y avait des
+[00:39:32] transistors ou des autoradio.
+[00:39:34] Et c'est
+[00:39:35] la radio ça reste un système hyper
+[00:39:36] résilient parce qu'on fit
+[00:39:37] c'est la quelle est la résilience de la
+[00:39:39] société face aux aléas ? Mais j'ai j'ai
+[00:39:40] envie de dire c'est presque pour moi, je
+[00:39:42] trouve ça fascinant parce que je trouve
+[00:39:43] que c'est un presque un peu l'inverse du
+[00:39:45] technolutionnisme même si c'est-à-dire
+[00:39:48] c'est par la simplification du
+[00:39:50] technoisme. [raclement de gorge]
+[00:39:51] Ouais mais non mais en gros c'estàd que
+[00:39:52] c'est pas un système giga compliqué
+[00:39:53] comme disais tu vois il y a 100 bits tu
+[00:39:55] vois 100 bits tu vois c'est hyper
+[00:39:58] robuste tu vois c'est pas un truc giga
+[00:40:00] compliqué
+[00:40:02] ou tu vois machin c'est un truc qui est
+[00:40:03] fait comme si la radio mais tu vois à
+[00:40:05] propos de radi aujourd'hui on est en
+[00:40:07] train de discuter de de retirer les
+[00:40:09] fréquences à la télé
+[00:40:10] ouais
+[00:40:11] et de plus avoir les fréquences télé
+[00:40:12] logique tu veux dire ou desvt
+[00:40:14] même tout tout en fait tout on enlève
+[00:40:16] toute la télé parce qu'en fait ça prend
+[00:40:17] une bande
+[00:40:18] faut enlever la télé d'ailleurs. Ouais,
+[00:40:20] les gens les gens font de l'T, ils font
+[00:40:22] du numérique et cetera, donc on dégage
+[00:40:24] ça. Par contre, personne aujourd'hui te
+[00:40:25] dit qu'on va dégager la radio. Mais
+[00:40:27] justement parce qu'en fait la radio et
+[00:40:29] notamment ce que vous utilisez pas,
+[00:40:30] c'estàdire les les AM les longues les
+[00:40:34] grandes ongles. En fait, bah quand tout
+[00:40:36] merde, ça ça marche bien quoi. Alors le
+[00:40:38] truc que moi j'ai j'ai envie j'ai une
+[00:40:39] question ça m'inspire parce que je suis
+[00:40:41] plutôt d'accord hein mais c'est est-ce
+[00:40:43] que je suis d'accord parce que je parle
+[00:40:46] nous autres en tant que société ou tu
+[00:40:47] vois le politique est-ce qu'on est pas
+[00:40:48] d'accord aussi parce que par capillarité
+[00:40:50] on a vu tous 50 films où en fait tout
+[00:40:53] s'écroule et puis ils sont avec la radio
+[00:40:55] euh rejoignez la ville qui a survécu
+[00:40:58] truc et du coup en fait on est un peu
+[00:41:00] habitué enfin habitué dans le sens pas
+[00:41:03] besoin de faire l'argument quand on est
+[00:41:04] habitué à ça et donc du coup ça passe un
+[00:41:06] peu plus facile Mais tu vois ce que tu
+[00:41:08] disais par exemple, je trouve ça fou que
+[00:41:10] euh il est fallu alors que le truc euh
+[00:41:12] fonctionne et ça paraît évident, on est
+[00:41:13] tous équipés d'un appareil euh que il y
+[00:41:16] ait pas eu si tu veux qu'il a fallu
+[00:41:18] quand même qu'il y ait quelque chose
+[00:41:19] d'actif euh et qu'il a fallu et que tu
+[00:41:21] as eu des ventes de face euh parce que
+[00:41:24] simplement bah peut-être que dans
+[00:41:25] l'inconscient collectif, dans le dans la
+[00:41:26] culture quand ils sont avertis, c'est
+[00:41:28] par une radio machin truc amateur et pas
+[00:41:31] par un SMS ou un SMS non un un un un
+[00:41:34] système d'alerte d'ailleurs reconnu.
+[00:41:37] comme étant pour l'alerte.
+[00:41:39] Ouais mais mais
+[00:41:40] parce que les infrastructures sont là,
+[00:41:41] tu vois. Je veux dire
+[00:41:42] dans les films dont tu parles, c'est
+[00:41:43] Bruce Willis ou The Rock qui parle. Donc
+[00:41:46] [rires]
+[00:41:46] non mais tu vois, tu vois, il y a aussi
+[00:41:48] un truc, tu vois, on parle de
+[00:41:49] catastrophe naturelle mais en France
+[00:41:53] métropolitaine, tu vois, on est enfin,
+[00:41:54] tu vois, tu imagines pas un tsunami, tu
+[00:41:58] imagines pas et là tout paf le Covid.
+[00:42:00] Moi, j'ai appris qu'il avait le
+[00:42:00] confinement là par la radio dans le taxi
+[00:42:03] et tu vois et je me suis dit je
+[00:42:05] suis dans j'allais quelque part, je me
+[00:42:06] suis dit je suis dans un taxi, ils sont
+[00:42:07] en train de dire que dans 2h tout le
+[00:42:08] monde doit être chez eux et enfin non
+[00:42:10] enfin il fermait pardon c'était pas le
+[00:42:11] confinement mais il fermait tous les
+[00:42:12] bars et tout. Je me suis dit j'appontais
+[00:42:15] dans le taxi.
+[00:42:15] J'ai 2 heures pour
+[00:42:16] tu vois par la radio du taxi. Bon, j'ai
+[00:42:18] pris vite un Uberit tu vois pour [rires]
+[00:42:21] Non mais et je me suis dit quand même ça
+[00:42:23] paraît pas c'est pas fifou tu vois c'est
+[00:42:26] quand même très bricolé au scotch alors
+[00:42:27] qu'il y a quand même de l'infrastructure
+[00:42:28] qui est là et qui est pas mise à
+[00:42:30] disposition.
+[00:42:30] Il y a il y a un truc que j'ai appris
+[00:42:32] pareil hein. J'ai j'étais plein
+[00:42:34] d'enthousiasme d'API de trucs. Alors on
+[00:42:36] en a besoin. Il y a des normes spéciales
+[00:42:38] pour ça.
+[00:42:39] Donc déjà c'est optine c'est bien mais
+[00:42:40] c'est du bonus.
+[00:42:41] C'est c'est nécessaire mais pas
+[00:42:42] suffisant. Donc par exemple le CAP
+[00:42:43] Common alerting protocol quand on veut
+[00:42:46] faire de la messagerie d'alerte on
+[00:42:48] utilise ce protocole hein qui est
+[00:42:49] normalisé à l'Oasis qui est organisme
+[00:42:51] normalisation et format informatique.
+[00:42:53] Donc on a une norme de l'alerte, on a
+[00:42:55] une norme de format donné de ressources,
+[00:42:57] le DXL, emergency data exchange language
+[00:43:01] pour pouvoir parler entre ambulance,
+[00:43:04] hôpital, police, de quoi j'ai besoin.
+[00:43:06] J'ai besoin de seringue, j'ai besoin de
+[00:43:07] pousseringes, j'ai besoin
+[00:43:08] d'anesthésiant, j'ai besoin d'ambulan.
+[00:43:10] On a tout ce qu'il faut d'un point de
+[00:43:12] vue informatique en terme d'objet, en
+[00:43:14] terme de programmation orienté. On sait
+[00:43:16] tout faire, on a tout documenté, tout
+[00:43:18] normalisé. Mais la constante, elle est
+[00:43:20] universelle plus un système est
+[00:43:22] complexe.
+[00:43:22] Ouais. C'est ça.
+[00:43:23] Plus il est fragile, plus c'est
+[00:43:25] complexe, plus en situation de crise, tu
+[00:43:27] vas te retrouver avec une incapibilité
+[00:43:29] de l'utiliser. Parce que le système qui
+[00:43:30] marche le mieux quand il y a une crise,
+[00:43:32] c'est celui qu'on utilise tous les
+[00:43:33] jours.
+[00:43:33] Mais c'est ce que j'allais dire, c'est
+[00:43:34] moi c'est un truc qui me choquait quand
+[00:43:35] j'étais il y a quelques années quand
+[00:43:37] j'étais plus jeune. Euh c'est dans dans
+[00:43:39] les
+[00:43:40] Tu es juste jeune depuis plus longtemps.
+[00:43:42] Voilà, c'est ça. Tu sais dans les
+[00:43:43] reportages, tu sais en immersion avec la
+[00:43:45] Jean-Jérôme, avec la police de Prigueux,
+[00:43:47] tu vois machin. Et en fait, ce qui me je
+[00:43:49] me souviens très bien la première fois
+[00:43:51] les les voir utiliser leur téléphone.
+[00:43:52] Ouais.
+[00:43:53] Euh alors à l'époque téléphone pro mais
+[00:43:56] téléphone pas la radio, tu vois. Donc un
+[00:43:59] truc un peu utilisé par tout le monde
+[00:44:01] avec les contraintes évidemment que ça
+[00:44:03] va. Il à l'époque tu sais des fois il y
+[00:44:05] avait tu sais à certaines heures ça
+[00:44:07] marchait plus truc comme ça. Puis
+[00:44:09] maintenant c'est carrément leur
+[00:44:10] téléphone perso. Alors j'ai pas c'est
+[00:44:11] tout le monde mais tu vois ça
+[00:44:13] m'étonnerait pas que j'utilise leur
+[00:44:13] téléphone perso pour un usage qui n'est
+[00:44:16] pas du tout c'est pas une question de
+[00:44:17] perso mais c'est un usage quand même
+[00:44:18] important. tu vois la filature, les
+[00:44:20] trucs, tu vois
+[00:44:22] euh et donc il y a une forme de je vais
+[00:44:24] pas dire détournement mais tu vois de
+[00:44:26] c'est ça paraît un peu bricolé tu vois
+[00:44:28] alors que il y a enf on parle de sujet
+[00:44:30] un peu sérieux mais qu'est-ce qui se
+[00:44:30] passe si ça capte mal à cet endroit-là
+[00:44:33] la 5G bah il y a pas de radio quoi. Il y
+[00:44:35] a comme tu dis
+[00:44:38] on est en train de tendre vers ça par
+[00:44:40] exemple là on va installer et déployer
+[00:44:42] le RRF le réseau radio du futur. L'état
+[00:44:45] s'est dit,
+[00:44:46] ça commence très fort.
+[00:44:48] Le futur réseau 2000,
+[00:44:49] réseau radio du futur.
+[00:44:51] Donc l'État se dit, on avait un réseau
+[00:44:54] anaresse qui était basé sur une norme
+[00:44:55] qui s'appelle le tetra qui a été racheté
+[00:44:57] par Airbus, on fabrique plus et cetera.
+[00:44:59] Bon, l'État était propriétaire de
+[00:45:01] l'infrastructure, le réseau dans chaque
+[00:45:04] département qui permettait aux pompiers,
+[00:45:06] aux gendarmes, à la police de pouvoir
+[00:45:08] communiquer entre eux sur un canal
+[00:45:10] sécurisé, chiffré et qui permettent de
+[00:45:14] numérique
+[00:45:15] mais qui permettent avec moins de débit
+[00:45:19] et moins
+[00:45:21] spécificité ou de possibilités qu'un
+[00:45:23] réseau 5G, mais qui permettait, je dis
+[00:45:26] bien permettait parce qu'on va
+[00:45:27] l'éteindre de pouvoir communiquer entre
+[00:45:30] personnes d'intérêt sur les réseaux de
+[00:45:33] sécurité. Là, on passe au RRF et donc
+[00:45:36] l'ER s'est dit "J'ai plus les moyens
+[00:45:37] d'entretenir un réseau fixe dur. Je vais
+[00:45:40] m'appuyer sur les réseaux de téléphone
+[00:45:42] immobile civil d'opérateur auprès
+[00:45:45] desquels je vais demander de la bande
+[00:45:46] passante prioritaire avec des cartes SIM
+[00:45:48] dédié et tous mes agents de sécurité
+[00:45:50] vont pouvoir travailler police donc les
+[00:45:53] bleus, les blancs, les rouges, les
+[00:45:54] verts, les verts clairs, donc les gardes
+[00:45:56] forestiers, les militaires, les
+[00:45:59] gendarmes, les policiers, le SAMU, les
+[00:46:01] pompiers, tout le monde va à terme
+[00:46:04] migrer sur le RRF. Qu'est-ce qui s'est
+[00:46:06] passé Caran Domingos il y a 2 3 ans ?
+[00:46:10] tempête le réseau Enedis donc vous savez
+[00:46:13] le réseau de transport d'électricité de
+[00:46:15] distribution
+[00:46:16] oui
+[00:46:16] le transport c'est RTion c'est Nedis je
+[00:46:20] reprends les mots hein de la directrice
+[00:46:22] d'edis à l'époque le réseau de
+[00:46:25] distribution a était haché menu donc
+[00:46:28] plus d'électricité 1 million plus d'un
+[00:46:31] million de français qui n'ont plus de
+[00:46:32] courant pendant plusieurs jours. une
+[00:46:34] antenne relais à quelques dizaines de
+[00:46:36] minutes tout au plus d'autonomie.
+[00:46:38] D'accord donc on se retrouve avec des
+[00:46:39] Français qui ont plus d'électricité, qui
+[00:46:41] ont plus de téléphonie mobile, qui ont
+[00:46:43] plus d'internet. Là c'est instantané
+[00:46:44] puisque toute la téléphonie fixe passe
+[00:46:46] maintenant par des box internet fibre
+[00:46:48] optique la DSL ay été éteint et éteint.
+[00:46:51] Bon euh ce qui veut dire que le RRF il
+[00:46:55] dépend d'un réseau qui structurellement
+[00:46:57] lui est vulnérable aux coupures
+[00:46:59] électriques.
+[00:46:59] Mais ce qui avait avant c'est quoi ?
+[00:47:00] C'était un réseau radio.
+[00:47:01] C'était un réseau radio et d'ailleurs et
+[00:47:03] enis
+[00:47:04] HF ou VHF ou UHF avec tetra des band des
+[00:47:08] trucs classiques quoi. C'est
+[00:47:09] taress C'est fini. D'accord. On va
+[00:47:11] l'enterrer et par exemp sans antennes
+[00:47:14] relais. avec des antennes des relais
+[00:47:17] c'est pas des antennes relais c'était
+[00:47:18] des relais radio
+[00:47:19] c'était plus d'électricité il marchait
+[00:47:20] pas aussi
+[00:47:21] mais j'étais secouru et il consommait
+[00:47:23] moins d'énergie et j'étais entretenu il
+[00:47:25] y avait des groupes électrogèn
+[00:47:27] il y avait moins de personnes dessus
+[00:47:29] s'il y avait aussi des zones blanches he
+[00:47:30] je dis pas que c'était parfait attention
+[00:47:32] mais on avait au moins ce réseau
+[00:47:34] suppléctif qui permettait d'être
+[00:47:35] indépendant du réseau civil qui lui par
+[00:47:38] définition passer par Starlink
+[00:47:40] et on pourrait faire du Starlink je
+[00:47:44] ou du one web ou ce que vous voulez.
+[00:47:45] Non, jamais tu rentres dans un
+[00:47:46] téléphone. les antennes, elles
+[00:47:48] sont grandes comme ça encore.
+[00:47:49] Pourquoi je suis devenu radiant ? Si si
+[00:47:53] si.
+[00:47:53] Ouais, c'est petit petit comme ça
+[00:47:55] maintenant.
+[00:47:55] Non non non mais Starlink non direct.
+[00:47:58] Non non non non direct cellulaire. Si si
+[00:47:59] ça marche et il sa faire du NTN network
+[00:48:04] non terrestrial network. Donc à Marisoft
+[00:48:06] sait aussi faire du NTN. Voàell
+[00:48:10] mais spatial avec
+[00:48:12] du Cocorico à
+[00:48:15] oui Marisoft et et ce qui est ce qui est
+[00:48:18] ce qui est la conclusion moi que j'ai
+[00:48:21] c'est que je suis devenu radioamateur
+[00:48:23] j'ai passé mon certificat en 2017 donc
+[00:48:25] c'est la NFR l'agence nationale des
+[00:48:26] fréquences radio qui fait passer un
+[00:48:28] examen technique et légal enfin
+[00:48:31] législation et la technique il suffit
+[00:48:34] d'avoir la moyenne dans les deux
+[00:48:37] domaines Tu as eu 10,01 et 10,02.
+[00:48:39] Non, j'ai eu un petit peu plus. Un petit
+[00:48:40] peu plus. [rires] Je me suis inscrit 63
+[00:48:42] jours avant. Je vous encourage à le
+[00:48:44] passer. Pourquoi ? Parce qu'en fait en
+[00:48:45] vrai, quand il n'y a plus rien, il y a
+[00:48:48] plus que nous en fait. Il y a plus que
+[00:48:49] les radioamateurs. Il y a d'ailleurs des
+[00:48:52] des des radioamateurs qui sont dédiés à
+[00:48:54] la sécurité civile. On appelle ça les
+[00:48:55] adressec les associations de
+[00:48:57] radioamateurs en sécurité civile. Euh
+[00:48:59] mais tout radioamateur,
+[00:49:01] c'est quoi la portée ?
+[00:49:02] Ben mon record avec cette radio là,
+[00:49:04] c'est plus de 20000 km. Bah pardon.
+[00:49:07] Ahouais. Alors c'est du très bas débit,
+[00:49:08] on est sur de la HF donc là je vais
+[00:49:10] émettre des fréquences comprises entre 1
+[00:49:12] M8 donc là on est sur la MF et 50 MHz.
+[00:49:17] On peut monter avec cette radio-là
+[00:49:18] jusqu'à 433 MHz. Ça que vous avez des
+[00:49:20] dizaines de bandes réservées à
+[00:49:21] l'expérimentation pour les
+[00:49:23] radioamateurs. Et la particularité c'est
+[00:49:25] que quand vous allez être sur les bandes
+[00:49:26] HF les ondes elles vont rebondir
+[00:49:28] surosphère sur la mer. C'est du très bas
+[00:49:31] débit. Donc on va transmettre sur la
+[00:49:34] modulation type sur de la modulation
+[00:49:36] Jordan Shera 8 ou du FT8, on va faire
+[00:49:39] allez l'équivalent de SMS en 2 minutes.
+[00:49:42] Grosso merdo. D'accord mais c'est
+[00:49:44] suffisant. C'est un bit par plusieurs
+[00:49:46] pour plusieurs c'est on va utiliser h
+[00:49:48] tonalités sonores encodé sur une une
+[00:49:52] porteuse hein en HF et là on est met à
+[00:49:55] moins de 5 W hein et avec 5 W depuis les
+[00:49:57] combles de ma maison Normandie j'ai
+[00:50:00] réussi à transmettre un message d'alerte
+[00:50:02] tsunami en Tasmani plus de 20000 km
+[00:50:05] tu tu fais ça non il a été transmis
+[00:50:07] comme ça
+[00:50:07] il a été transmis en rebond sur la
+[00:50:10] [rires]
+[00:50:11] ça coûte combien un truc comme ça
+[00:50:12] une radio comme ça ça coûte entre 100 et
+[00:50:16] 600 € cette radio là les
+[00:50:18] les 20000 km c'est possible que si la
+[00:50:20] terre est plate. Enfin je comprends pas
+[00:50:21] comment c'est.
+[00:50:22] Ben écoute
+[00:50:25] la preuve moment donné on a la télé on n
+[00:50:27] pas con hein.
+[00:50:28] Ça c'est ce que bah ouais ça c'est ce
+[00:50:29] que j'ai dans ma dans ma voiture pour
+[00:50:32] conduire sur la terre plate. [rires] Il
+[00:50:34] est là il est là il appelle les routiers
+[00:50:36] tu sais. Allô la Tasmanie. Non non
+[00:50:39] [rires] c'est GG. Merde derrière toi.
+[00:50:42] Bouge
+[00:50:42] GG. plutôt avec le toki c'est mais
+[00:50:46] attends attends non ça veut dire que là
+[00:50:47] là tu là tu avais transmis un message
+[00:50:49] bon un bit machin truc si tu disais
+[00:50:51] coucou les beaux gosses ça va est-ce
+[00:50:53] qu'il recevait coucou les beau gosses ça
+[00:50:54] va ou est-ce qu'il recevait
+[00:50:57] c'est du chou chou chou avec à
+[00:50:59] l'intérieur mais en fait on a des
+[00:51:01] filtres on a ce pourquoi est-ce qu'on
+[00:51:03] arriverait si tu parlais si tu avais
+[00:51:05] parlé à ce momentl est-ce que la
+[00:51:07] personne cura été sur une distance aussi
+[00:51:09] longue les deux modulations qui
+[00:51:11] permettent d'aller aussi loin
+[00:51:13] Euh on les doit à monsieur Taylor qui
+[00:51:15] est un radioamateur américain qui a créé
+[00:51:17] un logiciel libre qui permet d'encoder
+[00:51:19] sur 8 tonalités. Donc c'est le FT8 ou le
+[00:51:22] Whisper WSPR qui permet de transmettre
+[00:51:24] sur de très longues distances mais c'est
+[00:51:26] des débits qui sont c'est faut soit
+[00:51:29] résilient quoi.
+[00:51:30] Exactement. C'est donc faut faut
+[00:51:32] comprendre que plus la fréquence est
+[00:51:33] basse, moins on transmet uneinformation.
+[00:51:34] Plus elle on la transmet loin. Plus la
+[00:51:36] fréquence est élevée, plus c'est court.
+[00:51:38] Plus on transmet
+[00:51:40] de l'information. On prend le théorème
+[00:51:42] de transmission d'information hein, on
+[00:51:43] apprend tous euh en école d'inge en tout
+[00:51:46] cas dans les cours de radio. Et donc
+[00:51:49] avec la HF ou les MF, les moyennes
+[00:51:52] fréquences, on peut transmettre très
+[00:51:53] loin en très bas débit. C'est ce que
+[00:51:55] fait d'ailleurs TDF. TDF va utiliser le
+[00:51:57] DRM avec un protocole DRM numérique mais
+[00:52:01] en grande zone. Le DRM cast permet de
+[00:52:04] transmettre depuis la France avec les
+[00:52:06] émetteurs de forte puissance àoui ouis
+[00:52:07] soudain de transmettre des programmes et
+[00:52:10] donc du web he des pages web entières du
+[00:52:12] contenu de la vidéo et des photos
+[00:52:14] directement sur des récepteurs en
+[00:52:16] Afrique en Australie ou aux États-Unis à
+[00:52:18] destination de scolaires qui sont en
+[00:52:20] zone rurale par exemple.
+[00:52:22] D'accord.
+[00:52:22] Et donc il transmettent tout au long de
+[00:52:23] la nuit. C'est du très bas débit mais ça
+[00:52:25] permet de transmettre sur des grandes
+[00:52:27] distances avec des émetteurs de forte
+[00:52:28] puissance qui sont devenus stratégiques
+[00:52:29] avec la guerre en Ukraine d'ailleurs
+[00:52:30] parce qu'on se rend compte que le jour
+[00:52:32] où il y a la guerre ben comment on
+[00:52:33] transmet à la population celui-là
+[00:52:36] là c'est un toki qui est un peu sous
+[00:52:37] stéroïde.
+[00:52:37] C'est quoi un toki par rapport c'est
+[00:52:39] quoi un toki par rapport à une radio
+[00:52:40] en fait là c'est une radio mobile là
+[00:52:42] c'est une radio de poche. Donc là ça va
+[00:52:43] plutôt dans une voiture ou en bandou
+[00:52:44] c'est les mêmes protocoles chos
+[00:52:46] parce que ça tu vois ça je me suis
+[00:52:47] toujours posé la question est-ce qu'en
+[00:52:48] Toky c'est comme
+[00:52:49] est-ce qu'on appelle ça encore une CBI
+[00:52:51] là la C la CB la C la Citizen Band
+[00:52:54] c'est
+[00:52:56] c'est aussi des c'est c'est des amateurs
+[00:52:59] de radio, c'est pas des radioamateurs,
+[00:53:01] c'est des gens aussi qui aiment la radio
+[00:53:02] mais qui transmettent pratiquement que
+[00:53:04] sur la HF sur des bandes qui sont
+[00:53:05] beaucoup plus réduites et qui font que
+[00:53:07] de la phonie. L'avantage quand tu es
+[00:53:08] radioamateur, c'est que tu peux tester
+[00:53:10] plusieurs types de modes, des modes
+[00:53:11] numériques, du morse, de la phonie, donc
+[00:53:13] la voie, de la balise, du spatial. On
+[00:53:16] peut communiquer. On a une quelques
+[00:53:18] dizaines de satellites radioamateurs
+[00:53:19] dans l'espace. On communique avec eux
+[00:53:21] avec ce toki là ou avec cette radio là
+[00:53:24] ou avec des rotors et des stations plus
+[00:53:26] puissantes.
+[00:53:26] Quand est-ce que je balance Kyber RF ?
+[00:53:29] Tu fais du RTLSDR et tous ces trucs là
+[00:53:32] aussi. Alors la radio logiciel avec RTL
+[00:53:34] LSDR là avec une clé LSDR on est qu'en
+[00:53:36] réception d'ailleurs là la l'antenne
+[00:53:38] relais qui est là là la là la la note B
+[00:53:40] fourni par un marissoft c'est de la
+[00:53:42] radio logiciel donc là grâce à Fabrice
+[00:53:45] Bella et Franck Spinellier toute la
+[00:53:47] bande qu'on salue. Mais là à la base
+[00:53:49] c'est une carte vidéo qu'il a détourné
+[00:53:50] pour faire de la radio. Donc c'est une
+[00:53:52] manière logicielle de piloter la radio.
+[00:53:54] Et d'ailleurs je suis devenu radio
+[00:53:55] amateur après le FD. Donc pour ceux qui
+[00:53:57] voient pas ce que c'est, c'est une
+[00:53:57] grande grande conférence open source
+[00:54:00] parce que j'ai me suis rendu compte
+[00:54:02] qu'on pouvait faire du numérique avec
+[00:54:04] des protocoles très ancien, très
+[00:54:05] analogique mais hyper rustique et qui
+[00:54:07] permettent en temps de crise ben d'avoir
+[00:54:09] pratiquement le seul moyen de
+[00:54:09] communication.
+[00:54:10] Peut-être là pour parce que je sens
+[00:54:11] qu'il y en a qui vont se dire "Comment
+[00:54:13] ça une carte vidéo machin Si jamais vous
+[00:54:14] êtes pas au courant, en fait, il avait
+[00:54:16] fait enfin une de ses manifestations de
+[00:54:18] ça, c'est qu'il avait fait un un
+[00:54:21] logiciel qui permettait de transmettre
+[00:54:22] de la de la TNT, donc du DVB-T
+[00:54:26] et où littéralement on branchait
+[00:54:27] l'antenne en fait sur des ports d'une
+[00:54:29] carte VGA. Donc il se servait du DAC du
+[00:54:33] digital analog converter d'une carte VGA
+[00:54:35] donc en haute fréquence pour générer un
+[00:54:37] signal modulé DVBT qui est lui-même un
+[00:54:40] signal numérique. Euh et donc il avait
+[00:54:42] des démos sur son site. Je crois que ça
+[00:54:44] doit toujours être dispo et donc ça
+[00:54:46] m'étonne pas que ça a été réutilisé.
+[00:54:47] Ouais, à ce stade c'est de la magie
+[00:54:48] quoi. C'est formidable.
+[00:54:50] C'est de la physique et c'est c'est
+[00:54:51] aussi pour ça que je suis devenu radio
+[00:54:52] amateur parce que
+[00:54:54] en faisant de la radio logiciel, je me
+[00:54:56] suis rendu compte que je maîtrisais pas
+[00:54:57] les souscons physique et technique radio
+[00:54:59] de ce que je faisais. Donc pour pouvoir
+[00:55:01] comprendre ce que je faisais et
+[00:55:01] d'ailleurs quand j'ai passé ma licence
+[00:55:03] ma première licence de radio amateur
+[00:55:04] près de Roman Surer, il y avait un petit
+[00:55:06] papi télégraphiste qui me dit "Vous êtes
+[00:55:08] mignons, vous les jeunes avec tout ça
+[00:55:09] mais tu serais incapable". Et il a
+[00:55:11] raison de fabriquer une des trois radios
+[00:55:14] que j'ai sur la table.
+[00:55:14] Mais lui non plus.
+[00:55:16] Mais lui non plus. Voilà.
+[00:55:18] Il dit un câ électrique et une batterie
+[00:55:21] de voiture, tu peux faire du morse et tu
+[00:55:22] peux transmettre une information et ça
+[00:55:24] m'avait profondément marqué.
+[00:55:25] Comment on rentre dans
+[00:55:28] ce ce trou noir de radio amateur ? C'est
+[00:55:32] en train de matrixer la gueule, moi je
+[00:55:34] te jure [rires]
+[00:55:35] SDR. Bah parce que en fait le terme
+[00:55:38] c'est software Define radio hein. Et et
+[00:55:40] tous ces trucs-là. Comment on rentre
+[00:55:41] dedans ? Et c'est quoi la porte d'entrée
+[00:55:43] pour rentrer dans ce dans ce trou noir ?
+[00:55:46] Alors déjà un, le premier c'est euh les
+[00:55:49] communautés de radio amateurs, on a des
+[00:55:51] radio clubs donc euh des Hackers Space
+[00:55:53] qui font aussi radio existe toujours
+[00:55:54] donc c'est toujours vivant
+[00:55:56] c'est un peu
+[00:55:57] mais pas juste en vocal quoi aussi en
+[00:55:59] numérique quoi.
+[00:56:00] On se réunit physiquement ou sur les air
+[00:56:02] on communique par exemple en Guadeloupe
+[00:56:03] il y a un rituel en à la Réunion aussi
+[00:56:06] en Martinique tous les dimanches tous
+[00:56:07] les mardis tous les jeudis pour certains
+[00:56:10] on se réunit sur les airs c'est qu'on on
+[00:56:11] allume nos radios tu m'entends ? Ouais
+[00:56:13] je t'entends toi tu m'entends ?
+[00:56:15] Exactement, c'est ça. Bon bah, je rentre
+[00:56:16] chez moi alors. Bon, salut météo. Ça
+[00:56:18] marche. OK, [rires] ça marche.
+[00:56:19] Ben c'est ça. Chacun chez nous, on
+[00:56:21] vérifie que les batteries sont chargées.
+[00:56:22] On donc les radioamateurs de la Réunion
+[00:56:24] par exemple, c'est les premiers à
+[00:56:25] m'avoir appris utiliser des batteries de
+[00:56:26] voiture usager pour pouvoir stocker de
+[00:56:29] l'énergie et être capable de faire
+[00:56:31] tourner nos radios en plein ouragan avec
+[00:56:33] une antenne qui est juste une tyrolienne
+[00:56:35] qu'on va tirer dans un arbre. Parce
+[00:56:36] qu'une antenne en vrai euh accordée,
+[00:56:39] c'est accordé. Vous
+[00:56:41] êtes la dernière ligne en fait, tu vois.
+[00:56:42] La dernière ligère. Exactement. dernière
+[00:56:44] quand il y a plus rien qui a plus rien
+[00:56:46] pour être clair parce que il y a quand
+[00:56:48] même j'imagine un peu de porosité avec
+[00:56:50] les survivalistes aussi.
+[00:56:52] Euh
+[00:56:52] je suis un survivaliste collectif en
+[00:56:53] gros.
+[00:56:53] Ouais mais ça paraît beaucoup plus on va
+[00:56:55] dire ça. Ouais exactement ça paraît
+[00:56:57] moins individualiste.
+[00:56:58] Individualiste tout à fait que alors aux
+[00:57:00] États-Unis par exemple ils sont un
+[00:57:01] radioamateur pour 400. En France on est
+[00:57:04] un un pour 5 6000 habitants à peu près.
+[00:57:07] Donc on a une probabilité plus faible de
+[00:57:08] croiser un radio amateur quand on est en
+[00:57:09] France. Mais on est moins complotiste.
+[00:57:11] Donc euh [rires]
+[00:57:13] ils sont beaucoup plus nombreux en
+[00:57:14] Espagne, en Italie, en Angleterre, en
+[00:57:18] Allemagne. Euh donc Radio Club, vous
+[00:57:20] avez aussi des des des clubs qui ont
+[00:57:23] bien documenté ça en ligne. Donc F6 GPX,
+[00:57:26] en gros F5 KGL qui sont les clubs de
+[00:57:30] radio amateurs qui ont créé des PDF de
+[00:57:33] cours. Donc quoi ? vous pouvez
+[00:57:35] télécharger avec des blogs et des
+[00:57:37] podcasts de cours de radioamateurisme
+[00:57:40] et après vous allez voir des comptes de
+[00:57:44] réseaux sociaux ou euh des des gars
+[00:57:48] comme Fluxus qui est un hackeur radio.
+[00:57:51] Pas juste en radio, c'est enfin vocal,
+[00:57:53] c'est aussi en numérique radio quoi.
+[00:57:54] Numérique, il y a il y a pour tout le
+[00:57:55] monde
+[00:57:56] et en SDR aussi après.
+[00:57:57] Et SDR, on fait même de l'OME Earth Moon
+[00:57:59] Earth. C'està-dire qu'on va utiliser la
+[00:58:00] Lune comme moyen de rebond pour on
+[00:58:02] ferait du vrai cloud. On va utiliser la
+[00:58:03] diffraction du nuage pour pouvoir
+[00:58:05] transmettre une onde l'autre côté.
+[00:58:08] Tu as pas vu ce truc là ? Là, il y a il
+[00:58:09] y a une boîte qui a sorti un justement
+[00:58:11] un truc pour faire justement du Earth S
+[00:58:12] Moon, là pas cher, enfin pas cher, c'est
+[00:58:15] de l'ordre de plusieurs centaines
+[00:58:16] d'euros, mais qui a sorti un kit
+[00:58:17] justement, je sais plus comment ça
+[00:58:19] s'appelle, on retrouvera, on vous
+[00:58:20] mettra,
+[00:58:21] on va utiliser la Lune comme rebond qui
+[00:58:22] est un très mauvais mir radio hein, il
+[00:58:24] faut pas se raconter d'histoire. On fait
+[00:58:25] de la radioastronomie, on va utiliser
+[00:58:28] nos antennes, nos nos radiologiciels
+[00:58:31] pour écouter euh l'hydrogène en émission
+[00:58:34] imsu du cœur de notre galaxie ou des
+[00:58:36] pulsards, des étoiles qui des étoiles
+[00:58:37] qui émettent en toi tu fais ça toi ?
+[00:58:39] Ouais.
+[00:58:40] Ouais, je suis assez écouter le fond
+[00:58:42] fond le bruit du fond de l'univers
+[00:58:44] fonds. Ouais. À partir de radiologiciel,
+[00:58:46] mais tu utilises la lune comme là c'est
+[00:58:49] quand on veut communiquer entre nous.
+[00:58:51] Ouais. On peut utiliser la Lune comme
+[00:58:52] Mais ce qu'il faudrait c'est que mais
+[00:58:54] faut quand la technologie sera le
+[00:58:55] permettra, c'est qu'on aille sur la Lune
+[00:58:57] et qu'on mette des réflecteurs et des
+[00:58:58] miroirs et là ça marchera mieux. Ben en
+[00:59:00] fait, je vais te le dire même [rires] Tu
+[00:59:03] rigoles, tu rigoles. Mais
+[00:59:03] quand on sera y aller,
+[00:59:04] mais tu rigoles mais Sopia de qui est
+[00:59:07] là-haut qui peut-être ira
+[00:59:10] avant de monter là-haut, elle était
+[00:59:11] obligée de passer une licence de radio
+[00:59:13] amateur parce que elle va peut-être
+[00:59:14] devoir partir de l'ISS en urgence, elle
+[00:59:17] sera pas forcément auudess d'une station
+[00:59:18] de contrôle sol.
+[00:59:20] Et donc nous les radioamateurs
+[00:59:22] c'est chiant tu vois. Euh et votre
+[00:59:25] madame
+[00:59:25] Ah bah merde.
+[00:59:26] Vous avez pas de la licence radio
+[00:59:27] amateur et vous laisse.
+[00:59:28] Et ben du coup ben avant de monter
+[00:59:31] là-haut Thomas et tous les autres ils
+[00:59:33] sont obligés d'avoir la licence radio
+[00:59:35] amateur et ils s'entraînent
+[00:59:36] régulièrement avec nous en pratiquement
+[00:59:38] toutes les semaines. Il y a des ce qu'on
+[00:59:39] appelle des QSO des échanges avec des
+[00:59:42] établissements scolaires et ils se font
+[00:59:43] sur des bandes radioamateurs relayés
+[00:59:45] certes par internet pour que tout le
+[00:59:46] monde en profite de radio radio
+[00:59:51] une dernière question sur ça. Tu dis
+[00:59:53] j'écoute par exemple les Pulsars et
+[00:59:55] cetera comme tu dis. Enfin finalement tu
+[00:59:57] as tu as retrouvé un peu ton premier
+[00:59:58] amour.
+[01:00:00] Observateur de vern j'ai mon propre
+[01:00:02] observatoire maintenant. [rires]
+[01:00:03] Motion pardon pardon. Non, ben moi
+[01:00:05] j'arrête les
+[01:00:08] Non, mais je trouve ça génial parce que
+[01:00:10] au final tu vois du de l'emergency tu
+[01:00:14] vois à la communication machin à
+[01:00:17] finalement bah voilà euh l'astrophysique
+[01:00:20] et par la radio écouter les astres voire
+[01:00:23] même j'imagine imager les astres par
+[01:00:25] leur certains trucs
+[01:00:27] euh c'est c'est un peu le continuum ou
+[01:00:29] euh moi j'ai les deux passions. Disons
+[01:00:32] que quand j'ai commencé à être
+[01:00:34] radioamateur, ça m'a permis alors déjà
+[01:00:36] de découvrir. C'est exactement ce que
+[01:00:38] j'ai dit. Je sais mais c'est c'est quoi
+[01:00:39] cet univers que je découvre ça en fait
+[01:00:42] ça comment tu regardes les astres par la
+[01:00:44] radio. Tu vois ce que je veux dire ? Pas
+[01:00:46] par les yeux.
+[01:00:46] Pas par les yeux mais la lumière est une
+[01:00:48] électromagnétique.
+[01:00:50] Tu vas utiliser des télescopes et ou des
+[01:00:51] radiotélescopes pour pouvoir observer.
+[01:00:53] Et en fait ce qui est énorme pour moi,
+[01:00:55] c'est d'avoir pu recevoir 6600 jeunes
+[01:00:57] dans mon observatoire.
+[01:00:58] Oh là làé. et d'en avoir eu 80 en stage
+[01:01:03] pour pouvoir leur faire découvrir un peu
+[01:01:05] moi ce qui fait battre mon cœur depuis
+[01:01:07] que je suis gamin. Tu sais, moi j'ai eu
+[01:01:08] la chance d'avoir des hommes et des
+[01:01:09] femmes qui m'ont fait rêver de ce
+[01:01:10] métier. Et en fait aujourd'hui, je dis
+[01:01:12] toujours que j'ai réalisé tous mes rêves
+[01:01:14] d'enfant. J'ai des enfants, j'ai deux
+[01:01:17] enfants qui ont 17 et 19 ans.
+[01:01:18] À part le portail par contre, ça [rires]
+[01:01:20] portail blessure.
+[01:01:21] Ah oui, pour la petite histoire, il s il
+[01:01:23] s'est brisé portail.
+[01:01:25] [rires]
+[01:01:25] On l' pas venir
+[01:01:29] OK. Tu as réalisé tes rêves d'enfants et
+[01:01:31] tes rêves d'adultes. Aujourd'hui, bah
+[01:01:33] j'aide les gamins qui sont derrière.
+[01:01:35] Alors les miens évidemment mon fils est
+[01:01:36] alternant avec moi depuis la semaine
+[01:01:37] dernière
+[01:01:38] et j'aide d'autres gamins à réaliser
+[01:01:40] leur rêve. On peut parler d'ia, il y a
+[01:01:42] eu plein de trucs sur l'IA qui va nous
+[01:01:44] tuer et tout. Ce que je leur dis
+[01:01:45] souvent, est-ce que vous pouvez
+[01:01:47] commencer avec moi à maîtriser les
+[01:01:48] sous-jacents physiques et techniques de
+[01:01:49] ce qu'on vous raconte ? Et ça m'arrive
+[01:01:51] souvent dans des écoles d'ingénieur, des
+[01:01:52] écoles de cyber centrale superlec la
+[01:01:54] première. de me retrouver avec des
+[01:01:55] jeunes qui ne touchent plus en fait les
+[01:01:58] radios, les composants électroniques,
+[01:02:00] les cartes mémoire, les CPU, les GPU. Et
+[01:02:04] donc chaque fois je commence Ouais.
+[01:02:06] chaque fois que je commence un cours
+[01:02:07] radio ou un cours d'informatique,
+[01:02:09] je mets un point d'honneur et ça doit
+[01:02:11] prendre une semaine s'il le faut. Mais
+[01:02:12] je veux que chacun de ces jeunes, ils
+[01:02:14] aent touché au moins une fois une carte
+[01:02:16] mère et mon radio. Moi je viens ne
+[01:02:18] serait-ce que je m'en fous du sujet, si
+[01:02:19] je touche un truc, je suis trop content.
+[01:02:21] Tu vois bien sûr,
+[01:02:21] ils sont droits d'utiliser Lia à ce
+[01:02:23] momentlà, elle sert à rien. Enfin, si
+[01:02:25] elle peut aider à voir comment ça
+[01:02:27] s'assemble, mais
+[01:02:28] tu vois en plus et la batterie le tu
+[01:02:31] vois, il y a quand même un delta mais
+[01:02:32] c'est fantastique. Ouais. Ouais. Et et
+[01:02:34] croyez-moi ça, je dis souvent ça à des
+[01:02:36] ministres qui pensent que Piza c'est
+[01:02:37] parce que c'est la faute des réseaux
+[01:02:39] sociaux. Croyez-moi, les jeunes, quand
+[01:02:41] on leur donne des radios dans la main ou
+[01:02:43] qu'ils entendent crépiter nos radios, je
+[01:02:45] peux vous garantir qu'il lâche Twitter,
+[01:02:47] il lâche Snapchat, TikTok parce que
+[01:02:50] entendre crépiter une radio pour eux,
+[01:02:51] c'est beaucoup plus concret que ce
+[01:02:52] qu'ils sont en train de scroller
+[01:02:53] 100 %.
+[01:02:54] Et ils décrochent direct et ils viennent
+[01:02:56] faire de la radio avec toi.
+[01:02:57] Vaut mieux entendre du signal que du
+[01:02:58] bruit.
+[01:02:59] Oh !
+[01:03:01] Et ouais ! Et ouais ! Oui ! Monsieur
+[01:03:03] [rires] pour vous toujours moi j'avais
+[01:03:05] une question parce qu'à un moment Steve
+[01:03:07] a dit ouais nous enfin tu l'as tu l' ça
+[01:03:10] rien à voir
+[01:03:11] on a par beaucoup de catastrophe plutôt
+[01:03:13] classique tremblement de terre tout ça
+[01:03:15] mais justement là cet été toi on t'a
+[01:03:17] beaucoup vu d'ailleurs notamment
+[01:03:18] intervenir sur tout et tu étais sur le
+[01:03:20] terrain sur les catastrophes enfin sur
+[01:03:21] les incendies en Gironde et dans toute
+[01:03:23] la France la tech elle a servi à quoi
+[01:03:25] là-dedans comment la tech est-ce qu'elle
+[01:03:26] a anticipé ou pas tant que ça et comment
+[01:03:29] et comment on a pu agir grâce à la tech
+[01:03:30] et comment aujourd'hui qu'est-ce que la
+[01:03:32] tech elle est utile pour pour l'après.
+[01:03:34] Elle est critique, elle est vitale cette
+[01:03:36] tech. qu'elle permet déjà d'une d'avoir
+[01:03:38] des satellites de météofance par exemple
+[01:03:40] et d'autres constellations d'ailleurs
+[01:03:43] d'observer la terre donc de voir ben ses
+[01:03:45] masses nuageuses, ces anticyclones, ces
+[01:03:47] dépressions, comment elles vont se
+[01:03:48] déplacer, des stations de météo, des
+[01:03:50] bateaux, des avions qui sont qui
+[01:03:52] embarquent des capteurs météo qui vont
+[01:03:54] pouvoir permettre aussi de collecter des
+[01:03:56] données. Toutes ces donnéesl on va les
+[01:03:58] envoyer dans des calculateurs. Ils vont
+[01:04:00] nourrir des modèles météorologiques. Ces
+[01:04:02] modèles météo, ils vont pouvoir
+[01:04:03] anticiper plusieurs heures, plusieurs
+[01:04:05] jours à l'avance ce qui va se passer.
+[01:04:08] Est-ce que la canicule va s'intensifier
+[01:04:09] ? Est-ce que la sécheresse va
+[01:04:11] s'intensifier ? Est-ce que
+[01:04:12] l'inflammabilité
+[01:04:14] euh des végétaux va s'intensifier ? Et
+[01:04:16] donc là, ça permet d'mettre des
+[01:04:17] vigilances. Et donc là, une fois qu'on
+[01:04:19] sait ce qui s'est passé parce que on a
+[01:04:21] les données météo temps réelles, qu'on a
+[01:04:23] des modèles qui nous disent voilà ce qui
+[01:04:25] va se passer dans quelques heures à
+[01:04:26] quelques jours, on émet des vigilances
+[01:04:29] et ces vigilances elles nous permettent
+[01:04:30] de nous organiser,
+[01:04:32] d'arrêter certaines activités, de
+[01:04:34] déconseiller certaines activités, de
+[01:04:36] mettre en place des moyens
+[01:04:38] d'accompagnement sanitaire pour les
+[01:04:40] personnes vulnérables, euh d'émettre des
+[01:04:42] bulletins aussi permettant aux
+[01:04:44] agriculteurs et aussi aux collectivités
+[01:04:45] sur attention, on a un risque de départ
+[01:04:48] de feu de forêt de surveiller les
+[01:04:51] massifs. Alors, on va les surveiller
+[01:04:52] physiquement avec des gardes forestiers,
+[01:04:54] des personnes qui font des des tours de
+[01:04:56] guay en fait pour au-dessus des massifs
+[01:04:59] avec des gays armés. Donc là, ce sont
+[01:05:00] des avions qui vont être au-dessus. Donc
+[01:05:02] ces avions, ils sont pilotés mais ils
+[01:05:04] ont des bouloptroniques, ils ont des
+[01:05:06] caméras, ils ont des des moyens de
+[01:05:08] transmission qui permettent de se
+[01:05:09] coordonner. Ce gay armé, il ne va pas
+[01:05:12] faire que observer. Il va aussi emporter
+[01:05:15] de l'eau, du retardant pour aver largué
+[01:05:17] et ça c'est la doctrine française, c'est
+[01:05:19] l'attaque des feux naissants. On
+[01:05:21] permettre d'aller amener directement les
+[01:05:23] moyens aériens et terrestres. On ne
+[01:05:27] combat pas le feu que dans le ciel au
+[01:05:29] pouvoir, mais le ciel est très
+[01:05:30] important. De l'espace aux avions, aux
+[01:05:33] drones. On a eu des MQ9 Reaper qui ont
+[01:05:35] été déployés aussi pour pouvoir des
+[01:05:37] drones militaires hein avec des boulops
+[01:05:39] chroniques qui ont permis d'observer le
+[01:05:41] feu et d'avoir des caméras infrarouges
+[01:05:43] qui surveillent. Tout ça c'est de la
+[01:05:44] technologie. Tout ça c'est nécessaire
+[01:05:46] pour pouvoir euh au mieux anticiper euh
+[01:05:48] les aléas qui peuvent survenir.
+[01:05:50] D'ailleurs, ce que tu dis sur le feu,
+[01:05:51] moi j'avais entendu on retarde un feu
+[01:05:53] dans l'air et on l'éteint sur terre.
+[01:05:56] C'est tout à fait. On va voir avec le
+[01:05:57] retardant, ben on va pouvoir passer ce
+[01:06:00] retardant avant le feu, avant qu'il
+[01:06:02] n'arrive pour pouvoir le ralentir. Et
+[01:06:04] effectivement, on va devoir l'attaquer,
+[01:06:06] le noyer avec des camions, des camions
+[01:06:08] pompton, des camions des CCF, les
+[01:06:10] camions citernes feu de forêt qui vont
+[01:06:13] permettre avec de l'eau et on l'a vu
+[01:06:15] heulteurs qui ont amené de l'eau pour
+[01:06:17] pouvoir éviter aux pompiers de faire des
+[01:06:19] dizaines de kilomètres pour aller se
+[01:06:21] recharger. Des satellites, Copernicus et
+[01:06:24] d'autres constellations qui vont
+[01:06:25] observer et et calculer, mesurer le
+[01:06:28] rayonnement des feux. Ce sont parfois
+[01:06:30] plusieurs tranches de centrale nucléaire
+[01:06:32] en intensité, en équivalent électrique.
+[01:06:35] Al, c'est pas de l'électricité, c'est du
+[01:06:36] rayonnement thermique. Mais il faut
+[01:06:38] imaginer la quantité d'eau qu'il faut
+[01:06:39] pour refroidir un cœur de centrale
+[01:06:41] nucléaire. Et ben, il faut autant d'eau
+[01:06:43] pour éteindre un feu thermique, un feu
+[01:06:45] de bois. Et donc la technologie, elle
+[01:06:47] est nécessaire vraiment. Elle est
+[01:06:49] nécessaire pour observer, pour mesurer.
+[01:06:52] Elle est nécessaire pour anticiper, pour
+[01:06:54] calculer ce qui va se passer, pour
+[01:06:56] essayer de prévoir l'avenir. Elle est
+[01:06:58] nécessaire pour coordonner. avec des
+[01:06:59] réseaux radios, avec des réseaux de
+[01:07:01] transport qui vont permettre d'aller
+[01:07:03] évidemment aider euh euh les pompiers à
+[01:07:06] éteindre ses feux, mais évacuer les
+[01:07:09] populations, les alerter, euh leur dire
+[01:07:11] dans quel gymnase, quel établissement
+[01:07:13] qui reçoit le public, euh les euh les
+[01:07:16] transporter et évidemment la presse qui
+[01:07:18] va documenter tout ça et pouvoir
+[01:07:20] évidemment derrière permettre aux gens
+[01:07:22] d'être informés et donc de prendre les
+[01:07:24] bonnes décisions, de ne pas s'exposer
+[01:07:26] au préfet, à l'État, au maire, mais de
+[01:07:29] pouvoir communiquer et de pouvoir
+[01:07:30] derrière évidemment prendre les bonnes
+[01:07:32] décisions mais derrière aussi préparer
+[01:07:34] la réparation parce qu'il va falloir
+[01:07:36] replanter des arbres, il va falloir
+[01:07:38] reboiser avec d'autres essences. Donc là
+[01:07:40] pareil l'INRAE euh donc tous ces agences
+[01:07:44] hein de l'État qui permettent de prévoir
+[01:07:48] et d'anticiper à partir de ce qu'on l'on
+[01:07:50] a appris du passé quelles sont les
+[01:07:52] bonnes essences qui vont être adaptées
+[01:07:54] euh au niveau agricole, au niveau de la
+[01:07:57] grosforesterie, au niveau des
+[01:07:59] forestiers. Quelles vont être les
+[01:08:01] barrières coupe-feu qu'il va falloir
+[01:08:02] mettre en œuvre parce qu'on a connu des
+[01:08:03] feux qui sont importants. Donc on va
+[01:08:05] perdre un peu en rendement mais on va
+[01:08:07] gagner en sécurité pour éviter que ces
+[01:08:09] feux soit propagent. Bref, encore une
+[01:08:11] fois, la technologie est nécessaire mais
+[01:08:13] elle n'est pas suffisante.
+[01:08:14] Moi, j'avais vu des photos satellites de
+[01:08:16] départ de feu. Apparemment, par
+[01:08:17] satellite, on voit les même les petits
+[01:08:19] départs de feu.
+[01:08:19] Oui, on a des des petits feux qui vont
+[01:08:21] être visibles alors thermiquement qui
+[01:08:23] vont être aussi visibles avec les fumées
+[01:08:25] qui vont être au Pacifiant et donc on va
+[01:08:27] pouvoir les voir. On a de plus en plus
+[01:08:29] d'usages d'usage pardon de LIA avec des
+[01:08:32] des drones et des avions he qui vont
+[01:08:35] être équipés pour pouvoir filmer et
+[01:08:38] transmettre
+[01:08:39] les informations et les vidéos, les
+[01:08:41] photos au plus près en fait du centre de
+[01:08:44] commandement et permettre au commandant
+[01:08:45] des opérations de secours, le COS et
+[01:08:47] bien de pouvoir prendre les bonnes
+[01:08:48] décisions
+[01:08:49] parce que justement sur les images
+[01:08:50] satellite qu'on voit à l'écran, c'est là
+[01:08:52] on voit beaucoup tous les départs de feu
+[01:08:53] en France, aux États-Unis ou en Espagne,
+[01:08:56] en Algérie, au Maroc mais il y avait
+[01:08:58] Mais il y a aussi tous les départs de
+[01:08:59] feu en Afrique sub-saharienne qui sont
+[01:09:01] les brûl en fait. C'est pas des départs
+[01:09:02] de feu, c'est des départs de feu mais
+[01:09:04] c'est maîtrisé. C'est les brûlis, c'est
+[01:09:05] une trad une méthode agricole de la
+[01:09:08] région mais en parce que quand tu
+[01:09:09] regardes la carte, tu as l'impression
+[01:09:10] que l'Afrique est en feu complet
+[01:09:12] mais voilà mais là c'était départ de
+[01:09:14] feu. Voilà. Mais sinon on voit quand
+[01:09:15] même enfin comme soit le départ de feu
+[01:09:17] soit la fumée. Donc il y a Et est-ce que
+[01:09:19] aussi on a des tours de gay des lasers
+[01:09:21] pour voir les fumer ? On a des trucs un
+[01:09:22] peu dans les forêts. Il y a il y a il y
+[01:09:23] a des technologies alors soit des
+[01:09:25] pyrannomètres donc ce sont des capteurs
+[01:09:27] infrarouges passifs qui vont permettre
+[01:09:29] de détecter ces départs de feu. Ça
+[01:09:31] beaucoup de caméras, beaucoup d'huminel
+[01:09:34] montante, elle vient c'est le coup de
+[01:09:35] fil he il y a une fumée.
+[01:09:37] Euh on a des de la prospective hein.
+[01:09:39] L'usage des drones terrestres aériens
+[01:09:41] vont permettre à l'avenir ben de de
+[01:09:44] d'aller au plus près en fait du feu et
+[01:09:46] de le documenter au mieux. On l'a vu
+[01:09:47] d'ailleurs hein, ces drones ont pris une
+[01:09:49] part euh une place hein cet été sur la
+[01:09:53] capacité des des pompiers aller en de
+[01:09:55] nuit comme de jour euh aller vraiment
+[01:09:58] détecter les points chauds et aller voir
+[01:10:00] précisément ce que l'œil humain ne voit
+[01:10:01] pas ou là où les engins ne peuvent pas
+[01:10:04] pénétrer aussi dans le massif. Ça ça
+[01:10:06] apporte énormément de souplesse et et
+[01:10:08] d'informations complémentaires. Euh on a
+[01:10:11] euh des des écoles he l'ensp, l'école
+[01:10:14] nationale des sous l'école nationale des
+[01:10:16] sous-officiers de sa pompiers, on a
+[01:10:18] l'entente de Valabre qui est aussi une
+[01:10:20] association qui travaille depuis des
+[01:10:23] décennies à la formation, au
+[01:10:26] développement de nouvelles technologies,
+[01:10:27] à la coopération financière et en moyen
+[01:10:31] euh pour pouvoir se partager les
+[01:10:32] Canadaires par exemple hein. Et c'est
+[01:10:35] aussi un lieu de mémoire, c'est un lieu
+[01:10:37] où on a un mur des hommes et des femmes
+[01:10:39] tombés au feu. On a plus de 100 noms sur
+[01:10:41] ce mur de ces hommes et de ces femmes
+[01:10:44] qui ont donné qui ont payé de leur vie
+[01:10:46] malheureusement pour pouvoir sauver
+[01:10:49] d'autres vies.
+[01:10:50] C'est sauver ou périr quoi.
+[01:10:51] Exactement. Pour pouvoir évidemment nous
+[01:10:53] permettre d'avoir un territoire qui soit
+[01:10:55] le plus sûr possible. la techno, cette
+[01:10:57] techno là parce queen fait déjà tu
+[01:10:58] parles plein d'organisation de noms où
+[01:11:00] on souvent des gens se disent "Ah bah
+[01:11:01] c'est encore ou des fonctionnaires ou
+[01:11:03] des trucs payer avec nos impôts". Ben en
+[01:11:05] fait ça c'est utile déjà. Et le deuxième
+[01:11:07] truc c'est combien ça coûte et combien
+[01:11:10] surtout ça coûte de pas le faire. C'est
+[01:11:11] com quand on investit je sais pas euh
+[01:11:14] quand on investit un million d'euros
+[01:11:15] dans la prévention euh c'est combien de
+[01:11:17] de d'euros économisés sur les dégâts
+[01:11:19] quoi ? 1 million le ratos il le suivant
+[01:11:22] et il est reconnu par tous les actuaires
+[01:11:24] privés comme public les Nations-Unis ou
+[01:11:26] ou nationaux. 1 € mis dans la prévention
+[01:11:29] c'est 5 € évité au moment de l'aléa.
+[01:11:31] Donc on met 1 million en prévention on
+[01:11:33] évite de dépenser 5 millions si on ne
+[01:11:35] compte que les dégâts.
+[01:11:36] D'accord ? Si on rajoute la santé
+[01:11:39] mentale et les conséquences
+[01:11:41] psychologiques, les blessés, les morts,
+[01:11:44] euh les suicides, les dépression, c'est
+[01:11:47] 15. 1 pour 15. On met 1 € dans la
+[01:11:50] prévention, on évite d'en dépenser 15.
+[01:11:52] On met 1 million d'euros sur la table,
+[01:11:53] tout secteur confondu. Il y a des sujets
+[01:11:55] techniques mais il y a aussi des sujets
+[01:11:58] sociologiques, des sujets psychologique.
+[01:12:02] On s'adresse à des humains. C'est
+[01:12:04] l'humain qui est le plus important dans
+[01:12:05] ces histoires. Donc quand on rajoute
+[01:12:08] toutes ces variables sociales et
+[01:12:11] psychologique et ben 1 million d'euros
+[01:12:14] investi dans la prévention, c'est 15
+[01:12:16] millions d'euros évités. Et donc quand
+[01:12:19] on a mis 1 milliard 2 milliards dans
+[01:12:23] Météosat, les MTG, les satellites
+[01:12:25] météosat dans la constellation
+[01:12:27] Copernicus, quand on a mis des milliards
+[01:12:29] d'euros dans le CMA, dans le CSTB, tous
+[01:12:33] ces organismes d'état, dans l'ADEM,
+[01:12:36] on voit ce que ça nous coûte. Mais le
+[01:12:38] résultat, ce que ça nous rapporte, ce
+[01:12:40] qu'on parle le coût du sauvé. Les
+[01:12:42] pompiers utilisent beaucoup ce mot-là.
+[01:12:44] C'est quoi le coût du sauvé ? Qu'est-ce
+[01:12:46] que ça nous a rapporté de financer les
+[01:12:48] pompiers, les sapeurs pompiers, la
+[01:12:50] sécurité civile ? Et ben ça, on le voit
+[01:12:52] apparaître dans les bilans de l'aviation
+[01:12:53] civile, on le voit apparaître dans le
+[01:12:55] bilan des communes, on le voit
+[01:12:57] apparaître dans les bilans de la SNCF,
+[01:13:00] d'Air France, d'Air Caraïbe. Si tout ça
+[01:13:03] fonctionne et si on n pas d'accident, si
+[01:13:05] on n pas d'incident et si ces
+[01:13:06] entreprises et ses collectivités et ces
+[01:13:09] entreprises privées gagnent de l'argent,
+[01:13:11] c'est parce qu'on a investi dans des
+[01:13:13] moyens de prévention qui nous permettent
+[01:13:15] d'avoir des bulletins météorologiques
+[01:13:16] précis, de plus en plus fiables et
+[01:13:18] d'avoir aussi des vigilances qui
+[01:13:21] permettent à la société, à l'économie de
+[01:13:23] s'organiser et d'éviter malheureusement
+[01:13:24] de dépenser. En fait, la stabilité
+[01:13:26] économique, la stabilité de la société,
+[01:13:28] des conditions de de de vie et de de
+[01:13:31] mouvement ou tout ça, bah en fait elle
+[01:13:33] elle ramène à tout le monde quoi. Les
+[01:13:35] entreprises, c'est parce que c'est
+[01:13:36] stable et que ça tient que qu'elles
+[01:13:38] peuvent profiter. Non, mais ça c'est
+[01:13:39] important ce que tu dis parce que c'est
+[01:13:41] des gens qui reçoivent jamais de
+[01:13:41] médaille.
+[01:13:42] Tout à fait.
+[01:13:43] Parce que il y a des gens qui reçoivent
+[01:13:44] des médailles quand la catastrophe a eu
+[01:13:45] lieu, mais quand la catastrophe n'a pas
+[01:13:47] eu lieu, on remercie qui ? Tu vois,
+[01:13:49] c'est compliqué. Tu vois,
+[01:13:50] c'est ce que disait un un dirigeant des
+[01:13:52] Nations- Unies. La prévention c'est
+[01:13:54] financer des crises qui n'arrivent
+[01:13:55] jamais. Donc 1 an, 2 ans, c'est cool. 2
+[01:13:58] ans, 3 ans, continue financer. Au bout
+[01:14:00] de 10 ans, on se dit bon ben on va faire
+[01:14:01] moins 25 %.
+[01:14:02] Oui.
+[01:14:03] Et puis au bout de 20 ans, bah l'arrête
+[01:14:05] de financer, ça sert à rien. On l'entend
+[01:14:06] hein dans les campagnes politiques
+[01:14:07] actuelles, on va virer toutes tes
+[01:14:09] agences, elles servent à rien. Oui. Euh
+[01:14:11] tu as l'impression qu'elles servent à
+[01:14:12] rien mais elles nous ont évité des
+[01:14:14] milliards d'euros. Et c'est pas euh de
+[01:14:19] la générosité ou de la philanthropie
+[01:14:21] d'avoir ces agences. Attention, la
+[01:14:24] sûreté c'est l'article 3 de la
+[01:14:26] déclaration universelle des droits de
+[01:14:27] l'homme. C'est un droit fondamental.
+[01:14:31] Chaque être humain a le droit à la vie
+[01:14:34] et à la sûreté de sa personne. C'est pas
+[01:14:36] négociable.
+[01:14:38] C'est un droit fondamental. L'État, la
+[01:14:41] nation nous droit, elle nous le doit.
+[01:14:45] Nous
+[01:14:45] nous droit.
+[01:14:46] Nous droit. C'est beau. [rires] Nous
+[01:14:47] droit. C'est un droit. Elle nous doit.
+[01:14:49] Exactement. L'État nous doit cette
+[01:14:52] sécurité, cette sûreté. C'est un droit
+[01:14:53] fondamental. Et donc c'est comme la
+[01:14:56] liberté d'expression, la liberté d'aller
+[01:14:58] venir, la liberté de culte. Et ben la
+[01:15:00] sûreté, la sécurité, la sécurité de sa
+[01:15:03] personne, c'est un droit fondamental et
+[01:15:05] c'est un une chose que nous doit l'État.
+[01:15:08] Et donc financer météo financer le CMA,
+[01:15:12] financer l'IGN, financer l'OFB, l'Office
+[01:15:15] français de la biodiversité, le service
+[01:15:18] rendu par la biodiversité, c'est pas
+[01:15:20] juste des papillons, des oiseaux, des
+[01:15:21] abeilles, hein. Tous ces écosystèmes
+[01:15:24] imbriqués, ils assurent notre sécurité,
+[01:15:26] notre alimentation. Et donc, on a besoin
+[01:15:28] de tech, ça c'est évident, c'est
+[01:15:31] nécessaire. la tech pas moins qu'une
+[01:15:32] autre discipline ou un secteur
+[01:15:35] économique doit faire des efforts pour
+[01:15:37] se décarboner. Ça c'est sûr. Mais il est
+[01:15:41] illusoire de penser qu'on fera 105G,
+[01:15:43] sans 6G, sans fibre optique, sans
+[01:15:45] internet, sans satellite, sans spatial,
+[01:15:48] sans IA, on ne fera pas 100. C'est
+[01:15:51] encore Darwin que je vais citer. L'être
+[01:15:53] humain a créé la technologie comme outil
+[01:15:56] de lutte pour la survie. Donc il y a des
+[01:15:59] oiseaux qui ont des becs plus puissants.
+[01:16:01] Il y a des insectes qui ont plusieurs
+[01:16:03] pattes, plusieurs types dieux et cetera.
+[01:16:06] Les espèces animales et végétales et
+[01:16:09] humaines ont évolué au gré des
+[01:16:11] millénaires pour s'adapter évidemment
+[01:16:14] aux menace, aux prédateurs. On a
+[01:16:17] nous-même créé nos prédateurs à cause du
+[01:16:19] dérèglement climatique. Et le
+[01:16:21] dérèglement climatique, c'est si tout va
+[01:16:23] bien, c'est s'il y a pas de guerre,
+[01:16:25] c'est s'il y a pas d'éruption solaire
+[01:16:27] qui met par terre toute la tech. C'est
+[01:16:30] un claquement de doigt l'événement
+[01:16:32] d'addington
+[01:16:33] avec une éruption solaire qui se dirigue
+[01:16:35] sur nous. On a plus de spatial, on a
+[01:16:38] plus de réseau de téléphonie, on a plus
+[01:16:39] de réseau électrique, on a plus de
+[01:16:40] pipeline. Tout ça peut être balayé d'un
+[01:16:43] claquement de doigt si le soleil il est
+[01:16:44] éternu dans la mauvaise direction. Et
+[01:16:46] évidemment, c'est s'il y a pas
+[01:16:48] d'événement géologique majeur, des
+[01:16:50] volcans indonésiens. Euh, on a eu des
+[01:16:54] sujets euh par le passé à cause
+[01:16:56] d'éruption volcanique majeur,
+[01:16:58] évidemment, des séismes et des tsunamis
+[01:17:00] qui n'ont rien à voir avec le
+[01:17:00] réchauffement climatique mais qui
+[01:17:02] peuvent impacter d'ailleurs ces 20
+[01:17:04] dernières années. Ce qui a le plus tué
+[01:17:05] l'humanité, c'est pas le dérèglement
+[01:17:07] climatique. Ce sont des crises qui sont
+[01:17:09] imprévisibles, géologiques, volcan,
+[01:17:11] séisme et tsunami. Ben justement euh tu
+[01:17:15] disais euh euh tu sais c'est dans la
+[01:17:16] mythologie grecque promettez le feu la
+[01:17:19] qui représente la technique la techné
+[01:17:21] qui lui donne le feu parce que l'homme
+[01:17:22] n'a pas de n'a pas développé de bec ou
+[01:17:24] de griffe ou de force et justement la
+[01:17:26] technique serait l'outil de survie de
+[01:17:28] l'homme. Tu vois c'est un peu son donc
+[01:17:30] c'est on
+[01:17:31] s'est armé pour pouvoir survivre. Alors
+[01:17:33] il faut qu'on continue de survivre. Il y
+[01:17:34] a des choses qu'on peut anticiper
+[01:17:35] d'autres part et dans tout ce que l'on
+[01:17:37] peut anticiper il faut prendre de
+[01:17:39] l'avance. Et quand tu disais aussi ce
+[01:17:40] plus moins on a d'accident alors plus on
+[01:17:42] coupe les budgets, ça me fait penser à
+[01:17:44] ce truc. Je sais pas si tu connais mais
+[01:17:45] quelle est la première chose qu'un
+[01:17:47] personne qu'une qu'un aveugle jette le
+[01:17:50] jour où il retrouve la vue ? La canne
+[01:17:52] qui l'a aidé à marcher toute la vie, tu
+[01:17:54] vois ? Et ben ça fait penser aux ces
+[01:17:55] hommes politiques-là qui euh parce qu'il
+[01:17:57] y a pas d'accident 10, 15 ans, la
+[01:17:58] première chose qui vont arrêter, c'est
+[01:18:00] la prévention qui a permis que ça n'ait
+[01:18:02] pas lieu, quoi. Donc donc voilà. Et
+[01:18:04] justement, je voulais parler des
+[01:18:05] deuxièmes des d'autres alléas
+[01:18:07] climatiques en France. Quels sont les
+[01:18:10] risques aujourd'hui en France ? Tu vois
+[01:18:11] globalement ? Parce que moi je viens à
+[01:18:13] Marseille et tu m'as appris que il y
+[01:18:14] avait des risques en fait.
+[01:18:15] Ouais, il y a des risques de tsunami.
+[01:18:16] Alors que l'étude Tassoma donc
+[01:18:18] professeur Perroch et Léon, ils ont fait
+[01:18:20] le programme Tasoma qui est un programme
+[01:18:22] qui documente le risque de tsunami en
+[01:18:23] méditerranée. Il y a que trois villes
+[01:18:25] aujourd'hui qui sont labellisées tsunami
+[01:18:27] ready par les Nations unies par
+[01:18:28] l'UNESCO.
+[01:18:28] Qu'est-ce s'appelle Red ? Qui peuvent se
+[01:18:30] manger un tsunami ou qui sont prêtes au
+[01:18:31] cadre de tsunami ?
+[01:18:32] Qui sont prêtes les deux ? D'accord.
+[01:18:34] qui peuvent se manger un tsunami et qui
+[01:18:36] si elles se le mangent sont prêtes à
+[01:18:38] faire face à à un tsunami. La première à
+[01:18:40] l'avoir été, c'est De en Guadeloupe qui
+[01:18:42] était dirigé à l'époque par une mère qui
+[01:18:44] s'appelle Jeanny Marc qui était une
+[01:18:46] enseignante et qui a tenu à vraiment
+[01:18:47] transmettre à sa population, au service,
+[01:18:49] aux policiers municipaux euh les règles.
+[01:18:52] C'est une toute petite ville balnée sur
+[01:18:55] l'ouest de la Guadeloupe. La deuxième
+[01:18:56] c'est Cann dont le maire c'est David
+[01:18:59] Lisna mais qui a tenu aussi à Can à
+[01:19:02] avoir une stratégie pour faire face au
+[01:19:05] tsunami. On a un centre national de la
+[01:19:06] tsunami qui s'appelle le Sénalt mais qui
+[01:19:08] ne surveille que l'hexagone. Quand on
+[01:19:11] est un français d'outreem, l'alerte
+[01:19:13] tsunami elle vient de Donald Trump, elle
+[01:19:15] vient d'Olulu à Hawaï
+[01:19:17] et de météorologue que Donald Trump a
+[01:19:19] licencié. Super.
+[01:19:21] Donc aujourd'hui, on n'est pas souverain
+[01:19:23] sur la tsunami en en en
+[01:19:26] zone Caraïbe à la Réunion et l'Oen
+[01:19:29] Pacifique. On peut s'appuyer sur les
+[01:19:30] Japonais, sur les Indiens, sur les
+[01:19:32] Néo-Zélandais et les Australiens. Mais
+[01:19:34] sur la zone Caraïbe, on est totalement
+[01:19:35] dépendant des Américains qui ont
+[01:19:37] commencé à démentler leur propre réseau
+[01:19:39] d'alerte. Ce qui ce qui est terrible
+[01:19:41] parce qu'on se dit avec l'histoire de
+[01:19:42] notre pays, ce que j'ai raconté en 1902,
+[01:19:44] je pourrais remonter encore un petit peu
+[01:19:45] plus loin lorsque les Européens ont
+[01:19:47] oublié que le 1er novembre 1755, ce qui
+[01:19:50] a endeuillé l'Europe et fondé la
+[01:19:52] sécurité civile, c'est Rousseau et
+[01:19:54] Voltaire qui qui se clash déjà à
+[01:19:56] l'époque. C'est le séisme de euh au
+[01:20:00] large du Portugal, au large de Lisbonne
+[01:20:02] qui détruit Lisbonne, qui met le feu à
+[01:20:04] l'isbonne. La royauté à l'époque était
+[01:20:05] en dehors de Lisbonne et en en en balade
+[01:20:10] donc le roi a survécu mais ensuite un
+[01:20:12] tsunami qui a détruit Lisbone, qui a
+[01:20:14] fini de la détruire et qui a ensuite 6h
+[01:20:16] plus tard enillé toutes les côtes de
+[01:20:19] l'Amérique latine, l'Amérique centrale
+[01:20:20] et l'Amérique du Nord. Ce risque là
+[01:20:22] aujourd'hui, il va se reproduire. On
+[01:20:24] aura à nouveau un séisme au lard de
+[01:20:25] Lisbonne. On aura à novembre un
+[01:20:27] effondrement de la Caldera du Comviercra
+[01:20:30] qui est un volcan au Canarie qui va
+[01:20:31] provoquer un énorme tsunami en Europe.
+[01:20:34] La dernière fois que c'est arrivé, le
+[01:20:35] tsunami arrivé en Islande. Le golf de
+[01:20:37] Gascogne, la Vendé, la Bretagne,
+[01:20:40] l'île longue
+[01:20:41] mardi. On a entre maintenant et
+[01:20:45] la la pour la Méditerranée, on sait
+[01:20:47] qu'on a quelques dizaines d'années avant
+[01:20:49] un tsunami parce qu'on a trois volcans
+[01:20:51] tsunamigènes en Méditerranée, le
+[01:20:53] Vésuvre, le Stramboli, l'EThna, qu'on a
+[01:20:55] la feuille de l'Atlace, qu'on a une
+[01:20:56] faille sismique en Provence, on a plein
+[01:20:58] de choses qui pourraient générer des
+[01:21:00] tsunamis en Méditerranée. la 3è ville,
+[01:21:02] il y a après Can c'est
+[01:21:03] et c'est Nice
+[01:21:04] Nice
+[01:21:05] la dernière ville avec Tsunami
+[01:21:07] parce que moi Marseille je peux dire
+[01:21:08] qu'on est pas prêt et donc j'invite
+[01:21:10] je dire qu'on est pas prêt
+[01:21:11] les Marseillais
+[01:21:13] regarder hein pas que les Marseillais
+[01:21:14] les Vendéens aussi et et les Bretons. La
+[01:21:18] particularité de la Méditerranée, c'est
+[01:21:19] qu'en plus on a des chaudières
+[01:21:20] nucléaires, hein, en Méditerranée, euh
+[01:21:23] tout long.
+[01:21:24] Hm.
+[01:21:24] Quelle est la doctrine en cas d'avarie
+[01:21:26] nucléaire euh sur un sous-marin
+[01:21:27] nucléaire qui serait pris dans une
+[01:21:29] avarie à cause d'un mouvement de pompe
+[01:21:30] dans l'Arsenal de Toulon ? Vous avez 4h
+[01:21:33] ? Euh, on a des risques de barrage. On a
+[01:21:36] déjà eu des ruptures de barrage en
+[01:21:38] France dans les années 50, le barrage
+[01:21:39] mal passé qui a détruit Fréjus et Saint-
+[01:21:42] Raphaël, plus de 400 morts, 300 enfants
+[01:21:43] qui sont décédés.
+[01:21:45] le Vaoglan qui potentiellement ben
+[01:21:48] regardez l'envoyé spécial dédié au
+[01:21:49] Voglan qui a un barrage euh au-dessus de
+[01:21:53] la région Renalpe hein donc qui menace
+[01:21:56] le Ron Lyon qui pourrait avoir plusieurs
+[01:21:58] mètres d'eau à cause d'une rupture de
+[01:21:59] barrage. C'est aussi une forme de
+[01:22:01] tsunami intérieure comme un peu au Népal
+[01:22:03] à cause d'une rupture de barrage. On a
+[01:22:05] des risques liés au moustiqu le
+[01:22:07] moustique tigre le moustique culque
+[01:22:09] culex. Le culec, c'est un mout mais qui
+[01:22:11] transmet la fièvre d'une île occidentale
+[01:22:15] qui touche des dizaines de personnes en
+[01:22:17] ce moment. Euh le moustique tig donc la
+[01:22:19] égypti la faire monter le le le cortis.
+[01:22:24] Ce que ce que je veux dire par là ce que
+[01:22:26] je veux dire par là
+[01:22:29] ce que je veux dire par là, c'est qu'il
+[01:22:30] y a pas de fatalité.
+[01:22:31] Des épées de cl
+[01:22:34] c'est genre c'est pas c'est pas gen ple
+[01:22:36] fatalité le tu vas pas l'arrêter tu sais
+[01:22:39] prendre dans la gueule.
+[01:22:39] Je vous ai montré qu'on est capable
+[01:22:40] d'évacuer 1lion 100000 voir 2 million
+[01:22:42] 100000 l'année dernière. Les seuls trucs
+[01:22:44] qui ont pas marché, c'est quand même les
+[01:22:45] I de Grock et de Jemini qui ont pas
+[01:22:46] donné les bonnes consignes aux haïens et
+[01:22:48] aux gens de la vallée.
+[01:22:50] Oui. Ben en fait
+[01:22:51] quelle surprise.
+[01:22:52] Les I l'année dernière ont eu des
+[01:22:54] hallucinations et ont pas transmis les
+[01:22:56] bonnes consignes aux personnes qui leur
+[01:22:58] redemandé. Il y en a là tsunami, je fais
+[01:22:59] quoi ? Bah ils ont dit que l'alerte
+[01:23:00] avait été levée. Bon euh
+[01:23:03] pourant je vois la vague là il y a un
+[01:23:05] bateau à 20 m au deut là. Non t'inquiète
+[01:23:07] pas. Euh donc du coup moi mon sujet
+[01:23:09] aujourd'hui c'est de raconter ça en
+[01:23:11] télé, d'expliquer aux gens comment on va
+[01:23:12] faire pour survivre de le raconter aussi
+[01:23:15] au moment des élections beaucoup d'élus
+[01:23:16] m'ont dit bah c'est pas des sujets
+[01:23:18] porteurs. Ben va le raconter au maire de
+[01:23:19] Gironde au maire des landes
+[01:23:23] et dans le nord de la France qui on a
+[01:23:25] une désaffection
+[01:23:27] de l'engagement pour devenir élu. Moi,
+[01:23:29] je suis conseiller municipal. Je me suis
+[01:23:30] engagé parce que je ne peux pas raconter
+[01:23:32] tout ce que je vous raconte là par moi
+[01:23:34] et par vous et autour de la planète si
+[01:23:36] je ne l'applique pas dans la ville où
+[01:23:37] j'habite moi-même et où vivent mes
+[01:23:39] enfants et ma femme. Euh et donc mon
+[01:23:41] sujet au quotidien c'est d'expliquer
+[01:23:45] que on n'est pas obligé de mourir, on
+[01:23:46] n'est pas obligé de souffrir
+[01:23:47] enfin comme ça
+[01:23:49] de pour souffrir. OK, [rires]
+[01:23:53] on peut s'en sortir mais pour ça il faut
+[01:23:56] de la tech. Elle est nécessaire mais pas
+[01:23:58] suffisante puisque socialement et
+[01:23:59] politiquement, il faut qu'on ait des
+[01:24:01] élus aussi qui soient sensibles et qui
+[01:24:03] permettent de s'organiser, de faire des
+[01:24:04] exercices, d'utiliser la fête des
+[01:24:06] voisins, des festivals pour transmettre
+[01:24:08] ces gestes qui sauvent et ses et ses
+[01:24:10] réflexion.
+[01:24:10] Catastrophe naturelle, c'est pas une
+[01:24:12] fatalité,
+[01:24:14] [rires]
+[01:24:14] c'est pour la France, c'est pour la
+[01:24:15] nation.
+[01:24:16] Lorsque tu vas sur une ligne de
+[01:24:18] production, c'est pas une punition.
+[01:24:21] Quand tu rentres en l'usine, c'est
+[01:24:22] [rires] pour ton pays, c'est pour la
+[01:24:24] nation et
+[01:24:25] même pour les ressources humaines. Dans
+[01:24:26] les entreprises, souvent il y a des gens
+[01:24:28] un épisode neigeux qu'on force à venir
+[01:24:30] travailler.
+[01:24:31] Alors, OK, [raclement de gorge]
+[01:24:32] mais il faut aller jusqu'au bout. Si la
+[01:24:34] personne elle vient travailler et que
+[01:24:35] elle peut pas rentrer chez elle, c'est
+[01:24:37] un peu ce qu' a tué hein à Valence,
+[01:24:39] c'est que les gens, ils ont reçu
+[01:24:40] l'alerte trop tard et les gens qui sont
+[01:24:41] décédés, c'est des gens qui rentraient
+[01:24:43] du travail.
+[01:24:45] Il faut qu'on organise nos sociétés, nos
+[01:24:47] usines, euh nos bureaux pour que les
+[01:24:49] gens puissent rester dormir. Alors ici
+[01:24:51] ça a l'air sympa. Euh mais en cas
+[01:24:53] d'épisode neigeux, il faut au niveau des
+[01:24:55] ressources humaines pour éviter d'avoir
+[01:24:56] une pression sociale et économique, soit
+[01:24:58] permettre aux gens de ne pas venir
+[01:25:00] travailler. C'est pour ça que les
+[01:25:01] Espagnols ont créé le le congé euh
+[01:25:03] climatique hein, pour éviter évidemment
+[01:25:05] de s'exposer à des situations
+[01:25:06] dangereuses.
+[01:25:06] Tu as le MEDF qui saigne du nez là, tu
+[01:25:07] sais, tu as dit congé climatique.
+[01:25:09] Mais le MEDF de toute façon, il sera
+[01:25:10] victime en premier des impacts
+[01:25:13] économiques. Et là, je reviens la caisse
+[01:25:15] centrale de réassurance he juste avant.
+[01:25:17] Ouais. Tu étais juste avant tu étais tu
+[01:25:19] parlais au réassureur de l'État.
+[01:25:20] Réassureur de l'État.
+[01:25:24] La CCR, elle a été créée en 1946 parce
+[01:25:26] que ben au sortie de la guerre nos pères
+[01:25:28] et meilleurs fondateurs se sont dit dans
+[01:25:30] la constitution, il faut que les
+[01:25:31] Français soient à égalité face au cas de
+[01:25:33] l'amité naturelle. On parlait pas encore
+[01:25:34] de réchauffement climatique et tout.
+[01:25:37] Et donc si nos aînés ont estimé qu'il
+[01:25:41] fallait un outil financier pour pouvoir
+[01:25:43] faire face, c'est bien que l'économie
+[01:25:46] est forcément impactée. On a encore ce
+[01:25:48] qui s'est passé cet été.
+[01:25:49] Euh chaque fois qu'on gagne un degré, on
+[01:25:51] perd des points de PIB, hein. Donc soit
+[01:25:53] on intègre ces donnéeslà tout de suite
+[01:25:56] et on organise l'économie, la scolarité,
+[01:25:59] l'éducation,
+[01:26:01] la résilience, la politique face à ces
+[01:26:03] alléas là, soit on per
+[01:26:05] soit continue et on perra de toute façon
+[01:26:07] en en mort, en blessé et en destruction.
+[01:26:08] Et les assureurs qui disent que c'est
+[01:26:10] potentiellement monde plus assurable
+[01:26:11] quoi.
+[01:26:11] Exactement.
+[01:26:12] Donc on peut pas donc chat GPT éteint ce
+[01:26:14] feu.
+[01:26:16] Ça marche pas. Il faut encore des
+[01:26:16] Canadaires, il faut encore des China que
+[01:26:20] on n'est pas capable de produire que
+[01:26:21] personne n capable de produire qu'on pas
+[01:26:23] capable de Canada, c'est comme les
+[01:26:24] frigidaires, c'est la marque.
+[01:26:26] Ouais. Enfin, on a pas pris on n pas on
+[01:26:28] n pas pris les A400M qu'on a modifié. On
+[01:26:30] n pas enfin tu vois, il y a quand même
+[01:26:32] en tout cas moi j'ai eu vraiment deux
+[01:26:33] sentiments. J'ai eu le sentiment de ça
+[01:26:34] va avec des mecs comme toi. Non, au
+[01:26:36] début j'ai le sentiment bon écoute, il y
+[01:26:37] a des soucis [raclement de gorge] mais
+[01:26:37] c'est géré puis tu m'as refug monter le
+[01:26:39] stress là sur tous les risques. Ouais.
+[01:26:41] Ben c'est pas le sujet de la
+[01:26:42] présidentielle en ce moment.
+[01:26:44] On pourrait se dire après l'été qu'on a
+[01:26:45] vécu, comment on fait société, comment
+[01:26:48] fait c'est les trucs, tu sais, c'est
+[01:26:49] genre c'est des externalités avec des
+[01:26:52] des prix et des conséquences extrêmement
+[01:26:54] fortes mais tellement rares et surtout
+[01:26:56] imprédictibles.
+[01:26:57] Tu sais que ça va tomber mais tu sais
+[01:26:58] pas quand. Et comme tu sais que tu sais
+[01:26:59] pas quand bah tu vas plus tard quoi.
+[01:27:03] Regarde en Californie le big one, les
+[01:27:04] tremblements de terre, ils vivent comme
+[01:27:06] si rien était. Ils on strictement rien à
+[01:27:08]  Il va arriver. Non mais ce que
+[01:27:09] je veux dire, les mecs assurent pas leur
+[01:27:10] maison de toute façon quand tu vois
+[01:27:11] comment c'est construit, c'est pas fait
+[01:27:13] pour résister. Istanbul la Turquie
+[01:27:14] Istanbul c'est construit comme si
+[01:27:17] c'était il allait pas avoir alors qu'
+[01:27:19] rien quoi ils ont payé non mais ce que
+[01:27:20] je veux dire on a pas il y avait deux
+[01:27:23] phrases là l'être humain a du mal à la
+[01:27:24] fonction exponentielle et il a du mal
+[01:27:26] avec la fonction d'iraque quoi. Tu vois
+[01:27:27] le 00 1 00 tu vois on a vraiment du mal
+[01:27:30] avec faut faire des maths quoi. Mais on
+[01:27:32] a des bias de disponibilité, on a des on
+[01:27:34] a quand même des bières en fait. Et pour
+[01:27:36] ça, pour combattre tout ça, pour être
+[01:27:38] bon, pour être bon, il faut s'entraîner.
+[01:27:41] Mais pas juste dire aux gens qu'ils vont
+[01:27:42] souffrir, qu'ils vont mourir, qu' vont
+[01:27:43] s'en prendre plein la tête. Ça ça crée
+[01:27:45] du dénis, ça crée de la colère, ça crée
+[01:27:47] bon il faut s'entraîner. Et le meilleur
+[01:27:50] moyen de s'entraîner, c'est d'utiliser
+[01:27:51] un ministère qui s'appelle la culture.
+[01:27:53] Le ministère de la culture avec un grand
+[01:27:55] C. Tu vois, tu disais tout à l'heure que
+[01:27:57] nous on est perméable à ce genre de de
+[01:27:59] d'histoire parce qu'on a vu des films,
+[01:28:01] on a vu des séries. Mais c'est
+[01:28:02] exactement ça. Il faut des bonnes BD,
+[01:28:04] ils font des beaux livres, il faut des
+[01:28:05] bons auteurs, ils font de bonnes
+[01:28:06] musiques. Tu me parlais de Massila
+[01:28:08] System, on peut faire passer énormément
+[01:28:11] de messages regarder les avec
+[01:28:13] les Raux du cœur. Raisseau du cœur,
+[01:28:15] c'est quoi ? C'est l'industrie de la
+[01:28:16] culture qui se mobilise pour les gens
+[01:28:17] qui ont faim. le site d'action ou le
+[01:28:21] Téléthon, c'est l'industrie de la
+[01:28:23] culture et du sport qui se mobilise pour
+[01:28:24] des maladies orphelines ou le YouTube ou
+[01:28:28] euh la France pour l'Éthiopie là pour à
+[01:28:30] l'époque là dans les
+[01:28:31] à l'époque tout ça le monde de la
+[01:28:33] culture
+[01:28:34] Ouais
+[01:28:34] ouais tout ça le monde de la culture a
+[01:28:37] montré et montre tous les ans qu'on peut
+[01:28:39] s'en sortir en ayant des événements qui
+[01:28:42] font qu'on se parle qu'on s'aime sur
+[01:28:46] tous les exercices que j'ai organisé
+[01:28:48] Euh quand les aléas sont survenus, donc
+[01:28:50] par Irma à Saint-Martin, les premiers
+[01:28:52] réseaux qui se sont constitués et qui
+[01:28:54] ont permis de bosser, c'est des gens qui
+[01:28:56] s'étaient liés d'amitié.
+[01:28:58] H
+[01:28:58] Et donc là, quand on regarde les
+[01:29:00] messages qui sont portés par la campagne
+[01:29:02] présidentielle, on nous parle plus de ce
+[01:29:03] qui nous différencie et qui fera qu'on
+[01:29:05] se foutra sur la gueule que d'autres
+[01:29:07] trucs qui feront qu'on s'entendra, qu'on
+[01:29:09] travaillera ensemble.
+[01:29:12] Le lien social comme lien de résilience,
+[01:29:14] d'entrée, de d'assistance. même pas ça,
+[01:29:16] c'est que je rappelle que dans dans la
+[01:29:18] de vice française, il y a un mot qui
+[01:29:20] s'appelle fraternité et on nen parle pas
+[01:29:22] jamais frat parce que fraternité contre
+[01:29:25] l'autre [rires]
+[01:29:26] qui la gueule
+[01:29:27] on jamais contre c'est ça c'est ça on a
+[01:29:29] jamais eu autant de moyens de
+[01:29:30] communication on a jamais aussi mal
+[01:29:32] communiqué et donc l'idée c'est
+[01:29:33] d'utiliser aussi ces ces
+[01:29:35] je vais mettre dans un tweet là ce que
+[01:29:36] tu viens
+[01:29:36] catastrophe natur [rires]
+[01:29:39] qui qui nous permettent de faire nation
+[01:29:41] moi j'étais au feu en gironde et dans
+[01:29:43] les landes j'ai vu énormément de
+[01:29:45] solidarité J'ai vu énormément de
+[01:29:46] personnes et du plus jeune âge jusqu'au
+[01:29:49] au grand âge c'était le c'était un
+[01:29:51] discours que que développe souvent
+[01:29:52] Jeanovici sur le fait que dans le cas de
+[01:29:55] catastrophe naturelle, c'est pas du tout
+[01:29:57] Walking Dead. Enfin, tu sais les mecs
+[01:29:59] avec les fusils, c'est plutôt la
+[01:30:01] solidarité parce que la spécialisation
+[01:30:02] c'est ce qui crée du coup la prospérité
+[01:30:04] et donc tu te
+[01:30:06] le lien social c'est important. le
+[01:30:07] Maroc, il y a le tremblement de terre là
+[01:30:08] où les maisons sont écroulées. Il y
+[01:30:09] avait des gens, des familles, c'est une
+[01:30:10] société où qui son problème mais le lien
+[01:30:13] social est assez fort. Il y a des gens,
+[01:30:14] ils ont vu le truc à la enfin ils l'ont
+[01:30:16] senti, ils ont vu les dégâts à la télé,
+[01:30:18] ils ont pris leur voiture, ils sont
+[01:30:19] montés à 6 dedans, ils ont pris une
+[01:30:22] couverture, ils sont allés en disant "On
+[01:30:23] va aider." Non mais tu vois, c'est c'est
+[01:30:25] c'est une résilience de de nation. C'est
+[01:30:26] assez ouf quoi. Donc en gros, faut céder
+[01:30:28] au lieu de au lieu de euh décéder. C'est
+[01:30:31] ça. Mais c'est Darwin ça. Je sais pas si
+[01:30:33] vous vous souvenez du nom complet de la
+[01:30:35] théorie de Darwin. C'est théorie de
+[01:30:37] l'évolution de théorie de l'évolution
+[01:30:39] des espèces dans un contexte de survie.
+[01:30:42] Survie. Ah bah voilà.
+[01:30:43] Bah voilà.
+[01:30:44] Si si on veut survivre, il faut qu'on
+[01:30:46] évolue. Mais qu'on évolue en symbiose et
+[01:30:49] c'est même animal, c'est même végétal.
+[01:30:50] Même les plantes collaborent entre elles
+[01:30:53] pour pouvoir survivre. Donc il faut
+[01:30:54] aussi qu'on applique avec la modernité
+[01:30:57] et tout ce qu'on est en train de
+[01:30:58] En France, on a une grande histoire sur
+[01:30:59] la collaboration. Il y a il y a pas de
+[01:31:01] [rires]
+[01:31:03] je ne relèverai pas.
+[01:31:06] Écoute G, c'était incroyable
+[01:31:08] franchement. Évidemment que je pensais
+[01:31:09] absolument pas qu'on allait parler de
+[01:31:10] tout ça. Je pense j'avais préparé
+[01:31:11] d'autres choses mais c'était trop bien.
+[01:31:13] Franchement à chaque fois il prépare des
+[01:31:14] trucs et on fait jamais ce qu'
+[01:31:17] bien préparé en plus préparé mais on
+[01:31:19] fait jamais. Mais tu vois donc c'est
+[01:31:20] cool. Bah oninvitera. Voilà on
+[01:31:21] teinvitera pour la deuxième partie parce
+[01:31:23] que tu as parlé beaucoup des feux et
+[01:31:24] tout ça il y a vraiment un sujet
+[01:31:25] làdessus mais en fait c'était
+[01:31:26] passionnant. Donc voilà, franchement
+[01:31:28] c'était cool. Génial.
+[01:31:29] Merci à to. Est-ce qu'on peut retrouver
+[01:31:31] ? C'est quoi ? C'est Radila sur les
+[01:31:32] réseaux.
+[01:31:32] Ouais, Radila sur les réseaux. Je suis
+[01:31:33] très peu bavard. Je suis plus bavard en
+[01:31:35] vrai. Donc en vrai, Campus de l'espace à
+[01:31:37] Verdon si vous voulez passer à
+[01:31:38] l'observatoire
+[01:31:40] à Vern ou au campus cyber à
+[01:31:42] plutôt euh où je suis souvent en train
+[01:31:45] de traîner entre deux radios, deux
+[01:31:47] antennes, trois stations météo. Je suis
+[01:31:49] normand fiscalement. Je suis normand
+[01:31:50] mais je suis né en Guadeloupe, donc je
+[01:31:51] suis Guadeloupéen et normand d'adoption.
+[01:31:53] Et donc toi, tu nous conseilles ce livre
+[01:31:55] d'KY Bilal Bug où c'est justement un
+[01:31:57] radio amateur qui va être contraint de
+[01:32:00] sauver le monde. Alors merci les radio
+[01:32:01] amateur et merci de les avoir représenté
+[01:32:03] aussi fort dans cet épisode. C'était
+[01:32:05] trop cool. C'était [rires] trop cool.
+[01:32:06] Franchement Gaëel, on se revoit une
+[01:32:07] prochaine fois. C'était à la French avec
+[01:32:09] Gal Musky, Steve et JB et moi-même. On
+[01:32:12] se retrouve la semaine prochaine. À
+[01:32:14] bientôt. À
+[01:32:14] bientôt. Bye.
+[01:32:16] Ça donc tu disais ça c'est quoi ?
+[01:32:18] C'est un téléphone.
+[01:32:19] Ça c'est Non, ça c'est un téléphone et
+[01:32:20] ça ça c'est une Ine B. Donc c'est une
+[01:32:22] antenne relais 4G euh on a un cœur
+[01:32:25] réseau d'opérateur qui est simulé
+[01:32:27] là-dedans. Ça ça fait 4G mais ça fait
+[01:32:28] pas la 5G.
+[01:32:29] Ça c'est tu il y a 10 ans.
+[01:32:30] Ouais.
+[01:32:30] Et là Fabrice et ils m'ont donné là
+[01:32:32] cette année ils m'ont offert la version
+[01:32:34] 5G.
+[01:32:34] Fabric
+[01:32:36] bard il donne des marissoft.
+[01:32:38] Pardon
+[01:32:38] qui fabrique ça ?
+[01:32:39] Il est où là ? C'est du japonais.
+[01:32:40] Il peut faire fou.
+[01:32:41] Ça m'étonne pas que ça c'est
+[01:32:42] du japonais ça. Et c'est la même chose
+[01:32:44] mais en mais en mobile. Donc là c'est
+[01:32:46] pour les voitures.
+[01:32:47] Elle est interdite cette blague. Tu as
+[01:32:48] plus le droit.
+[01:32:48] C'est les inconnus. C'est les inconnus.
+[01:32:50] On va chinois ou chez moi ?
+[01:32:52] Mais celle-là aussi, elle est interdite.
+[01:32:54] [rires]
+[01:32:55] Oh pét, tu vas rigoler.
+[01:32:57] Tom gros. [rires]
+[01:33:00] Mais surtout Gael un jour il m'envoie un
+[01:33:03] mail, c'est [rires] en 2018 et le mail
+[01:33:06] s'appelle "Félicitations, bravo JB".
+[01:33:09] Alors j'ai dit, je dis "Ça sent le scam
+[01:33:11] Microsoft."
+[01:33:12] Ouais, c'est [rires] ça.
+[01:33:13] "Je suis coincé à l'aéroport
+[01:33:17] machin coincé à l'aéroport." Et donc là,
+[01:33:19] je lui dis euh "Merci euh super cool,
+[01:33:22] mais comment tu es au courant ?" Il me
+[01:33:24] répond bah c'est dans le communiqué de
+[01:33:26] presse et c'est au bulletin officiel et
+[01:33:29] moi je ne comprends pas de quoi il
+[01:33:30] parle.
+[01:33:33] Mort toi tu reçois ma qui dit
+[01:33:35] "Félicitations JB". Toi ton réflex de
+[01:33:37] répondre merci, comment tu es au courant
+[01:33:38] ?
+[01:33:39] Tu sais pas de quoi il parle, tu lui dis
+[01:33:40] "Attends, mais c'est un mail de Gael,
+[01:33:42] c'est son bon mail et cetera."
+[01:33:44] Mais tu sais pas de quoi il parle ? dit
+[01:33:45] merci quand même merci écoute ça me fait
+[01:33:47] plaisir quelqu'un te dit félicitations
+[01:33:50] tu vois mais je t'explique pourquoi il
+[01:33:51] fait [rires] tellement il fait tellement
+[01:33:52] truc cool qu' dit ouais tu as sûrement
+[01:33:53] un truc
+[01:33:54] je t'explique pourquoi il me dit c'est
+[01:33:55] au bulletin officiel et c'est dans c'est
+[01:33:57] dans la presse release et je lui dis
+[01:33:59] mais de quoi tu parles parce que en fait
+[01:34:02] Audrey était enceinte et donc je savais
+[01:34:05] que mais depuis quelques semaines
+[01:34:08] que j'allais être papa et que ça allait
+[01:34:09] être que ça que j'allais avoir mon
+[01:34:11] premier enfant
+[01:34:13] et [rires]
+[01:34:13] je vais avoir un enfant officiel de quoi
+[01:34:16] il parle ? C'est encore un coup de
+[01:34:18] darman prévu [rires]
+[01:34:19] à 12 bandes ce truc. Ça fait des années
+[01:34:22] qu'il est euh en fait en fait c'était
+[01:34:25] effectivement euh la la au bulletin
+[01:34:27] officiel la release de la promotion de
+[01:34:30] l'ordre national du mérite et j'étais
+[01:34:32] pas au courant parce que en théorie ce
+[01:34:34] qui se fait habituellement c'est que
+[01:34:36] souvent c'est d'abord soit les gens qui
+[01:34:37] demandent soit des gens autour de autour
+[01:34:40] d'eux qui demandent et ça c'est 90 % des
+[01:34:42] cas comme la légion d'honneur et dans
+[01:34:44] les 10 % des cas restants, c'est souvent
+[01:34:46] le ministre ou des gens comme ça qui
+[01:34:47] vont le demander pour une personne mais
+[01:34:50] quoi qu'il arrive la personne il est au
+[01:34:51] courant parce que tu prépares un dossier
+[01:34:53] et évidemment et ça on l' reconstruit à
+[01:34:55] peu près ils ont envoyé un mail au mail
+[01:34:56] vidéolan vidéolan@videolan.org
+[01:35:00] Personne [rires] lit ce mail c'est le
+[01:35:01] mail que je suis spammer et il y a un
+[01:35:03] numéro de téléphone qui est le numéro de
+[01:35:04] téléphone chez mes parents et quelqu'un
+[01:35:06] dit mes parents on dû décrocher rien
+[01:35:07] compris ils ont raccroché dire il veut
+[01:35:09] oui oui si [rires] si
+[01:35:12] laissezous tranquille on prend on prend
+[01:35:13] c'est la valise RTF [rires]
+[01:35:15] mais ouais c'est ça c'est la valiseier
+[01:35:17] et donc et donc ce truc était
+[01:35:19] complètement hallucinant et j'étais mais
+[01:35:22] de quoi il me parle et donc c'est
+[01:35:23] effectivement Gael qui qui m'envoie un
+[01:35:24] mail en disant on expert de la partie de
+[01:35:26] la de cette promo d'ailleurs c'était
+[01:35:27] grâce à Mounir qui avait décidé d'aider
+[01:35:30] des enfin de récompenser les gens de
+[01:35:31] l'open source. Donc évidemment Ga pour
+[01:35:33] open
+[01:35:34] Muni Bajoui qui était donc à l'époque
+[01:35:37] ministre du numérique, secrétaire d'état
+[01:35:38] numériqu
+[01:35:38] secrétaire d'État ou ministre d'État
+[01:35:40] secrétaire d'état allé au numériqueçon.
+[01:35:42] Il y avait pas de budget, pas de
+[01:35:42] pouvoir, c'est pareil mais
+[01:35:43] ouais OK. [rires] Il y avait deux trois
+[01:35:45] autres personnes euh qui dans dans de
+[01:35:49] communautés notamment une femme j'ai
+[01:35:50] oublié le nom. Et donc voilà donc et
+[01:35:52] cette histoire m'a fait me fait m'a fait
+[01:35:54] hurler de rire parce que parce que bah
+[01:35:58] tu vois c'est des trucs tu t'attends pas
+[01:36:00] à ça quoi. Bah écoute, ouais, c'est
+[01:36:01] assez assez déroutant.

@@ -12,3 +12,16 @@
 ###< symfony/framework-bundle ###
 
 /.idea/
+
+###> phpunit/phpunit ###
+/phpunit.xml
+/.phpunit.cache/
+###< phpunit/phpunit ###
+
+# YouTube cookies for .claude/scripts/fetch_transcripts.py: they give access to the account.
+*cookies*.txt
+
+###> pentatrion/vite-bundle ###
+/node_modules/
+/public/build/
+###< pentatrion/vite-bundle ###

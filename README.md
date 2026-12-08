@@ -1,60 +1,277 @@
-# Symfony Docker
+# À la librairie
 
-A [Docker](https://www.docker.com/)-based installer and runtime for the [Symfony](https://symfony.com) web framework,
-with [FrankenPHP](https://frankenphp.dev) and [Caddy](https://caddyserver.com/) inside!
+The books cited in the podcast « À la French », episode by episode.
 
-Coding-agents ready: ships with a [Dev Container](https://containers.dev/) and a [one-page guide](docs/agents.md)
-to run [OpenCode](https://opencode.ai), [Claude Code](https://claude.ai/claude-code), or any AI coding assistant,
-against a local or a remote model, with an optional network sandbox.
+The app is a Symfony API with a Vue front end built by Vite. It runs in Docker:
+FrankenPHP serves PHP, and PostgreSQL stores the data. The Docker setup comes
+from [Symfony Docker](https://github.com/dunglas/symfony-docker).
 
-![CI](https://github.com/dunglas/symfony-docker/workflows/CI/badge.svg)
+## Development
 
-## Getting Started
+### Requirements
 
-1. If not already done, [install Docker Compose](https://docs.docker.com/compose/install/) (v2.10+)
-2. Run `docker compose build --pull --no-cache` to build fresh images
-3. Run `docker compose up --wait` to set up and start a fresh Symfony project
-4. Open `https://localhost` in your favorite web browser and [accept the auto-generated TLS certificate](https://stackoverflow.com/a/15076602/1352334)
-5. Run `docker compose down --remove-orphans` to stop the Docker containers.
+- Docker Compose v2.10 or later
+- Git
+- `make` (optional: each `make` target is a `docker compose` command, see the `Makefile`)
 
-## Features
+You don't need PHP, Composer or Node.js on your machine: they run in the containers.
 
-- Production, development and CI ready
-- Just 1 service by default
-- Super-readable configuration
-- Blazing-fast performance thanks to [the worker mode of FrankenPHP](https://frankenphp.dev/docs/worker/)
-- [Installation of extra Docker Compose services](docs/extra-services.md) with Symfony Flex
-- Automatic HTTPS (in dev and prod)
-- HTTP/3 and [Early Hints](https://symfony.com/blog/new-in-symfony-6-3-early-hints) support
-- Real-time messaging thanks to a built-in [Mercure hub](https://symfony.com/doc/current/mercure.html)
-- [Vulcain](https://vulcain.rocks) support
-- Native [XDebug](docs/xdebug.md) integration
-- [Hot Reloading](https://frankenphp.dev/docs/hot-reload/)
-- [Dev Container](https://containers.dev/) support
-- [AI coding agents](docs/agents.md) with an optional network sandbox
-- Rootless, slim production image
+### Install
 
-**Enjoy!**
+1. Clone the repository:
 
-## Docs
+   ```console
+   git clone <repository-url> a-la-librairie
+   cd a-la-librairie
+   ```
 
-1. [Options available](docs/options.md)
-2. [Using Symfony Docker with an existing project](docs/existing-project.md)
-3. [Support for extra services](docs/extra-services.md)
-4. [Deploying in production](docs/production.md)
-5. [Debugging with Xdebug](docs/xdebug.md)
-6. [TLS Certificates](docs/tls.md)
-7. [Using MySQL instead of PostgreSQL](docs/mysql.md)
-8. [Using Alpine Linux instead of Debian](docs/alpine.md)
-9. [Using a Makefile](docs/makefile.md)
-10. [Updating the template](docs/updating.md)
-11. [Troubleshooting](docs/troubleshooting.md)
-12. [Using AI coding agents](docs/agents.md)
+2. Build the images:
+
+   ```console
+   docker compose build --pull
+   ```
+
+3. Start the containers:
+
+   ```console
+   make up
+   ```
+
+   This command starts 3 services:
+
+   - `php`: FrankenPHP, with Xdebug installed but off. The first start runs
+     `composer install`.
+     Each start runs the Doctrine migrations.
+   - `database`: PostgreSQL 19.
+   - `node`: the Vite dev server. It runs `npm install`, then serves the front
+     end with hot reload.
+
+4. Load data. Choose one of the 2 options:
+
+   - the full data of the podcast, from `scripts/import.sql`. The script expects
+     an empty database:
+
+     ```console
+     docker compose exec -T database psql -U app -d app < scripts/import.sql
+     ```
+
+   - the demo fixtures (the first 5 episodes), from `tests/Foundry/Story/DemoStory.php`:
+
+     ```console
+     make sf c='foundry:load-fixtures demo'
+     ```
+
+5. Open https://localhost and accept the self-signed TLS certificate.
+
+Stop the containers with `make down`.
+
+### Daily work
+
+| Task | Command |
+| --- | --- |
+| Run a console command | `make sf c='debug:router'` |
+| Create the test databases (once, and after a new migration) | `make test.db` |
+| Run the tests in parallel | `make test` |
+| Run some tests | `make test c='--filter=Book'` |
+| Generate the code coverage report in `var/coverage/` | `make test.coverage` |
+| Run the front-end tests (Vitest, in `tests/js/`) | `make test.js` |
+| Run all the code checks | `make style.check` |
+| Fix the code style | `make style.fix` |
+| Add a PHP package | `make composer c='require vendor/package'` |
+| Add a JS package | `docker compose exec node npm install package` |
+| Check the TypeScript types | `make style.js` |
+| Read the logs | `docker compose logs -f php` and `var/log/dev.log` |
+
+ParaTest runs the tests in 4 processes. Each process uses its own database,
+`app_test1` to `app_test4`, and `bin/phpunit` uses `app_test`. Change the
+number of processes with `PROCESSES`, for example `make test.db test PROCESSES=8`.
+
+### Xdebug
+
+Xdebug slows down every request, so it is off by default. Turn it on only when
+you need it:
+
+- `make xdebug.on` restarts the `php` container with step debugging and the
+  development helpers (`XDEBUG_MODE=develop,debug`). `make xdebug.off` turns
+  Xdebug off again.
+- For one command, pass the mode to `docker compose exec`, for example
+  `docker compose exec -e XDEBUG_MODE=debug php bin/console app:command`.
+- `make test.coverage` turns on the `coverage` mode for the tests only.
+
+The Dev Container keeps the `develop,debug` mode, for the debugger of VS Code.
+See [Debugging with Xdebug](docs/xdebug.md) to configure the IDE.
+
+### Continuous integration
+
+`.github/workflows/ci.yaml` runs on each pull request and on each push to `main`.
+A branch without pull request doesn't run it: open a pull request, or start
+the workflow by hand from the Actions tab. The name of a
+back-end job starts with `Symfony:` and its id with `symfony-`. A front-end job
+uses `Vue:` and `vue-`.
+
+- **Symfony: Build** builds the dev image and installs `vendor/` once. The other Symfony
+  jobs load them, with `.github/actions/start-app`.
+- **Symfony: Doctrine schema** migrates a test database, then runs `doctrine:schema:validate`.
+- **Symfony: Static analysis** runs `composer validate`, the Symfony linters
+  (container, YAML, Twig), PHPStan, PHP_CodeSniffer, PHP Mess Detector, Rector
+  and PHPArkitect.
+- **Symfony: Tests** runs `make test.db`, then `make test`.
+- **Vue: Static analysis** checks the TypeScript types and builds the front end.
+- **Vue: Tests** runs Vitest.
+
+The Vue jobs run on the runner with Node.js 24, without Docker. Run the same
+commands locally before you push.
+
+## Production
+
+Production runs the `frankenphp_prod` image. The image contains everything the
+app needs: no volume holds the code, the vendors or the cache. Each deployment
+builds a new image and replaces the container.
+
+### What the image build does
+
+The `Dockerfile` runs these steps, so you don't run them by hand:
+
+1. `composer install --no-dev` from `composer.lock`.
+2. `npm ci` from `package-lock.json`, then `npm run build`, which type-checks
+   the Vue code and generates the front end in `public/build/`.
+3. `composer dump-autoload --classmap-authoritative`.
+4. `composer dump-env prod`, which compiles the `.env` files into `.env.local.php`.
+5. `cache:clear` in the `prod` environment, which also warms up the cache.
+
+The build reads only committed files and lock files. A file that is not
+committed on the server is not in the image, except the files that
+`.dockerignore` keeps out on purpose (`.env.local`, `var/`, `vendor/`,
+`node_modules/`...).
+
+### Requirements
+
+- A Linux server with Docker Compose v2.10 or later.
+- A domain name with a DNS `A` record that points to the server. Caddy gets the
+  TLS certificate from Let's Encrypt, which doesn't accept a bare IP address.
+- Ports 80 and 443 open (TCP, and UDP for HTTP/3).
+
+### Configure the secrets
+
+Docker Compose reads the project `.env` file to replace the variables of
+`compose.yaml`. That file is the committed Symfony file, so don't put the
+secrets in it. Write them in a file outside the repository, for example
+`/etc/a-la-librairie/prod.env`, readable by root only:
+
+```dotenv
+SERVER_NAME=your-domain.example.com
+APP_SECRET=<random value>
+POSTGRES_PASSWORD=<random value>
+CADDY_MERCURE_JWT_SECRET=<random value>
+```
+
+Generate each random value with `openssl rand -hex 32`. Keep a copy of the file
+in a safe place: the database is unreadable without `POSTGRES_PASSWORD`.
+
+To shorten the commands below, define an alias:
+
+```console
+alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-la-librairie/prod.env'
+```
+
+### First deployment
+
+1. Clone the repository on the server, on the `main` branch:
+
+   ```console
+   git clone <repository-url> a-la-librairie
+   cd a-la-librairie
+   ```
+
+2. Build the image and start the containers:
+
+   ```console
+   dc build --pull
+   dc up --detach --wait
+   ```
+
+   The container runs the Doctrine migrations when it starts.
+
+3. Import the data, on the first deployment only:
+
+   ```console
+   dc exec -T database psql -U app -d app < scripts/import.sql
+   ```
+
+4. Open `https://your-domain.example.com`.
+
+### Update
+
+1. Get the new code:
+
+   ```console
+   git pull --ff-only
+   ```
+
+   Never edit files, and never run `composer update` or `npm install`, on the
+   server. A change goes through a commit.
+
+2. Build the new image. This step installs the vendors from `composer.lock`,
+   builds the front end again and warms up a new cache:
+
+   ```console
+   dc build --pull
+   ```
+
+3. Replace the container:
+
+   ```console
+   dc up --detach --wait
+   ```
+
+   The new container runs the Doctrine migrations, then starts with the cache
+   of the new image. The cache of the old version isn't kept, so there is
+   nothing to clear. FrankenPHP restarts its workers, so OPcache holds the new
+   code.
+
+4. Check the app:
+
+   ```console
+   dc ps
+   dc logs --tail=100 php
+   ```
+
+If the deployment fails, go back to the previous commit with `git checkout
+<commit>`, then run steps 2 and 3 again. A migration that already ran is not
+undone: run `doctrine:migrations:migrate prev` first if the old code needs the
+old schema.
+
+If the image looks stale after a build, build it again without the Docker cache:
+`dc build --pull --no-cache`.
+
+### Without Docker
+
+If you deploy on a server that runs PHP 8.5 and Node.js 24 directly, run the
+same steps by hand, in this order:
+
+```console
+git pull --ff-only
+composer install --no-dev --classmap-authoritative --no-interaction
+npm ci
+npm run build
+composer dump-env prod
+APP_ENV=prod bin/console cache:clear
+APP_ENV=prod bin/console doctrine:migrations:migrate --no-interaction --all-or-nothing
+```
+
+Then restart PHP-FPM or FrankenPHP, so that OPcache drops the old code.
+
+## More documentation
+
+The `docs/` folder holds the documentation of Symfony Docker:
+
+- [Options](docs/options.md)
+- [Deploying in production](docs/production.md)
+- [Debugging with Xdebug](docs/xdebug.md)
+- [TLS certificates](docs/tls.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Using AI coding agents](docs/agents.md)
 
 ## License
 
-Symfony Docker is available under the MIT License.
-
-## Credits
-
-Created by [Kévin Dunglas](https://dunglas.dev), co-maintained by [Maxime Helias](https://twitter.com/maxhelias) and sponsored by [Les-Tilleuls.coop](https://les-tilleuls.coop).
+MIT. See `LICENSE`.

@@ -1,0 +1,2897 @@
+On reçoit Hugo Duminil-Copin (Médaille Fields)
+https://www.youtube.com/watch?v=TRUFVEFQ0RA
+
+[00:00:00] Bienvenue dans la French. Dans cet épisode, on 
+va parler de science, on va parler de math, on  
+[00:00:05] va parler un peu d'IA parce que c'est le sujet du 
+moment, mais surtout on va parler de qu'est-ce que  
+[00:00:09] c'est que les mathématiques, qu'est-ce que le beau 
+en mathématiques. Donc, on va faire un épisode  
+[00:00:13] un peu hors série avec un invité extrêmement 
+spécial sur le sujet. C'est parti dans la French.
+[00:00:34] Pour ceux qui n'ont pas pu assister à la journée 
+du 3 décembre à la conférence à la French, ah  
+[00:00:39] c'est dommage, mais on a un cadeau pour vous. On 
+a tout filmé et on va tout ressortir afin de vous  
+[00:00:43] permettre de revivre les moments que vous avez 
+raté, auxquels vous n'avez pas pu assister. Et  
+[00:00:48] ça c'est notre cadeau. C'est à la French. Allez, 
+on retourne à l'épisode. Vous êtes dans la French  
+[00:00:52] et là, on va faire un épisode un peu spécial sur 
+un sujet dont on parle énormément dans les médias  
+[00:00:56] en ce moment. On va essayer de le dégrossir, de 
+le débunker, on va essayer de comprendre un peu  
+[00:01:00] ce qui se passe. On va pas forcément se mettre 
+au niveau des médias traditionnels. On va rester  
+[00:01:03] à la French avec bah un expert du sujet, enfin 
+vraiment l'une des personnes qui est le top au  
+[00:01:08] top au top mondial he JB. On est d'accord que là 
+c'est du haut niveau là là tu peux pas dire expert  
+[00:01:12] ou enfin tu vois là tu es dans le niveau. OK, on 
+tape tout en haut, on commence par le top je sais  
+[00:01:18] pas min max mat. directement, tu vois là on est 
+vraiment sur moi, j'ai l'habitude de la French,  
+[00:01:23] moi. Euh, on avait on a au niveau math, on avait 
+eu je pense que ouais, je pense que de nous trois,  
+[00:01:27] je suis le moins solide en math. Ouais, mais 
+parce que en fait, j'ai j'ai malheureusement  
+[00:01:32] dans ma carrière, j'en ai eu besoin pas souvent. 
+J'ai plus parce que j'ai plus besoin d'ingénierie  
+[00:01:37] que de math. Oh là là. Et c'est un et je veux 
+que je te dise, c'est un je vous dis c'est un  
+[00:01:41] de mes grands regrets parce que du coup, j'ai 
+pas ce réflexe. Ouais. Et du coup, je me fais  
+[00:01:45] mettre la pilule par des gens qui l'ont pour 
+te voir comment tuattaques le problème en mode  
+[00:01:48] je vais je vais coder, je vais y aller. En fait, 
+tu fais peut-être des maths dans sans le savoir.  
+[00:01:52] Moi je pense que c'est tout l'intitulé. Tu vois, 
+j' faire plus de 3D pour justement pousser ce ce  
+[00:01:59] petit flex dans mon métier quoi. Et ben justement, 
+on va en parler parce qu'il y a eu énormément de  
+[00:02:03] sujet sur l'IA, les maths, les découvertes, 
+les preuves, la compréhension et pour ça,  
+[00:02:07] on a un invité exceptionnel qu'on est extrêmement 
+ravi d'avoir qui est Hugo Duminil copain.
+[00:02:18] Salut Hugo. Et moi. Salut. Tu vas bien ? 
+Super bien. Ravi d'être là. Et ben écoute,  
+[00:02:23] on est ravi de t'avoir. L'idée c'est comme on 
+t'a dit, on va pouvoir parler de math ici. On va  
+[00:02:27] pouvoir parler du métier de chercheur en math. Tu 
+as fait un super livre de l'autre côté du tableau  
+[00:02:31] noir. Alors déjà qui est super cool parce que la 
+la couverture est incroyable euh parce que vous  
+[00:02:36] le sentez pas mais on a l'impression de toucher 
+un tableau. Fantastique. Et on a l'impression  
+[00:02:40] d'avoir la cré sur les mains. D'ailleurs, 
+est-ce que si tu mets de la cré sur le livre,  
+[00:02:44] il se passe quoi Et ben figure-toi que les 
+potes mathématiciens à qui j'offre ce ce  
+[00:02:49] bouquin sont complètement en panique parce que 
+puisqu'ils ont eux-mêmes de la cris sur les mains,  
+[00:02:53] ils ne savent vraiment pas si c'est fait exprès. 
+Céit eux désolé, on le voit pas. Je sais pas si  
+[00:02:58] on le voit à la à la truc mais c'est enfin de 
+à l'œil nu c'est mais presque dérangeant. J'ai  
+[00:03:03] vraiment l'impression que là il y avait du touch. 
+Tu l'as touché ? Non non mais surtout le le truc  
+[00:03:09] de la Ah c'est génial et c'est l'éditeur qui m'a 
+dit qui a pensé à ça. Ils ont pas trop galéré à  
+[00:03:14] fabriquer le bouquin. Excuse-moi de pas parler. 
+Ils ont Je pense que c'était en fait pas facile  
+[00:03:18] parce que rien que les découpes automatiques et 
+tout sur un un matériau comme ça matériau il est  
+[00:03:22] fait cré là. Il est il est il est trou ils m'ont 
+tellement fait paniquer parce qu'en août ils m'ont  
+[00:03:27] dit moi je l'avais pas vu quoi. Ils m'ont dit 
+ouais on a on l'a reçu. Enfin c'est étonnant.  
+[00:03:34] Alors quand vous avez passé 3 ans à 
+écrire un bouquin et que l'éditeur  
+[00:03:37] vous dit "Ouais c'est étonnant, vous 
+êtes pas tellement bien personne vach
+[00:03:45] et je t'avoue que donc je l'ai commandé, je l'ai 
+reçu, je fais merde, ils m'ont envoyé un panneur,  
+[00:03:48] ils m'ont envoyé un un docas." Voilà, donc en 
+fait c'est un effet d'occase. Ouais mais mais en  
+[00:03:53] tout cas non c'est cool. Et d'ailleurs j'ai une 
+question avant de démarrer qui est un peu bête.  
+[00:03:56] Pourquoi on écrit encore sur des tableaux noirs 
+dans les universités, dans les mathématiciens ? On  
+[00:04:01] n pas trouvé une techno mieux que ça depuis mais 
+c'est la meilleure technologie du monde parce  
+[00:04:04] qu'en fait un truc qui est hyper important en math 
+c'est que on se plante tout le temps. Faut juste  
+[00:04:09] comprendre qu'un mathématicien professionnel comme 
+n'importe quelle personne quand elle fait des  
+[00:04:14] quand elle fait des maths, on est tout le temps 
+en train de se rater, de faire des erreurs et  
+[00:04:18] cetera. Or le tableau noir c'est vraiment l'objet 
+où vous pouvez écrire, effacer, réécrire, effacer.  
+[00:04:24] Et c'est aussi un un objet qu'on peut partager. Je 
+pense que vous l'avez tous vu dans le truc quand  
+[00:04:31] vous êtes face à un tableau blanc, face à un grand 
+truc vertical, tu peux avoir quatre personnes qui  
+[00:04:35] vont venir collaborer, échanger sans guirlandais. 
+Bah c'est la même chose pour le tableau noir. Donc  
+[00:04:42] c'est un truc qui ne disparaîtra jamais. C'est 
+c'est assez fascinant ce que tu dis parce que  
+[00:04:48] je connu dans ma jeunesse quoi euh bah à l'école 
+simplement, on avait des tableaux noirs et puis tu  
+[00:04:53] sais quand tu le pire c'était quand tu écrivais 
+au tableau tu sais le tableau était mouillé.  
+[00:04:57] Ah c'était quelle horreur ! Tu vois la défuta 
+était là genre le premier qui passa le tableau,  
+[00:05:01] c'était l'enfer tu vois. Et euh et après 
+maintenant bon bah tu vois les tableaux  
+[00:05:04] blanc maintenant tu sais au feutre. Ouais mais 
+attends regarde ton tableau blanc au feutre en  
+[00:05:10] fait tu as combien de fois tu arrives ton Vedda 
+il marche pas ça truc tu le jettes en dénervement  
+[00:05:14] alors que la crée ça marcheou. Ouais mais tu as 
+connu tu sais quand tu es avec le petit bout de  
+[00:05:18] cré et tu es là tu vois. Non mais par contre il 
+y a par contre je suis je je je serais curieux de  
+[00:05:22] savoir ton impression. Il y a un maintenant que tu 
+en parles là je je le ressens. Il y a quand même  
+[00:05:26] un rapport à l'ardoise. Il y a un rapport au truc 
+de l'ordre du tactile. Ouais. Qui est quand même  
+[00:05:33] extrêmement particulier. Il y a même un passage 
+dans le livre exactement là-dessus en fait sur  
+[00:05:38] ce rapport presque charnel en tout cas physique 
+avec le son aussi en fait. Exactement. Et donc  
+[00:05:45] c'est quelque chose qui presque te te met dans une 
+espèce de d'autohypnose juste tu sors du quotidien  
+[00:05:52] et ça t'aide au niveau créativité. En fait c'est 
+extrêmement efficace. envie de mais nous euh enfin  
+[00:05:58] moi je je vois he je passe de plus en plus de 
+temps devant un tableau blanc en fait alors pas  
+[00:06:02] de noir parce que c'est un peu plus compliqué 
+à c'est c'est le niveau d'audessus en plus
+[00:06:11] non mais tu sais en fait c'est pas ça c'est que 
+surtout ça te salifite alors que au moins lever  
+[00:06:14] les dates alors attends alors du coup et sur cette 
+partie là il y a presque aussi un rapport avec la  
+[00:06:19] main pleine de pleine de cré quoi. Tu mets les 
+de mains dedans quoi. Ouais ouais nous on n pas  
+[00:06:23] besoin de badger en matin si tu vérifies juste 
+les mains des gens quand il sort mais tu vois  
+[00:06:27] même le prologue tu vois un tableau première 
+phrase tu vois inky pit un tableau noir de 3  
+[00:06:30] m/ de sa surface est saturée d'inscription comme 
+si la taille n'avait pas suffi à contenir toutes  
+[00:06:34] les idées venu y chercher le refuge tu vois face 
+visible d'un monde qui semble obéir à d'autres  
+[00:06:38] règles comme celui de l'autre côté du miroir on 
+devine un peu à peu sa logique s jamais venir  
+[00:06:41] à bout vraiment même déjà le prologue c'est 
+très poétique. Voilà, il y a ce côté et moi  
+[00:06:44] je me rappelle à l'université des tableaux 
+déjà ils font 7 m de long de il et toi tu es  
+[00:06:51] derrière envoie donc voilà donc et pourquoi 
+crois-tu que j'ai fait ce métier ? J'avais  
+[00:06:55] envie d'envoyer just envie hein. Moi ça me donne 
+envie d'acheter un tableau noir. Euh non Steve,  
+[00:06:59] on t'a déjà dit toi tu achètes de l'électronique, 
+arrête d'acheter des chose. Alors le vrai tableau,  
+[00:07:04] le celui vraiment du champion, c'est celui 
+qui va jusqu'en bas. C'est le tout auteur.  
+[00:07:09] Ah c'est génial. collé au mur tout auteur là du 
+coup tu es par terre et tout mais et justement  
+[00:07:15] des fois tu es tu es par terre en plus quand 
+quand tuas un enfant qui arrive il y a un vrai  
+[00:07:19] truc parce que je réalise aussi que maintenant 
+tu sais il y a bah l'apprentissage se fait sur  
+[00:07:25] écran en fait tu vois même si un tableau virtuel 
+ils en reviennent heen reviens tous les trucs de  
+[00:07:29] tableau smart tableau et machin truc lavage 
+de la Suède ils ont mis tout le monde sur  
+[00:07:35] sur tablette il y a 7 ans 8 ans ils sont revenus 
+complets ils sont revenus voilà le tableau noir  
+[00:07:41] sur ta feuille. Puis même le c'est bon, je 
+vendu et je suis convaincu je vais commander  
+[00:07:47] ça qui était fier de faire un beau cercle tu 
+sais. Ah c'est Joto, tu sais vraiment tu sais  
+[00:07:52] avec vraiment le g Ouais mais sauf qu'il fait 
+pas sur un tableau blanc noir joto il fait sur  
+[00:07:56] une fresque comme ça avec un pinceau on pas le 
+même mais là tu soullignes un truc qui est hyper  
+[00:08:00] vrai aussi c'est que l'écriture sur tableau 
+est un petit peu plus lente et tu prends plus  
+[00:08:05] de temps en fait par exemple les exposés moi tu 
+me fais un exposé sur slide avec des beamers qui  
+[00:08:11] qui changent toutes les de minutes. C'est pas ma 
+vitesse de pensée en fait, je vais pas assez vite,  
+[00:08:16] c'est trop rapide. Tandis que quand c'est écrit 
+au tableau noir, que la personne prend du temps  
+[00:08:21] à justement écrire avec élégance, faire son 
+son beau cercle et cetera, en fait ça laisse  
+[00:08:27] le temps à la personne qui écoute de s'approprier 
+la chose. C'est une des choses dont on parle dans  
+[00:08:32] dans le livre. Le le processus d'appropriation 
+d'une idée, il est très lent en fait humainement.  
+[00:08:38] Et je vous conseille, il y a des vidéos 
+de Cédric Villani qui écrit au tableau qui  
+[00:08:42] fait des démonstrations et dessous il y a marqué 
+"French ASMR math démonstration". C'est incroyable  
+[00:08:48] ça. Et les mec parlent même pas français, 
+juste ils entendent du français. Ça c'est  
+[00:08:51] un de mes grands regrets, c'est que apparemment 
+ma voix est trop pour ça. Mais ouais, tu sais,  
+[00:08:59] il fait beaucoup le et c'est quoi ? Il raconte 
+il raconte il décrit une démonstration il fait  
+[00:09:04] une démo pendant 5h non mais c'est un cours normal 
+c'est un cours normal non mais c'est French ASMR  
+[00:09:11] et les mecs parlent même pas français juste 
+recyclé pour faire de la la notion synthétique
+[00:09:23] implique automatiquement une régularité mais 
+du coup il y a aussi un autre truc c'est que  
+[00:09:28] je je remarque en fait c'est ça me facile. Ça 
+y est, je suis matrixé. C'est que à la créie,  
+[00:09:33] tu écris avec l'épaule, enfin le bras, alors qu'au 
+tableau noir, tu écris avec les doigts. C'est  
+[00:09:39] tu écris comme si tu écris sur une feuille 
+plus grand. Certes, en fait la différence,  
+[00:09:42] c'est pareil, il y a aussi un rapport au mouvement 
+qui est pas le même, mais tu tu regardas en fait  
+[00:09:46] quand tu écris quand tu écris, tu écris à plat et 
+en fait écrire comme ça en fait tu es plus lent en  
+[00:09:51] fait toujours parce que tu as pas été habitué et 
+surtout parce que tu as pas d'appui tu vois. Tu  
+[00:09:54] là tuas tu appuies en fait tu as ton coup de cap 
+c'est les c'est les doigts qui alors que là sur la  
+[00:09:59] crè c'est vraiment le bras entier c'est c'est il y 
+a une forme de chorégraphie de ça c'est incroyable  
+[00:10:04] et la crée c'est un très bon projectile quand les 
+étudiants il écoutent pas ça ça on m'a dit de pas  
+[00:10:09] le dire dans la gueule c'était à la French de 
+l'autre côté du tableau noir on a parlé de du  
+[00:10:14] tableau non mais en tout cas voilà bon c'est cool 
+juste pour la peire et mais ce qui à l'intérieur  
+[00:10:17] c'est intéressant aussi le sujet les maths 
+qu'est-ce que c'est le métier de chercheur parce  
+[00:10:21] que justement au début tu tu expliques que euh on 
+a on a on fait des on fait des maths à l'école,  
+[00:10:28] mais c'est au final c'est pas les maths que vous 
+vous faites en recherche, c'est pas les maths  
+[00:10:33] qu'on fait à l'université ou après. Et euh et et 
+ça fait un il y a une grande euh incompréhension  
+[00:10:39] de la société avec les maths. Ouais, exactement. 
+C'estàd que on part du constat que la société  
+[00:10:46] quand elle parle de mathou elle part que de sa 
+dimension formelle, c'est-à-dire les formules  
+[00:10:51] écrites, les symboles, les choses. Et c'est et 
+ça ça fait peur à beaucoup de nos concitoyens et  
+[00:10:56] concitoyennes parce que ils voient ça, ils sont 
+là ah les maths, moi je détestais ah le sinus,  
+[00:11:00] le cosinus Pythagore machin. Et on nous ce qu'on 
+a voulu faire parce que c'est un livre que j'ai  
+[00:11:05] coécrit avec un un psychologue spécialiste du 
+développement donc qui est universitaire et  
+[00:11:12] l'idée c'était qu'on voulait expliquer que il y 
+a cette dimension formelle des maths mais il y a  
+[00:11:17] une dimension très incarnée des mathématiques qui 
+est en fait les maths que toi tu as dans ta tête  
+[00:11:22] les maths que toi tu as dans ta tête les mates 
+que moi j'ai dans ma tête et que ces math là  
+[00:11:26] elles sont souvent très visuelles, elles sont très 
+intuitives et moi j'ai eu de la chance d'avoir des  
+[00:11:32] très très bons mon prof de math et ils t'ont donné 
+cette idée là déjà et en fait moi j'avais un prof  
+[00:11:36] de math qui à chaque fois qu'il commençait euh 
+donc c'était un j'ai eu un très très bon prof  
+[00:11:40] de math en 4e et un très très bon en seconde et 
+sauf qu'on se souvienne de nos profs de mat je me  
+[00:11:45] souviens non peut-être en première mais prof de 4e 
+à chaque fois qu'il commençait un nouveau truc il  
+[00:11:49] y a plein de géométrie en et il disait voilà dans 
+la vie de tous les jours à quoi ça va vous servir  
+[00:11:53] ou voilà regardez toi et c'est tu vois c'était 
+le fameux truc regardez dans la nature où est-ce  
+[00:11:58] que vous trouvez des rectangles et maintenant 
+regardez autour de vous les humain ils adorent  
+[00:12:02] les rectangles. rectangle et et tu vois et en fait 
+bah en fait après il te raconte le découpage des  
+[00:12:06] rectangles et cetera mais en fait il t'a raconté 
+il a commencé tu vois il te parle tu vois de de  
+[00:12:12] je me souviens il nous avait parlé des premières 
+équations et en fait il arrive tout de suite sur  
+[00:12:16] les colonnes les colonnes grecques et le nombre 
+d'or et là tu fais ah ouais d'accord et en fait ça  
+[00:12:19] te donne envie c'est pas juste le truc est pendu 
+et j'avais une prof en en première qui était une  
+[00:12:26] complètement complètement complètement bizarre 
+absolument génial qui bien retenu Elle était elle  
+[00:12:31] était elle était cheveux bouclés. Pas du tout. 
+En fait, elle arrivé et et tu vois tous ces tu  
+[00:12:36] vois euh au lieu d'écrire un truc simple, c'était 
+c'était autour du polé polynôme du second degré,  
+[00:12:42] tu vois. et commencé son truc comme ça et là 
+tout de suite elle te racontait une histoire  
+[00:12:46] une histoire en disant bah ça en fait ça servait 
+à ça pourquoi on avait besoin et cetera et en fait  
+[00:12:51] tout de suite tu rentres dans le truc alors que 
+bah effectivement tu as des profs de math [ __ ]  
+[00:12:55] il t'emmerde quoi c'est ça donc là c'est des 
+gens j'ai l'impression qui avaient compris que  
+[00:13:00] le processus d'apprentissage des mathématiques 
+c'est un processus qui va mobiliser bien plus  
+[00:13:05] que juste une tout petite case de ton cerveau 
+qui est la case logique et que en fait ben la  
+[00:13:11] ce qu'on nos compétences mathématiques, elles 
+sont à côté de toutes les autres compétences.  
+[00:13:16] Et quand on développe des mathématiques, 
+quand on s'améliore en mathématiques,  
+[00:13:19] on utilise des émotions, on utilise là, tu as tuas 
+tu as mentionné des exemples de la vie de tous les  
+[00:13:24] jours. Donc ça ça va être nos intuitions qu'on 
+s'est développé tout au long de notre vie. Ben,  
+[00:13:28] on va s'en servir pour apprendre des concepts de 
+math. Quand un enfant quand il apprend ce qui est  
+[00:13:32] un rectangle, bah il a en tête des rectangles. 
+Juste faites un truc, pensez à un rectangle. Je  
+[00:13:38] pens Ouais. Je parie que votre rectangle il est 
+bien à l'horizontale et à la verticale qu'il est  
+[00:13:46] un peu plus large que haut en général deux fois 
+plus large que haut. Des fois, c'est mais en  
+[00:13:51] fait l'immense majorité des gens, ils ont ce qu'on 
+appelle un prototype de rectangle et ce prototype,  
+[00:13:56] ils l'ont développé parce que dans la vie de tous 
+les jours pensé penser à un carré tu as pas pensé  
+[00:14:00] à un carré pour un carré c'est un rectangle mais 
+c'est pas un prototype. Et tu l'as pas pensé comme  
+[00:14:05] ça et puis tu l'as pas pensé comme ça, tu l'as 
+pas pensé ultra long et cetera. Donc en fait,  
+[00:14:11] on ancre notre savoir mathématique sur la vie 
+jour, nos intuitions de la vie de tous les  
+[00:14:16] jours. Donc c'est ce qu'on essayait de de montrer 
+dans le dans le livre et c'est pour ça que nos  
+[00:14:20] compétences en fait aussi étaient complémentaires 
+avec mon co-auteur Emmanuel Sander, c'est que lui  
+[00:14:24] il avait cette compétence entre guillemets méta et 
+moi j'avais ben juste la vision de l'intérieur. Je  
+[00:14:30] peux vous dire ce que c'est que de faire des maths 
+en tant que médaille fields. Et donc du coup ça  
+[00:14:35] nous a permis de créer de de voir qu'est-ce qui 
+était universel, qu'est-ce qu'on reconnaissait  
+[00:14:40] chez ma fille de 5 ans et chez moi quand je fais 
+des maths. Et donc de dresser une un panorama  
+[00:14:46] de ce que c'est que la pensée mathématique. Ça 
+change quoi d'avoir une méda ? Euh alors alors  
+[00:14:52] outre le fait que quand même bon bah c'est quand 
+même la méga hyper ultra classe tu sais j'avais  
+[00:14:57] déjà la classe avant donc c'est non mais sauf que 
+maintenant les gens ils savent que tu as la classe  
+[00:15:00] c'est quoi la différence ? un professeur, un 
+prof, un professeur de la classe de à la remise,  
+[00:15:05] il a dit enfin une seule, il était il était temps. 
+Non mais c'est ça, c'est ça, c'est tout. Non non,  
+[00:15:12] plus plus sérieusement euh franchement dans 
+la vie de tous les jours, dans mon métier,  
+[00:15:16] rien, ça n'a rien changé parce que tout 
+simplement si j'ai reçu cette médaille fil,  
+[00:15:21] c'est parce que mes travaux avaient de l'influence 
+déjà dans mon métier. Donc ça ça rien changé. Tu  
+[00:15:25] étais où ? Enfin, tu t'es dit "Oh tiens, [ __ ] ce 
+que j'ai fait, c'est c'est vraiment à ce niveau-là  
+[00:15:29] ou tuas c'est surpris ? C'est comment ça ?" Non, 
+j'étais pas surpris parce que j'ai eu le plaisir  
+[00:15:34] de on m'a dit qu donc c'est tous les 4 ans il y en 
+a quatre tous les 4 ans donc une par an et ah il y  
+[00:15:39] en a quatre tous les 4 ans. Ouais quatre tous les 
+4 ans donc c'est une par an trois fois moins que  
+[00:15:42] des prix Nobel prix Nobel en général c'est de tr 
+que c'est le prix Nobel des maths parce que Nobel  
+[00:15:48] sa femme l'aurait trompé avec un mathématicien 
+on dit on dit il dit c'est parce que c'est pas  
+[00:15:53] une chance appliquée et ensuite il y a un autre 
+prix qui est le prix Abel hein je me trompe pas  
+[00:15:57] et j'avais l'impression que la médaille field 
+il y avait il fallait avoir moins de 40 ans  
+[00:16:00] pour l'avoir. avoir moins de 40 ans exactement et 
+donc en moment de la publication au moment Ouais,  
+[00:16:06] à peu près au moment où tu la reçois et et en 2018 
+j'ai eu le bonheur on m'a annoncé que j'étais avec  
+[00:16:12] une autre personne qu'on était les deux premières 
+recalées. Ah ok donc la fois d'avant on te dit tu  
+[00:16:17] es recalé donc tu dis OK voilà donc forcément 
+les gens qui l'ont eu vont pas la ravoir au  
+[00:16:22] sens au sens tu avais été nominé ouais c'est oui 
+exactement en gros on a été classé 5 et 6e enfin  
+[00:16:28] peut-être des per Voilà exactement ouais toujours 
+voir le le cè du verre plein mais premier quand  
+[00:16:36] même. Donc en fait on t'a dit pas oui c'était 
+totalement une indiscrétion j'aurais pas du tout  
+[00:16:41] dû savoir c'était par gentillesse. La personne 
+m'a dit par gentillesse. Sauf qu'en fait ça a  
+[00:16:45] été bon bah tiens prends maintenant l'énorme poids 
+et porte-le pendant 4 ans parce que parce que tu  
+[00:16:50] sais pas si la fo d'après il y a pas non c'est 
+pas le même jury c'est pas le même donc il se  
+[00:16:54] pourrait que et puis tuas tu as quand même envie 
+que ça perturbe pas trop ta façon de faire des  
+[00:16:58] maths aussi parce que si tu commences à essayer de 
+faire te débrouiller pour vraiment optimiser pour  
+[00:17:02] avoir la médaille Fi tu vas probablement faire 
+des maths de merde. J'osais pas le dire mais que  
+[00:17:06] tu dis ça va très bien. Et donc du coup pendant 
+4 ans, j'ai été un petit peu Ouais. c'était pas  
+[00:17:11] très très agréable. Voilà. Et ça change quelque 
+chose aujourd'hui. Et donc oui donc pour le métier  
+[00:17:15] pas tant que ça mais par contre c'est clair que 
+au niveau visibilité médiatique en bandeau et  
+[00:17:21] cetera enlevé le bandeau parce que voilà j'ai je 
+l'ai lu donc il y a plus le bandeau mais quand il  
+[00:17:25] y avait un bandeau il y a marqué l écrit par la 
+médaille field tu vois ça ça joue ou non non ça  
+[00:17:29] change ça permet de voir Macron ça permet de voir 
+voilà c'est ça ça ça ça ça change un petit peu la  
+[00:17:34] claque des pinces des bises je fais plein de plein 
+de mes petites question moi j'ai une question en  
+[00:17:39] fait c'est une question un peu désolé d'être 
+franco-français mais j'ai l'impression quand  
+[00:17:43] même qu'il y a une tradition assez forte de 
+de Mattheux. J'ai l'impression qu'il y a quand  
+[00:17:46] même beaucoup de très bons Mattheux français. 
+Je parle évidemment des médailles field comme  
+[00:17:53] toi ou Vilani. On parle Ser qui est quand même 
+considéré enfin c'est il a une production il a eu  
+[00:17:59] la médaille FS le plus jeune à avoir la médaille 
+Fit le premier prix belle. Je pense que il a une  
+[00:18:06] quantité mais surtout j'ai l'impression qu'il 
+a 100 ans il flex il a 100 ans, il continue à  
+[00:18:09] produire des trucs. Il encore en France on est sur 
+représenté hein dans très largement. Qu'est-ce qui  
+[00:18:16] est très largement qu'est-ce qui est en pourquoi à 
+quoi c'est dû ? Est-ce qu'on va le garder ? Parce  
+[00:18:20] que là on voit la France qui est en train de se 
+péter la gueule dans tous les trucs FISAour. On  
+[00:18:24] va tous mourir et cetera bl. C'est c'est quoi 
+ta vision sur la place de la France ? Ouais  
+[00:18:30] exactement. Les maths à la French. Je pense que 
+il y a euh c'est décorrélé hein. C'est pas parce  
+[00:18:35] qu'il y a Mbappé et français que je joue bien au 
+foot. Euh j'aime bien jou au foot. Je joue super  
+[00:18:40] mal au foot. Ça les tu vois les ça va avec ta 
+fille de 50 tu arrives. Il y a que les coup francs  
+[00:18:45] pour quelques années encore le dessin. Je commence 
+à perdre pied mais il y a que les coup francs,  
+[00:18:49] ils modélisent les courbes c'est tout quoi. Moi 
+je je chuchote aux oreilles des gens. Je utilis la  
+[00:18:55] percation pour envoyer en dimension 8 le ballon et 
+rentre dans le dans par l'arrière. Je te garantis  
+[00:19:01] que ça n'arrivera pas. Bon bref. Non mais il y 
+a une décorrélation entre ce qu'on veut faire à  
+[00:19:07] l'école, c'est-à-dire juste enseigner le plus de 
+math et le plus de compétences mathématiques aux  
+[00:19:13] gens pour que ça les aide dans leur vie de tous 
+les jours, dans leur métier et cetera. Et ce qui  
+[00:19:17] va se passer pour les tout ou meilleurs qui d'un 
+certain point de vue euh bénéficie même pas tant  
+[00:19:23] que ça du système scolaire. En fait, c'est presque 
+des trucs en parallèle parce que c'est des gens  
+[00:19:27] dont les maths étaient la passion essentiellement. 
+Euh moi je suis un petit peu, j'étais pas comme  
+[00:19:31] ça mais beaucoup de mes collègues, je veux dire 
+depuis qu'ils ont 11 10 ans, ils savent qu'ils  
+[00:19:36] veulent faire des math. Ils étaient passionnés 
+par ça. Donc le système pas toujours, mais en  
+[00:19:42] tout cas souvent ça allait quand même. Et le le 
+système scolaire joue un rôle mais complètement  
+[00:19:47] annexe. Donc pour ces gens-là, ce qui peut-être 
+explique quand même le fait queil y ait qu'il  
+[00:19:52] y ait une réussite particulière en France, c'est 
+déjà il y a une tradition. OK. Et cette tradition,  
+[00:19:56] il y a pas de raison qu'elle qu'elle perde. Donc 
+on peut toujours continuer à la Il y a quand même  
+[00:20:00] le système des classes préparatoires écoles 
+et les grandes école. Ouais, j'en ai fait les  
+[00:20:04] math qui en fait c'est vrai fait beaucoup de 20 
+au concours ? Moi j'ai eu plusieurs concours où  
+[00:20:08] j'ai eu 20 effectivement en math mais il a pas 
+eu 20 bac. Mais il a pas eu 20 bac. Mais non,  
+[00:20:13] mais en fait moi j'ai découvert moi j'étais j'ai 
+moi alors mais moi c'est très très personnel, je  
+[00:20:17] pas pas moi en fait j'ai j'ai vraiment découvert 
+les maths en prépa, c'est qu'en fait il y a un  
+[00:20:24] moment où tu me donnerais presque envie tu vois. 
+Franchement je suis je sais pas si un syndrome de  
+[00:20:29] Stockholm et j'avais un prof en en 2è année en 
+en 2è année de prépa qui s'appelait Termination  
+[00:20:35] qu'on appelait Terminator back of course et qui 
+et qui te faisait passer au tableau noir par ordre  
+[00:20:44] alphabétique et il te posait des questions. tu 
+avais toute la classe qui te regardait et si tu  
+[00:20:49] répondais pas à la seconde, tu dégageais, tu te 
+prenais toutes les 15 secondes et tu essayais de  
+[00:20:52] rester et puis tu savais pas parce que c'est quand 
+même un vrai bon syndrome de Stockholm quand même  
+[00:20:57] survival c'est le mode survival faut vivre le plus 
+longtemps possible ça et j'ai adoré enf j'ai adoré  
+[00:21:02] parce qu'en fait à partir enfin tu vois le moment 
+où tu comprends ce que c'est une fonction continue  
+[00:21:07] et ce que c'est une dérivée dans la vraie vie 
+et puis quand tu arrives sur ces [ __ ] d'espace  
+[00:21:11] vectoriels et cetera, tu comprends comprends 
+que c'est une Oui, c'est un truc comment tu as  
+[00:21:17] réussi à Moi, j'ai eu un problème. J'adorais 
+les maths. Euh, j'adore les maths, mais j'ai  
+[00:21:23] toujours eu si tu veux cette cette appétence pour 
+le fait de les de les al je vais pas dire le mot,  
+[00:21:26] mais en tout cas incarner, de les ancrer quoi. 
+Et donc moi, mon ma matière préférée, c'était  
+[00:21:32] la physique appliquée. Tu vois, donc en fait on en 
+math on faisait des maths et en physique appliqué  
+[00:21:37] on faisait des maths du coup appliqué à la 
+physique et surtout on tu vois moi j'ai vachement  
+[00:21:43] hésité entre physique et math exactement pour ça 
+c'est-à-dire le math avec le côté intellectuel  
+[00:21:50] quand même d'avoir la preuve finale qui 
+est parfaite qui va qui reste et puis la  
+[00:21:55] physique où tu essayes de comprendre le monde qui 
+t'entoure. J'avais vraiment les j'hésitais aussi  
+[00:22:00] entre les deux mais tu vois moi j'étais j'étais 
+physique moi j'aimais l'élect l'électricité donc  
+[00:22:06] j'étais physicien d' ma prépa ma prépa j'ai fait 
+PC tu vois donc j'ai fait physique chimie c'était  
+[00:22:12] évident tu vois ça me semblait évident et après 
+j'ai fait PSI et je me suis fait engueuler par  
+[00:22:16] mes profs parce que mais tu vois j'ai aimé j'ai 
+j'avais un j'avais j'ai j'ai eu un oral à l'en  
+[00:22:24] qui s'appelait Cachant donc s'appelle Ors et qui 
+était le même que l'X parce que tu vois c'était  
+[00:22:28] l'oral. J'ai eu un j'ai eu un truc sur des sur un 
+espace vectoriel de matrice triangulaire et cetera  
+[00:22:35] et je me suis fait mais massacrer. J'ai adoré. 
+Bon là on commence à avoir un petit pattern et  
+[00:22:41] non mais en fait en fait c'était beau et à la fin 
+je lu dis bon et cetera. Il me dit bon bah c'est  
+[00:22:44] la fin quoi. Il arrête le truc il me dit tu en 
+pensais quoi ? faire ouais mais je me suis senti  
+[00:22:47] c'était agréable en fait j'ai franchement ça m'a 
+fait ouvert des trucs et je et moi ça m'a aidé à  
+[00:22:52] conceptualiser les trucs dans la vraie vie mais je 
+pense que c'est dû aussi avec mes profs qui est en  
+[00:22:56] 4e en seconde dont je t'ai parlé tout à l'heure 
+qui m'ont donné envie de te dire mais en fait  
+[00:23:01] c'est utile et en fait aujourd'hui les trucs que 
+moi ce qui m'a aidé pas mal c'est tout ce qui a  
+[00:23:06] été un peu ce qu'on appelait les maths modernes tu 
+vois les spaces vectoriel monde les les manipoles  
+[00:23:13] les trucs comme ça les espaces de langland en En 
+fait, bah moi ça me parle encore en informatique  
+[00:23:18] aujourd'hui, tu vois. Et donc moi j'ai aimé ça 
+mais [ __ ] c'était au lycée c'était enfin c'était  
+[00:23:24] pas moi aussi ça été hyper ça a été hyper tardif 
+aussi pour moi. D'ailleurs j'ai pas eu vin au bac  
+[00:23:29] et j'ai eu 20 au épreuves de concours. un truc 
+de cheveux frisé. Voilà. Mais mais effectivement,  
+[00:23:35] ça a été assez tardif et euh et parce que j'avais 
+aussi une hésitation avec la physique et en gros  
+[00:23:41] en entrant à l'école normale après j'ai vu les je 
+veux dire les extraterrestres qui étaient autour  
+[00:23:47] de moi. J'ai fait w je peux pas faire math et 
+physique, c'est il faut que je choisisse. Et  
+[00:23:51] donc j'ai choisi math. Mais j'ai trouvé un 
+domaine derrière qui est en fait exactement  
+[00:23:56] l'interface des maths et de la physique la tous 
+ces trucs de de modélisation. du monde réel. Bah  
+[00:24:03] en fait moi j'étudie ça de façon théorique mais 
+il y a des gens de l'autre côté qui étudient ça  
+[00:24:08] pour faire des matériaux pour faire donc voilà. 
+Ouais. Et donc donc justement parce que dans le  
+[00:24:13] livre ce qui est intéressant c'est que tu parles 
+de ton métier de chercheur de la recherche en math  
+[00:24:17] que c'est pas les mêmes que ce qu'on apprend 
+à l'école he c'est pas juste ou du calcul. On  
+[00:24:20] pense souvent que les math c'est que du calcul. 
+Il y a un aspect intuition et il y a vraiment  
+[00:24:24] deux outils qui sont extrêmement puissants, 
+c'est l'analogie et l'abstraction quoi. C'est  
+[00:24:28] vraiment de c'est de manière de de voir quoi. 
+L'analogie c'est le mécanisme psychologique qui  
+[00:24:34] soutend quasiment toute notre pensée en fait que 
+qu'elle soit mathématique ou non. Absolument. On  
+[00:24:39] fonctionne par analogie avant de fonctionner par 
+logique. Et d'un certain point de vue, les maths,  
+[00:24:46] c'est la la synergie entre l'analogie 
+et le logique et l'abstraction nî de ça.  
+[00:24:52] Pourquoi ? Parce que dans la vie de tous les 
+jours, l'analogie, plus on fait des analogies,  
+[00:24:59] plus on monte en niveau d'abstraction avec ces 
+analogies, plus on a du flou. Ouais. Si on vivait  
+[00:25:04] que avec si si on désignait tous les objets comme 
+étant des trucs, on aurait un petit problème dans  
+[00:25:10] la vie de tous les jours à communiquer. Donc on 
+monte en abstraction mais les choses deviennent  
+[00:25:15] ben flou, bizarre, pas bien définis. Donc les 
+maths, puisque elles elles font attention tout  
+[00:25:22] le temps à la logique et au formalisme qu'il 
+faut que les choses soient bien définies,  
+[00:25:27] ça permet de rendre rigoureuses les analogies. 
+Donc je sais pas, tu vas avoir certains objets  
+[00:25:32] qui se comportent de la même façon. Qu'est-ce 
+que tu fais ? Tu dis bah l'analogie que moi je  
+[00:25:36] vois entre ces objets, bah je vais en fait dire 
+tous ces objets ce sont des fonctions par exemple  
+[00:25:42] ou ce sont des groupes. Je vais introduire une 
+définition qui décrit exactement cette analogie  
+[00:25:48] et comme ça je vais pouvoir monter en abstraction 
+sans jamais perdre en précision. C'est pour ça que  
+[00:25:56] on se rend pas compte mais le nombre c'est quelque 
+chose de très abstrait de dire que une tasse c'est  
+[00:26:02] comme un enfant ou c'est comme un arbre. Ben le 
+1 là-dedans dira il y a un truc commun, c'est un  
+[00:26:10] et je vais en faire un objet à part entière plus 
+abstrait. Ça c'est rendre rigoureux une analogie  
+[00:26:20] naturelle. Ça veut dire que mécaniquement quand 
+tu mes en abstraction tout est un surensemble des  
+[00:26:25] sous-ensembles. Exactement. C'est ça. C'estàd 
+que c'est la contrainte quoi entre guillemets.  
+[00:26:29] C'est ça. Et donc ce qui est en dessous deviennent 
+des exemples des prototypes. Voilà. Voilà. C'est  
+[00:26:35] ça. Après la hiérarchie peut être hyper bizarre he 
+dans le sens qu'un meuble enfin un piano peut être  
+[00:26:40] un meuble. Exactement. Il peut c'est pas du tout 
+faut pas voir ça juste comme un arbre. Ça peut  
+[00:26:45] partir dans tous les sens, faire se rejoindre mais 
+en fonction du sujet de du moment, bah je sais  
+[00:26:53] pas, un piano va être un meuble au lieu d'être un 
+instrument. Et justement, tu parles, vous parlez  
+[00:26:57] du formalisme au début du livre, le premier tiers, 
+il y a une partie sur le formalisme qui disait que  
+[00:27:01] vous les mathématiciens, le formalisme justement 
+pour pouvoir construire par analogie ou par  
+[00:27:05] abstraction, c'est extrêmement important. Tu vois 
+nous on va dire pour le langage quoi, tu sais dans  
+[00:27:09] je sais pas en biologie invertébré mais tu vois 
+un ornitor qui est qui a un mammifère qui pont  
+[00:27:14] des œufs. Bon c'est pas grave, c'est une exception 
+pour vous. Les mathématiciens, c'est très grave.  
+[00:27:18] Exactement. C'estàd qu' il justement pour pouvoir 
+bénéficier des deux, il faut pas rester dans la  
+[00:27:25] définition floue. Et dans la nature, dans la vie 
+de tous les jours, c'est compliqué. Je veux dire,  
+[00:27:30] aller définir un chien avec des S et seulement si. 
+C'est quoi un chien dans ce cas ? Dans ton cas,  
+[00:27:34] c'est ta réponse c'est de rajouter une dimension 
+et puis voilà. dans cette dimension ça retrouve  
+[00:27:42] Ouais, c'est ça exactement de rajouter le concept 
+de chien qui c'est bon on tombe sur vraiment en  
+[00:27:47] fait dans le monde mathématique il y a vraiment ce 
+besoin d'avoir des définitions précises qui vont  
+[00:27:52] nous permettre de monter sans sans moi parce 
+que ça m'a fait rire juste comme ça pour la  
+[00:27:55] définition de chien euh tu sais il y a un moment 
+il dit dans le livre bah un chien si on définit et  
+[00:27:59] si on essae bah c'est un animal mammifère à poil 
+quatre pattes museau et il disait ben ok imagine  
+[00:28:05] tu parles là-dessus bah imagine tu lui coupes une 
+patte il a plus que trois pattes il sortent de de  
+[00:28:08] la définition de chien. Donc tu dois le concept 
+de pâte il devient compliqué puis donc ensuite tu  
+[00:28:12] vas réaccepter des chats dans le truc et en fait 
+ça devient très compliqué à l'infini du coup et  
+[00:28:17] et en fait donc on on voulait faire ce livre 
+pour montrer pour avoir un espèce d'état des  
+[00:28:22] lieux de ce que c'est que la pratique humaine des 
+mathématiques à l'heure de l'IA mais on avait pas  
+[00:28:27] on voulait pas parler d'IA directement parce 
+qu'on voulait pas que ça se date rapidement.  
+[00:28:31] Ça évoluait tellement vite. Mais par exemple là 
+ce que tu viens de dire sur le chien qui fait  
+[00:28:35] ça fait sourire c'est un peu rigolo. Ah c'est 
+dur. Mais en fait, ça a été le vrai problème  
+[00:28:41] de Lia à un moment quand elle définissait tout 
+au niveau des des de des connecteurs logiques,  
+[00:28:46] c'est que elle se retrouvait avec une situation 
+où juste tu adaptes au truc juste à côté et elle  
+[00:28:52] ne sait plus rien faire parce qu'elle fonctionne 
+purement logiquement et que là bah pour elle c'est  
+[00:28:58] pas un chien. Mais alors du coup, moi j'ai j'ai 
+une question parce que c'est un c'est un sujet  
+[00:29:00] euh qui est extrêmement vivant dans mon métier 
+qui est c'est-à-dire programmer des puces euh des  
+[00:29:06] accélérateur quoi. Hm hm. Et euh il y a un truc 
+en particulier, le mot que je cite probablement  
+[00:29:12] le plus dans la journée, c'est sémantique. 
+Et euh et c'est un peu enfin je me retrouve  
+[00:29:17] beaucoup dans ce que tu dis, c'est-à-dire euh bah 
+tu as des abstractions sémantiques si tu veux.  
+[00:29:23] Et alors la particularité dans enfin telle que 
+nous on la vit et du coup je serais très curieux  
+[00:29:28] d'avoir ton point de vue là-dessus c'est que 
+il y a de l'information qui n'existe qu'à un  
+[00:29:34] niveau sémantique en tant queinformation pure. 
+Dès qu'on va descendre, elle va être diluée dans  
+[00:29:40] les autres. Donc et donc si tu veux le sujet et 
+typiquement nous ça nous pose des problématiques  
+[00:29:46] par exemple au niveau de l'abstraction du coup 
+que si tu abstrait tout du coup tu niveles on va  
+[00:29:50] dire par le dénominateur commun. Mais donc du coup 
+toute la subtilité de l'histoire c'est d'arriver à  
+[00:29:57] abstraire ce que tu peux et à verticaliser ce que 
+tu peux ou veux pas abstraire. Mais du coup il y a  
+[00:30:01] quand même aussi une autre mais donc moi nous on 
+appelle ça l'arsenal sémantique. Ouais. Et donc  
+[00:30:05] cette manière de décrire des choses à différents 
+niveaux d'abstraction pour ceux qui font du code,  
+[00:30:09] typiquement tu peux tout écrire en assembleur 
+et puis du coup tu peux écrire tu vois un un  
+[00:30:14] serveur web en assembleur ça marche. Je veux 
+dire techniquement et puis après tout ton code  
+[00:30:17] C il devient de l'assembleur. Mais il y a des 
+informations qui n'existent qu'à des niveaux  
+[00:30:23] par exemple si on prend l'exemple de C parce que 
+c'est très facile dans l'improgrammation de dire  
+[00:30:26] bah en fait tout se vaut. Je décris les mêmes 
+choses avec différents niveaux d'abstraction  
+[00:30:30] mais finalement tout se vaut. ce qui est pas 
+en tout cas mon expérience ou la réalité.  
+[00:30:35] Et du coup la la je serais très curieux de savoir 
+dans dans ton domaine si tu veux en tout cas pour  
+[00:30:40] prendre une analogie c'est nous vraiment il y a 
+ce concept de il y a de l'information qui n'existe  
+[00:30:46] qu'à un seul niveau sémantique donc typiquement 
+voilà au niveau du meuble si tu veux qui va  
+[00:30:52] exister évidemment dans les niveau plus profond 
+mais qui va être complètement dilué et donc des  
+[00:30:56] fois quasi indissociable si tu veux des autres 
+dimensions dans lesquelles elle se et donc je sais  
+[00:31:01] pas s'il y a des concepts un peu similaires dans 
+dans ce que tu en tout cas dans la dans la méthode  
+[00:31:05] de travail, je me reconnais beaucoup dans ce que 
+tu dis. C'est-à-dire que il est hyper important  
+[00:31:10] de trouver le bon niveau d'abstraction auquel 
+travailler parce qu'effectivement trop haut,  
+[00:31:15] on a perdu, on travaille qu'avec des trucs et 
+on a aucune et trop bas, on va rester dans la  
+[00:31:21] particularité de c de toutes les situations. On va 
+regarder les différents chiens ou les différents  
+[00:31:25] meubles et on va pas voir l'unité dans le donc 
+se mettre au bon niveau d'abstraction, c'est très  
+[00:31:31] important. Et d'ailleurs, Talagran euh rappelle 
+que un des conseils qu'on lui a donné dans sa vie,  
+[00:31:36] c'est de trouver le niveau d'abstraction au-dessus 
+duquel on perd le le problème n'a plus de sens.  
+[00:31:46] D'accord. Donc c'est vraiment trouver juste 
+essayer d'essentialiser jusqu'à ce que bah là  
+[00:31:51] si je faisais plus je tu as quand même une 
+contrainte dans ce cas-là je ça me fascine  
+[00:31:56] he mais tu as quand même une contrainte du coup 
+j'imagine de comment dirais-je de de de corre de  
+[00:32:04] d'être correct c'est-à-dire de quand même pouvoir 
+tout décrire là où moins alors peut-être parce que  
+[00:32:08] c'est aussi pour des raisons pragmatiques. Nous 
+on appelle ça le partout sémantique, c'est-à-dire  
+[00:32:12] que 80 ou 90 95 % tu vas abstraire, mais les 5 
+% tu vas justement pas du tout abstraire parce  
+[00:32:18] que et alors du coup la question que je me pose un 
+peu, est-ce que moi j'ai fini parce que j'ai fait  
+[00:32:22] de la recherche pendant tu vois dans Lineria et 
+tout et on avait cette on avait toujours des fois  
+[00:32:26] des dichotomies similaires. J'ai fini par me dire 
+que c'était une sorte de vœux pieux si tu veux et  
+[00:32:33] que finalement de trouver si tu veux cet équilibre 
+parfait qui décrit tout et c'est-à-dire qui décrit  
+[00:32:39] la généralité et les particularités euh et que en 
+fait finalement le la recette du succès si tu veux  
+[00:32:47] c'était plutôt l'articulation des deux en disant 
+bah en fait c'est en fait c'est finalement tirer  
+[00:32:53] l'abstraction à l'infini alors que pragmatiquement 
+en fait il suffit juste d'articuler les deux  
+[00:32:57] correctement et là on se sort de problème et on 
+décrit le chien à trois pattes. Tu vois pour pour  
+[00:33:03] te dire en tout cas ce que ferait un mathématicien 
+ou une mathématicienne, c'est que en gros même  
+[00:33:08] quand tu as le bon niveau d'ab tu as énoncé dans 
+le bon niveau d' d'abstraction pour résoudre ce  
+[00:33:14] problème, toi tu vas te ramener à ce qu'on appelle 
+des des toy modè ou des tu vas redescendre sur des  
+[00:33:20] exemples plus précis qui sont plus concrets. Je 
+veux dire, je veux faire un truc sur les meubles,  
+[00:33:25] je vais prendre des exemples de meubles, je vais 
+analyser comment ils sont faits et cetera et à  
+[00:33:29] partir de cet apprentissage sur ces exemples, je 
+vais construire le bon parce que ce que tu dis  
+[00:33:35] c'est qu'en gros des fois, on n'a pas le le on 
+va dire le la théorie conceptuelle nécessaire,  
+[00:33:43] abstraite, nécessaire pour comprendre la chose. 
+C'est là il va falloir la construire. Comment  
+[00:33:47] on la construit ? tout simplement, on prend tous 
+ces exemples, on trouve on résout dans ces cas-là,  
+[00:33:53] dans ces différents problèmes et on va trouver 
+les analogies justement entre les résolutions,  
+[00:33:58] on va trouver les liens, les les choses 
+qui sont communes et à partir de ce commun,  
+[00:34:03] à partir de cette ressemblance, on va 
+construire la bonne théorie. Mais en fait,  
+[00:34:07] il ça demande un allerretour en fait. C'est ça 
+le truc. Ouais, c'est ça moi qui me fascine,  
+[00:34:11] c'est que euh tu perds pas l'inf enfin dans mon 
+dans mon métier quelque part, mais peut-être parce  
+[00:34:17] que aussi on est quelque part monodimensionnel, 
+quoi, c'est-à-dire qu'on monte et on descend. Euh,  
+[00:34:23] il y a à chaque fois, si tu veux, une déperdition 
+d'information par la généralisation qu' faut  
+[00:34:28] garder en tête. Ouais. Ouais. Ce qui me fascine 
+avec dans ce que tu décris, c'est que il y a pas  
+[00:34:31] de desperditions dans le sens où une fois que tu 
+as le bon concept mais pour construire ce concept  
+[00:34:37] là, il faut partir du particulier. Et est-ce que 
+ça part selon toi d'une infinité d'exemples ou  
+[00:34:44] d'une finalement euh d'une extradimensionnalité 
+? C'est-à-dire que bah en fait avec assez  
+[00:34:49] d'exemples, je peux tout décrire et donc 
+finalement bah je tends à l'infini ou est-ce  
+[00:34:53] que simplement c'est que il me manque en fait 
+je vais comme je disais tout à l'heure pour de  
+[00:34:56] la déconne mais je vais rajouter une dimension et 
+dans cette dimension bah ça projette comme il faut  
+[00:35:01] et donc on est bien selon toi. Enfin là, je te 
+demande ça de manière un peu feeling. Mais alors,  
+[00:35:06] je pense que la multiplication des exemples, il 
+y a pas besoin d'en avoir une affinité, mais la  
+[00:35:10] multiplication des exemples peut te permettre de 
+trouver à un moment donné ce truc supplémentaire,  
+[00:35:16] cette structure que tu avais raté jusque- 
+là parce que tu étais le nez dans le dans  
+[00:35:20] le guidon et que tu voyais pas les trucs. Après, 
+est-ce que j'appellerai ça une nouvelle dimension  
+[00:35:25] ou pas ? Ça va dépendre un peu de l'originalité 
+de cette chose-là. Est-ce qu'elle est vraiment  
+[00:35:29] très différente de ce qui avait été fait avant ou 
+est-ce que c'est juste solliciter quelque chose  
+[00:35:33] qui existait mais que tu avais jamais imaginé 
+utilisé dans ce contexte ? D'accord. Et juste pour  
+[00:35:38] prendre ton exemple là, est-ce que tu penses que 
+du coup cette chose que tu découvres finalement  
+[00:35:43] elle décrit, elle est comment dirais-je concrète 
+ou est-ce que c'est en fait finalement elle tend  
+[00:35:49] vers la description ? Non non, elle décrit elle 
+décrit, elle est elle est justement c'est c'est  
+[00:35:54] pas juste une idée floue de c'est pas le concept 
+de liberté9 % tu vois ce que je veux dire. Non  
+[00:36:00] non non là ça va vraiment au contraire être un 
+objet qui va être très bien défini et il aura  
+[00:36:05] euh ses descends. Alors comment tu résous euh pour 
+moi une un paradoxe qui est que il te manque que  
+[00:36:11] le contreexemple en fait comment tu résous le 
+contreexemple dans ce parce que mais parce que  
+[00:36:16] il y a pas il y a tu vois ce que je veux dire. Oui 
+oui oui, je vois. Mais en fait cet objet n'est pas  
+[00:36:22] que tu introduis n'a pas provocation de décrire 
+tout. Il va décrire il juste il concrétise une  
+[00:36:32] analogie. Il y a des trucs qui sont analogiques. 
+Du coup, on en revient à un problème de faouet  
+[00:36:38] incomplet du coup. C'est ça. Ah oui oui oui. 
+Il y a pas il y a pas de concept mathématique  
+[00:36:42] de tout enfin qui pourrait décrire tout. Il y a 
+mathématicien qui avait essayé de faire un livre  
+[00:36:47] de tout là. Le livre vous en parlez dans le livre 
+juste dans votre livre là j'ai oublié le nom.  
+[00:36:52] Essayer de tout décrire. Ah j'ai oublié le nom. 
+Ah vous en parlez un peu plus tard. Vous parlez  
+[00:36:56] d'un mathématicien qui avait essayé de faire le 
+C'est pas Hilbert. Ah oui non non mais alors ça  
+[00:36:59] c'est le livre des plus belles preuves. C'est ça 
+peut-être juste plus qui est le Proof of the Book  
+[00:37:05] qui est en fait Hos disait qu'il fallait avoir un 
+livre avec qui contenait les plus belles preuves.  
+[00:37:11] Ce qui est d'ailleurs un concept un peu enfin je 
+trouve ça joli mais en fait concrètement on a on  
+[00:37:18] a des émotions quand on lit une preuve. Il y a des 
+preuves qui nous plaisent qui vont pas plaire à la  
+[00:37:24] personne d'à côté. En fait, c'est hyper subjectif. 
+Donc chacun a son propre l pour répondre à la  
+[00:37:28] question de Non, non, non, mais vas-y, pardon. 
+En tout cas, en tout cas euh faire attention,  
+[00:37:33] c'est bien sûr que plus on monte en abstraction, 
+plus c'est englobant, mais la bonne montée en  
+[00:37:39] abstraction, c'est celle qui va distinguer en 
+montant en abstraction. Ça va quand même permettre  
+[00:37:44] de distinguer ce qui appartient. Mais comment tu 
+peux la déclarer concrète sous-entendu ? Euh bah  
+[00:37:49] l'exemple du chien à trois pattes par exemple, 
+mais dans les tuais pas prévu si tu veux ou les  
+[00:37:53] API, c'est pareil. Ouais. tu avais pas prévu 
+euh euh le chien à trois pattes et en fait ton  
+[00:37:58] abstraction qui était quote un quote correcte si 
+tu veux euh le bah devient quelque part incomplète  
+[00:38:05] et donc on dit bon bah très bien, elle décrit si 
+tu veux mais finalement le set de choses qu'elle  
+[00:38:09] décrit est lui-même incomplet aussi tu vois tu 
+vois. Oui oui oui, ça décrira pas tout. Bah dans  
+[00:38:14] ce cas-là, il faudra trouver un autre concept. 
+C'est pour ça que c'est pas un arbre. C'est pour  
+[00:38:18] ça que tu peux partir en fonction des situation. 
+C'est parce que c'est pas grave, il y aura un  
+[00:38:22] autre concept qui couvrira ce contrexemple mais 
+peut-être qu'il couvrira pas l'un de tes exemples  
+[00:38:27] parce que de ce point de vue-là, ce contreexemple 
+est analogue avec ça et ça mais pas avec ça. Et  
+[00:38:33] donc c'est sa richesse. Ça va être la richesse 
+justement d'avoir différents concept. Mais tu  
+[00:38:38] vois dans le design dans le design d'API notamment 
+dans le design de microservic donc si tu veux des  
+[00:38:42] des fonctions des fonctions informatiques si tu 
+veux qui doivent exprimer quelque chose on dit  
+[00:38:46] qu'il faut que l'interface enfin le service 
+et l'interface soi aussi plus aussi petite  
+[00:38:50] que possible mais aussi grande pour exprimer tout 
+le vocabulaire et les fonctionnalités métiers tu  
+[00:38:56] vois donc c'est faut faut assez pos exactement 
+ça c'est-à-dire suffisamment bas niveau pour  
+[00:39:01] exprimer tes problèmes suffisamment haut niveau 
+pour laisser place à l'interprét à à à tout le  
+[00:39:04] reste. Donc si tu veux, il y a un peu cet aspect. 
+Juste du coup, c'est juste que dans les API,  
+[00:39:08] on on considère que c'est c'est un but auquel on 
+tend par opposition à quelque chose de concret  
+[00:39:14] auquel on est arrivé, si tu veux. Et du coup, 
+c'est ça qui me fascine où j'essaie de raccrocher  
+[00:39:18] les wagons quoi. Oui. Mais voilà, donc dans 
+dans beaucoup de de sciences appliquées et  
+[00:39:24] dans beaucoup d'activités appliquées, une 
+approximation du concept euh parfait est  
+[00:39:30] largement suffisante pour les utilisations. Ouais, 
+d'accord. Les maths, c'est ce qu'elle apporte d'un  
+[00:39:36] certain point de vue à la société globalement, 
+c'est justement des concepts impeccables tiré au  
+[00:39:43] cordau qui bien sûr ne s'appliqueront pas à tout. 
+C'est pour ça qu'on peut pas tout euh quantifier,  
+[00:39:50] on peut pas tout euh mais au moins il y aura une 
+sécurité quand on mobilisera ces concepts-là,  
+[00:39:56] une sécurité absolue entre guillemets. Et donc ce 
+tradeoff, il est en fait intéressant, il va venir  
+[00:40:00] compléter les autres façons de penser de de l'ind 
+parce que justement moi en tout cas si on revient  
+[00:40:04] sur l'aspect un peu plus recherche mais il y a 
+une phrase de point carré j'aime bien que vous  
+[00:40:09] citez qui est croira-t-on d'autre part qu'ils ont 
+toujours marché pas à pas sans avoir la vision du  
+[00:40:13] but qu'ils voulaient atteindre ? Il a bien fallu 
+qu'il devinasse le chemin qui conduisait et pour  
+[00:40:17] cela, ils ont besoin d'un guide. Ce guide, c'est 
+d'abord l'analogie quoi. C'està-dire qu'en fait,  
+[00:40:21] en tant que chercheur, vous vous vous c'est pas 
+que de résoudre étape par étape une logique. En  
+[00:40:27] fait, il y a une intuition, il y a un but, il y 
+a une idée et ensuite on fait les outils pour le  
+[00:40:32] faire. C'est ça exactement. La logique, c'est le 
+juste l'écriture de la preuve logique, c'est comme  
+[00:40:39] la maçonnerie de votre maison. C'est de l'étape de 
+maçonnerie. Vous allez devoir effectivement mettre  
+[00:40:43] les briques les unes sur les autres. Mais avant 
+de faire ça, il faut que vous l'imaginiez cette  
+[00:40:46] maison. Il faut que vous sachiez à quoi elle va 
+ressembler. Et cette partie-là, elle est en fait  
+[00:40:52] essentiellement basé sur l'analogie. Bien sûr qui 
+vient euh utiliser des d'autres compétences et  
+[00:40:56] donc du coup en particulier votre expérience, vos 
+capacités de logique. Mais sans cette analogie,  
+[00:41:01] vous pouvez pas être créatif. Et ça c'est quelle 
+que soit la discipline en fait, quelle que soit  
+[00:41:06] euh votre spécificité, si vous voule votre 
+spécialité, si vous voulez être créatif,  
+[00:41:11] il faut développer votre capacité analogique, 
+votre capacité à faire des analogies surprenantes.  
+[00:41:18] la tête. Ça me rappelle une phrase alors c'est un 
+économiste philosophe mais de Marx qui disait "La  
+[00:41:23] différence entre l'architecte et l'abeille, c'est 
+que l'architecte a fait la ruche dans sa tête  
+[00:41:28] enfin a fait les alvéoles dans sa tête avant 
+de les faire dans la ruche." Contrairement à  
+[00:41:31] l'abeille qui le fait, tu vois. C'està dire quand 
+il y a l'humain cette capacité de conceptualiser,  
+[00:41:34] on on conceptualise, on projette ce que sera 
+la chose et ensuite on la réalise. Et dans  
+[00:41:39] cette projection, il y a vraiment encore une fois 
+cette capacité à faire c'est ça qu'on appelle la  
+[00:41:44] créativité. Est-ce que tu penses que l'abstraction 
+nît de l'analogie ? Moi je pense que l'abstraction  
+[00:41:50] est juste c'est une matérialisation, c'est le 
+résultat des analogies. Vous faites des analogies,  
+[00:41:56] vous faites des analogies et il va y avoir un 
+concept qui va en gros, on fait des analogies  
+[00:42:01] entre des des exemples, des événements, des et 
+la collection de tous les choses que vous avez  
+[00:42:10] trouvé similaires par cette analogie, vous allez 
+lui donner un nom. Là dans cette pièce, il y a  
+[00:42:17] plein de meubles et en fait je pourrais me dire 
+bon bah ça c'est un meuble, ça c'est un meuble,  
+[00:42:22] ça c'est un meuble et puis à la fin je dire bon 
+ben en fait plutôt que de parler d'une table d'une  
+[00:42:28] chaise d'une machin d'un truc, je vais introduire 
+un concept qui va me permettre le jour où il y a  
+[00:42:33] des déménageurs de leur dire généraliser quoi 
+bon vous me prenez tous les meubles. Voilà on  
+[00:42:37] généralise. Et donc ça c'est quelque chose qu'on 
+fait tout le temps. On abstrait comme on respire.  
+[00:42:41] Il y a juste l'humain abstrait comme il respire 
+et probablement les animaux aussi dans une moindre  
+[00:42:45] mesure avec moins de capacité que nous. Et en 
+gros les maths, c'est juste l'art de rendre ça  
+[00:42:52] enfin la science de l'analogie en quelque sorte 
+c'est rendre ça rigoureux. Alors comme tu l'as  
+[00:42:56] dit du coup c'est absolu donc c'est super mais par 
+contre c'est plus restreint. Enfin, je veux dire,  
+[00:43:02] on peut pas tout décrire, mais ça devient un outil 
+pour nous en tant qu'humain quand on parce que si  
+[00:43:09] demain tu te réveille en sachant pas ce qui est un 
+nombre négatif ou si tu te réveilles sans savoir  
+[00:43:14] ce qui est un deux droites parallèles, en fait, je 
+veux dire même si bon vous êtes déjà dans des dans  
+[00:43:20] des métiers qui où il y a de la mathématisation, 
+mais n'importe qui, n'importe quel humain se  
+[00:43:24] réveille demain comme ça dans notre société, il 
+sera totalement paumé. On a en fait complètement  
+[00:43:31] euh on s'est complètement approprié des concepts 
+mathématiques qui sont pas triviaux en fait,  
+[00:43:36] qui sont et justement vous en parlez d'ailleurs à 
+un moment dans le livre, je me dis mais il passe  
+[00:43:39] beaucoup de temps sur la formalisation et quand 
+j'entends toutes tes questions, je me dis bah  
+[00:43:41] en fait vous avez bien fait. On on voulait être 
+Ouais voilà sera très clair au déatiens. Mais tu  
+[00:43:46] parles de ces concepts mathématiques un peu et 
+le dans le premier chapitre là vraiment il y a  
+[00:43:51] enfin c'est même tout au début tout le et tu vous 
+dites certains mathématiciens auraient rêvé d'être  
+[00:43:57] au collège ou au lycée aujourd'hui pour avoir les 
+outils enfin tu vois leidl ou Pythagore ou Thalè  
+[00:44:04] tous ces gens-là ils connaissaient pas l'écriture 
+l'écriture arabe. Ouais. Euh c'est c'est David  
+[00:44:11] Bessis qui dit ça. Euh vous leur dites de faire 1 
+million mo- 1, il serait incapable de faire parce  
+[00:44:17] qu'en écriture euh grecque ou romaine, c'est 
+c'est avec les chiffres, c'est c'est totalement  
+[00:44:22] impossible en fait. Ils écrivaient en lett les 
+chiffres. Ils écrivaient en lettre. Et donc en  
+[00:44:25] fait, on se rend pas compte mais l'éducation nous 
+fait enjamber des millénaires de construction euh  
+[00:44:32] mathématique humaine. En fait, je pense que 
+les collégiens ou les lycéens, ils ont pas le  
+[00:44:36] niveau euh mathématique entre guillemets de 
+ces gens-là de l'époque qui faisaient quand  
+[00:44:39] même des calculs assez intéressants. Mais enfin 
+en tout cas, non mais tu vois en l'occurrence  
+[00:44:46] dans la s n'existait pas. Le chiffre égal enfin 
+le signe égal n'existait pas. Oui, tuas même pas  
+[00:44:52] les outils pour décrire ce que tu ressens. Je 
+vais être très clair. Je pense qu'ils étaient  
+[00:44:56] beaucoup moins performants en mathématiques que 
+des élèves, même pas d'ailleurs du lycée. Je pense  
+[00:45:01] que certains élèves du collège. Par contre, le 
+fait d'avoir atteint eux le niveau qu'ils avaient  
+[00:45:06] à l'époque est prob beaucoup plus impressionnant 
+que le fait que chaque français, petit français  
+[00:45:13] ou petite française arrive à savoir ce qu'est le 
+théorème de Pythagore. Bien sûr, eux, ils devaient  
+[00:45:17] partir de rien. Donc, on va dire que le l'épopée 
+intellectuelle est beaucoup plus impressionnante.  
+[00:45:22] Mais par contre en terme de niveau concret, 
+je pense que tu ferais passer Pythagore, tu le  
+[00:45:28] mettrais devant un exercice devant le brevet blanc 
+de math de je sais pas à mon avis juste il arrive  
+[00:45:34] pas, il a pas les compétences mathématiques, il 
+a pas les connaissances mathématiques. Qui ont  
+[00:45:39] avancé mais tu vois par exemple le le Signal 
+ça a 300 ans c'est ça à peu près. Enfin leire  
+[00:45:44] des jumeaux là enfin en tout cas il disait parce 
+qu'il voulait que ce soit de jumeaux. Il y a vous  
+[00:45:47] racontez dans le livre, il y a aussi le le le 
+les nombres réels euh enfin tu vois les nombres  
+[00:45:53] les nombres réels, ça a été défini rigoureusement 
+il y a 150 ans et par exemple aller au moins 2,  
+[00:46:00] parking- 2 à l'époque. Moi, je me souviens euh 
+très bien le jour où on m'a introduit euh la  
+[00:46:07] notion des nombres imaginaires et et en fait le 
+problème que ça résolvait et c'est vrai que ça  
+[00:46:12] m'a fait péter un fusible. Euh je vais pas dire 
+de l'élégance parce que j' peut-être pas équipé  
+[00:46:18] pour juger de l'élégance, mais j'ai trouvé si 
+tu veux le rebond euh hyper hyper intéressant  
+[00:46:23] parce que bah oui, il y avait là il faut bien 
+résoudre le problème et on va introduire un  
+[00:46:28] nouveau concept. Voilà, ça c'est des montées en 
+abstraction. Exactement. Et ça c'est absolument  
+[00:46:31] facile. On les voit bien hein. Je veux dire tu 
+pars des nombres entiers hein 1 2 3 4 5 Après  
+[00:46:37] tu dis mais qu'est-ce qui rate là-dedans ? Bah si 
+je prends deux et que je veux lui enlever trois,  
+[00:46:43] si j'ai que les nombres entiers, je sais pas 
+quoi faire. Donc je vais introduire les entiers  
+[00:46:47] relatifs, c'està dire les entiers qui peuvent 
+aussi être négatifs. Là, j'ai résolu ce problème  
+[00:46:51] là. Maintenant, si je fais 2 - 3, ça me donne 
+-1, pas de souci. Première étape. Deuxème étape,  
+[00:46:56] maintenant Ouais, mais j'ai envie de diviser les 
+choses. Donc si je fais si j'ai 10 et que je veux  
+[00:47:01] le découper en de facile, ça me donne 5. Mais 
+si j'ai 3 et je veux le découper en de je peux  
+[00:47:06] pas faire. Donc je vais introduire les fractions, 
+les nombres rationnels pour pouvoir faire ça tout  
+[00:47:10] le temps. Donc je vais avoir tous les rationnels 
+maintenant, les 5/10e, 123e et cetera. Puis après,  
+[00:47:19] je dis d'accord mais alors si je prends des 
+nombres des nombres rationnels, si je les  
+[00:47:25] regarde euh je peux faire des suites, je peux les 
+faire se rapprocher de plus en plus d'un truc mais  
+[00:47:32] qui existe pas comme racine 2 par exemple. Ouais, 
+je peux faire prendre des nombres rationnels qui  
+[00:47:37] se rapprochent qui se rapprochent mais j'ai ça 
+tend vers rien. Donc qu'est-ce que j'ai envie de  
+[00:47:40] faire ? J'ai envie de compléter ça en introduisant 
+les nombres réels, les fameux nombres réels. Donc  
+[00:47:46] on voit à chaque fois il y a un sens et puis 
+pour les nombres imaginaires, ben qu'est-ce  
+[00:47:50] qui se passe ? C'est la dernière étape c'est bon 
+ben √7 ça va, √1 ça va, √ pi pas de souci mais  
+[00:47:58] √ -1 ça marche pas. Bon ben, j'introduis les 
+nombres imaginaires, le nombre i au carré me  
+[00:48:06] donne-1 et j'ai donc à chaque fois on construit 
+comme ça, on monte en en pour répondre à des des  
+[00:48:12] problèmes qui sont finalement très concrets. 
+la les mathématiques, c'est pas une question  
+[00:48:18] un peu de pensée, une différence de pensée, mais 
+est-ce que tu penses que les mathématiques, pour  
+[00:48:22] reprendre l'exemple que tu parlais du rectangle, 
+est-ce que les mathématiques sont une projection  
+[00:48:27] de notre finalement de notre subjectivité euh où 
+finalement les mathématiques sont absolues ? Alors  
+[00:48:34] est-ce question de subjectivité finalement le 
+résultat à laquelle tu m'as dit je répondrai  
+[00:48:40] que en live parce que non parce que c'est une très 
+très grande question. Estce que les mathématiques  
+[00:48:45] sont inventées ou découvertes ? Et le voilà, 
+c'est ça la c'est ça la ça c'est une question  
+[00:48:51] fondamentale qui et et c'est une c'est vraiment 
+une question sur la nature des mathématiques et  
+[00:48:56] finalement c'est plus une question à poser à un 
+philosophe que à un mathématicien parce qu'en fait  
+[00:49:02] tu peux faire des maths en ignorant les deux mais 
+ce qui est assez enfin que soit ton av en fait  
+[00:49:07] beaucoup de gens je dirais que l'immense majorité 
+des mathématiciens sont platoniciens c'estàd qu'il  
+[00:49:12] pensent que ça existe en soi il y a le monde des 
+idées dans lequel il y a les maths Euh moi je suis  
+[00:49:18] pas trop comme ça. J'étais plutôt j'ai toujours 
+pensé plutôt aristotélicien donc plutôt ça sort  
+[00:49:23] de notre expérience. On a créé ça collectivement 
+et ça ça correspond à notre vision du monde. Donc  
+[00:49:30] bien sûr ça a l'air incroyablement dingue mais 
+parce que ça décrit aussi ce qu'on a envie de  
+[00:49:34] décrire. Euh ce qui est assez intéressant, donc 
+c'est très dur de de juger entre les deux euh  
+[00:49:39] mais ce qui est assez intéressant, c'est que là 
+avec l'intelligence artificielle, on va avoir  
+[00:49:43] une indication assez rigolote, c'est que je vais 
+faire une analogie quand euh j'ai petite obsession  
+[00:49:51] le mec euh pour le go ou pour les échecs, au 
+tout début, quand les ordinateurs se sont mis à  
+[00:49:58] jouer à ces choses-là, on leur a fait apprendre 
+d'abord les euh les parties jouées par des par  
+[00:50:04] Oui, on avait fait un dernier épisode avec euh et 
+là ils ont commencé à battre les humains et cetera  
+[00:50:08] et puis en fait au bout d'un moment il devenait 
+tellement fort ces machines enfin c'est devenit  
+[00:50:12] tellement simple de les faire qu'ils sont dit mais 
+on va juste leur donner les règles et elles vont  
+[00:50:17] s'entraîner sur elles-mêmes et elles vont juste 
+apprendre à jouer exactement et en fait d'un  
+[00:50:24] certain point de vue en faisant ça tu découvres 
+ce que ça fait indépendamment de l'humain sans  
+[00:50:30] être biaisé par et on peut imaginer que la même 
+chose chose pourrait arriver relativement bientôt  
+[00:50:37] avec l'intelligence artificielle. C'estàd 
+qu'aujourd'hui l'intelligence artificielle,  
+[00:50:40] elle fait toutes ces découvertes dingues 
+qu'on voit dans les journaux, mais elle se  
+[00:50:43] base sur le contenu tout sur tout le corpus 
+de textes qui ont été créés par les humains.
+[00:50:52] Mais demain, on peut juste lui dire "Bah, prenez 
+les axiomes des mathématiques, c'est-à-dire les  
+[00:50:57] les premiers énoncés élémentaires sur lesquels 
+toutes les mathématiques se basentouvrir et  
+[00:51:02] redécouvrir les maths." Et si elle reproduit 
+exactement la même chose que nous, d'un certain  
+[00:51:08] point de vue, c'est quand même une indication 
+forte qu'il y a quelque chose d'extrêmement  
+[00:51:11] universel. Ouais. Si ça a reproduit quelque 
+chose de totalement différent, à l'inverse,  
+[00:51:15] ce serait une indication forte que en fait c'était 
+une construction humaine et que le contreexemple  
+[00:51:22] que qu'on doit te citer souvent, c'est à 
+la subjectivité hein euh pour faire simple,  
+[00:51:27] c'est l'extradimensionnalité quoi. C'estàdire 
+enfin on regarde le monde en trois dimensions mais  
+[00:51:31] les maths décrivent des choses en une dimension 
+et donc est-ce que la les nè dimensions sont des  
+[00:51:35] généralisations de nos trois ou deux enfin tout 
+cas des dimensions inférieures que nous on perçoit  
+[00:51:41] ou est-ce qu'elles existent en soi et nous sommes 
+le prototype ? Oui. Alors le fait que les humains  
+[00:51:46] forcément physique le fait que les mathématiciens 
+et les mathématiciennes travaillent en n dimension  
+[00:51:51] et non pas seulement en trois dimensions. Il 
+faut pas vraiment voir ça comme ils font des  
+[00:51:57] trucs bizarres. Ils oublient que on dans notre 
+monde on est en trois ou en quatre dimensions  
+[00:52:02] si on prend le temps ou chose comme ça. Euh il y a 
+des contextes et il y a des systèmes dans lequels  
+[00:52:08] la dimension N est la dimension naturelle. Si vous 
+avez tout plein de données ou bien sû vous faites  
+[00:52:14] des tableurs avec différentes colonnes, ben vous 
+avez une dimension par colonne. Donc en fait c'est  
+[00:52:19] pas que on fait des trucs bizarres en se disant 
+mais maintenant on va travailler dans un monde  
+[00:52:23] qui est en dimension 10 juste pour l'abstraction 
+de la chose. C'est que il y a des systèmes qui  
+[00:52:28] sont naturellement mais elle n'est pas forcément 
+physique pas c'est pas la réalité physique juste  
+[00:52:33] de notre univers. Mais c'est la réalité de Mais 
+parce que un moment vous en parlez dans le livre  
+[00:52:37] mais et pour avoir assisté à quelques congrès de 
+chercheurs. Alors moi c'était plus en physique,  
+[00:52:40] physique théorique mais enfin dans les outils, 
+il y a bien sûr il y a les outils mathématiques  
+[00:52:45] mais il y a la discussion. Oui. À un moment 
+vous racontez, vous êtes dans un parc avec  
+[00:52:48] un tableau blanc et vous discutez entre vous, il 
+y a la marche tu les marches socratiques là mais  
+[00:52:53] marcher entre chercheurs et discuter. Enfin tu 
+vois ce que je veux dire c'est on on on connait  
+[00:52:57] on on a l'impression que vous êtes seul sur 
+votre tableau c'est social. Mais c'est l'une  
+[00:53:03] des composantes qu'on voulait quand même aussi 
+décrire dans le livre, c'est que effectivement on  
+[00:53:07] est des humains. Et d'ailleurs euh euh j'ai voulu 
+souligner ça lors des sorties là du 6 octobre avec  
+[00:53:15] tous ces résultats, cette espèce d'automatisation. 
+J'ai j'ai même partagé mes émotions. Alors là, ça  
+[00:53:21] a été les gens ils étaient en les masculinistes, 
+ils étaient en PLS là parce qu'ils étaient là.  
+[00:53:27] Mais comment ça à avoir des Mais non mais moi 
+je suis un humain. Je veux dire bien sûr que  
+[00:53:31] je suis passionné par ce que je fais et que de 
+voir le truc bouleverser du jour au lendemain,  
+[00:53:37] ça veut pas dire que il y aura pas bright future, 
+qu'il y aura pas ce sera pas génial dans le futur,  
+[00:53:42] mais sur le coup bien entendu, c'est hyper 
+bouleversant. Et et donc on les émotions,  
+[00:53:48] c'est en fait fondamental dans le processus 
+d'apprentissage. Nos enfants, ils apprennent  
+[00:53:53] parce que ils sont frustr frustrés, parce que ils 
+sont curieux, parce que c'est je veux dire c'est  
+[00:53:59] toutes les émotions jouent. On a ce qu'on appelle 
+les émotions épistémiques, c'est les émotions qui  
+[00:54:04] sont générées par la pensée parce que par un 
+acte de intellectuel, elle joue elles sont  
+[00:54:09] hyper importantes. Les collaborations bien sûr, 
+on est des humains, on apprend et on grandit en  
+[00:54:16] concept en en tout en interagissant avec d'autres 
+humains. Je veux dire, c'est la la le mimétisme,  
+[00:54:23] le la communication entre humains, c'est 
+beaucoup plus riche que juste le langage. Là,  
+[00:54:27] ici, on est en train de parler. Bien sûr que on 
+peut juste prendre le transcript de ce que je dis,  
+[00:54:32] mais si les gens là de l'autre côté, ils font 
+ça, il regardent juste les sous-titres, ils  
+[00:54:36] vont perdre beaucoup de la conversation parce que 
+nos nos mouvements, nos émotions, nos mouvements  
+[00:54:43] de de du visage, les micros, il y a toutes ces 
+positionnements qui font que on transmet plus.  
+[00:54:50] Donc il y a ça qui fait que c'est clair et net 
+que les mathématiques se transmettent bien mieux  
+[00:54:55] en communiquant que juste sur sur du texte. Donc 
+il y a beaucoup de collaborations et voilà tout la  
+[00:55:01] la marche parce que puisque c'est un mécanisme 
+de les mathématiques sont pas un petit mode de  
+[00:55:07] pensée complètement à part. Je me mets pas en mode 
+math comme ça le matin quand j'arrive au bureau.  
+[00:55:13] Bah bien entendu, tout ce qui va vous permettre 
+la marche, ça permet de rentrer dans cet état.  
+[00:55:18] On l'a tous ressenti. On l'a ressenti pendant 
+un footing. On cet état où voilà les choses se  
+[00:55:23] mettent et une espèce d'autohypnose, on beaucoup 
+de soucis du quotidien disparaissent et puis on  
+[00:55:29] se met à penser à quelque chose souvent hein. 
+C'est et on n pas besoin d'être mathématicien  
+[00:55:34] pour ça. Ça nous est arrivé surtout quoi. On 
+va se mettre à penser pendant des heures sur  
+[00:55:38] un petit détail mais qui à ce moment-là nous Mais 
+comment parce que parce que entre chercheurs enfin  
+[00:55:44] vous venez avec chacun de vos outils. Certains 
+ont travaillé certains domaines des maths,  
+[00:55:47] d'autres et en discutant il fait "Ah bah attends 
+mais moi j'ai cet outil là est-ce que tu as testé  
+[00:55:50] ça ?" Tu vois ? Et en fait c'est des fois quand 
+tu as je sais pas 10 chercheurs qui discutent,  
+[00:55:54] tu as 10 fois 20 ans de recherche avec des 
+outils différents. Tu as 200 ans cumulé,  
+[00:55:58] je sais pas si ça se cumule mais de dire pour 
+aller avec des outils. Et c'estin dans son livre  
+[00:56:02] sur la relativité générale, il disait s'il avait 
+pas les mat autour de lui pour amener les outils,  
+[00:56:06] ses intuitions de W dit je si je chevauche 
+un rayon lumineux tout ça, ces intuitions,  
+[00:56:11] elles auraient pas pu s'exprimer avec des outils 
+parce que les tenseurs et tout ça à l'époque il  
+[00:56:15] galérait quoi. Est-ce que Est-ce que parce que 
+moi, tu vois, j'ai grandi, al peut-être que c'est  
+[00:56:19] un biais de ma jeunesse, mais j'ai grandi avec 
+en t'écoutant, tu vois, et puis même avec Lia  
+[00:56:23] et et j'ai grandi avec cette image, si tu veux euh 
+d'un monde ségrégué par compétence, je m'explique,  
+[00:56:31] h euh les physiciens, les mathématiciens, les 
+les littéraires, les ce que tu veux par contraste  
+[00:56:39] avec, on va dire voilà euh Pythagore, Aristote, tu 
+vois, des mathématiciens philosophiques médecins,  
+[00:56:44] enfin tu sais une sorte de voilà, on dit que 
+c'est Descart le dernier homme à avoir eu toute la  
+[00:56:50] connaissance scientifique de son de son âge quoi. 
+Mais mais tu vois en alors peut-être que c'est  
+[00:56:54] Lia qui nous ramène ça mais en écoutant Yann, 
+on avait parlé de Yann avec un avec Yan Lequin  
+[00:56:58] pardon euh l'analogie tu sais du chat tu sais de 
+la de la proprioception du chat et donc finalement  
+[00:57:03] de la physique en fait du modèle physique du que 
+qu' le chat sur son propre corps et donc en fait  
+[00:57:08] où ça intègre mais fondamentalement par exemple 
+la friction des tendons des trucs comme ça on et  
+[00:57:13] même en t'écoutant tu vois j'ai l'impression qu'on 
+on il y a une forme de parce que tout envers la  
+[00:57:19] philosophie quelque part mais de réouverture si tu 
+veux ou de reporosité pour reprendre l'exemple de  
+[00:57:25] la percollation euh bah du des domaine puisque 
+tu vois là on parlait tout à l'heure de des PI  
+[00:57:32] machin que moi je me considère ingénieur tu vois 
+euh bah finalement ce que tu me parles ça me et  
+[00:57:38] donc du coup je me dis quelle porosité il y a 
+indépendamment du fait que l'IA est proche des  
+[00:57:41] mathématiques mais ça on est même plus on n pas 
+dans l'IA là on est tu vois les API design mais  
+[00:57:45] je pense que c'est effectivement l'IA soulève ce 
+point puisqu'elle est hyper compétente dans plein  
+[00:57:50] domaine, ça rappelle finalement ce qui fait la 
+spécificité humaine qui va être un humain, c'est  
+[00:57:56] hyper multidimensionnel, ça a ses faiblesses, 
+ses forces et à partir du moment où justement  
+[00:58:01] on compartimente pas et qu'on pense l'humain 
+dans son ensemble, mais on se rend compte que  
+[00:58:06] du coup on est chacun extrêmement différent. Il y 
+a pas des parce que le problème du silo de de de  
+[00:58:11] de classer les gens dans des cases, c'est qu'après 
+on a tendance à penser que dans chacune des cases,  
+[00:58:17] tout le monde est pareil. Oui. Or, une fois qu'on 
+détruit ça et qu'on voit l'humain comme étant bah  
+[00:58:25] Hugo, c'est un mathématicien mais qui adore le 
+sport, qui est qui a une mémoire pourrie, qui ça  
+[00:58:32] bah là ça devient tellement multidimensionnel 
+que chacun devient unique d'un certain point  
+[00:58:36] de vue et que justement le l'interaction devient 
+vachement plus enrichissante. Et li du coup avec  
+[00:58:44] cette espèce de de vision de super compéten dans 
+des bah nous rappelle que bah nous on n'est pas  
+[00:58:51] super compétent dans une multitude de choses et 
+que finalement c'est on a nos skills plus ou moins  
+[00:58:57] de points dans chaque catégorie et ça nous crée 
+un être à part et j'ai deux questions avant qu'on  
+[00:59:06] passe sur l'IA qui est la dernière partie vraiment 
+mais moi la première question c'est il y a eu  
+[00:59:10] quand tu dis est-ce que les mates sont découvertes 
+ou inventées et tu dis voilà, il y il y a deux  
+[00:59:13] écoles mais il y a il y a un papier des années 
+60, c'est par Vigner, c'est ça ? sur les effets  
+[00:59:18] alors en français l'efficacitéon déraisonnable des 
+mathématiques appliquées aux sciences naturelles  
+[00:59:24] quoi ou la physique où il dit bah en fait il y 
+a des outils qui ont été créés euh pour enfin  
+[00:59:31] pour la beauté ou pour les outils quoi. Et on 
+s'est rendu compte plus tard qu'en fait ils  
+[00:59:34] était extrêmement utile pour l'application dans 
+la vraie vie quoi. Oui. Alors il dit deux choses.  
+[00:59:39] Il y a ça, mais il y a aussi ce ce côté comment 
+vous expliquez, vous développez un un outil pour  
+[00:59:45] comprendre quelque chose et finalement ça vous 
+offre une compréhension mais 10 fois meilleure  
+[00:59:52] que ce que vous pensiez. Typiquement, vous allez 
+développer le calcul infinitésimal pour comprendre  
+[00:59:58] la gravitation mais en fait plus tard par des 
+calculs en utilisant le calcul infinitésimal,  
+[01:00:03] vous allez pouvoir prédire un truc mais qui est 
+que vous avez jamais vu vous dans une expérience.  
+[01:00:09] comment ça se fait qu'il y a ce pouvoir de 
+prédiction et il trouvait ça incroyable et  
+[01:00:14] déraisonnable presque. Mais d'un certain point de 
+vue, c'est pas hyper surprenant si vous faites une  
+[01:00:19] si vous faites une course entre deux voitures et 
+que vous dites "Bon, à un moment euh il y a une  
+[01:00:24] voiture qui avance, vous l'arrêtez et vous dites 
+à la deuxième maintenant tu essayes de t'arrêter  
+[01:00:28] exactement au même endroit." Elle y arrivera 
+pas. Elle elle s'arrêtera peut-être un tout  
+[01:00:32] petit peu avant, un tout petit peu après, mais 
+elle s'arrêtera pas exactement au même endroit.  
+[01:00:35] C'estàd que quand vous développez un outil pour 
+comprendre quelque chose, il y a aucune chance  
+[01:00:41] que cet outil vous permette juste et exactement 
+de comprendre cette chose et rien de plus. C'est  
+[01:00:47] sûr que si l'outil est plutôt bien plutôt bah en 
+fait il va vous permettre de faire un peu plus.  
+[01:00:53] Et donc il y a cette espèce de de d'aller-retour 
+de ping-pong entre le monde de l'expérience,  
+[01:01:00] le monde de l'application qui va demander 
+à à de l'abstraction des outils abstraits,  
+[01:01:07] des opties mathématiques. Les théoriciens qui vont 
+développer ces outils qui vont permettre du coup  
+[01:01:13] d'aiguiller le le monde de de l'application 
+qui va construire de nouvelles applications,  
+[01:01:19] qui vont soulever de nouvelles idées. En 
+fait, c'est le progrès, c'est juste ça,  
+[01:01:22] c'est juste cet aller-retour entre les deux et 
+c'est pour ça que c'est les deux choses sont hyper  
+[01:01:26] importantes en fait. Donc les chercheurs, 
+ce sont des gens qui regardent le monde,  
+[01:01:29] qui réfléchissent, qui pensent, qui ont des outils 
+à disposition parce que les papiers qui lisent des  
+[01:01:33] discussions avec d'autres chercheurs qui évoluent, 
+qui tâonnent que là parfois ils mettent beaucoup  
+[01:01:38] de temps avant avant d'avancer. Euh mais moi j'ai 
+une question un peu sur le le beau dans les maths  
+[01:01:43] parce que le nombre de mathématiciens qui parlent 
+du beau, tu sais des belles formules là, j'ai j'ai  
+[01:01:47] pris quelques citations mais les mathématiques 
+pures sont à leur manière la poésie des idées  
+[01:01:51] logiques. Tu vois, entre le vrai et le beau, 
+j'ai d'ordinaire choisi le beau. Tu vois, Veale,  
+[01:01:55] tu es un grand mathématicien, tu vois. Euh les 
+mathématiques possèdent non seulement la vérité,  
+[01:01:59] mais la beauté suprême, tu vois. Donc il y a il y 
+a il y a tout un le je peux comprendre qu'on dis  
+[01:02:03] un truc comme ça. Non, mais tu vois ce que je 
+veux dire ? Et j'ai une question. Donc est-ce  
+[01:02:07] que le beau est un guide ? Tu vois, dans en 
+disant une belle formule, tu vois, c'est un  
+[01:02:11] peu la formule de je sais plus qui disait ça, 
+mais une belle formule si tu vois ce que c'est,  
+[01:02:15] j'ai pas besoin de t'expliquer. Si tu vois pas ce 
+que c'est, je peux pas t'expliquer. Tu vois ? Oui.  
+[01:02:18] Moi, je mettrais juste pour pour compléter 
+la question de Médie, je le mettrai beau par  
+[01:02:23] opposition à efficace. Exactement. Donc ou tu peux 
+faire les deux réponses mais ou mais je pense que  
+[01:02:31] la spécificité du beau c'est que c'est quelque 
+chose de subjectif quand même. Je veux dire bien  
+[01:02:34] sûr que les philosophes se sont posés la question 
+du beau comme étant quelque chose d'universel et  
+[01:02:40] cetera mais là ces mathématiciens quand il 
+vous parlent du beau, même s'il vous parle  
+[01:02:46] de mathématiques, c'est un ressenti en fait. 
+Ils décrivent un ressenti d'émerveillement,  
+[01:02:51] de de de sentiment d'appartenance, de sentiment de 
+Ah, ça c'est la de satisfaction, c'est de ah ouais  
+[01:02:59] là c'est vraiment la bonne formule, je ressens que 
+j'ai pas envie d'aller chercher plus loin. Voilà,  
+[01:03:04] donc c'est vraiment et puis c'est vraiment le 
+le sentiment de la personne, c'est subjectif.  
+[01:03:10] Et euh ce truc c'est très fort chez les 
+mathématiciens comme dans tous les gens passionnés  
+[01:03:15] parce que tout simplement ben quand on aime 
+quelque chose on on va avoir un avis subjectif  
+[01:03:23] sur cette chose et donc bien sûr qu'il y a des 
+choses qu'on trouve rappelle et des choses entre  
+[01:03:27] nous ça dit parce que il vous en parle pas souvent 
+dans ces formules c'est pas c'est pas la pub mais  
+[01:03:31] des choses qui trouveront moches. Moi, il y a 
+plein de de maths que je trouve la LED alors que  
+[01:03:37] ce sont les maths magnifiques d'autres d'autres 
+mathématiciens. C'est-à-dire que ces gens-là  
+[01:03:43] trouvent ça comme étant un truc absolument sublime 
+alors que bah moi euh je trouve ça euh c'est  
+[01:03:49] comme l'art contemporain quoi. Exactement. Alors 
+maintenant pourquoi pour revenir sur l'efficace,  
+[01:03:54] pourquoi c'est intéressant du coup ? Ouais. Ouais, 
+exactement. Parce que l'efficace, on va dire que  
+[01:03:59] là c'est plutôt plus objectif hein. C'est juste 
+est-ce que ça marche ou pas ? Est-ce que ça marche  
+[01:04:02] facilement, enfin efficacement ou pas ? Euh c'est 
+très important qu'il y ait des gens qui fassent  
+[01:04:07] des maths pour l'efficacité. Très important. 
+Mais c'est très important qu'il y ait des gens  
+[01:04:12] qui ne fassent des maths pas pour l'efficacité en 
+ayant pas ça en tête. Pourquoi ? Parce que leur  
+[01:04:16] créativité va être différente. Ils vont trouver 
+des choses différentes et tous ces trucs moi je je  
+[01:04:21] n'ai jamais eu une je travaille dans un truc mais 
+qui est vraiment à l'interface avec la physique,  
+[01:04:28] avec la chimie. Je n'ai absolument aucune 
+appétence mais strictement aucune appétence  
+[01:04:33] pour l'application. Ça me motive absolument pas. 
+Je C'est super qu' en est il y a des gens qui  
+[01:04:39] sont absolument incroyables pour les trouver 
+ces applications. Mais moi ça me c'est pas ma  
+[01:04:43] motivation. Et en fait je le cultive presque ça. 
+Pourquoi ? Parce que du coup je trouve des idées  
+[01:04:48] différentes. Je suis motivé par d'autres choses. 
+Donc je vais aller fouiner dans d'autres coins  
+[01:04:52] de la pièce. Et c'est la c'est la complémentarité 
+des deux approches qui va faire que collectivement  
+[01:04:58] on avance. En fait, c'est une Paul dira que 
+j'aime bien la beauté des équations importe  
+[01:05:02] plus que leur accord avec l'expérience. C'est Non 
+mais en fait ce que je trouve fascinant parce que  
+[01:05:06] il y a cette justement pour Ouais. Non mais non 
+pourquoi ? parce que certains physiciens et ça  
+[01:05:09] c'est Étien Klin qui l'a vulgarisé beaucoup 
+mais ont théorisé en math quelque chose qui  
+[01:05:14] contredisait l'expérience dans le monde physique 
+parce qu'il disait c'est pas le l'expérience qui  
+[01:05:19] est fausse mais il disait en fait la loi elle 
+a un ordre supérieur et on se rend pas compte  
+[01:05:23] que il y a un soucié il prend l'exemple de la 
+gravitation donc Galilée dit les corps tombent  
+[01:05:27] à la même vitesse mais il y a quelque chose qui 
+les ralenti un petit peu tu vois et et mais à la  
+[01:05:32] base il tombe à la même vitesse et tout le monde 
+dit mais l'expérience c'est faux oui la plume et  
+[01:05:35] le voilà et ensuite il dit mais si je mets une 
+boule et je mets une boule avec un parachute, la  
+[01:05:39] boule et le parachute est censé être plus lourde, 
+donc elle est censée tomber plus vite mais en fait  
+[01:05:44] elle va être elle va tomber plus lentement. Mais 
+donc c'est la mathématique qui a donné la vision  
+[01:05:50] là où qui contredisait l'expérience. Voilà. 
+Donc là c'est vraiment le moment où on voit  
+[01:05:54] ces deux voitures qui essayent de s'arrêter 
+au même endroit mais qui le font jamais.  
+[01:05:58] Et et c'est mais ça me fait penser à un truc 
+hyper important parce que c'est des fois le monde  
+[01:06:04] formel h le monde mathématique vient contreduire 
+notre intuition, notre notre expérience du réel.  
+[01:06:14] Et en mathématiques, ça arrive tout le temps. 
+Moi ça m' j'ai mes intuitions, on l'a dit hein,  
+[01:06:20] on vient, on a nos intuitions construites de 
+notre apprentissage mathématique mais aussi  
+[01:06:25] extrathématique de notre vie de tous les jours. 
+Et des fois bah je pense que quelque chose va se  
+[01:06:30] passer comme ça et puis juste les calculs ne it 
+doesn't juste fonctionnent pas, ça donne pas le  
+[01:06:36] bon truc et cetera. Et en math, il y a ce truc 
+qui n'est pas le cas dans d'autres disciplines  
+[01:06:42] qui est que ah bah de toute façon le dernier 
+mot, il y a un toujours, il y a l'intuition,  
+[01:06:47] il y a la logique. Le dernier mot sera toujours 
+à la logique. Point. Tant pis pour mon intuition.  
+[01:06:54] H je dois en changer, je dois la faire évoluer, je 
+dois la faire grandir. Elle se trompe juste. Et ça  
+[01:07:00] quand on l'applique du coup dans les sciences 
+de la physique et c'est ce qui fait aussi le  
+[01:07:05] progrès. C'est-à-dire que la théorie physique 
+dit quelque chose qui contreduit l'intuition.  
+[01:07:12] Bon bah, on croit la théorie physique pendant un 
+moment, on voit jusqu'où elle nous mène et en fait  
+[01:07:16] on comprend pourquoi notre intuition se trompe, on 
+fait grandir notre intuition et ensuite avec cette  
+[01:07:22] intuition renouvelée, on va pouvoir comprendre 
+de nouvelles Mais c'est poli avec le neutrino  
+[01:07:26] quand il dit "Attends, pour que la formule soit 
+belle et juste, je dois rajouter une particule  
+[01:07:31] que je n'ai jamais vu, que je n'ai jamais 
+mesuré mais elle doit exister ou le boson X,  
+[01:07:35] tu vois le boson X, ils l'ont prévu, ils l'ont 
+prévu à l'avance en disant il arrivera." Alors,  
+[01:07:40] on a fait mais tu vois donc c'est peut-être un 
+outil qui a été découvert après. Ouais, tu vois.  
+[01:07:44] Et mais c'est drôle de dire il faut que ce soit 
+beau ou logique. Et donc je crée la consistance  
+[01:07:49] logique. C'est c'est pas au-delà de la beauté là, 
+c'est vraiment ça doit être consistant. Il doit  
+[01:07:53] pas y avoir d'incohérence quoi. C'est c'est ça 
+que je trouve fascinant, c'est que il y a cette on  
+[01:07:57] a cette forme si tu veux de en tout cas dans mon 
+domaine l'ingénierie de d'égalité entre le beau et  
+[01:08:05] l'efficace. Et euh c'est vrai que on en tout cas 
+on considère que ce qui est efficace est beau et  
+[01:08:11] ce qui est beau est efficace quoi, on va dire. Euh 
+sauf que j'aime bien en tout cas entretenir l'idée  
+[01:08:16] que c'est pas la même chose, que ça ça peut être 
+aligné ou pas. Et euh ça c'est un peu pour moi  
+[01:08:21] je trouve la la pâte à la française à la French. 
+Mais juste le moment le moment où il y a friction,  
+[01:08:26] le moment où il y a contradiction, c'est en 
+général le meilleur moment. Est-ce que ça  
+[01:08:30] veut dire qu'il va y avoir dépassement juste 
+après ? Ah oui, si votre intuition bloque ne  
+[01:08:34] correspond pas à ce que vous voyez par exemple ou 
+correspond pas à la théorie, mais c'est le moment  
+[01:08:39] où vous allez devoir euh juste en changer et en 
+fait grandir juste quelques minutes plus tard,  
+[01:08:45] quelques jours plus tard, vous serez exactement. 
+Est-ce que tu peux prendre quelques minutes pour  
+[01:08:49] expliquer le cheminement ? Mais juste que 
+tu expliques dans liv dans un chapitre le  
+[01:08:53] cheminement un peu les outils les intuitions que 
+tu as eu pour prouver que le nombre de chemins  
+[01:08:58] autoévitant dans un dans un alvéol hexagonal est 
+de racine 2 entre parenthèses 2 + racine 2 quoi.  
+[01:09:04] Joli, j'ai un nouveau croyant. Non non mais ce 
+que je veux dire c'est intéressant de voir les  
+[01:09:09] outils mé national il est efficace les intuitions 
+les outils, les quand tu abandonnes une analogie  
+[01:09:16] pour repartir sur autre chose tu ramènes Khi Riman 
+enfin tu vois c'est tout un Oui. On voulait il y  
+[01:09:22] a tout un chapitre du livre qui est vraiment 
+destiné à à décrypter les mécanismes de pensée  
+[01:09:28] pour une grande découverte que j'ai faite quand 
+j'étais assez jeune quand j'étais en doctorat.  
+[01:09:33] Euh c'est un peu un théorème vivant 2.0 mais 
+vraiment où on essaie de décortiquer les  
+[01:09:37] mécanismes de pensée. C'est c'est c'était vraiment 
+ça notre point euh notre point clé. Et euh et donc  
+[01:09:44] du coup c'est une question de dessiner des chemins 
+euh sur un réseau en nid d'abeille. C'estàd qu'on  
+[01:09:51] vous imaginez un un pavage par des hexagones des 
+petites tomettes hexagonales et vous essayez de  
+[01:09:58] suivre les arête sans jamais repasser par le même 
+point par que les chemins autoévitant ce qu'on  
+[01:10:02] appelle chemin autoévitant ce qui est un modèle 
+pour les polymères cette fois pour les longues  
+[01:10:06] chaînes voilà longues molécules et puisque bien 
+entendu elles peuvent pas repasser au même endroit  
+[01:10:13] il peut pas y avoir deux monomères au même endroit 
+et donc donc ce qui est très intéressant c'est que  
+[01:10:19] pour essayer de résoudre ça donc On se lance avec 
+mon directeur de test de l'époque, c'est Nissas  
+[01:10:23] Mirnov qui a aussi eu la méd d'ailleurs en 2010 
+et donc au moins j'ai pas déçu le père. Voilà,  
+[01:10:29] c'est ça. Je suis au niveau pas de pression pour 
+mes étudiants en thèse mais quand même hein. Et  
+[01:10:34] donc donc du coup Ouais donc il y a tout un tout 
+un travail d'abord de bien sûr d'apprentissage  
+[01:10:40] des bases parce qu'on peut pas partir en vous 
+avez pas aller combattre un ours à main nu,  
+[01:10:45] il faut être armé quand même donc il y a besoin 
+de de d'apprendre. Mais ce qui a été intéressant,  
+[01:10:49] c'est que dans la découverte de la preuve, ça 
+a été des rebonds trop bizarres. C'estàd que  
+[01:10:53] on a commencé, la première chose que m'a dit mon 
+directeur de test, c'est "J'ai développé cet outil  
+[01:10:58] qui est super puissant mais ça marchera pas." Et 
+il m'a donné un argument béton pour ça. Pour ceux  
+[01:11:05] qui ont fait un peu de math, euh ça donnait des 
+équations mais il y en avait pas assez par rapport  
+[01:11:10] au nombre d'inconnus. Donc juste impossible 
+de résoudre le système linéaire en question.  
+[01:11:16] Donc on a cherché pendant donc déjà il m'a dit 
+ça ne marchera pas autant dire que tu dises ça  
+[01:11:21] à Hugo. Hugo il ah non mais moi je veux que ça 
+marche. Je veux que ça marche que ça marche. Donc  
+[01:11:25] j'ai passé un an à essayer de faire marcher ça. 
+Ça marchait pas. Euh mais en fait petit à petit en  
+[01:11:31] essayant justement d'élargir un peu mes horizons, 
+je me suis ben pourquoi j'essaierai pas d'utiliser  
+[01:11:37] ce super outil pour la percollation pour ce 
+modèle de porosité. Et là ça a super bien marché.  
+[01:11:44] dans un cas particulier, ça a juste super 
+bien marché. Donc première analogie,  
+[01:11:48] j'ai pris l'outil et j'ai cherché sur un modèle 
+analogue, la fameuse efficacité des raisonnables,  
+[01:11:53] des mathématiques. Voilà, là ça fonctionne et 
+surtout ça nous apprend un truc hyper important,  
+[01:11:58] c'est qu'en fait c'est pas grave qu'il y ait 
+pas assez d'équation. Ça n'est pas grave.  
+[01:12:02] En fait, dans ce cas-là, il y en avait pas assez 
+non plus, mais on y arrivait quand même. Donc  
+[01:12:06] ça reformule là en ayant changé de problème, ça 
+me fait penser différemment au premier problème  
+[01:12:11] parce que je me dis mais en fait, j'essayais de 
+trouver les équations qui me manquaient bêtement,  
+[01:12:15] mais peut-être que juste avec le peu d'équations 
+que j'ai, je dois repenser comment les exploiter  
+[01:12:21] pour quand même sortir de l'information quoi, 
+quand même presser suffisamment pour que il  
+[01:12:26] y ait du jus qui sorte. Mais je me suis dit bon, 
+je vais quand même déjà essayer de de généraliser  
+[01:12:31] pour la percollation cette idée quel point je peux 
+et j'ai passé plus d'un an et demi à essayer de  
+[01:12:37] le faire. Ça marchait pas, ça marchait pas. Ça 
+marchait pas. Je j'étais c'était de plus en plus  
+[01:12:43] délicat. Je comprenais de plus en plus de choses 
+mais ça marchait pas. J'avais juste zéro résultat.  
+[01:12:47] Et un jour, je suis en train de nager sur la 
+plage de mon enfance à Fréjus et et là je fais  
+[01:12:54] "Mais mais je suis con parce qu'en fait tout ce 
+que j'avais développé dans le cas de la perco,  
+[01:13:00] j'avais complètement oublié d'essayer de voir 
+parce que bien sûr au début j'avais j'avais testé  
+[01:13:06] pour mon problème de base mais c'était j'avais 
+pas encore vraiment compris comment ça seit mais  
+[01:13:09] là ça faisait un an et demi que pour la percour 
+j'avais développé j'avais appris à manier le le  
+[01:13:13] l'outil et en fait j'avais pas essayé les choses 
+que j'avais apprises sur le problème initial. Donc  
+[01:13:20] j'ai fait mais mais en fait pour les marches 
+autoévitantes ça marche tout seul. C'est tout  
+[01:13:26] ce que j'avais développé dans cette haute cas est 
+devenu m'a donné une preuve mais exactement dire  
+[01:13:33] là il faut que tu racontes tu es en train de nager 
+la tête c'est ça et là exactement genre oh c'est  
+[01:13:39] le fameux quand tu marches c'est montré que c'est 
+le moment quoi quand tu fais une activité physique  
+[01:13:44] oui ça ça oxygène le cerveau. Puis surtout tu 
+penses pas et puis ah paf ça tape tu vois mais  
+[01:13:48] faut être obsédé fauté tu es sorti de la flotte 
+vite vite. Ouais. Ouais. Là, je suis sorti de  
+[01:13:53] la flotte. Et alors ce qui est marrant, c'est 
+d'ailleurs, je savais faire que la moitié, enfin,  
+[01:13:57] ça permettait de faire la moitié du résultat et en 
+fait, j'ai même pas eu le temps d'atteindre. Bon,  
+[01:14:04] je nage très lentement hein, mais j'ai pas eu 
+le temps d'atteindre, je suis nul en plus. Non,  
+[01:14:09] je suis plutôt bon en sport. Mais alors 
+foot et nage, c'est bien les deux que Bref,  
+[01:14:14] je nage jusqu'à la Tu vois, j'ai quand même du 
+crô. Ah ça va quand même. Euh attends jusqu'à la  
+[01:14:21] bouée ou jusqu'à l'arrivée ? Je rentre à l'arê. Ah 
+ce que j'allais dire le mec c'est il continue. Oh  
+[01:14:25] je continue. Allez je pars moi. Je vais en Corse 
+là encore de bonnes heures. Attends. Ah ben je  
+[01:14:29] l'ai plus. Moi je retourne je l'ai plus. Donc donc 
+je me dis bon allez, je rentre et juste les 100 m  
+[01:14:35] qui me qui me séparaient de la de la rive en fait 
+des fois c'est il y a cet effet de boule de neige.  
+[01:14:43] Juste j'ai trouvé l'autre l'autre moitié dans 
+ses 100 m l'autre moitié de la la conjection.  
+[01:14:47] continue à nager, j'espère. Et donc là, sais, il 
+croise le tu imagin tu trouves mes potes qui me  
+[01:14:55] regardent qui sont là. Imagine non mais rentrant 
+cross de voisin votre voiture pas le temps. Dégage  
+[01:15:00] tu vois. Attends J, je suis en train de trouver 
+l'ascenseur est en panne la totale. Donc ça ça  
+[01:15:05] montre en fait vraiment la construction bien 
+sûr, il y a beaucoup plus de détails dans le  
+[01:15:09] livre mais cette espèce de de construction peu à 
+peu en sous-marin en fait où je je me rendais pas  
+[01:15:14] compte que et puis le moment de déclic mais alors 
+du coup où là tout ça tout s'aligne et alors du  
+[01:15:20] coup j'ai c'est une question un peu ça y est tu as 
+l'illumination est-ce que il y a parce que ça fait  
+[01:15:25] quand même tu vois un an et demi que tu bosses sur 
+le truc 2 ans et demi il y a eu un an de bibliocé
+[01:15:31] un peu ça y est j'ai attrapé le poisson tu 
+vois est-ce queil y a D'un côté, bah j'imagine  
+[01:15:35] évidemment accomplissement mais genre d'un coup 
+tu es fatigué parce que ça fait un an et demi que  
+[01:15:39] 2 ans et demi que tu es tu as un machin et puis 
+deux je pense au contraire tu es galvanisé. Non  
+[01:15:42] non mais en fait je pense alors je pense que 
+ça dépend vachement des gens. Je pense que il  
+[01:15:46] y a des gens qui ont un sentiment un sentiment 
+d'accomplissement dingue. Euh moi je ça a été ça  
+[01:15:53] ça a été Oh [ __ ] c'est trop trop cool mais c'est 
+Ah c'est génial c'est génial. Bon mais maintenant  
+[01:15:59] on va pouvoir faire ça. Et là j'ai été reprojeté 
+direct dans la conjecture d'après parce qu'en fait  
+[01:16:05] un petit de boulimie intellectuel parce qu'en fait 
+c'est le cheminement qui est génial. Le moment  
+[01:16:10] où tu arrives tu as ce petit moment de de plaisir 
+mais en fait c'est presque la fin d'une histoire.  
+[01:16:17] Mais est-ce que tu as pas eu un sentiment genre je 
+l'ai faut pas que je le lâche tu vois là ça fait  
+[01:16:21] sens à ce moment j'avais carrément les chouais 
+surtout qu'en plus bah du coup il a fallu aller  
+[01:16:27] venir l'expliquer à mon directeur de test parce 
+qu'on avait vachement collaboré là-dessus et tout  
+[01:16:32] donc c'était la personne à qui l'expliquer et donc 
+j'avoue que j'arrive je lui dis bon alors je te je  
+[01:16:38] vais au tableau noir enfin il est blanc dans le 
+cas présent dans son bureau mais je commence à  
+[01:16:43] lui expliquer et puis je me retourne et là je vois 
+il me regarde mais là mais arrête arrête aucune  
+[01:16:49] chance ouais la natation c'est pas pour toi juste 
+il y a aucune sens que ça marche. Je voyais que  
+[01:16:53] je l'avais pas du tout convaincu quoi, vraiment 
+complètement. Donc je remonte dans mon bureau  
+[01:16:58] en panique en me disant bon bah je sais et puis 
+que tu es en mode je vais leur montrer tu vois.  
+[01:17:04] Non non, une heure après, il est monté, il a fait 
+"J'ai refait par moi-même, ça marche." Et en fait,  
+[01:17:09] tu peux même le faire comme ça, c'est encore plus 
+élégant machin. Et on avait une comp et là j'ai  
+[01:17:15] eu là, j'ai eu un petit moment de de soulagement 
+parce que j'avoue qu'il m'a bien fait paniquer  
+[01:17:20] quoi. Quand je l'ai vu me regarder, il était là 
+"Ah, je l'aime bien lui mais waouh !" Il est il  
+[01:17:26] est per il est pas tout seul dans sa tête quoi. 
+Clairement, il m'a pas cru au départ. Pour moi,  
+[01:17:29] c'est un des chapitres j'ai préféré dans 
+le livre parce que on sent ce que c'est,  
+[01:17:32] tu vois la recherche et tout. Tu te lances de la 
+recherche IB. Moi je suis incapable de faire de la  
+[01:17:36] recherche. On en a parlé quand quand on en a parlé 
+plusieurs fois. Moi, on m'a proposé de faire une  
+[01:17:41] thèse. En fait, je suis pas je pense que j'arrive 
+pas moi à rester trop longtemps sur un sujet. Au  
+[01:17:46] bout de 4 5 mois, en fait, vraiment, même si ça 
+m'a donc 2 ans et demi sans avancer sur un sujet,  
+[01:17:51] impossible. Je pense que je deviens fou. 
+C'est-à-dire que moi j'aime moi moi je suis  
+[01:17:54] plutôt un esprit généraliste. J'aime bien 
+apprendre plein de trucs. Euh c'est vrai  
+[01:17:58] que j'aime bien tester des nouveaux trucs mais 
+tu vois un truc de math. Alors c'est vrai moi  
+[01:18:01] j'ai passé des temps infinis parce que euh sur 
+les pages Wikipédia de math tu vois tu arrives,  
+[01:18:06] tu te fais c'est trop bien et cetera. Oh tiens euh 
+Vilani pourquoi il est la médaille field et là tu  
+[01:18:11] pars sur les stouas de l'Angland et cetera et en 
+fait tu arrives et tu pars dedans ou tu vois les  
+[01:18:15] pages Wikipé Mat c'est quand même drôle au début. 
+Alors 1 + 1 = 2 juste en dessous de moins il p ça  
+[01:18:20] justement ça justement ça c'est justement j'aime 
+pas parce qu'en fait il utilise beaucoup de trucs  
+[01:18:23] mais tu vois tu arrives et cetera donc moi j'aime 
+bien tu vois à un moment j'ai fait pas mal de de  
+[01:18:28] physique quantique trollé par un pote il y a 2 3 
+ans et je suis pas reparti et tu repars dans les  
+[01:18:34] trucs libertiens c'est génial mais en fait rester 
+6 mois 1 an en avançant très pe moi je peux pas  
+[01:18:40] quoi. Mais non mais en fait on avance tu avances 
+tout le temps dans ces trucs là tu mon pote.  
+[01:18:45] par dans toutes les directions. Moi je suis TDH 
+donc autant te dire que me focaliser sur un truc  
+[01:18:49] c'est pas totalement mon fort mais en fait tu 
+pars dans tous les sens et puis c'est c'est tous  
+[01:18:53] ces trucs là qui te tu vois pas le temps passer. 
+J'ai j'ai un pote justement qui est mathématicien  
+[01:18:58] à Paris 8 celui que je suis censé présenter à 
+Steve depuis un bout de temps. Euh qui qui fait  
+[01:19:04] des maths de de géométrie topologique, un truc 
+un peu bizarre. Euh il adore ça. Euh et euh il me  
+[01:19:10] dit "Mais non mais en fait c'est tu es con en fait 
+euh en fait tu avances un petit peu, tu lances un  
+[01:19:13] truc, tu récupères un sous-théorème, un soulème, 
+un truc comme ça qui arrive et en fait bah ouais,  
+[01:19:18] j'aurais dû faire ça plutôt je pense. Euh je suis 
+sûr que ça aurait été parfait. Si vous appréciez  
+[01:19:22] l'épisode, si vous aimez ce dont on discute mais 
+vous voulez continuer la discussion, on a un  
+[01:19:27] Discord pour ça. Une plateforme de discussion de 
+toute la communauté qui est plutôt une plateforme  
+[01:19:31] d'entraide mais où on continue les épisodes, 
+on continue les débats. C'est sur www.discord.g  
+[01:19:37] gg/alfrench. Donc n'hésitez pas à nous rejoindre, 
+c'est le lien qui s'affiche à l'écran et on pourra  
+[01:19:41] continuer la discussion en communauté. On est 
+déjà plus de 1500 à l'heure où je vous parle  
+[01:19:45] et l'idée bah c'est de continuer à grossir la 
+communauté pour franco maxiximiser le game. Allez,  
+[01:19:51] on retourne à l'épisode. Tu aimes le café ou 
+pas ? J'adore le café. Ouais. OK. Et quand tu  
+[01:19:55] tu quand tu reprends ton café, tu penses 
+per colation ou pas ? Non. Non. OK. Bon,  
+[01:20:00] donc justement la question c'est thtat de PC = 0. 
+Est-ce que tu peux expliquer un peu ce que ça veut  
+[01:20:05] dire sur les dimensions euh en dimension parce que 
+c'était surtout entre 3 et 10 si je me trompe pas  
+[01:20:11] la vraie question. Est-ce que tu peux expliquer en 
+vrai dans la vraie vie c'est quoi en fait ? Voilà.  
+[01:20:15] Bon la la la percollation déjà c'est un modèle qui 
+permet d'expliquer les matériaux poreux. D'accord.  
+[01:20:22] Comme la pierre ponce ou comme ben l'eau qui 
+Ouais. ou l'eau qui va passer à travers des  
+[01:20:29] grains de café. C'est pour ça qu'on appelle ça 
+la percation. Et euh la question c'est de savoir  
+[01:20:33] justement si l'eau elle passe ou pas. C'estàdire 
+est-ce que le café ou la pierre laisse passer est  
+[01:20:39] poreuse ou non à l'eau par exemple. Et il y a un 
+modèle qui permet de faire ça qui c'est le modèle  
+[01:20:44] de percation qui est un modèle qu'on appelle de 
+graphe aléatoire. C'est-à-dire que on va modéliser  
+[01:20:48] les interstices, les trous, les passages dans la 
+pierre comme étant les arêtes d'un graphe mais  
+[01:20:53] qui est pris au hasard. Et euh ça fait maintenant 
+60 ans qu'on étudie cet outil parce que ça sert  
+[01:21:00] à beaucoup plus que ça. Ça modélise la porosité 
+mais en fait ça permet de modéliser plein d'autres  
+[01:21:04] choses. Et donc et en particulier on comprend 
+très bien ce qui se passe quand c'est un graphe  
+[01:21:10] planaire et on comprend très très bien ce qui 
+se passe quand c'est un graphe à très grande  
+[01:21:15] dimension. Les graphes un petit peu comme les 
+graphes de tes amis dans un social média ou un  
+[01:21:20] truc comme ça. Voilà. Et il y a les dimensions 
+qui étaient très dures, c'est les dimensions  
+[01:21:24] intermédiaires. C'est toujours le diable est 
+dans ce se rit se se joue un peu de nous et en  
+[01:21:29] particulier la dimension 3 qui est la dimension 
+des matériaux poureux. En fait, on savait pas  
+[01:21:35] dire la chose suivante. Donc l'idée dans ce truc 
+là, c'est tu veux essayer de voir quand tu changes  
+[01:21:40] la densité de ton matériau si c'est poreux ou pas. 
+Et il y a ce qu'on appelle une transition de face,  
+[01:21:44] c'est dire un changement. Ah oui, d'accord. Si 
+c'est pas trop dense, ben l'eau passe et puis un  
+[01:21:50] moment de densité, l'eau finit par plus passer. 
+Et cette transition de phase en en physique en  
+[01:21:56] général, des transitions de phase, il y en a il y 
+a deux types. Il y a celles qui sont discontinues  
+[01:22:00] et vous en connaissez une. Si je prends de l'eau, 
+je la refroidis à 0°gr, ça vient de la glace.  
+[01:22:05] Et puis le truc très marrant quand tu as un enfant 
+hein, tu remplis complètement la bouteille, tu  
+[01:22:09] fermes, tu fous au congé l'eau, elle explose parce 
+que il y a un jump, il y a un saut de densité,  
+[01:22:15] il y a une discontinuité à 0°gr. C'est encore 
+plus flagrant quand tu chauffes à 100°. Là,  
+[01:22:20] c'est un facteur 10000 avec la vapeur et c'est ce 
+qui permet d'avoir des machines à vapeur. Et la  
+[01:22:25] question, ça c'est un type de transition de phase, 
+donc c'est discontinu. L'état des transitions  
+[01:22:30] de phase continue, c'estàdire que tu as un 
+changement de comportement mais il est continu,  
+[01:22:33] il y a pas de saut. et on voulait savoir pour la 
+percollation si c'était un changement continu ou  
+[01:22:38] discontinu et on savait pas le faire en dimension 
+3 et c'est l'un des résultats qui a été démontré  
+[01:22:44] par l'intelligence artificielle récemment et 
+donc qui était un champ de recherche qui était  
+[01:22:48] un continu en fait c'est donc thêta de PC é= 0 et 
+donc on avait prouvé en dimension 2 et d'abord en  
+[01:22:57] dimension 19 j'ai l'impression puis après on était 
+redescendu jusqu'à dimension 10 faut imaginer que  
+[01:23:01] plus vous êtes en grande dimension plus les 
+graphes Donc si vous regardez quoi ? Voilà.  
+[01:23:05] Exactement. Et puis surtout plus c'est dur pour 
+les chemins de faire des boucles hein. Parce que  
+[01:23:10] si vous regardez comme un labyrinthe quoi un un 
+hypercube. Bon en dimension 2 c'est un réseau  
+[01:23:16] carré, en dimension 3, c'est un hypercube. Les et 
+plus vous montez en dimension plus en fait il y a  
+[01:23:22] de possibilités et plus ça ressemble à un arbre en 
+quelque sorte en boucle et là c'est beaucoup plus  
+[01:23:26] simple. Mais ça veut dire que là quasiment alors 
+que tu pars c'est quasiment j'ai l'impression que  
+[01:23:29] c'est des maths quasi statistiques ou des choses 
+comme ça et là tu arrives en topologie ou enfin tu  
+[01:23:34] vois est-ce que moi c'est ce que j'ai aimé dans 
+ce domaine c'est qu'en fait c'est un mélange de  
+[01:23:38] nous parle de graphe tu nous parles de Ouais 
+il y a de la théorie des graphes donc plutôt  
+[01:23:42] ce qu'on appelle des maths discrètes en fait on 
+va tirer au hasard on va on va modéliser ça au  
+[01:23:49] hasard parce que bah on a dès qu'on a un système 
+complexe dans la nature ou dans l'industrie,  
+[01:23:54] on prend au hasard les choses hein c'est le 
+hasard est quelque chose qui simplifie. Ça vous  
+[01:23:57] permet de regarder le comportement typique au lieu 
+d'avoir le comportement particulier. Donc il y a  
+[01:24:02] des probabilités et en fait une fois qu'on étudie 
+ces chosesl il y a plein d'autres choses. Il y a  
+[01:24:06] de l'analyse, il y a de l'algèbre, il y a et donc 
+c'est à l'interface de plein de domaines et c'est  
+[01:24:10] ça qui en fait moi m'a éclaté au départ. Et donc 
+là c'était en août, c'est un des ça fait un des  
+[01:24:15] parties d'un des modèles qui a été prouvé en ligne 
+d'ailleurs je crois. Oui. Maintenant quasiment  
+[01:24:20] tout est formalisé en ligne. Ouais ça ça permet 
+de vérifier la logicité d'épreuv. Et là tu réagis  
+[01:24:25] quand ? H alors pour taper, j'étais pas trop en 
+panique parce que en fait nous nous de l'intérieur  
+[01:24:32] on voit la révolution un peu différemment bien 
+sûr que de l'éure. C'estàd que nous dès avril,  
+[01:24:39] on commençait à voir arriver des choses à voir 
+arriver des trucs où on était là, j'avais un  
+[01:24:44] pote qui a prompté juste le problème sur lequel 
+il bossait depuis 5 ans en se disant bien sûr  
+[01:24:50] maintenant ouais maintenant non mais non surtout 
+maintenant on se dit ah il est un peu beb mais  
+[01:24:56] en fait à l'époque lui il a pas du tout pensé il 
+c'était une blague. Il s'est dit "Oh bah je vais  
+[01:25:00] prompter juste pour vérifier que c'est bien dur." 
+Et le truc a sorti une preuve de deux pages super  
+[01:25:07] simple machin et ça c'était en avril. Original ou 
+assez original ? Ouais. Donc ça c'est un truc dont  
+[01:25:13] on parle dans le livre un un point qui est hyper 
+important à réaliser et c'est que et qui est lié  
+[01:25:19] à Lia. Lia a vécu plusieurs hivers, il y a eu des 
+hivers de Lia et en particulier l'un d'entre eux  
+[01:25:26] était dû au fait que ils essayaient d'avoir des 
+modèles logique hein. Ils étaient tout était basé  
+[01:25:30] sur la logique. Euh or quand on bien sûr pour 
+vérifier la véracité d'une preuve, il faut des  
+[01:25:36] choses logiques. Mais pour trouver la preuve en 
+fait, il y a un autre processus de pensée qui  
+[01:25:43] est beaucoup plus important, c'est l'analogie. Ça 
+c'est un truc qu'on qu'on défend et qu'on soutient  
+[01:25:48] dans le livre, c'est l'importance de l'analogie. 
+Or ces nouveaux système d'IA qui sont basés sur  
+[01:25:54] des inférences statistiques, en fait ces choses-là 
+sont hyper fortes à faire. En fait, ça fonctionne  
+[01:26:01] parallement et donc c'est comme ça que ça marche 
+quand même. Donc et donc du coup pour juste pour  
+[01:26:06] pour finir, ce qui s'est passé c'est que elle est 
+devenue hyper forte dès avril à faire des one step  
+[01:26:13] analogie. Juste une analogie. Ouire moi je suis 
+pas encyclopédique j'ai une mémoire pour mais en  
+[01:26:20] avril c'était encore des preuves simples. C'estd 
+une fois que tu as repéré l'analogie c'est super  
+[01:26:25] simple de mais c'est quand même très original. 
+Et là ton collègue qui qui fait ça il se passe  
+[01:26:29] quoi ? Ah bah lui ça a été un il s'est un peu 
+écroulé parce que ça a été l'un des premiers du  
+[01:26:33] coup à comprendre le dépassement quoi. Le fait 
+que ben voilà rapidement on sera totalement  
+[01:26:40] dépassé par les IA en tant que mathématicien parce 
+que cette capacité analogique va être tellement  
+[01:26:45] surpuissante que va falloir repenser totalement 
+la façon dont on dont on découvre. En fait pour en  
+[01:26:50] tant qu'informaticien des gens qui sont peut-être 
+plus du côté nombre et complexité nous ce qui nous  
+[01:26:54] intéresse c'est P égal l' NP. Alors, je sais pas 
+pourquoi, peut-être que c'est aussi parce qu'il y  
+[01:26:58] a toute la partie crypto. Est-ce que tu penses que 
+tu Est-ce que tu dis prédiction PP ? D'ailleurs,  
+[01:27:05] on a vu des prépreuves là sur VNP, je sais pas 
+quoi et cetera il y a quelques jours. VP différent  
+[01:27:10] de VNP. Ouais. Est-ce que tu penses que c'est 
+quelque chose qui va arriver dans c'est faisable  
+[01:27:16] même en I dans quelques années ? C'est hyper dur 
+de de se de dire quelle est la difficulté réelle  
+[01:27:23] d'un problème. Je veux dire Teritao qui est 
+peut-être le plus grand en tout cas c'est le  
+[01:27:28] mathématicien le plus connu au monde, ça c'est 
+clair. il y a pas 35, je crois que c'est il y  
+[01:27:32] a 35 jours, il a dit donc c'était après déjà 
+une quantité invraisemblable de découverte a  
+[01:27:39] ultra impressionnante et il a dit 2050 avec l'aide 
+d'un humain la riman hypothesis à 35 jours tu vois  
+[01:27:47] ce que tu veux dire attends que j'essaie de juste 
+de reformuler pour revenir à en fait tant qu'on ne  
+[01:27:51] conna tant qu'on a pas résolu le problème en fait 
+on n pas de la complexité quo par contre ce qui  
+[01:27:55] est clair et net c'est que les progrès vers 
+P différents de NP P ou PNP peu importe euh  
+[01:28:03] différent différent différent team différent ou 
+égal attends je demande Claude rés différent de MP
+[01:28:16] non mais on va faire des progrès énormes 
+et en vrai dire en terme de de problèmes  
+[01:28:21] crypto bien avant parce que même si on monte P 
+= NP donc certains algorithmes dont on pensait  
+[01:28:28] qu'ils étaient très compliqués en fait qui 
+prennent un temps polynomial. Si l'exposant  
+[01:28:32] dans le polynôme c'est 5000, c'est ça changera 
+strictement rien au problème de de cryptographie.  
+[01:28:39] Donc d'un certain point de vue, c'est presque 
+deux questions, décorél. Il y a des systèmes  
+[01:28:44] de cryptographie aujourd'hui et eux ils sont en 
+danger parce que ils reposent sur certaines euh  
+[01:28:51] factorisation factorisation polynomiale ou sinon 
+des trucs sur les cobes elliptiques. Et là sur  
+[01:28:58] ces algorithmes là, c'est tout à fait possible 
+qu'il y ait des énormes améliorations. Peut-être  
+[01:29:02] même en lien avec le quantique, on sait pas trop. 
+Donc là, on va voir, c'est clair, on entend même  
+[01:29:08] des rumeurs que c'est déjà le cas. Ouais, je 
+sais. C'était les sujets c'était le sujet là  
+[01:29:12] des trois dernières semaines, il y a eu plusieurs 
+blogs parce que euh c'est devenu surhumain sur et  
+[01:29:16] spécifiquement en plus sur la capacité à trouver 
+des algorithmes, la capacité, c'est ultra fort.  
+[01:29:21] Donc nous ce qu'on ce qu'on remarque en tu vois, 
+c'est que concrètement quoi les problèmes à  
+[01:29:27] chaque fois que tu veux résoudre, il y a toujours 
+trois dimensions. Euh, on va dire l'abstraction,  
+[01:29:33] le savoir et le muscle si tu veux. Et jusqu'à 
+présent, en tout cas, tous les modèles qu'on a  
+[01:29:39] testé et puis c'est mon job au quotidien, euh il 
+y a que deux dimension qui s'améliore, le savoir  
+[01:29:46] et le muscle. sur l'abstraction, c'est encore 
+extrêmement enfin je vois pas de signe euh même  
+[01:29:53] qui me donne espoir sur le fait que ça s'améliore 
+parce que cette dimension de mon expérience est  
+[01:29:57] complètement genre enfin ça ne marche pas quoi. 
+Mais du coup un des un des trucs qu'on a remarqué  
+[01:30:04] c'est que si on arrive à transformer euh on 
+va dire un problème donc un problème en tout  
+[01:30:10] cas en accentuant ces deux dimensions là le 
+savoir et le muscle. Alors là ça c'est super.  
+[01:30:14] Et donc du coup ma ma question pour toi, c'est 
+qu'est-ce qui par exemple dans les dans les  
+[01:30:19] maths relève parce qu'en plus sur le thème enfin 
+relève excuse-moi euh bah finalement il a trouvé  
+[01:30:24] parce que comme il sait tout, le rapprochement 
+vectoriel se fait dans l'espace latent et donc  
+[01:30:28] bah à un moment donné oui, il arrive à recouper 
+un truc que toi humain tuarrives pas parce qu'il  
+[01:30:31] a plus de savoir que toi. Et euh qu'est-ce qui 
+alors je te demande un peu, c'est émotionnel hein,  
+[01:30:36] tu vois. Qu'est-ce qui pour toi est de l'ordre 
+dû ? Non non là il y a quand même un un saut.  
+[01:30:41] Alors là, je je vais avoir un une réponse qui 
+est vraiment très différente de beaucoup de mes  
+[01:30:45] collègues là-dessus et qui est quelque chose qui 
+était aussi c'est l'une des raisons pour laquelle  
+[01:30:50] en fait avec Emmanuel Sander, on s'est tout de 
+suite entendu. Tu vois, tu parles d'analogie  
+[01:30:53] et l'analogie c'est ça. Exactement. Exactement. 
+C'estàd que je je pense que distinguer entre entre  
+[01:30:59] en en math ce serait entre le problème solving, 
+vraiment résoudre un problème avec ce qui est  
+[01:31:04] déjà développé et le building, donc créer quelque 
+chose de vraiment nouveau, de vraiment différent  
+[01:31:10] qui est en dehors de de l'enveloppe convexe de 
+tout ce qui était déjà connu. Et je trouve que on  
+[01:31:16] a une petite tendance à sacraliser le second et 
+penser que c'est vraiment quelque chose d'hyper  
+[01:31:20] différent. Groty qu'il a pensé à au topos mais 
+c'était ça vient de nulle part et tout. En fait,  
+[01:31:27] c'est une des choses dont on parle dans le livre, 
+c'est que c'estes ces grands moments Eurea,  
+[01:31:31] ces moments de découverte, il y a toute une 
+construction intellectuelle qui est faite avant,  
+[01:31:36] qui est faite à partir finalement de tout ce qui 
+est connu avec des petites découvertes par-ci  
+[01:31:40] par-là, mais c'est et il y a un moment toutes 
+cette choslà collectivement, il y a un moment  
+[01:31:45] de bascule et là la chose qu'on découvre a l'air 
+super nouvelle mais d'un certain point de vue,  
+[01:31:50] elle vient de de toute une construction. Donc je 
+priverai pas, voilà, je priverai pas l'affaire ça.  
+[01:31:57] Mon interrogation, qu'est-ce que interrogation 
+ouverte ? C'est quelle est la part du  
+[01:31:59] chaos ? Quelle est la part euh finalement euh bah 
+de l'analogie quoi ? c'est dire la construction  
+[01:32:06] et puis finalement la vue si tu veux d'ensemble 
+et puis la petite étincelle de chaos qui fait  
+[01:32:11] que là cette fois-ci ça se débloque et alors que 
+avant ça se débloque. En tout cas là concrètement  
+[01:32:15] ce qu'on peut voir c'est que ces preuves elles 
+sont hyper originales, elles sont hyper belles,  
+[01:32:20] il y a des idées super nouvelles. Donc en fait 
+moi tu m'aurais dit c'est un humain qui l'a fait  
+[01:32:26] et là il y en a il y en a des centaines et des 
+centaines. C'est un humain qui avait j'aurais dit  
+[01:32:31] wou ce gars il est hyper créatif il est super 
+intellig enfin je veux dire aussi sur sur la  
+[01:32:36] preuve tat de PC elle est c'est une des seules où 
+justement en avril en fait quand on a vu ces trucs  
+[01:32:44] là j'ai la première chose que j'ai fait c'est que 
+j'ai appelé un un collègue man qui s'appelle Gady  
+[01:32:49] Cosman et je lui dit mais là devrait être capable 
+de démontrer une inégalité que lui il avait avec  
+[01:32:56] une colè Nitsan ils avaient tous les de reformuler 
+la question de PAP PC avec tout ce qu'on savait.  
+[01:33:02] On avait en il l'avait réduite à une inégalité 
+et cette inégalité, elle avait un truc sympa,  
+[01:33:07] c'est que c'était de la théorie des graphes. OK 
+? Et donc lui au départ, enfin eux au départ,  
+[01:33:12] leur but c'était bah comme ça c'est super, je 
+peux aller voir des gens qui font pas du tout  
+[01:33:16] de la perco, qui sont ce qu'on appelle des gens 
+qui font de la combinatoire. Et je leur dis voilà,  
+[01:33:21] est-ce que vous savez démontrer ça ? parce que eux 
+ils ont des compétences totalement différentes des  
+[01:33:24] miennes. Ils vont peut-être avoir le petit truc 
+que moi j'arrive pas à avoir. Et là moi quand je  
+[01:33:28] vois Lia qui commence à être très puissante, même 
+si elle était bien c'était un bébé par rapport à  
+[01:33:34] à cet automne, mais en avril déjà ça commençait 
+à être très fort. Je dis mais demande demande à  
+[01:33:39] Lia de faire ça parce que c'est typiquement toi 
+tu l'as pensé pour un autre humain, j'aurais  
+[01:33:43] aussi préféré que ce soit un autre humain mais 
+là va peut-être pouvoir t'aider et en fait ben  
+[01:33:48] c'est juste le modèle était encore un tout petit 
+peu en dessous de ce qu'il fallait et puis en a  
+[01:33:53] ça a été le cas mais ça c'était pas surprenant 
+du tout qui sont trouvés en fait on avait déjà  
+[01:33:58] une bande supérieure une bande inférieure et en 
+fait tu vois là c'était le 2,25 enfin le 9/4 pour  
+[01:34:04] la multiplication de matrice et cetera tu sens 
+enfin tuas Tu as l'impression qu'il y a plein  
+[01:34:07] de preuves où en fait on avait une borne haute, 
+on avait une borne basse, on avait dimension 2 et  
+[01:34:11] dimension 7 et non non non vraiment vraiment il 
+y a il y a des preuves qui sont vraiment super.  
+[01:34:16] Moi moi j'ai été touché de plein fouet par le 6 
+octobre, voilà, les 72 papiers ou quelque chose  
+[01:34:21] comme ça d'open ça m'a touché parce que il y avait 
+un côté automatis l'impression bon bah écoutez  
+[01:34:29] si vous voulez juste nous prouver que vous pouvez 
+nous remplacer OK peut-être mais bon et et là moi  
+[01:34:36] sur dans mon domaine de recherche il y avait des 
+des il y avait vraiment des dizaines de papiers  
+[01:34:41] qui étaient reliés à ce que je faisais et ces 
+papiers ils sont hyper originaux quoi. Enfin,  
+[01:34:45] ça va chercher des trucs parce qu'en fait 
+puisqu'on était à l'interface entre plein  
+[01:34:50] de domaines et qu'en plus on avait dit "Ah mais 
+ce serait bien d'utiliser telle et telle chose".  
+[01:34:55] Alors là la machine elle est arrivée comme un 
+méga super étudiant match dans le elle match  
+[01:35:00] toi où tu mat pas quoi. On arrive sur la dernière 
+partie sur Lia. C'est drôle en Teran Stao qui est  
+[01:35:04] l'un des meilleurs mathematiciens comme tu disais 
+du moment. il y a 2 ans, il disaient "C'est un  
+[01:35:07] stagiaire, c'est l'équivalent d'un stagiaire et ça 
+a tellement évolué aujourd'hui ça résout enfin ça  
+[01:35:12] prétend de résoudre avec des preuves euh des des 
+choses un peu assez importantes. Il y a eu des  
+[01:35:17] choses tu dis en avril déjà." Ça commencé avril ça 
+a été le moment où c'était plus un stagiaire mais  
+[01:35:22] plutôt un étudiant ou une étudiante en thèse. 
+Un étudiante, il a gagné la médaille d'argent  
+[01:35:27] l'année dernière d'or cette année aux olympiades 
+de Mat qui a un niveau soi-disant niveau lycée  
+[01:35:31] mais c'est plutôt un niveau euh licence quand 
+même. Oui oui oui oui. C'est c'est des gens  
+[01:35:36] qui ont l'âge du lycée mais qui un niveau licence 
+quoi ça comme ça. Mais d'ailleurs aux olympiades  
+[01:35:41] de math il y a eu le le je crois que c'était 
+le 20 août Navier Stoks donc qui était une des  
+[01:35:45] une des un des problèmes de millénaires hein. 
+C'était en septembre. En septembre 8 septembre  
+[01:35:50] 8 septembre B 8 septembre Naviesto Stoke ça 
+façon c'est tellement voilà de toute façon  
+[01:35:54] ça fait tellement vite. Donc voilà avec un grand 
+tolet avec un enjeu aussi de recherche où Ouais  
+[01:35:59] là c'était pas 100 % clair. C'était pas 100 % 
+clair. Est-ce que Open AI s'était inspiré des  
+[01:36:03] travaux d'un autre chercheur qui utilise Open 
+? Donc il y a eu tout un truc là-dessus. Il a  
+[01:36:06] publié une preuve un peu rapidement et là depuis 
+quelques semaines c'est la fameuse hypothèse de  
+[01:36:11] Riman qui est quand même assez assez folle. Moi 
+juste pour pour info, moi la première fois quand  
+[01:36:16] je suis à l'université en j'ai fait une prépa 
+universitaire, donc tu faisais trois Dougs en  
+[01:36:19] même temps, mais je me rappelle la première fois 
+c'était quand euh la somme des nombres entiers,  
+[01:36:25] donc 1 2 3 4 5 6 7 1 + 2 + 3 + 4 + 5 + 6, il y a 
+deux manières de voir les choses. Soit tu le dis,  
+[01:36:30] bah c'est une c'est une suite qui c'est une une 
+suite qui diverge, elle a voilà, elle soit tu la  
+[01:36:37] résous justement de manière élégante avec Z-1 H, 
+tu vois ? Et en fait, tu t'aperçois ça fait 12. La  
+[01:36:46] somme de 1 + 2 + 3 + 4 jusqu'à l'infini sur 12. 
+On mettra la démonstration, elle fait 4 lignes,  
+[01:36:52] 5 lignes. Et là, je me suis dit ou les maths, 
+c'est autre chose quoi. J'essaie de rebrancher les  
+[01:36:57] trucs. Ne t'inquiète pas. moins 1. En fait, c'est 
+le moins en fait ce qui se passe c'est que c'est  
+[01:37:03] tout dépend de la définition de cette somme. 
+Voilà, c'est ça. Cette somme, elle vaut plus  
+[01:37:08] l'infini parce qu'en fait Mais tu as des moyens 
+mathématiques de définir la somme différemment  
+[01:37:13] et avec ces autres définitions, il y en a une 
+d'entre elles où ça vaut moins un deè. C'est là  
+[01:37:17] que j'ai compris que mais comment une addition 
+peut retomber sur un nombre négatif ? Parce que  
+[01:37:21] c'est en fait la définition elle-même est très 
+étonnante et tu inclus les nombres négatifs dans  
+[01:37:26] l'histoire. tu es tant ta fonction et donc il y a 
+plein de choses qui font que que ça a un sens mais  
+[01:37:33] c'est vraiment c'est comme si tu tu vois penses 
+tu prends tu prends un texte écris un texte dans  
+[01:37:39] une langue si maintenant tu l'interprètes dans 
+une autre langue ça ça peut vouloir dire quelque  
+[01:37:43] chose de totalement différent voilà c'est juste 
+ça c'est que j'ai compris qu'il y avait des outils  
+[01:37:46] justement que c'était important de comprendre de 
+quoi on parlait de quoi tu parles et c'est là et  
+[01:37:51] je me rappelle aller voir la franchement elle fait 
+cinq lignes c'est mais c'est c'est brillant tu  
+[01:37:55] vois et c'est là que l'université il a dit, "Vous 
+allez faire des vraies maths." C'est ça y est,  
+[01:37:59] vous avez fait vous avez dérivé des fonctions, 
+vous avez dérivé des fonctions en terminal pour le  
+[01:38:03] bac. Bon, c'est très bien. Maintenant, vous allez 
+faire des maths, quoi. Et donc là, l'hypothèse de  
+[01:38:07] Rimat, c'était l'un des on pensait on pensait que 
+ça allait pas être résolu depuis longtemps et puis  
+[01:38:11] là, il y a quand même quelque chose qui est en 
+train de se passer. C'est-à-dire que un chercheur  
+[01:38:15] d'anthropique mathématicien qui était quand même 
+major à Stanford enfin c'est pas Ouioui non c'est  
+[01:38:19] c'est sûr que c'est c'est un mathématicien qui dit 
+qu'avoir trouvé une hypothèse qui a qui faisait  
+[01:38:25] à l'époque 250000 pages elle est pas encore 
+comprise. Il y a pas encore de mathématiciens qui  
+[01:38:29] comprennent mais apparemment il y a eu un drama 
+où le gars qui a qui a réalisé le truc qui il a  
+[01:38:34] dit en fait je 250000 ça pour déconner en fait 
+sauf qu'il y a des gens des gens qui ont réduit  
+[01:38:40] la preuve c'est à 79000 lignes enfin tu vois on 
+est commence à ça devrait même être en fait à  
+[01:38:44] vrai dire un article relativement lisible c'était 
+une blague. C'était une blague, elle fait un peu  
+[01:38:49] moins. Mais il a une preuve en ligne. LINE qui est 
+un un langage un langage formel pour prouver les  
+[01:38:55] les choses vérifier avec la chose est consistante 
+logiquement. Voilà. Et donc les axiumes de base  
+[01:39:00] sont les bons. Il a il a démontré la bonne chose. 
+Il a démontré la bonne chose. Les étapes sont  
+[01:39:05] respectées. Donc apparemment la preuve est bonne 
+quoi. Voilà. Donc et donc ça c'est quand même un  
+[01:39:10] tremblement de terre, un nouveau tremblement 
+de terre. Mais moi je je vais être polémique  
+[01:39:15] mais je pense que le 6 octobre la les 722 papier 
+d'open c'est presque plus un tremblement de terre.  
+[01:39:24] C'està-dire que c'est le volume d'un coup. Voilà, 
+c'est le volume. C'est parce que là il faut voir  
+[01:39:28] que pour Navier Stokes, pour Riman probablement 
+c'est 10 voir plus millions de dollars de compute,  
+[01:39:36] juste de compute hein. Donc on voit bien que ce 
+genre de truc si ça coûtait 10 à 15 ou 50 millions  
+[01:39:43] pour chaque théorème en fait il y aurait pas Oui, 
+ça coûte cher mais au même titre que si on avait  
+[01:39:49] fait travailler tous les maîtres médecins du monde 
+pendant 2 ans sur tel problème, peut-être qu'on  
+[01:39:52] arrive à le résoudre. Mais euh il se trouve que à 
+moindre coût ils arrivent à démontrer des choses  
+[01:39:58] qui restent en fait déjà au-dessus de ce que nous 
+on arrive à faire en tant qu'humain. C'est ça ce  
+[01:40:03] que nous dit le le 6 d'octobre, c'est que en fait 
+ben euh il démontre à coût on sait pas exactement  
+[01:40:11] combien ils ont dépensé mais probablement beaucoup 
+moins que 100 millions pour chaque problème  
+[01:40:16] imagine. En tout cas c'est le volume d'un coup qui 
+fait qui laisse entendre ça quoi. Ça c'est un truc  
+[01:40:20] que je pense les gens qui regardent, ils peuvent 
+avoir ressenti ça. Les développeurs ont ressenti  
+[01:40:26] ça, les artistes ressentent ça et et en fait une 
+immense majorité des activités intellectuelles  
+[01:40:33] vont vont ressentir ça, cette espèce de de 
+possibilité d'automatisation par ces boîtes de  
+[01:40:40] leur activité. Et là, il y a une vraie question à 
+poser, c'est quelle est la place de l'humain ? En  
+[01:40:46] fait, c'estd notre société, est-ce qu'on veut que 
+l'humain reste et une compréhension de ce qui se  
+[01:40:52] passe pour un développeur ? quand même pour un 
+programmeur enfin être une boîte dans lequelle  
+[01:40:57] tout est géné tout le programme est généré par 
+l'IA, il y a un risque énorme en fait de prix  
+[01:41:01] de si il y a un problème de souveraineté hein de 
+c'est ces ces outils, ils sont pas forcément en  
+[01:41:09] France, il y en a peu en France malheureusement 
+et il y a un problème écologique, problème de  
+[01:41:14] coût et un problème éthique qui est que en fait 
+en ce moment j'ai l'impression queon est en train  
+[01:41:19] de déléguer toutes nos compétences qui nous rend 
+intelligent entre guillemets toutes c toutes les  
+[01:41:25] tâches à la à l'intelligence artificielle sans se 
+poser la question du jour d'après. C'est-à-dire  
+[01:41:30] que on on il y a un énorme risque de perdre 
+de compétences pour les par exemple moi si je  
+[01:41:34] me mets à utiliser l'intelligence artificielle 
+de façon euh complètement euh démesuré Ouais.  
+[01:41:39] Ouais. systématique débridé euh mais il y a des 
+choses que je vais arrêter de savoir faire et  
+[01:41:46] je le ressens déjà sur c il aa des éternalités 
+là-dessus. Ouais je suis d'accord. Et en plus  
+[01:41:50] chez les jeunes, il y a même un risque que il les 
+acquièent jamais ses compétences s'ils utilisent.  
+[01:41:54] Donc il y a un vrai enjeu qui et et je trouve 
+que le 6 octobre de ce point de vue- là a été  
+[01:41:59] plus flagrant que Riman ou ou Exponential Time 
+Hypothesis. Tous ces gros trucs qui sont sortis là  
+[01:42:08] en novembre, il me semble du point de vue presque 
+moins dérangeant que le 6 octobre. Par contre,  
+[01:42:15] le point qui est juste désolé mais par contre le 
+point qui est pas le cas mais qui va être le cas  
+[01:42:20] bientôt qui sera peut-être même avant que queon 
+sorte voilà mais il va y avoir la question de la  
+[01:42:25] cryptographie et là c'est vrai que puisqu'on 
+commence à avoir des progrès monstrueusement  
+[01:42:32] efficaces vraiment très impressionnant et qu'on ne 
+sait pas vraiment où est-ce que ça s'arrête c'est  
+[01:42:38] on sait pas là on commence riman d'un certain 
+point de vue montre que ces machines sont déjà  
+[01:42:44] Ces modèles sont déjà plus efficaces que les 
+humains, beaucoup plus, mais ça se trouve c'est  
+[01:42:50] beaucoup beaucoup plus. Et le problème c'est que 
+sachant qu'on connaît pas si bien que ça la borne,  
+[01:42:56] bah ils peuvent trouver l'algorithme qui va 
+permettre de de factoriser vraiment efficacement.  
+[01:43:01] Ils peuvent trouver il y a il y a plein de 
+questions comme ça de sécurité et là il y a un  
+[01:43:06] vrai enjeu. Mais sinon Riman bah c'était la plus 
+connue des conjectures. OK. Puis de toute façon,  
+[01:43:11] on considérait qu'elle était déjà vraie depuis 
+longtemps. Oui, c'est ça. C'estàd qu'en fait,  
+[01:43:14] on l'utilise, il y a des milliers d'articles qui 
+sont basés sur Iman. On sait pas que ça change  
+[01:43:18] fondamentalement l'utilisation. Donc nous, on 
+l'avait même utilisé dans livre comme vraiment  
+[01:43:22] l'arène des conjectures, l'exemple de la de 
+l'hypothèse de Riman comme étant la conjecture  
+[01:43:29] belle. Quasiment de façon universelle. Moi 
+je là quasiment tous les mathématiciens et  
+[01:43:34] mathématiciens à qui je parle, pour eux, ça fait 
+un petit truc quand même la conjecture de Riman  
+[01:43:37] là. Mais c'est plus pour nous en interne du point 
+de vue du monde de l'extérieur à part le fait que  
+[01:43:43] c'est le problème le plus connu. C'est même pas 
+dit que c'était le plus dur en fait. Ça se trouve  
+[01:43:47] il y a des problèmes du 6 octobre qui étaient plus 
+dur en fait que la conjecture de Riman. Mais mais  
+[01:43:51] voilà mais justement parce qu' un moment tous les 
+chercheurs toi tu as été l'un des premiers à dire  
+[01:43:56] l'important dans les maths c'est de comprendre 
+et de savoir quand l'utiliser sinon ça sert à  
+[01:44:01] rien. Une preuve pour une preuve ça sert à rien. 
+Et moi je prends l'exemple j'ai appelé un grand  
+[01:44:04] maître d'échec parce que je trouve qu'il y a une 
+une belle métaphore entre les échecs et les maths  
+[01:44:07] parce que les échecs on dit souvent c'est le 
+premier job en col blanc qui a été remplacé  
+[01:44:10] par Lia et donc les les échecs ont ont massacré 
+LIA ont massacré les les humains Lia a massacré  
+[01:44:17] les humains aux échecs. et il me disait "Ouais 
+alors déjà un truc intéressant, il y a à valider  
+[01:44:23] énormément de choses qu'on empirique c'est toutes 
+les ouvertures françaises et tout des fois 10 15  
+[01:44:27] 20 35 coups et ben on les avait. Donc Li elle 
+a validé ça." Donc quand même tuis les humains,  
+[01:44:32] on a fait des trucs bien. Donc ça c'est le 
+premier truc. Le deuxième truc qui me dit  
+[01:44:35] maintenant on voit l'IA, on voit les coups qu'il 
+font mais quand c'est un coup qui est pas humain,  
+[01:44:39] c'estàd qu'on l'appliquerait pas en partie, on 
+la prend pas, tu vois ? Ouais. On l'apprend pas.  
+[01:44:44] comprend s'intéresse quand même he mais il est 
+pas applicable et on va rester sur des coups qui  
+[01:44:48] restent humains. Il y a un coup d'une dame une 
+fois qui va dans le coin enfin tu vois les mecs  
+[01:44:51] il disait c'est pas possible c'est un coup qu'un 
+humain sera jamais capable et donc onappliquera  
+[01:44:55] pas. Et moi j'ai un peu l'impression que 
+c'est ce qui se passe avec ces modèles,  
+[01:44:58] avec ces preuves là. Certes OK il y a une preuve 
+en ligne de 17 millions de lignes de code bon so  
+[01:45:04] what quoi. Si on sait jamais quand on l'utilise si 
+les modèles, tu vois. Alors je p je pense que ça  
+[01:45:09] va être le cas rapidement. C'est-àdire que là, on 
+est encore dans des preuves qui seront comprises  
+[01:45:13] par des humains. Ouais. Ce que j'ai compris, c'est 
+que là, ils utilisent des agents pour analyser  
+[01:45:18] les preuves que des agents ont fait. Non, moi mes 
+étudiants, ils font que ça parce que le en plus le  
+[01:45:23] texte les textes produits sont pas top. Ils sont 
+ils sont très durs à comprendre pour une raison  
+[01:45:28] assez rigolote, c'est que si on leur demande 
+de produire des textes plus pédagogiques, ils  
+[01:45:33] commencent à faire des erreurs, ce qui n'est pas 
+très grave pour un humain parce que finalement, on  
+[01:45:37] va les corriger et cetera. Mais bien sûr Tropique 
+ou Open AA, ils ont pas très envie qu'il y ait  
+[01:45:42] un papier signé euh de leur nom avec une erreur 
+dedans. Ce serait catastrophique d'un point de vue  
+[01:45:47] de la pub. Le 6 octobre, ils ont eu une erreur 
+de signe dans un époqué. Voilà, ça c'était pas  
+[01:45:50] top. Erreur de signe quand même. Erreur de signe. 
+Tu vois, il a ils ont vraiment bien appris des  
+[01:45:54] humains, tu vois. Mais mais tout ça pour dire que 
+aujourd'hui c'est pas très bien écrit. On utilise  
+[01:46:02] les intelligences artificielles pour certains de 
+mes collègues. Moi j'utilise pas mais beaucoup de  
+[01:46:05] mes collègues et de mes étudiants l'utilisent 
+pour essayer de comprendre. On y arrive mais  
+[01:46:10] effectivement les niveaux vont augmenter tellement 
+vite qu'il y a pas de raison de penser que dans un  
+[01:46:16] an les preuves les plus élaborées que sortiront 
+ces machines seront probablement très difficiles  
+[01:46:22] à comprendre voire impossible à comprendre pour 
+les humains. Donc il y a une espèce de découplage  
+[01:46:25] qui se crée et on en revient un peu à la place de 
+l'humain dont je parlais avant. C'est-à-dire si on  
+[01:46:30] est dans une société où pour les maths, les maths 
+c'est aussi hein, c'est la cryptographie, c'est  
+[01:46:34] les choses comme ça. Imaginons qu'on a un système 
+de cryptographie que l'humain ne comprend pas.  
+[01:46:39] C'est quand même, je vous rappelle qu'il y a des 
+gens qui étaient pas ravis de se faire vacciner  
+[01:46:44] pendant le pendant le Covid alors que alors 
+que les pour là la science avait validé mais  
+[01:46:52] il y avait il y a ce truc de ça allait vite, 
+ça en fait il y a tout plein de de caractères  
+[01:46:57] de de de critères dans la prise de décision qui 
+sont des critères humains. Si on est dans une  
+[01:47:03] société où la science en général et les maths en 
+particulier sont une boîte noire complète et que  
+[01:47:08] personne ne comprend ce qui se passe dedans, il 
+va y avoir un problème d'acceptabilité en fait.  
+[01:47:12] Donc c'est important que les humains conservent 
+une compréhension des maths au même que ce sera  
+[01:47:17] important qu'il conservve un contrôle sur d'autres 
+activités. Bien entendu, j'ai un petit message  
+[01:47:21] d'espoir de ce joueur d'échec justement, c'est 
+que il y a jamais eu autant de joueurs d'échec  
+[01:47:24] professionnel depuis qu'il a bah les humains h 
+ils ont jamais gagné autant d'argent parce qu'il a  
+[01:47:28] jamais été aussi divertissant commencé à gagner de 
+l'argent. Oh génial. Donc bonne nouvelle tu vois.  
+[01:47:35] Non mais il y a jamais eu autant de gens qui sont 
+intéressés parce que c'est devenu divertissant  
+[01:47:39] tu vois. Il y a la jauge maintenant. Donc ce qui 
+fait qu'on sait qu'est-ce qu'il y a un bon coup,  
+[01:47:42] tu vois. Alors que le sait pas, tu vois, c'est 
+devenu voilà. Enfin, en tout cas, c'est plus  
+[01:47:46] populaire. Il y a jamais eu autant de grands 
+maîtres, tu vois. Il y a 1800 grands mètres.  
+[01:47:49] Il y a 20 ans, il y en avait genre 500, quoi. Donc 
+si tu veux, peut-être qu'en fait ça va libérer les  
+[01:47:54] maths. Non, est-ce queil y a pas Je suis assez 
+d'accord. Et un truc quelque chose. Exactement.  
+[01:48:01] Ce que ce que j'essaie aussi de mobiliser, c'est 
+c'est ce truc que les gens vont avoir différentes  
+[01:48:07] pratiques au niveau des maths. Il y a des gens qui 
+feront avec I sans IA. Ce sera important parce que  
+[01:48:11] c'est aussi important d'avoir une multiplicité 
+de créativité et cetera. Mais une chose qui me  
+[01:48:16] semble assez claire, c'est que quasiment tout le 
+monde va devoir quand même se mobiliser plus sur  
+[01:48:23] la transmission transmission de ce que je fais. Je 
+suis d'accord. Je suis d'accord. à des collègues,  
+[01:48:27] mais aussi à d'autres scientifiques et puis à la 
+population en général parce que franchement le 7  
+[01:48:33] octobre je de donc le lendemain de ce 6 octobre 
+là, je je me suis levé et puis je me suis dit  
+[01:48:39] mais en fait même mes ce que j'ai produit moi là 
+des les milliers de pages que j'avais produit dans  
+[01:48:46] ma vie de de math, combien de personnes a lu 
+chacun des des trucs ? Combien de combien de  
+[01:48:52] pages sont quasiment illisibles ? En fait, même 
+moi, j'aurais pas envie de les lire. Et je me  
+[01:48:56] suis dit mais je ne travaillais pas du tout assez 
+la transmission la volonté que ça ça bénéficie à  
+[01:49:03] quelqu'un de l'autre côté que quelqu'un le lise en 
+se disant là j'ai appris quelque chose là j'ai je  
+[01:49:07] suis en train de ça me change ma vision de de la 
+vie mathématique ou de ou de c telle telle idée.  
+[01:49:13] Donc il va y avoir quand même une une propension 
+à aller parler plus de maths. C'est pas forcément,  
+[01:49:22] je vais pas forcément arrêter quelqu'un dans 
+la rue les pauvres. Non, Mat, mais ça va être  
+[01:49:26] des collègues, ça va être des scientifiques, ça 
+peut être des gens dans dans la rue. Juste plus  
+[01:49:32] diffuser cette information parce que au fond 
+du fond les maths, ça sert à tout le monde,  
+[01:49:37] le nombre négatif ça sert à tout le monde et 
+ça a été le résultat de de de plein d'étapes de  
+[01:49:42] diffusion. Donc je suis pas du tout inquiet. Je te 
+rejoins sur le fait que en fait ça pourrait mener  
+[01:49:48] à un renouvellement de l'appétence ou de l'envie 
+de faire des maths parce que tout simplement les  
+[01:49:56] mathématiciens et les mathématiciennes vont faire 
+plus d'efforts pour essayer de de diffuser aussi.  
+[01:50:00] Bah ça va être un peu plus accessible. C'est 
+vrai qu'aujourd'hui tu peux apprendre aussi euh  
+[01:50:05] à des maths en en interagissant avec Lia. Tu 
+peux le faire en interagant avec des humains,  
+[01:50:10] je le recommande parce que ce sera encore 
+plus sympa. Mais tu peux aussi, c'est vrai,  
+[01:50:14] tout le monde n'a pas accès, tout le monde 
+peut pas venir dans mon bureau me poser des  
+[01:50:18] questions. Heureusement hein, ne venez pas tous 
+dans mon bureau, j'ai pas le temps. Je n'aurais  
+[01:50:22] pas le temps, malheureusement. Mais mais du coup 
+voilà, les tuteurs, personnalités et cetera même  
+[01:50:31] se poser des questions en fait, juste demander 
+à Lia, est-ce que tu peux me donner ? Voilà,  
+[01:50:34] j'ai fait moi, j'ai niveau bac, j'ai toujours 
+adoré les maths, mais surtout ce type de math là,  
+[01:50:40] mais j'étais pas trop bon en ça et ça. Est-ce 
+que tu peux me trouver des exercices sympas,  
+[01:50:46] des énigmes sympas qui pourraient me faire aimer 
+cette partie des mathelas ? Aujourd'hui, je sais  
+[01:50:52] pas si c'est efficace à ça, mais on peut imaginer 
+que dans pas longtemps ça le sera et donc ça peut  
+[01:50:56] effectivement mener à parce que le le créateur 
+de Jeff, tu vois, j'ai oublié son nom mais qui  
+[01:51:01] était chez Chat GPT, il disait lui dans l'équipe 
+CH GPT, ils avaient une logique entraînement,  
+[01:51:04] ils avaient une équipe entraînement et ils avaient 
+théorisé que euh alors j'ai oublié le nom du  
+[01:51:08] théorème à la base de la personne qui l'a qui l'a 
+dit, mais que les I seraient très fort dans tout  
+[01:51:12] ce qui est formel et vérifiable. Et donc, ils 
+ont dit, il y aura trois choses dans lesquelles  
+[01:51:15] on sera excellent. Les maths, le code et le texte 
+en langage naturel. Mais vu que le langage naturel  
+[01:51:21] c'est moins vérifiable, ils ont dit bon c'était 
+un peu le le parent pauvre du truc quoi. Il a  
+[01:51:25] dit bon ben ils me l'ont filé à moi quoi. Et en 
+fait vu qu'ils avait pas encore la puissance pour  
+[01:51:29] le code et pour les maths, finalement c'est ce qui 
+s'avérait être le plus efficace parce que l'humain  
+[01:51:35] est pas si formel justement. Et donc ce chaos là 
+c'est ça leur a permis de faire une déconversation  
+[01:51:40] et de voilà. Mais il disait maintenant qu'on a 
+la puissance de calcul, on peut revenir au code.  
+[01:51:43] Là où Claude a été très puissant, c'est de parce 
+qu'on fait des programmes qu'on peut vérifier et  
+[01:51:47] donc on peut améliorer le chemin vers le programme 
+le plus efficace. Et là on arrive aux maths qui  
+[01:51:51] sont vérifiables et moi j'avais fait une tribune 
+où j'avais dit que les maths c'est un peu le enfin  
+[01:51:55] l'IA c'est un peu le le LHC le collisionneur de 
+particules de des maths quoi. Au lieu de faire au  
+[01:52:01] lieu de Ouais OK. de rentrer en collision des 
+particules à très haute énergie, on va mettre  
+[01:52:04] de d'une haute énergie pour faire rentrer des en 
+collision des axiomes. Ouais. et on va voir ce qui  
+[01:52:08] va ressortir avec des maths qui sont peut-être 
+même pas humaines dans le sens euh tu vois.  
+[01:52:12] Donc bah alors ça ce qui est ce qui est c'est 
+tout à fait juste que on se on on se raccroche  
+[01:52:20] maintenant beaucoup plus on se rapproche plus 
+de de la science expérimentale presque. C'estàd  
+[01:52:25] que ces données, ces preuves, ça deviennent 
+elles deviennent nos notre matière première,  
+[01:52:31] nos données de base et on doit faire à partir de 
+là développer, identifier quels sont les raffiner,  
+[01:52:39] les transmettre, enfin les les mettre dans une 
+forme qui va être transmissible. Alors ça, on peut  
+[01:52:43] aussi utiliser LIA, c'est pas du tout. Mais euh 
+donc il y a il y a tout un travail effectivement  
+[01:52:48] qui nous rapproche vachement de la donnée brute 
+du LHC. Hop ! Et puis après on doit analyser  
+[01:52:54] ces churs là, il y a des nouvelles particules qui 
+sortent et choses et ils essayent de comprendre ce  
+[01:52:57] que la nature a produit. Et ben là, on va essayer 
+de comprendre potentiellement ce que ça produit.  
+[01:53:00] Est-ce que la prochaine médaille fields ou au fond 
+la preuve la valeur de la preuve a a drastiquement  
+[01:53:08] diminué ? Voilà. Mais est-ce qu'au fond c'est pas 
+la compréhension qu'on va mettre ? Est-ce qu'au  
+[01:53:12] fond les futurs médaille fields, ce seront pas 
+ceux qui seront à la page 80 d'une démonstration  
+[01:53:18] de 200 pages et qui seront allés à la page 
+160 ou et qui auront amené des outils dans  
+[01:53:22] ce cheminl ? On en rigolait avec des collègues 
+récemment euh parce qu'en fait effectivement il va  
+[01:53:27] y avoir maintenant la production de preuves ce que 
+même l'idée de du prompte de aujourd'hui on n' pas  
+[01:53:35] de de d'indication très forte que euh les prompes 
+sont vraiment qu'il y a des prompes très très très  
+[01:53:43] originaux et cetera. Et puis à vrai dire pour 
+l'instant les gens ne montrent pas leurs promes,  
+[01:53:48] ce qui va être un peu gênant parce que en 
+en science tu as envie de d'évaluer sur des  
+[01:53:52] faits. Donc il peut y avoir des prompes très 
+intelligents, mais on les juste on n pas accès  
+[01:53:56] à ces choses-là. Les les entreprises veulent pas 
+trop montrer parce que pour éviter que ça fasse  
+[01:54:01] de l'arme. Mais ça serait intéressant d'avoir 
+tu sais que dans les papiers de recherche,  
+[01:54:03] on met souvent les données là faudrait mettre bah 
+quelles sont les promptes, quelle est la preuve  
+[01:54:07] ligne, quel sont les jeit pour ça. Ouais. Mais le 
+problème c'est comment forcer les gens à le faire.  
+[01:54:12] Mais euh par contre, ce qui est clair, c'est que 
+donc toute cette partie euh toute cette partie  
+[01:54:16] compréhension, elle va être ça va maintenant être 
+la difficulté euh principale. Et entre nous, soit  
+[01:54:21] dit, c'est ce qu'on c'est moi je suis allé dans 
+le monde des maths, je me suis j'ai décidé que je  
+[01:54:26] voulais être mathématicien à une époque où j'avais 
+pas démontré une seule chose nouvelle de ma vie.  
+[01:54:30] J'étais en train d'apprendre des cours et des 
+séries, des exercices où il y avait des réponses  
+[01:54:36] quatre pages plus loin. Donc en fait là, je 
+me retrouve finalement étudiant à nouveau,  
+[01:54:43] quarantaire mais très heureux et à à apprendre des 
+choses qui donc il y a pas de souci là-dessus. Ce  
+[01:54:48] qui va être un tout petit peu dur, c'est de 
+le faire objectivement. Comment on évalue la  
+[01:54:54] compréhension de façon objective ? parce que 
+bah les théorèmes, il y avait juste ce petit  
+[01:54:59] avantage là qu'au moins c'était factuel, ça 
+avait plein de défauts mais il y avait cette  
+[01:55:04] objectivité là et donc ça va être assez marrant 
+et donc j'avais un collègue qui proposait que en  
+[01:55:08] fait on entraîne LIA à poser des questions au pour 
+qu'il y ait des sortes de tests en fait et puis on  
+[01:55:15] pourrait être niveau 13 en percation, niveau 212 
+en théorie des nombres et puis en fait on aurait  
+[01:55:23] comme ça en fonction de on serait tester mais de 
+pas pour avoir enfin je veux dire oui si c'est  
+[01:55:31] un examen bon bref mais un examen qu'on pourrait 
+repasser qui serait ça mais on serait testé sur  
+[01:55:36] nos compétences à comprendre ça me faisait rigoler 
+parce que pour moi l'important de la transmission  
+[01:55:41] c'est surtout que la personne en face enfin de la 
+compréhension c'est d'être capable de transmettre  
+[01:55:45] cette compréhension à quelqu'un d'autre. Donc 
+ça ça j'espère quand même que l'important sera  
+[01:55:49] surtout la relation interhumaine. Mais on pourrait 
+même imaginer un monde dans lequel on peut se  
+[01:55:54] faire tester par une intelligence artificielle. 
+Ce serait juste Et ben en tout cas de ce que je  
+[01:55:59] comprends, les maths vont rester au moins humaines 
+sur la compréhension parce que de toute façon ça  
+[01:56:03] reste une société humaine avec des interactions 
+humaines et des et peut-être aussi hein pour pour  
+[01:56:08] les questions. Quelles sont les bonnes questions 
+? Peut-être que l'humain restera en complémentaire  
+[01:56:15] de en complément de l'IA, quelque chose qui permet 
+de faire mieux que l'IA toute seule. He ça c'est  
+[01:56:22] des choses on ne sait pas aujourd'hui franchement 
+on ne sait pas si IA plus humain sera moins plus  
+[01:56:28] grande que enfin plus forte que I toute seule. 
+On ne sait pas. Il y a plus humain et plus fort  
+[01:56:33] que humain ça c'est clair. Mais il y a plus 
+humain plus fort que il a peut-être peut-être  
+[01:56:37] pas. Est-ce que les y a arriveront à prévoir des 
+conjectures ? Est-ce que est-ce qu'elles seront  
+[01:56:41] capables de poser les bonnes questions et cetera 
+? Les avis divergent et euh voilà, on verra le  
+[01:56:47] l'avenir nous le dira. Écoute, moi franchement 
+je recommande de l'autre côté du tableau noir.  
+[01:56:50] Euh moi j'aime j'aime bien les maths, franchement, 
+j'ai mais il y a un aspect historique, culturel,  
+[01:56:54] tu vois, c'est vraiment sur différents aspects et 
+euh la couverture est quand même géniale. Est-ce  
+[01:56:58] que tu as un dernier message à passer à ceux qui 
+ont un petit appétence, un feeling peut-être des  
+[01:57:03] jeunes ou sur les maths ou pas encore ? Il va 
+être dédicacé j'espère corné la moitié des des  
+[01:57:07] pages. Ben c'était les citations que je voulais 
+faire. Tu rigoles ou quoi ? C'est l'histoire du  
+[01:57:10] livre. C'est là que tu vois que le livre a vécu. 
+C'était les citation que je voulais sortir avant  
+[01:57:14] que tu poses toutes tes questions. Mais est-ce que 
+est-ce que tu as peut-être un message justement de  
+[01:57:19] ce que tu vois les les tésards qui sont mangés ? 
+Je sais pas que s'il y a des jeunes qui regardent.  
+[01:57:24] Un truc qui est hyper important, je pense, et 
+ça c'est c'est fondamental, c'est que si vous  
+[01:57:28] aimez les maths ou si vous aimez l'info, si 
+vous aimez la physique, si faites-en même si  
+[01:57:34] vous avez aucune idée. C'est vrai, personne 
+ne sait à quoi ressembleront ces métiers dans  
+[01:57:39] l'avenir, mais les compétences que vous allez 
+acquérir, elles seront de toute façon utiles,  
+[01:57:45] queles que soient les petites modifications, 
+les petits changements de de de ce que sont  
+[01:57:50] ces métiers et que ce soit dans la tech, dans 
+en maths ou dans n'importe quelle discipline,  
+[01:57:56] il y aura toujours des trucs super cool à 
+faire. C'est l'efficacité des raisonnables,  
+[01:58:00] des mathématiques un peu comme dans ce que tu 
+disais plutôt et de l'apprentissage. Voilà, quand  
+[01:58:05] on apprend, on grandit, on devient plus fort et 
+en fait ces compétences, elles sont transversales,  
+[01:58:10] elles servent dans plein de domaines. Et bah 
+écoute, il y a un nouveau romantisme qui vient  
+[01:58:13] peut-être se créer parce qu'on dit que souvent 
+le l'idée de du romantisme est mort avec Lia,  
+[01:58:16] enfin c'est Teran Stao qui dit l'air romantique de 
+des math est morte, tu vois de du grand chercheur  
+[01:58:22] qui va trouver une preuve. Mais il y a un nouveau 
+romantisme qui arrive, tu vois. C'est et voilà,  
+[01:58:25] il est il est à définir quoi. Ouais. Ouais. Je 
+je pense plus que romantique. Moi ce que ce qui  
+[01:58:29] m'a marqué c'est en fait c'est il y a un point que 
+personne parce que c'est inaudible en fait dans la  
+[01:58:33] société actuellement c'est la dimension artistique 
+des mathématiques et de toutes les activités en  
+[01:58:40] fait. La recherche aussi il y a ça ressemble de 
+plus en plus à de l'art partout. Bah, il y a une,  
+[01:58:45] je veux dire, c'est une activité créative, du 
+coup, c'est une activité artistique et celle-là,  
+[01:58:49] le fait dans l'art aujourd'hui, d'un 
+certains point de vue, ils ont été parmi  
+[01:58:53] les premiers à être touchés par les créations 
+de vidéos, d'images, de ceci, mais par contre,  
+[01:58:58] ils sont protégés par une chose qui est que 
+quand j'écoute de la musique, moi par exemple,  
+[01:59:02] c'est pas le cas de tout le monde hein, mais il y 
+a quand même beaucoup de gens qui sont comme moi,  
+[01:59:06] j'ai pas envie de d'écouter de la musique générée 
+par Lia. Point. J'ai envie de savoir qu'il y a  
+[01:59:12] tout le monde n'est pas d'accord, faut d'accord. 
+Je suis d'accord avec toi mais moi non plus hein  
+[01:59:15] mais ça question fondament il faut une proof of 
+work il faut une proof of work faut savoir qu'il  
+[01:59:20] y a un travail qui a été réalisé cpa justement ce 
+genre de truc et justement il y a il y a il y a  
+[01:59:25] plein de choses pour taguer les contenus avec une 
+forme pas vraiment de DRM mais de pour montrer ça  
+[01:59:30] ça bien et c'est bien le truc fondamental et tu 
+as ta clé qui se prouve que c'est bien toi qui a  
+[01:59:33] fait moi c'est même pas ça c'est qu'en fait je 
+trouve que ce que j'aime bien dans l'art dans  
+[01:59:38] la musique et cetera, c'est de voir quelque chose 
+de nouveau et malheureusement et surtout là on a  
+[01:59:42] très vu pour les images les vidéos et stuno, c'est 
+toujours alors moi j'ai j'ai une un petite crise  
+[01:59:47] existentielle parce que moi je suis d'accord avec 
+toi. Du coup, ça me pose la question de qu'est-ce  
+[01:59:51] que j'aime ? Est-ce que j'aime la musique ou 
+est-ce que j'aime le travail en implicite qui a  
+[01:59:55] été derrière, tu vois ? Ou que ça sorte, tu vois, 
+d'une émotion ou quelque chose ou l'incarnation  
+[01:59:59] et ben ouais l'incarnation orthogonale et et j'ai 
+bien aimé une chanson et j'ai découvert bien plus  
+[02:00:05] tard qu'elle était mais genre je moi quand j'aime 
+une chanson, je la ponce, tu vois. Je l'écoute 350  
+[02:00:09] fois chaque petite sonnante et tout machin et 
+j'ai bien kiffé et tout. Euh bon, c'était les  
+[02:00:13] musiques électroniques mais ce qui se posait 
+d'ailleurs la question à l'époque hein de la  
+[02:00:16] musique électronique et j'ai découvert que c'était 
+une musique hier mon monde a été très secoué. Donc  
+[02:00:23] je je voilà grenade dégoupillé là mais mais là les 
+preuves sont magnifiques mais les preuves générées  
+[02:00:29] par Li sont magnifiques mais ça ne m'aime pas 
+autant. Je vais les utiliser. Je Mais ça ne m'aime  
+[02:00:36] pas autant que quand un humain a trouvé ça parce 
+que parce que je suis aimé. Je pense sincèrement.  
+[02:00:41] Mais est-ce que est-ce qu'elles ne t'émeuvent 
+pas en soi ou est-ce qu'elles ne t'émeuvent pas  
+[02:00:44] parce que tu sais qu'elles sont artificielles ? 
+Non non, je je pense que il y a quand un humain  
+[02:00:49] quand on est émerveillé par la créativité d'un 
+humain, c'est un petit peu nous qui grandit aussi  
+[02:00:53] en fait et c'est le cas queles que soient les 
+disciplines quel que soit les tu viens de dire,  
+[02:00:58] je pense c'est une des plus belles citations que 
+qu'on va avoir dans la French parce que tu viens  
+[02:01:02] de dire sur les meilleurs vements par la création 
+humaine, c'est et ben voilà pourquoi moi je l' de  
+[02:01:05] Paul Hardos pour demander pourquoi les nom tu 
+devais vraiment faire mieux que moi. Alors oui,  
+[02:01:10] alors il faut que tu saches il a toujours des 
+situations citations mieux toi et après en fait il  
+[02:01:14] reste des minutes et réenregistre des trucs pour 
+avoir des mer sur ça hein. non mais de toute façon  
+[02:01:20] fera le cou mais mais ça correspond mais demander 
+pourquoi les nombres sont beaux c'est demander  
+[02:01:23] pourquoi la 9e de Behoven l'it aussi tu vois donc 
+cet aspect artistique musique dont tu parlais mais  
+[02:01:28] on remettra la tienne après est-ce que est-ce que 
+les noms de premiers ils sont mieux que les autres  
+[02:01:31] hein ça c'est une bonne question et poste riman 
+est-ce que c'est aussi et si les premiers sont  
+[02:01:36] un dernier qu'est-ce qu'on fait merci c'était à la 
+French avec Hugo du mini le copain merci merci Buc  
+[02:01:45] merci beaucoup Hugo voilà on a dépassé le temps 
+Mais euh voilà, on s'est dit que il allait se  
+[02:01:51] passé plein de choses. Donc regardez en plusieurs 
+fois regardez en plusieurs fois. Euh partagez-la  
+[02:01:55] avec vos amis, vos parents, vos enfants et si vous 
+en avez pas, faites-en pour voir la vidéo. Non,  
+[02:02:00] franchement, c'est un vrai plaisir. Tu es à 
+l'hesour et à l'université de Genève. Voilà.  
+[02:02:05] Université de Genève. Et bien écoute, on suit 
+tes travaux et ce sera avec un grand plaisir.  
+[02:02:09] Si vous appréciez ce que vous entendez, le ton, 
+les arguments, si vous appréciez la chaîne,  
+[02:02:13] n'hésitez pas à vous abonner pour recevoir 
+les notifications pour les prochains épisodes,  
+[02:02:17] à commenter pour engager la discussion avec nous, 
+on répond à tous les commentaires, et à le liker  
+[02:02:21] pour le faire monter dans l'algorithme. C'était à 
+la frine sur tout ce qui se passe dans les maths  
+[02:02:26] aujourd'hui, mais surtout le métier de chercheur, 
+l'intention, l'analogie, l'abstraction et ce qui  
+[02:02:31] fait que c'est ce qui reste humain dans les maths 
+que l'on produit encore aujourd'hui. À la semaine  
+[02:02:35] prochaine. Salut tout. La semaine prochaine. 
+Ouais. L'important c'est Ouais. OK. Même si on  
+[02:02:39] n'est pas sympa surtout m surtout toi. Ah [ __ ] 
+Bah tous mes potes, ils ont des cheveux donc bon  
+[02:02:45] ça me gêne un petit peu quoi. Mais bon, on est 
+la team des cheveux, c'est tout. Ah ça va être  
+[02:02:48] ou pas arriver. Le but c'est d'arriver il puisse 
+pas faire son lancement là. pas il arrive jamais  
+[02:02:54] en fait à chaque fois il il le fait il y a la team 
+de ce qu'on problème et la team ce qu'on pas le  
+[02:02:57] problème manifestement et c'est parce que nous 
+on s'arrache les cheveux sur les problème alors  
+[02:03:00] que les maîtrison ça tourne Ah merde [ __ ] était 
+trop bien celle tu regardes celle-là c'est un Р.

@@ -1,0 +1,2810 @@
+Comment le réseau électrique est devenu programmable
+https://www.youtube.com/watch?v=PqzAkvFCEow
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:02] a une certaine idée de la tech. Et cette
+[00:00:04] idée, on va l'exprimer sur un sujet sur
+[00:00:05] lesquels en France on est les meilleurs,
+[00:00:07] c'est-à-dire le transport de
+[00:00:09] l'électricité. Et pour ça, on a un
+[00:00:10] ingénieur de RTE qui est venu nous en
+[00:00:12] parler, nous parler du numérique pour
+[00:00:14] l'électrique, de l'électrique pour le
+[00:00:16] numérique avec de l'open source, des
+[00:00:17] projets à grande échelle et on va
+[00:00:19] comprendre comment fonctionne notre
+[00:00:21] système de transport énergétique. C'est
+[00:00:23] parti dans la French.
+[00:00:28] [musique]
+[00:00:35] [musique]
+[00:00:40] Pour ceux qui n'ont pas encore leur
+[00:00:41] place, n'oubliez pas la conférence à la
+[00:00:43] French du 3 décembre. On se retrouve en
+[00:00:45] communauté pour French maxé pour Franco
+[00:00:47] maximiser ensemble avec des invités, des
+[00:00:49] cadeaux, des surprises, une journée
+[00:00:51] ensemble pour que toute la communauté se
+[00:00:53] rassemble. Ça sera le 3 décembre
+[00:00:55] surfrench.org. Donc allez-y, prenez
+[00:00:57] votre place, on vous attend et on se
+[00:00:58] voit là-bas. Vous êtes dans la French et
+[00:01:00] là on va discuter du réseau électrique.
+[00:01:02] On va parler d'ingénierie, on va
+[00:01:03] retomber au niveau des électrons hein.
+[00:01:05] Ça compte un peu.
+[00:01:06] Ça compte ça compte aujourd'hui.
+[00:01:09] Voilà, parce que l'IA c'est électricité
+[00:01:10] donc euh un peu
+[00:01:12] Ah ben toute électricité de toute façon.
+[00:01:13] Non, mais surtout on est en ce moment,
+[00:01:14] on est en train de dire le token en fait
+[00:01:16] c'est quasiment un approximatif de la
+[00:01:18] consommation électrique et énergétique.
+[00:01:19] Ça c'est le sujet avec les puces, c'est
+[00:01:22] le sujet du moment. Et c'est des
+[00:01:23] infrastructures physiques qui sont là
+[00:01:25] depuis un petit bout de temps et là le
+[00:01:26] logiciel est en train de les
+[00:01:28] révolutionner un peu.
+[00:01:29] Je veux dire que l'électricité ça passe
+[00:01:30] pas comme ça dans les airs comme ça sans
+[00:01:31] sans
+[00:01:32] c'est le cloud. L'électricité le cloud.
+[00:01:34] Ah
+[00:01:34] ouais. Et donc tu arrives, tu
+[00:01:35] c'est pour ça qu'il y a des il y a des
+[00:01:36] éclairs.
+[00:01:40] Ah ouais c'est comme ça qu'on est
+[00:01:41] c'est comme ça que ça alimente tout.
+[00:01:43] C'est le
+[00:01:43] Attend parce qu'on va se taper tous les
+[00:01:44] gens qui vont nous parler des tours de
+[00:01:46] Tesla dans le dans les commentaires donc
+[00:01:48] et de ceux qui disent
+[00:01:50] de ceux qui disent que les Égyptiens
+[00:01:51] avait déjà
+[00:01:53] que le cône des pyramides c'était des
+[00:01:55] géants qui avaient fait ça.
+[00:01:58] Et pour parler du sujet d'ingénierie et
+[00:02:00] d'électricité, on reçoit un ingénieur
+[00:02:01] dont c'est le métier depuis plus de 30
+[00:02:03] ans. Il le fait chez leader mondial qui
+[00:02:04] est RTE le champion national et mondial
+[00:02:06] du transport d'électricité et il a
+[00:02:08] plusieurs fait d'armation d'actifs. Le
+[00:02:10] tout premier, il a porté le logiciel de
+[00:02:11] gestion du délestage, quelque chose qui
+[00:02:13] est extrêmement critique dans le
+[00:02:14] transport d'électricité de HPUX système
+[00:02:17] Vre et X25, il l'a porté vers PC sur
+[00:02:19] Linux, MySQL et TCPIP. Une transition
+[00:02:22] extrêmement importante pour passer à
+[00:02:23] l'air moderne. Il est ensuite passé à
+[00:02:24] des fonctions de direction à la DSI puis
+[00:02:26] ensuite au département achat. Il a
+[00:02:28] managé de nombreuses équipes et depuis
+[00:02:29] 15 ans, il s'occupe de réinternaliser
+[00:02:31] les compétences de développement au sein
+[00:02:33] du groupe et le plus important préparer
+[00:02:36] les actifs numériques pour passer à
+[00:02:38] l'open source. Il dirige aujourd'hui le
+[00:02:39] programme Open Source d' RTE avec de
+[00:02:41] nombreux projets au sein de la fondation
+[00:02:43] Linux Energie, la LF Energie. Et cette
+[00:02:46] personne, on est très heureuse de la
+[00:02:47] voir, c'est Boris Dolet.
+[00:02:55] Salut Boris.
+[00:02:56] Salut. Bonjour messieurs. Enchanté.
+[00:02:57] Merci pour l'invitation. Super. Merci de
+[00:02:59] venir. Tu
+[00:03:00] rigoles ou quoi ? Et puis il est pas
+[00:03:01] venu les mains vides hein.
+[00:03:02] Il est pas venu les mains vides. Tu nous
+[00:03:03] as ramené plein de joujou là. On se
+[00:03:05] régale depuis tout à l'heure,
+[00:03:06] des câbles, des sections. Et justement,
+[00:03:07] c'est c'est cool parce que tu nous as
+[00:03:08] contacté, tu as dit "Écoutez les gars,
+[00:03:10] c'est cool le software mais là on fait
+[00:03:12] du software pour des trucs des infra
+[00:03:13] physiques chez RTE. Est-ce que ça vous
+[00:03:15] dit qu'on en parle ? On s'est appelé et
+[00:03:16] voilà, tu es là aujourd'hui donc trop
+[00:03:18] cool." Euh ben justement alors alors
+[00:03:20] moi, il y a un truc euh on paye tous
+[00:03:22] l'électricité normalement euh [rires]
+[00:03:25] RTE EDF N10 euh est-ce que tu peux nous
+[00:03:29] expliquer déjà comment comment ça
+[00:03:31] fonctionne et puis toi aussi ce que tu
+[00:03:33] fais bah chez RTE quoi ? Avec plaisir.
+[00:03:35] Comment ça fonctionne ? Et ben écoute,
+[00:03:36] c'est très simple. On a une production
+[00:03:38] et une consommation qui sont reliées
+[00:03:40] entre elles par. Dans ces réseaux, il y
+[00:03:42] a deux niveaux. Il y a le niveau de
+[00:03:44] transport et le niveau de distribution.
+[00:03:45] C'est très simple, c'est les niveaux de
+[00:03:47] tension. Donc pour faire une analogie
+[00:03:48] qui parlera à tout le monde, on a les
+[00:03:50] autoroutes et les nationales. Ça ça va
+[00:03:52] être le réseau de de transport. Et en
+[00:03:54] dessous, vous avez bah toute le la
+[00:03:55] capillarité du réseau routier, les
+[00:03:57] départementales et le reste qui sera
+[00:03:59] plutôt du domaine de la distribution.
+[00:04:00] Donc RTE s'occupe du réseau de
+[00:04:02] transport. Enedis et d'autres
+[00:04:04] entreprises de distribution s'occupent
+[00:04:06] du réseau de gros câblion.
+[00:04:08] Donc nous on fait les très gros câbles.
+[00:04:10] Les grands pilones
+[00:04:11] exactement comme on attend tu as vu les
+[00:04:12] engins ?
+[00:04:13] Ouais. Les sections de câbl c'est pas
+[00:04:14] celle qu'on a au domicile.
+[00:04:18] Ah bon ?
+[00:04:18] Non pas ça.
+[00:04:19] Ben nous on fait de l'IA donc ça n'a
+[00:04:20] rien à voir.
+[00:04:20] Ah ouais d'accord. Tu vois ? Non
+[00:04:22] mais mais donc ouais donc si donc pour
+[00:04:23] comprendre et d'ailleurs justement sur
+[00:04:25] ces infographies là un peu on comprend
+[00:04:27] c'est drôle parce que
+[00:04:28] ça ressemble à des lignes de chemin de
+[00:04:29] fer quoi vraiment les grandes grandes
+[00:04:30] autoroutes deé ça c'est RTE et le
+[00:04:34] dernier kilomètre la distribution voilà
+[00:04:36] c'est c'est 10 et d'ailleurs
+[00:04:38] et d'autres et une caractéristique très
+[00:04:40] importante à comprendre c'est que la
+[00:04:41] production historiquement elle été
+[00:04:42] reliée quasi exclusivement au réseau de
+[00:04:44] transport aujourd'hui la production avec
+[00:04:46] le photovoltaïque qui est diffus les
+[00:04:48] éoliens le stockage personnel ou
+[00:04:50] industriel
+[00:04:51] Il vient aussi maintenant beaucoup très
+[00:04:53] significativement ce qui veut dire que
+[00:04:55] historiquement des années 70 jusqu'aux
+[00:04:57] années 2000-210 on avait un système
+[00:04:59] waterfall quoi qui qui partait de la
+[00:05:01] mont qui allait jusqu'à la vale des
+[00:05:03] centrales jusqu'à la qui va
+[00:05:05] dans les réseaux de distribution
+[00:05:06] et là tu descends descends et avec la
+[00:05:09] transition énergétique et l'apparition
+[00:05:11] heureuse des renouvelables pour
+[00:05:12] décarboner le système on a cette ce flux
+[00:05:15] une remontée en fait de la base quoi.
+[00:05:16] Exactement. On a des renouvelables sur
+[00:05:18] le réseau de transport quand ils sont en
+[00:05:19] grande puissance et on a des
+[00:05:21] renouvelables sur les
+[00:05:22] mais Waterfall c'est pas
+[00:05:23] l'hydroélectrique.
+[00:05:24] Alors effectivement effectivement
+[00:05:27] raison.
+[00:05:27] Non mais je plésente je plésente.
+[00:05:28] [rires]
+[00:05:29] Moi j'ai moi j'ai quand même une
+[00:05:30] question parce que on parle du réseau de
+[00:05:31] de transport. Est-ce que
+[00:05:33] enfin on en parle de manière un peu
+[00:05:34] abstraite le réseau de transport mais
+[00:05:35] est-ce qu'il s'agit vraiment d'un seul
+[00:05:37] réseau ? Est-ce que c'est parce que dans
+[00:05:39] dans certains pays par exemple, c'est
+[00:05:40] des réseaux sont
+[00:05:42] aux États-Unis, il y a plusieurs
+[00:05:43] grilles. Il y a les grill Est, il y a
+[00:05:45] les grilles Ouest et il y a les grilles
+[00:05:46] Texan, si je me trompe pas.
+[00:05:47] Exactement. Et je sais pas si elles ont
+[00:05:48] des interconnexions entre eux. Est-ce
+[00:05:49] que c'est est-ce qu'il y a des points
+[00:05:50] d'interconnexion ?
+[00:05:52] C'estd un peu comme internet quoi. Si tu
+[00:05:53] veux, tu as des poches, des réseaux
+[00:05:55] reliés avec des points d'interconnexion
+[00:05:57] ou est-ce qu'en fait il s'agit d'un seul
+[00:05:58] réseau euh enfin qui a considéré comme
+[00:06:01] un seul réseau, même au niveau pas
+[00:06:03] forcément physique mais en tout cas
+[00:06:04] théorique.
+[00:06:05] Ouais. Euh c'est c'est quoi du coup le
+[00:06:07] comment ça s'organise quoi ? Tu vois ?
+[00:06:08] Ouais, très bonne question. En France,
+[00:06:10] on a un monopole. RTE est le seul
+[00:06:12] gestionnaire de réseau de transport.
+[00:06:14] C'est un monopole dit naturel. On fait
+[00:06:16] on parlera d'émission tout à l'heure
+[00:06:17] plus en détail mais on gère ce réseau de
+[00:06:20] manière unique. C'est nous qui le gérons
+[00:06:21] et ce réseau, il est il est unique. Il
+[00:06:23] est interconnecté
+[00:06:24] d'un réseau interconnecté. Voilà. OK.
+[00:06:25] Ouais. il est interconnecté aux
+[00:06:26] frontières avec nos pays voisins. Donc
+[00:06:28] on a six pays interconnectés
+[00:06:30] [raclement de gorge] au travers de 36
+[00:06:31] interconnexions qui ont des capacité
+[00:06:33] variables et des technologies variables.
+[00:06:36] Donc on est un réseau
+[00:06:37] les interconnexions c'est déclaré comme
+[00:06:38] tel, c'est des interconnexions. Une
+[00:06:40] expansion, j'ai un bouton, je peux
+[00:06:41] couper une interconnexion.
+[00:06:42] Alors ton intérêt c'est de les garder le
+[00:06:44] plus possibleement
+[00:06:47] que je veux dire c'est important. Ça
+[00:06:47] veut dire, ça veut bien dire que euh
+[00:06:50] topologiquement c'est une grille, on a
+[00:06:53] une grille française gérée par RTE qui a
+[00:06:55] des interconnexionit.
+[00:06:56] Mais c'est pas on n pas une grille
+[00:06:57] européenne.
+[00:06:58] Alors, on a une grille européenne,
+[00:06:59] c'estàd que les les interconnexions dont
+[00:07:01] je suis en train de vous parler, elles
+[00:07:01] se propagent globalement jusqu'au pays
+[00:07:03] scandinav en passant par les balcans et
+[00:07:06] là la la on a une plaque continentale
+[00:07:08] électrique.
+[00:07:08] Mais tu peux la couper en théorie, tu
+[00:07:10] pourrais la couper et avoir un si tu
+[00:07:12] coupes tout. tu peux la découper mais on
+[00:07:13] a tout intérêt en terme de de
+[00:07:15] coinvestissement à la maille européenne
+[00:07:17] de pouvoir bénéficier parce que l'onde
+[00:07:19] électromagnétique à cette magie, c'est
+[00:07:20] qu'elle se propage à 200000 km/s sur le
+[00:07:23] réseau et du coup ça veut dire qu'une
+[00:07:24] production qui apparaît au nord-est de
+[00:07:27] du continent on va en bénéficier au
+[00:07:29] sud-ouest mais viceversa et le fait
+[00:07:31] d'avoir cette interconnexion ça nous
+[00:07:32] offre une robustesse, une résilience et
+[00:07:34] une disponibilité de cette énergie qui
+[00:07:37] de plus en plus devient bas carbone qui
+[00:07:39] est phénoménale. Et est-ce que les
+[00:07:41] interconnexions par exemple avec les les
+[00:07:42] pays euh on va dire des autres grilles
+[00:07:44] si je puis dire ou
+[00:07:45] euh c'est la même nature
+[00:07:46] d'interconnexion que au sein même de la
+[00:07:48] grille, c'est-à-dire parce que tu as des
+[00:07:50] unités de production, alors elles sont
+[00:07:52] branchées avec d'autres unités de
+[00:07:52] production. Est-ce que il s'agit de la
+[00:07:54] même, on va dire ce qu'on voit les
+[00:07:55] coutures quoi.
+[00:07:56] Voilà. Voilà. Et c'est ça exactement
+[00:07:57] les coutures. C'est super que vous
+[00:07:59] arriviez sur ce sujet là parce que ce
+[00:08:00] qu'on voit du réseau de transport quand
+[00:08:01] on est sur l'autoroute et qu'on voit ces
+[00:08:03] grands pilones, on voit aussi ces points
+[00:08:05] de connexion, ces coutures qui sont les
+[00:08:07] postes électriques. Les postes
+[00:08:08] électriques, c'est là que les lignes
+[00:08:09] convergent vers le sol et les lignes
+[00:08:11] aériennes convergent vers le sol où les
+[00:08:12] lignes souterraines ou sous-marines
+[00:08:14] viennent aussi bah à ce moment-là en
+[00:08:15] plein air mais à ras du sol. Et ici on a
+[00:08:18] les transformateurs de puissance qui
+[00:08:20] nous permettent d'abaisser et
+[00:08:21] d'augmenter le niveau de tension en
+[00:08:22] fonction de ce qu'on veut faire. On a
+[00:08:24] les aiguillages, donc les sectionneurs,
+[00:08:26] on a les équipements de protection euh
+[00:08:27] qui sont les disjoncteurs. Et tout
+[00:08:28] doucement, on va aller sur le numérique
+[00:08:30] parce qu'on a aussi toute
+[00:08:30] l'intelligence, on en parlera des fibres
+[00:08:32] optiques de de ces équipements qui
+[00:08:33] permettent de faire euh tout ce qui est
+[00:08:35] manœuvrable. Donc ces interconnexions,
+[00:08:36] les coutures, ce sont ces postes
+[00:08:37] électriques où il y a toute
+[00:08:39] l'intelligence nous permet de tu as des
+[00:08:41] sous gris quoi la France tu le vois
+[00:08:42] comme des sousas des régionas des
+[00:08:44] grilles régional.
+[00:08:47] Est-ce que tu as le ter de l'électricité
+[00:08:49] [rires] avec le TG ?
+[00:08:52] C'est c'est une c'estàd que la grille
+[00:08:54] entre guillemets française
+[00:08:55] interconnectée aux autres grilles,
+[00:08:57] est-ce que c'est une représentation
+[00:08:58] logique parce qu'en fait les coutures
+[00:09:00] sont de même nature à l'intérieur et
+[00:09:01] finalement aux frontières ou est-ce que
+[00:09:03] c'est vraiment des coutures séparées ?
+[00:09:05] C'est des coutures qui se qui peuvent
+[00:09:06] être en terme de technologie, ça va
+[00:09:07] toujours converger vers ces fameux
+[00:09:08] postes électriques dont j'ai parlé, mais
+[00:09:09] en terme de technologie, en fonction de
+[00:09:11] paramètres notamment de distance ou de
+[00:09:13] complexité de terrain, ça va être des
+[00:09:15] lignes aériennes ou des lignes
+[00:09:16] sous-marines. C'est le cas avec le
+[00:09:18] United Kingdom UK. Et euh ça peut être
+[00:09:21] des lignes souterraines, c'est le cas
+[00:09:23] entre la France et l'Espagne où on a
+[00:09:24] traversé les Pyrénées en souterrain.
+[00:09:25] Donc en fait, il y a des technologies
+[00:09:27] euh en cours en continu en cours interes
+[00:09:30] post électriques, c'est les mêmes en
+[00:09:31] Allemagne, au Danemark, tu vois, c'est
+[00:09:32] les mêmes techn
+[00:09:34] C'est les mêmes au sens que clairement
+[00:09:35] les constructeurs de cette grande supply
+[00:09:37] chain de l'électricité euh sont des des
+[00:09:40] des autres enfin des acteurs connus hein
+[00:09:43] et ils ont des factory qui délivrent des
+[00:09:44] transformateurs de puissance pour le
+[00:09:46] monde entier qui délivrent des câbles
+[00:09:49] pour le monde entier. On utilise des
+[00:09:50] technologies qui sont standardisées.
+[00:09:52] Cette standardisation s'effectue à la
+[00:09:54] maille monde. Et effectivement, il y a
+[00:09:56] les équipements sont les moi, j'ai des
+[00:09:58] milliards de questions. D'abord, d'abord
+[00:09:59] non, mais on va commencer juste par RTE.
+[00:10:01] C'est quoi ? C'est une société,
+[00:10:03] c'est une société anonyme à directoire.
+[00:10:04] Donc, on a une mission à directoire à
+[00:10:06] mission de service public. C'est qui t
+[00:10:08] actionnaires ? Les actionnaires, il y en
+[00:10:10] a trois principaux. On a EDF qui est euh
+[00:10:13] propriétaire à 50,1 % donc on est 100 %
+[00:10:15] euh public hein euh EDF à 50,1 %. On a
+[00:10:20] CNP assurance et la caisse des dépôts
+[00:10:22] euh qui se répartissent le reste des 50
+[00:10:24] % à E2. D'accord. Mais d'accord. Mais
+[00:10:25] donc c'est une société à mission. Enfin
+[00:10:27] alors non, c'est pas une société à
+[00:10:28] mission au sens RS du terme parce que
+[00:10:30] société à mission c'est ça que s'impose.
+[00:10:31] On n'est pas société à mission en
+[00:10:32] revanche, on est société à mission de
+[00:10:33] services public. OK.
+[00:10:34] C'estàd qu'on est nos directoires
+[00:10:36] membres du directoire sont mandataires
+[00:10:37] sociaux et on a un contrat de service
+[00:10:39] public sur l'émission si vous voulez.
+[00:10:41] Et donc donc tu as un PDG, tu as un
+[00:10:44] board et il répond à ces trois
+[00:10:45] actionnaires. On a une présidente du
+[00:10:46] directoire Émilie Piette qui est arrivé
+[00:10:49] en avril dernier et on a voilà quelques
+[00:10:51] quelques membres qui l'entourent grand
+[00:10:52] activités RT.
+[00:10:53] RTE c'est 10000 salariés.
+[00:10:55] Ah oui
+[00:10:55] en or de grandeur. OK.
+[00:10:57] Euh et et il y a une question enfin
+[00:10:59] c'est que pour comprendre vraiment tout
+[00:11:01] appartenait à EDF tu vois avant c'est
+[00:11:03] EDF c'est 46 1946 he vraiment la
+[00:11:05] création de DF
+[00:11:06] et en fait EDF gérait le réseau, la
+[00:11:08] distribution la vente EDF GDF Ah oui
+[00:11:11] c'était intégré gaz et c'est c'est ça
+[00:11:13] cétait intégré au début de les deux
+[00:11:15] connu to OK vas-y
+[00:11:17] ouais et donc la production donc elle
+[00:11:19] est central ou tu vois les centrales le
+[00:11:21] transport la distribution et et le
+[00:11:24] reste. Et en fait c'est c'est quoi
+[00:11:26] exactement ? C'est lors de la
+[00:11:27] construction européenne, on a dit on va
+[00:11:28] se séparer au nom de la concurrence, on
+[00:11:30] va séparer les activités de production
+[00:11:32] de réseau et de distribution.
+[00:11:33] Tout à fait. Le pivot c'est fait dans
+[00:11:35] l'année 2000. Donc la branche transport
+[00:11:37] donc il y avait une branche
+[00:11:38] distribution, il y avait une branche
+[00:11:39] transport, il y avait une branche
+[00:11:40] production et dans la production, il y
+[00:11:41] avait les différentes natures de
+[00:11:42] production. Donc ça c'est la
+[00:11:43] constitution de ce qui était EDF avant
+[00:11:45] juillet 2000. Juillet 2000 application
+[00:11:48] effectivement des traités européens
+[00:11:50] transposés à l'électricité. Et donc on a
+[00:11:52] séparé euh la distribution, le transport
+[00:11:55] et la production en entité distincte,
+[00:11:57] séparé juridiquement, financièrement en
+[00:11:59] terme de gestion. Et donc voilà, c'est
+[00:12:01] le résultat aujourd'hui de cette
+[00:12:02] transformation du du marché du système
+[00:12:04] électrique.
+[00:12:04] Et tu nous as ramené des petits cadeaux
+[00:12:05] là, une vraie section de câbles là.
+[00:12:06] Ouais, tout à fait.
+[00:12:07] C'est ce que tu peux montrer à la caméra
+[00:12:08] si tu as les muscles pour
+[00:12:09] Ouais, ouais, ouais, effectivement. Donc
+[00:12:10] là, je vous présente un câble Power
+[00:12:12] Link. Donc là, en terme ce que vous
+[00:12:13] voyez en rose à lâ des câbles, c'est du
+[00:12:18] cuivre. Et euh quand on voit la section,
+[00:12:20] on sait sans comm une mesure avec ce
+[00:12:21] qu'on peut trouver à son domicile. De
+[00:12:22] toute façon, vous aurez pas les outils
+[00:12:23] pour manipuler ça. Euh c'est clairement
+[00:12:25] pas avec un domino qu'on va qu'on va
+[00:12:26] qu'on va relier tout ça.
+[00:12:28] Les dominaux par ailleurs maintenant
+[00:12:29] sont plus sont proscrits. Mais bref, les
+[00:12:32] lâ c'est en en cuivre et ce que vous
+[00:12:33] voyez autour euh c'est des couches
+[00:12:34] d'isolation euh parce que dans l'air, si
+[00:12:37] je vous montrais des câbles, j'en ai
+[00:12:38] aussi mais on aura peut-être pas le
+[00:12:39] temps de les voir. Si on a des câbles
+[00:12:40] dans l'air, c'est l'air qui est
+[00:12:41] l'isolant. Donc ils sont nus, ils sont
+[00:12:43] àus. En
+[00:12:44] jusqu'à une certaine tension ?
+[00:12:45] Non non, ils sont àus, même au plus haut
+[00:12:47] niveau de tension. Oui, parce qu'en fait
+[00:12:48] la distance la haute
+[00:12:51] ou mais quelques quelques dizaines
+[00:12:54] centimètres centimètres ça pourrait à
+[00:12:55] quelques mètres tu peux amorcer. Il faut
+[00:12:57] les pêcheurs ont fait beaucoup de
+[00:12:58] prévention sur la proximité des lignes à
+[00:13:00] proximité des lignes très haut tension
+[00:13:01] qui sont les nôtres. Il y a un danger
+[00:13:03] réel de d'am
+[00:13:04] pour ceux qu'on fait de l'électricité à
+[00:13:06] l'école, c'est voilà l'air est unisolant
+[00:13:08] mais du coup il est unisolant parce que
+[00:13:10] ben si la tension est suffisamment
+[00:13:12] élevée ça tu peux avoir un
+[00:13:13] le vide est un isolant parfait et l'air
+[00:13:15] est un quasi l'eau est aussi un isolant
+[00:13:18] jusqu'à une certaine machin bref il y a
+[00:13:19] tout un c'est une sorte de tension
+[00:13:21] toutes ces histoires.
+[00:13:22] Bah celui-là il est sous l'eau donc là
+[00:13:23] pour le coupation maxuelle et
+[00:13:24] exponentiel décroissante et sur ton pu
+[00:13:26] de potentiel. Vas-y continue.
+[00:13:27] Mais non c'est U galerie mon re
+[00:13:31] Non là on n plus dans Galerie
+[00:13:32] là on est dans une on est plus dans
+[00:13:34] galerie niveau 4e.
+[00:13:35] Ouais là
+[00:13:36] et pour finir sur la description du du
+[00:13:38] câble ce que vous voyez au pour aussi
+[00:13:40] c'est qu'on a des des des cette fois-ci
+[00:13:42] de l'aluminium qui va servir pour le le
+[00:13:43] blindage parce que ces câbles là s'ils
+[00:13:45] font un câlin avec une ancre d'un
+[00:13:47] bateau, il va falloir qu'il se défende
+[00:13:48] un tout petit peu si on est sur un câble
+[00:13:50] efftiv
+[00:13:51] blindage quand tu parles de blindage au
+[00:13:52] sens dureté pas au sens éomagnétique.
+[00:13:54] Non non au sens dureté. Alors
+[00:13:55] électromagnétique probablement c'est ces
+[00:13:56] pouces là euh tu l'as dans
+[00:13:59] coup il y a du courant qui passe dedans.
+[00:14:01] Ça fait quand même un champ magnétique.
+[00:14:02] Tout à fait. Tout à fait. Il y a un
+[00:14:03] sujet là-dessus ou pas ? Ou pas du tout
+[00:14:05] c'est pas OK.
+[00:14:06] C'est c'est quoi le champ magnétique à
+[00:14:07] peu près quand sur un câble à côté on va
+[00:14:11] dire l'intensité d'un câ qui passe dans
+[00:14:14] les câbles en ordre de grandeur
+[00:14:16] là c'est quoi ? C'est 225000 V.
+[00:14:18] 225000 V
+[00:14:19] 225000 V. Mais en fait, souvenez-vous,
+[00:14:22] souvenez-vous P =
+[00:14:24] P = ce qui veut dire que indirectement
+[00:14:27] plus on élève la tension, plus on va
+[00:14:28] diminuer l'intensité qui passe dans les
+[00:14:30] câbles. Donc du coup, en terme de
+[00:14:30] matière première, on s'y retrouve, en
+[00:14:31] terme de distance et cetera, il il y a
+[00:14:33] tout un calcul qui date du coup
+[00:14:35] effectivement de de l'après-gerre et de
+[00:14:36] toute l'histoire de l'électricité. Et
+[00:14:38] donc en fait en terme d'intensité, en
+[00:14:39] réalité, on passe quelques milliers
+[00:14:41] d'ampères.
+[00:14:41] Par contre, ce que tu vois, c'est que
+[00:14:42] c'est trois sections de 800 mm carr de
+[00:14:46] cuivre. Mais ça, je pense que c'est
+[00:14:47] plutôt lié à la longueur aussi que enfin
+[00:14:49] la surface du enfin l'épaisseur du
+[00:14:52] câble, elle est aussi liée à
+[00:14:53] l'intensité, la puissance qu'elle
+[00:14:54] t'offre fonction de la tension à
+[00:14:56] laquelle le câble est soumis. Et
+[00:14:57] justement parce que il y a tu sais sur
+[00:14:59] le réseau routier, on a des quatre
+[00:15:00] voies, des trois voies, des deux voies.
+[00:15:02] Oui.
+[00:15:02] Dans le transport, on a un peu ça aussi
+[00:15:04] sur la les différents niveaux de
+[00:15:05] tension, non ? sur les différents
+[00:15:07] niveaux de tension. En fait, nous, on
+[00:15:08] est euh en triphasé euh c'est-à-dire que
+[00:15:09] ce qui sort des centrales de production
+[00:15:11] est en en triphasé pour des raisons euh
+[00:15:13] optimales, industriel, de choix, de
+[00:15:15] conception des alternateurs et après du
+[00:15:17] transport d'électricité. Donc en fait
+[00:15:19] quand on voit des pyones RTE, on voit
+[00:15:21] très souvent des entretoises qui
+[00:15:22] séparent trois câbles et ben ce sont
+[00:15:24] trois phases euh qui courent et on peut
+[00:15:26] avoir plusieurs termes, on peut avoir
+[00:15:27] plusieurs fois des des phases euh qui
+[00:15:30] qui sont présentes. Et donc oui,
+[00:15:31] clairement, on a plusieurs conducteurs
+[00:15:32] en parallèle, ce qui fait qu'on va pas
+[00:15:33] avoir des sections énormes pour passer
+[00:15:35] une puissance sur un câble, on va la
+[00:15:37] répartir sur un certain nombre de de
+[00:15:38] câbles pour ceux qui savent pas pour que
+[00:15:41] pour ceux qui savent pas pourquoi on
+[00:15:42] fait du triphasé dans de la dans la
+[00:15:44] longue distance et des hautes tensions,
+[00:15:45] c'est que donc vous voyez bien que votre
+[00:15:47] électricité, c'est vraiment une c'est
+[00:15:49] vraiment une onde. En France à 50 Hz,
+[00:15:51] dans d'autres pays à 60 Hz. Et en fait,
+[00:15:52] si tu prends juste une, en fait, tu vas
+[00:15:54] vite voir que tu as des augmentations et
+[00:15:56] des limitations de puissance qui vont
+[00:15:57] faire des modifications et et des
+[00:15:59] changements régulier de des champs
+[00:16:02] électromagnétiques. Ça pose plein de
+[00:16:03] problèmes et surtout pour les pertes de
+[00:16:04] charge. Euh, c'est-à-dire grosso modo en
+[00:16:06] fait une partie de ton électricité, elle
+[00:16:08] part en en diffusion. Si tu fais trois
+[00:16:10] euh si tu fais en fait finalement trois
+[00:16:12] euh trois phases que tu décales donc
+[00:16:14] de 120°
+[00:16:15] 220° euh puis sur j'allais dire en en en
+[00:16:18] radiant 220° en fait ça veut dire que
+[00:16:21] euh tu vas si tu fais l'enveloppe des
+[00:16:24] trois en fait ça te fait un truc qui est
+[00:16:25] à peu près stable évidemment il faudrait
+[00:16:27] avoir plus de phases. Plus tu as de
+[00:16:28] stable plus tu vas arriver à un truc qui
+[00:16:30] qui est qui est proche d'un truc
+[00:16:31] continu. Mais après, c'est très
+[00:16:32] compliqué à manufacturer. Le 3 te permet
+[00:16:35] d'avoir le meilleur gap qui fait que ton
+[00:16:37] enveloppe globale entre ell est plus
+[00:16:39] élevé.
+[00:16:39] Exactement. Et donc en fait ça veut dire
+[00:16:40] que bah pendant qu'il y a une qui monte
+[00:16:41] l'autre descend. Et donc c'est pour ça
+[00:16:43] que en général toute l'électricité sauf
+[00:16:46] vraiment dans la distribution finale
+[00:16:48] tout est en triphasé.
+[00:16:49] Et ce qui est génial sur le triphasé
+[00:16:50] aussi c'est que ce que tu disais he la
+[00:16:52] crête là qui forme l'intégrale de
+[00:16:53] l'énergie ben en fait pour la redresser
+[00:16:55] pour passer de de d'AC donc alternative
+[00:16:57] current à DC direct current courant
+[00:16:59] continu en fait on travaille avec
+[00:17:00] l'électronique de puissance uniquement
+[00:17:02] sur ce petit delta. C'est beaucoup plus
+[00:17:03] simple que de travailler sur aliment
+[00:17:05] sinusoï du pour ceux qu'on fait des du
+[00:17:06] redressement de tension et les ponts de
+[00:17:08] diode et tout. C'est c'est euh j'espère
+[00:17:11] sinon TD pour la prochaine fois. Euh, tu
+[00:17:15] veux pas qu'on fasse tu veux pas qu'on
+[00:17:16] fasse à la conférence à la prench un un
+[00:17:18] un TD un peu électriité redant ?
+[00:17:21] Peut-être que certains ne savent pas.
+[00:17:22] l'éphasé. Du coup, le delta entre les
+[00:17:24] phases, c'est 380 V, ce qui est du coup
+[00:17:27] pas 240, je sais plus ou 230
+[00:17:29] aujourd'hui.
+[00:17:29] 220 240, c'est sur cette zone de
+[00:17:32] tension. Mais effectivement, si tu
+[00:17:33] prends au multimètre à ta prise, tu
+[00:17:34] seras auudess de 22. Non, c'est pas
+[00:17:36] juste c'est pas juste en triphasé, c'est
+[00:17:38] en général, c'est qu'en fait en fait
+[00:17:39] c'est ton ta tension, c'est ta tension
+[00:17:41] pique
+[00:17:42] et en fait comme tu prends et et tu fais
+[00:17:44] donc quand tu fais calcul de ton
+[00:17:45] intégrale du redresser, bah en fait
+[00:17:47] c'est raciné. C'est dire que le réseau
+[00:17:48] d'électricité n'est pas, on va dire,
+[00:17:50] normalisé à 230 V, il est normalisé dans
+[00:17:52] une tranche 220 240 où est-ce que il y a
+[00:17:55] vraiment une tension de il y a une
+[00:17:56] tension, on va dire de facto, mais
+[00:17:58] est-ce qu'il y a une tension de étalon
+[00:18:00] ou est-ce que en fait il y a une plage
+[00:18:02] étalon ? Pour nous l'étalon, c'est la
+[00:18:03] fréquence. Ce qui est témoin le proxy de
+[00:18:06] la stabilité et la qualité de
+[00:18:07] l'électricité c'est la fréquence. Après,
+[00:18:09] le niveau de tension, les dispositifs
+[00:18:11] aujourd'hui actuels, quand tu les
+[00:18:12] branches euh, ils sont normés de telle
+[00:18:14] manière à être tolérants de 110 à 220 à
+[00:18:17] 240 et cetera. Donc en fait, les
+[00:18:19] manufacturiers ont fait le nécessaire
+[00:18:20] pour que la tension à laquelle tu
+[00:18:22] exposes de composants, même entre 110 et
+[00:18:24] 240 aujourd'hui les alimentations des
+[00:18:26] équipements qu'on connecte, tout sujet
+[00:18:27] confondu s'adapte.
+[00:18:29] Mais par contre, c'est hyper important,
+[00:18:30] c'est que
+[00:18:31] la fréquence, quand on parle de
+[00:18:32] fréquence, toi, c'est quoi ta précision
+[00:18:34] ? parce que parfois on dit attention la
+[00:18:35] grille elle est descendue à 49 machin et
+[00:18:37] cetera.
+[00:18:39] C'est quoi votre précision làdus ? La la
+[00:18:40] précision sur la fréquence se joue en
+[00:18:42] 10è de herz et on peut tolérer des
+[00:18:45] oscillations que peut-être ce que ce
+[00:18:47] qu'on ce qu'on ne sait pas c'est que la
+[00:18:48] raison pour laquelle c'est un une mesure
+[00:18:50] de la de la de la production c'est parce
+[00:18:52] que c'est des turbines et quand tu fais
+[00:18:54] en fait tourner un aiment enfin avec un
+[00:18:55] aiment et un machin ça te donne
+[00:18:56] justement une une sinusoïde
+[00:18:59] et que bah c'est ça juste un indicateur
+[00:19:01] de la fréquence de rotation des ces
+[00:19:03] turbines. Donc si tu tires trop de
+[00:19:05] puissance tes turbines bah elles
+[00:19:06] tournent moins vite. Et donc là, il y a
+[00:19:08] un tu peux mesurer comme ça ta ton
+[00:19:11] équilibre.
+[00:19:11] C'est vrai, mais c'est aussi très
+[00:19:12] compliqué, c'est que en fait quand tu
+[00:19:14] regardes en fait un réseau électrique
+[00:19:16] [raclement de gorge]
+[00:19:16] à grande distance, en fait tu as
+[00:19:18] certains éléments qui sont qui sont
+[00:19:19] plutôt de l'impédance qui te rajoutent
+[00:19:21] des impéances et d'autres qui sont des
+[00:19:22] résistances. Donc ce qui vont en fait
+[00:19:23] décaler ta phase en avant ou en arrière
+[00:19:26] hein puisque les trois puisque les trois
+[00:19:28] grands modules d'électricité que vous
+[00:19:30] avez tous fait en terminal, j'espère
+[00:19:31] c'est résistance, condensateur et
+[00:19:33] impédence. Il y en a un qui
+[00:19:34] capacitance, tu peux dire
+[00:19:36] contre camp
+[00:19:37] capacitance, je te remercie. Euh et donc
+[00:19:39] il y en a qui vont te décaler la phase
+[00:19:41] vers l'avant, d'autres qui vont résister
+[00:19:43] et d'autres vers l'arrière et donc en
+[00:19:45] fonction de quand tu modèles en fait
+[00:19:47] modélise en fait tes grands trucs, c'est
+[00:19:48] des énormes impéances, c'est des énormes
+[00:19:50] résistances et c'est très rigolo quand
+[00:19:51] tu vois des des gros schémas de de RTE
+[00:19:54] et en fait il il en peut-être pas de RTE
+[00:19:56] mais en tout cas pour quand il prê tu as
+[00:19:58] l'impression en fait de voir un schéma
+[00:19:59] électrique tu sais tu bricolais et en
+[00:20:01] fait ça fonctionne comme ça et donc en
+[00:20:02] fait en fonction des des éléments que tu
+[00:20:04] as notamment chez toi notamment des
+[00:20:07] transformateurs qui vont remettre en
+[00:20:08] cours en continue. En fait, ils vont
+[00:20:09] faire plus de l'impédance ou plus de la
+[00:20:12] capacitance et donc ça va décaler ta
+[00:20:14] phase et c'est très embêtant.
+[00:20:15] Est-ce que ça se voit qu'on aime bien le
+[00:20:16] sujet ? Non,
+[00:20:17] j'ai l'impression. [rires] Moi j'aime
+[00:20:19] bien vous avez tous fait ça en term Vous
+[00:20:20] avez tous fait ça en terminal. Il y a
+[00:20:22] deux terminales littéraires là qu'on
+[00:20:23] saigné du [rires]
+[00:20:25] faud réanimer la
+[00:20:26] mais donc sur attention sur les grosses
+[00:20:27] sections de câ parce qu'il y a des
+[00:20:29] 400000 v des 225000 90000
+[00:20:32] et on descend pour le réseau de
+[00:20:33] transport et ça c'est pas normé non plus
+[00:20:34] à la maille européenne par rapport à la
+[00:20:35] question de tout à l'heure.
+[00:20:38] Enance, on a un réseau de 100000 km de
+[00:20:40] ligne pour le réseau de 100000 [rires]
+[00:20:43] km de lig pour le réseau de transport.
+[00:20:45] On est en millions de kilomètres si on
+[00:20:46] considère aussi le le réseau de
+[00:20:48] distribution.
+[00:20:49] Bah oui, parce que c'est un maillage.
+[00:20:51] C'est un réseau qui est maillé et
+[00:20:52] bouclé.
+[00:20:52] Il est maillé, il est bouclé.
+[00:20:53] Il est maillé, il est bouclé.
+[00:20:54] OK.
+[00:20:55] Et donc ça lui offre une une réelle
+[00:20:56] résistance et une réelle robustesse et
+[00:20:58] résilience par construction. et euh le
+[00:21:01] le le réseau électrique européen. Pour
+[00:21:03] le coup, la séparation entre transport
+[00:21:05] et distribution, elle peut se jouer à
+[00:21:06] des niveaux de tension qui sont
+[00:21:07] différents. Il y a des pays dans
+[00:21:08] lesquels c'est à partir de euh 140 kV,
+[00:21:10] 220 kV où euh on passe on passe le mie.
+[00:21:13] Je vais faire le le bourrin. Mais c'est
+[00:21:14] quoi le plus gros ?
+[00:21:14] Le plus le plus gros câble. Alors, on
+[00:21:16] parle pas nécessairement cas parce que
+[00:21:17] les en fait, il y a une différence entre
+[00:21:19] les lignes aériennes, les lignes
+[00:21:20] souterraines et les lignes sous-marines.
+[00:21:21] Donc les plus gros câbles, c'est ceux
+[00:21:23] qui vont passer sous la terre.
+[00:21:24] Ils sont à combien ?
+[00:21:25] À combien ? En sens de quoi ? En terme
+[00:21:27] d'innovation, en tension.
+[00:21:29] la ligne la ligneagne elle est en 400 kV
+[00:21:33] elle est mais non elle est en HVDC et en
+[00:21:35] HVDC à quelle tension mon
+[00:21:37] mais donc c'est au-delà de 400000 quoi.
+[00:21:38] On parle de chiffres qui sont
+[00:21:39] hallucinants.
+[00:21:40] Ah, on parle en centaines de kilovs.
+[00:21:42] Dans l'alternative, c'est 400 kV sur les
+[00:21:43] lignes aériennes. Sur les lignes
+[00:21:45] donc les pylones comme ça, c'est 4 c'est
+[00:21:46] 400 k
+[00:21:47] celui-ci. Ouais, c'est 400 kV. Vu
+[00:21:48] parce que plus tu montes la tension,
+[00:21:50] moins tu as de perte.
+[00:21:51] La perte, elle est en fonction i carité,
+[00:21:54] elle intensité au carré. Donc plus tu
+[00:21:56] vas monter en tension, plus tu vas pour
+[00:21:57] une puissance disponible équivalente,
+[00:21:59] moins tu auras besoin de monter en
+[00:22:00] intensité, donc moins tu auras de perte.
+[00:22:01] Donc quand tu veux faire le le gros TGV,
+[00:22:03] c'estàdire la grosse ligne où on sait
+[00:22:04] exactement que ça va, tu mets énormément
+[00:22:06] de tension pour avoir le moins de perte
+[00:22:07] possible et quand tu redistribues, tu
+[00:22:09] mets un peu moins de tension. La
+[00:22:10] question, c'est pourquoi on a voilà
+[00:22:12] pourquoi on a cette tension
+[00:22:13] intermédiaire ? C'est pourquoi on passe
+[00:22:14] de par exemple 400 à 225, tu disais
+[00:22:17] pourquoi d'ailleurs 225 ? Pourquoi pas
+[00:22:19] 200, tu vois ?
+[00:22:20] Ouais. Voilà, c'est les c'est les
+[00:22:20] normes. Alors ça vous proposerai un
+[00:22:22] conseil sur un ouvrage qui répondra à
+[00:22:24] ces questions sur l'histoire finalement.
+[00:22:26] Pourquoi l'alternative a gagné par
+[00:22:27] rapport au courant continu
+[00:22:29] histoires, ça Tesla versus c'est Tesla
+[00:22:32] versus Edison. Il y a des d'ailleurs il
+[00:22:34] y a des il y a des coupures de journaux
+[00:22:35] à faire où les où dans les journaux ils
+[00:22:36] mettaient gens qui s'électrocutaient
+[00:22:38] enfin mais tout ça a été normalisé.
+[00:22:39] C'est-à-dire que dans l'histoire de
+[00:22:40] l'électricité, on a tout un chemin qui a
+[00:22:42] fait que c'est un optimal à un moment
+[00:22:44] technico-économique qui fait qu'on
+[00:22:46] arrive ici à du 220 V, là-bas à du 110
+[00:22:49] pour ceux qui se soucient plus de
+[00:22:50] l'éclairage que de l'industriel euh en
+[00:22:52] 380 entre les phases en et d'ailleurs
+[00:22:55] pourquoi triphas les avancées
+[00:22:57] technologiques question standard en
+[00:22:59] fait. Les grands standard c'est quoi ?
+[00:23:01] C'est 400000
+[00:23:02] 400000
+[00:23:03] 225000
+[00:23:04] ensuite tu as quoi ? Et après bah tu
+[00:23:06] peux descendre,
+[00:23:07] tu descends à du 90, du 63, tu descends
+[00:23:10] à du 40 du
+[00:23:11] et quand tu arrives à 40 c'est le moment
+[00:23:12] où tu passes en distribution ?
+[00:23:14] Non, la distribution pour nous la
+[00:23:15] frontière c'est 63.
+[00:23:16] 63
+[00:23:16] 63 en France c'est 63 k. [rires]
+[00:23:18] C'est défini, c'est pas
+[00:23:19] c'est défini. Le le transport c'est 400
+[00:23:21] kV 63 kW. Donc ça veut dire [rires] que
+[00:23:23] tu arrives quand j'arrive à mes
+[00:23:27] à mes à mes distributeurs parce que
+[00:23:28] j'imagine j'arrive à un endroit qui a un
+[00:23:29] distributeur, j'arrive en 63 kV. Alors,
+[00:23:32] ils vont te proposer une tension
+[00:23:33] inférieure, mais eux bénéficient de ça.
+[00:23:34] Alors, il est possible qu'ils te donnent
+[00:23:35] accès aux 63 kV, mais ils vont plutôt te
+[00:23:37] donner accès à du 20 kg ou des choses
+[00:23:39] comme ça.
+[00:23:39] Attends, ça veut dire que toi, en tant
+[00:23:40] que, entre guillemets consommateur même
+[00:23:41] industriel, tu peux avoir accès à ce
+[00:23:44] niveau de tension.
+[00:23:45] Alors, tu as accès à un niveau de
+[00:23:46] tension en fonction de la puissance max
+[00:23:48] que tu vas appeler.
+[00:23:49] Alors, par exemple, j'ai un data center.
+[00:23:50] Pas du tout, je veux construire un data
+[00:23:52] center, par exemple,
+[00:23:53] hypothéque.
+[00:23:54] Hypothétique. Voilà. Donc, j'ai besoin
+[00:23:55] de mettre, on va mettre combien ? 100000
+[00:23:57] B300. OK. Bon, j'ai besoin de 100 MW, je
+[00:24:00] trouve ça
+[00:24:01] 100 MW là, tu seras sur le réseau. Tu as
+[00:24:02] des fortes chances d'être sur le réseau
+[00:24:04] et c'est quasi certain sur le réseau de
+[00:24:05] transport.
+[00:24:06] OK, parce que là, c'est seuil
+[00:24:08] clairement. Oui, fonction de seuil. OK.
+[00:24:09] Donc maintenant, maintenant j'ai un mini
+[00:24:10] data center, je suis plutôt à 10 m.
+[00:24:12] Bah sur les 300 et quelques data centers
+[00:24:14] qui sont en service en France, il y en a
+[00:24:15] h qui sont aujourd'hui sur le réseau de
+[00:24:16] transport. Donc si je demande un 10 m,
+[00:24:18] je vais être plutôt en en distribution.
+[00:24:20] Et
+[00:24:20] est-ce que c'est ça que vous appelez les
+[00:24:21] Est-ce que ces data center là ou
+[00:24:23] d'autres que vous appelez les
+[00:24:24] électrointensifs ?
+[00:24:25] Non. Non, ce qu'on appelle les électrons
+[00:24:26] intensifs, c'est les procédés
+[00:24:28] industriels qui appellent de la
+[00:24:29] puissance. Donc on va en citer bah les
+[00:24:31] trains TGV, un TGV unitairement, c'est
+[00:24:33] 10 MW de puissance.
+[00:24:34] Ah bon ?
+[00:24:34] Tout le long de sa Ouais. Tout le long
+[00:24:35] de son parcours. S'il y en a deux qui
+[00:24:37] sont attelés,
+[00:24:37] le calcul est simple.
+[00:24:38] 20 20
+[00:24:39] ça va,
+[00:24:40] c'est 3B300.
+[00:24:42]  c'est [rires]
+[00:24:44] Non, mais c'est ça qui est dingue, c'est
+[00:24:45] de ramener effectivement une un RAC un
+[00:24:47] un RAC de GPU à des TGB. C'est super
+[00:24:49] intéressant de faire ce calcul là. Donc,
+[00:24:50] dans les électrons intensifs, ce qu'on
+[00:24:51] va avoir sur le réseau de de de
+[00:24:52] transport qui est très naturel, c'est
+[00:24:54] les réseaux ferrés. le réseau fer ça
+[00:24:56] c'est c'est clair. On va avoir des
+[00:24:57] électrintensifs. On peut prendre
+[00:24:58] l'exemple par exemple de de harcelor
+[00:25:01] les assyries et cetera. Là on a des
+[00:25:03] fours avec des arcs électriques qui sont
+[00:25:06] de 200 MW pièces quoi. Donc là le truc
+[00:25:09] c'est juste énorme quoi. Les data
+[00:25:10] centers j'ai bien dit hein sur les 300
+[00:25:12] il y en a 8 qui sont sur donc on les
+[00:25:13] qualifie pas d'électrointensif. En
+[00:25:14] revanche avec la pénétration de l'IA des
+[00:25:16] GPU et vous l'avez très bien dit dans à
+[00:25:18] la French sur effectivement le poids des
+[00:25:19] RACS historiques qui se comptait en kilw
+[00:25:22] et qui maintenant tend vers la centaine
+[00:25:24] de kilow par unité, sachant qu'on
+[00:25:26] multiplie ça par 100. Bah là ça y est,
+[00:25:27] tu fais des demandes qui sont en
+[00:25:28] centaines de m.
+[00:25:29] OK. Donc il y a un moment où je suis
+[00:25:30] tellement gros, je suis un industriel ou
+[00:25:32] un data center là et là je viens dire
+[00:25:34] écoutez en fait le réseau de
+[00:25:36] distribution c'est trop petit et là je
+[00:25:37] viens directement chez toi.
+[00:25:38] Les appels de puissance nécessitent
+[00:25:39] d'être connectés. Al à ce momentlà
+[00:25:40] est-ce que du coup RTE ou d'ailleurs RTE
+[00:25:43] N10 vous arrêtez là, vous vous dites
+[00:25:45] maintenant démer de zich ou est-ce que
+[00:25:47] vous dites non non non tu es gentil vu
+[00:25:48] que tu es branché direct sur sur la
+[00:25:51] patate tu as quand même un devoir. qu'on
+[00:25:54] a soit un droit de regard ou est-ce que
+[00:25:55] vous allez carrément intervenir et
+[00:25:56] vous-même aussi faire c'est à quel
+[00:25:58] moment même si c'est tu vois brancher
+[00:26:00] directement à quel moment vous vous
+[00:26:01] arrêtez
+[00:26:02] tout ça est réglementé tout ça est
+[00:26:03] réglementé j'ai parlé d'énormes
+[00:26:05] constructeur il y a déjà ce premier
+[00:26:07] élément he tu te connectes des trucs qui
+[00:26:08] globalement vont fonctionner ensemble
+[00:26:10] mais bien au-delà de ça quand on est sur
+[00:26:12] la production la la contrainte majeure
+[00:26:14] va être sur la réserve de fréquence que
+[00:26:15] tu vas pouvoir allouer pour contribuer à
+[00:26:17] euh à à à pédaler plus entre guillemets
+[00:26:20] à faire que tes alternateurs soient
+[00:26:21] solidaires d'autres alternateurs qui
+[00:26:23] disparaissent Donc là pour la
+[00:26:24] production, la la question principale et
+[00:26:26] c'est loin d'être la seule va être sur
+[00:26:27] la fréquence. sur la consommation, la
+[00:26:30] question va être ta tension. Euh
+[00:26:32] finalement, quelle quelle tension tu vas
+[00:26:34] euh tu vas avoir euh euh en permanence
+[00:26:37] et quelle capacité tu as à osciller sur
+[00:26:39] sur cette
+[00:26:40] ? Attends, ça veut dire que si juste
+[00:26:41] j'arrive, j'ai mon 63000 V, imaginons
+[00:26:44] que 63000 Ouais, vas-y. Ou même
+[00:26:46] d'ailleurs même 400, peu importe. Enfin,
+[00:26:47] tu vois
+[00:26:48] machin entre ça et MB300 à allez, on va
+[00:26:51] dire triphasé.
+[00:26:52] Ouais.
+[00:26:52] Euh,
+[00:26:53] qui s'occupe de ça ? Ah là c'est toi,
+[00:26:55] c'est moi patate.
+[00:26:56] Ah là c'est toi. C'est à partir du
+[00:26:58] moment où tu es connecté au réseau, mais
+[00:26:59] c'est comme pour les télécom. Comme pour
+[00:27:01] les télécom, on va fournir. Par contre
+[00:27:03] effectivement tu pour te connecter sur
+[00:27:04] le réseau, tu as des devoirs, tu as des
+[00:27:06] droits et des devoirs et et c'est des
+[00:27:08] questions finalement de stabilité du
+[00:27:09] réseau. C'est-à-dire que tu as un tel
+[00:27:11] poids en terme soit de consoit de prod
+[00:27:13] que globalement c'est comme un cycliste
+[00:27:14] pour la prod, c'est comme un cycliste
+[00:27:15] sur un vélo. Et tu imagines queas tu as
+[00:27:17] 50 personnes sur un même vélo, s'il y en
+[00:27:18] a un qui arrête de pédaler, tout le
+[00:27:20] monde serait parti la charge en coup. Ça
+[00:27:22] veut dire que de quelle manière ? parce
+[00:27:24] que j'ai des devoirs très bien, je
+[00:27:25] consomme énormément d'énergie. Qu'est-ce
+[00:27:27] qui se passe si d'un coup j'arrête d'en
+[00:27:29] consommer ? si gens consomment trop euh
+[00:27:31] est-ce que vous avez des mécanismes, on
+[00:27:33] va dire de résilience en disant bah toi
+[00:27:35] tu fais des conneries, on te coupe.
+[00:27:36] Est-ce que vous avez des mécanismes ?
+[00:27:38] Peut-être peut-être que enfin oui non ça
+[00:27:39] c'est c'est ma question mais aussi le
+[00:27:41] sujet aussi contractuellement j'avais
+[00:27:43] dit que je consommais je sais pas 100 MW
+[00:27:45] et demain j'arrête immédiatement il y a
+[00:27:46] une surproduction
+[00:27:48] comment donc comment ça se passe
+[00:27:49] aujourd'h
+[00:27:49] tout ça est pas figé il y a toute une
+[00:27:50] histoire aussi sur le champ de de
+[00:27:52] l'évolution de ces règlesl je vais vous
+[00:27:54] en donner une puisque vous parliez des
+[00:27:55] des data centers la question c'est
+[00:27:56] typiquement quelle est ta montée en
+[00:27:57] charge c'estàd que tu vas poser la
+[00:27:59] question de ta puissance pour savoir si
+[00:28:00] tu te raccordes au réseau de
+[00:28:01] distribution ou de transport la question
+[00:28:03] de la la montée en charge est-ce que
+[00:28:07] elle est linéaire, comment elle va
+[00:28:08] s'opérer et cetera dans le temps. Tout
+[00:28:09] ça sont des paramètres qu'on doit
+[00:28:11] connaître, qu'on doit connaître entre
+[00:28:12] clients et ça si j'ai un lamino noir et
+[00:28:14] tout ça qui
+[00:28:14] si tuas un lamino noir que j'arrête
+[00:28:15] pendant une semaine parce que je sais
+[00:28:17] pas, je fais une énorme réparation, j'en
+[00:28:18] sais rien. Je dois vous je dois vous
+[00:28:19] prévenir quand même.
+[00:28:20] Il y a un truc dont on n pas encore
+[00:28:21] parlé parce qu'on a pas parlé vraiment
+[00:28:22] complètement des missions de
+[00:28:23] l'entreprise mais il y a il y a il y a
+[00:28:24] un objet qui est le marché de
+[00:28:26] l'électricité. Et en fait sur le marché
+[00:28:27] de l'électricité qui se passe à
+[00:28:29] plusieurs horizons de temps, à des temps
+[00:28:30] lointains et à des temps plus ou moins
+[00:28:31] proches de ce qu'on appelle la fenêtre
+[00:28:32] opérationnelle. Dans le marché, il y a
+[00:28:34] un rôle important qui n'est pas RTE,
+[00:28:36] mais RTE rend possible ça, euh qui est
+[00:28:38] les responsables d'équilibre. Ce sont
+[00:28:40] des acteurs financiers qui vont vendre
+[00:28:42] de l'énergie électrique et qui vont avec
+[00:28:44] les clients
+[00:28:46] identifier des blocs de consommation
+[00:28:47] d'énergie et qui vont eux les mettre à
+[00:28:49] disposition sur le marché. Donc ça c'est
+[00:28:51] du trade hein. Et ces blocs vont se
+[00:28:53] dessiner et donc on va avoir là une
+[00:28:55] prévision de la consommation et on va
+[00:28:57] faire l'adéquatie avec naturellement ce
+[00:29:00] marché de la production. Et donc c'est
+[00:29:01] les producteurs, c'est les producteurs.
+[00:29:03] Les producteurs en fait les responsables
+[00:29:04] d'équilibre font le pont entre ce que
+[00:29:06] les producteurs vont devoir produire et
+[00:29:08] ce que les euh les consommateurs ce que
+[00:29:11] je comprends pas. [raclement de gorge]
+[00:29:12] En tout cas, ce qui est ce qui est moins
+[00:29:13] clair pour moi, c'est imaginons, j'ai un
+[00:29:15] voilà, j'entraîne un modèle, donc j'ai
+[00:29:17] une conso patate et puis il y a un
+[00:29:19] crache dans mon dans mon entraînement.
+[00:29:21] Soudainement, j'arrête de consommer. Euh
+[00:29:24] quelle on va dire euh sécurité si je
+[00:29:27] puis dire physique peut-être s'il y en a
+[00:29:29] besoin. En tout cas sécurité genre ah
+[00:29:31] bah là il y a une grosse grosse
+[00:29:33] variation sur le réseau, on te
+[00:29:35] déconnecte imaginons, je sais pas ou
+[00:29:36] alors bah en fait non là tu as une
+[00:29:38] amende parce que tu as pas tu vois dans
+[00:29:41] quel est mon si tu veux mon horizon de
+[00:29:43] responsabilité et surtout quit de
+[00:29:46] l'imprévu. Bah par exemple voilà le sef
+[00:29:48] dans mon dans mon
+[00:29:50] sur cet exemple là le Sefult là c'est un
+[00:29:53] non événement et ça c'est la magie du
+[00:29:55] réseau.
+[00:29:56] Je consom 100 MW et jeun coup je suis à
+[00:29:58] 30
+[00:29:59] pour vous c'est
+[00:30:02] j'ai mis 60 millions de comput
+[00:30:05] ils sont tellement incroyablement plus
+[00:30:07] exactement c'est c'est la magie du
+[00:30:08] réseau. C'est-à-dire que si tu prends
+[00:30:10] dans un domicile quand tu démarres ta
+[00:30:11] bouilloire tu démarres 2000 W
+[00:30:13] instantanément 2000 W c'est devais le
+[00:30:15] produire avec ton corps.
+[00:30:17] Donc c'est énorme. Non mais en fait la
+[00:30:19] question de l'échelle est la même au
+[00:30:20] niveau de l'industrie. C'est pour ça que
+[00:30:21] je fais l'exemple de la bouilloire et je
+[00:30:23] vais te le ramener à ton compute et à
+[00:30:24] ton
+[00:30:25] là il y a aucun problème. Si si ta
+[00:30:27] consommation en MW disparaît. Il y aura
+[00:30:30] une apparition par ailleurs qui va se
+[00:30:31] passer à proximité dans le temps et tout
+[00:30:33] ça va se compenser naturellement. Si
+[00:30:35] jamais on arrive à des incidents qui
+[00:30:36] sont brutaux et très significatifs, là
+[00:30:38] on a des systèmes de protection qui vont
+[00:30:40] se mettre en place.
+[00:30:41] C'est quoi l'ordre de grandeur d'un truc
+[00:30:42] brutal ? Ouais, c'est parce que tu vois
+[00:30:44] 100 MW alors là effectivement bah ça Ah
+[00:30:46] oui oui 1 GW effectivement quand tu as 1
+[00:30:49] GW de production euh qui arrive
+[00:30:51] soudainement ou qui disparaît
+[00:30:52] soudainement là là il y a un acoup sur
+[00:30:55] le réseau.
+[00:30:55] Donc là tu as un acoup sur le réseau.
+[00:30:57] Alors en fait OK est-ce que tu peux nous
+[00:30:58] donner un ordre de grandeur avant
+[00:31:00] d'aller sur le pilotage fin ? C'est quoi
+[00:31:02] les grands chiffres d'or de grandeur de
+[00:31:04] consommation là aujourd'hui là
+[00:31:06] maintenant j'ai combien de gigaw
+[00:31:10] gigw
+[00:31:12] évidemment hyper facile. Tu vas sur echo
+[00:31:15] to mix et tu as tout en live. Merci
+[00:31:17] Steve. Effectivement d'ailleurs on
+[00:31:19] pourrait le faire en infographie je sais
+[00:31:20] pas sil
+[00:31:22] mais en live effectivement tu peux aller
+[00:31:24] sur écodomix et on aura la réponse. Donc
+[00:31:26] là on est en terra par jour de
+[00:31:28] consommation.
+[00:31:28] Est-ce qu'on fera l'exercice de regarder
+[00:31:31] ?
+[00:31:32] pour la décop
+[00:31:34] merde
+[00:31:35] donc ta cons ta ta production et ta
+[00:31:38] consommation tu la mesure en terra
+[00:31:40] alors attention la production tu vas la
+[00:31:41] mesurer dans des ordres de grandeur qui
+[00:31:43] sont inférieurs parce que la la
+[00:31:45] l'énergie c'est la puissance multipliée
+[00:31:46] par le temps. Donc ça veut dire que
+[00:31:48] quand on raisonne en water en réalité si
+[00:31:49] on fait une photographie instantanée on
+[00:31:50] va parler on va parler plus je l'ai
+[00:31:53] en puissance. Donc là au moment où on 49
+[00:31:56] ter 49 GW 49 G on est en gw de puissance
+[00:32:00] au moment où on parle 49 GW de puissance
+[00:32:03] 49 GW qui distribue l'énergie
+[00:32:05] et ça c'est consommé par le marché
+[00:32:06] français c'est
+[00:32:09] Oui. C'est le marché français et les
+[00:32:11] exports. On a parlé des interconnexions.
+[00:32:13] La production elle sert pour les besoins
+[00:32:16] nationaux et on est en moyenne. Et
+[00:32:19] bien là tu vois là on est maintenant à
+[00:32:21] 3,2 GW d'export. Voilà. 3240 MW en fait
+[00:32:25] effectivement ça peut être 6 % ça peut
+[00:32:27] monter jusqu'à 10 15 %
+[00:32:28] donc là ça reste pas en France mais ça
+[00:32:29] ramène de l'argent quoi.
+[00:32:31] On est d'accord que l'électricité par
+[00:32:32] contre produit en France, elle est mieux
+[00:32:33] que les autres. Donc en fait, ils ont de
+[00:32:34] la chance, tu vois.
+[00:32:35] Alors, elle est mieux que les autres à
+[00:32:35] plein de titres en terme de qualité,
+[00:32:38] d'accessibilité et effectivement en
+[00:32:40] terme de de d'émission de carbone. On
+[00:32:42] est en Europe pour vous donner des
+[00:32:43] ordres de grandeur. Là, au moment où on
+[00:32:45] se parle, la moyenne doit être autour de
+[00:32:47] 20 g par kilwh et ça ça ça
+[00:32:51] écricity maps
+[00:32:52] en electricitymap.org Mais économic pour
+[00:32:54] la France, elle mat te donne la vision
+[00:32:56] européenne et même maintenant presque
+[00:32:57] mondiale.
+[00:32:59] cette cette ce facteur carbone si tu
+[00:33:01] passes la frontière je veux pas citer de
+[00:33:02] pays maisas
+[00:33:05] tu as des facteurs qui sont de 10 à 100
+[00:33:08] sur ce tu vois ceux qui sont marron
+[00:33:12] tu regardes la France ça ça c'est entre
+[00:33:14] 20 entre entre 10 entre 10 20 30 50
+[00:33:19] on est à 72 % de de
+[00:33:21] et ensuite tu regardes l'Allemagne
+[00:33:22] l'Allemagne c'est 300 à peu près. Et
+[00:33:24] après tu regardes la Pologne
+[00:33:25] pas 300 en l'Allemagne c'est genre c'est
+[00:33:27] bien plus que ça ça monte à 800
+[00:33:28] l'impression que c'était la moyenne cit
+[00:33:29] 300 mais peut-être que faut regarder la
+[00:33:31] moyenne après tu regarde la Pologne et
+[00:33:33] là c'est marron foncé c'est à 700 tu
+[00:33:35] vois
+[00:33:35] mais comme quoi il suffit d'aller touv
+[00:33:37] étrity map et puis tu vois ceux qui
+[00:33:38] parlent beaucoup et puis ceux qui font
+[00:33:39] et et justement alors on a la Suède
+[00:33:41] aussi qui a beaucoup de
+[00:33:43] les trucs vert de toute façon c'est
+[00:33:44] simple he c'est Norvège
+[00:33:46] Islande France
+[00:33:47] alors Norvège parce que
+[00:33:48] l'hydroélectrique
+[00:33:49] et et Québec
+[00:33:51] en Europe tout
+[00:33:55] il dit pas Canada, il dit Québec, il y a
+[00:33:57] vraiment entre les régions, il y a Mais
+[00:33:58] moi ce que je voulais dire c'est en
+[00:34:00] terme d'ingénierie, on se rend pas
+[00:34:01] compte de se garder un réseau stable
+[00:34:03] parce que vous avez d'énormes
+[00:34:04] contraintes, vous avez des contraintes
+[00:34:05] réglementaires puis aussi il y a enfin
+[00:34:07] on il y a les renouvelables qui sont
+[00:34:08] arrivés enfin vous devez gérer quand
+[00:34:10] même enfin et ça le pilote le
+[00:34:12] renouvelable il a été aussi très poussé
+[00:34:14] par les les pouvoirs publics. Les gens
+[00:34:16] avaient le droit de se mettre sur le
+[00:34:17] réseau. Donc vous vous devez gérer quand
+[00:34:19] même des contraintes
+[00:34:21] subies très très grandes et vous devez
+[00:34:23] tenir le truc c'est enfin ce que on se
+[00:34:25] rend pas compte des des contrainte et je
+[00:34:26] prends juste deux exemples des anecdotes
+[00:34:28] que j'ai trouvé les moi je savais pas
+[00:34:29] les matchs de foot ont une importance
+[00:34:31] les mi-temps de match de foot où en
+[00:34:34] Angleterre c'était la fin du match parce
+[00:34:36] que tout le monde va mettre sa taère
+[00:34:37] tout le monde va lui mettre sa taère
+[00:34:38] pour la pour le thé
+[00:34:39] pour le thé mais donc le problème c'est
+[00:34:41] quand est-ce que fini le match s'il y a
+[00:34:42] un partout il y a prolongationf qu'il
+[00:34:44] doivent prévoir des terra waterur c'est
+[00:34:46] ça ve dire tuas des des gens Un call
+[00:34:48] attention match de foot gros match de
+[00:34:49] foot attention là on a dans notre no
+[00:34:52] centrale on dit bah là il y a événement
+[00:34:53] quoi des bookers trop
+[00:34:55] et quand et quand tu as Manchester
+[00:34:56] contre l'ester où le mec savent qu'il
+[00:34:58] vont faire
+[00:35:00] le lister Leister qui vont faire 4-0 tu
+[00:35:02] vois les mecs il sont bon c'est bon on
+[00:35:03] s'en fout tu vois il y aura pas match
+[00:35:04] nul non mais ce que je veux dire on se
+[00:35:05] rend pas compte de ça et j'ai vu un truc
+[00:35:07] aussi sur vraiment ce transport c'est en
+[00:35:09] Serbie Kosovo il y a eu un cas il y a il
+[00:35:10] y a quelques années où il y a eu un
+[00:35:12] dérèglement sur le réseau, la fréquence
+[00:35:14] était déréglée. Mais les horloges
+[00:35:15] européennes enfin en tout cas dans la
+[00:35:17] région ont été jusqu'à 6 minutes de
+[00:35:18] retard à cause de des règlements sur le
+[00:35:20] réseau. Donc tu imagines, tu es en
+[00:35:21] retard. Oui bah c'est à cause de de
+[00:35:24] il y a plus beaucoup d'horloges qui
+[00:35:25] fonctionnent comme ça. C'estement sur
+[00:35:26] les four c'est vraiment four et micro
+[00:35:27] mais moi je regarde l'heure du
+[00:35:29] micro-ondes pour savoir si je dois
+[00:35:30] sortir de chez moi. C'est votre métier
+[00:35:31] de gérer ces contraintes là et de et de
+[00:35:33] gérer ce qui doit rentrer, ce qui doit
+[00:35:34] sortir ?
+[00:35:35] Ça veut dire que vous designz en plus
+[00:35:36] pour le pic pour
+[00:35:37] le paissant du coup puisque si tout le
+[00:35:39] monde allume sa cafetière en même temps,
+[00:35:40] il y a pas de
+[00:35:41] Non non non, on dimensionne pas le on
+[00:35:43] dimensionne pas le réseau au maximum de
+[00:35:45] de l'appel de puissance. Le foisonnement
+[00:35:47] naturel, c'est ce qu'on disait tout à
+[00:35:48] l'heure sur ton ton sacf qui fait que
+[00:35:49] ton compute il diminue drastiquement.
+[00:35:51] Euh c'est pas grave, tout ça va
+[00:35:52] s'équilibrer. C'est l'énorme avantage
+[00:35:54] d'investir dans un réseau et de pas
+[00:35:55] avoir des moyens de production qui sont
+[00:35:56] locaux tous dimensionnés à la pointe.
+[00:35:58] Donc on a cette solidarité, ce
+[00:36:00] choisisonnement qui fait que tu as tu as
+[00:36:02] un optimal euh
+[00:36:02] c'est la séc mais l'électricité quoi.
+[00:36:04] Mais attends, sauf que ça ça arrive pas
+[00:36:06] ça arrive pas en France mais aux
+[00:36:07] États-Unis c'est arrivé. Ils ont eu
+[00:36:08] quand même des gros problèmes de crise.
+[00:36:10] Non, mais eux, ça arrive régulièrement
+[00:36:11] que tu fasses couper quand même plus
+[00:36:12] pour les
+[00:36:13] là là ce dont tu parles globalement
+[00:36:14] c'est les c'est les différents stades
+[00:36:16] auquel on va pour couvrir les incidents.
+[00:36:19] On a tout un tas de réserves qu'on peut
+[00:36:21] appeler
+[00:36:21] pour un transporteur d'électricité dans
+[00:36:23] le monde c'est quoi quand tu as à mon
+[00:36:25] avis il est capable d'absorber au début
+[00:36:27] il est capable d'absorber ensuite il
+[00:36:28] demande à des gens de consommer
+[00:36:30] ensuite après tu vois et et jusqu'au le
+[00:36:32] dernier le dernier recour ce qu'on
+[00:36:33] appeller c'est ce qu'on appelle le
+[00:36:34] délestage.
+[00:36:35] Voilà délestage. Et donc le délestage ça
+[00:36:37] consiste à de manière prévue isoler une
+[00:36:39] poche de réseau qui est en stress pour
+[00:36:42] pouvoir l'isoler, la remettre en bonnes
+[00:36:44] condition et la reconnecter synchrone au
+[00:36:46] réseau. Donc ça c'est la réponse à ta
+[00:36:47] question sur le je crois qu'en
+[00:36:48] Allemagne, il y avait même des les
+[00:36:50] traders que tu appelais les gars mais
+[00:36:51] qui avait dit au gars à un moment
+[00:36:52] l'énergie elle est même en négatif sur
+[00:36:53] la distribution en disant les gars allez
+[00:36:55] brancher repasser brancher tout parce
+[00:36:57] que l'énergie elle est devenue négative
+[00:36:59] parce qu'il fallait tirer sur le réseau.
+[00:37:00] Alors moi j'ai plein de questions
+[00:37:02] déjà sur la la société donc donc tu as
+[00:37:04] 10000 personnes. Ouais, à peu près. Tu
+[00:37:06] as combien de personnes qui sont sur du
+[00:37:09] je vais dire alors des techniciens et
+[00:37:11] des ingénieurs sur le terrain ?
+[00:37:12] C'estàdire bah pour aller gérer les
+[00:37:14] pylones. C'est quoi à peu près les les
+[00:37:16] métiers ? Il y a quoi ? Il y a il y a
+[00:37:17] combien sur le terrain ? Il y a combien
+[00:37:19] euh en bureau ? Il y en a combien qui
+[00:37:21] sont vraiment sur en bureau mais sur
+[00:37:23] l'opérationnel ? C'est quoi à peu près
+[00:37:24] ? Je vais te répondre en ordre de
+[00:37:25] grandeur. Donc déjà ce qu'il faut
+[00:37:27] comprendre c'est les les missions de
+[00:37:28] RTE, il y en a trois grandes familles.
+[00:37:30] Il y en a une première qui est le rôle
+[00:37:32] d'éclaireur, l'éclaireur du public, des
+[00:37:34] pouvoirs publics sur le le champ des
+[00:37:36] possibles des futurs énergétiques. Et je
+[00:37:39] parle bien des futurs énergétiques.
+[00:37:40] L'électricité étant un des vecteurs dont
+[00:37:42] on sait que techniquement,
+[00:37:44] écologiquement, financièrement et cetera
+[00:37:46] a un intérêt pour que les 2000 TW à peu
+[00:37:49] près qu'on consomme en énergie sur le
+[00:37:51] système énergétique français, on puisse
+[00:37:53] le faire transitionner pour des
+[00:37:55] questions de neutralité carbone,
+[00:37:57] d'économie. On a plein d'intérêt à faire
+[00:37:58] ça, vers de l'électrification. Donc ça
+[00:38:00] c'est la mission des éclaireurs.
+[00:38:03] Éclairer euh le champ des possibles des
+[00:38:05] des futurs énergétiques en toute
+[00:38:06] neutralité. C'est vraiment un éclairage.
+[00:38:08] C'est pas du conseil, c'est de
+[00:38:08] l'éclairage. Euh un une deuxème mission
+[00:38:11] qui va être très naturelle et qui va euh
+[00:38:13] préoccuper plus de 50 % de la masse
+[00:38:15] salariale qui va être de euh optimiser
+[00:38:18] le réseau. Optimiser, ça veut dire le
+[00:38:19] maintenir en préventif, en curatif et le
+[00:38:22] développer. Le développer, c'est lui
+[00:38:24] faire sa mu par rapport à toutes les
+[00:38:26] contraintes dont tu parlais. La
+[00:38:27] pénétration de l'électronique de
+[00:38:28] puissance du fait des énergies
+[00:38:30] renouvelables, les comportements qui
+[00:38:32] changent, la réindustrialisation qu'on
+[00:38:34] qu'on souhaite, l'électrification qu'on
+[00:38:35] souhaite et cetera. C'est la MU, c'est
+[00:38:37] la c'est la métamor câbl enlever les
+[00:38:39] câbles,
+[00:38:39] en rajouter, en enlever,
+[00:38:41] remettre des pyones. Voilà, remettre des
+[00:38:42] pylones, enfouir des lignes au sens
+[00:38:45] vraiment physique du terme.
+[00:38:46] Effectivement, là on est sur les actifs
+[00:38:47] physiques, donc là c'est 50 % de de de
+[00:38:50] ces de ces 10000 salariés sur le terrain
+[00:38:52] aussi en bureau, en ingénierie et cetera
+[00:38:53] et on l'a pas dit mais aussi énormément
+[00:38:55] de de de prestatairs, de fournisseurs,
+[00:38:57] tout un écosystème qui nous aide ça. Et
+[00:38:59] troisème mission, la troisème mission
+[00:39:01] c'est moins moins évident, mais on en a
+[00:39:02] quand même pas mal parlé là déjà depuis
+[00:39:04] le début de l'émission, c'est le
+[00:39:06] l'équilibre entre l'offre et la demande.
+[00:39:07] Donc, on doit exploiter le réseau, ce
+[00:39:09] qu'on appelle le système électrique. on
+[00:39:10] doit surveiller avec 50 Hz parce que
+[00:39:12] c'est notre proxy que la production est
+[00:39:14] toujours égale à la consommation.
+[00:39:17] Alors
+[00:39:17] ça c'est le et c'est là qu'on est
+[00:39:18] software define. C'est là que le le cœur
+[00:39:21] numérique
+[00:39:23] moi moi j'ai une question. Il y avait
+[00:39:25] aussi le pendant l'éclipse une éclipse
+[00:39:27] aussi un vrai sujet parce que bon ça
+[00:39:28] c'est
+[00:39:29] ça c'est prévu. Ah ouai comment tu gères
+[00:39:31] ? on capitalise et donc il y a des
+[00:39:33] études. Donc là dans le fameuse
+[00:39:35] exploitation du système électrique, la
+[00:39:36] trème mission là on a des centres
+[00:39:38] opérationnels qui gère le système
+[00:39:40] électrique qui sont toujours dans la
+[00:39:41] prévision. Donc, il y a le marché qui
+[00:39:43] nous donne déjà euh ce qui va se passer
+[00:39:45] et après nous, on va faire des études
+[00:39:47] euh qui vont nous permettre au niveau
+[00:39:48] euh au niveau des ce qu'on appelle les
+[00:39:50] analyse de sécurité, on va vérifier que
+[00:39:52] euh tous les scénarios euh qu'on connaît
+[00:39:54] socialement euh les événements, euh, tu
+[00:39:56] le disais hein, les événements sportifs,
+[00:39:57] les Jo, euh les matchs de foot, euh les
+[00:40:00] cavalification
+[00:40:02] l'éclipse, c'est quelques années en
+[00:40:03] avance quand même. Ouais, c'est ça en
+[00:40:05] fait effectivement on planifie de
+[00:40:07] l'année jusqu'à jusqu'à la fenêtre
+[00:40:09] opérationnelle qui est à la minute au
+[00:40:11] quart d'heure.
+[00:40:12] Est-ce que Mbappé il va mettre le
+[00:40:13] penalty ou pas ? Tu vois ? Oui. Non. Tu
+[00:40:16] pass un pénaly ça je sais pas pourquoi
+[00:40:18] ça change beaucoup une éclipse que tout
+[00:40:19] le monde allume la lumière tout d'un
+[00:40:19] coup.
+[00:40:20] Bah minima pour le solaire. Pour le
+[00:40:21] solaire tu as une baisse immédiate.
+[00:40:23] Ah oui mais c'est vrai. Donc moi
+[00:40:24] j'allais voir l'éclipse solaire c'était
+[00:40:26] en Espagne c'était génial. J'étais trop
+[00:40:27] content. La prochaine, c'est euh au
+[00:40:29] Maghreb et au sud de l'Espagne l'été
+[00:40:31] prochain. Allez-y, c'est trop bien. Et
+[00:40:33] effectivement euh la grille espagnole a
+[00:40:35] beaucoup de photo électrique. Donc à un
+[00:40:36] moment bah ça veut dire que bah tu dois
+[00:40:38] avoir évidemment une baisse une baisse
+[00:40:39] de puissance de production. Moi le
+[00:40:40] chiffre que j'ai l'éclipse de 2015 en
+[00:40:42] France le photovoltaque a baisé 2 GW et
+[00:40:45] plus 1 GW en plus en consommation pour
+[00:40:47] allumer la lumière à ce moment-là. Donc
+[00:40:48] bon 3 GW c'est pas incroyable de de par
+[00:40:51] rapport à prévu. On le prévoit. C'est
+[00:40:53] dans nos dans nos plans euh globalement
+[00:40:55] de de l'équilibrage
+[00:40:57] et et la question parce que une des
+[00:40:58] raisons que pour laquelle on t' invité,
+[00:40:59] c'est que le software, on a beaucoup
+[00:41:01] d'ingénieurs euh euh le logiciel c'est
+[00:41:03] que le software vient aider alors je
+[00:41:05] suis il y a déjà du software, je pense
+[00:41:07] dans plein d'endroits, mais là vous avez
+[00:41:08] depuis 10 ans investi énormément dans
+[00:41:10] plusieurs couches software pour euh
+[00:41:11] opérer, euh anticiper, avoir les
+[00:41:13] analytiques sur le réseau. Et je me
+[00:41:15] souviens, moi c'était alors ça a
+[00:41:16] sûrement commencé avant mais en 2019 LF
+[00:41:19] Energie, c'est ça ?
+[00:41:19] LF Energie, tout à fait. En 2019. Donc
+[00:41:21] j'étais Lucian m'avait invité au
+[00:41:23] lancement
+[00:41:23] Lucian Balea.
+[00:41:24] Lucian Balea, donc directeur de la RD.
+[00:41:26] C'est ça m'ava invité au lancement de LF
+[00:41:27] Energie pour donc Energy. Linux
+[00:41:29] Foundation, c'est un
+[00:41:30] c'est Linux Foundation Energy.
+[00:41:31] Ouais, c'est Linux Foundation Energy.
+[00:41:33] Ils sont trop forts les Link Foundation.
+[00:41:34] Ouais. Et j'ai encore gardé le le
+[00:41:36] chargeur externe LF Energy comme ça de
+[00:41:38] de celui [rires] qui était le goodies
+[00:41:39] l'époque. Mais parce que vous avez dit
+[00:41:41] que l'open source allait être un des
+[00:41:44] vecteurs bah justement de
+[00:41:45] codéveloppement à l'échelle franco
+[00:41:47] franco-européenne quoi.
+[00:41:48] Ah non mondial. Mais c'est effectivement
+[00:41:49] la France et l'Europe clairement qui
+[00:41:51] sont leaders. Le centre nous on parle de
+[00:41:54] SDN pour dire software define networks
+[00:41:57] pour pour est-ce que est-ce qu'il y a du
+[00:41:59] SDE
+[00:42:01] SDG
+[00:42:03] ? Ouais tout à fait. Oui, tout à fait.
+[00:42:04] Aujourd'hui, on est dans cette on est
+[00:42:06] dans cette aire. Donc ça veut dire là
+[00:42:08] parce que donc ta troisème mission, ce
+[00:42:11] que je comprends bien, c'est que donc il
+[00:42:12] faut piloter tout ça et donc en fait
+[00:42:13] tout le pilotage c'est du logiciel,
+[00:42:15] c'est c'est ces trucs hyper dynamiques.
+[00:42:18] Comment ça marche ?
+[00:42:19] Alors comment ça marche déjà ? Bah avant
+[00:42:21] avant de répondre à comment ça marche ce
+[00:42:23] chemin de la la Linux Fondation Energie,
+[00:42:26] ce cette thématique de l'énergie de de
+[00:42:28] d'une verticale industrielle. Déjà, ce
+[00:42:30] qu'il faut savoir, c'est que ça a eu
+[00:42:31] lieu avant nous, c'est-à-dire que les
+[00:42:33] télécommunications, euh le cloud,
+[00:42:35] l'entertainment, donc le streaming et
+[00:42:37] cetera, tous les acteurs euh de ces
+[00:42:39] industries qui sont soit des digitales
+[00:42:40] natives, soit comme nous euh des
+[00:42:42] industriels natives, mais où le
+[00:42:44] numérique a pénétré de plus en plus euh
+[00:42:46] les besoins de la réalité physique de
+[00:42:48] nos systèmes et d'interagir pour les
+[00:42:50] observer et agir dessus. Donc ça, nous
+[00:42:52] dans les années 70, on avait déjà sur le
+[00:42:54] réseau des automates et on les a
+[00:42:56] toujours des des pour pour agir
+[00:42:58] directement, mais le système s'est
+[00:43:00] tellement complexifié et les cadences de
+[00:43:02] cette complexification sont tellement
+[00:43:04] euh augmentées et intensifiées que euh
+[00:43:07] aujourd'hui, on a effectivement une
+[00:43:08] ossature numérique. Donc, on a déjà des
+[00:43:11] des télécommunications qui passent sur
+[00:43:13] nos pilones et sur les voies des des
+[00:43:14] opérateurs télécom. On utilise tout ça
+[00:43:16] pour faire passer la data et cette data
+[00:43:19] là, on l'utilise pour tout un un tron
+[00:43:21] commun. Quand on est gestionnaire de
+[00:43:23] réseau de transport, en fait, on l' en
+[00:43:26] France. On a parlé de ça tout à l'heure
+[00:43:27] dès l'introduction en terme de voilà
+[00:43:29] quelles sont nos similarités nos
+[00:43:31] similarités, nos différences et cetera
+[00:43:33] avec le le réseau européen. Et ben, on a
+[00:43:35] plein de choses en commun entre le
+[00:43:37] marché et l'électrotechnique, vraiment
+[00:43:39] la la physique du système. On a plein de
+[00:43:40] choses en commun. Est-ce que se sont dit
+[00:43:42] ces software Define Industrie avant nous
+[00:43:44] et nous c'est les Tcom qui nous ont
+[00:43:45] particulièrement, tu parlais de Software
+[00:43:46] Define Network, les Tcom nous ont
+[00:43:48] particulièrement inspiré, c'est que tout
+[00:43:49] ce qui va être plombie commune sur
+[00:43:51] laquelle on va pas nécessairement créer
+[00:43:53] de valeur, donc là je parle des secteurs
+[00:43:55] privés mais on va pas nécessairement
+[00:43:57] créer de valeur, en réalité on a intérêt
+[00:43:59] on a tout intérêt à la développer en
+[00:44:00] commun. On va faire une innovation qui
+[00:44:02] est par construction additive parce que
+[00:44:03] il y a le partage de la propriété
+[00:44:05] intellectuelle par construction via
+[00:44:06] l'open source
+[00:44:07] et donc on n'est plus dans des
+[00:44:09] nonigation agreement ou des John Venture
+[00:44:11] où on va passer des heures au carré avec
+[00:44:13] euh et euh avec des avocats et des
+[00:44:15] années euh pour euh garder notre secret
+[00:44:18] industriel là où il a pas de temps de
+[00:44:19] valeur. Au contraire c'est un coût et on
+[00:44:21] a intérêt à le mutualiser. C'est là que
+[00:44:22] l'open source est arrivé dans les
+[00:44:25] interrogations. Tout ça date de 2017-208
+[00:44:27] où là on a eu nous ces pensées là en
+[00:44:29] interne de RTE dans la RED et la Linux
+[00:44:32] Foundation l'a eu en parallèle avec une
+[00:44:33] personne en particulier Shuly Goodman à
+[00:44:35] l'époque californienne sous Trump
+[00:44:38] premier mandat où elle s'est dit comment
+[00:44:39] en Californie et dans le reste des
+[00:44:41] États-Unis ont fait pénétrer les
+[00:44:42] énergies renouvelables sur le réseau et
+[00:44:44] bien c'est au travers du numérique parce
+[00:44:46] que le numérique va énormément apporter
+[00:44:48] à ne pas ici développer du réseau
+[00:44:50] supplémentaire et cetera ça je pourrais
+[00:44:52] donc donc ton numérique en fait te
+[00:44:53] permet de piloter ce que disait M dit en
+[00:44:56] fait une grille qui est de plus en plus
+[00:44:57] complexe avec des la production un peu
+[00:44:59] distribué et cetera. Et bien écoutez,
+[00:45:01] c'est l'heure de la chouette de
+[00:45:02] l'épisode. C'est le Kempf contre Kempf.
+[00:45:07] Mais c'est génial. Bah c'est de la
+[00:45:09] merde.
+[00:45:15] Non mais franchement, software Define
+[00:45:17] Grid et faire tout par informatique,
+[00:45:18] franchement c'est la déshumanisation de
+[00:45:20] l'électricité. C'est inadmissible avec
+[00:45:22] comme ça. Après, on aura que des robots,
+[00:45:24] des Ias, ça va faire n'importe quoi.
+[00:45:25] Franchement, moi je préfère quand les
+[00:45:26] gens ils prennent leur voiture et ils
+[00:45:27] vont partout sur le réseau français pour
+[00:45:29] s'occuper de la grille. C'est nécessaire
+[00:45:31] et franchement c'est impossible de faire
+[00:45:32] ça l'informatique. Aujourd'hui, quand tu
+[00:45:34] vois tout le monde qui est capable d'
+[00:45:35] mettre un panneau solaire, d'avoir une
+[00:45:37] éolienne dans son jardin, l'informatique
+[00:45:39] c'est nécessaire et puis surtout on va
+[00:45:40] pas pouvoir continuer à se déplacer tout
+[00:45:42] le temps pour faire le moindre truc. Si
+[00:45:44] on veut faire de la micro optimisation
+[00:45:45] partout sur le réseau, l'informatique
+[00:45:47] est nécessaire et surtout l'open source
+[00:45:49] parce que tout ça ça marche que quand
+[00:45:50] c'est bien fait, donc quand c'est open
+[00:45:52] source. Donc software define grid open
+[00:45:53] source, c'est obligatoire. Tu as un
+[00:45:55] centre opérationnel là avec des écrans
+[00:45:56] partout, partout, partout quelque part
+[00:45:58] en France et euh et plein d'écrans et
+[00:46:00] des geeks qui des boutons c'est un
+[00:46:03] script chron et un script bage sur un
+[00:46:05] chron et voilà,
+[00:46:06] on a des centres opérationnels
+[00:46:07] effectivement qui portent sur le système
+[00:46:09] électrique, il portent sur les chaînes
+[00:46:10] applicatives, la cybersécurité et sur la
+[00:46:12] supervision des matériels. Donc on a
+[00:46:14] tous ces centres H24 77 euh qui existent
+[00:46:17] et et ce qui est cool c'est qu'à
+[00:46:18] l'époque le l'un des premiers projets
+[00:46:19] qui avait été ouvert c'est opérateur
+[00:46:21] Fabrique. En tout cas, la sortie de
+[00:46:23] quand j' étais à l'Fénergie là euh et je
+[00:46:25] me rappelle à l'époque les autres autres
+[00:46:27] opérateurs étaient là et il y en avait
+[00:46:28] certains qui étaient un peu euh haur un
+[00:46:31] peu enfin pasur mais qui était en mode
+[00:46:32] un peu ah et ils vont pas y arriver euh
+[00:46:36] tout ça les gens vont pas contribuer
+[00:46:37] tout ça. Puis en fait euh si parce que
+[00:46:39] c'est devenu là le 15 et 16 septembre
+[00:46:41] dernier vous étiez à Berlin.
+[00:46:42] On était à Berlin
+[00:46:43] 500 de la communauté des
+[00:46:44] électriciens en 2019 tu te souvens
+[00:46:45] combien on était en amhi
+[00:46:46] euh une centaine un pe centaine. 500
+[00:46:49] voilà et moi j'étais pas opérateur
+[00:46:51] on a eu le covid entre les deux
+[00:46:52] donc non non ça ça ça vraiment la
+[00:46:54] communauté a cru et particulièrement
+[00:46:56] elle a cru
+[00:46:57] elle a cru
+[00:46:58] elle a cru elle a cru effectivement aux
+[00:47:00] deux sens du terme et
+[00:47:02] et effectivement cette communauté s'est
+[00:47:04] développé tu parles d'opérateur fabrique
+[00:47:05] donc pour situer ce qui est opérateur
+[00:47:06] fabrique dans ces centres H24 j'ai dit
+[00:47:09] il y a plusieurs natures on va prendre
+[00:47:10] déjà un tralle au sein du système
+[00:47:13] électrique la planification va devoir
+[00:47:15] parler aux autres équipes qui
+[00:47:17] surveillent cet équilibre offre demande
+[00:47:18] en temps réel à la seconde et ben la
+[00:47:20] bonne information à la bonne personne au
+[00:47:23] bon moment, ça se passe via cette cet
+[00:47:26] hyperviseur, cette centre de
+[00:47:27] notification et de et de routage de
+[00:47:29] l'information vers les opérateurs qui
+[00:47:31] sont pas nominatifs he parce que les
+[00:47:32] personnes tournent dans le temps et
+[00:47:34] cetera. Et ça permet aussi de
+[00:47:36] synchroniser les salles entre elles,
+[00:47:37] c'est-à-dire que ceux qui font les
+[00:47:38] chaînes applicatives qui vont changer la
+[00:47:40] configuration d'un objet de contrôle
+[00:47:41] commande, clairement, ils vont le dire
+[00:47:43] aux personnes qui font l'exploitation.
+[00:47:44] Donc tout ça ça se passe par opérateur
+[00:47:45] Fabrique et opérateur Fabrique a été
+[00:47:47] fait en open source à la RED de RTE
+[00:47:49] industrialisé par notre DSI à RTE et ça
+[00:47:51] a été mis en communauté au départ. Oui
+[00:47:54] effectivement le concept a été conçu et
+[00:47:55] après on l'a mis en open source et c'est
+[00:47:56] là que l'Europe s'en est saisie pour des
+[00:47:58] services qui sont très important. La
+[00:48:00] référence aujourd'hui ça
+[00:48:01] c'est une des références sur certains
+[00:48:02] services effectivement et ça peut même
+[00:48:04] se transposer à d'autres gestionnaires
+[00:48:05] d'infrastructure fondamentalement on
+[00:48:07] peut le faire sur du train sur de réseau
+[00:48:08] ferant tu es en train de me dire que une
+[00:48:10] une innovation française a été saisie
+[00:48:12] par l'Europe c'est c'est inidé he c'est
+[00:48:15] clairement on est clairement au cœur de
+[00:48:17] cette stratégie là et c'est opérant
+[00:48:19] opérateur fabrique est dans exemples
+[00:48:20] parmi parmi d'autres après la puissance
+[00:48:23] du réseau électrique français EDF RTE
+[00:48:25] N10 il y a il y a il y a il y a quand
+[00:48:27] même une une puissance douce une soft
+[00:48:29] power, tu vois, qui fait que le
+[00:48:30] logiciel, on a aussi de travailler
+[00:48:31] autour de vous. Vous êtes principal
+[00:48:33] exportateur principal exportateur en
+[00:48:34] Europe d'électricité. Oui,
+[00:48:36] oui, oui,
+[00:48:38] enfin pour avoir vécu pour avoir vécu à
+[00:48:39] l'étranger, je me suis rendu compte du
+[00:48:42] niveau de qualité du réseau électrique
+[00:48:44] français.
+[00:48:46] Quand tu en Californie, tu te dis mais
+[00:48:47] c'est pas possible, tu vois. C'est
+[00:48:49] c'est enfin c'est comment ils font ? Tu
+[00:48:50] vois, un très bon système électrique,
+[00:48:51] c'est une dingerie. et NF Energie, c'est
+[00:48:54] le seul projet de la fondation Linux qui
+[00:48:56] est de gouvernance européenne, qui a une
+[00:48:57] gouvernance interne en Europe.
+[00:48:59] Le barentre des champions de cette open
+[00:49:01] source est franco-européen, canadien
+[00:49:03] également euh en partie, on a
+[00:49:05] savoirfaire Linux qui est une entreprise
+[00:49:07] donc ça c'est sur un autre un autre
+[00:49:08] objet sur le le contrôle commande dont
+[00:49:10] on peut parler peut-être. Ouais. Ou bah
+[00:49:12] après en fait si tu veux moi il y avait
+[00:49:14] opérateur fabrique vraiment le cockpit
+[00:49:16] le petit pilotage cockpit effectivement
+[00:49:18] tu as possible donc possible ça c'est
+[00:49:20] quoi ? C'est la simulation du réseau.
+[00:49:22] Ouais, possible. C'est la simulation du
+[00:49:23] réseau, c'est la représentation du
+[00:49:25] réseau. Donc c'est c'est la modélisation
+[00:49:27] au sens de sa grammaire, c'est-à-dire le
+[00:49:28] le la description de la data, les
+[00:49:30] formats de
+[00:49:30] numérique un peu ou non, c'est ça permet
+[00:49:32] de produire des jumeaux numériques.
+[00:49:33] Effectivement, c'est des briques, c'est
+[00:49:35] le couteau suisse du système électrique.
+[00:49:36] Globalement, ça te permet de de pouvoir
+[00:49:38] faire une représentation graphique déjà
+[00:49:40] et tu peux faire un schéma unifilaire,
+[00:49:42] on appelle ça un single line diagram ou
+[00:49:43] un network diagram si tu veux dézoomer.
+[00:49:45] Et ça te permet de représenter ton
+[00:49:47] réseau. Tout ça s basé sur une syntaxe,
+[00:49:48] donc un modèle qui est et ça te permet
+[00:49:51] aussi de faire des calculs, de la
+[00:49:53] simulation, des analyses de sécurité.
+[00:49:55] Qu'est-ce qui se passe si tu perds une
+[00:49:57] des entités de ce système électrique, un
+[00:49:58] groupe de parce qu'on posait tout à
+[00:49:59] l'heure la question du je perd 1 GW, je
+[00:50:01] perds 100 MW, qu'est-ce qui se passe ?
+[00:50:03] Et ben tout ça on peut le simuler avec
+[00:50:06] possible qui est un outil fantastique
+[00:50:08] dans la mesure et qui est très très
+[00:50:10] adopté en en Europe et dans le monde
+[00:50:13] aussi par les réseaux de distribution.
+[00:50:15] Donc là, en fait, tout le monde a un
+[00:50:16] intérêt à contribuer. Ce cet outil-là,
+[00:50:18] il est fantastique parce que il
+[00:50:19] capitalise euh 5 ans de RD euh financé
+[00:50:23] par l'Europe qu'on a industrialisé euh à
+[00:50:26] plusieurs hein euh mais RTE a été un des
+[00:50:28] acteurs majoritaires. On l'a mis en open
+[00:50:29] source, on l'a mis sous fondation, il
+[00:50:31] est apparu dans l'écosystème. Tout le
+[00:50:32] monde s'en est saisi d'abord en
+[00:50:33] utilisation, en observation pour faire
+[00:50:35] des poqu pour voir comparer au Legacy au
+[00:50:38] donc au logiciel propriétaire historique
+[00:50:40] qui faisait ces mêmes ces mêmes objets
+[00:50:42] mais qui étaient des monolythtes qui
+[00:50:43] étaient pas cloud native et qui dataient
+[00:50:45] de 30 ans d'histoire. Euh là, on a
+[00:50:46] quelque chose qui te permet de plus, tu
+[00:50:48] dis que c'est une grammaire,
+[00:50:49] c'est-à-dire au sens, il y a une sorte
+[00:50:50] de DSL, il y a un langage dans lequel tu
+[00:50:53] l'intérieur
+[00:50:53] en plus on quitte le domaine du euh
+[00:50:55] parce que on a cette vision, tu sais,
+[00:50:56] des des des comment dirais-je des des
+[00:50:58] centres de commande, tu sais, bah enfin
+[00:51:01] pour faire simple graphique quoi, CAD un
+[00:51:02] peu tu vois où tu dis machin. Là, c'est
+[00:51:04] une description. Bah là, tu peux aller
+[00:51:06] jusqu'à construire effectivement un
+[00:51:07] jumeau numérique, c'estàd ça quoi. Ça ça
+[00:51:10] se commite, ça se ça se fa exactement.
+[00:51:12] Et c'est quoi vos levier pilotabilité
+[00:51:14] quoi ? C'est dire que là tu te rends
+[00:51:15] compte que tu en as pas assez, tu en as
+[00:51:17] trop, euh comment tu pilotes ?
+[00:51:19] Là là tu reviens au sujet vraiment de
+[00:51:21] l'électrotechnique et cetera, du marché
+[00:51:23] et cetera. Bah en fait le pilotage il
+[00:51:25] s'opère de manière autonome avec cette
+[00:51:27] magie long électromagnétique qui est
+[00:51:29] disponible sur le réseau européen et
+[00:51:31] après tu vas arriver à un pilotage qui
+[00:51:33] va être en fonction de ta gestion de la
+[00:51:35] sécurité. La première action qu'on va
+[00:51:37] prendre ça va être une typiquement une
+[00:51:39] action de topologie c'estàdire que tu as
+[00:51:40] une contingence, tu as un stress sur un
+[00:51:42] des organes, on a trop d'intensité qui
+[00:51:44] passe sur ce cheminl et ben on bénéficie
+[00:51:46] de cette topologie et on va commencer à
+[00:51:48] à dire avec des le contrôle comm envoie
+[00:51:51] un peu plus par là-bas et cetera. Donc
+[00:51:52] c'est des questions d'impédance de
+[00:51:53] ligne, de choses comme ça. On on gère
+[00:51:54] cette topologie. Ensuite, tu peux
+[00:51:56] appeler des services systèmes. Les
+[00:51:58] services systèmes sont différentes
+[00:51:59] natures sur la fréquence, sur tout un
+[00:52:00] tas de choses, mais typiquement, tu peux
+[00:52:02] appeler [raclement de gorge] des moyens
+[00:52:02] de production euh ce qu'on va appeler du
+[00:52:04] redispatch pour dire là j'ai pas de
+[00:52:06] solution de parade, j'ai pas de solution
+[00:52:08] topologique que je peux prendre en
+[00:52:09] propre et donc on va payer un producteur
+[00:52:12] pour dire on sait que ce moyen de
+[00:52:13] production il est à toi, il est
+[00:52:15] disponible et ben déclenche-le à hauteur
+[00:52:17] de temps pourtant de temps.
+[00:52:18] Donc ça veut dire que tu parles aussi au
+[00:52:19] producteurs en disant à un moment tu
+[00:52:21] leur parles comment ? Allô ça va ? où tu
+[00:52:22] leur parles, il y a une sorte de
+[00:52:23] mécanisme. Excellente question. Bah
+[00:52:25] effectivement, il y a beaucoup de
+[00:52:26] téléphones, tout ça est est conscrit et
+[00:52:29] noté. Il y a un vocabulaire consacré
+[00:52:30] comme dans des centres de contrôle.
+[00:52:32] Ouais. Centr d'achat aussi, ça se passe
+[00:52:34] aussi beaucoup par téléphone dans la
+[00:52:35] viion, dans toutes ces choses-là tout
+[00:52:36] ça. Et il y a aussi une grand.
+[00:52:38] Oui, bonjour. Bonjour, il me faut
+[00:52:40] donner. Il y a effectivement des outils
+[00:52:41] informatiques de plus en plus qui vont
+[00:52:43] assister et qui vont même
+[00:52:44] potentiellement suggérer ces fameuses
+[00:52:46] parades. Là on a des des outils
+[00:52:48] maintenant qui qui arrivent à ça.
+[00:52:49] C'est Blue Hu loves Anacot Steel. Tu
+[00:52:50] vois 1987 Wall Street
+[00:52:55] dire acheter acheter bander machin. Non
+[00:52:57] mais
+[00:52:58] on sera pas sur le marché, on sera sur
+[00:52:59] l'opération. Bien sûr, bien sûr. Non
+[00:53:00] mais bien sûr mais ce que je veux dire
+[00:53:01] c'est Ouais les gars bon est-ce que vous
+[00:53:02] pouvez envoyer un peu la sauce ? Voilà.
+[00:53:04] Alors du coup ça veut dire que tout ça
+[00:53:04] évidemment c'est alimenté par une
+[00:53:06] télémétrie qui doit être à un niveau de
+[00:53:08] Ouais
+[00:53:08] je pense qu'on se rend même pas compte.
+[00:53:09] Moi, j'arrive, j'ai fait des très
+[00:53:11] grosses prodes, je me rends même pas
+[00:53:12] compte. Je pense que je suis un pouème à
+[00:53:13] côté du niveau de télémétrie qui sert du
+[00:53:16] coup à piloter tout ça, j'imagine.
+[00:53:19] Selon toi, quelle est la part
+[00:53:20] aujourd'hui ? Quelle est la part de on
+[00:53:22] va dire euh d'automatique ? Quand j'ai
+[00:53:25] automatique, j'inclus l'uristique, hein,
+[00:53:27] puisque du coup maintenant vous avez
+[00:53:28] possible donc du coup ça peut être
+[00:53:30] heuristisé et puis itéré, j'imagine,
+[00:53:32] parce que du coup, c'est des DSL. Donc
+[00:53:33] ça c'est fantastique, hein. Moi je
+[00:53:34] trouve ça génial.
+[00:53:35] Quelle est selon toi la part du coup de
+[00:53:37] Ristic ? la part de
+[00:53:40] il y a le palais, on a ça fait 50 ans tu
+[00:53:43] vois. Non mais tu sais qu'il y a
+[00:53:45] beaucoup de trucs comme ça où c'est je
+[00:53:46] sens qu'il y a quelque chose tu vois en
+[00:53:48] les gens qui on fait beaucoup de prod
+[00:53:49] ils voient un graphe ils disent là il va
+[00:53:50] se passer quelque chose et et donc du
+[00:53:52] coup et dans le futur euh selon toi
+[00:53:55] qu'est-ce qui on va dire aurait attrait
+[00:53:57] à finalement presque des modèles
+[00:53:59] d'intelligence artificielle je parle au
+[00:54:01] modèle au sens pas au sens si tu veux
+[00:54:03] solveur du truc tu vois mais vraiment au
+[00:54:05] sens là on injecte extrême énormément de
+[00:54:07] données et ça ça va aller déplacer les
+[00:54:10] heuristiques euh et du coup parce que
+[00:54:13] c'est quand même des des des enfin des
+[00:54:14] sommes colossales j'imagine de de
+[00:54:17] données qui sont bah du coup récupéré,
+[00:54:19] transporté, stocké, analysé et donc en
+[00:54:22] fait j'ai toutes ces questions en même
+[00:54:23] temps et je sais pas pour donner pour te
+[00:54:25] donner un ordre de grandeur, il y a il y
+[00:54:26] a 3000 postes électriques et dans ces
+[00:54:28] postes électriques globalement ça
+[00:54:29] représente 7000 nœuds et la complexité
+[00:54:31] là c'est le réseau français de transport
+[00:54:33] si tu prends le réseau de transport
+[00:54:35] européen et donc je parle pas encore des
+[00:54:36] réseaux de distribution mais si tu
+[00:54:38] prends la somme de tout ça ces millions
+[00:54:40] de kilomètres de ligne et de nœuds de
+[00:54:42] réseaux c'est le système système le plus
+[00:54:43] complexe que nous avons créé à l'échelle
+[00:54:45] humaine
+[00:54:46] en terme de complexité de de profondeur
+[00:54:48] de complexité. Nous ce qu'on fait pour
+[00:54:50] RTE, c'est qu'on réduit cette complexité
+[00:54:51] en fonction euh finalement de la
+[00:54:53] profondeur que tu regardes. Je vais
+[00:54:55] commencer par le plus bas. Si tu vas
+[00:54:56] vraiment sur l'analyse des phénomènes
+[00:54:58] transitoires liés euh aux harmoniques
+[00:55:00] qui vont arriver sur le sur la fréquence
+[00:55:02] parce qu'il y a eu un impact de foudre,
+[00:55:03] un défaut très significatif et cetera,
+[00:55:05] là tu vas être dans la microseconde, tu
+[00:55:07] vas aller chercher des informations que
+[00:55:08] tu vas pas pouvoir loguer à vitam et là
+[00:55:10] c'est c'est de l'outil, c'est c'est des
+[00:55:12] automates, c'est c'est des choses qui
+[00:55:13] vont aller traiter ce signal euh qui est
+[00:55:15] qui est très intense et que tu pourrais
+[00:55:16] pas mettre dans un datog ou je ne sais
+[00:55:19] quoi. Donc ça ça c'est une première
+[00:55:21] échelle et tout doucement, je vais pas
+[00:55:22] faire tout le spectre mais si tu
+[00:55:23] remontes à ce que je disais tout à
+[00:55:24] l'heure sur la planification, la
+[00:55:26] planification qui peut se faire à une
+[00:55:28] maille hebdomadaire, journalière et
+[00:55:30] cetera, infrajournalière et autres et
+[00:55:32] ben en fait cette planification là,
+[00:55:33] cette data là, il y a la data du jour J
+[00:55:36] mais il y a la data qui a permis de
+[00:55:38] capitaliser sur bah ce jour-là, c'est un
+[00:55:40] 14 juillet, c'est une éclipse, c'est un
+[00:55:41] match de foot, c'est machin ces trucs.
+[00:55:43] Et donc là en fait, on a effectivement
+[00:55:45] toute une une base de connaissance qui
+[00:55:48] nous permet de faire de la simulation
+[00:55:50] dans des modèles et de plus en plus
+[00:55:52] effectivement parce qu'il y a un peu ça
+[00:55:53] en sous-jacent dans ta question de
+[00:55:54] prospective
+[00:55:58] c'est un peu le projet GRD to Up sur
+[00:56:00] alors GRD to Up c'est effectivement
+[00:56:01] c'est c'est éligible à ça. GR TWOB,
+[00:56:03] c'est quelque chose qui a été construit,
+[00:56:04] donc c'est une plateforme qui permet de
+[00:56:06] faire un une évaluation des agents IA
+[00:56:09] qui seraient en charge de faire
+[00:56:11] l'exploitation de ce système électrique.
+[00:56:13] Donc c'est c'est de la c'est c'est de la
+[00:56:15] recherche hein, c'est c'est académique.
+[00:56:17] Par contre, effectivement, c'est
+[00:56:18] complètement projetable dans un futur
+[00:56:20] plus ou moins lointain, on verra où
+[00:56:22] finalement c'est ces agents qu'on
+[00:56:24] développe aussi en open source et ben et
+[00:56:26] et c'est toute l'académie mondiale qui
+[00:56:28] peut aller sur ces plateformes GDP to
+[00:56:30] Up. On a fait des challenges
+[00:56:31] franco-français et on a étendu à la
+[00:56:34] Maille Monde dans EIPS des grandes
+[00:56:35] conférences internationales de LIA avec
+[00:56:37] R.
+[00:56:39] Voilà et c'est et c'est learn to
+[00:56:42] operate network. Et donc bah c'est ce
+[00:56:45] cette plateforme GRP to Up, elle permet
+[00:56:47] de challenger en fonction de paramètres
+[00:56:48] d'entrée et d'événements euh qu'on va
+[00:56:50] choisir dans des scénarios, d'analyser
+[00:56:52] les décisions séquentielles de ces
+[00:56:54] agents IA et de voir comment est-ce
+[00:56:55] qu'il se comporte, comment est-ce qu'on
+[00:56:56] les récompense pour voir qui converge
+[00:56:58] vers du mieux ou à l'inverse qui
+[00:56:59] diverge. Bah tout ça c'est grit de to
+[00:57:01] mais pour l'instant ça c'est du champ.
+[00:57:03] Ça veut dire c'est c'est quoi
+[00:57:04] aujourd'hui les les pas de temps par
+[00:57:06] exemple quand on dit temps réel tu vois
+[00:57:07] voilà je sur économic bon après il y a
+[00:57:09] économic machin ce que je vois mais
+[00:57:11] quand vous vous dites temps réel vous
+[00:57:12] avez j'imagine de la donc de la
+[00:57:14] captation de la de la du loging quoi.
+[00:57:17] C'est quoi le minimum de pas de temps on
+[00:57:20] va dire que vous auquel vous
+[00:57:22] instrumentez le réseau de manière
+[00:57:24] globale déjà ?
+[00:57:25] Donc là je dois te répondre encore une
+[00:57:26] fois à deux échelles. Je vais commencer
+[00:57:27] cette fois-ci par le haut dans le centre
+[00:57:29] opérationnel de surveillance du système
+[00:57:30] électrique 247. Là, les personnes vont
+[00:57:33] travailler sur une fenêtre
+[00:57:34] opérationnelle qui est le quart d'heure,
+[00:57:36] la demi-heure, l'heure. Le marché a
+[00:57:38] programmé plein de choses. Eux, ils vont
+[00:57:39] observer ce qui est prévu euh par nos
+[00:57:42] nos analyses, notre planification et ce
+[00:57:43] que le marché a prévu. On fait les
+[00:57:45] deltas, on regarde et cetera, tout se
+[00:57:46] passe comme prévu. On a un incident de
+[00:57:49] toute nature qu'on qu'on puisse
+[00:57:51] imaginer,
+[00:57:53] un arbre qui tombe sur sur une ligne qui
+[00:57:55] amorce et ça ça sa disjoncte parce que
+[00:57:56] c'est un court circuit et cetera. Donc
+[00:57:58] là, eux ce qu'ils vont avoir fait, c'est
+[00:57:59] qu'ils vont déjà avoir fait les analyses
+[00:58:01] du N-1. Donc pour ça, à 24 heures, ils
+[00:58:04] ont complètement baqué à un N- K. Ils
+[00:58:06] ont fait une profondeur d'incidence, par
+[00:58:07] exemple 3 4 c incidents significatifs et
+[00:58:10] voir comment est-ce que les choses vont
+[00:58:11] vont vont pouvoir se se parer. Donc là,
+[00:58:13] leurs fenêtre eux de travail, ils sont
+[00:58:15] vraiment dans une pression du temps réel
+[00:58:17] au sens du quart d'heure, demi-heure,
+[00:58:19] heure. L'autre échelle, c'est
+[00:58:21] ça, c'est l'humain, c'est le centre
+[00:58:22] dispatching. L'autre échelle, parce que
+[00:58:24] tu utilises le terme de temps réel et là
+[00:58:25] temps réel avec toutes les subtilités
+[00:58:27] qui se cachent derrière, temps déterminé
+[00:58:29] sur des des traitements de signaux
+[00:58:30] fréquence. Là là on est sur des échelles
+[00:58:33] de la microseconde mais là on est
+[00:58:34] effectivement complètement outillé. Donc
+[00:58:36] tu vas
+[00:58:36] en automate ton pas de temps minimal si
+[00:58:39] je peux dire en tout cas bas c'est de la
+[00:58:40] microse
+[00:58:41] ou
+[00:58:42] les je sais pas par exemple les
+[00:58:45] informations de consommation de
+[00:58:46] puissance alors pas au sens retransmise
+[00:58:48] dans écodomix mais vous instrumentez par
+[00:58:51] vous à l'échelle du réseau. C'est la
+[00:58:52] microseconde.
+[00:58:53] Alors à la microseconde on mesure
+[00:58:54] effectivement les phénomènes mesure
+[00:58:57] microse tout à fait. En revanche, ce que
+[00:58:58] voit le le centre opérationnel, c'est
+[00:59:00] une infraction de toute cette tout ça
+[00:59:02] mais la donnée est dispo à la
+[00:59:03] microseconde.
+[00:59:04] Ça veut dire que quand même un million
+[00:59:06] de fois par seconde
+[00:59:07] dans les protections
+[00:59:08] dans les protections. Après dans
+[00:59:10] l'abstraction monitoring, on va avoir
+[00:59:11] des télésignalisations qui vont battre à
+[00:59:13] la minute qui on peut aller sur des
+[00:59:15] temps plus longs en fonction. Tu as un
+[00:59:17] avec des gens qui sont on call et puis
+[00:59:18] tu peux rappeler plus de gens et cetera.
+[00:59:21] avec les parties prenantes, c'està-dire
+[00:59:22] la production, distribution,
+[00:59:24] les préfectures et et vous avez un tout
+[00:59:26] bêtement hein, mais euh donc j'im en
+[00:59:28] France, tu as quand même un gros
+[00:59:29] producteur ou plusieurs EDF qui font un
+[00:59:32] gros producteur, tu as un gros réseau de
+[00:59:33] distribution euh Nédis, mais vous dans
+[00:59:37] votre centre de contrôle, vous avez
+[00:59:38] aussi une façon de les faire venir de
+[00:59:39] temps en temps pour être tous au même
+[00:59:40] endroit ou
+[00:59:41] les faire venir à ma connaissance c'est
+[00:59:43] ce serait vraiment dans des situations
+[00:59:44] extraordinaires. J'ai pas connu ça de
+[00:59:46] vraiment en branche. Non, on est
+[00:59:47] synchronisé. Non, non, on est
+[00:59:48] synchronisé. C'est mieux ou
+[00:59:50] oui mais effectivement on a les outils
+[00:59:53] de communication qui sont des canaux
+[00:59:55] automatiques et cetera et bien sûr
+[00:59:58] téléphone mail
+[00:59:59] un des quatre gros logiciels que vous
+[01:00:00] avez sorti c'est si pass c'est ça et tu
+[01:00:02] me racontais que ça résout un vrai
+[01:00:04] problème physique d'agent qui bah qui
+[01:00:06] prenait la voiture et qui allait au
+[01:00:08] poste de
+[01:00:09] Ouaisit tout à l'heure tu parlais de
+[01:00:10] software define software define grid là
+[01:00:13] on est au cœur du software define grid
+[01:00:14] pourquoi parce que s passe c'est l'infra
+[01:00:17] du système électrique à ce code.
+[01:00:19] C'est-à-dire que le petit boîtier que
+[01:00:20] vous voyez devant Steve là, pour pouvoir
+[01:00:23] le reconfigurer, vous avez un pors 232,
+[01:00:25] vous avez euh vous avez des boutons
+[01:00:28] tactiles en façade et vous avez la
+[01:00:29] possibilité de le de configurer cet
+[01:00:31] automate en vous déplaçant. Se déplacer,
+[01:00:33] ça veut dire envoyer une personne
+[01:00:34] qualifiée pour le faire. Faire
+[01:00:36] potentiellement
+[01:00:38] faire potentiellement des centaines de
+[01:00:40] kilomètres pour
+[01:00:41] bah là ça va être la la
+[01:00:44] ça va être les bandes physiques de de
+[01:00:45] captation des signaux sur les sur la la
+[01:00:47] bastion. Et ça par contre, je peux vous
+[01:00:49] dire ce que ça fait. C'est-à-dire que ça
+[01:00:51] c'est à l'extrémité à l'extrémité des
+[01:00:53] des lignes de chaque côté. Et quand il y
+[01:00:54] a un courant de court circuit, c'est lui
+[01:00:56] qui le détecte et c'est lui qui actionne
+[01:00:57] le disjoncteur qui passe l'ordre
+[01:00:58] disjoncteur de couper la ligne. Donc
+[01:00:59] typiquement, je parlais de la
+[01:01:00] végétation.
+[01:01:01] S passe, qu'est-ce que c'est ? C'est la
+[01:01:03] plateforme qui nous permet de distribuer
+[01:01:05] ces éléments qui sont comme vous voyez
+[01:01:07] là des des appliances physiques qui sont
+[01:01:09] dans nos rac sous forme de software.
+[01:01:12] C'est-à-dire que les constructeurs
+[01:01:13] Siemens, G, euh ABB et Schneeder euh
+[01:01:16] vont continuer cette algorithmie, ce
+[01:01:19] traitement du signal. Ils vont continuer
+[01:01:20] de la produire de manière claource,
+[01:01:22] hein, ça c'est un secret industriel bien
+[01:01:23] gardé. Ces éléments-là, on va les
+[01:01:26] distribuer sur une plateforme de
+[01:01:27] virtualisation infraascode qui est si
+[01:01:29] pass et ce que ça nous permet de faire,
+[01:01:32] c'est que ça nous permet de reconfigurer
+[01:01:33] notre réseau. Donc déjà, on est
+[01:01:34] indépendant des vendeurs parce que bah
+[01:01:36] je vous le disais hein, là faut que ce
+[01:01:37] soit une personne qui soit formée à ce
+[01:01:39] matériel pour intervenir dessus. Donc là
+[01:01:41] et en plus c'est des personnes qui vont
+[01:01:42] faire des déplacements pour pour aller
+[01:01:44] au contact de ces équipements. Et ben là
+[01:01:46] on est à distance dans nos centres de
+[01:01:48] opérationnel H24 et on reconfigure ces
+[01:01:51] éléments-là en fonction des besoins qui
+[01:01:52] peuvent être de de plein de nature euh
+[01:01:55] sur base de description ascode du
+[01:01:57] fonctionnement de cette infrastructure.
+[01:01:58] C'est du cuber c'est la virtualisation
+[01:02:02] effectivement équipement quand vous les
+[01:02:04] configurez vous est-ce que est-ce que
+[01:02:05] votre niveau de de configuration peut
+[01:02:07] entre guillemets remplacer évidemment
+[01:02:08] pas peut-être un truc physique mais peut
+[01:02:10] remplacer le l'interaction physique avec
+[01:02:12] l'appareil. vous avez assez de de
+[01:02:14] contrôle sur le software ou en tout cas
+[01:02:16] sur les interfaces pour
+[01:02:16] c'est la la question que tu poses est
+[01:02:18] très intéressante parce qu'on est en
+[01:02:19] phase de recherche et de développement
+[01:02:20] avec nos nos industriels. Donc nous on
+[01:02:23] fait la partie open source qui est la
+[01:02:24] plateforme de distribution de tout ça et
+[01:02:25] à l'interface eux font les algorithmes
+[01:02:27] et notre objectif c'est de voir jusqu'à
+[01:02:29] quelle limite on peut aller. Ça le bon
+[01:02:31] équilibre parce que tu me racon
+[01:02:33] tu me racontais que ces appareils là Si
+[01:02:35] ou autre donc il faut être formé sur
+[01:02:36] l'appareil mais tu me disais que quand
+[01:02:38] dans une région on a estimé queil allait
+[01:02:41] avoir un temps d'enssoleillement temps
+[01:02:42] devant et qu'il y en a un peu moins il
+[01:02:44] fallait qu'il se tape 200 km ou 300 km
+[01:02:46] en voiture pour aller physiquement
+[01:02:48] charger un truc. Le le cas c'est la la
+[01:02:50] configuration des protections, comment
+[01:02:51] les protections sur la tension, sur la
+[01:02:52] fréquence et cetera doivent se comporter
+[01:02:54] effectivement. Et là la question de de
+[01:02:56] de l'électronique de puissance qui fait
+[01:02:59] euh c'estes ces c'estes voilà ces
+[01:03:01] comportements de la fréquence parce que
+[01:03:03] on fait intervenir de la de
+[01:03:04] l'électronique de puissance sont pas des
+[01:03:05] arbres moteurs qui tournent en tonnes à
+[01:03:08] des milliers de tours par seconde. Donc
+[01:03:09] du coup c'est un comportement
+[01:03:10] électrotechnique très différent. Il y a
+[01:03:12] des phénomènes transitoires différents
+[01:03:13] en fonction effectivement ici du vent,
+[01:03:15] du soleil et cetera. Et donc en fait
+[01:03:16] nous ce qu'on ce qu'on veut c'est être
+[01:03:17] en maîtrise de tous ces outils de
+[01:03:19] protection. Et euh pour être en maîtrise
+[01:03:21] de ces outils de protection, l'idée
+[01:03:22] c'est de pouvoir les simuler. Ça c'est
+[01:03:24] juste génial parce que ça nous permet de
+[01:03:26] travailler énormément à la question de
+[01:03:28] l'optimal sur ces sur ces sur ces
+[01:03:29] paramétrages et après de les déployer.
+[01:03:31] Et là effectivement quand tu les
+[01:03:32] déploies bah tu gagnes avec si pass en
+[01:03:34] aisance sur le déploiement.
+[01:03:36] Non parce que avant tu disais fallait
+[01:03:38] aller se déplacer ce genre d'équipement.
+[01:03:39] Il y en a combien ? C'est quoi l'ordre
+[01:03:40] de grandeur ? Ex
+[01:03:41] l'ordre de grandeur
+[01:03:42] 10000 100000. Ouais, je pense que c'est
+[01:03:44] c'est c'est plutôt de l'ordre de de
+[01:03:46] dizaines de milliers. En fait, on a 3000
+[01:03:48] postes. Dans les postes, on a des
+[01:03:50] bâtiments de l'oreillage avec des bais
+[01:03:51] et dans ces bais, tu as des dizaines de
+[01:03:53] de composants comme ça.
+[01:03:56] Ça
+[01:03:56] ça opère à quelle tension ? C'est quel
+[01:03:58] ordre ? Je vois 240. C'est la basse
+[01:03:59] tension. C'est la basse tension. C'estàd
+[01:04:01] tu convertis Ouais. tu convertis tes tes
+[01:04:03] tes signaux euh qui interprètent la
+[01:04:05] tension, laissance, la fréquence et
+[01:04:07] cetera en basse tension. Tu donnes ça au
+[01:04:08] traitement ici.
+[01:04:09] Donc ça c'est pour le réseau de de
+[01:04:10] distribution du coup. C'est c'est c'est
+[01:04:13] sur le réseau de transport dans nos
+[01:04:15] bâtiments de relayage. En revanche, ce
+[01:04:17] qu'on capte de des comportements
+[01:04:19] électrotechniques, on les convertit en
+[01:04:20] basse tension et ça on le fait avec ce
+[01:04:22] qu'on appelle les auxiliaires. Donc
+[01:04:23] c'est la basse tension qu'on a dans nos
+[01:04:24] postes.
+[01:04:25] Ah donc vous arrivez à instrumenter de
+[01:04:26] la haute tension. Ah bah oui ça paraît.
+[01:04:29] Oui oui avec le recul. Oui
+[01:04:30] tout à fait.
+[01:04:31] D'accord. Ah c'est fascinant. Quand vous
+[01:04:32] avez démarré fait l'énergie opérateur
+[01:04:34] fabrique possible seath gre to up on
+[01:04:37] peut parler d'inawo parce que c'est un
+[01:04:38] outil qui est fantastique. C'est un
+[01:04:39] outil qui permet justement d'aller
+[01:04:41] simuler de manière dynamique,
+[01:04:42] c'est-à-dire on prend pas simplement la
+[01:04:44] photo des comportements physiques du
+[01:04:45] réseau sur la tension, sur la fréquence
+[01:04:47] et cetera. On fait un film, on le simule
+[01:04:49] et on voit de la microseconde jusqu'à la
+[01:04:52] seconde comment les les les phénomènes
+[01:04:54] se comportent. Et c'est typiquement un
+[01:04:55] des outils qui a été utilisé euh par
+[01:04:57] Lensoe. Donc c'est un outil open source
+[01:04:59] qui a une merveilleuse une merveilleuse
+[01:05:01] caractéristique, c'est son sa
+[01:05:02] reproductibilité, sa transparence, la
+[01:05:04] confiance qu'on peut lui accorder euh et
+[01:05:06] l'amélioration qu'on peut tous faire.
+[01:05:08] Bah cet outil-là a été euh utilisé pour
+[01:05:10] analyser les phénomènes physiques du
+[01:05:11] Blackout Tibérique d'avril.
+[01:05:13] Tout ça en open source, tout ça avec
+[01:05:16] quoi les opérateurs européens, ils sont
+[01:05:17] tous dedans en grande partie. La la la
+[01:05:19] montée en en utilisation est déjà très
+[01:05:22] significative et en contribution
+[01:05:23] aujourd'hui de plus en plus
+[01:05:25] significative. Oui oui oui. On a des
+[01:05:26] contributions académique parce qu'on va
+[01:05:27] les chercher avec la RDE et nos
+[01:05:29] partenaires académiques et industriels
+[01:05:31] de de RD. On fait de l'open red grâce à
+[01:05:33] cette open source et c'est un super
+[01:05:35] vecteur d'innovation et de
+[01:05:36] concrétisation industrielle de
+[01:05:38] métamorphose dont on a besoin pour les
+[01:05:40] métiers de de l'entreprise et en général
+[01:05:42] pour tous les gestionnaires de de de
+[01:05:43] réseau. Et donc bah cette cette cette
+[01:05:46] fondation c'est l'écosystème pour
+[01:05:47] pouvoir le faire. Il est cool ton métier
+[01:05:48] quoi parce que tu gardes le source RTE
+[01:05:50] il est trop cool quoi. Oui oui. Non
+[01:05:51] c'est clair. J'ai
+[01:05:52] il recrute pas mais laisse tomber c'est
+[01:05:53] pas pour ça.
+[01:05:54] Je suis un peu cher en même temps mais
+[01:05:55] c'est génial. Non, mais en plus c'est
+[01:05:56] génial parce que tu tu amènes des
+[01:05:58] concepts entre guillemets, je vais pas
+[01:05:59] dire nouveaux, mais tu vois, tu parlais
+[01:06:01] par exemple de virtualisation
+[01:06:02] d'appareils comme ça, tu vois
+[01:06:04] euh des concepts entre guillemets
+[01:06:06] vraiment modernes, enfin d'aujourd'hui,
+[01:06:08] il a des appareils qui ont été designés,
+[01:06:10] qui sont opérés dans d'autres pas de
+[01:06:12] temps, dans d'autres trucs et donc tu te
+[01:06:13] mets là, comme tu dis, à virtualiser des
+[01:06:15] porcs séries. Ça c'est absolument Moi,
+[01:06:17] j'adore, j'ai fait ça il y a 20 ans dans
+[01:06:19] les voitures autonomes. Euh là, moi
+[01:06:21] c'est genre ça, c'est c'est du petit
+[01:06:22] lait pour moi. Tu tu sais que on a
+[01:06:23] développé un module RS232 pour Keyber
+[01:06:27] en fait il a tous sens il a tous sens.
+[01:06:31] Tu voulais nous partager une lecture ?
+[01:06:32] Ah oui alors celle-là c'est c'est une
+[01:06:33] lecture une lecture niche. Donc ça
+[01:06:36] s'intitule "Dans la fabrique de la
+[01:06:37] transition énergétique une nouvelle
+[01:06:39] histoire de l'électrification donc
+[01:06:40] dirigée par Christophe Brunot."
+[01:06:42] Attends mais ça c'est la couverture
+[01:06:44] ça c'est ça c'est Non [rires] mais c'est
+[01:06:46] du c'est du sais que
+[01:06:48] tu sais que c'est pas pour la Fnac le
+[01:06:49] top 10 c'est un livre de niche mais du
+[01:06:52] plan Mesmer. Wouh ! Ah oui,
+[01:06:53] jusqu'à Ah oui,
+[01:06:55] la le couplage du numérique,
+[01:06:57] si c'est pas du frch maxing ça
+[01:06:58] avec le c'est l'ouvrage de référence. Le
+[01:07:01] travail qui est fait dedans est
+[01:07:02] fantastique. Le chapitre 23 est dédié à
+[01:07:04] cet exercice miroir entre le numérique
+[01:07:06] et l'électrique dans les deux sens. En
+[01:07:07] quoi est-ce que l'électrique a besoin du
+[01:07:09] numérique et le numérique a besoin de
+[01:07:10] l'électrique. Donc ça c'est un exercice
+[01:07:11] extrêmement intéressant. Et euh sur le
+[01:07:14] champ pour RTE, on a contribué à cet
+[01:07:15] ouvrage-là pour le chapitre 20 sur le
+[01:07:17] champ de la concertation pour pouvoir
+[01:07:19] euh déployer euh ce ce type d'ouvrage.
+[01:07:21] C'est une chercheuse chez nous à la RD,
+[01:07:22] Madeleine Labor qui a travaillé avec euh
+[01:07:24] justement le
+[01:07:24] Il me donne envie parce que la première
+[01:07:26] de couverture est une 4e de couverture.
+[01:07:28] Exactement. [rires]
+[01:07:29] et et donc je vous en procurai un
+[01:07:32] exemplaire et vous pouvez le commander.
+[01:07:35] C'est aux éditions bordeleau euh et
+[01:07:37] c'est un travail juste remarquable fait
+[01:07:39] par des chercheurs. C'est c'est le livre
+[01:07:40] que tu as envie de laisser traîner et
+[01:07:41] les gens disent "Qu'est-ce que c'est ?"
+[01:07:42] Non mais tu vois bien ça genre un
+[01:07:46] rapport et justement un des sujets pour
+[01:07:48] pour finir hein mais c'est
+[01:07:50] l'électrification de la France. On est
+[01:07:52] très dépendant, enfin on est encore très
+[01:07:53] dépendant d'énergie fossile qui dont
+[01:07:55] qu'on produit pas, qui sont qui ont des
+[01:07:57] enjeux géopolitiques qu'on maîtrise
+[01:07:58] qu'on maîtrise pas, même si la France a
+[01:07:59] une diplomatie, mais c'est quoi voilà,
+[01:08:00] c'est pas simple. Euh est-ce que
+[01:08:02] l'électrification c'est pas ce qui peut
+[01:08:04] nous permettre d'être résilient et
+[01:08:05] d'être plus autonome, en tout cas plus
+[01:08:07] résilient sur parce que l'électricité on
+[01:08:09] sait l'affaire quoi.
+[01:08:09] Il y a il y a plein d'intérêt
+[01:08:10] effectivement, on est sur le le système
+[01:08:12] électrique, on l'a dit hein, on peut
+[01:08:13] vraiment French maxer, vous aimez
+[01:08:15] beaucoup ce terme là, à la French, on
+[01:08:16] peut franco maximiser le système
+[01:08:18] électrique français à plein de titres.
+[01:08:20] On peut euh vanter les mérites de ce de
+[01:08:21] ce réseau et de cette énergie à plein de
+[01:08:23] titres. D'un point de vue économique,
+[01:08:24] pour vous donner juste un ordre de
+[01:08:26] grandeur, euh à la Crête sur le le
+[01:08:28] l'année 2022-2023, euh on a dépensé 120
+[01:08:31] milliards d'euros dans la balance
+[01:08:33] commerciale pour acheter effectivement à
+[01:08:34] l'extérieur de nos frontières les
+[01:08:36] énergies euh fossiles. 120 milliards.
+[01:08:39] C'était l'une des seules années
+[01:08:40] d'ailleurs où on a on était on est en
+[01:08:41] balance commerciale négative sur
+[01:08:42] l'électricité en France quoi.
+[01:08:43] Exactement. Et tout le reste du temps,
+[01:08:45] bah ce système électrique, il a cette
+[01:08:46] capacité à accueillir les nouveaux
+[01:08:48] besoins et à se dimensionner, à
+[01:08:50] continuer de se dimensionner pour en
+[01:08:51] accueillir de plus en plus de manière à
+[01:08:53] avoir ce transfert des 2000 TW annuels
+[01:08:55] qu'on consomme avec une part des
+[01:08:56] énergies fossiles très importantes vers
+[01:08:58] l'électrification. Et là RTE est à la
+[01:09:01] manœuvre avec
+[01:09:01] avec des voitures électriques qui vont
+[01:09:02] s'imposer en partie les pompes à chaleur
+[01:09:06] le le PV
+[01:09:08] comme dit comme dit ma femme
+[01:09:09] heureusement que il y a pas que des
+[01:09:10] influenceurs quoi. Heureusement qu'il y
+[01:09:12] a des ingénieurs. Non mais heureusement
+[01:09:13] qu'il y a des mecs qui bossent. Non mais
+[01:09:14] tu vois ce que je veux dire ? C'est
+[01:09:15] on se rend moi enfin c'est c'est moi je
+[01:09:18] me suis rendu compte du du niveau de
+[01:09:19] d'excellence
+[01:09:21] avant de commencer à geeker tu vois.
+[01:09:22] Mais juste ma prise de conscience c'est
+[01:09:25] quand j'ai vécu à tu vois à San
+[01:09:27] Francisco. Tu vois
+[01:09:27] oh la vache l'électricité.
+[01:09:30] dit mais ah d'accord c'est c'est un
+[01:09:31] sujet en fait pour moi c'était un Non
+[01:09:33] mais c'était un un acquis si tu veux
+[01:09:36] ça marche quoi et là march c'est quand
+[01:09:38] tu vas sur tapis tu ouvres l'eau, il y
+[01:09:39] en a pas il dit ah ouais c'est compliqué
+[01:09:40] on a pas de l'eau tous les jours tu vois
+[01:09:42] ça me l'eau ça me quelque part ça fait
+[01:09:44] bizarre mais l'eau ça me dérangeait
+[01:09:46] moins que l'électricité parce que l'eau
+[01:09:47] ça me paraissait plus complexe tu vois
+[01:09:49] il y a un sujet physique à l'eau alors
+[01:09:50] que l'électricité bah tu
+[01:09:52] c'est pas physique l'électricité bon
+[01:09:53] alors attends une
+[01:09:55] IKEA et
+[01:09:57] là si tu veux ça me paraissait une fois
+[01:09:59] que tu avais tiré le câble, il était
+[01:10:00] tiré quoi tu vois effectivement la fait
+[01:10:02] électricité mais en fait il se cache une
+[01:10:03] complexité immense derrière et merci
+[01:10:05] d'ailleurs pour la pédagogie qu'on a pu
+[01:10:06] faire ensemble parce que parce que c'est
+[01:10:07] loin d'être si simple. C'est
+[01:10:09] c'est le but c'est le but et donc et
+[01:10:10] puis de savoir ou mais c'est ça qui
+[01:10:11] m'intéresse. L'électricité a besoin du
+[01:10:13] numérique parce que et le numérique a
+[01:10:14] besoin de l'électricité aussi. Enfin tu
+[01:10:15] vois c'est ce lien ce lien un peu
+[01:10:18] là-dessus. Est-ce que tu auras un
+[01:10:19] dernier message peut-être avec euh tu
+[01:10:20] vois les les euh les euh les prochains,
+[01:10:23] je sais pas, les prochains peut-être pas
+[01:10:24] événement mais euh le mouvement que tu
+[01:10:27] fais dans l'open source, tu vois. Euh
+[01:10:28] euh tu vois est-ce que tu auras un
+[01:10:30] message peut-être sur l'open source en
+[01:10:31] interne aussi ? Est-ce que tu as un truc
+[01:10:32] à dire sur comment vous utilisez ? Bah
+[01:10:33] sur l'open source, c'est quelque chose
+[01:10:35] qui change complètement la face de la de
+[01:10:38] notre capacité à faire la transition
+[01:10:39] énergétique via le numérique parce que
+[01:10:41] on le fait à plusieurs. Donc pour
+[01:10:42] résumer dans le modèle de gouvernance,
+[01:10:44] dans le modèle d'achat des entreprises,
+[01:10:46] on a la voie du make, c'est-à-dire faire
+[01:10:48] pour nous-même, par nous-même avec nos
+[01:10:50] développeurs internes, avec les
+[01:10:51] développeurs externes, des entreprises
+[01:10:52] de services numériques. On a la voix du
+[01:10:54] bail, on achète sur étagère avec un peu
+[01:10:56] de chance, ça matche à 100 %. En
+[01:10:57] réalité, il va falloir travailler sur 15
+[01:10:59] 20 % de développement spécifiques qui
+[01:11:01] vont être très coûteux, difficiles à
+[01:11:02] maintenir. Il y a le vendeur locking, il
+[01:11:03] y a tout ça qui vient en considération.
+[01:11:05] L'open source, c'est la voix du make
+[01:11:07] together, faire à plusieurs ce qu'on a
+[01:11:09] tout intérêt à rendre interopérable,
+[01:11:11] durable
+[01:11:12] parce que on parle de décennies euh
+[01:11:14] décennies ou bien sûr.
+[01:11:16] Et [raclement de gorge] euh et et ça
+[01:11:17] permet aussi de mettre des talents et ça
+[01:11:20] je pense que vous vivez dans vos
+[01:11:21] communautés qui s'éclatent à bosser
+[01:11:23] ensemble. Et en terme de reconnaissance
+[01:11:24] d'un point de vue managérial, ce que je
+[01:11:26] peux vous garantir, c'est que ce que
+[01:11:27] vous vous allez donner en variable à un
+[01:11:28] salarié, c'est sans commun avec son
+[01:11:31] homologue à l'autre côté de l'Europe qui
+[01:11:32] lui dit "Mais ce que tu as fait, c'est
+[01:11:33] un truc de dingue. On va le mettre en
+[01:11:35] production, c'est en production et c'est
+[01:11:37] ton travail." Et après toi tu rayonnes
+[01:11:39] par ailleurs sur GitOub dans les
+[01:11:40] conférences dont dont tu fais partie des
+[01:11:42] animateurs et cetera. Enfin, c'est c'est
+[01:11:44] un cercle vertueux qui est fondamental
+[01:11:46] et effectivement, tu le disais, j'ai
+[01:11:47] beaucoup de chance d'être à RTE, d'avoir
+[01:11:49] cette opportunité et oui, l'open source
+[01:11:51] est un bravo
+[01:11:52] est-ce que interne l'open source a ce
+[01:11:54] que tu veux vous faites devant
+[01:11:55] l'extérieur, est-ce que ça a des impacts
+[01:11:56] aussi sur l'interne, la vision open
+[01:11:58] source dans dans RTien sûr, on a
+[01:12:00] l'énorme chance au plus haut niveau de
+[01:12:01] l'entreprise d'avoir un manifeste qui
+[01:12:04] est écrit, donc notre directrice des
+[01:12:05] opérations a signé un manifeste qui
+[01:12:08] stipule pourquoi on fait cette
+[01:12:09] transition énergétique au travers de
+[01:12:10] l'open source pour ce qui est de ce
+[01:12:12] qu'on doit faire en commun et on a tout
+[01:12:13] intérêt à le faire. Donc oui euh au
+[01:12:15] niveau au plus haut niveau managérial,
+[01:12:17] il y a il y a c il y a cette ambition,
+[01:12:19] il y a cette RED, cet open red. Euh il y
+[01:12:21] a tout ce champ de toute façon de l'IA
+[01:12:23] euh qui est par construction open source
+[01:12:25] sur tous les sous-jacents. Donc euh on
+[01:12:27] sait qu'on les embrasse dans l'adoption.
+[01:12:29] Euh donc euh les salariés comprennent
+[01:12:32] les questions de souveraineté,
+[01:12:33] d'autonomie stratégique et cetera pour
+[01:12:35] le sujet du numérique. Les coûts au
+[01:12:37] niveau de la finance, c'est quoi le coût
+[01:12:39] du logiciel pour les besoins qu'on a ?
+[01:12:41] notamment quand tu as des fournisseurs
+[01:12:42] qui te disent de manière unilatérale bah
+[01:12:43] l'année prochaine et en fait c'est dans
+[01:12:45] 3 mois ça fera plus 60 ou 100 et
+[01:12:47] quelques ou centaines de pourc tout ça
+[01:12:50] tu l'isoles tu le gères et en plus tu es
+[01:12:53] sur ta road map fonctionnelle donc oui
+[01:12:54] en interne tout ça ça infuse et on a une
+[01:12:56] politique au-delà du manifeste public
+[01:12:57] qu'on a sur opensource.rtto-france.com
+[01:12:59] rto-france.com euh on a euh toute une
+[01:13:02] base de connaissance sur l'open source
+[01:13:03] et toute personne qui soit du métier ou
+[01:13:06] qui soit dans le la département I le
+[01:13:09] département de l'électrotechnique, la
+[01:13:10] direction technique, la DSI, la RED, on
+[01:13:12] sait qu'on peut faire de l'open source
+[01:13:14] sur certains sujets lorsqu'ils sont
+[01:13:15] interopérables, durables, j'ai cité
+[01:13:16] quelques critères et qui sont cur de
+[01:13:18] métier et ben on va on va aller vers du
+[01:13:21] vers de l'open source. Bah écoute, c'est
+[01:13:22] hyper hyper incroyable, enthousiasm
+[01:13:25] envie quand vous quand vous branchez un
+[01:13:27] truc. Alors
+[01:13:30] début du réseau quand ça arrive les
+[01:13:31] 400000 225000 vols, 90000 63000, bah
+[01:13:34] voilà, c'est c'est les gars de RTE et
+[01:13:36] les femmes de RTE, il y a pas que pas
+[01:13:37] que des gars.
+[01:13:37] Tout à fait. Et il y a beaucoup de
+[01:13:38] femmes qui sont présentes, petit clin
+[01:13:40] d'œil, euh il y a beaucoup de femmes qui
+[01:13:41] sont présentes dans ces communautés open
+[01:13:43] source possible depuis l'origine de ce
+[01:13:45] projet-là. On a énormément de femmes qui
+[01:13:47] sont sur ce projet-là et on a Women in
+[01:13:49] Energy qui est euh un des vecteurs aussi
+[01:13:51] pour lequel on veut promouvoir euh la la
+[01:13:53] la présence et le le l'empouvoir des
+[01:13:55] femmes dans l'ingénierie, la
+[01:13:57] technologie, le numérique,
+[01:13:59] l'électrotechnique et cetera, le
+[01:14:00] couplage des deux. Et donc c'est quelque
+[01:14:02] chose qui s'opère et la Linux Foundation
+[01:14:04] RTE en terme d'égalité professionnelle,
+[01:14:06] on a toujours le souhait de en
+[01:14:08] conférence avoir de la mixité et dans
+[01:14:10] nos communautés aller chercher la
+[01:14:12] mixité. Non mais je vous connais dans
+[01:14:14] les conférences c'est quand tu organises
+[01:14:15] un panel c'est ceux qui disent s'il y a
+[01:14:17] pas de la mixité je viens pas tu vois
+[01:14:19] non mais ce que c'est important sais on
+[01:14:21] pas on est pas dogmatique revanche on
+[01:14:24] est vraiment
+[01:14:24] moi je les reçois qui disent mais ils
+[01:14:26] ont raison hein de dire pas plus de deux
+[01:14:27] personnes dans le même genre tu vois
+[01:14:29] sans
+[01:14:29] bah du val sur voilà entre autres c'est
+[01:14:33] jamais sans elle tu vois jamais sans
+[01:14:35] elle donc voilà donc nous aussi on on
+[01:14:37] nous regardera
+[01:14:38] écoute franchement c'était super cool
+[01:14:41] rigolo
+[01:14:41] tu as été poncé Tu vois sur plein de
+[01:14:43] question c'est un sujet qui nous
+[01:14:44] intéresse mais pas du tout [rires] tu
+[01:14:46] vois on a aucun av un substrat de vos
+[01:14:48] activités à vous c'est génial les mecs
+[01:14:51] du plus truc ultra ludique. Moi je suis
+[01:14:53] je suis ravi.
+[01:14:54] Si vous appréciez ce que vous êtes en
+[01:14:56] train d'écouter et ben c'est le moment
+[01:14:57] de liker, de commenter ou de vous
+[01:14:59] abonner pour être au courant des
+[01:15:00] prochains épisodes qui vont sortir avec
+[01:15:02] des sujets aussi intéressants que
+[01:15:03] celui-là. Bah écoute euh voilà, c'était
+[01:15:05] RTE donc voilà, maintenant vous en savez
+[01:15:06] un peu plus sur ben l'open source chez
+[01:15:08] RTE, ce qui est le logiciel qui est en
+[01:15:09] train d'être fait et comment ben le
+[01:15:11] réseau électrique est est transporté euh
+[01:15:13] à très très grande échelle et comment
+[01:15:15] ben on a franco maximisé le le sujet là
+[01:15:17] parce que ça c'est un beau truc de chez
+[01:15:19] nous quoi. Les 2 et 3 décembre,
+[01:15:21] j'organise Digital Résilience Europe, la
+[01:15:23] principale conférence européenne sur la
+[01:15:24] résilience numérique. On parlera de
+[01:15:26] migration de solutions propriétaires
+[01:15:27] vers l'open source, on parlera de
+[01:15:29] backup, on parlera d'énormément de
+[01:15:31] solutions qui permettent de rendre son
+[01:15:33] organisation plus résiliente et son
+[01:15:34] logiciel plus libre. Ce sera le 2 et 3
+[01:15:37] décembre et vous [musique] pouvez
+[01:15:38] utiliser ce code pour vous inscrire.
+[01:15:40] Donc n'hésitez pas, on se retrouve
+[01:15:41] là-bas. C'était à la French. On se
+[01:15:43] retrouve la semaine prochaine pour un
+[01:15:44] autre épisode sur un autre sujet.
+[01:15:46] Abonnez-vous. Salut.
+[01:15:47] Salut.
+[01:15:47] Ciao.
+[01:15:48] Voilà. Allez, c'est parti. Bon, ici une
+[01:15:50] version spéciale
+[01:15:52] Jiscar Punk avec la construction de RT
+[01:15:55] justement Jiscar Punk alors j'ai pas de
+[01:15:57] truc si Jiscar Punk, j'ai que du Shirak
+[01:16:00] du Shirak Tug.
+[01:16:02] [musique]
+[01:16:02] Il faut qu'on fasse une version d' la
+[01:16:04] French en Jiscar Punk, c'est
+[01:16:05] obligatoire. Mais j'avoue, Jiscar Punk,
+[01:16:08] ça aurait pu être cool. J'ai du Shirak
+[01:16:09] Tug Life, on fait ce qu'on peut en fait.
+[01:16:11] On est parti.
+[01:16:12] Bon, alors Boris, c'est quoi ce cet
+[01:16:14] objet bizarre là ? Et ben ce que je te
+[01:16:15] présente là qui permet de faire un beau
+[01:16:17] presse papier pèse, c'est du vert.
+[01:16:19] C'est du vert. Et ça c'est un isolateur.
+[01:16:22] C'est un isolateur. Et comme tu peux le
+[01:16:23] voir en dessous, regarde, tu vois ce
+[01:16:25] petit crochet ? En fait, tu peux le
+[01:16:26] reloch. C'est un clou.
+[01:16:27] Ben c'est un crochet que qui permet en
+[01:16:28] fait de chaîner ces isolateurs. Donc tu
+[01:16:30] vas faire une chaîne d'isolateur.
+[01:16:31] Ah oui, je peux les je peux les
+[01:16:32] tu peux les mettre en série là comme ça.
+[01:16:33] Tuc touc touc. Voilà. Comme ça, ils vont
+[01:16:35] s'empiler comme ça.
+[01:16:36] Et c'est ce qui ce que je mets làhaut.
+[01:16:37] C'est exactement ce que tu mets ici pour
+[01:16:38] pouvoir isoler le câble du pil parce que
+[01:16:41] le câble il est pas sur le pyon.
+[01:16:42] Le câble si tu le mets sur le pilone, il
+[01:16:43] va à la terre, c'est courtcircuit. Ça
+[01:16:45] marche pas,
+[01:16:45] ça sert à rien.
+[01:16:46] Donc en fait ça c'est les chaînes
+[01:16:47] d'isolateur et donc c'est du vert et
+[01:16:49] franchement c'est lourd,
+[01:16:50] c'est ultra lourd. Et en fait on se rend
+[01:16:52] pas compte parce que quand on les voit
+[01:16:53] depuis depuis depuis loin jamais dit on
+[01:16:56] se rend pas compte que c'est aussi
+[01:16:57] lourd. Et en fait là ça isole entre 15
+[01:16:59] et 20 kV sachant que là on est à 400000.
+[01:17:02] Donc en fait on voit des chaînes de
+[01:17:04] d'isolateur comme ça. Faut 20 quoi pour
+[01:17:06] exactement c'est ce que tu peux compter.
+[01:17:07] Et donc sur la route tu peux
+[01:17:08] et d'ailleurs si [raclement de gorge]
+[01:17:08] vous faites un blablacar avec des gens
+[01:17:10] qui travaillent chez RTE et c'est le
+[01:17:11] genre à vous dire "Ah bah tiens regarde
+[01:17:13] là il y en a 20 c'est du 400 c'est du
+[01:17:15] que tu dev que tu devines à la distance
+[01:17:17] c'est comme ça que tu devien la hauteur
+[01:17:18] des pyones si tu connais bien mais
+[01:17:20] la hauteur des pilones quand quand je
+[01:17:21] suis à 120 kmh sur l'autoroute j'ai un
+[01:17:23] peu du plus de mal ah tiens là c'est une
+[01:17:25] 225 ah tiens là c'est une voilà donc
+[01:17:27] fais c'est un très bon moyen de de faire
+[01:17:29] blar avec légendaire
+[01:17:30] alors juste quand même quand tout à
+[01:17:31] l'heure on avait parlé de ça on est
+[01:17:32] d'accord que c'est des fibres que j'ai
+[01:17:34] ici là
+[01:17:35] alors effectivement tu as des fibres qui
+[01:17:37] te permettent deux choses. Elles te
+[01:17:38] permettent de passer de la data et Dieu
+[01:17:40] sait que tu en as besoin quand tu gères
+[01:17:41] ton réseau électrique. On l'a démontré
+[01:17:42] pendant l'épisode, mais elle te permet
+[01:17:44] aussi de voir quelles sont les
+[01:17:45] contraintes mécaniques physiques
+[01:17:47] auxquelles ton câble est exposé. Est-ce
+[01:17:48] qu'il est emmêlé ? Est-ce qu'il est
+[01:17:51] tendu ? Enfin voilà, est tendu ou
+[01:17:54] voilà donc ça ça permet aussi de c'est
+[01:17:56] de la data
+[01:17:56] et cette Pokéall
+[01:17:58] effectivement
+[01:17:58] c'était une bouée de bateau moi tu vois.
+[01:18:01] Et ben ça là
+[01:18:02] c'est une Pokéall pour courant. Ce qu'on
+[01:18:03] voit ici là, c'est les pinces câbles.
+[01:18:04] Donc en fait ça, ce sont des balises
+[01:18:06] phones et donc bah tout est dit, c'est
+[01:18:08] pour les oiseaux. Ça leur permet pour la
+[01:18:10] partie fluorescente la nuit et pour la
+[01:18:13] partie rouge et jaune de jour de voir et
+[01:18:15] de matérialiser nos câbles de manière à
+[01:18:17] éviter tant que faire ce peu de percuter
+[01:18:19] nos câbles. On est très soucieux. Mais
+[01:18:21] est-ce que c'est est-ce que c'est le
+[01:18:22] truc aussi quand tu es proche des
+[01:18:23] aéroports qui fait qu' il y a de la
+[01:18:25] lumière ou pas ?
+[01:18:25] Alors, c'est ça c'est d'autres d'autres
+[01:18:27] systèmes qui pour le coup sont pour
+[01:18:28] l'aviation de manière à pouvoir pour les
+[01:18:30] personnes qui volent. Alors ça aide
+[01:18:31] aussi he les pêcheurs, les personnes qui
+[01:18:34] sont en vol, les ULM, les les petits
+[01:18:36] avions, Sna et cetera. Ça ça leur permet
+[01:18:38] de voir les les câbles entre les
+[01:18:40] pilones.
+[01:18:41] Ça c'est phosphorescent, c'est ça ?
+[01:18:42] C'est phosphorescent. Ça charge, ça
+[01:18:44] tient toute la nuit ? Ça tient toute la
+[01:18:45] nuit. Bah
+[01:18:45] ça en terme de luminosité, ça va
+[01:18:47] forcément décroître mais effectivement
+[01:18:48] et rouge, c'est pour la journée pour que
+[01:18:50] ce soit
+[01:18:50] les deux font la couleur jaune et rouge
+[01:18:52] pour la journée.
+[01:18:53] Ça c'est pour aider les oiseaux.
+[01:18:54] Voilà, ça c'est pour éviter que les
+[01:18:55] oiseaux percutent nos câbles en plein
+[01:18:56] vol parce que c'est pour eux ou c'est
+[01:18:59] pour toi
+[01:19:00] ? C'est-à-dire,
+[01:19:01] c'estd que
+[01:19:01] Ah non non, c'est pour eux.
+[01:19:02] Ouais. Toi, toi, ça change rien pour ton
+[01:19:04] câble.
+[01:19:04] C'est pour eux. Effectivement, nous un
+[01:19:06] oiseau qui percute un câble
+[01:19:07] alors qu'un avion qui percute un câble
+[01:19:09] par contre, c'est plus embêtant.
+[01:19:09] Et et donc on a des balistes, tu parlais
+[01:19:11] de de notamment des des infrastructures
+[01:19:13] qui sont à proximité des des aéroports
+[01:19:14] ou des vous avez des aérodromes. Là,
+[01:19:16] effectivement, on a des dispositifs qui
+[01:19:18] peuvent être lumineux, qui peuvent être
+[01:19:19] radar, qui peuvent être il y a plein de
+[01:19:20] choses qui permettent de matérialiser la
+[01:19:21] ligne. Donc voilà, ce genre d'objet
+[01:19:23] industriel auquel on
+[01:19:24] Ça pse combien là ce truc là ? C'est
+[01:19:25] assez léger hein.
+[01:19:26] Ça c'est 2 kg 200 kg 300 tu vois.
+[01:19:29] OK.
+[01:19:30] Non mais oui, si c'est si à peu près tu
+[01:19:31] vois.

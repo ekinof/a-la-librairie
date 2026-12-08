@@ -1,0 +1,3367 @@
+L'IA menace le Wikipedia que l'on connait.
+https://www.youtube.com/watch?v=PkauywleOcA
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Dans cet
+[00:00:03] épisode, on va parler de comment l'IA
+[00:00:05] est en train de chambouler Wikipédia
+[00:00:06] pour le pire et pour le meilleur. On va
+[00:00:08] voir son impact et pour ça on a invité
+[00:00:09] quelqu'un qui connait très bien la
+[00:00:11] Wikimedia Foundation de l'intérieur pour
+[00:00:13] y avoir contribué et l'avoir dirigé au
+[00:00:15] plus haut niveau. Alors, c'est parti
+[00:00:16] dans la French.
+[00:00:32] [musique]
+[00:00:34] Bienvenue dans la French. Donc on a on
+[00:00:35] va parler de Wikipédia et pour ça on a
+[00:00:37] un invité de marque qui connait
+[00:00:39] Wikipédia très bien de l'intérieur. Et
+[00:00:41] cet invité, c'est Christophe Henner.
+[00:00:48] Salut Christophe.
+[00:00:49] Salut.
+[00:00:49] Salut Léo.
+[00:00:50] Tu vas ?
+[00:00:50] Salut. Bah ça va oui, très bien.
+[00:00:52] Et ben écoute, on est très très heureux
+[00:00:54] de t'avoir. Euh en plus pour la déco,
+[00:00:56] euh tu nous as dit que tu étais un grand
+[00:00:57] supporter de VLC, on t'a mis un petit
+[00:00:58] code VLC.
+[00:00:59] Que JB est passé dans un dans un podcast
+[00:01:02] là.
+[00:01:02] Petit petit podcast ouais.
+[00:01:03] Podcast Lex Fridman là, 4h40.
+[00:01:06] Ouais, euh bon c'est c'est pas aussi
+[00:01:07] bien que la French quand même hein.
+[00:01:08] Bah si, d'abord c'est en anglais.
+[00:01:10] Tout ça et puis c'est un peu plus long.
+[00:01:11] Il y a des gens qui se plaignent dans
+[00:01:12] les commentaires que 1h 1h15 c'est un
+[00:01:14] peu long, essayez le 5h avec Lex.
+[00:01:16] Non non mais surtout 5h avec JB.
+[00:01:18] Oh là là.
+[00:01:18] C'est ça c'est Ah ça va, il y avait Kira
+[00:01:20] au moins ça pouvait relever le niveau.
+[00:01:21] Bon écoute, euh voilà là on est on va
+[00:01:24] être 1h ensemble euh pour parler de
+[00:01:25] Wikipédia. Alors justement, est-ce que
+[00:01:26] tu peux nous dire un peu plus comment
+[00:01:28] toi tu as découvert Wikipédia et puis
+[00:01:29] ensuite
+[00:01:30] comment tu as intégré Wikipédia parce
+[00:01:31] que tu as été très haut hein dans les
+[00:01:33] instances wikipédiennes.
+[00:01:34] Alors, truc marrant, j'ai découvert
+[00:01:36] Wikipédia via IRC.
+[00:01:38] Ah ouais, à l'ancienne quoi.
+[00:01:39] Donc euh l'IRC OK, quelle ?
+[00:01:41] Alors 2004 et je peux même vous dire
+[00:01:42] exactement et là ça devient vraiment
+[00:01:43] très nerdy, euh le 24 décembre 2004. Euh
+[00:01:47] parce que je bossais, alors en vrai
+[00:01:48] parce que je bossais, que je me faisais
+[00:01:49] chier sur Freenode parce que je suis
+[00:01:51] même pas sur l'anglo-chat à l'époque ou
+[00:01:52] Tipi, que je cherchais un endroit où
+[00:01:54] passer la soirée de Noël dans l'hôtel où
+[00:01:55] je bossais de nuit euh et je suis tombé
+[00:01:57] sur Freenode Wikipédia FR et j'ai
+[00:01:59] commencé à discuter.
+[00:02:00] Mais il y avait Samovar à l'époque et
+[00:02:01] des choses comme ?
+[00:02:02] c'était la femme c'était la femme de
+[00:02:03] Samovar.
+[00:02:05] Sam il a dû partir on s'est croisé 2005
+[00:02:08] 2006 2005.
+[00:02:09] Peut-être dit pour euh pour nos amis
+[00:02:11] Samovar.
+[00:02:12] Samovar
+[00:02:14] figure parmi les figures mais enfin
+[00:02:15] quand même.
+[00:02:15] Samovar c'est c'est un c'est un c'est un
+[00:02:18] grand grand mec de l'open source
+[00:02:19] français très early. C'est un des mecs à
+[00:02:21] l'origine de de de VLC d'ailleurs. C'est
+[00:02:25] il a été Debian Project Leader
+[00:02:27] d'ailleurs avec une la meilleure
+[00:02:29] campagne qui a jamais été faite pour
+[00:02:30] être chef de Debian hein. En disant "Je
+[00:02:33] vous fais une campagne humoristique faut
+[00:02:34] pas m'élire." et puis finalement c'est
+[00:02:35] lui qui a été
+[00:02:36] [rires]
+[00:02:36] élu.
+[00:02:37] C'est le Coluche de
+[00:02:38] Et si je me trompe pas ça a été un des
+[00:02:40] premiers à à bosser sur Wikipédia en
+[00:02:42] France dès la fin des années 90.
+[00:02:44] Même si je dis pas de bêtises il est
+[00:02:45] même fondateur de Wikimedia France qui
+[00:02:47] est le chapitre français.
+[00:02:48] C'est ce que je crois.
+[00:02:48] Il est sur les statuts.
+[00:02:50] Tu as quand même oublié son plus haut
+[00:02:51] fait d'armes le grand détournement.
+[00:02:54] Voilà enfin le roi de la classe, l'homme
+[00:02:56] trop bien sapé, à vide vol. Alors comme
+[00:02:59] ça tu as été élu l'homme le plus classe
+[00:03:01] du monde. Laisse-moi rire.
+[00:03:03] Le problème de la classe américaine
+[00:03:04] c'est qu'en fait ils ont tourné ils ont
+[00:03:05] fabriqué ça avec des des bandes de
+[00:03:08] Warner Bros sur un weekend. Et à la fin
+[00:03:10] ils ont fait une diffusion et
+[00:03:13] ils ont perdu en fait les originaux
+[00:03:14] parce qu'en fait ils en avaient rien à
+[00:03:16] faire c'était une
+[00:03:18] un one shot c'était et puis surtout ils
+[00:03:21] légalement ils avaient pas trop ils
+[00:03:22] avaient pas trop le droit ils avaient le
+[00:03:23] droit à une diffusion.
+[00:03:24] Ouais c'est ça.
+[00:03:25] Ils ont rien gardé et
+[00:03:27] Sam a lancé un un truc pour remonter la
+[00:03:30] classe américaine à en version
+[00:03:33] HD. Et donc il y a un travail absolument
+[00:03:35] hallucinant de coupe par coupe pour
+[00:03:37] savoir quel est le film de Warner quel
+[00:03:39] est le
+[00:03:40] pour refabriquer ça et donc ils ils ça
+[00:03:42] leur a pris je sais pas 4 ans 5 ans 6
+[00:03:44] ans pour trouver parce que tu vois à un
+[00:03:46] moment tu avais tu avais la
+[00:03:49] [rires]
+[00:03:49] et donc là ils en ont fait
+[00:03:51] pour ensuite faire une réédition de la
+[00:03:53] Classe américaine et
+[00:03:54] et Et et ensuite il a repris les les les
+[00:03:56] voix et donc pendant très longtemps il y
+[00:03:58] a eu un
+[00:03:58] info la la c'est moi j'ai connu la la
+[00:04:01] réédition avec la version 99C
+[00:04:03] 99 c'était la 99 % version C parce que
+[00:04:07] en fait il manquait cette une scène
+[00:04:08] [raclement de gorge] qui Camille je sais
+[00:04:09] pas des années
+[00:04:11] jamais retrouvé en vrai. Ils l'ont
+[00:04:12] remplacé ils l'ont remplacé.
+[00:04:13] Ils ont remplacé parce que ils ont
+[00:04:15] trouvé une horloge une scène de croche
+[00:04:18] Ils pensent que en fait c'est pas un
+[00:04:20] film.
+[00:04:21] Voilà. Ils pensent qu'en fait il y avait
+[00:04:22] juste une horloge à un endroit et ils
+[00:04:23] l'ont filmé
+[00:04:25] pour [rires][raclement de gorge] pour
+[00:04:25] faire la la scène de
+[00:04:26] Et du coup on se passait ça à l'époque
+[00:04:28] sur BitTorrent et tout
+[00:04:29] Sam est quelqu'un de incroyable qui a
+[00:04:31] fait plein de trucs un peu rigolos. Il a
+[00:04:33] fait des projets open source
+[00:04:35] des projets open source assez bizarres
+[00:04:37] avec des noms
+[00:04:39] très étonnants. C'est sûr que c'est un
+[00:04:41] grand monument de la culture française.
+[00:04:45] D'ailleurs si vous l'avez pas regardé
+[00:04:47] euh vous devez le regarder.
+[00:04:48] Absolument ouais. C'est
+[00:04:50] un grand monument sur le cyclisme.
+[00:04:51] C'est pas un truc qui se regarde c'est
+[00:04:52] un truc qui se regarde qui se ponce et
+[00:04:53] qui se cite toute la journée c'est toute
+[00:04:55] la journée c'est quelque chose qui se
+[00:04:56] vit.
+[00:04:56] Ouais.
+[00:04:57] Attention ce podcams ce n'est pas un
+[00:04:59] podcams sur le cyclisme. Merci de votre
+[00:05:02] comprenansion.
+[00:05:02] Mais quand Pablo vient
+[00:05:04] Et puis en plus selon on va dire le
+[00:05:05] niveau de de de comment dire de
+[00:05:08] connexion ou déconnexion il est assez
+[00:05:10] puissant quoi selon les substances
+[00:05:11] prises par les gens il y a différents
+[00:05:13] niveaux de lecture quoi.
+[00:05:14] Donc c'est sur IRC un 24 décembre.
+[00:05:16] Et donc du coup c'est comme ça que j'ai
+[00:05:17] découvert et j'ai mis le petit doigt
+[00:05:19] ironiquement via
+[00:05:20] la communauté d'abord donc quand tu
+[00:05:21] tombes sur des gens qui sont là tu leur
+[00:05:23] donnes ce qu'ils font et bon du coup
+[00:05:24] j'ai découvert Wikipédia et j'ai
+[00:05:25] commencé à éditer euh tranquillement et
+[00:05:28] 2007
+[00:05:30] je suis j'ai été élu au board de enfin
+[00:05:33] au conseil d'administration de Wikimedia
+[00:05:34] en France. Donc qui est le chapitre
+[00:05:36] français de de soutien et de promotion
+[00:05:37] de
+[00:05:38] 3 ans après du coup c'est que tu as
+[00:05:39] enfin
+[00:05:39] Et c'est le tout début hein.
+[00:05:40] Tu as bossé quand même
+[00:05:42] Oui mais alors ironiquement j'ai j'ai
+[00:05:43] arrêté d'éditer aussi à peu près à ce
+[00:05:45] moment-là.
+[00:05:45] D'accord. C'est euh
+[00:05:47] par pour plein de raisons et la première
+[00:05:49] c'est que il y a des gens qui
+[00:05:51] sont très bons dans le fait d'éditer, il
+[00:05:52] y a des gens qui sont très bons pour
+[00:05:53] coder, il y a des gens qui sont très
+[00:05:54] bons pour prendre des photos. Moi je
+[00:05:56] suis très bon pour me faire les trucs
+[00:05:57] chiants de d'organisationnel, c'était là
+[00:05:59] où moi ça m'amusait entre guillemets de
+[00:06:00] le faire. Et presque 10 ans plus tard en
+[00:06:03] 2016,
+[00:06:04] j'ai été élu au conseil d'administration
+[00:06:06] de la Wikimedia Foundation Foundation
+[00:06:08] qui est donc le l'organe global qui gère
+[00:06:11] les projets.
+[00:06:12] Global global global et et donc
+[00:06:15] à mon premier conseil d'administration,
+[00:06:17] j'ai été élu président.
+[00:06:19] Ça rigole pas.
+[00:06:20] Le météore quoi.
+[00:06:21] C'est ça. Alors il y a eu des blagues
+[00:06:22] sur ça.
+[00:06:22] Le Macron du Wikipédia.
+[00:06:24] [rires]
+[00:06:25] Alors vraiment ça a mal se passé.
+[00:06:27] Mais il dit il est en forme.
+[00:06:29] Et lui
+[00:06:29] [rires]
+[00:06:29] et lui j'ai fait qu'un seul mandat. J'ai
+[00:06:30] fait qu'un seul mandat.
+[00:06:31] Même année en plus.
+[00:06:32] Peut-être a-t-il fait deux ? C'est la
+[00:06:34] question que je me pose.
+[00:06:36] Et donc c'est une c'est une association
+[00:06:37] 501 C3 classique non profit à
+[00:06:41] l'américaine.
+[00:06:42] Et le fait que tu sois pas américain ne
+[00:06:44] posait pas de problème. Non.
+[00:06:46] OK.
+[00:06:46] Non non non pas du tout. C'était pas la
+[00:06:48] première fois déjà puisqu'il y avait
+[00:06:49] déjà eu une française auparavant qui
+[00:06:50] avait été élue en 2003, elle s'appelle
+[00:06:53] Florence Devouard.
+[00:06:54] Donc non il y a il y a déjà eu il y
+[00:06:56] avait des argentins, il y avait eu
+[00:06:58] il y avait toujours enfin c'est pas très
+[00:06:59] très gênant.
+[00:07:00] Et il y a combien de personnes au board
+[00:07:02] en fait de
+[00:07:02] Alors ça a changé mais à l'époque on
+[00:07:04] était neuf. Maintenant ils sont 13, je
+[00:07:06] veux pas dire de bêtises.
+[00:07:08] Et tu as en gros c'est un triptyque
+[00:07:10] entre enfin à l'époque c'était un
+[00:07:11] triptyque avec un tiers qui était élu
+[00:07:13] par la communauté directement. Un tiers
+[00:07:15] qui était élu par justement tout ce
+[00:07:17] qu'on appelle les affiliés donc les
+[00:07:19] chapitres locaux et toutes les
+[00:07:20] organisations thématiques puisqu'il y a
+[00:07:22] une ribambelle d'organisations qui ont
+[00:07:24] qui sont très focus sur certains sujets
+[00:07:25] et un tiers qui était qui est appointé
+[00:07:27] par le reste du board.
+[00:07:28] Et le ?
+[00:07:29] Un tiers un tiers un tiers.
+[00:07:30] Non parce que ça à l'époque on était
+[00:07:31] neuf. Maintenant ils sont 13, c'est les
+[00:07:33] méthodes d'élection ont changé, c'est un
+[00:07:34] peu plus compliqué.
+[00:07:35] Et qu'est-ce qui selon toi tu tu t'étais
+[00:07:36] présenté pour
+[00:07:37] Ouais.
+[00:07:37] D'accord.
+[00:07:38] Alors j'ai alors je me suis présenté et
+[00:07:39] on m'avait aussi m'a des petits coups de
+[00:07:41] genoux pour y aller à l'époque.
+[00:07:44] D'accord.
+[00:07:44] Euh parce que historiquement euh je tout
+[00:07:49] le monde m'aime pas, on va dire dans la
+[00:07:50] communauté, parce que j'aime bien aussi
+[00:07:51] dire ce qui me va pas et ce qui me plaît
+[00:07:53] pas. Euh ce qui s'était passé plusieurs
+[00:07:55] fois auparavant et là on avait il y
+[00:07:57] avait une grosse crise de gouvernance
+[00:07:59] qu'on a eu en 2015, fin 2015, début
+[00:08:01] 2016. Euh avec des sujets compliqués
+[00:08:05] côté salariés, côté bénévoles, côté il y
+[00:08:07] avait un peu de la merde partout. Euh et
+[00:08:09] plusieurs pas mal de personnes dont j'ai
+[00:08:11] été élu du coup ont dit "Bah ouais, ce
+[00:08:12] serait bien que tu y ailles parce que
+[00:08:14] a minima, tu vas pas juste t'asseoir et
+[00:08:17] laisser passer le truc, ça va tellement
+[00:08:18] te gonfler que tu vas faire bouger les
+[00:08:19] choses." Donc c'était vraiment c'était
+[00:08:21] assez téléguidé.
+[00:08:22] Donc tu y allais pour mettre des
+[00:08:23] Oui, et c'est ce qu'on a fait.
+[00:08:25] Oui, bah en fait je me on en parlait
+[00:08:27] tout à l'heure rapidement hors antenne,
+[00:08:28] mais euh je me suis fait élire quand
+[00:08:30] même en en tenant comme discours que je
+[00:08:32] pensais et que je pense toujours là, que
+[00:08:33] la fondation devait être séparée. Elle
+[00:08:35] devait être explosée en plusieurs bouts.
+[00:08:37] Euh et je le pense toujours, hein, parce
+[00:08:39] que les problèmes sont les mêmes.
+[00:08:40] C'est quoi les ?
+[00:08:41] Ouais, parce que
+[00:08:42] on va rentrer dans le sujet organ, mais
+[00:08:43] en gros aujourd'hui tu as une
+[00:08:44] organisation globale qui gère à la fois
+[00:08:46] les sujets techniques, les sujets de
+[00:08:48] marque et de
+[00:08:50] de
+[00:08:52] de lobbying, on va dire, de tout
+[00:08:53] l'environnement juridique. Et euh donc
+[00:08:55] j'ai dit marque, technique
+[00:08:58] et l'argent et la levée de fonds.
+[00:09:00] Euh
+[00:09:01] et en fait les trois c'est trois choses
+[00:09:03] assez différentes au final, même dans
+[00:09:04] les qu'est-ce qui est important. Euh
+[00:09:06] quand tu gères une organisation
+[00:09:07] technique, ce qui est important bah
+[00:09:08] c'est que ta stack technique soit bonne,
+[00:09:10] que tu suives aussi l'évolution des
+[00:09:12] choses et cetera. Euh quand tu lèves de
+[00:09:14] l'argent, ce qui t'importe c'est la
+[00:09:15] stabilité absolue.
+[00:09:17] D'accord.
+[00:09:18] quand tu veux avoir de l'argent et
+[00:09:19] surtout quand tu dépends des dons, tu as
+[00:09:21] besoin d'un truc qui soit du papier à
+[00:09:22] musique. Et donc du coup à chaque fois
+[00:09:23] que tu as quelque chose où tu as
+[00:09:24] quelqu'un qui va te dire "Et alors
+[00:09:26] écoutez, euh wikipedia.org,
+[00:09:28] on va arrêter de faire une encyclopédie,
+[00:09:30] euh on va faire
+[00:09:32] une euh je sais pas, une plateforme de
+[00:09:33] podcast." Première réaction que tu vas
+[00:09:35] avoir en interne qui n'est pas "Ah
+[00:09:36] tiens, est-ce que c'est une bonne ?"
+[00:09:37] mais être "Ah ben non non non,
+[00:09:39] j'ai mon flux d'argent qui va être
+[00:09:40] cassé."
+[00:09:41] Et ça c'est les trois font la même chose
+[00:09:42] en fait, c'est-à-dire que sur les sujets
+[00:09:43] de
+[00:09:44] de politique publique, ben fatalement
+[00:09:46] euh tu vois dans même là dans l'open
+[00:09:48] source, on a plusieurs fois les
+[00:09:50] discours, c'est que Wikipédia étant
+[00:09:51] tellement gros, elle est un peu entre
+[00:09:53] les euh le le le cul entre les deux
+[00:09:54] chaises de d'un côté les GAFAM parce que
+[00:09:56] ben top 10 dans les sites que tu pèses,
+[00:09:59] mais d'un autre côté tu es open source.
+[00:10:00] Et donc quand tu as un règlement
+[00:10:02] européen qui arrive et que nous on
+[00:10:04] commence à dire "Ben non, mais pensez à
+[00:10:05] nous parce que euh sur le Digital Act,
+[00:10:07] on va pas nous ça va être compliqué pour
+[00:10:09] nous." ben tu as un micro carve out en
+[00:10:11] fait qui se fait plus ou moins pour les
+[00:10:12] projets encyclopédiques, mais pas tout à
+[00:10:14] fait. Ben
+[00:10:15] ça va pas avec la communauté, enfin je
+[00:10:16] veux dire ça va pas avec l'open source
+[00:10:17] en général, c'est c'est vraiment pour
+[00:10:18] nous quoi.
+[00:10:19] Parce que justement pour revenir parce
+[00:10:20] que là on parle un peu de
+[00:10:21] l'organisation, mais Wikipédia c'est un
+[00:10:23] un des piliers, on va dire du web. Moi
+[00:10:25] j'aime bien il y en a certains qui
+[00:10:26] disent que c'est une utopie hein le et
+[00:10:28] euh et moi c'est le terme que j'aimerais
+[00:10:29] bien, c'est le terme de que j'aime très
+[00:10:31] bien, c'est le terme de Alain Damasio de
+[00:10:32] tutopie. C'est-à-dire il y a une idée,
+[00:10:34] une grande idée derrière, mais il y a le
+[00:10:35] tuto avec, c'est-à-dire qu'au moins ça
+[00:10:36] commence il y a des gens qui le font
+[00:10:38] quoi, c'est pas juste une grande idée
+[00:10:39] quoi. Est-ce qu'on Est-ce qu'on referait
+[00:10:40] euh Wikipédia en 2026 si ça existait ?
+[00:10:43] Il y en a qui essaient. C'est la fin de
+[00:10:45] l'épisode.
+[00:10:45] [rires]
+[00:10:46] On en parle à la fin de l'épisode, mais
+[00:10:47] il y en a qui essaient justement de
+[00:10:49] faire de faire un truc
+[00:10:49] avait rien, s'il y avait pas
+[00:10:50] d'encyclopédie, est-ce qu'on on serait
+[00:10:51] capable de relancer des projets comme ?
+[00:10:54] Mais en fait
+[00:10:55] Ouais, non j'allais dire quand tu dis
+[00:10:56] 2026, tu parles de 2026 ou tu parles de
+[00:10:58] post ?
+[00:11:00] Non, je parle de 2026 en
+[00:11:02] Dans sa ?
+[00:11:02] Ouais, parce qu'en fait tu vois c'est ça
+[00:11:04] fait partie pour moi de des des grands
+[00:11:05] projets euh open de de la fin des années
+[00:11:08] 90 euh VLC euh le Linux kernel, Apache,
+[00:11:12] MySQL, PHP, euh Wikipédia qui sont
+[00:11:14] vraiment des trucs où euh euh très euh
+[00:11:18] le monde est ouvert, le web est une
+[00:11:20] plateforme, on va tous s'échanger euh
+[00:11:22] des informations et ça va être le
+[00:11:23] meilleur endroit pour faire de la
+[00:11:24] connaissance. Alors que aujourd'hui ben
+[00:11:26] le web c'est YouTube, Netflix, TikTok
+[00:11:28] quand même hein.
+[00:11:29] Non mais Non mais ce que tu dis, il y a
+[00:11:30] ça, il y a un web qui se referme, on en
+[00:11:31] parlait avec Tarik là le le Dark Forest
+[00:11:34] Innovation, ouais. le web qui se
+[00:11:35] referme, qui devient un peu agressif.
+[00:11:36] Mais il y a aussi euh en d'un point de
+[00:11:38] vue plus global, je trouve que dans la
+[00:11:39] société, il y a une perte du collectif.
+[00:11:41] Il y a une perte de de la de de de de se
+[00:11:44] rassembler pour faire des projets en
+[00:11:45] commun dans lequel il y a personne qui
+[00:11:47] tire la couverture, euh tu vois, et on
+[00:11:49] est tous un contributeur à quelque chose
+[00:11:50] de grand. Euh je trouve que ça se perd
+[00:11:52] dans les projets au global, alors sur
+[00:11:54] Internet en particulier, mais
+[00:11:55] Je je Moi, je suis assez euh
+[00:11:58] Wiki Wikipédia
+[00:12:00] euh Alors, je vais pas dire je sais pas
+[00:12:00] forcément la fondation Wikimedia, mais
+[00:12:02] en tout cas Wikipédia euh le site pour
+[00:12:03] moi,
+[00:12:04] ça fait partie, peut-être parce que j'ai
+[00:12:06] aussi un entre guillemets un ado slash
+[00:12:08] jeune adulte de cette époque, mais
+[00:12:10] ça fait partie pour moi des euh
+[00:12:14] sortes de fondations euh euh un petit
+[00:12:16] peu dans ma tête, quoi, comme comme
+[00:12:18] voilà le même comme VLC.
+[00:12:19] Mais est-ce que est-ce que est-ce que
+[00:12:20] est-ce que c'est la question, c'est ça.
+[00:12:21] Ça a toujours été là et ce sera toujours
+[00:12:22] là. Bien sûr, mais c'est c'est sûr, mais
+[00:12:24] Je sais, mais
+[00:12:25] Est-ce qu'on le referait ?
+[00:12:27] Est-ce que
+[00:12:27] Ah, j'espère.
+[00:12:29] ?
+[00:12:30] Parce que euh
+[00:12:33] c'est euh la perception et des chiffres
+[00:12:35] aussi, mais c'est euh comme tu dis, en
+[00:12:36] fait, le temps que tu passes et les gens
+[00:12:38] les gens qui ont construit et qui ont
+[00:12:40] fait grossir Wikipédia, qui sont
+[00:12:41] globalement la même génération que du
+[00:12:43] VLC, du Debian et cetera, euh mais pas
+[00:12:45] que, hein, euh du mIRC euh pour aller
+[00:12:48] là-dedans qui était pas du open source,
+[00:12:50] euh c'est des gens qui ont construit euh
+[00:12:52] ça en grandissant avec la tech,
+[00:12:54] c'est-à-dire que il y a des gens euh ben
+[00:12:55] comme je pense autour de la table, on a
+[00:12:57] démonté des Walkman, les premiers PC
+[00:12:59] premier PC que j'ai récupéré euh enfin
+[00:13:01] un deuxième. Non, j'ai effacé système 32
+[00:13:03] pour gagner de la place.
+[00:13:04] Ouais.
+[00:13:05] Tu ? Mais
+[00:13:06] [rires]
+[00:13:10] Mais voilà, mais tu vois, c'est con,
+[00:13:11] mais évidemment que tu l'as fait parce
+[00:13:13] que tu es allé tripotouiller dans le
+[00:13:14] truc et et donc du coup, fatalement,
+[00:13:15] quand tu avais des projets euh euh moi,
+[00:13:17] je découvre Wikipédia, juste avant,
+[00:13:18] j'étais dans un truc qui s'appelait
+[00:13:19] Clean Line qui était un truc de de de
+[00:13:20] critique culturelle
+[00:13:23] et qui était euh collaboratif avec un
+[00:13:25] forum et cetera, parce que c'était la
+[00:13:26] magie. Tu vois, c'est on construisait
+[00:13:27] ensemble, on soulevait le capot et on
+[00:13:29] faisait le truc. Aujourd'hui en fait, on
+[00:13:30] est consommateur de la tech. Là, on peut
+[00:13:32] rentrer dans le débat philosophique mais
+[00:13:33] et sur les LLM etc.
+[00:13:35] On
+[00:13:36] la ton appréhension à la technologie à
+[00:13:38] la connaissance n'est plus du tout la
+[00:13:40] même et avec plein d'avantages, faut pas
+[00:13:44] nier mais avec plein d'inconvénients et
+[00:13:45] l'inconvénient c'est que aujourd'hui,
+[00:13:46] est-ce que tu as envie de passer des
+[00:13:48] heures au carré à aller écrire des ?
+[00:13:49] Globalement, la réponse c'est non.
+[00:13:52] Mais en fait, ça me fait penser à tu dis
+[00:13:53] est-ce que aujourd'hui on ferait un ?
+[00:13:54] C'est un peu est-ce que aujourd'hui on
+[00:13:55] ferait la Sécu, tu ?
+[00:13:57] Est-ce que non mais tu vois ce que je
+[00:13:58] veux dire après après la ?
+[00:13:59] Et et c'est la à mon avis la même
+[00:14:01] réponse.
+[00:14:01] C'est la même réponse c'est juste que là
+[00:14:02] dans dans la tech la Sécu juste pour
+[00:14:04] on est à la fin de la Seconde Guerre
+[00:14:05] mondiale, le CNR
+[00:14:06] voilà, tu as 25 % de la population qui
+[00:14:09] vote parti communiste qui est armé à à
+[00:14:11] qui est armé parce que pendant 2 ans ils
+[00:14:13] ont ils ont ils ont ils ont résisté.
+[00:14:14] [rires]
+[00:14:14] Mais ce que je veux dire la négociation
+[00:14:16] à l'époque elle était tendue, tu ? Et
+[00:14:18] c'est comme ça qu'il y a eu la Sécu et
+[00:14:19] le CNR.
+[00:14:19] C'est la même remarque sur quasiment
+[00:14:21] tous les projets
+[00:14:23] que j'appelle vraiment open source du
+[00:14:25] vrai open source quasi IP. En fait, tu
+[00:14:28] regardes le nombre de contributeurs, il
+[00:14:30] est en décroissance très très forte.
+[00:14:31] C'est-à-dire que tu regardes l'âge moyen
+[00:14:34] de de la plupart des projets,
+[00:14:37] en fait, il est quasiment linéaire, il
+[00:14:38] rajoute 1 an
+[00:14:40] et ça c'est vrai sur KDE, c'est sur
+[00:14:42] Gnome, c'est vrai sur LibreOffice, c'est
+[00:14:44] vrai sur VLC, c'est vrai sur le projet
+[00:14:45] Debian. En fait, tu tu la la le
+[00:14:49] renouvellement il est assez faible et
+[00:14:51] c'est des gens qui sont sur et je vais
+[00:14:53] dire entre 50 entre 35 et 50 ans
+[00:14:56] principalement qui ont cette idée de
+[00:14:59] le web c'est un énorme espace pour la
+[00:15:01] connaissance
+[00:15:02] et donc c'est un peu contre les apps, un
+[00:15:05] peu contre les Facebook.
+[00:15:07] aussi ils ont participé ils ont
+[00:15:09] accompagné la création et c'est là mais
+[00:15:10] surtout il y avait il y avait un idéal
+[00:15:12] qui n'est pas du tout qui est qui était
+[00:15:15] tu vois tu disais bah attends c'est
+[00:15:16] génial Wikipédia, tout le monde va
+[00:15:17] pouvoir apprendre. Et en fait ce que tu
+[00:15:19] te rends compte c'est que très très peu
+[00:15:21] de gens apprennent des ils vont tu
+[00:15:23] formes pas au maths avec Wikipédia.
+[00:15:25] Mais après il y a il y a il y a un biais
+[00:15:26] d'âge, c'est-à-dire que
+[00:15:28] moi à l'époque j'étais à fond, tu vois
+[00:15:30] quand j'étais dans ma vingtaine j'étais
+[00:15:31] à fond sur les forums, les trucs, les
+[00:15:33] communautés, machin. Puis après
+[00:15:35] Regarde le différemment, regarde le
+[00:15:36] différemment.
+[00:15:37] Toi quand tu as tu as quand tu as quand
+[00:15:39] tu as
+[00:15:40] quand tu es arrivé dans l'informatique
+[00:15:41] tu avais un clavier dans les mains.
+[00:15:43] D'ailleurs pendant longtemps tu avais
+[00:15:44] même pas de souris, c'était un clavier
+[00:15:45] quoi. Aujourd'hui tu as un téléphone
+[00:15:47] et c'est le pire clavier que tu as
+[00:15:48] jamais utilisé de ta vie. Et en fait et
+[00:15:51] tu regardes ton iPad, tu regardes ta
+[00:15:53] Smart TV qui sont maintenant la
+[00:15:54] consommation principale
+[00:15:56] d'informatique et ce sont des devices
+[00:15:58] sans clavier. Donc déjà de base tu n'es
+[00:16:00] plus dans une dans une une une une
+[00:16:02] dynamique de création. Et tu le regardes
+[00:16:04] avec les réseaux sociaux, quand tu
+[00:16:05] regardes sur les réseaux sociaux c'est 1
+[00:16:06] % des créateurs d'ailleurs qu'ils soient
+[00:16:09] sur OnlyFans ou Twitter ils se disent
+[00:16:11] créateurs et plus influenceurs. Tu as
+[00:16:14] 8 10 % d'amplificateurs et tout le reste
+[00:16:17] c'est de la consommation euh
+[00:16:19] C'était pas moyen en vrai à l'époque
+[00:16:20] pour le coup je pense. Parce que tu as
+[00:16:21] la majorité des gens qui consommaient le
+[00:16:22] web c'était quand même la grosse
+[00:16:23] majorité. Je pense pour moi la vraie
+[00:16:25] grosse différence qu'il y a eu et là euh
+[00:16:27] je mets euh comme on a tous 30 ans euh
+[00:16:30] je vous mets dans le même sac.
+[00:16:31] Tout juste, tout juste.
+[00:16:32] 30 ans depuis depuis combien de ?
+[00:16:36] [rires]
+[00:16:37] C'est un
+[00:16:38] [raclement de gorge]
+[00:16:38] Il y avait la place en fait pour les
+[00:16:40] gens comme nous qui euh comme nous la
+[00:16:42] moitié des gens qui vont nous regarder
+[00:16:44] vraiment pour ouvrir rentrer sous le
+[00:16:45] capot et se dire j'ai le droit et j'ai
+[00:16:47] le pouvoir de rentrer sous le capot.
+[00:16:49] Aujourd'hui euh moi c'est un c'est un
+[00:16:51] des grands stress avec mes gamins, je
+[00:16:52] sais pas comment je vais réussir à
+[00:16:53] battre ça, c'est j'ai envie que mes
+[00:16:54] gamins se disent je veux savoir ce qui
+[00:16:55] se passe sous le capot, je veux
+[00:16:56] comprendre comment ça marche et je veux
+[00:16:58] avoir le pouvoir. Et ça en fait au sauf
+[00:17:00] que en 2026 les gens qui ont 16 ans
+[00:17:03] qui sont arrivés du coup post-2010 euh
+[00:17:06] bah leur premier Ah non leur premier
+[00:17:08] téléphone c'était un iPhone 10.
+[00:17:11] À quel moment ils vont flasher leur ?
+[00:17:13] Jamais. Alors que pareil je suis sûr que
+[00:17:15] la moitié d'entre nous aujourd'hui euh
+[00:17:16] nos Nokia ou nos Alcatel, on les a
+[00:17:18] flashé parce que juste on pouvait que
+[00:17:19] c'était marrant.
+[00:17:20] Bah peut-être que si on a pas pas NR, on
+[00:17:22] il va nous aider à
+[00:17:26] Mais nous c'était pas il y avait pas le
+[00:17:26] choix, c'était juste c'était c'était
+[00:17:28] comme ça. Aujourd'hui, c'est ça va être
+[00:17:29] une démarche active et donc fatalement
+[00:17:31] J'aime bien l'idée de dire s'il y a pas
+[00:17:32] un clavier que tu peux toucher pour un
+[00:17:34] input
+[00:17:35] Euh je crois que tu es plus un
+[00:17:36] consommateur de
+[00:17:37] Pour moi, c'est une des grandes
+[00:17:37] frustrations, c'est que en fait
+[00:17:40] c'était normalement le web c'était un
+[00:17:41] endroit même et que tu voyais où tout le
+[00:17:43] monde pouvait s'exprimer que c'était
+[00:17:45] euh en éditant Wikipédia, dans des
+[00:17:47] blogs, dans des forums et aujourd'hui et
+[00:17:50] c'est un des trucs que j'adore sur
+[00:17:51] Reddit, hein, c'est pour ça que je suis
+[00:17:52] un c'est pour moi Reddit c'est un des
+[00:17:53] seuls endroits encore
+[00:17:54] Oui.
+[00:17:55] qui est
+[00:17:56] orienté j'écris.
+[00:17:57] Tu tu disons tu as rien à faire mais et
+[00:17:59] ça ça supplantait toute la partie en
+[00:18:01] fait des des forums que tu avais qui qui
+[00:18:03] qui est l'héritier du du BBS. Mais il y
+[00:18:06] a Reddit qui a réussi à garder ça et sur
+[00:18:08] le reste par exemple sur les réseaux
+[00:18:09] sociaux, bah en fait tu tu vois tu as tu
+[00:18:11] as tu as tu as
+[00:18:12] tu pousses à faire des emojis de
+[00:18:13] réaction et je trouve que il y a moins
+[00:18:16] de
+[00:18:17] de gens qui contribuent et qui créent du
+[00:18:20] contenu.
+[00:18:20] En volume euh
+[00:18:22] fiche, c'est par rapport au nombre de
+[00:18:23] personnes présentes sur le réseau, ça
+[00:18:24] n'a c'est en pourcentage.
+[00:18:25] le si tu veux c'est comme les gauchers
+[00:18:27] quoi, tu vois. Les gauchers, ils font
+[00:18:29] plus de personnes que les droitiers.
+[00:18:31] [rires]
+[00:18:32] pour 100 de la population si tu veux
+[00:18:33] mais ce ce sera forever. Mais euh mais
+[00:18:35] par contre ce qui est ce qui est je me
+[00:18:37] demande c'est que il y avait cette enfin
+[00:18:39] je la question que je me pose hein,
+[00:18:40] c'est qu'il y avait cette cette cette
+[00:18:41] idéal, tout le monde peut machin mais
+[00:18:43] tout le monde ne produisait pas.
+[00:18:45] Alors moi je moi je te fais
+[00:18:46] Il y avait que les vénères qui étaient
+[00:18:47] là qui faisaient dans le blog, tu vois.
+[00:18:49] Fais l'exercice autour de toi. Tu prends
+[00:18:51] des gens autour de toi, tu leur demandes
+[00:18:52] est-ce que tu as déjà édité une page ?
+[00:18:54] Fais fais la question. Prends les gens
+[00:18:56] autour de toi. Et bah tu vas voir parce
+[00:18:57] que moi c'est un c'est une question
+[00:18:58] est non, hein, je peux te dire. La
+[00:18:59] réponse est
+[00:19:01] Bah attends, moi je le vois bien autour
+[00:19:02] de moi, tu poses la question. Les gens
+[00:19:04] de notre âge, il y en a qui font "Ah
+[00:19:05] oui, ça m'est arrivé une fois, j'ai et
+[00:19:06] cetera." Et plus tu descends en âge
+[00:19:08] moins il y a de gens.
+[00:19:09] Mais moi c'est peut-être que ton cercle
+[00:19:10] social [rires] est un peu biaisé en
+[00:19:12] faveur des gens qui contribuent.
+[00:19:13] Ouais mais par exemple moi je fais enfin
+[00:19:14] tu vois et je pose la question. Au
+[00:19:15] FOSDEM je passe dans les comités open
+[00:19:17] source, en fait tu as de moins en moins.
+[00:19:18] Et la réponse il y a il y a plusieurs
+[00:19:20] phénomènes, c'est que un c'est difficile
+[00:19:22] parce qu'en fait les trucs faciles ont
+[00:19:23] été faits. C'est vrai hein quand tu es
+[00:19:25] le premier à écrire un truc euh les
+[00:19:27] premières pages sont faites. Mais
+[00:19:28] surtout en fait tu as peur et tu es pas
+[00:19:30] habitué à aller contribuer.
+[00:19:32] Les trucs faciles sont faits, ça c'est
+[00:19:34] je je pense qu'on se met le doigt dans
+[00:19:35] l'œil mais un truc phénoménal parce
+[00:19:37] qu'il y a énormément de choses faciles à
+[00:19:38] faire et intéressantes et importantes à
+[00:19:40] faire qui ne sont pas faites et là c'est
+[00:19:42] des sujets tech, c'est des sujets
+[00:19:43] produits, c'est des mais qui sont mais
+[00:19:45] phénoménales. Donc les gens qui aiment
+[00:19:46] faire de la vidéo mais vous avez est-ce
+[00:19:49] que vous avez déjà compté le nombre de
+[00:19:50] vidéos qu'il y a sur ?
+[00:19:52] Bah je vous invite à le faire, il y en a
+[00:19:53] pas.
+[00:19:53] 25.
+[00:19:54] Non mais c'est
+[00:19:56] Ouais mais ça par exemple aussi c'est
+[00:19:57] une question tac parce que là
+[00:20:00] C'est tech parce que moi je me souviens
+[00:20:01] avoir eu des longues discussions pour
+[00:20:03] pas dire m'être engueulé clairement avec
+[00:20:05] les éditeurs de Wikipédia, le mec qui
+[00:20:07] était responsable de la stack vidéo. Je
+[00:20:09] lui ai dit ça ça marchera pas, ça ça
+[00:20:10] marchera pas. Il a pris toutes les
+[00:20:11] décisions techniques qui fait que c'est
+[00:20:13] hyper difficile de contribuer de la
+[00:20:14] vidéo.
+[00:20:15] c'est pas que c'est difficile, c'est
+[00:20:16] impossible. Et tu as eu des et et alors
+[00:20:19] qu'en fait techniquement ça fait faire
+[00:20:21] de l'édition collaborative de vidéo
+[00:20:22] c'est globalement faisable euh plus ou
+[00:20:24] moins bien depuis 15 ans et extrêmement
+[00:20:26] facilement depuis 5 6 ans avec une
+[00:20:28] grosse tech. Donc les choses faciles à
+[00:20:30] faire sur la notion de connaissance il y
+[00:20:31] en a plein. C'est juste qu'aujourd'hui
+[00:20:32] tu as un produit enfin alors je rentre
+[00:20:34] dans mon parti euh [rires] c'est c'est
+[00:20:35] un produit qui a 25 ans qui a pas évolué
+[00:20:36] quoi.
+[00:20:37] Justement avant de rentrer plus dans le
+[00:20:38] détail parce que là on rentre vraiment
+[00:20:39] dans le cœur de Wikipédia. Euh tu peux
+[00:20:41] nous rappeler la mission de de ?
+[00:20:44] Alors il faut imaginer un monde dans
+[00:20:46] lequel l'ensemble de la connaissance
+[00:20:47] humaine est librement accessible à tout
+[00:20:49] le monde.
+[00:20:50] [applaudissements]
+[00:20:57] Bah écoute déjà c'est une belle mission.
+[00:20:58] Moi j'ai noté quelques chiffres hein,
+[00:21:00] c'est 60 plus de 65 millions d'articles.
+[00:21:03] C'est à peu près ça. La moitié du trafic
+[00:21:05] Wikipédia il est il est anglophone. En
+[00:21:07] gros c'est les articles anglais. Euh
+[00:21:09] voilà, 7 millions d'articles sur la
+[00:21:10] partie anglophone, 2,5 sur la partie
+[00:21:12] française, plus de 330 langues actives.
+[00:21:15] Enfin tu vois, c'est quand même assez
+[00:21:16] assez puissant euh dessus.
+[00:21:18] Tu sais je parle quatre langues. Mais
+[00:21:19] dis quatre langues, il reste là, tu
+[00:21:20] colleras l'éteindre alors, je te dis
+[00:21:21] hein.
+[00:21:22] C'est euh moi j'ai j'ai j'ai marqué
+[00:21:23] c'est 500 millions de visites par jour
+[00:21:24] en moyenne, c'est 15 milliards de 15
+[00:21:26] milliards de pages vues par mois, donc
+[00:21:28] tu vois ça reste quand même un un des
+[00:21:29] sites les plus les les plus puissants.
+[00:21:31] Et euh c'est 600000 contributeurs
+[00:21:33] actifs.
+[00:21:33] A peu près, ouais.
+[00:21:34] A peu près un contributeur, c'est
+[00:21:35] quelqu'un qui a
+[00:21:36] Plus de cinq éditions par mois.
+[00:21:37] Plus de cinq éditions par mois.
+[00:21:38] Donc c'est même la barre est
+[00:21:39] relativement euh
+[00:21:40] Ce qui fait de 16 à 20 édits par
+[00:21:42] seconde. Tu vois, c'est quand même un
+[00:21:43] truc vivant hein. C'est
+[00:21:44] Ah non non non, mais c'est incroyable.
+[00:21:46] Alors sauf que tu as
+[00:21:48] l'autre Pareto hein, c'est et là c'est
+[00:21:50] pas 80-20, c'est plutôt 1 % qui
+[00:21:52] contribue 95 % de ta
+[00:21:54] Ouais, ah d'accord. Donc donc il y a
+[00:21:55] vraiment un corps contributeur qui fait
+[00:21:57] qui fait la qui fait la totalité.
+[00:21:58] Et là tu vois, tu parlais de du
+[00:21:59] vieillissement des des communautés et
+[00:22:01] cetera. On le vit comme tout le monde.
+[00:22:03] Enfin tous les projets open source le
+[00:22:04] vivent. On le vit. On en parlait tu
+[00:22:06] parlais de Lydia et cetera, c'est on
+[00:22:07] connait des gens en commun.
+[00:22:09] Moi ça fait euh maintenant ça va faire
+[00:22:10] plus de 20 ans que j'y suis, elle aussi
+[00:22:13] et euh c'est des gens euh et des gens
+[00:22:14] que je connais depuis plus de 20 ans qui
+[00:22:15] sont dans le projet, il y en a un petit
+[00:22:16] paquet. Il y a des gens qui arrivent, il
+[00:22:18] y a toujours des il y a des nouveaux qui
+[00:22:19] arrivent heureusement, mais globalement
+[00:22:21] les gens qui euh euh qui sont un peu
+[00:22:23] arc-boutés euh sur le le projet, ben
+[00:22:25] c'est les mêmes avec toutes les
+[00:22:26] problématiques que ça pose hein, c'est
+[00:22:27] que euh bah quand tu as du mal à
+[00:22:29] changer, euh c'est pas les gens qui
+[00:22:31] n'arrivent qui ont du mal à changer qui
+[00:22:31] vont changer.
+[00:22:33] Bizarrement. Euh
+[00:22:35] Tu as euh tes problèmes de diversité.
+[00:22:37] Moi j'ai une question sur cette mission,
+[00:22:38] c'est qu'en fait
+[00:22:40] où est-ce que tu limites les où est-ce
+[00:22:41] que tu mets la limite de la ? Tu vois
+[00:22:44] est-ce que tu mets euh toutes les est-ce
+[00:22:46] que tout épisode de toutes les séries,
+[00:22:48] ça a une place dans ?
+[00:22:49] Bien sûr.
+[00:22:50] Alors ben là tu rentres dans un énorme
+[00:22:51] débat euh
+[00:22:52] qui est génial et que je te rassure
+[00:22:54] que toutes les tous les Wikimédiens ont
+[00:22:55] eu sur tous les projets qu'on a euh et
+[00:22:58] ben tu as différents
+[00:22:59] déjà on on de la communauté, a plein de
+[00:23:01] gens qui parlent de la communauté
+[00:23:01] Wikipédia ou de la communauté Wikimédia,
+[00:23:03] c'est les communautés avec beaucoup de S
+[00:23:05] parce que même dans la communauté
+[00:23:07] francophone, tu as plein de
+[00:23:08] sous-communautés en fait qui vont avoir
+[00:23:10] des visions un peu différentes du truc.
+[00:23:11] Si tu me demandes ma vie ma question à
+[00:23:13] moi, c'est que les joies d'être sur un
+[00:23:15] environnement numérique, c'est que tu as
+[00:23:16] pas trop de limitation de place. Donc la
+[00:23:18] connaissance avec un grand C, c'est que
+[00:23:19] tu mets tout dedans. Et les gens en
+[00:23:20] fait, après c'est une question de
+[00:23:21] comment tu l'organises, comment tu la
+[00:23:22] structures, comment tu la mets à
+[00:23:23] disposition. Mais le
+[00:23:26] il y a un des grands débats historiques
+[00:23:27] de de Wikipédia anglophone en 2004-2005
+[00:23:30] a été les Pokémon.
+[00:23:32] Ah
+[00:23:32] Alors ici tu notes
+[00:23:34] un énorme énorme énorme débat.
+[00:23:36] Il y en a à peu près un millier, ouais.
+[00:23:37] Parce qu'il y avait parce que à l'époque
+[00:23:38] non, à l'époque il y en avait pas tant
+[00:23:39] que ça parce que maintenant il y en a
+[00:23:40] 1000 millier. Mais chacun avait un
+[00:23:41] article. Et donc la communauté
+[00:23:43] anglophone était splittée en deux entre
+[00:23:45] ceux qui disaient "La connaissance c'est
+[00:23:47] à maxima, donc chacun doit avoir son
+[00:23:49] article." et ceux qui disaient "La
+[00:23:51] connaissance est quelque chose qui est
+[00:23:52] curated, donc qui est
+[00:23:54] entretenue et qui disait "Mais non, il
+[00:23:56] faut un article Pokémon."
+[00:23:58] Bon, c'est les deuxièmes qui ont gagné,
+[00:23:59] hein.
+[00:24:00] Il y a pas un article ?
+[00:24:01] Bah maintenant un peu moins parce que
+[00:24:02] chacun des Pokémon passe un certain
+[00:24:03] seuil de notabilité et cetera.
+[00:24:05] Donc en fait, ça veut dire ? Ça veut
+[00:24:06] dire qu'il y a il y a combien de il y a
+[00:24:07] il y a la moitié qui ont une page ?
+[00:24:09] Potentiellement, ouais, peut-être même
+[00:24:10] moins.
+[00:24:10] C'est le lore de chaque Pokémon.
+[00:24:11] Jamais regardé, tu vois.
+[00:24:12] Laisse tomber, c'est incroyable. Il y a
+[00:24:13] une quantité d'informations.
+[00:24:14] Mais c'est génial.
+[00:24:15] Entre un Bulbizarre et un Pikachu, enfin
+[00:24:16] il y a un monde.
+[00:24:17] Alors il y a un il y a un il y a un truc
+[00:24:18] web qui s'appelle
+[00:24:19] [rires]
+[00:24:19] Bulb- Bulbopédia.
+[00:24:21] Justement, qui est donc
+[00:24:23] l'encyclopédie par rapport à Bulbizarre.
+[00:24:25] Et en fait, c'est là où il y a la
+[00:24:26] meilleure documentation de de Pokémon et
+[00:24:28] tu as de quoi faire des très très très
+[00:24:31] longs articles.
+[00:24:31] Mais il y a ça aussi sur Star Wars,
+[00:24:33] [rires]
+[00:24:33] voilà.
+[00:24:33] Mais c'est pas auto-référencé. Si tu
+[00:24:35] penses que ça doit rester dans la
+[00:24:36] mémoire de l'humanité, et ben tu y vas
+[00:24:38] et tu tu vas, c'est c'est pas c'est pas
+[00:24:40] comme ça.
+[00:24:40] Donc en fait, c'est là où tout ça que je
+[00:24:42] dis que c'est aussi des communautés et
+[00:24:43] on va rejoindre le sujet il y a avec ça,
+[00:24:45] c'est très bien. C'est que chaque
+[00:24:47] communauté a ses propres règles. Donc
+[00:24:48] les règles sur Wikipédia en anglais
+[00:24:50] sur la Wikipédia francophone, sur la
+[00:24:52] Wikipédia en swahili, globalement ne
+[00:24:54] vont pas être tout tout les mêmes. Et
+[00:24:55] donc tu as mais tu as quelques principes
+[00:24:57] qui sont qui restent les qui eux sont
+[00:24:59] partagés et donc notamment tu as une
+[00:25:01] notion de critères d'admissibilité. Donc
+[00:25:02] critères d'admissibilité c'est on dit
+[00:25:03] bah toi pour être une personne vivante
+[00:25:05] et pour avoir si tu es une personne et
+[00:25:06] que tu vas avoir un article sur
+[00:25:07] Wikipédia, il faut que tu remplisses
+[00:25:09] conditions 1 2 3 4 5. Justement pour pas
+[00:25:11] que
+[00:25:12] on va pas faire des articles sur
+[00:25:13] n'importe qui. Euh voilà, je on va faire
+[00:25:15] des articles sur des gens qui sont
+[00:25:16] notables.
+[00:25:17] Euh j'aimerais bien savoir qui a
+[00:25:18] d'ailleurs son article autour de la
+[00:25:20] table.
+[00:25:20] Bah lui.
+[00:25:21] Ouais ouais ouais lui.
+[00:25:22] Et puis c'est tout je crois.
+[00:25:23] après pour l'instant pour l'instant.
+[00:25:25] Non pas d'article non moi j'ai alors moi
+[00:25:26] j'ai un objet Wikidata.
+[00:25:27] Ma grande fierté.
+[00:25:28] Moi j'ai moi j'ai j'ai pas d'article
+[00:25:30] mais je connais des gens qui justement
+[00:25:31] ont des articles et pour qui c'est une
+[00:25:32] malédiction parce qu'en fait Wikipédia
+[00:25:34] euh c'est euh donc c'est une source
+[00:25:36] enfin comment tu dis c'est source
+[00:25:38] secondaire, c'est-à-dire c'est que des
+[00:25:39] vérifications d'infos, c'est pas
+[00:25:41] et donc tu maîtrises pas ce qu'il y a
+[00:25:42] sur ta page. Tu maîtrises pas donc la
+[00:25:44] mauvaise presse tout ça et les gens qui
+[00:25:46] éditent et ainsi de suite.
+[00:25:47] Et des trucs faux par exemple toi JB
+[00:25:49] par exemple toi les externalités
+[00:25:51] négatives.
+[00:25:52] Alors il y en a pas trop.
+[00:25:53] Négatives au sens euh tu vois
+[00:25:55] Il y en a pas trop.
+[00:25:55] [rires]
+[00:25:55] Mais tape Jean-Baptiste Net Worth.
+[00:25:58] Voilà c'est ça.
+[00:25:59] Non mais tu vois par exemple toutes les
+[00:26:00] pages VideoLAN et toutes les pages sur
+[00:26:01] VLC, elles sont toutes fausses mais
+[00:26:03] genre délirant fausses notamment, il y
+[00:26:06] en a aucune qui est capable de faire
+[00:26:07] vraiment la différence entre VideoLAN
+[00:26:09] l'asso et VLC le projet. Alors que tu
+[00:26:11] vois VideoLAN
+[00:26:12] C'est de ma faute de l'avoir dit.
+[00:26:13] Et même nous même on avait pas le
+[00:26:13] problème entre Wikipédia, Wikimedia et
+[00:26:16] cetera.
+[00:26:16] Et ouais sauf que vous avez un produit
+[00:26:18] principal donné que nous tu vois on a
+[00:26:19] David Exa 64 et cetera.
+[00:26:21] Et je n'ai pas le droit si tu lis, je
+[00:26:23] n'ai pas le droit d'éditer ces pages.
+[00:26:24] Donc tu as
+[00:26:24] Tu as qu'une seule envie c'est de c'est
+[00:26:26] de le faire et tu le fais pas. C'est
+[00:26:28] déconseillé.
+[00:26:29] C'est déconseillé.
+[00:26:30] je l'ai jamais fait par exemple
+[00:26:31] Tu as la page de discussion.
+[00:26:33] Ouais voilà. Donc les pages de
+[00:26:34] discussion pour moi c'est une
+[00:26:35] catastrophe. Je déteste ça dans
+[00:26:37] Wikipédia, c'est un truc qui est
+[00:26:38] illisible.
+[00:26:38] le seul truc qui est intéressant qui est
+[00:26:39] enfin les les articles sont intéressants
+[00:26:41] mais la discussion c'est encore plus
+[00:26:42] intéressant.
+[00:26:43] alors à ce moment-là fais un truc
+[00:26:43] correct apprends à faire des stretch
+[00:26:45] une UI comme ça pour faire des
+[00:26:46] discussions c'est absolument
+[00:26:47] inadmissible.
+[00:26:48] Alors tu ne sais pas mais tu mets sur un
+[00:26:49] truc où on avait passé des euh
+[00:26:51] des pétaoctets de débats et d'éditions
+[00:26:53] parce qu'il y avait eu plusieurs
+[00:26:54] versions de ces pages de discussion et
+[00:26:55] on a toujours il y a toujours eu un
+[00:26:56] rollback sur la version actuelle.
+[00:26:58] D'accord. Vous savez, il y a un truc qui
+[00:26:59] s'appelle Slack. Euh vous regardez
+[00:27:01] comment Slack fait ses threads.
+[00:27:07] Hérétique, va.
+[00:27:09] Bah ouais, mais enfin ou tu prends si tu
+[00:27:11] veux un truc comme une source. Bah tu
+[00:27:12] fais Discourse, tu vois, tu prends
+[00:27:13] Discourse, c'est un forum, tu fais tu
+[00:27:15] fais un tu fais un un truc pour voter.
+[00:27:17] On va tester. Tu vois, il y a toi toi tu
+[00:27:19] arrives là là
+[00:27:20] On va tester.
+[00:27:21] Jeune euh jeune Padawan, jeune Padawan,
+[00:27:23] tu arrives, regarde.
+[00:27:24] Mais non, mais c'est des su En fait,
+[00:27:25] c'est là tu es tu as un sujet Non, il y
+[00:27:27] a un vrai sujet de de produit.
+[00:27:28] Quand tu surtout la page de discussion,
+[00:27:30] tu édites, tu édites toute la page de
+[00:27:31] discussion plutôt que d'éditer un
+[00:27:32] thread, ton thread qui est le plus en
+[00:27:34] haut, il descend pas en fonction. Donc
+[00:27:35] tu as des trucs qui datent d'il y a 20
+[00:27:36] ans parce que tu as pas un système de
+[00:27:37] points. Tu vois, même Reddit, tu as un
+[00:27:39] nombre de points et puis en fait il
+[00:27:40] décaie en fonction du temps.
+[00:27:42] Tu as pas ça sur les pages de
+[00:27:43] discussion.
+[00:27:43] un peu "You've just been upgraded as a
+[00:27:45] new contributor."
+[00:27:47] Moi j'ai une question j'ai une question
+[00:27:48] un petit peu qui est justement pour pour
+[00:27:51] pour vous rejoindre, c'est que est-ce
+[00:27:52] que c'est pas de ton point de vue
+[00:27:53] profane, c'est-à-dire de du contributeur
+[00:27:55] occasionnel entre guillemets, euh je te
+[00:27:57] donne un un contre-exemple, tu vois, on
+[00:27:59] est ou un parallèle, le workflow que tu
+[00:28:01] as avec VLC.
+[00:28:03] Tu vois. Euh c'est pas du tout Enfin en
+[00:28:05] tout cas, je non, ça a changé depuis,
+[00:28:06] mais à l'époque, ils me vendaient qu'ils
+[00:28:08] étaient sur Mutt, qu'ils faisaient les
+[00:28:09] Git patchs, tu vois, à la kernel Linux
+[00:28:12] et cetera. Euh c'est un workflow qui est
+[00:28:14] euh que toi tu étais très proficient de
+[00:28:16] avec, mais qui pour un nouveau nouvel
+[00:28:18] entrant
+[00:28:19] Et d'ailleurs, on a changé de style et
+[00:28:20] on a on a changé.
+[00:28:21] Et c'est exactement mon point. C'est
+[00:28:22] qu'en fait
+[00:28:23] [rires]
+[00:28:23] C'est c'est génial.
+[00:28:25] C'est génial, c'est exactement mon
+[00:28:26] point. C'est qu'en fait, tu vois par
+[00:28:27] exemple, nous Enfin tu vois, VLC, on a
+[00:28:29] été on était sur CVS. Quand je suis
+[00:28:31] arrivé sur VLC, on est passé en SVN, on
+[00:28:33] est passé sur Git avant que GitHub
+[00:28:36] Il y a pas fait Mercurial.
+[00:28:37] Euh non, on a du coup quand même. Euh
+[00:28:40] [rires]
+[00:28:41] Du Git ?
+[00:28:42] Et ensuite, j'étais un des premiers à
+[00:28:44] pousser GitLab. On était C'est premiers
+[00:28:45] premiers projets open source à passer
+[00:28:47] sous GitLab.
+[00:28:48] Mais regarde à l'époque, tu te souviens
+[00:28:48] ? Tu me parlais
+[00:28:49] Mais moi je le faisais. Mais moi je le
+[00:28:50] faisais, c'est-à-dire que moi j'avais
+[00:28:51] adapté mon workflow pour que mon
+[00:28:53] workflow ne change rien et cetera. Alors
+[00:28:55] que justement ce que je n'aime pas et et
+[00:28:57] je te dis pas ça juste en tant que
+[00:28:58] profane de Wikipédia mais quelqu'un qui
+[00:29:00] a administré des wikis et déployé des
+[00:29:02] wikis de wiki de MediaWiki, ce soft,
+[00:29:04] c'est une chie.
+[00:29:06] Mais c'est de la !
+[00:29:08] C'est vraiment nul. Il y a rien qui va.
+[00:29:10] Et d'ailleurs, il y a plein de décisions
+[00:29:11] techniques qu'ils prennent qui sont des
+[00:29:13] parce que le soft, ils ont pas investi
+[00:29:15] dedans. Et quand tu regardes ce que fait
+[00:29:16] justement, on parlait de Lydia qui est
+[00:29:18] qui est qui est une de mes déesses de
+[00:29:19] l'open source dont on parlait qui est
+[00:29:21] une femme incroyable qui a été
+[00:29:23] présidente de KDE qui gère Wikidata qui
+[00:29:25] est peut-être un des projets les plus
+[00:29:26] importants de Wikipédia.
+[00:29:28] Et ben en fait, tu vois, on a discuté
+[00:29:30] plein de fois avec elle, elle te dit
+[00:29:31] "Ouais, c'est compliqué, ouais, c'est
+[00:29:32] compliqué." Et ils ont pas beaucoup ils
+[00:29:33] ont pas beaucoup de l'investissement
+[00:29:35] tech, il est quand même très très faible
+[00:29:36] sur ce soft.
+[00:29:36] Mais tout ça en restant 100 % gratuit et
+[00:29:40] pour pour tout le monde. Non mais tu
+[00:29:41] vois, il y a aussi dans dans dans la
+[00:29:43] fête des communautés open source pendant
+[00:29:45] longtemps. Et voilà, donc il y a
+[00:29:46] qui a tenu le test du temps.
+[00:29:47] qui a tenu le test du temps.
+[00:29:49] Mine de rien, c'est pas rien quand même
+[00:29:50] aujourd'hui.
+[00:29:51] Et qui tient et qui tient
+[00:29:52] et qui tient depuis ben 20 24 ans.
+[00:29:55] 25 ans.
+[00:29:56] Ouais, c'est 25 ans.
+[00:29:57] Ah ben les 25 ans. Les 25 ans, voilà,
+[00:29:58] petit sticker 25 ans. Mais justement euh
+[00:30:01] 25 ans.
+[00:30:01] Justement là, on t'a invité quand je
+[00:30:04] quand j'ai
+[00:30:05] quand c'est contacté, c'était aussi pour
+[00:30:06] la parler l'aspect IA et Wikipédia parce
+[00:30:09] que aujourd'hui Wikipédia
+[00:30:11] pour la majorité des gens, c'est un site
+[00:30:12] web. Euh voilà
+[00:30:14] et Wikipédia.org hein, enfin voilà, pour
+[00:30:17] pour aller lire des articles dans
+[00:30:18] différentes langues.
+[00:30:18] c'est un agent.
+[00:30:20] Mais en fait, et oui, et on en a parlé
+[00:30:21] dans notre épisode sur les agents, il y
+[00:30:23] a eu déjà une première attaque sur le
+[00:30:24] trafic parce que Wikipédia en gros,
+[00:30:26] c'est ? C'est
+[00:30:27] vous vous faites en sorte que les gens
+[00:30:28] viennent lire une connaissance gratuite
+[00:30:30] et libre pour tous et puis vous mettez
+[00:30:31] des des signaux de pub en disant "Donnez
+[00:30:33] à à Wikipédia quoi."
+[00:30:35] Ouais.
+[00:30:35] Le business model, c'est un peu ça. Vous
+[00:30:36] avez jamais eu de pub, jamais eu une
+[00:30:38] minute de pub une seule seconde.
+[00:30:40] Décision 2004, ça ne peut pas arriver.
+[00:30:42] Alors je crois que justement, alors si
+[00:30:43] vous l'amenez sur 2h ou une journée
+[00:30:46] C'est un nouveau site top site
+[00:30:48] 10e site le plus visité au monde. À
+[00:30:50] partir du moment où tu le considères
+[00:30:51] comme un média, même avec ta page, enfin
+[00:30:53] pardon, ta page avec impression
+[00:30:54] publicitaire à moins de 1€, euh, c'est
+[00:30:58] de suite, c'est
+[00:30:59] Donc le modèle est basé sur le don et
+[00:31:00] donc le trafic pour voir le don. Et en
+[00:31:02] fait, il y a une première attaque, on
+[00:31:03] avait parlé avec les agences, c'est le
+[00:31:04] Google Overview, là tous les signaux et
+[00:31:05] les widgets
+[00:31:06] Avant avant les LM, hein.
+[00:31:07] Oui, avant les LM justement.
+[00:31:08] ne nous a pas fait si mal que ça.
+[00:31:10] Ouais, euh, et ça je pense
+[00:31:11] plus teaser que
+[00:31:13] Exactement. D'accord.
+[00:31:13] C'est euh et on l'a alors c'est pas tant
+[00:31:15] sur le Overview, on l'avait vraiment
+[00:31:16] mesuré, c'était sur YouTube euh parce
+[00:31:18] qu'il y a eu une petite période de temps
+[00:31:19] où il y a eu YouTube avait mis en place
+[00:31:21] sous certaines chaînes et vidéos, enfin
+[00:31:23] bref, des liens et cetera. Et tu te
+[00:31:25] poses la question de est-ce que ça a un
+[00:31:26] impact ou ? Et on a vu l'inverse en
+[00:31:27] fait, ça a eu un impact. Euh, donc dans
+[00:31:30] l'autre sens, sur le cas du Overview, tu
+[00:31:31] regardes et tu fais bon
+[00:31:33] le trafic il reste stable, c'est ça
+[00:31:35] monte pas, ça descend pas.
+[00:31:36] Pas c'est pas le sujet. Euh, mais parce
+[00:31:39] que ça fait teaser quoi.
+[00:31:40] Parce que tu avais pas la réponse en
+[00:31:40] fait.
+[00:31:41] Tu avais des débuts de réponse, c'est un
+[00:31:42] peu léger quoi.
+[00:31:43] léger.
+[00:31:44] Ouais. Et donc dans beaucoup de cas, on
+[00:31:45] peut approfondir.
+[00:31:45] Exactement.
+[00:31:46] Moi c'est mon problème.
+[00:31:47] Ouais mais surtout en fait, moi j'ai
+[00:31:48] trouvé notamment euh que au début
+[00:31:50] c'était pas terrible et ça s'est quand
+[00:31:52] même pas mal amélioré euh euh où ils ont
+[00:31:54] fait
+[00:31:54] Non, même aujourd'hui, moi j'ai un j'ai
+[00:31:56] un goût de j'ai envie d'aller plus loin.
+[00:31:58] Et si on ne parle de ça.
+[00:31:59] Ouais puis et et de tout en tous les cas
+[00:32:01] en fait tu as aussi euh un truc qui est
+[00:32:03] tout bête, c'est que tu as le lien à
+[00:32:04] côté. C'est-à-dire que sur le Overview,
+[00:32:06] tu vas avoir ton premier lien vers
+[00:32:07] Wikipédia. Tu as l'habitude de cliquer,
+[00:32:08] tu as l'habitude de le consommer, ton
+[00:32:10] habitude ton habitude de consommation
+[00:32:11] elle change pas trop, tu sais, tu as une
+[00:32:12] information de plus donc très
+[00:32:14] certainement qu'il y a des gens qui euh
+[00:32:15] seraient venus sur le site et n'y
+[00:32:16] seraient pas allés. Je pense que
+[00:32:17] l'inverse aussi s'est passé, des gens
+[00:32:18] qui seraient peut-être pas venus et qui
+[00:32:19] disent "Ah bah tiens, en fait, je vais
+[00:32:20] aller lire plus parce qu'il y a
+[00:32:21] Wikipédia." Donc au final tu vois, ça
+[00:32:23] s'équilibre.
+[00:32:24] Ouais, c'est c'est vrai que c'est
+[00:32:24] marrant, rigolo, tu vois, et ça ça m'est
+[00:32:26] arrivé, hein. Tu tapes euh Disney, tu
+[00:32:28] vois, par exemple qui est alors parce
+[00:32:29] que tu voulais aller à Disneyland Paris
+[00:32:31] et en fait là, tu fais "Tiens, mais
+[00:32:32] c'est quoi l'histoire de cette ?" Et moi
+[00:32:34] ça m'est arrivé plein de fois justement
+[00:32:35] d'aller voir des pages Wikipédia.
+[00:32:36] Bah c'était le même, tu finis [rires] à
+[00:32:37] 4h du matin.
+[00:32:39] C'est exactement ça. C'est ça le
+[00:32:40] problème moi des fois d'aller sur
+[00:32:41] Wikipédia c'est que je me dis ah si j'y
+[00:32:42] vais, il va y avoir un lien hypertexte
+[00:32:44] hyper intéressant et intéressant et
+[00:32:46] intéressant et intéressant et
+[00:32:47] intéressant.
+[00:32:49] Le problème c'est que je retombe trop
+[00:32:50] souvent sur des pages sur l'Empire
+[00:32:52] romain.
+[00:32:52] [rires]
+[00:32:53] Ça m'est arrivé encore hier.
+[00:32:54] C'est un même c'est un même genre tout
+[00:32:56] va l'Empire romain.
+[00:32:59] philosophie
+[00:33:00] En fait si tu cliques en fait tu
+[00:33:02] regardes tu cliques toujours sur le
+[00:33:03] premier lien de toute page Wikipédia. La
+[00:33:05] question c'est en combien de combien de
+[00:33:07] retombe à philosophie et normalement tu
+[00:33:08] tombes sur philosophie. Très très très
+[00:33:10] vite parce qu'à chaque fois tu tombes
+[00:33:11] sur
+[00:33:13] physique métaphysique et hop tu retombes
+[00:33:15] sur philosophie.
+[00:33:16] Donc il y a des loufoques il y a des
+[00:33:17] loufoques en même temps. Il y a des
+[00:33:18] loufoques et en chemin de loufoques et
+[00:33:20] en philosophie tu tu t'arrêtes.
+[00:33:21] Mais si on pourrait faire des dessins
+[00:33:22] avec ça tu vois tu fais des dessins de
+[00:33:23] de tout ça il y a des mecs on a des
+[00:33:24] Ouais il y a même des jeux.
+[00:33:25] Il y a des jeux.
+[00:33:26] Non mais par exemple tu prends deux
+[00:33:27] pages pour les trouver le plus vite
+[00:33:29] possible avec le moins de liens.
+[00:33:30] Genre comme le le le le géo pas le
+[00:33:32] géocaching.
+[00:33:34] géoguesser
+[00:33:35] avec les articles Wikipédia
+[00:33:36] [ __ ] il y a des mecs qui sont ils sont
+[00:33:37] bons ils sont bons.
+[00:33:38] [rires]
+[00:33:38] Ils sont très forts.
+[00:33:38] Euh ben écoute on va chercher des liens
+[00:33:40] on va les mettre en description là voir
+[00:33:42] les mecs qui sont bons.
+[00:33:42] Google overview ça a pas trop changé.
+[00:33:45] C'est c'est pas c'est pas ça a jamais
+[00:33:46] été un gros
+[00:33:47] Et chat GPT ?
+[00:33:48] Alors ben du coup les LLM là. Donc c'est
+[00:33:50] comme ça aussi qu'on a commencé à
+[00:33:51] discuter. Donc fin janvier euh donc
+[00:33:54] Yours truly aime bien dire les choses
+[00:33:55] qui fâchent fin janvier ça me
+[00:33:57] On a toute l'année ?
+[00:33:58] Ouais. Ouais ça fait 2 ans que je dis
+[00:33:59] euh le sujet des LLM il y a un vrai gros
+[00:34:01] changement.
+[00:34:02] Ah je vais même je suis désolé je vais
+[00:34:03] parler beaucoup je vais revenir en 2016.
+[00:34:05] 2016 quand j'ai été élu on a lancé un
+[00:34:06] énorme chantier qu'on avait appelé
+[00:34:08] Wikimedia 2030 et le point de départ du
+[00:34:10] truc c'était que moi c'est ma grande
+[00:34:12] crainte c'était la désintermédiation
+[00:34:13] donc en gros qu'il y ait quelqu'un qui
+[00:34:14] se mette entre nous et le lecteur et ce
+[00:34:17] le truc qui avait déclenché ça à
+[00:34:18] l'époque c'était Alexa.
+[00:34:19] Pas spécialement en me disant Alexa va
+[00:34:21] nous remplacer mais en disant c'est la
+[00:34:22] première fois qu'il y a un outil qui
+[00:34:24] peut nous consommer et nous recracher
+[00:34:25] sans que nous on intervienne.
+[00:34:27] J'avais euh parce que je j'ai beaucoup
+[00:34:29] de mal avec les agents vocaux j'étais
+[00:34:30] pas en mode c'est eux mais ils ça va se
+[00:34:31] produire. Donc on avait lancé un gros
+[00:34:32] chantier pour réfléchir à qu'est-ce qui
+[00:34:35] nous rassemble et là on revient sur les
+[00:34:36] sujets de mission de vision, où est-ce
+[00:34:37] qu'on ? Et on était arrivés sur avec
+[00:34:39] deux gros trucs principaux qui étaient
+[00:34:42] il faut qu'on soit knowledge as a
+[00:34:43] service et donc très volontairement
+[00:34:45] j'étais allé sur ce terme-là très
+[00:34:47] business très startup et cetera mais
+[00:34:49] parce que ça a emporté aussi le
+[00:34:51] le fait que tu transformes la
+[00:34:53] connaissance qui est
+[00:34:54] là en quelque chose qui devient
+[00:34:55] serviciel et le deuxième c'était de dire
+[00:34:57] qu'on devait être une knowledge
+[00:34:58] infrastructure. Et donc du coup quand on
+[00:34:59] devait avoir une organisation et des
+[00:35:01] produits qui sont en fait dans la couche
+[00:35:03] de dessous. C'est-à-dire qu'on redescend
+[00:35:04] d'un niveau.
+[00:35:06] Avec toutes les problématiques que ça
+[00:35:07] pose parce que quand tu descends d'un
+[00:35:08] niveau, ça veut dire que ben quand tu
+[00:35:09] descends du don, tu dépends plus du don.
+[00:35:11] Mais d'ailleurs quand tu dis knowledge
+[00:35:12] infrastructure, moi je le vois de deux
+[00:35:14] manières la manière technico-technique
+[00:35:16] mais aussi la manière un peu plus on va
+[00:35:19] dire émotionnelle, c'est-à-dire trust
+[00:35:21] trust quoi au sens large. Si tu vois la
+[00:35:23] marque
+[00:35:23] Et c'était les deux. C'est quand tu les
+[00:35:25] découpes exactement dans
+[00:35:26] l'infrastructure par exemple, c'était
+[00:35:27] aussi le le fait d'être beaucoup de
+[00:35:31] réussir à être beaucoup plus inclusif
+[00:35:32] dans la notion de connaissance. Pareil
+[00:35:33] ça c'est un débat où là pour le coup je
+[00:35:35] suis dans les extrêmement minoritaires
+[00:35:37] sur ça qui est la connaissance orale
+[00:35:39] parce que tu as énormément de
+[00:35:40] civilisations et de cultures où la
+[00:35:42] transmission de la connaissance est
+[00:35:43] orale. Dans Wikipédia il te faut des
+[00:35:45] sources écrites et donc du coup en fait
+[00:35:47] tu as juste un gap de qu'est-ce que tu
+[00:35:49] peux mettre dans Wikipédia versus
+[00:35:50] qu'est-ce qui pourrait exister en tant
+[00:35:51] connaissance et j'ai pas de solution
+[00:35:53] mais c'est un tu vois c'est ce sujet-là.
+[00:35:55] du coup est ?
+[00:35:56] Moi je moi je pense que il faudrait
+[00:35:57] trouver une solution pour enregistrer
+[00:35:58] cette connaissance orale et trouver une
+[00:36:00] manière de de la fiabiliser. Je ne sais
+[00:36:03] pas comment. Il y a des gens il y a des
+[00:36:04] chercheurs beaucoup plus smart que moi
+[00:36:06] qui bossent sur le sujet depuis 20 ans
+[00:36:08] c'est des sujets compliqués mais mais
+[00:36:10] mais il y a des initiatives tu vois par
+[00:36:11] exemple avec tout ce qui est les
+[00:36:13] premières nations au Canada il y a plus
+[00:36:15] beaucoup beaucoup d'initiatives
+[00:36:16] d'enregistrement. Bon en fait ils y vont
+[00:36:17] et ils enregistrent en vocal il y a une
+[00:36:19] il y a une grosse initiative en France
+[00:36:21] depuis des années qui s'appelle Lingua
+[00:36:22] Libre qui fait ça qui enregistre
+[00:36:24] les gens dans leur dans leur langue
+[00:36:27] natale et en fait ça c'est génial.
+[00:36:29] Et la contre ?
+[00:36:31] Et la contre thèse c'est que comme c'est
+[00:36:33] pas
+[00:36:34] vérifiable
+[00:36:36] Ah d'accord.
+[00:36:36] Ça rentre pas dans le vérifiable. Ça ne
+[00:36:37] peut pas rentrer. Parce que du coup ça
+[00:36:38] peut être ça peut être détourné, ça peut
+[00:36:40] être tu peux avoir quelque chose qui
+[00:36:41] n'est pas vrai.
+[00:36:41] J'entends. Mais comment du coup est
+[00:36:42] résolu le gap que oui mais du coup ça va
+[00:36:44] contre
+[00:36:45] Il est pas résolu.
+[00:36:47] Il est pas résolu.
+[00:36:47] Et il considère que la connaissance non
+[00:36:49] écrite n'est pas n'existe pas en tout
+[00:36:50] cas.
+[00:36:51] Non, c'est pas non écrit. C'est le
+[00:36:52] problème d'être non vérifiable.
+[00:36:53] Ouais, d'accord.
+[00:36:54] Et et donc et il y a des très bons pour
+[00:36:56] le coup tu étais là tu es sur un sujet
+[00:36:58] où
+[00:36:59] on peut en je veux dire on peut on l'a
+[00:37:00] fait on débat des heures et des heures
+[00:37:02] parce que tu as des bons d'après moi tu
+[00:37:04] as des bons arguments des deux côtés il
+[00:37:05] y a juste un moment donné un choix à
+[00:37:06] faire. Aujourd'hui le choix qui est fait
+[00:37:08] de dire c'est on le prend pas en compte.
+[00:37:11] Dans Knowledge Infrastructure il y avait
+[00:37:12] le fait de prendre une vraie décision
+[00:37:14] sur ça. Moi j'espérais aller plutôt sur
+[00:37:16] le l'ouvrir à tout le monde notamment
+[00:37:18] parce que quand tu deviens
+[00:37:19] désintermédiarisé et donc là avec les
+[00:37:21] LLM on est en plein dedans quelque chose
+[00:37:22] qui n'est pas enregistré et donc sur
+[00:37:25] lequel tu t'entraînes n'existe plus.
+[00:37:28] Et donc là on rentre dans le sujet qui
+[00:37:29] devient marrant c'est que les LLM comme
+[00:37:31] ils dépendent énormément tu as
+[00:37:34] alors maintenant c'est moins mais au
+[00:37:35] tout début tu vois sur un GPT-2 c'était
+[00:37:37] à peu près la moitié du dataset
+[00:37:38] globalement qui était utilisé sur
+[00:37:39] l'entraînement qui venait de Wikipédia
+[00:37:40] Wikimedia Wikidata. C'était c'était
+[00:37:42] vraiment prépondérant.
+[00:37:44] Ce qui veut dire que tout ce qui n'était
+[00:37:46] pas dedans
+[00:37:47] n'existait pas.
+[00:37:48] n'existait pas n'était pas vectorisé.
+[00:37:50] C'est c'est et là en fait là tu te dis
+[00:37:53] OK.
+[00:37:53] Une des solutions possibles à ce c'est
+[00:37:56] en fait de faire d'avoir une partie qui
+[00:37:57] est une base de connaissance non
+[00:37:59] structurée et non vérifiée et ensuite tu
+[00:38:01] dis tu la structures et tu mets une
+[00:38:04] couche de vérifié tu vois où j'ai N
+[00:38:06] personnes qui ont dit que c'était
+[00:38:07] pertinent.
+[00:38:08] Et donc alors en fait même tu reviens
+[00:38:10] même sur
+[00:38:11] on a parlé plusieurs fois de
+[00:38:14] on a parlé de Wikidata on est je pense
+[00:38:15] qu'on était un petit paquet à aussi voir
+[00:38:18] Wikidata comme un potentiel pas vers ça.
+[00:38:21] Ce qui ne s'est pas passé pour plein de
+[00:38:22] sujets parce qu'il y a eu
+[00:38:23] des décisions techniques nulles enfin je
+[00:38:26] peux pas dire qu'elles sont nulles parce
+[00:38:27] que j'aime bien les gens qui sont dedans
+[00:38:28] mais mais qui au final ne servent pas le
+[00:38:30] le projet tu vois. On arrive à avoir des
+[00:38:31] discussions de comment on réduit le
+[00:38:33] nombre de données qu'il y a dans
+[00:38:34] Wikidata parce que la stack technique
+[00:38:35] elle ne suit pas. Pour moi c'est c'est
+[00:38:37] un truc ça me rend dingue.
+[00:38:40] Surtout ce qui est inadmissible dans
+[00:38:41] Wikidata, c'est que la fondation
+[00:38:45] n'a jamais investi dans une base graphe.
+[00:38:47] C'est-à-dire que tu as pas développé une
+[00:38:48] base graphe.
+[00:38:49] Il y a une diffusion absolument
+[00:38:51] hallucinante de quel choix laquelle
+[00:38:53] choisir Neo4j et cetera des graphes et
+[00:38:55] cetera et il y a aucun moment il y en a
+[00:38:56] un qui s'est dit alors que tu vois on
+[00:38:57] serait tous les deux à la fin de la
+[00:38:59] discussion ou tous les trois on aurait
+[00:39:00] fini en disant "Bah on va écrire notre
+[00:39:01] propre base en Rust, en Zig, en
+[00:39:04] Non pas Zig évidemment. Non non pas Zig.
+[00:39:06] Non non en Rust surtout en Rust.
+[00:39:07] Surtout en Zig. Mais tu vois et et en
+[00:39:09] fait c'est
+[00:39:09] Vous avez le choix d'avoir tort mais je
+[00:39:11] veux dire voilà je
+[00:39:12] Ayez tort à votre manière.
+[00:39:13] Voilà.
+[00:39:13] C'est un peu étonnant c'est que il y a
+[00:39:15] pas de de de de tech complexe faite
+[00:39:19] produite par
+[00:39:20] Wikipédia.
+[00:39:20] du coup
+[00:39:21] parce que il y a quand même un le le
+[00:39:23] point derrière qui vient à l'esprit
+[00:39:24] [rires] c'est qu'en fait cette
+[00:39:25] discussion n'a même aucun sens de mettre
+[00:39:26] une graphe database puisque la partie
+[00:39:28] structuration elle n'existe que dans le
+[00:39:30] contexte de la
+[00:39:31] Non non Wikidata c'est non non dans
+[00:39:32] Wikidata c'est nous les ontologies RDF.
+[00:39:34] Donc c'est effectivement du graphe.
+[00:39:35] Oui mais du coup le LLM il
+[00:39:37] le qu'est-ce que
+[00:39:38] Non non ça paraît ce qu'il dit il y a
+[00:39:39] pas de tech tech complexe dans Wikipédia
+[00:39:41] je dis dans ma tête je me dis c'est pour
+[00:39:42] ça que ça a duré au 25 ans et ça c'est
+[00:39:44] Non non parce que on fait des on fait
+[00:39:46] des on fait des techs complexes
+[00:39:47] Non c'est pas ça c'est que aujourd'hui
+[00:39:48] tu as des limitations de Wikidata.
+[00:39:50] Non non mais bien sûr bien sûr bien sûr
+[00:39:51] bien sûr.
+[00:39:51] qui sont dues parce que parce que le
+[00:39:53] soft en dessous fonctionne pas et
+[00:39:54] normalement quand tu as de l'argent et
+[00:39:56] et c'est un pacte tu dis bah en fait on
+[00:39:57] va faire cet investissement pour
+[00:39:59] améliorer la tech quoi.
+[00:40:00] Oui pardon euh
+[00:40:00] Non en fait tu tu enfin on revient à ce
+[00:40:02] que on disait tout à l'heure c'est
+[00:40:04] tu as des communautés avec une première
+[00:40:07] vision mais qui est perçue et lue
+[00:40:08] différemment par tous les membres
+[00:40:11] de ces communautés-là. Tu es dans une
+[00:40:13] communauté qui est et qui a besoin
+[00:40:15] d'être inclusif parce qu'on essaie
+[00:40:15] d'avoir des points de vue différents. Ce
+[00:40:17] qui fait que quand tu as besoin de
+[00:40:18] prendre une décision qui tranche, c'est
+[00:40:20] extrêmement compliqué. Et c'est
+[00:40:21] extrêmement compliqué parce que par
+[00:40:23] essence, une décision, c'est faire un
+[00:40:24] choix. Faire un choix, il y a des gens
+[00:40:25] qui sont contre. Et donc là, les gens
+[00:40:27] sont contre.
+[00:40:27] quoi, de toute façon.
+[00:40:28] Et donc et enfin là, je le sais. Donc à
+[00:40:30] nouveau, élu pour ça entre guillemets,
+[00:40:32] pour l'avoir fait. Même si pour le coup
+[00:40:34] au final, s'il y a pas mal de qui sont
+[00:40:35] bien passés, mais tu as plein de gens
+[00:40:36] qui vont te dire "On a fait un processus
+[00:40:38] de stratégie qui est
+[00:40:39] 80 langues. On a été
+[00:40:41] On a mis plusieurs millions sur la table
+[00:40:42] pour être sûr que les gens qui soient
+[00:40:44] euh bah euh au Sénégal, en Argentine,
+[00:40:47] aux États-Unis, euh à Taiwan, au Japon,
+[00:40:49] en France, ils aient tous voix au
+[00:40:51] chapitre. On a eu euh une bonne des
+[00:40:53] bonnes directions. Et au moment donné où
+[00:40:54] il a fallu mettre en place ces
+[00:40:55] directions-là, euh bon, moi j'ai eu un
+[00:40:57] gamin, donc j'ai arrêté. Euh
+[00:41:00] j'ai un petit euh
+[00:41:01] un petit rappel à la maison. Euh un
+[00:41:03] petit rappel
+[00:41:04] Christophe, faire 2 semaines par mois
+[00:41:06] pas à la maison quand on a un enfant, ça
+[00:41:07] n'est pas acceptable. Je lui ai dit
+[00:41:09] "Oui, c'est vrai que c'est pas
+[00:41:09] acceptable." Euh
+[00:41:11] mais
+[00:41:12] derrière en fait [raclement de gorge]
+[00:41:13] président. Tu vois, donc c'est bon,
+[00:41:14] hein.
+[00:41:15] Non, mais j'étais pas là. Elle est elle
+[00:41:15] est elle est j'ai fait mon dernier
+[00:41:17] conseil d'administration avec ma fille
+[00:41:18] de dans les bras et elle avait 6 jours.
+[00:41:21] Ah [grognement] bah oui, d'accord,
+[00:41:21] ouais.
+[00:41:22] Donc euh
+[00:41:23] Les nouveaux pères, les nouveaux pères.
+[00:41:24] Une superbe idée.
+[00:41:25] Et et donc du coup en fait, quand quand
+[00:41:26] toutes ces cette structure, elle a été
+[00:41:27] définie, il y avait des rayons, il y
+[00:41:28] avait des bonnes directions et cetera.
+[00:41:30] Et faut prendre des décisions.
+[00:41:32] Ouais.
+[00:41:32] Et là
+[00:41:34] c'est ça retombe parce que une des
+[00:41:36] premières décisions, on revient sur des
+[00:41:37] sujets organisationnels, hein, c'est il
+[00:41:38] fallait splitter la fondation. Parce que
+[00:41:40] tu ne peux pas avoir une organisation
+[00:41:42] qui va tirer dans trois directions parce
+[00:41:45] que sur des sujets techniques. Mais
+[00:41:46] enfin,
+[00:41:47] à l'époque donc
+[00:41:48] Je fais le petit aparté, j'étais chez
+[00:41:49] Shadow que tu as rejoint après. J'étais
+[00:41:51] président en même temps.
+[00:41:52] Que tu as rejoint après.
+[00:41:54] 2 heures après.
+[00:41:54] Ouais, on s'est croisés. Ouais,
+[00:41:56] littéralement, on s'est croisés.
+[00:41:56] Ils se sont vraiment ils se sont ils ont
+[00:41:57] été à Shadow ensemble 2 heures.
+[00:41:59] Ah d'accord.
+[00:41:59] J'avais pas quitté mes papiers, j'étais
+[00:42:00] allé chercher un café.
+[00:42:01] [rires]
+[00:42:01] Euh mais donc j'étais président et on
+[00:42:04] parle de de stack technique et cetera.
+[00:42:05] Et je pose à à la personne qui était
+[00:42:07] située à l'époque euh bah OK, c'est euh
+[00:42:10] là, vous me dites qu'il y a plein de
+[00:42:11] problèmes sur plein de trucs, OK. Donc
+[00:42:13] petit papier, il y a combien de
+[00:42:14] personnes qui sont sur les sujets ?
+[00:42:16] Trois.
+[00:42:18] Alors ben nous chez Shadow, on a une
+[00:42:19] équipe de six.
+[00:42:20] Euh
+[00:42:21] Pour gérer trois des trois DC.
+[00:42:22] Ouais. Et on a euh aujourd'hui, on a
+[00:42:25] 14000 utilisateurs. Et là tu es en train
+[00:42:27] de me dire que Wikipédia, qui à l'époque
+[00:42:29] était le 8e site le plus visité au
+[00:42:30] monde, ton network c'était
+[00:42:33] trois gus.
+[00:42:34] Félicitations.
+[00:42:35] Bah
+[00:42:35] Non mais non, c'est c'est un
+[00:42:36] sous-investissement chronique en fait,
+[00:42:38] c'est gênant.
+[00:42:39] J'entends mais tu vois il y a on peut le
+[00:42:41] voir aussi comme ça.
+[00:42:41] Ouais, je peux vous faire la petite
+[00:42:42] histoire avec le petit truc. Celle-là
+[00:42:43] elle est marrante, elle va te plaire. Ça
+[00:42:45] donc c'est un bout de globe qu'on a fait
+[00:42:46] en 2007 à Wikimania. Wikimania donc
+[00:42:48] c'est notre conférence annuelle. La
+[00:42:49] prochaine a lieu à Paris. Désolé elle
+[00:42:50] est sold out, ouais, elle est sold out.
+[00:42:52] Mais euh on va faire un side event sur
+[00:42:54] l'IA euh juste à côté en même temps. Euh
+[00:42:58] et euh donc Wikimania donc tu vois on
+[00:43:00] rassemble tout le monde, 2007 donc on
+[00:43:01] est vraiment au début de de Wikipédia.
+[00:43:03] Euh moi j'y suis allé et euh il y a un
+[00:43:05] soir on s'est retrouvés dans une piole,
+[00:43:06] on était une dizaine à boire des coups
+[00:43:07] et boire des coups bon.
+[00:43:09] On est une boite des coups quoi.
+[00:43:11] Voilà, on boit des coups.
+[00:43:11] [rires]
+[00:43:12] On regarde le grand détournement
+[00:43:13] Non non mais c'était pas c'était pas
+[00:43:15] c'est trop multiculturel. Euh et sur les
+[00:43:17] coups de 3h du matin, 1er téléphone qui
+[00:43:19] commence à sonner, tout le monde s'en
+[00:43:20] fout, 2e téléphone qui commence à
+[00:43:21] sonner, tout le monde s'en fout, 3e
+[00:43:23] téléphone qui commence à sonner, on
+[00:43:24] décroche. Et en fait dans la pièce il y
+[00:43:26] avait six personnes sur les 10 qui
+[00:43:28] étaient les six administrateurs de
+[00:43:30] Wikipédia infra.
+[00:43:32] Et donc là il restait euh le junior ou
+[00:43:34] stagiaire, je sais plus il me semble que
+[00:43:35] c'était un petit junior, qui appelle qui
+[00:43:36] dit "Ben
+[00:43:38] euh j'ai En gros il avait débranché le
+[00:43:41] routeur. Donc c'est les vieux routeurs
+[00:43:43] Cisco. Qu'est-ce qui se passe quand tu
+[00:43:44] enlèves le courant en haut du routeur
+[00:43:45] Cisco et que tu le ? Si vous avez pas
+[00:43:47] connu, la conf n'existe plus.
+[00:43:49] Ouais. Et puis ça met du temps à
+[00:43:50] reconfigurer.
+[00:43:51] Alors, ça met du temps à reconfigurer.
+[00:43:53] Tu es en 2007, tu as un data center qui
+[00:43:56] est par an.
+[00:43:58] Et là, on était dans la piole avec les
+[00:44:00] six personnes et à réparer. Et donc
+[00:44:01] c'est une des plus grosses pour le coup
+[00:44:02] ça a été une des plus grosses pannes, ça
+[00:44:03] a fait un peu plus de 8h à remonter le
+[00:44:04] truc.
+[00:44:05] On a mis plein de règles en place et
+[00:44:06] cetera après.
+[00:44:08] [rires]
+[00:44:08] Il y en a toujours un qui reste devant
+[00:44:09] la chambre.
+[00:44:09] C'est exactement ça. Non non, il y en a
+[00:44:10] qui ont plus le droit d'y aller, c'est
+[00:44:11] ceux-là qui n'ont plus jamais refait de
+[00:44:12] Wikimania ensemble. Sur les six
+[00:44:14] personnes, et c'est là où je reviens sur
+[00:44:15] le truc, sur les six personnes,
+[00:44:16] maintenant je vous laisse deviner
+[00:44:17] combien sont encore dans les
+[00:44:19] administrateurs de l'infrastructure de ?
+[00:44:21] Six. Et ils sont combien ? Ils sont
+[00:44:23] peut-être une quinzaine.
+[00:44:24] Et en fait, c'est plus que le Il y a
+[00:44:25] même au-delà de d'un sujet
+[00:44:26] d'investissement, tu as un sujet même de
+[00:44:28] de capacité à à à se renouveler même
+[00:44:30] nous en tant que personne. Et c'est des
+[00:44:32] gens que j'adore. Et je les aime et je
+[00:44:33] les aime d'amour, c'est des gens ils
+[00:44:34] sont
+[00:44:36] mais quand ça fait 25 ans que tu es à
+[00:44:39] maintenir ton truc et euh enfin
+[00:44:41] Wikipédia c'est du lamp sur stéroïde,
+[00:44:42] hein. C'est euh enfin c'est c'est
+[00:44:44] vraiment ça, hein. C'est euh c'est
+[00:44:45] admirable ce qui a été fait.
+[00:44:47] Tu vois, je je suis quand même très très
+[00:44:48] très critique de Mozilla, j'adore
+[00:44:50] critiquer Mozilla, mais ils ont été
+[00:44:52] capables de faire ce split entre la
+[00:44:54] Mozilla Foundation et la Mozilla
+[00:44:56] Corporation. Euh et ça ça a été très
+[00:44:59] très bien euh et très très malin.
+[00:45:01] D'ailleurs, c'est ce que j'ai essayé de
+[00:45:02] faire sur VLC, on finalement j'ai eu un
+[00:45:03] autre modèle, mais
+[00:45:05] Et en particulier parce que tu as un
+[00:45:06] problème dans l'associatif au global,
+[00:45:08] bah c'est que c'est tout le monde c'est
+[00:45:09] des potes.
+[00:45:10] Ouais.
+[00:45:11] Et donc en fait,
+[00:45:12] à un moment, quand il y a quelqu'un qui
+[00:45:13] fait n'importe quoi, pour plein de
+[00:45:15] raisons,
+[00:45:15] Ah, c'est compliqué euh
+[00:45:16] tu peux pas tu peux pas parce que tu dis
+[00:45:18] "Non mais il était cool, il était avec
+[00:45:19] nous à Wikimedia, on a passé une bonne
+[00:45:20] soirée."
+[00:45:21] Oui oui, enfin sauf qu'en six mois, il a
+[00:45:23] pas produit quoi que ce soit, enfin tu
+[00:45:25] vois.
+[00:45:25] Ou comme dit ma femme, qu'est-ce qu'il a
+[00:45:27] ?
+[00:45:27] Être gentil, c'est pas un métier, quoi.
+[00:45:28] Non.
+[00:45:29] Et et c'est exactement le problème. Mais
+[00:45:30] ça c'est le problème de toutes les les
+[00:45:31] associations open source en en général.
+[00:45:33] Euh
+[00:45:35] Ouais, je je parle de ce que je connais,
+[00:45:36] mais c'est qu'en fait,
+[00:45:39] malheureusement, de temps en temps, pour
+[00:45:41] serrer la vis euh et pour dire
+[00:45:43] externalité, quoi, du modèle.
+[00:45:45] c'est deux choses. C'est pas juste une
+[00:45:46] externalité du modèle. C'est que il faut
+[00:45:48] savoir prendre des décisions. Or, si tu
+[00:45:50] n'as pas de hiérarchie formelle, la
+[00:45:53] hiérarchie en fait s'auto-fait avec
+[00:45:56] celui qui gueule le plus fort. Et donc
+[00:45:58] en fait, à un moment, tu arrives sur un
+[00:45:59] moment où tu n'as pas de décisions qui
+[00:46:00] sont prises. Et c'est très très
+[00:46:01] difficile et tu vois par exemple Mozilla
+[00:46:03] euh avec
+[00:46:05] peut-être des grosses erreurs notamment
+[00:46:06] Firefox OS que j'en ai parlé plein de
+[00:46:08] fois où c'est vraiment une erreur
+[00:46:08] totale, mais au moins ils ont fait des
+[00:46:11] bêtes, ils ont pu avancer. Et que tu
+[00:46:13] vois et je pense que oui si mais
+[00:46:15] Wikipédia est vraiment pas la pire, mais
+[00:46:17] dans beaucoup de d'assos
+[00:46:19] il y a une sclérose parce que tu es
+[00:46:20] toujours les mêmes gens et personne peut
+[00:46:22] prendre des décisions et puis tout le
+[00:46:23] monde c'est des potes et puis non mais
+[00:46:24] tu comprends là ça fait 2 ans qu'il fait
+[00:46:26] rien mais en fait avant il a fait des
+[00:46:27] trucs et tu tu vois et et tu as pas les
+[00:46:29] bons tu as pas les bons trucs pour
+[00:46:32] la mission quoi.
+[00:46:33] Ouais mais
+[00:46:33] [raclement de gorge]
+[00:46:33] c'est moi j'entends à la fois la
+[00:46:34] critique et je je peut-être un peu comme
+[00:46:36] toi j'ai à la fois l'admiration pour me
+[00:46:37] dire [ __ ] et ça marche quand même et
+[00:46:39] ça tient et c'est encore là.
+[00:46:41] Ouais c'est ça qui me j'ai l'impression
+[00:46:44] je comme ça à priori
+[00:46:47] en tout cas au début
+[00:46:48] les externalités ou les problèmes tu
+[00:46:50] vois me paraissent machin mais là je me
+[00:46:51] dis on est quand même 25 ans in et du
+[00:46:53] coup je me dis est-ce que finalement
+[00:46:54] c'est pas
+[00:46:55] le li le
+[00:46:56] Alors surtout qu'il faut passer à la
+[00:46:57] caisse.
+[00:46:57] C'est génial mais et surtout aussi
+[00:46:59] peut-être un des coûts du modèle qu'en
+[00:47:01] fait le coût de la longévité c'est ça
+[00:47:02] aussi
+[00:47:03] parce que ça veut dire que c'est aussi
+[00:47:04] c'est une machine à burnout quoi.
+[00:47:05] C'est-à-dire qu'en fait tu te tu te tu
+[00:47:07] te tu te focalises
+[00:47:08] Tu vois je vois Mozilla comme un coût
+[00:47:09] mais tu vois alors que par exemple tu
+[00:47:11] regardes par exemple le coût de VLC est
+[00:47:12] peut-être un contre-exemple.
+[00:47:13] Oublie
+[00:47:15] oublie VLC parce que on on peut pas
+[00:47:16] réfléchir sur un truc où on est dedans.
+[00:47:18] Mozilla
+[00:47:19] Ouais. Oui ouais très bonne
+[00:47:21] Excellent. C'est-à-dire que
+[00:47:23] et et et ils ont fait n'importe quoi,
+[00:47:24] ils sont à 3 % de part de marché, ils
+[00:47:25] sont bientôt ils servent à plus à rien,
+[00:47:27] mais [rires]
+[00:47:28] mais
+[00:47:28] Alors excellent
+[00:47:30] Excellent excellent. Ils ont
+[00:47:33] sorti une mission
+[00:47:34] d'une inefficacité incroyable.
+[00:47:36] L'infrastructure de Mozilla mais
+[00:47:38] franchement c'est incroyable tu vois.
+[00:47:40] Alors qu'ils ont pas besoin et cetera tu
+[00:47:42] vois. Et donc mais ils ont réussi à
+[00:47:43] faire le split en les gens qui prennent
+[00:47:45] les décisions et qui
+[00:47:46] et et et et qui font avancer la boîte et
+[00:47:50] ceux qui disent ouais mais la mission
+[00:47:51] c'est les boards et c'est
+[00:47:52] l'administration
+[00:47:53] Mais il y a une grosse différence c'est
+[00:47:53] que
+[00:47:54] Mozilla sans bénévole depuis euh 2006,
+[00:47:59] bah ça peut exister.
+[00:48:00] Tu enlèves les bénévoles Tu enlèves
+[00:48:01] toutes les personnes qui sont bénévoles
+[00:48:02] dans l'écosystème Mozilla,
+[00:48:04] Ouais.
+[00:48:05] ça change plus rien du tout. C'est
+[00:48:07] triste C'est alors c'est triste ou pas,
+[00:48:08] mais Ah non non, c'est
+[00:48:09] Non non mais sur sur mais moi je Enfin
+[00:48:10] on est trop loin dans notre modèle.
+[00:48:12] Ouais mais
+[00:48:12] tu vois le glas il est sonné avec la fin
+[00:48:14] de Mozilla Europe et compagnie, c'est
+[00:48:16] d'accord. Mais donc tu vois, pour VLC
+[00:48:17] nous on a fait un truc différent, c'est
+[00:48:19] qu'en fait on a deux instances de fait.
+[00:48:21] Moi je voulais faire exactement comme
+[00:48:22] Mozilla, c'est-à-dire avoir Mozilla à
+[00:48:23] Videolan et Videolabs qui est une
+[00:48:25] filiale de Videolan. Finalement en fait
+[00:48:27] ce sont deux entités différentes qui ont
+[00:48:29] un
+[00:48:30] quelque chose de très clair et donc tu
+[00:48:32] un intérêt commun et et et des règles
+[00:48:34] très très claires notamment sur le le
+[00:48:35] transfert d'argent enfin surtout sur le
+[00:48:37] non transfert d'argent, ce qui était un
+[00:48:38] gros sujet pour ceux qui suivent
+[00:48:40] là sur LibreOffice euh Collabora Online
+[00:48:43] qui est en train d'exploser en ce moment
+[00:48:44] là
+[00:48:45] parce que justement ils ont pas été
+[00:48:47] capables de splitter correctement la
+[00:48:48] partie commerciale. Hum
+[00:48:51] Mais
+[00:48:54] c'est très difficile d'avoir trouvé un
+[00:48:56] modèle qui soit pas trop comme Mozilla
+[00:48:58] où si tu as pas de bénévole il se passe
+[00:48:59] rien. Si tu enlèves les bénévoles de
+[00:49:00] VLC, VLC s'arrête, tu vois.
+[00:49:02] Ouais.
+[00:49:02] Et où est de l'autre côté où tu as que
+[00:49:04] des bénévoles et donc tu as un problème
+[00:49:06] de de décision et donc trouver cet
+[00:49:07] équilibre il est il est difficile.
+[00:49:09] Mais mais justement donc à l'ère de l'IA
+[00:49:10] euh parce que justement dans Wikipédia
+[00:49:12] vous utilisez l'IA en ?
+[00:49:14] Excellente question.
+[00:49:16] Voilà.
+[00:49:16] Et
+[00:49:17] Ça dépend.
+[00:49:18] Non mais ouais mais en fait tu vas au
+[00:49:20] niveau tu as des communautés, dans ces
+[00:49:22] communautés tu as des choix qui sont
+[00:49:23] faits différemment donc
+[00:49:24] euh le Wikipédia euh en espagnol, en
+[00:49:26] allemand euh en anglais on dit non. Euh
+[00:49:30] en français la règle est un peu est un
+[00:49:31] peu différente, elle est euh on vous
+[00:49:33] recommande pas mais de toute façon à la
+[00:49:34] fin un peu comme pour
+[00:49:36] les comités sur un un projet open
+[00:49:38] source, c'est vous qui êtes responsable.
+[00:49:39] Tu fais ce que tu veux, mais à la fin
+[00:49:41] c'est toi qui est responsable de
+[00:49:41] respecter les règles. Donc si tu
+[00:49:42] respectes pas les règles et que tu fais
+[00:49:43] de la merde en utilisant des LLM, c'est
+[00:49:46] ta responsabilité. Euh tu as et après
+[00:49:49] donc là je t'ai dit euh c'est des
+[00:49:50] politiques entre guillemets éditoriales
+[00:49:52] et donc c'est quelque chose qui ont lieu
+[00:49:53] sur le contenu. Et après tu as des
+[00:49:54] sujets techniques et donc là tu as tu as
+[00:49:56] eu un hackathon où il y avait le sujet
+[00:49:57] de est-ce que les dev
+[00:49:59] peuvent utiliser des LLM ou pas pour
+[00:50:00] contribuer au code de MediaWiki et
+[00:50:02] cetera. Et donc tu as un débat. Et mais
+[00:50:04] tu as un débat qui est
+[00:50:06] qui est intéressant et en même temps un
+[00:50:08] peu inutile en tout cas qui est pas le
+[00:50:10] bon je pense, qui est est-ce qu'on
+[00:50:11] utilise des modèles SOTA donc du
+[00:50:13] Anthropic, Codex et cetera ou du
+[00:50:16] Quen et compagnie. Donc là je fais ma je
+[00:50:19] suis pas le plus gros libriste
+[00:50:20] Tu veux dire SOTA ou
+[00:50:21] ?
+[00:50:22] Tu veux dire
+[00:50:23] ?
+[00:50:24] Non justement en fait
+[00:50:25] CloseWeight ou genre genre américain
+[00:50:27] [raclement de gorge] versus ?
+[00:50:28] Anthropic.
+[00:50:29] OK.
+[00:50:30] Versus Quen OpenWeight. Et donc là je
+[00:50:32] mets ma petite bannière copyleft qui ne
+[00:50:34] sont pas en plus des modèles open source
+[00:50:35] qui pour moi sont un des plus gros
+[00:50:37] dangers de l'open source qu'on a
+[00:50:39] aujourd'hui, c'est que tout le monde est
+[00:50:40] en fascination tout le monde beaucoup de
+[00:50:41] gens sont en fascination sur des modèles
+[00:50:43] OpenWeight en mode c'est open c'est open
+[00:50:45] c'est open c'est open. C'est absolument
+[00:50:47] pas open. En attendant les projets open
+[00:50:49] source de LLM il y en a deux et ils
+[00:50:51] galèrent et quand je dis galèrent c'est
+[00:50:53] Non il y a Olmo qui est quand même plus
+[00:50:54] récent qui est un peu plus solide, il y
+[00:50:55] a Apertus chez les Suisses qui est pas
+[00:50:56] mal aussi. Ouais ils ont juste 24 mois
+[00:50:58] de retard. Et donc en fait on va dans la
+[00:51:00] direction
+[00:51:02] Ouais mais c'est du SLM.
+[00:51:03] C'est du SLM ouais.
+[00:51:04] C'est pas du LLM.
+[00:51:05] Ouais mais sauf que elle elle aide à
+[00:51:07] créer créer un dataset qui est pour les
+[00:51:08] LLM quoi.
+[00:51:09] Ah mais complètement mais à la fin ton
+[00:51:11] dataset les datasets ouverts il y en a
+[00:51:13] déjà. Ils sont plus ou moins bien, ils
+[00:51:15] sont plus ou moins complets mais il y en
+[00:51:15] a déjà.
+[00:51:16] Ils sont passés complètement à côté.
+[00:51:17] c'est ton moteur au milieu quoi. Et lui
+[00:51:18] des moteurs ouverts
+[00:51:20] qui sont calés il y en a pas.
+[00:51:21] Et en fait c'est
+[00:51:23] Tu vois on est sur un débat de
+[00:51:24] OpenWeight SOTA et cetera. En s'en fout
+[00:51:26] c'est à un moment donné c'est soit nous
+[00:51:28] donc là je fais un petit soit nous en
+[00:51:29] tant que Wikimedia on décide de
+[00:51:32] d'y aller et donc du coup on dit bah OK
+[00:51:33] bah maintenant il faut un vrai LLM open
+[00:51:35] source et là tu vas voir les mots ici là
+[00:51:37] coucou votre milliard que vous mettez
+[00:51:38] sur la table on le met en commun. Mais
+[00:51:40] là tu as tout le monde qui tire dans son
+[00:51:41] sens, tu as tout le monde qui fait des
+[00:51:42] initiatives dans son sens.
+[00:51:44] En discussion OpenWeight SOTA et cetera
+[00:51:47] et ça et en attendant bah en fait il y a
+[00:51:48] rien qui se passe et le rien qui se
+[00:51:49] passe c'est que TLM bah
+[00:51:52] passe devant quoi c'est je suis désolé
+[00:51:53] entre Opus 5 entre Opus 4 7 ou un
+[00:51:57] GPT 5 5 et ton meilleur coin, il y a
+[00:51:59] toujours un écart et on peut ils sont
+[00:52:01] bien c'est cool mais tu es pas du tout
+[00:52:02] sur le même truc et là on parle en tant
+[00:52:04] que dev en terme d'usager
+[00:52:06] personne n'utilise coin.
+[00:52:08] Mais sur un sujet dans ce cas-là de de
+[00:52:11] de temps on va dire pas long mais en
+[00:52:12] tout cas temps moyen si tu on va dire on
+[00:52:15] va
+[00:52:16] pas pas pour simplifier mais c'est une
+[00:52:17] expérience de pensée.
+[00:52:18] Si tu considères que voilà un coin
+[00:52:20] n'importe quoi
+[00:52:22] a on va dire allez même un an de retard.
+[00:52:24] Hmm.
+[00:52:25] Tu vois.
+[00:52:25] Sur un projet qui a 25 ans tu dis juste
+[00:52:28] bah si on veut être entre guillemets
+[00:52:29] pure philosophiquement il suffit
+[00:52:30] d'attendre un an.
+[00:52:31] Non c'est énorme c'est c'est énorme et
+[00:52:33] Il y a un an tu aurais pu avoir le débat
+[00:52:35] tu vois le même débat
+[00:52:37] si c'est exponentiel ton année de retard
+[00:52:39] tu vois c'est comme tu sais c'est comme
+[00:52:40] le truc ouais je vois ce que tu veux
+[00:52:42] dire enfin tu vois si ça double tous les
+[00:52:44] jours tu as le jour d'avant ça ça fait
+[00:52:46] la moitié tu vois.
+[00:52:47] Je peux te donner quelques chiffres
+[00:52:48] c'est en 2016 quand on se lance dans le
+[00:52:49] truc de de faire de la stratégie une des
+[00:52:52] raisons c'était parce qu'on avait un
+[00:52:52] trafic qui était avec une croissance
+[00:52:54] d'un peu plus plus 3 % à l'année et où
+[00:52:56] moi j'ai dit bah plus 3 % sur un marché
+[00:52:57] global qui fait plus 8 en fait tu es en
+[00:52:59] décroissance.
+[00:53:00] Si tu vas moins vite que ton marché il y
+[00:53:01] a un mais ou c'est pas mais c'était pas
+[00:53:03] si terrible que ça.
+[00:53:04] Là en janvier
+[00:53:05] croissance négative comme dirait un
+[00:53:07] homme politique.
+[00:53:09] En janvier on est à -8 % year on year.
+[00:53:12] En mars en avril
+[00:53:15] que sur le mobile mais en avril -20 %
+[00:53:17] year on year.
+[00:53:18] -20 % c'est énorme.
+[00:53:19] Alors c'est sur du alors j'ai bien
+[00:53:20] précisé
+[00:53:22] ouais il faut le regarder en tendanciel.
+[00:53:23] Stack Overflow c'est incroyable.
+[00:53:24] Stack Overflow ça attendez mais tu as
+[00:53:26] parlé de Reddit tu as parlé de Reddit
+[00:53:28] Reddit
+[00:53:29] qui est en train de tout exploser mais
+[00:53:31] Reddit par contre c'est 2500 salariés
+[00:53:32] c'est pas 500
+[00:53:34] et Reddit ils sont encore très loin en
+[00:53:36] terme de trafic de par rapport à ce
+[00:53:37] qu'on fait mais ils sont en train
+[00:53:38] d'exploser donc le modèle il est
+[00:53:39] possible mais juste par contre Reddit
+[00:53:41] depuis 2 ans
+[00:53:43] tu vois tu dis que ça a pas changé enfin
+[00:53:44] que ça a pas changé, si si, ils ont tout
+[00:53:45] réinventé. On le voit pas en tant
+[00:53:47] qu'utilisateur, mais euh les LLM, ils
+[00:53:48] sont à 200 % dans le
+[00:53:50] C'est pas qu'on le voit, c'est pas que
+[00:53:52] C'est c'est c'est ultra bien intégré.
+[00:53:53] C'est pas que je vois pas, c'est pas que
+[00:53:54] ça a pas changé, c'est que c'est un
+[00:53:55] endroit qui est encore orienté texte où
+[00:53:58] est contribue. C'est encore le droit où
+[00:53:59] par défaut tu arrives tu as un
+[00:54:02] Tu as tu as ton champ.
+[00:54:04] Mais tu te rends compte que même dans
+[00:54:05] les réseaux sociaux, même tous les
+[00:54:06] réseaux sociaux aujourd'hui pour parler
+[00:54:09] tu dois avoir un bouton de plus. Et
+[00:54:10] c'est vrai, sur Twitter, c'est vrai sur
+[00:54:12] LinkedIn, c'est vrai sur Instagram.
+[00:54:15] Reddit, c'est le premier truc.
+[00:54:17] C'est directement typable, pareil pour
+[00:54:19] LinkedIn.
+[00:54:19] Euh non, si.
+[00:54:20] Ah si si si.
+[00:54:21] Ah ça dépend ça dépend de l'app,
+[00:54:22] pas ce qui est focus. Ah non, oui non,
+[00:54:24] je parle
+[00:54:24] Ça dépend de l'app, ça dépend sur Ah
+[00:54:26] non, je te parle en mobile. La
+[00:54:27] consommation des réseaux sociaux, elle
+[00:54:28] est sur mobile.
+[00:54:28] Mais dans tous les cas, mon point sur le
+[00:54:29] -20 % en fait, c'est on s'en fout, c'est
+[00:54:31] une tendance parce que euh on traque pas
+[00:54:33] on traque très mal le trafic pour des
+[00:54:34] sujets de de vie privée, on
+[00:54:35] Ouais.
+[00:54:36] on sait nos data, elles sont pas bonnes.
+[00:54:38] Mais quand tu fais quand en gros quand
+[00:54:39] tu traces une courbe et que ta courbe,
+[00:54:41] elle a plutôt tendance à accélérer euh
+[00:54:43] même si je dis que mes données sont
+[00:54:44] fausses de 100 % et que ma tendance est
+[00:54:46] toujours à descendre, c'est que ça va
+[00:54:48] être en accélération rapide et ton 1 an
+[00:54:50] en fait, te coûte extrêmement cher. Mais
+[00:54:51] même juste réfléchis euh
+[00:54:53] Non, tu fais tous les jours, hein.
+[00:54:54] Regarde, il y a 1 an ce que tu faisais,
+[00:54:56] il y a 2 ans ce que tu faisais.
+[00:54:57] Ouais, bien sûr.
+[00:54:58] Non mais non mais on est d'accord. Mais
+[00:54:59] d'accord, mais là c'est c'est ce serait
+[00:54:59] pour l'IA pour développer plus de
+[00:55:01] logiciel, ce serait l'IA pour
+[00:55:02] Et là, il y a
+[00:55:03] Parce que il y a l'IA, vous vous avez un
+[00:55:04] IA technique et il y a l'IA
+[00:55:06] Parce que moi moi, je vais poser une
+[00:55:07] question un peu un peu un peu méchante,
+[00:55:08] hein.
+[00:55:09] Pourquoi est-ce qu'il y a plus que
+[00:55:11] Pourquoi il y a encore des Wikipédia qui
+[00:55:12] sont pas en ? Genre avec des LLM, tu
+[00:55:14] fais une traduction automatique
+[00:55:15] C'est c'était ma question, c'était ma
+[00:55:17] question, il fallait la poser.
+[00:55:18] Les Transformers
+[00:55:19] C'est moi j'aurais envie de te dire
+[00:55:20] pourquoi dans ce cas-là, il y a des
+[00:55:21] Pourquoi il y a il y a des il y a des il
+[00:55:23] y a il y a des Wikipédia en dehors de ?
+[00:55:25] Puisque tu peux le traduire à la volée.
+[00:55:27] Mais c'est ce que je viens de te dire.
+[00:55:27] Mais non, c'est l'inverse, tu vois.
+[00:55:29] C'est-à-dire que il y a même plus de
+[00:55:30] Pourquoi faire un ?
+[00:55:31] Mais c'est ce que je dis, on pourrait
+[00:55:32] faire que de l'anglais.
+[00:55:32] Et tu le traduis à la volée. D'accord,
+[00:55:33] ouais.
+[00:55:34] Donc toute personne qui travaille un peu
+[00:55:35] sur les sujets de langue
+[00:55:36] Non non, j'entends, Ouais, évidemment.
+[00:55:38] Et euh et là on peut rentrer donc pareil
+[00:55:40] si vous connaissez il y a une personne
+[00:55:42] tu vois tu parlais de de Lydia pour toi,
+[00:55:44] moi il y a une personne qui s'appelle
+[00:55:44] Anas Souya euh Sengupta qui a monté une
+[00:55:47] organisation qui s'appelle Whose
+[00:55:47] Knowledge et qui est sur euh justement
+[00:55:49] les effets de l'épistémologie sur la
+[00:55:51] transfert de la connaissance. Donc en
+[00:55:52] gros, en quoi la langue est vecteur de
+[00:55:55] connaissance et de culture et impacte
+[00:55:56] ça. La réponse est oui, ça a énormément
+[00:55:58] d'impact. Et la traduction automatique,
+[00:56:00] c'est des sujets sur lesquels on est
+[00:56:00] très bons pour le coup parce qu'on fait
+[00:56:02] ça depuis 2012 et on a des outils qui
+[00:56:03] sont vraiment très très solides sur ça.
+[00:56:06] Mais ça reste très compliqué. On
+[00:56:07] pourrait faire plus, on pourrait faire
+[00:56:08] plus efficace et cetera mais ça reste
+[00:56:09] très compliqué. Par contre, tu as une tu
+[00:56:11] as un sujet là où les LLM sont
+[00:56:13] absolument géniaux qui est dans
+[00:56:14] l'appropriation de la connaissance.
+[00:56:16] Donc la relation à la connaissance les
+[00:56:18] LLM l'ont bousculée, l'ont changée. Ça
+[00:56:20] veut parce qu'il la Tu peux avoir une
+[00:56:22] transmission de la connaissance qui est
+[00:56:23] ultra personnalisée. C'est la première
+[00:56:25] fois dans l'histoire de l'humanité. Il y
+[00:56:26] a un truc que nous en tant que bons
+[00:56:27] jacobins ça nous fait chier quelque part
+[00:56:29] mais euh je dis nous euh Français mais
+[00:56:31] ce qui veut dire que toute personne qui
+[00:56:33] veut apprendre, tu parlais des maths, va
+[00:56:35] avoir une interaction totalement adaptée
+[00:56:37] à ça. Euh pour le coup moi j'avais
+[00:56:38] besoin de revoir les chaînes de Markov.
+[00:56:40] C'est mon usage numéro 1 des LLM.
+[00:56:43] C'est que en fait moi
+[00:56:44] ?
+[00:56:45] Non oui exactement. Non, mais par
+[00:56:47] exemple moi je déteste
+[00:56:48] les pages maths de Wikipédia.
+[00:56:50] Ouais.
+[00:56:51] Tu comprends.
+[00:56:51] C'est-à-dire que
+[00:56:52] je suis plutôt bon en maths. J'ai des
+[00:56:54] très bonnes notes à des grandes écoles,
+[00:56:55] j'aurais pu être prof de maths en
+[00:56:57] passant par l'ENS maths, tu vois. Donc
+[00:56:58] normalement je suis tu vois je suis
+[00:57:00] juste avant les mecs qui ont fait des
+[00:57:01] thèses.
+[00:57:02] La plupart des pages, elles sont
+[00:57:04] inhabitables. J'imagine qu'il y a une
+[00:57:05] sous-communauté maths de Wikipédia et en
+[00:57:08] fait ils ont tout formalisé
+[00:57:11] au plus haut point. Et en fait si jamais
+[00:57:13] tu veux juste comprendre ce que c'est
+[00:57:14] euh un groupe, un anneau, un corps, ce
+[00:57:16] qui est quand même des notions
+[00:57:17] fondamentales, c'est quasiment
+[00:57:19] incompréhensible. Euh euh tu vois par
+[00:57:22] exemple faut les la fonction de Riemann
+[00:57:24] qui est un truc hyper important, c'est
+[00:57:25] impossible de rentrer dans ces pages. Tu
+[00:57:27] arrives euh et tu vas sur ChatGPT, tu
+[00:57:30] dis rapidement et cetera et il va
+[00:57:32] arriver, il va te "Ah bah c'est ça." Tu
+[00:57:33] dis "Ah non mais explique-moi ce qui
+[00:57:34] s'est passé avant." et cetera et ça et
+[00:57:36] ça t'emmène et et c'est la connaissance,
+[00:57:38] elle est souvent plus facile euh si tu
+[00:57:41] es pas un expert.
+[00:57:41] y a tu vois dans dans dans mon cas, je
+[00:57:43] je je serais à fond hein, mais dans mon
+[00:57:45] cas, il y a aussi une partie que j'ai
+[00:57:47] dans ma consommation, on va dire plus
+[00:57:48] passive,
+[00:57:49] que tu sais c'est le unknown unknowns
+[00:57:51] quoi, c'est-à-dire
+[00:57:52] euh en lisant le contexte en lisant En
+[00:57:54] fait ce qu'en fait l'IA elle répond à la
+[00:57:56] question que je lui ai posée. Mais
+[00:57:59] il y a une partie si tu veux aussi qui
+[00:58:00] est one way où je découvre des choses
+[00:58:03] que pas forcément en réponse, mais
+[00:58:05] simplement tu vois et du coup ça ça
+[00:58:07] alimente ma réflexion.
+[00:58:08] testé le mode teaching de de chat ?
+[00:58:11] Euh non, non du tout.
+[00:58:12] Bah ils ont C'est c'est
+[00:58:13] Il arrive à refaire ce ? Non.
+[00:58:15] Il y a il y a plein de choses qui vont
+[00:58:16] pas euh parce que justement il est très
+[00:58:18] très euh normé, on va dire, euh mais par
+[00:58:21] contre euh tu vois pareil quand je suis
+[00:58:22] retombé dans les LLM euh le calcul
+[00:58:24] d'état, il m'a fait euh Enfin le truc il
+[00:58:26] me faisait revenir en arrière, en avant,
+[00:58:27] il me faisait aller sur le côté, c'était
+[00:58:29] c'était génial. Expérience
+[00:58:30] d'apprentissage qui était géniale. Ultra
+[00:58:32] ultra euh gonflant parce que toutes les
+[00:58:34] 2 secondes il te demande de reformuler
+[00:58:35] parce que c'est comme ça. Euh son méta
+[00:58:37] son méta prompt qui demande à ce que il
+[00:58:38] te fasse reformuler. Je suis un mec j'ai
+[00:58:39] pas envie de te reformuler, me fais pas
+[00:58:41] voilà. Mais euh mais ultra bon. Et donc
+[00:58:43] les LLM ont ça qui est génial, c'est que
+[00:58:45] tu as une tu as tu as la
+[00:58:46] personnalisation au plus haut point de
+[00:58:48] l'éducation. Tu as un 2e truc qui est
+[00:58:50] que pourquoi euh les LLM font mal à à
+[00:58:52] Wikipédia, euh
+[00:58:55] c'est vachement plus confortable.
+[00:58:57] Et euh la le confort trompe enfin tout
+[00:59:00] confort est toujours mieux que
+[00:59:00] l'exactitude. ? Parce que en vrai, 95 %
+[00:59:04] des recherches qui sont faites sur
+[00:59:05] Wikipédia,
+[00:59:06] moi le 1er, c'est euh quand tu es en
+[00:59:08] train de boire un coup avec des potes et
+[00:59:09] que tu es en train de te demander euh je
+[00:59:10] sais pas si c'est 95 ou 96.
+[00:59:12] [rires]
+[00:59:12] Euh
+[00:59:12] Ça c'est pour gagner des paris Wikipédia
+[00:59:14] en fait.
+[00:59:14] Mais mais mais mais mais mais c'est un
+[00:59:15] très très grosse C'est un très gros
+[00:59:17] volume de l'utilisation. C'était pas euh
+[00:59:19] c'est pas le côté euh le côté factuel
+[00:59:21] de on éduque les gens et cetera, pas du
+[00:59:24] tout, c'était juste il y a de la donnée
+[00:59:25] qui est facile à accéder. Et c'est comme
+[00:59:26] ça que ça ça a tout révolutionné. Le
+[00:59:28] LLM, c'est l'étape d'après, c'est que
+[00:59:30] j'ai que la donnée dont j'ai besoin. Et
+[00:59:31] donc là tu parlais de l'article de Max
+[00:59:33] qui fait 15 km.
+[00:59:34] attends, parce que il y a il y a il y a
+[00:59:36] un point important, c'est que on va sur
+[00:59:38] Wikipédia parce qu'on considère que
+[00:59:40] Wikipédia est l'arbitre.
+[00:59:41] Ouais.
+[00:59:41] Parce qu'on on sait entre guillemets, il
+[00:59:43] y a une forme d'implicite. Oui, elle
+[00:59:45] garde la confiance que les LLM ont du
+[00:59:46] mal
+[00:59:48] à obtenir.
+[00:59:48] Et donc c'est là où je
+[00:59:50] je vais mettre le
+[00:59:51] le
+[00:59:52] Là il y a un énorme biais sur qui on est
+[00:59:53] euh nous quatre euh jeux de la tech et
+[00:59:56] cetera
+[00:59:57] qui est que donc là c'est un sujet
+[00:59:58] j'aimerais j'aimerais réussir à écrire
+[00:59:59] un article sur le sujet, c'est que on
+[01:00:01] fait énormément d'anthropomorphisme, je
+[01:00:02] sais que tu en avais parlé il y a pas
+[01:00:03] quelques jours, d'anthropomorphisme sur
+[01:00:05] les LLM. Donc on crée une relation
+[01:00:06] humaine avec les LLM et on est en train
+[01:00:08] de faire un truc qui est
+[01:00:09] j'espère qu'il y a des chercheurs qui se
+[01:00:10] mettent sur le sujet qui est qu'on a
+[01:00:12] passé des années où la notion de
+[01:00:14] confiance à la connaissance et à
+[01:00:15] l'éducation était liée à qui te l'a
+[01:00:18] donnée, d'où elle venait et cetera. Et
+[01:00:20] ça ça avait été
+[01:00:21] en 2 ans ça a été gommé. C'est-à-dire
+[01:00:23] que les LLM, on leur fait confiance.
+[01:00:25] Point.
+[01:00:26] La majorité de la population, quand tu
+[01:00:28] Moi je lui fais confiance quand je le
+[01:00:29] vois chercher. Quand il dit "J'ai été
+[01:00:30] chercher", je dis "OK, bon, ça va."
+[01:00:32] Mais la majorité
+[01:00:32] Mais quand il cherche pas, quand il
+[01:00:33] répond direct
+[01:00:34] Mais la majorité des gens vont avoir ont
+[01:00:36] une
+[01:00:37] Et et et
+[01:00:38] mais qui a un truc qui est magique,
+[01:00:39] enfin il y a un truc qui est vachement
+[01:00:40] bien à ça, c'est que du coup tu as une
+[01:00:42] en anglais j'aurais utilisé
+[01:00:43] "weaponization", c'est vraiment une
+[01:00:44] la connaissance devient un
+[01:00:46] vrai outil extrêmement puissant de
+[01:00:48] création. Moi je le vois enfin je vois
+[01:00:50] je pense du LLM pour faire du code et
+[01:00:51] cetera, c'est génial. Euh désolé pour
+[01:00:54] toi mais des trucs
+[01:00:55] des sujets de calcul même là de data
+[01:00:56] pour Wikipédia complètement.
+[01:00:57] Ben
+[01:00:58] avant je te l'aurais fait en Python, ben
+[01:00:59] là en fait je je l'ai fait en Rust parce
+[01:01:01] que ben c'est c'est mieux. Euh c'est
+[01:01:03] Oui, après il arrive à faire aussi
+[01:01:05] Oui mais mais bizarrement [rires] euh
+[01:01:06] voilà. Euh mais c'est ça qui sont pas
+[01:01:08] fous mais ouais. Mais mais tu vois et
+[01:01:10] donc et donc tu as toute ta relation
+[01:01:11] donc tu as
+[01:01:12] OK, mais ça veut dire ? Ça veut dire que
+[01:01:15] on devrait avoir un LLM ou ? On devrait
+[01:01:18] avoir un chatbot devant le Wikipédia qui
+[01:01:19] répond, qui fait justement toute la
+[01:01:21] question.
+[01:01:22] Tu vois je peux pas te Non non je peux
+[01:01:23] pas je j'en sais rien.
+[01:01:24] Euh parce que en vrai, je sais pas parce
+[01:01:26] que j'en je quelle est la meilleure ?
+[01:01:28] J'en sais rien.
+[01:01:28] Non mais est-ce que c'est une ?
+[01:01:29] Ah ça devrait. Ça devrait être une
+[01:01:31] discussion. En fait c'est et donc c'est
+[01:01:32] tout le sujet en ce moment,
+[01:01:33] c'est que la discussion n'a pas lieu.
+[01:01:36] C'est pas le sujet, c'est pas quelle est
+[01:01:37] la bonne réponse, c'est quelles sont les
+[01:01:39] réponses potentielles. Si tu me demandes
+[01:01:40] tu vois mon avis je vais le donner mon
+[01:01:42] avis je vais quand même donner mon avis
+[01:01:42] mais j'en ai un mais d'un point de vue
+[01:01:44] euh Wikimedia en tant que communauté et
+[01:01:46] cetera, il y a pas de réponse parce que
+[01:01:49] et et là euh c'est un des sujets qui est
+[01:01:50] compliqué aussi pour ça que je parle de
+[01:01:51] plusieurs communautés, c'est que ce que
+[01:01:53] je disais tout à l'heure moi j'ai arrêté
+[01:01:54] d'éditer il y a longtemps. Enfin je le
+[01:01:55] fais de temps en temps de corriger des
+[01:01:57] trucs à droite à gauche mais c'est pas
+[01:01:58] mon quotidien.
+[01:01:59] Une personne qui est euh tous les jours
+[01:02:01] dans le contenu,
+[01:02:02] elle ce qu'elle se prend depuis 4 ans,
+[01:02:04] c'est des dizaines de milliers de
+[01:02:06] contributions faites par des LLM qui
+[01:02:07] sont dégueulasses. Et donc le
+[01:02:09] Comme le code, comme les PR et cetera.
+[01:02:11] Et donc sa relation aux LLM, c'est ça me
+[01:02:13] pourrit ma vie. Donc non.
+[01:02:16] Et ils ont raison. Ça leur pourrit leur
+[01:02:17] vie. Là où tu vois où moi je suis en
+[01:02:19] mode "Mais vous pouvez pas trouver un
+[01:02:20] autre ?" Mais tu as une tension.
+[01:02:22] Là où
+[01:02:24] pour le coup pour moi il y a pas qu'un
+[01:02:25] chemin, il y en a deux et c'est un vrai
+[01:02:27] choix. Il y a chemin numéro 1 ce que je
+[01:02:29] disais tout à l'heure, c'est euh on fait
+[01:02:30] un vrai open LLM euh dans le sens où on
+[01:02:33] construit un modèle LLM de A à Z qui est
+[01:02:35] full open. Pour ça, il faut des
+[01:02:38] centaines de millions. Je il y a des
+[01:02:39] gens qui vont pouvoir en débattre et
+[01:02:41] cetera mais en vrai traîner du LLM de
+[01:02:42] manière récurrente
+[01:02:43] à peu près.
+[01:02:44] 200 millions.
+[01:02:44] Ouais c'est ça.
+[01:02:45] Non pas 200 millions mais
+[01:02:47] C'est que le problème c'est que tu vas
+[01:02:47] être sota à la sortie.
+[01:02:48] Oui.
+[01:02:49] Voilà.
+[01:02:49] Tu dois être sota. Tu dois être sota.
+[01:02:51] si tu n'es pas sota, tout s'écroule.
+[01:02:52] Exactement. Tu dois être sota, ça veut
+[01:02:54] dire que pourquoi c'est très ? Parce que
+[01:02:55] du coup tu le fais de manière
+[01:02:56] intelligente, tu fais du vrai
+[01:02:57] multilingue et ça c'est un sujet le le
+[01:02:59] vrai LLM multilingue, c'est un enfer. Tu
+[01:03:03] peux
+[01:03:03] tu as on est quand même les gens qui
+[01:03:05] avons un méga data set euh multimodal et
+[01:03:08] là tu as du Wikidata, tu as du Commons
+[01:03:09] et cetera. Et donc tu peux faire un truc
+[01:03:10] absolument génial. Sauf que bah 250
+[01:03:13] millions, c'est le grand minimum pour
+[01:03:14] aller là-dedans. Et c'est un énorme
+[01:03:16] choix. Tu vois communautairement, euh on
+[01:03:18] en parlait en off sur la relation au
+[01:03:20] salaire et cetera. Là où aujourd'hui tu
+[01:03:22] as
+[01:03:23] 200 millions d'euros de budget global,
+[01:03:25] là tu dis "Bon ben maintenant on va
+[01:03:26] passer à on va faire ça x 2."
+[01:03:29] Et puis en fait ça va aller plus loin.
+[01:03:30] Donc c'est un
+[01:03:31] mais c'est une possibilité. Il y a un
+[01:03:33] deuxième chemin. Non, ça me choque pas
+[01:03:35] mais
+[01:03:36] je même ouais. Pour moi il y a un
+[01:03:37] deuxième chemin
+[01:03:38] que à titre personnel je préfère pour
+[01:03:40] plein de raisons qui est tu reviens au
+[01:03:42] truc, tu dis tu deviens vraiment
+[01:03:44] infrastructure.
+[01:03:45] Et donc du coup au lieu de te dire je
+[01:03:46] fais du LLM, je vais faire toute ma
+[01:03:49] couche d'infra qui fait que les autres
+[01:03:51] vont s'entraîner chez moi.
+[01:03:53] Je suis pas d'accord.
+[01:03:53] Euh ben c'est Non mais tu as une c'est
+[01:03:56] le débat.
+[01:03:56] Parce que je sais ce que je vais te
+[01:03:57] répondre.
+[01:03:58] Oui mais oui bien sûr.
+[01:03:58] Moi une autre ?
+[01:03:59] Ben mais pas ça.
+[01:04:00] [rires]
+[01:04:01] Parce que toi tu as Toi pendant
+[01:04:02] longtemps tu as défendu un modèle
+[01:04:03] Wikipédia entreprise.
+[01:04:05] Ouais.
+[01:04:05] C'est-à-dire Est-ce que tu peux me faire
+[01:04:06] un point rapidement sur Où est-ce que
+[01:04:07] vous en êtes par la consommation des LLM
+[01:04:10] qui sont en train de menacer euh bah le
+[01:04:12] le trafic sur Wikipédia.
+[01:04:13] Ça c'est un truc de 2016. Il fallait de
+[01:04:15] l'argent, de l'argent, des canaux euh on
+[01:04:17] va le prendre chez qui on a. Moi je dis
+[01:04:18] ben on va aller taper les gens qui en
+[01:04:19] ont et qui nous consomment, Google et
+[01:04:21] compagnie. Et pour ça en fait là pareil,
+[01:04:23] dans l'open source c'est un sujet qui
+[01:04:25] est un peu compliqué qui est la relation
+[01:04:26] à la fourniture de service. En gros si
+[01:04:28] tu es open source et que tu fais payer
+[01:04:29] l'accès, c'est pas bien. Il y a plein de
+[01:04:31] gens qui sont dans ce cas. Moi je dis
+[01:04:32] ben en fait si tu es open source et que
+[01:04:33] tu fournis une API, je te fais payer pas
+[01:04:35] le contenu, je te fais payer l'API. Tu
+[01:04:36] veux du Firehose qui te balance des
+[01:04:38] pétats de données toutes les heures,
+[01:04:39] très bien, pas de souci, voici le truc.
+[01:04:41] Donc ça c'est Wikipédia entreprise. La
+[01:04:43] donnée gratuite reste gratuite, libre et
+[01:04:45] ouverte. Par contre le service de la
+[01:04:46] donnée en quantité préparée à un certain
+[01:04:49] format
+[01:04:49] Soit tu prends le dump en téléchargeant
+[01:04:50] le tar.gz.
+[01:04:51] Et voilà, si tu veux un truc mieux, tu
+[01:04:53] payes. Voilà. C'est-à-dire que c'est
+[01:04:54] vraiment l'idée du service.
+[01:04:56] En gros il y a le robinet ouvert.
+[01:04:58] Et si tu veux dans une bouteille d'eau
+[01:04:59] au restaurant assis avec un serveur, là
+[01:05:00] tu payes.
+[01:05:01] Globalement c'est ça. Et donc du coup tu
+[01:05:02] as aujourd'hui tu as ça a été annoncé
+[01:05:03] maintenant donc c'est cool mais du
+[01:05:05] Google, du Apple et cetera qui payent
+[01:05:06] depuis quelques années.
+[01:05:07] Donc ils payent quelques années un
+[01:05:08] Firehose, c'est-à-dire vraiment un gros
+[01:05:10] tuyau pour avoir des données Wikipédia
+[01:05:12] structurées de la manière dont ils
+[01:05:13] souhaitent.
+[01:05:14] Au moment où il le souhaite.
+[01:05:15] Avec les mises à jour et tout ça.
+[01:05:17] Donc [raclement de gorge] deuxième truc
+[01:05:18] deuxième phase, tu as eu la phase
+[01:05:20] d'entraînement des des gros LLM donc
+[01:05:21] surtout GPT donc GPT2 GPT3 qui ont été
+[01:05:24] surtout faites sur des dumps parce que
+[01:05:26] eux ils s'en foutent d'avoir de l'accès
+[01:05:27] à pays, ils téléchargent une fois et
+[01:05:28] c'est fait.
+[01:05:29] Euh ce qui s'est passé après c'est ben
+[01:05:31] tous ces LLM, ils avaient besoin quand
+[01:05:32] même de revenir régulièrement.
+[01:05:34] Pour le coup quand tu as des grosses
+[01:05:35] boîtes comme Anthropic Open AI Google et
+[01:05:37] cetera, tu leur parles enfin c'est
+[01:05:39] quasiment tu parles à deux trois
+[01:05:40] téléphones qui disent euh bon alors là
+[01:05:41] vous êtes en train quand même de me
+[01:05:42] faire du crawl comme des gros bourrins.
+[01:05:44] Euh est-ce que s'il vous plaît c'est
+[01:05:45] monté à 20 % du trafic hein c'est quand
+[01:05:47] même c'est c'est monté à 20 % ouais
+[01:05:48] ouais. Est-ce que s'il vous plaît vous
+[01:05:49] pourriez un arrêter, deux le faire
+[01:05:51] proprement avec les outils qu'on vous
+[01:05:53] fournit et trois ben payer. Mais c'est
+[01:05:55] super facile parce que parler à un
+[01:05:56] Anthropic ben tu parles à deux trois 10
+[01:05:58] personnes mais c'est fait.
+[01:05:59] Là ce qui se passe depuis deux ans euh
+[01:06:02] et c'est ce que vit OpenStreetMap et qui
+[01:06:03] est extrêmement compliqué, c'est tous
+[01:06:05] les gens qui justement utilisent la
+[01:06:07] puissance du LLM pour coder
+[01:06:09] et codent plein d'outils qui s'appuient
+[01:06:10] sur des données
+[01:06:12] et qui viennent et alors là pour le coup
+[01:06:14] ton crawl il est magique parce que c'est
+[01:06:16] normalement c'est du curl qui arrive et
+[01:06:17] qui te prend tout. Et là c'est des
+[01:06:19] dizaines de milliers de gens qui font
+[01:06:20] leur petit soft et qui prennent tout.
+[01:06:22] Euh exemple que j'ai vécu où je me suis
+[01:06:24] amusé avec Godot parce que je voulais
+[01:06:25] m'amuser avec Godot qui est un moteur de
+[01:06:27] jeu pour le fun. Je voulais faire une
+[01:06:28] carte et j'ai dit ben tiens je vais
+[01:06:29] aller prendre du OpenStreetMap. Donc je
+[01:06:30] dis au LLM
+[01:06:32] on va aller taper dans OpenStreetMap.
+[01:06:34] Pas de souci, je t'ai fait un script
+[01:06:35] donc du coup je suis en train de
+[01:06:36] télécharger toutes les tiles.
+[01:06:38] !
+[01:06:40] Et en fait c'est ? Parce que ben il fait
+[01:06:42] ce que tu lui as demandé et il fait le
+[01:06:44] et comme en plus la donnée à l'époque
+[01:06:45] c'était c'était un peu plus d'un an mais
+[01:06:47] la donnée de comment récupérer les
+[01:06:48] données OpenStreetMap elle était pas
+[01:06:49] bien faite ben elle était pas bien
+[01:06:50] documentée, il y va comme un gros
+[01:06:52] bourrin. OpenStreetMap se prend ça dans
+[01:06:53] la gueule. On a fait la même chose. Et
+[01:06:54] ça ça fait mal.
+[01:06:55] Donc toi ce que tu dis c'est que des
+[01:06:56] dizaines de milliers de développeurs qui
+[01:06:58] font des apps un peu semi-vibe codées
+[01:07:00] euh et qui vont tirer tout Wikipédia et
+[01:07:02] c'est l'armée de criquets quoi. En fait
+[01:07:04] c'est la neuvième plaie d'Égypte quoi.
+[01:07:05] Ouais.
+[01:07:05] Et euh tu vois j'avais septième.
+[01:07:07] Septième.
+[01:07:08] c'est
+[01:07:08] le malheur des LLM c'est que du coup
+[01:07:09] quand tu as des idées tu peux les faire
+[01:07:10] mais là tu vois je fais un truc pouvoir
+[01:07:12] [rires]
+[01:07:13] c'est pouvoir faire pour pouvoir
+[01:07:14] planifier des des vacances en train en
+[01:07:16] Europe. Bon bref, télécharger des data
+[01:07:17] set et cetera.
+[01:07:18] Bah besoin de télécharger tu vois le du
+[01:07:20] railway data set bah c'est c'est
+[01:07:22] Wikidata.
+[01:07:24] C'est je récupère de la donnée sur
+[01:07:25] Wikidata.
+[01:07:25] Et et donc mais donc est-ce que avec
+[01:07:27] tous les LLM qui sont en train de
+[01:07:28] désintermédier avec l'interface même
+[01:07:29] s'il y a des liens Wikipédia, est-ce que
+[01:07:31] on a est-ce que tu imagines ou en tout
+[01:07:33] cas des gens dans la communauté
+[01:07:34] imaginent que Wikipédia.org va ? Va
+[01:07:37] diminuer ?
+[01:07:38] moi ma ma thèse très perso et celle où
+[01:07:41] j'ai fait un article enfin je fais un
+[01:07:42] gros papier enfin un gros article en
+[01:07:44] janvier sur ça c'est que euh oui,
+[01:07:46] Wikipédia.org c'est pour moi dans ma
+[01:07:47] manière de penser c'est fini.
+[01:07:50] C'est-à-dire que le Wikipédia.org en
+[01:07:52] tant qu'encyclopédie auquel tu accèdes
+[01:07:54] comme un site web, c'est fini ça il faut
+[01:07:57] qu'on considère que c'est fini. Est-ce
+[01:07:58] que ça veut dire qu'il y aura plus
+[01:07:58] jamais personne qui le ? Non,
+[01:08:00] évidemment. Mais en tant que vecteur de
+[01:08:02] la connaissance, c'est c'est on est sur
+[01:08:04] la fin.
+[01:08:05] Et donc c'est un peu le modèle Stack
+[01:08:06] Overflow entre guillemets où le trafic
+[01:08:07] disparaît. Par contre, ils se mettent à
+[01:08:09] vendre les données données
+[01:08:11] d'entraînement et devenir une
+[01:08:12] infrastructure de connaissance quoi.
+[01:08:14] économique et quand je dis modèle
+[01:08:15] économique c'est aussi bien argent
+[01:08:19] que bénévole qui dépendent du fait que
+[01:08:21] des gens sachent que tu existes et que
+[01:08:23] tu peux modifier qui déjà aujourd'hui
+[01:08:24] est pas super efficace hein. On recrute
+[01:08:26] pas autant qu'on qu'on pourrait qu'on
+[01:08:27] devrait qu'on aimerait. Mais qui le ?
+[01:08:29] Demain quand tu as plus personne qui
+[01:08:30] vient te visiter la probabilité que des
+[01:08:31] gens viennent éditer bah elles fondent
+[01:08:33] aussi comme neige au soleil. Et donc là
+[01:08:34] on revient sur des sujets de
+[01:08:35] renouvellement de Là c'est c'est un
+[01:08:37] slippery slope quoi. Renouvellement de
+[01:08:39] de communauté qui va se faire moins
+[01:08:40] vite. Donc du coup tes données qui
+[01:08:41] s'actualisent moins vite. Donc du coup
+[01:08:43] tu es moins intéressant pour les LLM
+[01:08:44] donc tu es moins utilisé par les LLM.
+[01:08:45] Hmm.
+[01:08:45] Euh l'exemple que je prends c'est un
+[01:08:47] petit village du Tarn d'où je viens.
+[01:08:49] J'ai voulu regarder les résultats des
+[01:08:50] élections. Habituellement je vais sur
+[01:08:52] Wikipédia parce que c'est mis en ligne
+[01:08:54] assez vite. Deux jours après ça y était
+[01:08:55] pas.
+[01:08:56] Et c'est pas Tu vois je vais pas blâmer
+[01:08:58] la communauté parce que c'est pas du
+[01:08:59] tout le sujet.
+[01:09:00] personne s'est aussi le Tarn.
+[01:09:01] Hmm ah bah là attention là
+[01:09:04] Il y a des mecs qui sont très forts. Les
+[01:09:05] communautés de cartographes et
+[01:09:06] d'ailleurs ils sont très
+[01:09:07] impressionnants.
+[01:09:08] Impressionnants.
+[01:09:08] Mais chaque année moi j'aime bien
+[01:09:10] recevoir la carte de vœux, parce qu'il y
+[01:09:11] a une ville qui s'appelle Vœux. Et les
+[01:09:12] mecs ils envoient la carte de Vœux.
+[01:09:13] C'est la map de Vœux comme ça. Très très
+[01:09:15] beau. Enfin il y a des mecs qui
+[01:09:16] s'amusent avec ça.
+[01:09:17] Donc voilà donc du coup tu es sur un
+[01:09:18] truc tu es tu es sur un truc qui qui
+[01:09:19] s'auto-entretient la descente. Et donc
+[01:09:21] pour le coup moi je penche plus pour
+[01:09:23] revenir à ton truc sur le côté
+[01:09:24] infrastructure
+[01:09:26] pour une
+[01:09:27] pour une raison presque culturelle qui
+[01:09:28] est que c'est beaucoup plus proche de ce
+[01:09:31] que l'on est, de qui on est, que d'aller
+[01:09:32] faire du du modèle. Parce que le modèle
+[01:09:34] pour le coup là tu as un sujet tech qui
+[01:09:36] est
+[01:09:37] Mais il faut faire les deux. Mais moi je
+[01:09:38] pense que le truc le plus important
+[01:09:40] c'est l'infrastructure.
+[01:09:40] Ah bah de toute façon ça c'est ça c'est
+[01:09:41] sûr.
+[01:09:42] Parce que en fait si tu fais bien ton
+[01:09:43] infrastructure
+[01:09:45] exactement mais surtout l'infra tu peux
+[01:09:47] la donner à tous les autres. Et là on
+[01:09:48] revient sur le sujet de la mission qui
+[01:09:50] est donner accès et leur donner accès à
+[01:09:51] la connaissance et cetera. Mais en fait
+[01:09:53] à partir du moment où tu t'assures que
+[01:09:55] euh OpenAI, Anthropic, Alibaba et tous
+[01:09:58] continuent à avoir besoin de toi et
+[01:09:59] avoir un intérêt à t'utiliser, bah là tu
+[01:10:01] continues à faire ta mission au travers
+[01:10:03] d'eux. Tu t'es totalement
+[01:10:04] désintermédiarisé mais au travers d'eux.
+[01:10:06] Et donc là c'est dire bah oui construire
+[01:10:08] le rêve que j'aimerais qu'on arrive à
+[01:10:09] faire c'est enfin le rêve c'est bizarre
+[01:10:11] de dire que c'est un rêve. Mais
+[01:10:13] tu vois
+[01:10:14] un dataset vectorisé donc de tous les
+[01:10:15] tweets et les médias donc multimodel
+[01:10:17] multilingue.
+[01:10:18] Donc un vrai dataset juste pour le coup
+[01:10:20] c'est
+[01:10:21] Techniquement les gens qui savent de
+[01:10:22] quoi on parle techniquement c'est un
+[01:10:25] challenge mais monumental mais par
+[01:10:27] contre une fois que tu as ça on est les
+[01:10:28] seuls à pouvoir avoir ça aujourd'hui en
+[01:10:30] tant que données structurées et là tous
+[01:10:32] les modèles t'utilisent.
+[01:10:33] Quand tu dis vectorisé tu parles
+[01:10:35] embedding ou tu parles ?
+[01:10:36] Non embedding.
+[01:10:37] OK.
+[01:10:38] Ouais embedding pour que je sois tu sois
+[01:10:39] dans la couche la plus basse de
+[01:10:40] l'entraînement quoi.
+[01:10:41] Mais du coup il pose la question de
+[01:10:43] du coup ça doit être votre modèle
+[01:10:44] d'embedding.
+[01:10:44] Mais bien sûr mais oui mais donc du coup
+[01:10:46] ça veut dire que tu as investi dans un
+[01:10:47] des gens qui font de l'embedding.
+[01:10:48] Exactement. Tu vois un autre truc un
+[01:10:50] autre truc pour moi où je pense qu'on
+[01:10:51] devrait le faire parce que
+[01:10:53] tu vois vous parliez de qu'est-ce qui
+[01:10:54] est vachement bien dans Wikipédia ça
+[01:10:55] fait 25 ans que ça existe. Pour moi
+[01:10:56] notre gros succès, c'est pas du tout le
+[01:10:58] contenu.
+[01:10:59] C'est les gens. Mais quand je dis c'est
+[01:11:00] les gens, c'est les processus. On a
+[01:11:01] quand même réussi, tu as parlé de 330
+[01:11:03] langues, ça c'est pour Wikipedia
+[01:11:04] puisqu'il y a 8 autres projets. On a
+[01:11:06] quand même 600000 personnes tous les
+[01:11:08] mois qui éditent avec une une approche
+[01:11:11] qui est relativement similaire. Dans des
+[01:11:13] langues différentes, dans des cultures
+[01:11:15] différentes, dans des contenus
+[01:11:16] différents, dans des supports
+[01:11:17] différents.
+[01:11:19] C'est un processus de création
+[01:11:21] qui est juste mais phénoménal.
+[01:11:23] Ça c'est quelque chose qui moi pour moi
+[01:11:24] me me dans le cadre de de Wikipedia euh
+[01:11:27] me fait très très peur avec les LLM.
+[01:11:29] C'est finalement euh la hum
+[01:11:32] la perte de la spécificité culturelle
+[01:11:34] liée à la langue. L'exemple que je cite
+[01:11:36] tout le temps, c'est euh en anglais,
+[01:11:37] c'est le neutre.
+[01:11:39] Et le fait que nous en fait on genre les
+[01:11:40] objets. Et euh la langue bah euh si tu
+[01:11:44] veux donne un
+[01:11:45] De ? Et les Allemands ils font ?
+[01:11:46] Ouais non non mais non mais tu vois le
+[01:11:48] le le fait qu'on genre les objets ça
+[01:11:49] alors ça les anthropomorphise un petit
+[01:11:50] peu et c'est très connu sur
+[01:11:52] [rires]
+[01:11:53] J'apprends un truc, on le coupera au
+[01:11:54] montage mais
+[01:11:55] J'apprends un truc non binaire en
+[01:11:57] espagnol. C'est non binario si c'est un
+[01:11:59] homme.
+[01:12:00] [rires]
+[01:12:00] Non binaria si c'est une femme.
+[01:12:03] D'accord. Donc le genre tu vois ce que
+[01:12:04] je veux dire, c'est génial en terme de
+[01:12:05] langue.
+[01:12:08] Tu vois le tu as l'université au Japon
+[01:12:10] Tu as l'université au Japon qui a fait
+[01:12:11] un papier qui est absolument génial sur
+[01:12:14] justement l'entraînement de modèle en je
+[01:12:16] vais plus me souvenir mais une langue
+[01:12:18] d'Inde hum et en fait ils ont bref ils
+[01:12:20] ont fait un ré-entraînement où ils ont
+[01:12:21] réussi à faire que ce que le LLM
+[01:12:23] générait était culturellement OK par
+[01:12:26] rapport à la langue.
+[01:12:27] C'est un papier de recherche.
+[01:12:28] C'est-à-dire que les mecs ils ont ils
+[01:12:29] sont six personnes.
+[01:12:30] ? C'était pas en ?
+[01:12:31] Il semble que c'est je voulais pas le
+[01:12:32] dire ourdou parce qu'il me semble que
+[01:12:33] c'est ourdou mais j'ai
+[01:12:34] il semble que c'est en ourdou.
+[01:12:36] Deux ans de boulot pour avoir un truc
+[01:12:38] qui était acceptable.
+[01:12:40] Ouais.
+[01:12:40] Le sujet de la langue on a mais c'est
+[01:12:42] pareil c'est on a on a la fausse
+[01:12:43] C'est plus que la langue.
+[01:12:46] On a tous l'impression que c'est un
+[01:12:47] sujet qui est fini mais c'est pas
+[01:12:48] Ouais juste deux de pour finir mais il y
+[01:12:51] en avait un qui était euh oui il y a un
+[01:12:53] aspect c'est
+[01:12:54] c'est Michel donc Michel Lévi Provençal
+[01:12:56] le fondateur de TEDx Paris. Il a fait un
+[01:12:58] article récemment qui dit que à l'air de
+[01:12:59] l'LLM la production ne vaut plus rien.
+[01:13:01] C'est la on va rentrer dans l'air des
+[01:13:02] rentiers. Et les rentiers c'est ceux qui
+[01:13:04] possèdent des bons soit le capital de
+[01:13:06] départ
+[01:13:07] donc l'argent pour les tokens ou tout ça
+[01:13:09] mais c'est aussi ceux qui possèdent la
+[01:13:10] notoriété, ceux qui possèdent la la
+[01:13:12] quantité enfin tu vois il a fait tout un
+[01:13:13] article un peu là-dessus et tu me disais
+[01:13:15] par exemple vous vous êtes très bons
+[01:13:16] pour savoir si une info est
+[01:13:16] potentiellement vraie. Vous pourriez
+[01:13:17] être une autorité
+[01:13:19] de tu vois non mais excuse-moi tous ces
+[01:13:20] services entre guillemets de
+[01:13:21] connaissance pourraient s'être infra de
+[01:13:23] connaissance c'est ça en fait en
+[01:13:24] fonction des sources vous êtes
+[01:13:25] je parle de d'infrastructure c'est que
+[01:13:26] tu vois tu parlais de
+[01:13:28] des pages [raclement de gorge] de
+[01:13:29] discussion que tu aimais bien et cetera.
+[01:13:30] En vrai pendant 25 ans et toi tu vas
+[01:13:32] t'en chier je comprends mais pendant 25
+[01:13:34] ans en fait on a on a juste c'est que
+[01:13:35] c'est inadmissible d'avoir investi si
+[01:13:37] peu. OK. Mais du coup
+[01:13:39] attends laisse laisse finir vas-y parce
+[01:13:40] que
+[01:13:41] [rires]
+[01:13:42] 25 ans de construction de l'information
+[01:13:44] où en fait on a de la data aussi bien
+[01:13:46] humaine que technique sur qu'est-ce qui
+[01:13:47] est une information fiable versus non
+[01:13:49] fiable. Aujourd'hui de faire un outil
+[01:13:51] comme ça où ton LLM quand il te sort une
+[01:13:53] information avant de te la transmettre
+[01:13:55] il fait coucou est-ce que ça c'est quoi
+[01:13:57] son crédit de fiabilité et toi tu
+[01:14:00] réponds pourquoi parce que
+[01:14:00] mathématiquement tu es capable de le
+[01:14:02] modéliser tu as toute la donnée pour
+[01:14:03] pouvoir le faire. C'est c'est un truc
+[01:14:05] c'est génial parce que tu dis à tous tes
+[01:14:07] Anthropic Open AI et cetera vous pour
+[01:14:09] vos quidames qui posent des questions
+[01:14:11] basiques vous les mettez sur votre
+[01:14:13] donnée votre modèle le moins cher vous
+[01:14:15] vous en fichez de l'hallucination
+[01:14:17] pourquoi parce qu'on vient on vérifie.
+[01:14:19] C'est génial. Et ça on peut le faire. Et
+[01:14:21] pareil sur les citations c'est un truc
+[01:14:22] sur lequel là nous on bosse je ferai de
+[01:14:24] la pub après on bosse pour s'amuser à ça
+[01:14:26] c'est du comment tu fais pour faire
+[01:14:28] vérifier que tes citations
+[01:14:29] d'informations correspondent à ce que tu
+[01:14:30] cites.
+[01:14:31] Ouais. Donc en gros
+[01:14:33] donc est-ce que la terre la terre n'est
+[01:14:35] pas plate OK la terre est plate une
+[01:14:37] citation OK c'est bon il y a un papier
+[01:14:38] de recherche. Alors il se trouve que le
+[01:14:39] papier de recherche il s'agit sur
+[01:14:40] l'élevage des vaches dans l'Arkansas
+[01:14:42] mais personne ne le dit. Bah en gros
+[01:14:43] comment tu automatises tu fais ça pareil
+[01:14:45] ça on le regarde. Donc je dis je faisais
+[01:14:46] de la pub c'est parce que en gros on a
+[01:14:47] un petit euh on s'est créé un petit
+[01:14:49] cluster de que de vieux évidemment qui
+[01:14:51] sont là depuis longtemps où on on essaie
+[01:14:53] de un d'expérimenter et de de créer un
+[01:14:56] espace pour avoir ces discussions là. Ce
+[01:14:57] que je disais tout à l'heure la
+[01:14:57] discussion elle a pas lieu et ça on se
+[01:14:59] dit on va on le fait déjà entre nous. Et
+[01:15:01] donc pour Wikimania comme ils ont sold
+[01:15:02] out, nous on a il y a un un espace juste
+[01:15:04] à côté c'est euh j'ai pas le droit de
+[01:15:06] dire où c'est bref c'est c'est il y a un
+[01:15:08] espace juste à côté. Euh qu'on a loué on
+[01:15:12] a dit ben on va faire notre événement à
+[01:15:13] nous que pour l'instant on a appelé AI
+[01:15:15] Fringe et on va dire voilà on va se
+[01:15:16] prendre nous 5 jours on fera les
+[01:15:18] allers-retours pour se poser les
+[01:15:20] questions avec aussi des gens qui ont
+[01:15:21] des réponses donc des gens même de labo
+[01:15:23] et cetera pour dire OK c'est quoi ?
+[01:15:25] Est-ce que c'est de faire du ? Est-ce
+[01:15:26] que c'est de faire de ? Est-ce que c'est
+[01:15:27] un peu des ? Est-ce que c'est
+[01:15:29] complètement autre ? J'en sais rien.
+[01:15:31] Mais aujourd'hui pour moi le seul truc
+[01:15:32] que je
+[01:15:34] je sais entre guillemets c'est que
+[01:15:36] ça va changer.
+[01:15:37] C'est c'est ça non seulement ça va
+[01:15:38] changer que la relation à l'information
+[01:15:41] et c'est même plus la le modèle quoi a
+[01:15:43] drastiquement changé et que
+[01:15:45] wikipedia.org avec le
+[01:15:48] son design d'il y a 20 ans sa techno
+[01:15:50] d'il y a 20 ans ne répond absolument
+[01:15:52] plus à cet usage là et donc qu'est-ce
+[01:15:54] qui se ? C'est voilà.
+[01:15:56] Il y avait une des questions qu'on nous
+[01:15:57] a posé avant qu'on qu'on disait qu'on
+[01:15:58] allait t'inviter c'est l'aspect pour
+[01:16:00] finir hein mais c'est Wikipedia ou ?
+[01:16:02] Donc Grokipedia c'est
+[01:16:04] Grokipedia Grokipedia Ah il y a un
+[01:16:07] Grokipedia. Non mais voilà c'est donc
+[01:16:08] c'est l'initiative d'Elon Musk qui pense
+[01:16:10] que Wikipedia est trop woke
+[01:16:11] et qui veut faire un sorte de corpus de
+[01:16:14] données ouvertes libres mais euh avec
+[01:16:17] des faits alternatifs avec des faits
+[01:16:18] alternatifs ou de réinformation tout ça.
+[01:16:21] Euh bon il est connu quand même pour
+[01:16:23] forcer les infos et quand même contrôler
+[01:16:25] l'information quand ça lui plaît pas.
+[01:16:27] Mais tu disais quand même il y a une
+[01:16:28] vraie menace sur le modèle corpus de
+[01:16:31] connaissance c'est un il y a une c'est
+[01:16:33] une vraie contre-proposition quoi.
+[01:16:34] Ah ben oui et en fait c'est le truc qui
+[01:16:36] est horrible c'est qu'ils font du bon
+[01:16:37] boulot.
+[01:16:38] Ils font du super bon boulot. Il y a des
+[01:16:40] articles sur Wikipedia qui sont nuls
+[01:16:43] mais nuls parce que pas assez développés
+[01:16:44] et cetera parce que c'est des sujets
+[01:16:45] ultra pointus et niches que eux vont te
+[01:16:47] faire parce qu'ils génèrent avec du LLM
+[01:16:49] qui va faire trois pages qui va être
+[01:16:50] ultra riche. Et du coup, qu'est-ce qui
+[01:16:52] se ? C'est qu'ils créent un corpus
+[01:16:52] Parce que il fait tout en généré en LLM.
+[01:16:54] Oui, il génère pas zéro Il il se vante
+[01:16:56] sur le site, tu vois, il se vante
+[01:16:58] Ils ont recruté des gens et tout, hein.
+[01:16:59] Et il y a des gens C'est assez
+[01:17:00] intéressant de regarder comment ils font
+[01:17:02] Mais mais en vrai, quand tu le réfléchis
+[01:17:05] euh
+[01:17:05] en problème, mais ils font du bon
+[01:17:07] boulot. Ils génèrent énormément de
+[01:17:08] contenu même si c'est biaisé.
+[01:17:10] Pas obligatoirement parce que en vrai,
+[01:17:11] biaiser dans ton dans ton sujet de
+[01:17:13] politique, c'est quoi le nombre
+[01:17:14] d'articles qui ont un un un un
+[01:17:16] un biais qui va avoir un poids sur la
+[01:17:18] C'était 0,001 % Donc ils sont en train
+[01:17:21] de faire un corpus documentaire, donc un
+[01:17:23] dataset d'entraînement qui est
+[01:17:25] gigantesque, qui va être un des plus
+[01:17:27] gros disponibles, où tu auras ton 0,01 %
+[01:17:31] qui sera extrêmement biaisé et tout le
+[01:17:32] reste qui sera bon. Et donc là, c'est là
+[01:17:33] où tu as le plus gros risque, c'est que
+[01:17:34] quand tu es un quelqu'un qui a entraîné
+[01:17:36] des modèles, euh ben en fait, je prends
+[01:17:37] mon très gros modèle où il dit "Bon ben,
+[01:17:39] je sais que il dit que euh en Afrique du
+[01:17:43] Sud, les Blancs se sont tués." Bon,
+[01:17:45] c'est pas très grave parce qu'en fait,
+[01:17:46] mon modèle, il est pour du code, donc je
+[01:17:47] l'utilise. Et c'est ça qui est super
+[01:17:49] dangereux avec Rockipedia, c'est pas le
+[01:17:50] trafic direct, on s'en cogne, c'est
+[01:17:52] qu'il a créé une alternative valable
+[01:17:54] pour de l'entraînement
+[01:17:56] avec le 0,01 % de biais.
+[01:17:57] Parce que avec ben un peu à la Chinoise,
+[01:17:59] quoi. Quand tu cherches un coin, tu as à
+[01:18:00] part sur Tiananmen et deux trois trucs,
+[01:18:02] globalement, tu as des infos un peu
+[01:18:03] là-dessus, quoi.
+[01:18:04] la question du coup que je me pose,
+[01:18:06] c'est euh quid parce que
+[01:18:09] une une grande partie
+[01:18:10] si euh de l'effort de Wikipédia, c'était
+[01:18:12] aussi la structuration de la donnée
+[01:18:14] qui dans le monde post-LLM, en fait, ben
+[01:18:16] est faite à la volée. La structuration,
+[01:18:18] elle émerge de l'entraînement.
+[01:18:20] Ouais, de l'entraînement.
+[01:18:20] Et donc en fait, c'est finalement, il y
+[01:18:22] a plus de structuration, ça existe dans
+[01:18:23] l'espace latent et c'est resynthétisé,
+[01:18:26] retokenisé au moment où tu lui poses la
+[01:18:27] question. Et donc du coup, est-ce que tu
+[01:18:29] tu penses qu'il existe aussi un futur où
+[01:18:32] finalement euh
+[01:18:34] il y a quand même une partie
+[01:18:34] structuration et une partie
+[01:18:36] vérification, création qui était, on va
+[01:18:39] dire incarnée au sein du même produit
+[01:18:40] mais du coup il y a une décorrélation
+[01:18:41] qui est en train de se passer. Et euh
+[01:18:44] parce qu'il y a quand même ce besoin de
+[01:18:45] création du corpus si tu veux ou en tout
+[01:18:46] cas et de vetting si je peux dire un
+[01:18:49] anglicisme mais par contre la partie
+[01:18:50] structuration maintenant on
+[01:18:52] Il a un poids quand même.
+[01:18:53] Il a moins de poids hein mais
+[01:18:54] Ouais pour le coup
+[01:18:55] voilà pour le coup
+[01:18:57] réinviter Pléias mais tu le quand quand
+[01:19:00] tu entraînes un modèle sur de la donnée
+[01:19:01] structurée c'est quand même pas la même
+[01:19:02] chose que de la donnée à plat tu as tu
+[01:19:04] as ton
+[01:19:05] ton graphe ton graphe d'information il a
+[01:19:07] il a un poids dans il a un poids dans
+[01:19:09] tes poids.
+[01:19:10] Tu vois il a
+[01:19:11] ton embedding à la fin c'est pas le même
+[01:19:12] si tu as tu sais que
+[01:19:14] la pomme est un fruit et que c'est lié à
+[01:19:15] la fruit et pas tu vois l'objet fruit.
+[01:19:17] Ouais je vois ce que tu veux dire.
+[01:19:18] Mais mais la vraie valeur aussi bien
+[01:19:19] dans Wikimedia entreprise ou l'aspect
+[01:19:21] infrastructure de connaissance comparé à
+[01:19:23] Grokipedia c'est que Wikimedia Wikipédia
+[01:19:26] c'est maintenu par des contributeurs
+[01:19:27] humains qui rajoutent du signal, qui
+[01:19:29] mettent à jour et c'est ça la vraie
+[01:19:30] valeur. Versus Grokipedia qui utilise
+[01:19:33] Twitter enfin qui utilise X.com les
+[01:19:34] annotations pour le faire quoi.
+[01:19:35] Mais qui a aussi des humains.
+[01:19:37] Oui donc c'est des humains.
+[01:19:37] Enfin de moins en moins.
+[01:19:39] Oui de moins oui mais pour les
+[01:19:40] annotations
+[01:19:40] C'est il y a des bots sur Twitter qui
+[01:19:42] mettent les annotations, qui votent
+[01:19:43] dessus, qui
+[01:19:43] Ouais bah en fait il y a tellement de
+[01:19:45] bots
+[01:19:45] D'accord donc c'est vraiment euh humain
+[01:19:47] versus versus IA pour la connaissance
+[01:19:49] quoi.
+[01:19:50] Ouais mais en vrai mais non à la fin ce
+[01:19:52] sera euh humain et machine enfin il y a
+[01:19:54] le le le monde dans lequel on croit et
+[01:19:56] je pense qu'il y a des gens qui le
+[01:19:56] pensent encore que le LLM n'a pas sa
+[01:19:59] place dans la création de la
+[01:19:59] connaissance, que le LLM n'a pas sa
+[01:20:00] place dans la curation de la
+[01:20:02] connaissance et ça il est il est il est
+[01:20:03] mort il est fini. Euh
+[01:20:04] Quand on fait Ouais mais quand on fait
+[01:20:06] une annotation dans sur Twitter en fait
+[01:20:08] indirectement on contribue à Grokipedia
+[01:20:09] quoi. Comme quand un captcha on
+[01:20:11] contribue à d'autres
+[01:20:12] Mais comme voilà captcha et Google quoi
+[01:20:13] c'était la même histoire.
+[01:20:14] L'annotation elle est votée, il y a tout
+[01:20:15] un système ça ça peut être bot plus plus
+[01:20:18] hein.
+[01:20:18] Non c'est très malin c'est un des seuls
+[01:20:19] trucs que depuis l'arrivée de Musk enfin
+[01:20:21] en tout cas utilisateur de X.com Twitter
+[01:20:23] je crois que je crois que j'ai plus fait
+[01:20:24] un seul tweet depuis mais je reste
+[01:20:26] consommateur. Le seul truc qui est
+[01:20:27] vraiment cool c'est les annotations.
+[01:20:28] fois elles disparaissent.
+[01:20:29] C'est étonnant ça.
+[01:20:30] Ça c'est
+[01:20:31] je sais pas. Est-ce que tu as un dernier
+[01:20:32] truc à ajouter avant de wrap
+[01:20:33] Ah euh j'ai 15000 trucs à ajouter euh
+[01:20:36] Un seul. Un seul. Choisis.
+[01:20:37] Euh
+[01:20:38] On vote si tu veux.
+[01:20:39] Ouais non euh non en fait non j'ai
+[01:20:40] vraiment 15000 trucs à ajouter parce que
+[01:20:42] c'est super important mais le
+[01:20:44] euh
+[01:20:45] Ouais non je en fait je je sais même pas
+[01:20:46] quoi te dire de quoi rajouter. Il y a
+[01:20:47] trop de sujets.
+[01:20:48] Si on avait deux et on choisit un.
+[01:20:50] [rires]
+[01:20:50] Non il y en a un premier que j'ai parlé
+[01:20:51] rapidement euh qui est euh le sujet euh
+[01:20:54] de licence et euh copyleft et open
+[01:20:55] source. C'est un sujet qu'on qu'on dont
+[01:20:57] on ne discute pas dans l'open source ou
+[01:20:58] très peu je trouve et très mal. Alors
+[01:21:00] qu'en fait on est en train de vivre un
+[01:21:02] moment où techniquement le copyleft est
+[01:21:04] le plus gros danger au copyleft. Euh
+[01:21:06] c'est euh les licences elles ont été
+[01:21:08] créées dans un monde où il y avait pas
+[01:21:09] cette automatisation là. Elle n'a plus
+[01:21:11] aucun sens. Euh car à partir du moment
+[01:21:13] où tu peux faire de la clean room tu te
+[01:21:14] reproduis tout en 17 secondes le la
+[01:21:16] notion même de copyleft elle est euh
+[01:21:19] On est d'accord il y a deux semaines on
+[01:21:20] avait un épisode qui parlait du clean
+[01:21:21] clean room engineering, projet Malus
+[01:21:23] tout ça, qui parlait de ça. Donc ouais
+[01:21:24] donc ça c'est un vrai enjeu
+[01:21:25] Mais voilà le copyleft est enfin pour le
+[01:21:27] libre quoi. Ouais le libre en général
+[01:21:29] c'est ça va être un c'est un sujet qui
+[01:21:30] est compliqué qui est euh les licences
+[01:21:33] ne sont pas adaptées aux LLM. Et on on
+[01:21:34] nous on le voit mais tout le monde le
+[01:21:35] voit mais euh nous encore on a la chance
+[01:21:37] on est gros.
+[01:21:39] Tu sais je on pèse dans le game.
+[01:21:40] Donc déjà c'est
+[01:21:41] Donc on peut on peut un peu faire on
+[01:21:42] peut un peu être emmerdant. On peut euh
+[01:21:44] faire culpabiliser euh euh des Google et
+[01:21:46] cetera. Mais euh quand tu es euh un
+[01:21:48] petit projet euh
+[01:21:50] tu es backé par Creative Commons enfin
+[01:21:51] backé sur Creative Commons qui a
+[01:21:53] quelques milliers dizaines de milliers
+[01:21:54] de bouquins euh tu vois il y avait le
+[01:21:56] projet Gutenberg à l'époque. Bon bah toi
+[01:21:57] tu te fais piller et puis tu as rien à
+[01:21:59] dire. Et donc en fait tu regardes tout
+[01:22:00] ton boulot de 20 ans disparaître.
+[01:22:03] Qui moralement et intellectuellement ça
+[01:22:04] correspond à ce que tu voulais faire.
+[01:22:06] C'était du copyleft. Mais en fait tu te
+[01:22:07] fais tu te fais piller enfin
+[01:22:09] Ça c'est le point c'est
+[01:22:10] En même temps même le copyright hein
+[01:22:12] Oui c'est pas c'est mon point.
+[01:22:13] [rires]
+[01:22:13] Pour moi c'est pas du tout une juste une
+[01:22:15] question de copyleft hein. Là c'est une
+[01:22:16] question
+[01:22:16] armé quand tu es quand tu es dans le
+[01:22:17] copyright.
+[01:22:18] Sur le copyright tu as un droit à te
+[01:22:20] défendre. Sur le copyleft tu as un droit
+[01:22:21] de dire bah je vous ai autorisé par
+[01:22:22] défaut.
+[01:22:22] Non parce que en copyleft normalement
+[01:22:24] justement tu as pas le enfin
+[01:22:25] en licence virale tu es pas censé le
+[01:22:27] faire. Tu as pas le droit de le faire.
+[01:22:28] En fait, les voleurs les voleurs
+[01:22:29] Du moment que c'est pas réutilisé dans
+[01:22:31] dans le code, tu vois la viralité de la
+[01:22:33] de la licence. Alors on est dans un
+[01:22:34] autre sujet. Mais la viralité de ta
+[01:22:35] licence, du moment que c'est à côté,
+[01:22:36] c'est à côté.
+[01:22:37] Euh tu peux rentrer dans le débat mais
+[01:22:39] enfin on peut rentrer dans le débat mais
+[01:22:40] C'est pas le sujet aujourd'hui mais non
+[01:22:41] là tu sur si tu récupères du code qui
+[01:22:44] est GPL, ton code il est GPL.
+[01:22:45] Je parle pas du code GPL.
+[01:22:46] Là je parle pas du code.
+[01:22:47] je parle de l'usage.
+[01:22:47] Je parle de du contenu. Tu as du contenu
+[01:22:49] de training, de
+[01:22:50] En général de ouais en général.
+[01:22:51] Ouais mais ça en général de toute façon
+[01:22:53] là le vrai changement c'est que il y a
+[01:22:55] moins de valeur sur le le droit de la
+[01:22:59] production intellectuelle. Et c'est pas
+[01:23:00] juste copyleft copy copyright, c'est que
+[01:23:03] même au global
+[01:23:04] Euh
+[01:23:04] au final est-ce que tu penses que
+[01:23:05] Mais ça remet en question le par exemple
+[01:23:07] tu as des remet en question le d'accord
+[01:23:10] tu serais Getty Images qui est donc un
+[01:23:12] un annuaire de photos d'images euh que
+[01:23:15] bah là ça vaut plus rien.
+[01:23:17] Mais tu as une manière d'agir. Tu vois
+[01:23:19] nous il y a des gens dans le mouvement
+[01:23:20] qui parlent de dire est-ce qu'on devrait
+[01:23:21] pas passer en NC en non commercial.
+[01:23:23] Juste pour avoir une une capacité
+[01:23:25] capacité de
+[01:23:25] Et je pense que c'est pas le sujet parce
+[01:23:26] qu'en fait c'est c'est ce débat il est
+[01:23:27] il est je sais pas si c'est le quoi
+[01:23:29] c'est c'est trop tard. Mais mais tu as
+[01:23:31] un vrai euh
+[01:23:33] un vrai truc.
+[01:23:34] Et ben écoutez, c'était euh Wikipédia et
+[01:23:36] il y a dans la French avec Christophe
+[01:23:38] Henner. On a vu l'intérieur de
+[01:23:39] Wikipédia, on a vu que c'est une
+[01:23:41] organisation qui est là depuis longtemps
+[01:23:42] qui a fait de grandes avancées. On a vu
+[01:23:44] aussi les enjeux internes de
+[01:23:45] gouvernance, de discussion voilà mais en
+[01:23:47] même temps c'est peut-être ça qui a fait
+[01:23:48] C'est fascinant hein.
+[01:23:49] qui le maintient qui s'est maintenu
+[01:23:50] autant.
+[01:23:51] Non franchement
+[01:23:53] en fait j'ai plus de questions quand je
+[01:23:54] suis rentré là.
+[01:23:54] Mais on fait 5 heures je veux
+[01:23:56] Non mais en tout cas on te réinvite sur
+[01:23:58] les
+[01:23:58] Je fais plus de podcast.
+[01:24:00] [rires]
+[01:24:01] Là vous êtes gentil.
+[01:24:02] Non mais en tout cas hyper hyper
+[01:24:03] fascinant et donc vous avez un événement
+[01:24:04] en juillet qui est sold out.
+[01:24:06] Ouais.
+[01:24:06] qui s'appelle
+[01:24:07] et qui est notre qui est notre
+[01:24:08] conférence annuelle où on se réunit et
+[01:24:09] on parle
+[01:24:10] à Paris.
+[01:24:11] Et pour une fois et pour la première
+[01:24:12] fois à la
+[01:24:12] Pour la première fois elle est à Paris.
+[01:24:13] Donc si vous voulez rater Wikimania
+[01:24:14] parce qu'il y a plus de tickets voilà
+[01:24:15] c'est à Paris.
+[01:24:16] C'est du 26 au 27
+[01:24:17] juillet en
+[01:24:18] 26 au 27 juillet et puis il y a un un
+[01:24:20] peu avant mais
+[01:24:21] Et il y a un il y a un before dans mon
+[01:24:22] dans mon jardin en fait.
+[01:24:23] Et il y a un before dans le jardin de
+[01:24:24] Christophe voilà vous êtes tous invités
+[01:24:27] comme vous êtes 25000
+[01:24:28] Sauf les 6 administrateurs
+[01:24:32] qui peuvent pas venir qui sont au
+[01:24:32] boulot. Et ben écoutez j'espère que ça
+[01:24:33] vous a plu. On a passé un bon moment
+[01:24:35] c'était cool.
+[01:24:35] Ouais c'est incroyable.
+[01:24:36] Moi j'ai appris plein de trucs euh
+[01:24:37] Ben tant mieux.
+[01:24:38] Ouais mais en tout cas on envoie les
+[01:24:39] deux les deux de la communauté vraiment
+[01:24:40] dur open source libre et tout ça.
+[01:24:42] Pas dur
+[01:24:42] Vas-y dur
+[01:24:43] Si tu veux je vais te mettre des mecs
+[01:24:44] dur hein tu vas voir.
+[01:24:46] [rires]
+[01:24:47] J'ai dit pas bien fait.
+[01:24:48] Pas bien fait.
+[01:24:49] Non je te parle après la récré.
+[01:24:51] Allez c'était A la French le wiki média
+[01:24:53] [rires]
+[01:24:54] Et on vous voit la semaine prochaine.
+[01:24:55] Quand j'ai dit dur dans le sens dans le
+[01:24:56] dur.
+[01:24:57] C'est pas qu'ils sont dur.
+[01:25:00] N'oubliez pas il faut mettre sur les
+[01:25:02] petits pouces bleus, nous follow sur la
+[01:25:03] chaîne, parler à vos potes et à la
+[01:25:05] semaine prochaine.
+[01:25:06] [rires]
+[01:25:07] C'était A la French on espère que vous
+[01:25:08] avez apprécié l'émission. N'hésitez pas
+[01:25:09] comme vient de le dire YB à mettre un
+[01:25:11] pouce bleu, à liker, à commenter, à
+[01:25:12] partager à vos amis, à vos enfants. Si
+[01:25:14] vous en avez pas faites-en puisque A la
+[01:25:17] French c'est fait pour ça. A la semaine
+[01:25:18] prochaine.
+[01:25:19] Salut.
+[01:25:20] Salut.
+[01:25:21] Un petit message d'un fan pour démarrer
+[01:25:22] pour se donner un peu de
+[01:25:23] Non non pas le truc en allemand là les
+[01:25:25] zips machin là.
+[01:25:25] ?
+[01:25:26] Et gueule tu aimes bien les gueules
+[01:25:27] pourtant.
+[01:25:28] Va te faire [ __ ] pareil.
+[01:25:29] Mais tu aimes bien les gueules mais si
+[01:25:30] tu aimes bien les gueules.
+[01:25:30] gueule quoi c'est vraiment la honte.
+[01:25:32] Bon tu tu veux tu veux que je ferme ma
+[01:25:33] gueule c'est ?
+[01:25:34] Ouais.
+[01:25:34] [rires]
+[01:25:35] Allez un immense merci à vous tous pour
+[01:25:37] ce nouveau podcast. Merci pour ce
+[01:25:38] contenu technique non édulcoré qui fait
+[01:25:39] maintenant partie intégrante de ma
+[01:25:41] veille professionnelle. Merci d'incarner
+[01:25:43] une certaine idée de la tech et de
+[01:25:44] m'aider à identifier de nouveaux signaux
+[01:25:46] cohérents dans le bruit ambiant. Mais
+[01:25:47] comme a dit Eguël "Es ist grosses
+[01:25:49] Leidenschaft vollbracht worden." Rien de
+[01:25:53] grand ne s'est accompli worden.
+[01:25:54] Worden ou ?
+[01:25:55] Ouais tu es nul en allemand c'est pas
+[01:25:56] genre tu sais.
+[01:25:58] Rien de grand ne s'est accompli sans
+[01:25:59] passion. C'est pour ça qu'on se coupe
+[01:26:00] souvent dans la French parce qu'il y a
+[01:26:01] un peu de passion. Allez on va essayer
+[01:26:02] de se couper
+[01:26:03] Et c'est qui le le ?
+[01:26:05] On sait pas. Oh si Antoine.
+[01:26:07] Et de toute façon on est là au moins.
+[01:26:08] On est là pas pour être ici.

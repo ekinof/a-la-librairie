@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../schema.json
+# The tests render the SPA page without a Vite build.
+when@test:
+    pentatrion_vite:
+        public_directory: tests/Fixtures/public

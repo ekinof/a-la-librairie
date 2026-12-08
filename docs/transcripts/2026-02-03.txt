@@ -1,0 +1,2098 @@
+Les agents IA colonisent le WEB !
+https://www.youtube.com/watch?v=G1o7sOOBHLM
+
+[00:00:00] bot, agent, it's the same thing. Quand
+[00:00:02] on ouvre le capot, on voit plus de
+[00:00:04] scotch que de tuyaux.
+[00:00:05] Tous les brossers sont en train de se
+[00:00:06] dire est-ce que je mets pas justement un
+[00:00:08] contexte LLM.
+[00:00:09] Vous avez testé mais un full browser
+[00:00:10] hier.
+[00:00:11] L'importance du modèle va être de moins
+[00:00:12] en moins importante et l'important c'est
+[00:00:14] le réseau, c'est la connectivité, c'est
+[00:00:16] les API. Si c'est mon browser web qui va
+[00:00:18] sur Amazon et qui achète pour moi, je
+[00:00:20] suis The Clear. C'est l'utilisateur qui
+[00:00:21] a décidé.
+[00:00:38] Bienvenue dans la French. Dans ce nouvel
+[00:00:40] épisode, on va parler d'agents et de web
+[00:00:42] agentique. On va essayer de comprendre
+[00:00:43] ce que c'est. On va essayer de voir
+[00:00:45] quelles sont les technologies en place
+[00:00:46] et qu'est-ce que ça change en terme de
+[00:00:48] référencement, d'optimisation de moteur
+[00:00:49] de recherche. Enfin voilà, on va essayer
+[00:00:51] de débunquer tout ça avec bien sûr nos
+[00:00:53] deux compères amis depuis le début de
+[00:00:55] cette aventure. Steve Morin
+[00:00:57] ou pas avant pas vraiment amant. Ouais,
+[00:01:00] pas vraiment faut pas tout dire, faut
+[00:01:01] pas tout dire. Compare. Camarad
+[00:01:04] camarade. Bonjour. Bonjour à tous.
+[00:01:05] Jean-Baptiste.
+[00:01:06] Bonjour.
+[00:01:07] Je m'appelle Jean-Baptiste. Bonjour.
+[00:01:08] D'ailleurs, c'est intéressant parce que
+[00:01:10] beaucoup de gens dans les dans les
+[00:01:11] commentaires nous demandent parfois d'où
+[00:01:13] l'on parle. Ils nous disent "Mais est-ce
+[00:01:14] qu'on peut avoir les bios de tout le
+[00:01:15] monde ?" Alors JB, certains connaissent
+[00:01:16] un peu plus mais parfois ils disent euh
+[00:01:18] tiens, il a dit ça, tu sais, sur quand
+[00:01:20] on avait des épisodes sur l'open source
+[00:01:22] ou sur ou sur euh le vibe coding. Donc
+[00:01:24] voilà, on va mettre en commentaire une
+[00:01:25] petite partie de bio entre guillemets
+[00:01:27] pour en savoir plus. Mais l'idée c'est
+[00:01:28] d'être à la French que vous soyez autour
+[00:01:30] de la table parce que des fois quand
+[00:01:32] vous allez voir euh des potes qui ont
+[00:01:34] des super jobs et qui sont hyper
+[00:01:36] compétents, vous savez pas forcément ce
+[00:01:37] qu'ils font, vous avez pas le regarder
+[00:01:39] leur lingine avant d'arriver, et ben
+[00:01:40] c'est un peu l'objectif l'objectif dans
+[00:01:42] la French. Mais d'ailleurs, c'est de là
+[00:01:44] où on parle, hein, de mecs euh
+[00:01:45] c'est-à-dire de de gens qui sont hyper
+[00:01:47] voilà intéressants, hyper cultivés,
+[00:01:50] hyper for euh Steve
+[00:01:53] on
+[00:01:55] on est les trois à la fois mais euh
+[00:01:56] chacun un.
+[00:01:58] Voilà, je dirais pas qui est qui est qui
+[00:02:00] est l'un l'autre. Là, on va parler de
+[00:02:02] bah d'une grosse tendance qui qui
+[00:02:03] explose un peu, c'est tout ce qui est
+[00:02:04] les agents, les agents IA, le web
+[00:02:06] agentique. Euh comment pourrait le
+[00:02:08] décrire un peu le le web agentique par
+[00:02:09] rapport au web algorithmique classique
+[00:02:12] d'un d'un Google Search classique quoi ?
+[00:02:13] Comment est-ce qu'on
+[00:02:14] Pour moi, c'est le même sujet que le
+[00:02:16] l'épisode qu'on a parlé du Vibe coding,
+[00:02:17] faut définir parce que aujourd'hui
+[00:02:19] l'agent c'est génial, c'est tout et
+[00:02:21] rien. Ça va de euh le dernier poste
+[00:02:25] bullshit sur LinkedIn du consultant de
+[00:02:28] la planète qui dit que ça va euh c'est
+[00:02:29] le web 4.0, tu vois. à quelque chose qui
+[00:02:32] est lié à tout ce qui est SEO. Pour moi,
+[00:02:34] il y a beaucoup de choses et surtout
+[00:02:35] c'est fourtout pour dire euh il y a
+[00:02:38] quelque chose qui se passe et qui est
+[00:02:40] automatique par LIA mais on sait pas ce
+[00:02:42] que c'est. Tu connais ce même ce c'est
+[00:02:44] c'est un fameuse même, c'est une femme
+[00:02:45] qui regarde deux panneaux et qui dit
+[00:02:46] "It's the same thing". Tu vois, c'est la
+[00:02:48] même chose. Et ben là, moi il y en a un
+[00:02:49] que j'aime bien, c'est bot,
+[00:02:50] agent, it's the same thing. I don't see
+[00:02:53] any difference. Tu vois, c'est c'est un
+[00:02:54] peu ça quoi.
+[00:02:55] Comment tu décrirais toi ? Oui, bah
+[00:02:56] c'est ce qu'on pour faire éc à ce que
+[00:02:58] disait JB, c'est ce dont on parlait dans
+[00:03:01] un précédent épisode, c'est-à-dire au
+[00:03:03] final, c'est donner permettre à Unia de
+[00:03:05] faire des actions. Donc c'est le tout le
+[00:03:06] calling, c'est voilà. Mais indépendant,
+[00:03:09] enfin, tu vois, c'est un peu c'est un
+[00:03:11] peu pour rentrer un peu moins dans dans
+[00:03:13] le troll et dans la discussion, c'est
+[00:03:15] que en fait au début vraiment tu parlais
+[00:03:17] un LLM qui faisait qui s'est mis à
+[00:03:19] appeler des tools. Donc vraiment c'était
+[00:03:21] toi tu dis euh va me donner la météo, il
+[00:03:24] va aller chercher la météo et il a
+[00:03:26] l'information, il te le donne. Ensuite,
+[00:03:27] tu as eu vraiment une partie qui a été
+[00:03:29] plutôt quasiment
+[00:03:31] qu'on appellerait des chrome tab,
+[00:03:33] c'est-à-dire vraiment un tu demande à
+[00:03:35] une IA automatiquement d'aller faire la
+[00:03:37] même tâche toutes les nuits euh toutes
+[00:03:39] les heures. Va aller me récupérer les
+[00:03:42] plus les changements les plus importants
+[00:03:44] du du marché d'échange et donne-moi
+[00:03:46] l'information. Donc là, c'était quelque
+[00:03:47] chose qui était plutôt
+[00:03:49] euh schédulé de façon régulière. Et puis
+[00:03:53] tu arrives après au moment où en fait tu
+[00:03:55] as des botes, des agents qui tout seul
+[00:03:59] écoutent plein plein plein de
+[00:04:01] d'informations extérieures et sans
+[00:04:03] qu'elle soit ni demandée par un humain
+[00:04:06] ni programmé par un temps font une
+[00:04:07] action. Donc là, ça va être par exemple
+[00:04:09] bah euh quelque chose qui va scroller
+[00:04:11] euh tous les réseaux sociaux et en
+[00:04:13] fonction de certains mots clés va
+[00:04:15] prendre plusieurs actions qui ont été
+[00:04:17] euh plus prédéfinies ou pas, mais qui
+[00:04:19] ont qui qui lui ont été demandées. Donc
+[00:04:21] pour moi, la partie vraiment agentique,
+[00:04:22] c'est c'est et c'est peut-être moi qui
+[00:04:25] quand tu le vois comme ça, ce côté un
+[00:04:26] peu passif,
+[00:04:27] c'estàdire qu'en fait, il est autonome.
+[00:04:29] C'estd que il est pas il a pas été
+[00:04:30] demandé par un humain et il a pas été
+[00:04:32] demandé par une montre. Et il peut être
+[00:04:35] soit appelé par
+[00:04:39] donc là moi je fais deux grandes
+[00:04:40] différences. Soit c'est appelé, c'est
+[00:04:41] dire bah j'ai un assistant de un
+[00:04:43] assistant de recherche interne, soit il
+[00:04:45] prend des décisions tout seul en disant
+[00:04:47] bah surveille toutes ces entreprise et
+[00:04:49] fais-moi un rapport quand tu vois des
+[00:04:51] news qui sont les plus intéressantes
+[00:04:53] pour moi. Et
+[00:04:56] et ça je ça pour moi c'est vraiment ça
+[00:04:58] la partie agentique que ça devrait être.
+[00:05:00] Même si c'est vrai qu'il y a des gens il
+[00:05:01] disent "Oh bah j'ai déployé un
+[00:05:03] l'équivalent d'un d'un LLM en
+[00:05:05] entreprise, j'ai fait de l'argent. Euh
+[00:05:08] non pas trop." Donc euh donc voilà, pour
+[00:05:10] moi aujourd'hui la vraie définition ce
+[00:05:13] serait plutôt celle-là. Aujourd'hui, ce
+[00:05:14] que tu vois c'est euh tous les workflow
+[00:05:17] d'entreprise, tous les processés
+[00:05:20] par de l'IA. Donc c'est euh un nouveau
+[00:05:23] développement, on appelle ça des agents.
+[00:05:25] Pour moi, c'est un peu une une un
+[00:05:28] glissement sémantique qu'il faut
+[00:05:29] accepter parce que ça sert à rien de
+[00:05:31] d'aller d'aller contre ça.
+[00:05:33] Moi souvent dans les conf, on me demande
+[00:05:34] la différence entre un bot et un agent.
+[00:05:36] Et souvent moi, j'essaie de dire qu'un
+[00:05:37] bot, c'est un programme qui a été fait,
+[00:05:39] un peu ce que tu disais avec les Chron
+[00:05:40] Jobs là, mais pour faire une tâche
+[00:05:42] répétée dans un contexte très
+[00:05:44] particulier sans aucune autonomie. Moi
+[00:05:45] je prends, il y a deux exemples que que
+[00:05:47] en tout cas sur le web, mais il y a deux
+[00:05:49] exemples que je prends souvent. Je sais
+[00:05:50] pas si vous vous souvenez, il y a
+[00:05:51] quelques années euh pour ceux que pour
+[00:05:53] ceux que qui se sentent concernés mais
+[00:05:55] euh c'était extrêmement compliqué de
+[00:05:56] prendre un rendez-vous à la préfecture
+[00:05:57] parce qu'en fait toujours Non
+[00:05:59] non mais ça alors mais mais tu vas voir
+[00:06:00] pourquoi parce qu'en fait alors
+[00:06:02] sauf si tu allais voir les sources et
+[00:06:03] que tu mettais la truc en visible et
+[00:06:05] voilà.
+[00:06:06] Non alors c'était pas ça c'était plus
+[00:06:07] vicieux que ça. C'est qu'en fait tous
+[00:06:08] les rendez-vous étaient renouvelés à
+[00:06:10] minuit le jeudi et en fait tu avais des
+[00:06:12] bottes tu avais des mecs qui avaient de
+[00:06:13] coder des bottes. Il y avait aucune
+[00:06:14] protection contre les bottes qui
+[00:06:16] prenaient tous les rendez-vous
+[00:06:17] immédiatement. Il y avait pas de
+[00:06:19] d'access, il y avait pas de rate
+[00:06:20] limiting. Il prenait tous les
+[00:06:21] rendez-vous, il les revendait au marché
+[00:06:22] noir. Et donc tu avais des gens qui
+[00:06:24] attendaient des mois pour essayer de
+[00:06:26] prendre un rendez-vous pour leur carte
+[00:06:27] d'identité et alors que ça se revendait
+[00:06:29] au marché noir et c'était 60 € le
+[00:06:31] rendez-vous quoi. Il y avait le cas
+[00:06:32] aussi avec la PS5 parce que ce la PS5
+[00:06:34] impossible d'cheter général les scalpers
+[00:06:36] seul.
+[00:06:37] Ouais, c'est ça. Donc vraiment le bot
+[00:06:39] pour moi c'est ça. Et comme tu disais,
+[00:06:40] l'agent c'est celui qui a une certaine
+[00:06:41] autonomie de décision. Il est capable de
+[00:06:43] Moi non, moi je je fais même pas la
+[00:06:45] distinction. Enfin, je veux dire, pour
+[00:06:46] moi, quand tu me dis bot, je pense à bot
+[00:06:48] IRC, tu vois. Donc c'est euh c'est le le
+[00:06:52] bot pour moi, c'est une forme
+[00:06:53] d'interface. C'est la machine qui
+[00:06:55] automatise des choses que je lui
+[00:06:56] demande. C'est juste que le spectre dans
+[00:06:57] le cas du NIA est plus large, la
+[00:06:59] commande plus floue euh mais au final et
+[00:07:02] et avec un un sujet d'adaptation. Mais
+[00:07:05] mais pense vendeur logiciel, tu peux pas
+[00:07:06] vendre des bottes, ça vaut pas cher des
+[00:07:08] bottes, tu vois. tu peux pas vendre une
+[00:07:09] armée de bottes alors qu'une armée
+[00:07:11] d'agent là tu as de la valeur.
+[00:07:13] Je pense que alors si on parle de la
+[00:07:15] sémantique, moi ça moi ce qui
+[00:07:16] m'intéresse dans le dans la sémantique
+[00:07:17] de l'agent, je pense qu'elle est pas
+[00:07:19] liée à ce que l'agent dans ce casl dans
+[00:07:20] ce cas-là, c'est une très bonne
+[00:07:21] remarque. Je pense qu'elle est pas liée
+[00:07:23] strict au sensus euh à ce qu'il fait, à
+[00:07:25] ce qu'il sait faire ou ne sait pas
+[00:07:26] faire. Je pense qu'il est lié parce
+[00:07:28] qu'on veut absolument le comparer avec
+[00:07:29] un humain et je pense qu'on le compare
+[00:07:31] avec un humain non pas pour ses
+[00:07:33] compétences,
+[00:07:34] même si il y a un sujet, c'est que les
+[00:07:37] agents sont nés un petit peu sont
+[00:07:39] l'évolution des chatbot auquel on a
+[00:07:41] rajouté des des manières de de faire des
+[00:07:43] choses. Mais le truc dans un chatbot,
+[00:07:45] c'est que ça sert à rien de de générer
+[00:07:46] du texte plus vite que le que
+[00:07:48] l'utilisateur peut le lire. Euh et donc
+[00:07:50] du coup, il y avait une sorte de
+[00:07:51] fenêtre, on va dire euh d'exploitation
+[00:07:54] quoi, qui est qui part à peu près de 15
+[00:07:56] tokens secondes, après ça fait un peu
+[00:07:58] lent à 40 où en fait même quand ça va
+[00:08:01] même des fois trop vite, les gens ont
+[00:08:02] l'impression que c'est plus lent parce
+[00:08:03] que c'est un bloc de texte qui s'affiche
+[00:08:05] d'un coup. Donc il y av 40 une seconde,
+[00:08:07] c'est quoi ? C'est entre 12 et 20 mots
+[00:08:10] par seconde à peu près comme ça selon le
+[00:08:11] nom de syllab. Ser ce serait entre 10 et
+[00:08:14] 20 mots quoi par seconde.
+[00:08:16] C'est plus précis que ce que j'ai dit.
+[00:08:17] Mais bah non parce qu'en fait si si tu
+[00:08:19] veux faire la règle de 3, tu comptes
+[00:08:20] entre 3 et quatre tokens par mot. Mais
+[00:08:21] c'est pas tout à fait vrai. Mais bon euh
+[00:08:23] et du coup euh la conséquence de ça,
+[00:08:26] c'est que ça ça a conditionné tout.
+[00:08:28] C'est-à-dire euh et d'ailleurs c'est pas
+[00:08:29] pour rien qu'on a des chatbot pour tout
+[00:08:32] et n'importe quoi. Et c'est pas pour
+[00:08:33] rien que le le l'usage numéro 1 des LLM,
+[00:08:35] c'est dans un contexte de discussion. Et
+[00:08:37] donc le cette contrainte-là en fait bah
+[00:08:40] conditionne les prix euh de
+[00:08:41] l'infrastructure, euh pourquoi on paye
+[00:08:43] les tokens qu'on paye, les tailles de
+[00:08:44] modèles, tout est est est contextualisé
+[00:08:46] entre autres par ça. Et moi, ma petite
+[00:08:49] thèse qui vaut ce qu'elle vaut euh de de
+[00:08:51] de comptoir, c'est que on a comparé, on
+[00:08:53] appelle ça des agents pour les comparer
+[00:08:54] avec l'humain parce que en fait, on peut
+[00:08:57] pas les comparer avec un bot. Je
+[00:08:58] m'explique, un bot, on attend lui qu'il
+[00:09:00] fasse l'opération en 20 mseondes, un
+[00:09:02] agent de par cette contrainte, en tout
+[00:09:04] cas un chatbot de par cette contrainte
+[00:09:05] va le faire en peut-être 3 minutes. Donc
+[00:09:07] on peut pas comparer une API à un LM
+[00:09:09] pour ça, mais par contre on peut la
+[00:09:11] comparer à un être humain qui va la
+[00:09:12] faire en 10.
+[00:09:13] Et donc c'était une manière de dire et
+[00:09:15] pour moi c'est c'est quelque chose qui
+[00:09:17] je pense n'aura pas de sens dans le
+[00:09:19] futur mais en tout cas qui qui est un
+[00:09:20] peu en tout cas à court termiste. C'est
+[00:09:22] une manière de dire oui bon par rapport
+[00:09:24] à un programme spécialisé euh bah c'est
+[00:09:27] plus lent parce que un programme stisé
+[00:09:29] va se compter en seconde en
+[00:09:31] millisecondes pardon
+[00:09:32] là où un agent va se compter peut-être
+[00:09:34] en dizaine de secondes ou en minute mais
+[00:09:35] par rapport à un être humain on s'en
+[00:09:36] sort et donc ce qui prenait avant une
+[00:09:38] journée du coup maintenant prend une
+[00:09:39] heure ou une minute. Sauf que la
+[00:09:41] comparaison dans le monde d'où on vient,
+[00:09:43] c'était pas une journée versus 1 heure,
+[00:09:45] c'était une journée versus 20
+[00:09:47] misecondes. Donc l'agence, c'est un peu
+[00:09:50] l'entre peut-être, en tout cas le terme,
+[00:09:52] moi je l'interprète comme ça et un peu
+[00:09:54] l'entre deux entre bah voilà les API
+[00:09:57] pour faire simple ou les machines les
+[00:09:59] machines spécialisées. Tu vois, par
+[00:10:01] exemple, il y a le le cas typique, tu
+[00:10:03] sais, c'est il y a une vidéo qui
+[00:10:05] ressort, c'est un robot humanoïde, sais,
+[00:10:06] tu sais, qui qui fait le travail, enfin
+[00:10:10] qui qui coupe le tu vois le foin à la
+[00:10:13] serpette, tu vois, et les gens disent ou
+[00:10:15] mais il y a des moissonneuses batteuses,
+[00:10:16] tu vois. Et donc, je fais un peu la
+[00:10:19] comparaison, en tout cas la le parallèle
+[00:10:21] avec ça.
+[00:10:21] Ben c'est pour ça d'ailleurs Sales
+[00:10:22] Force, ils ont fait Adon Force, donc ils
+[00:10:25] essaient de faire plein d'agents pour le
+[00:10:26] métier de compléter le métier de
+[00:10:28] commercial. Alors justement ou artisan,
+[00:10:30] c'est c'est ça en fait qui est
+[00:10:31] important, c'est que
+[00:10:34] le glissement sémantique, il est surtout
+[00:10:35] que c'est plus orienté métier. Je
+[00:10:38] m'explique. C'estàd que tu vas voir,
+[00:10:39] tu vas t'attendre à avoir
+[00:10:41] un agent alors que toi tu es sales, tu
+[00:10:44] as un agent sales, toi tu es project
+[00:10:47] manager, tu as un agent et en fait tu
+[00:10:49] vas agréger plusieurs types de tâches et
+[00:10:52] tu vas avoir la même interface
+[00:10:54] agentique, le même bot qui est
+[00:10:56] spécialisé sur ton métier. Alors
+[00:10:57] qu'avant, tu vois, tu avais plutôt N
+[00:11:00] programme pour chacune de ou N bot pour
+[00:11:04] chacun de tes besoins. Alors que ton
+[00:11:05] métier, en fait, la plupart des métiers,
+[00:11:07] si tu regardes bien, tu as entre tu
+[00:11:09] utilises entre 5 et 15 outils. 15, ça
+[00:11:12] fait beaucoup mais la plupart des gens
+[00:11:13] en fait, ils utilisent tout ça ça au
+[00:11:15] quotidien. Et donc là, ça te permet
+[00:11:16] d'avoir une interface euh multi-outil où
+[00:11:19] tu lui demandes de de faire avec des
+[00:11:21] commandes un peu plus floues.
+[00:11:22] Mais mais cela dit, il a raison euh tu
+[00:11:24] as raison, il y a aussi le côté
+[00:11:25] évidemment euh spectre de compréhension
+[00:11:28] euh et c'est dans un dans le cas de
+[00:11:30] l'agent, même si c'est pas tout à fait
+[00:11:32] vrai, mais en tout cas c'est ce vers
+[00:11:33] quoi çaattend, c'est l'agent qui
+[00:11:35] s'adapte à comprendre ce que je veux
+[00:11:36] versus moi qui s'adapte à comprendre.
+[00:11:38] Mais c'est pas tout à fait vrai parce
+[00:11:39] que on se met maintenant à leur parler
+[00:11:41] d'une manière pour essayer qu'ils
+[00:11:43] comprennent mieux ce qu'on comprend. on
+[00:11:44] essaie de les guider et puis il y a un
+[00:11:45] retour, on le voit particulièrement dans
+[00:11:47] les logiciels de productivité, bah
+[00:11:49] clairement à la CLI, tu prends super
+[00:11:50] human, tu vois les kbindings et cetera.
+[00:11:53] Donc il y a cette dualité en tout cas ce
+[00:11:55] cet aller-retour permanent euh qui qui
+[00:11:59] me qui me fascine. Mais en tout cas,
+[00:12:00] oui, clairement le
+[00:12:00] mais mais donc voilà, donc pour revenir
+[00:12:01] un peu à ta question qui est c'est quoi
+[00:12:03] la définition ? Pour moi, c'est vraiment
+[00:12:06] des programmes qui sont pas démarrés de
+[00:12:08] façon automatique
+[00:12:11] avec des actions automatiques, ni
+[00:12:14] vraiment en mode prompt LLM, mais qui
+[00:12:17] sont ont un cycle de vie autonome euh à
+[00:12:21] long terme, qui réagissent à plusieurs à
+[00:12:24] des à des sollicitations des événements
+[00:12:26] extérieurs, que ce soit soit quelqu'un
+[00:12:28] qui vient poser une question, soit euh
+[00:12:30] coller le web, réagir à euh des
+[00:12:34] nouvelles, des événements euh et qui
+[00:12:36] prend euh plusieurs qui a plusieurs
+[00:12:39] actions dans un métier donné. Parce que
+[00:12:41] ce que tu disais avec le celui le
+[00:12:43] programme ou le bot qui répond à 20
+[00:12:44] msecondes, c'est vraiment quand c'est
+[00:12:46] hyper hyper spécifique, l'agent il est
+[00:12:48] un peu plus haut, il est capable de
+[00:12:49] faire plusieurs tâches. C'est pour ça
+[00:12:51] pour ça qu'on laisse répondre de trois
+[00:12:52] qu théories. C'est pour ça c'est pour ça
+[00:12:54] que tu as c'est pour ça vraiment je
+[00:12:55] vraiment je je sépare les dimensions.
+[00:12:58] Euh mais si l'agent faisait son travail
+[00:12:59] en 20 secondes, on le comparait avec une
+[00:13:01] API.
+[00:13:02] Mais après, c'est toujours une pour moi
+[00:13:04] en tout cas je le vois comme un comme un
+[00:13:06] comme un spectre en tout cas un chemin
+[00:13:08] où en fait c'est comme tout dans en tout
+[00:13:09] cas je pense c'est que tu tu généralises
+[00:13:13] et tu spécialises. C'est est-ce que tu
+[00:13:15] achètes un tournevis pour faire une
+[00:13:16] chaise ou est-ce que tu achètes un
+[00:13:17] tournevis pour faire 1 million de
+[00:13:18] chaises ? C'est pas le même tournevis,
+[00:13:20] c'est pas le même investissement, c'est
+[00:13:22] pas Donc c'est c'est lié à l'outil. Par
+[00:13:24] contre, clairement versus une API en
+[00:13:25] tout cas parce qu'une API peut être
+[00:13:27] power par un agent mais en tout cas une
+[00:13:29] API a une sémantique qui est peut-être
+[00:13:32] des fois un peu plus réduite que qu'on
+[00:13:35] imagine un LM quoi en tout cas. Euh mais
+[00:13:38] je pense qu'à la base le terme vient
+[00:13:40] surtout d'une contrainte technique plus
+[00:13:42] que d'un savoir-faire métier ou en tout
+[00:13:44] cas d'un spectre d'adressage.
+[00:13:45] Est-ce que tu dis Ouais, vas-y.
+[00:13:47] Ouais. Et et ben par contre le problème
+[00:13:48] c'est que aujourd'hui quand tu te parles
+[00:13:50] agent ça veut dire tout et n'importe
+[00:13:53] quoi. Et ça, tu le vois hein, quand tu
+[00:13:54] as Sal qui dit agent de force, euh quand
+[00:13:57] tu as des gens qui disent il parlent de
+[00:13:58] web agentique, quand tu as des gens qui
+[00:14:00] prennent Avant ils faisaient des
+[00:14:01] chatbot, maintenant c'est des euh c'est
+[00:14:02] des agents conversationnels. Euh à un
+[00:14:05] moment enfin tu vois
+[00:14:06] ce que je dis, c'est un truc de vendeur
+[00:14:07] logiciel, ils ils ont on a repris un
+[00:14:08] terme un peu pour en faire un truc. Il y
+[00:14:10] a quelques années, c'était le
+[00:14:10] sémantique, le web 3, le web sémantique.
+[00:14:13] Après, on a eu les trucs où tout le
+[00:14:14] monde faisait de la crypto. Là, tout le
+[00:14:16] monde fait des agents.
+[00:14:19] Bon, c'est c'est c'est un peu un peu
+[00:14:21] gênant parce que
+[00:14:24] tu comprends pas grand-chose, quoi.
+[00:14:25] C'estàd que là,
+[00:14:27] je fais des agents, ça veut dire quoi ?
+[00:14:29] Et et juste moi le point que j'aime
+[00:14:31] bien, c'est quand tu dis la comparaison
+[00:14:32] avec l'humain parce que quand tu
+[00:14:33] regardes Sales Force à John Force ou euh
+[00:14:34] artisan euh qui par un autre sales, ils
+[00:14:37] te comp quand ils te vendent le truc,
+[00:14:38] ils te disent combien vous coûte un
+[00:14:40] commercial à temps plein, combien vous
+[00:14:41] coûte artisan, combien de mail il est
+[00:14:42] capable d'envoyer, combien de trucs et
+[00:14:44] vraiment il compare entre guillemets à
+[00:14:45] l'humain quoi. Alors qu'un bot ça a pas
+[00:14:47] de valeur quoi. Enfin en tout cas, tu
+[00:14:48] vois, tu achètes tu achètes du software
+[00:14:49] avec un bot. Tu as aussi le rapport à
+[00:14:51] bah voilà
+[00:14:52] finalement il y a une forme de récursion
+[00:14:54] vers le vers le haut de qu'est-ce qu'on
+[00:14:56] fait vraiment ? on s'intéresse plus euh
+[00:14:59] à ce qu'on fait que comment on le fait.
+[00:15:01] Euh mais de toute façon, il y a
+[00:15:03] l'argument euh l'argument du cocuting,
+[00:15:07] combien ça te coûte voilà un commercial
+[00:15:08] euh versus une AI ? Euh ça reste un
+[00:15:12] argument marketing, un argument sel ce
+[00:15:14] qui peut faire mouche ou pas mouche,
+[00:15:15] hein, c'est pas le sujet. Euh mais je
+[00:15:17] pense que le le domaine en tout cas est
+[00:15:19] bien plus profond que ça. Euh ça sert à
+[00:15:22] rien. Je trouve ça fascinant que tout le
+[00:15:23] monde cherche, qu'on cherche tous.
+[00:15:25] Clairement, moi maintenant, je fais des
+[00:15:26] choses avec ce qu'on appelle des agents,
+[00:15:28] même si c'est un mot qui veut tout et
+[00:15:30] rien dire maintenant, euh que je ne
+[00:15:32] faisais pas avant, en tout cas, je suis
+[00:15:33] content de m'en servir. Euh
+[00:15:35] tu penses à quoi par exemple ?
+[00:15:36] Bah ce qu'on parlait dans dans un
+[00:15:37] épisode précédent, le reifacto, tout ce
+[00:15:39] qui est un agent.
+[00:15:41] Bah dans mon cas si, parce que je lui
+[00:15:42] dis fais ça, il a accès aux outils et il
+[00:15:44] se débrouille et je reviens une heure
+[00:15:45] après et la buile est passée, tu vois.
+[00:15:47] Donc moi, si tu veux,
+[00:15:48] tu es quasiment plus dans de l'assistant
+[00:15:49] de code que vraiment un agent. Non,
+[00:15:50] parce que si tu veux y a une forme de
+[00:15:52] c'est une boucle littérative le pour moi
+[00:15:54] si tu dans ce cas-là, on peut on peut
+[00:15:56] alors ça peut être intéressant de dire
+[00:15:57] est-ce qu'on compare l'agent en disant
+[00:15:59] bah l'agent finalement c'est une un côté
+[00:16:02] un peu transactionnel aussi de dire je
+[00:16:03] lui demande quelque chose, il me répond
+[00:16:05] et on s'arrête là ou est-ce que
+[00:16:06] finalement la boucle littérative du coup
+[00:16:09] et du coup l'agent qui décide à partir
+[00:16:11] de ça d'ajuster son comportement fait
+[00:16:13] partie des choses qu'on considère comme
+[00:16:15] agentique ? Moi, j'ai tendance à dire
+[00:16:17] que oui parce que si tu veux, je pars
+[00:16:20] d'un d'un but très élevé et je le vois
+[00:16:22] descendre dans la spécialisation de son
+[00:16:23] propre chef.
+[00:16:24] Ouais, mais c'est un seul métier. Enfin,
+[00:16:26] tu vois, c'est une seule même très
+[00:16:27] grosse tâche. Ça reste un seul métier.
+[00:16:29] Pour moi, le souci, c'est que si tu
+[00:16:31] rentres là-dedans, en fait, quasiment
+[00:16:32] tout t agent. Tu vois, tu vas dire que
+[00:16:34] chat GPT, c'est un agent. Enfin, tu
+[00:16:35] vois.
+[00:16:35] Ah oui. Non, mais alors du coup, tu tu
+[00:16:37] à ce momentl toute LIA c'est de l'agent,
+[00:16:38] tu vois. Pour moi vraiment
+[00:16:39] en tout cas toutes les a qui fait
+[00:16:41] Ouais mais à ce momentl enfin tu vois
+[00:16:42] par rapport à toutes les qui par rapport
+[00:16:43] à tout répond pour moi pour vraiment
+[00:16:45] revenir sur l'agent il faut que tu a une
+[00:16:47] notion d'autonomie et d'autonomie de de
+[00:16:50] démarrage là c'est toi qui lui dit donne
+[00:16:52] une tâche vraiment spécifique qui est
+[00:16:54] pas et sur un métier qui est
+[00:16:55] relativement spécifême du langage
+[00:16:56] naturel tu voisin de le codé quoi
+[00:16:58] si tu veux ouais mais dans dans le cas
+[00:16:59] tu vois de de l'autonomie c'est pas
+[00:17:01] autonome ça répond à ça répond à un
+[00:17:03] événement l'événement il se trouve que
+[00:17:04] c'est moi qui lui pose la question mais
+[00:17:06] ça peut être un h ça peut être n'importe
+[00:17:07] quoi si tu
+[00:17:09] à la fin à la fin le pipeline est le
+[00:17:10] même. Et du coup moi je vais prendre
+[00:17:12] l'exemple tu vois de de ZML, on a une
+[00:17:14] code base qu'on sur lequel on a dépatch
+[00:17:16] et on doit rebase et ça se passe des
+[00:17:19] fois pas bien. Maintenant on a un bot,
+[00:17:21] un agent tu vois qui qui du coup
+[00:17:24] s'occupe quand ça se passe pas bien de
+[00:17:25] corriger ce qui se passe pas bien et bah
+[00:17:27] tu vois c'est un truc que moins de moins
+[00:17:29] que j'ai à faire. Mais du coup, si tu
+[00:17:30] veux, il réagit.
+[00:17:31] Mais il réagit mais exactement. Mais
+[00:17:33] donc lui, il réagit tout seul en
+[00:17:35] écoutant un certain événement le nombre
+[00:17:37] de pères. Et donc pour moi effectivement
+[00:17:38] là, tu es bien dans l'argent dans le
+[00:17:40] truc où toi tu lui dis refacte-moi ça
+[00:17:41] là, tu es vraiment plus dans
+[00:17:42] l'assistant. Tu vois c'estàd que
+[00:17:44] vraiment c'est toi qui a l'initiation du
+[00:17:47] début et la fin du cycle de la tâche.
+[00:17:49] Pas vraiment parce que il exécute la
+[00:17:50] tâche tout seul si tu
+[00:17:51] mais c'est pas c'est pas c'est juste
+[00:17:52] qu'il exécute la tâche tout seul
+[00:17:53] longtemps. Mais le début et la fin c'est
+[00:17:55] toi qui l'a fait. Pour moi, l'agent, il
+[00:17:56] faut que le début et la fin ce soit pas
+[00:17:58] toi qui le fasse. C'est pas toi qui
+[00:17:59] décide. C'est vraiment il est agent
+[00:18:02] autonome. Et et à l'origine vraiment, on
+[00:18:04] oublie, c'est que le agent ça veut dire
+[00:18:06] agent autonome. Euh ça veut pas, c'est
+[00:18:08] pas tu l'envoies, va chercher une
+[00:18:10] baguette et reviens, tu vois.
+[00:18:11] Mais comment tu définis la fin ? Puisque
+[00:18:13] dans enfin comment dire comment tu tu
+[00:18:15] mets une fin ouverte parce que par
+[00:18:17] définition, on lui fait faire des
+[00:18:18] choses. Donc ces choses, elles sont
+[00:18:19] faites ou pas fait ? parce que c'est une
+[00:18:20] tâche et tu as un début une fin. Quand
+[00:18:22] quand c'est réagir, tu vois, réagis à
+[00:18:24] toutes les PR et rebase-moi toutes les
+[00:18:25] PR pour que toutes les P soient
+[00:18:26] merdiables, c'est infini, c'est
+[00:18:29] véritablement une infirnie et il décide
+[00:18:31] tout seul en écoutant de faire quelque
+[00:18:32] chose.
+[00:18:33] Je vois ce que tu veux dire. C'est ce
+[00:18:35] côté permanent
+[00:18:36] en fait. C'est pour moi vraiment et et
+[00:18:37] c'est pour ça qu'on voit tous les
+[00:18:38] vendeurs de logiciel, c'est que
+[00:18:40] normalement les agents c'est je vais le
+[00:18:42] dire différemment, c'est business et
+[00:18:44] c'est-à-dire que c'est lié au service du
+[00:18:48] métier, c'est lié au service vraiment de
+[00:18:52] des processux
+[00:18:56] et c'est pas
+[00:18:58] un une fabrication de quelque chose
+[00:19:01] spécifique, de produits spécifiques. par
+[00:19:03] exemple, c'est le cas des l'autorbase,
+[00:19:06] c'est génial. euh quelque chose qui à
+[00:19:08] chaque fois que tu euh commites sur euh
+[00:19:10] euh à chaque fois que tu vas euh euh
+[00:19:12] avoir des nouvelles données qui
+[00:19:14] rentrent, automatiquement tu les
+[00:19:15] traduit, euh automatiquement tu fais un
+[00:19:17] un résumé, euh tu vas faire du
+[00:19:19] Bloomberg, tu vois, par exemple le le
+[00:19:21] Bloomberg, c'est l'exemple typique de
+[00:19:23] l'agent, c'est-à-dire, je sais pas si
+[00:19:24] Bloomberg a fait ça, c'est tu dis "Bah,
+[00:19:26] je suis intéressé par tous mes
+[00:19:27] compétiteurs et nonstop en fait il il te
+[00:19:30] prépare et puis de temps en temps le les
+[00:19:31] soirs ou euh quand il s'est passé
+[00:19:35] quelque chose, il t'envoie un mail en
+[00:19:36] disant "Eu fait, tu vu que ton
+[00:19:37] compétiteur a lancé tous ses produits et
+[00:19:39] cetera. Donc tout ce qui est veille euh
+[00:19:41] pour c'est une infinite loop quoi. C'est
+[00:19:43] un workfow. C'est un sinon sinon c'est
+[00:19:45] un LLM ou c'est un assistant pour aller
+[00:19:48] plus vite. Mais mais
+[00:19:50] mais il y a une partie consumeur aussi.
+[00:19:51] Je prends l'exemple euh un agent qui te
+[00:19:53] p qui te met automatiquement un truc sur
+[00:19:55] le Boncoin acheté, tu mets juste une
+[00:19:56] photo, il te fait la description, il
+[00:19:57] accède à ton compte, il va le mettre sur
+[00:19:58] le Boncoin en mode annonce ou je prends
+[00:20:00] un autre agent que que j'utilise là,
+[00:20:02] c'est conto qui ils ont un agent pour
+[00:20:04] aller récupérer des factures, tu vois.
+[00:20:06] Il va récupérer dès qu'il y a une
+[00:20:07] nouvelle facture, il va bonje
+[00:20:09] donc on est bien d'accord que tu vois
+[00:20:10] par exemple sur le truc de conta pour
+[00:20:11] moi c'est bien de l'agence, c'est qu'il
+[00:20:12] va récupérer automatiquement des
+[00:20:14] factures en étant connecté à ton mail,
+[00:20:16] en étant connecté à une façon et il le
+[00:20:18] fait tout seul.
+[00:20:19] la partie où tu es plus sur le mode
+[00:20:23] toi tu lui demandes d'aller faire
+[00:20:24] quelque chose, on est, tu vois, c'est un
+[00:20:26] peu tordre la notion d'agent quoi.
+[00:20:28] Parce que l'enjeu l'enjeu des agents du
+[00:20:30] web agentique, c'est qu'on va avoir des
+[00:20:31] agents qui vont naviguer sur les
+[00:20:33] directement sur le web, qui vont aller
+[00:20:34] voir les pages, qui vont aller regarder
+[00:20:36] ce qui est capable d'être fait et c'est
+[00:20:38] l'enjeu de de Google Search parce que
+[00:20:40] Google Search entre guillemets est pas
+[00:20:42] adapté à ça. C'est toi qui disait dans
+[00:20:44] un précédent épisode, le web a été fait
+[00:20:46] pour Google. Ouais,
+[00:20:48] ouais, c'est ça. C'était très important,
+[00:20:49] c'est que euh avec parce qu'ils ont été
+[00:20:51] assez malins mais entre Google
+[00:20:52] Analytics, Google Search Engine et
+[00:20:54] cetera, tout le monde a fait du SEO pour
+[00:20:56] Google,
+[00:20:57] du robot, du machin et euh
+[00:20:59] donc en gros ce que tu veux dire, tous
+[00:21:00] les sites ont été pensés et optimisés
+[00:21:02] pour être référencé dans Google quoi. Et
+[00:21:05] c'est en fait aussi le problème c'est
+[00:21:07] que c'est que c'est qu'en fait le web a
+[00:21:09] été pourri pour Google et plus Google a
+[00:21:11] changé notamment son son algo
+[00:21:14] dernièrement en passant d'algo qui était
+[00:21:16] beaucoup plus long terme à un truc enfin
+[00:21:17] tu vois le euh
+[00:21:20] long terme mémory loss tu vois c'est
+[00:21:21] l'inverse de Alzheimer hein c'est que
+[00:21:23] Google a a perdu c'est de plus en plus
+[00:21:26] difficile de trouver des choses vieilles
+[00:21:27] sur Google en fait ils sont rentrés dans
+[00:21:30] une boucle d'accélération de de
+[00:21:31] pourrissage du web qui fait que
+[00:21:33] aujourd'hui Moi, j'ai enfin il y a des
+[00:21:36] fois vraiment tu es tu es tu trouves
+[00:21:37] plus rien sur Google et les gens se
+[00:21:39] plaignent et c'est vrai que à ce
+[00:21:40] moment-là, tu arrives sur le mode bah
+[00:21:42] des choses comme Perplexity qui sont des
+[00:21:44] produits assez rigolos où en fait tu
+[00:21:47] poses la question en disant bah ouais
+[00:21:48] mais Google n'est plus capable d'aller
+[00:21:50] chercher la bonne information et là tu
+[00:21:51] vas aller chercher en fait des agents
+[00:21:53] qui vont aller chercher l'information
+[00:21:54] pour toi.
+[00:21:54] Il y a un truc quand même c'est que le
+[00:21:56] web s'est construit pour Google parce
+[00:21:59] que dans l'espoir de ramener du trafic
+[00:22:01] ce trafic qui après été monétisé. Enfin,
+[00:22:03] quand Google a a dominé la recherche, on
+[00:22:05] a commencé à se dire "C'est tiens, c'est
+[00:22:07] mais d'une manière générale, les moteurs
+[00:22:08] de recherche Google avant euh Altavista
+[00:22:10] euh pour ceux qu'on connu et tout, Yahoo
+[00:22:12] euh Doc Pile et tout ces gens-là." Licos
+[00:22:14] bien sûr.
+[00:22:15] Licos, merci mon licos. C'est quand même
+[00:22:16] dans l'espoir de ramener euh de ramener
+[00:22:18] du trafic pour après le pour après le
+[00:22:20] monétiser. Euh la question s'est posée
+[00:22:22] il y a quelques années avec AMP chez
+[00:22:24] Google où en gros l'idée c'était de dire
+[00:22:27] en fait les gens plutôt que de cliquer
+[00:22:28] puis peut-être que le site il est tu
+[00:22:30] vois il est en train de souffrir ou et
+[00:22:32] cetera, on va pouvoir leur afficher que
+[00:22:34] le contenu euh directement. Ça ça a été
+[00:22:38] une catastrophe parce que du coup perte
+[00:22:40] de de contrôle vis-à-vis du site puisque
+[00:22:43] le site d'un coup il est à la merci que
+[00:22:44] Google déjà Google décide ou pas s'il
+[00:22:46] apparaît. Mais alors dans le cas de
+[00:22:48] l'IA, il y a même plus en fait il y a
+[00:22:50] même plus besoin d'aller d'aller sur le
+[00:22:53] site si tu veux. Euh ça a donné
+[00:22:54] d'ailleurs des situations euh là avant
+[00:22:57] l'été, Cloud Flir qui a décidé euh enfin
+[00:23:00] qui s'est allié avec tous les les euh
+[00:23:02] les sites tu sais de d'actualité pour
+[00:23:05] carrément bloquer les crawers à LM en
+[00:23:07] disant ben en fait à un moment donné on
+[00:23:08] a sinon on va mourir, on a plus de moyen
+[00:23:11] de monétiser mais ça c'est vrai et en
+[00:23:13] fait c'est quand même Google qui a
+[00:23:14] commencé en fait ce truc avant les LLM
+[00:23:17] et ils ont ils ont quand même
+[00:23:20] un peu détruit la confiance c'estàd que
+[00:23:23] avec leur position dominante. AMP a
+[00:23:24] commencé ça, mais tu
+[00:23:27] avant tu allais sur Google pour partir
+[00:23:30] Ouais.
+[00:23:31] sur un autre site web. Et donc la la
+[00:23:33] valeur donc le deal était je te permets
+[00:23:35] d'indexer mes pages mais comme ça tu me
+[00:23:37] donnes du trafic et et petit à petit en
+[00:23:39] fait tu as des choses qui ont été
+[00:23:40] scrappées dans les sites et qui ont été
+[00:23:42] intégré dans Google. Le premier, ça a
+[00:23:44] été les infos Wikipédia. Mais donc en
+[00:23:46] fait, tu regardes alors que Wikipédia
+[00:23:48] est de plus en plus clé, en fait le
+[00:23:50] trafic a commencé à décroître parce
+[00:23:51] qu'en fait l'information, elle était
+[00:23:53] déjà dans la page de Google. Et en fait,
+[00:23:54] je dire c'est la petite fenêtre, petit
+[00:23:55] snipet qui te donne un peu déjà la
+[00:23:57] réponse que tu as.
+[00:23:57] Non, à droite. Droite, c'est à droite à
+[00:23:59] avant à droite. Et puis après moment, tu
+[00:24:01] avais un truc, tu cherchais un truc de
+[00:24:03] ciné, tu avais les informations du ciné.
+[00:24:05] Des gens comme all au ciné, ils ont
+[00:24:06] disent "Mais attends, tu te moques de
+[00:24:08] moi C'est que tu récupères mes
+[00:24:09] informations, que tu affiches
+[00:24:11] directement, tu me donnes pas le trafic,
+[00:24:12] tu me donnes pas la pub, tu me donnes
+[00:24:14] pas la monétisation. Et petit à petit,
+[00:24:15] tu regarde sur Google, tu as eu les
+[00:24:17] flights, tu vois, les trains, les hôtels
+[00:24:21] euh et cetera. Et donc en fait sur
+[00:24:24] Google est passé d'un moteur de
+[00:24:25] recherche à déjà une interface complexe
+[00:24:28] certes euh de réponses et au alors je
+[00:24:31] sais plus exactement les pourcentages
+[00:24:32] mais je crois que tu arrivé à un moment
+[00:24:34] où 40 % des recherches sur Google
+[00:24:37] ne
+[00:24:38] ne quitte pas et c'estàd que Google est
+[00:24:39] un site de destination au lieu d'être un
+[00:24:41] site de trafic. Est-ce qui je me permets
+[00:24:43] juste parce que Google au début ils
+[00:24:45] avaient ce qu'on appelle la one matric
+[00:24:47] dat matter tu vois dans les écosystème
+[00:24:48] startup c'est vraiment le chiffre clé
+[00:24:52] que tout t salariés tout le monde doit
+[00:24:53] suivre pour montrer que tu fais bien ton
+[00:24:55] métier et eux leur one matric dat matter
+[00:24:57] c'était le temps moyen entre l'exécution
+[00:25:00] d'une requête d'une demande et un le
+[00:25:02] clic sur un lien donc vraiment leur but
+[00:25:04] c'était que tu partes
+[00:25:05] exactement
+[00:25:05] et là maintenant le
+[00:25:06] et petit à petit donc et donc là en fait
+[00:25:08] ça c'est la jeunèse et donc là tu passes
+[00:25:10] au mode de euh LLM et puis agent de
+[00:25:14] crawling et qui vont crawler nonstop
+[00:25:17] parce qu'en fait et c'est pour ça qu'on
+[00:25:19] tu parle de web agentique, c'est qu'en
+[00:25:20] fait de l'autre côté tu as des humains
+[00:25:21] qui ont besoin euh que des tâches
+[00:25:24] automatisées se fassent en appelant le
+[00:25:26] web. Euh Steve, il adore son exemple de
+[00:25:29] de météo, mais quand je serai weazer.com
+[00:25:32] ou météo France, je serai saoulé.
+[00:25:34] C'estàd qu'en fait euh tu l'information
+[00:25:38] elle est directement consommée sans
+[00:25:40] avoir le repartage des richesses et
+[00:25:42] c'était un peu le deal du web,
+[00:25:43] c'est-à-dire que euh à la fin, il y a
+[00:25:46] quand même une valeur pour pour la
+[00:25:48] personne finale. Et là, tu as plein de
+[00:25:50] gens qui créent du contenu, ils te
+[00:25:51] disent "Attends, mais mec, pourquoi je
+[00:25:53] le ferais ?" Et donc Cloud Flir
+[00:25:54] effectivement a commencé à à bloquer de
+[00:25:56] façon plus ou moins euh agressive euh
+[00:25:59] tous les crawleurs euh les crawleurs de
+[00:26:01] d'IA parce que évidemment euh bah tu
+[00:26:04] perds euh tout ton trafic. Or ton trafic
+[00:26:07] c'est aujourd'hui euh soit de la
+[00:26:09] monétisation indirecte avec euh de la
+[00:26:12] pub euh soit de la monétisation
+[00:26:14] notamment pour les de de de
+[00:26:16] micropaiement de d'abonnement et cetera
+[00:26:20] que tu n'as plus. et et donc c'est c'est
+[00:26:23] un vrai changement sur euh la monation
+[00:26:25] euh du web,
+[00:26:27] mais c'est un peu le quelque part, c'est
+[00:26:29] un peu euh la guerre des browsers qu'il
+[00:26:31] y a eu il y a un peu moins de 20 ans.
+[00:26:34] Enfin, je parle de guerre des Browsers à
+[00:26:36] partir de Chrome. Euh donc 2007, autour
+[00:26:38] de 2007, euh c'était finalement la
+[00:26:41] captation de l'interface. C'est quoi
+[00:26:43] l'interface des interfaces ? c'était le
+[00:26:44] browser euh se pose la question et en
+[00:26:47] tout cas je pense que c'est un sujet qui
+[00:26:48] doit faire donner quelques quelques
+[00:26:51] cheveux blancs pas mal de gens c'est
+[00:26:52] finalement est-ce que l'interface des
+[00:26:54] interfaces n'est plus en tout cas il y a
+[00:26:56] un truc avec le browser finalement
+[00:26:58] l'interface des interfaces c'est l'accès
+[00:27:00] à l'information le browser n'était qu'un
+[00:27:01] moyen de le faire il y a toute une
+[00:27:02] partie par contre qui est perdue dans
+[00:27:04] dans la partie particulièrement même
+[00:27:07] agentique c'est la partie présentation
+[00:27:09] différenciation
+[00:27:11] puisque tu allais sur des sites on te
+[00:27:12] présentait un univers, on te prés
+[00:27:14] présenter une direction artistique, on
+[00:27:15] te présentait de la pub ou quoi que ce
+[00:27:16] soit. Aujourd'hui, l'interface est
+[00:27:18] unifiée euh autour d'un LM. L'inform
+[00:27:22] l'information est extrêmement
+[00:27:23] concentrée, extrêmement pertinente parce
+[00:27:24] qu'elle est spécialisée d'un savoir
+[00:27:26] généraliste.
+[00:27:28] Mais par contre, du coup, bah voilà, il
+[00:27:30] y a une il y a une déperdition et le
+[00:27:32] rapport à la création de cette
+[00:27:33] information, il est fondamentalement
+[00:27:34] changé puisque bah voilà, les yeux sont
+[00:27:36] plus chez toi, les yeux sont à travers
+[00:27:39] quelqu'un. et et tu remarqueras en fait
+[00:27:41] euh euh par exemple Perplex City euh et
+[00:27:44] il travaille qui est pour moi un
+[00:27:46] remplacement potentiel de euh le premier
+[00:27:49] à à faire un vrai remplacement potentiel
+[00:27:51] de Google. Euh il te donne quand même
+[00:27:53] les sources, il te montre quand même les
+[00:27:54] sites web. Alors un petit peu moins
+[00:27:56] dernièrement mais au début si te
+[00:27:57] t'envoyait beaucoup alors que un chat
+[00:27:58] GPT chat GPT il te dit maintenant
+[00:28:00] au début justement l'inverse au début le
+[00:28:02] chat GPT il donnait aucune source et là
+[00:28:04] petit à petit il dit ah ben non mais
+[00:28:05] tiens il te donne des liens euh pour
+[00:28:07] aller tu tombes pas toujours sur un lien
+[00:28:10] qui existe de temps en temps tu éta 404
+[00:28:11] mais quand même
+[00:28:12] ouais mais tu vois moi là pour le coup
+[00:28:14] contrairement à contrairement à Google
+[00:28:16] moi par exemple sur le chat GPT les
+[00:28:18] sources il y en a peut-être quand je
+[00:28:19] fais des recherches un peu tu vois voilà
+[00:28:21] moi c'est beaucoup pour le code et ben
+[00:28:23] peut-être un/ers des sources qu'il a
+[00:28:25] cité. Je vais voir
+[00:28:27] est-ce que c'est parce que j'ai pas
+[00:28:27] confiance. C'est un autre sujet. Mais
+[00:28:29] non, mais c'est c'est un vrai sujet de
+[00:28:31] de savoir
+[00:28:31] mais du coup je par contre je génère du
+[00:28:32] trafic à travers GP Google clairement
+[00:28:34] est en
+[00:28:35] il y a des sites des marques du K40 que
+[00:28:37] je citerai pas mais qui vendent des
+[00:28:38] shampoings, du maquillage tout ça qui
+[00:28:41] ont pas beaucoup dans le C 40, fais
+[00:28:42] gaffe.
+[00:28:43] Non mais je neai pas cité je n'ai pas
+[00:28:44] cité le nom
+[00:28:45] parce que je le veux bien
+[00:28:46] mais je discutais avec un de leurs
+[00:28:48] salariés là qui me disait qu'ils ont
+[00:28:49] perdu 60 sur certains sites dans
+[00:28:50] certains pays 60 % du trafic. 60 % du
+[00:28:54] trafic a été perdu parce que
+[00:28:55] Oui, mais est-ce que ça va vraiment la
+[00:28:57] la question c'est euh c'est c'est comme
+[00:28:59] tout changement. Euh la question c'est
+[00:29:01] pas est-ce que le trafic euh est perdu
+[00:29:03] ou pas ? La question c'est à quoi il
+[00:29:04] servait le trafic ?
+[00:29:05] Ouais mais il y a ça aussi. Mais
+[00:29:06] alors tu vois l'e-commerce c'est quand
+[00:29:08] même un sujet un peu différent euh parce
+[00:29:10] qu'en fait ta métrique c'est pas ton
+[00:29:11] trafic, c'est ton taux de conversion,
+[00:29:13] c'est combien amène un achat mais
+[00:29:15] beaucoup ce sont des sites vitrine
+[00:29:16] aussi. Oui, parce que tu as quand même
+[00:29:17] un univers. Sinon, deux shampoingsvals
+[00:29:19] si la marque est diluée et deux
+[00:29:21] shampoingsvals alors que c'est tout le
+[00:29:23] principe.
+[00:29:23] Quelle est la différence entre de
+[00:29:26] mais cela dit, il y a quand même un un
+[00:29:28] side d'effet qui est quand même
+[00:29:29] vachement chouette
+[00:29:30] particulièrement dans dans le cas de
+[00:29:31] crawer, c'est que les LLM nous
+[00:29:33] permettent aussi d'être un petit peu un
+[00:29:35] petit peu plus hermétique aux
+[00:29:37] antipatern,
+[00:29:39] tu vois, on va te cacher les reviews, on
+[00:29:41] va te mettre de telle façon de présenter
+[00:29:43] les choses pour pas que tu vois. un LM
+[00:29:45] va te dire bah j'ai crollé toutes les
+[00:29:46] reviews globalement elles disent ça
+[00:29:49] elles disent c ou ça et tu vas te poser
+[00:29:51] et tu vas même pouvoir lui poser la
+[00:29:52] question sur les trucs qui compte et il
+[00:29:54] peut synthétiser les LLM il s'en fichent
+[00:29:56] de l'interface utilisateur les les jolis
+[00:29:58] trucs jolis les belles animation les
+[00:29:59] trucs le LM lui il veut juste voir le
+[00:30:01] contenu strictement rien à [ __ ] de
+[00:30:03] alors je je suis d'accord mais pour moi
+[00:30:05] et c'est ce que je vois c'est que les
+[00:30:07] sites très très spécialisés en fait vont
+[00:30:09] ressortir c'est que quoi
+[00:30:11] les trucs très généralistes en fait où
+[00:30:13] il y
+[00:30:15] où tu as vraiment beaucoup
+[00:30:16] d'informations, les sites de nouvelles,
+[00:30:19] bah en fait ouais ton interface et qui
+[00:30:21] ont fait ont beaucoup d'antipatterne et
+[00:30:23] de et et de mauvaise utilisation un peu
+[00:30:27] pour te faire rester, eux vont perdre
+[00:30:29] beaucoup he je pense avec cet accès au
+[00:30:31] web à travers
+[00:30:35] des assistants IA. Euh par contre, je
+[00:30:38] pense que quand tu vas arriver dans des
+[00:30:39] niches techniques justement, il va te
+[00:30:42] donner en se spécialisant, il va te
+[00:30:43] donner justement les bons liens comme
+[00:30:45] disive et là tu vas cliquer. Donc tu vas
+[00:30:47] je je pense qu'il y a une il y a il y a
+[00:30:49] il y a certains sites qui vont avoir de
+[00:30:50] plus en plus de trafic qui va venir par
+[00:30:51] lire.
+[00:30:52] Mais tu vois mais c'est juste ça moi ça
+[00:30:54] me pose la question un peu un peu
+[00:30:56] fondamentale, c'est que si l'interface
+[00:30:57] elle est diluée euh finalement dans on a
+[00:31:00] tout on a on a la même interface pour
+[00:31:02] tout. Tu sais, il y a un sujet là, je
+[00:31:04] regardais dans dans l'architecture sur
+[00:31:06] ou même dans les voitures par exemple,
+[00:31:08] il montrait, tu sais, le les couleurs de
+[00:31:10] voiture overtime et comment tout
+[00:31:12] finalement va vers le gris, le blanc, tu
+[00:31:14] vois. Et
+[00:31:15] je veux une voiture rouge ou orange.
+[00:31:18] Mais mais tu vois le le côté un petit
+[00:31:19] peu
+[00:31:19] chrophobia, super livre sur pourquoi on
+[00:31:21] a disparu, les couleurs ont disparu.
+[00:31:22] Chromophobia, cette convergence
+[00:31:24] finalement. Ah bon, probablement que
+[00:31:26] l'histoire est en ce qu'alisse avant que
+[00:31:27] ça rediverge plus tard. Mais euh mais ça
+[00:31:29] ça pose quand même la question de bah
+[00:31:30] voilà euh il y a quand même des univers
+[00:31:33] qui sont différents. Je veux dire c'est
+[00:31:34] pour ça qu'on regarde des histoires,
+[00:31:35] enfin qu'on qu'on lit des histoires et
+[00:31:36] qu'on aime les histoires. C'est c'est
+[00:31:38] les univers quand tout se vaut, quand
+[00:31:40] tout est dilué à la à la substantifique
+[00:31:43] moelle par opposition à la forme, moi ça
+[00:31:46] me pose quand même la question de il y a
+[00:31:48] une trend, je sais pas si vous voyez sur
+[00:31:49] sur TikTok et cetera, c'est des films
+[00:31:52] qui sont carrément résumés en genre une
+[00:31:54] minute 30 avec une voix IA qui raconte
+[00:31:57] en gros en substance l'histoire abrèche
+[00:32:00] frère mais du cinéma quoi.
+[00:32:01] Voilà, tu vois. Horrible. Et euh et
+[00:32:03] c'est toujours la même voix. C'est
+[00:32:04] toujours une voix d'un gars. Enfin,
+[00:32:06] c'est une voix synthétique quoi.
+[00:32:07] Gros, c'est mort. l'homme avait ça et
+[00:32:10] puis après il s'est passé ça, il s'est
+[00:32:11] passé ça et à la fin et j'en ai regardé
+[00:32:13] deux trois parce que je suis tombé
+[00:32:14] dessus et en fait à la fin bah qu'
+[00:32:17] l'intérêt de regarder c'est pas c'est
+[00:32:18] pas que tu as vu le film si tu veux mais
+[00:32:20] tu as l'impression de pas d'avoir vu le
+[00:32:22] film mais du coup tu vois le besoin de
+[00:32:24] connaître l'histoire n'existe plus parce
+[00:32:26] que on te l'a on te l'a écrit on l'a
+[00:32:27] raconté en une minute 30 mais tu passes
+[00:32:29] à côté
+[00:32:30] ah bah du filmah c'est c'est François
+[00:32:32] Begodo qui dit dans les cahers du cinéma
+[00:32:34] qui dit le le vrai cinéma se joue contre
+[00:32:36] son scénario au fond donc le scénario
+[00:32:38] est passé important. Voilà, c'est plus
+[00:32:40] une digression mais tout ça c'est c'est
+[00:32:42] pour moi pour revenir un peu au cœur du
+[00:32:44] sujet euh c'est un sujet fondamental
+[00:32:48] parce que on est en train de redéfinir
+[00:32:51] euh le business model du web parce que
+[00:32:54] de fait derrière derrière ça c'est le
+[00:32:57] business model du web euh qui commençait
+[00:33:00] déjà à se discuter, c'est-à-dire bah tu
+[00:33:02] vois les tous les trucs de news un par
+[00:33:04] un sont passés derrière des paywall et
+[00:33:06] et des abonnements
+[00:33:08] Là, on a le sujet sur l'e-commerce, sur
+[00:33:11] les produits grande consommation, sur la
+[00:33:14] grande disriB.
+[00:33:16] L'accès surtout fait que tu as beaucoup
+[00:33:19] plus accès à des reviews euh qu'avant,
+[00:33:22] des reviews multiples. Avant, c'était
+[00:33:24] quand même très compliqué d'avoir des
+[00:33:25] reviews avec Amazon, tu as été habitué,
+[00:33:27] mais maintenant en fait, tu vas tu peux
+[00:33:29] aller pour un produit demander à ton
+[00:33:32] agent d'aller croler toutes les reviews
+[00:33:33] sur l'ensemble des pays, de t'en faire
+[00:33:35] un résumé. Et donc en fait, tu tu as un
+[00:33:38] changement un peu tu tu rends parfois le
+[00:33:40] consommateur un peu un peu plus fort.
+[00:33:43] Euh mais donc la façon dont tu vas
+[00:33:45] monétiser est un est un est un gros
+[00:33:47] sujet quand même quand tu regardes la
+[00:33:50] consommation en on parle même plus
+[00:33:53] tellement c'est énorme. C'est pas der on
+[00:33:55] ne parle même plus des chiffres de
+[00:33:56] l'e-commerce parce qu'en fait tu fais
+[00:33:58] tellement de trucs à travers le web
+[00:33:59] parce que si toi si tuis tu devais tout
+[00:34:01] compter, tu devrais compter finalement
+[00:34:02] ton achat de voiture, tu tuachètes tu
+[00:34:05] achètes tes maisons, enf
+[00:34:07] tout démarre par le par le
+[00:34:08] tout démarre mais et et même enfin tu
+[00:34:10] vois, est-ce que ça te est-ce que ça
+[00:34:11] t'arrive de te dire que tu vas acheter
+[00:34:13] un billet d'avion sans passer par un
+[00:34:15] site de d'achat d'avion ?
+[00:34:16] Non mais est-ce que ça m'arriverait
+[00:34:18] d'acheter un billet d'avion ?
+[00:34:20] Il y avait quelqu'un qui avait dit mais
+[00:34:21] après je pense c'est peut-être parce que
+[00:34:22] je suis générationnel mais il y avait
+[00:34:23] quelqu'un qui avait dit euh qui avait
+[00:34:25] tweeté, ça m'avait fait m'avait marqué
+[00:34:26] parce que je j'ai raisonné à ça. Il a
+[00:34:27] dit "Oh mon dieu, je viens de voir
+[00:34:29] quelqu'un acheter un billet d'avion sur
+[00:34:30] son téléphone. Non non non non. Acheter
+[00:34:33] un billet d'avion c'est laptop activity
+[00:34:35] tu vois c'est et moi j'étais là
+[00:34:37] exactement ça tu vois un billet.
+[00:34:40] Et du coup alors je retard évidemment je
+[00:34:41] paye trois fois le prix parce que je
+[00:34:43] l'ai pris la dernière minute parce que
+[00:34:44] justement j'ai pas pris la demiure pour
+[00:34:45] me poser.
+[00:34:46] Mais là vraiment c'est
+[00:34:47] je suis un [ __ ] de boomer
+[00:34:48] certainement. Mais
+[00:34:48] là tu as tort. la tatto parce que c'est
+[00:34:50] vraiment le truc qui est bien c'est de
+[00:34:53] demander à un vrai agent d'aller tu lui
+[00:34:56] dis voilà mes contraintes
+[00:34:58] je suis pas prê mais vas-y
+[00:35:00] moi je te dis le billet d'avion c'est
+[00:35:01] laptop activity billet de train mais
+[00:35:04] c'est même plus laptop activity c'est
+[00:35:05] justement le truc génial parce que moi
+[00:35:07] par exemple désolé pour la pub j'adore
+[00:35:09] kayak
+[00:35:10] kayak donc ce moteur de recherche
+[00:35:13] d'avion parce que tu peux tu as
+[00:35:14] tellement de trucs que tu peux définir
+[00:35:16] et souvent en fait moi moi j'ai un j'ai
+[00:35:17] un agenda parfois un peu débile
+[00:35:19] où j'ai beaucoup trop de trucs et donc
+[00:35:20] tu dis mais non mais je veux partir de
+[00:35:22] Paris l'après-midi, il va me convaincre
+[00:35:24] parce que c'est vrai que je vois bien me
+[00:35:25] dire
+[00:35:27] et donc tu vois moi je dis souvent toi
+[00:35:29] là j'étais au CES mais après au CES je
+[00:35:31] suis allé à Austine. De Austine je suis
+[00:35:32] allé à San Francisco, j'avais des
+[00:35:34] meetings et cetera et tu dis en fait
+[00:35:36] trouve-moi le meilleur truc qui soit et
+[00:35:37] cetera et en fait tu regardes que tu
+[00:35:39] commences à rajouter tellement de
+[00:35:40] conditions puisque c'est ça que tu fais.
+[00:35:42] Je veux pas payer plus de ça. Attends
+[00:35:43] franchement typiquement le truc qu'un
+[00:35:46] agent tu lui dis bah écoute mes
+[00:35:47] contraintes c'est les suivantes. Il faut
+[00:35:49] que je sois parti tant. J'aimerais bien
+[00:35:50] ne pas dépenser plus de trucs. N'hésite
+[00:35:53] pas à les regarder si par hasard tu
+[00:35:54] trouves pas une économie premium même
+[00:35:56] avec un changement parce qu'en fait
+[00:35:58] finalement et cetera et tu dis un mois
+[00:36:02] mais tu as une validation quand même. Tu
+[00:36:03] fais pas payer direct.
+[00:36:05] Voilà. D'accord. Non mais OK. OK. Ça
+[00:36:07] veut dire qu'à la fin tu cliques mais
+[00:36:08] c'est de la recherche. Non mais je suis
+[00:36:09] d'accord parce que il maîtrise pas tout
+[00:36:10] le contexte. Ah [ __ ] mer je dois
+[00:36:11] déposer les gosses ce jourl j'ai oubl
+[00:36:13] c'est que je connais des gens qui euh
+[00:36:16] qui euh non mais qui clairement
+[00:36:18] accepterait que le biais d'avion soit
+[00:36:20] pris et qu'il y a une un truc qui
+[00:36:21] apparaisse dans leur calendrier qui lui
+[00:36:22] disent bah l'avion il est à 20h quoi. Et
+[00:36:24] tu vois ils même pas à réfléchir. des
+[00:36:27] gens qui ont pas d'enfant, pas de femme,
+[00:36:28] pas de pas de contra
+[00:36:32] ils vont dire en fait c'est juste une
+[00:36:33] question de contexte mais tu vois par
+[00:36:35] exemple ça c'est une question contexte
+[00:36:36] faut bien lui donner le contexte
+[00:36:37] un des trucs que j'adore faire moi c'est
+[00:36:38] déposer mes gamins à l'école le matin
+[00:36:40] donc en fait je me suis rendu compte que
+[00:36:41] maintenant j'ai de plus en plus d'avions
+[00:36:43] plus tard dans la journée que je prends
+[00:36:44] plus tard dans la journée vers 11h
+[00:36:45] versidi comme ça j'ai le temps d'aller
+[00:36:47] poser mes mes mes gamins à l'école et tu
+[00:36:49] vois c'est une contrainte de plus et ton
+[00:36:51] LM qui est un peu habitué à tes
+[00:36:54] Ouais il comprend parce que tu tu lui
+[00:36:55] parles à l'arrache il était pas bien
+[00:36:57] clair mais il comprend quand même.
+[00:36:58] Et l'autre remarque, c'est que toi c'est
+[00:37:00] là c'est vraiment une remarque de
+[00:37:01] français. Je suis désolé hein, mais
+[00:37:03] c'est parce que tu as pas une habitude
+[00:37:05] il y a du fromage sur le voilà le repas
+[00:37:08] tu vois tuas tu as une habitude enfin tu
+[00:37:11] es embêté par l'annulation. Ah oui non
+[00:37:13] mais ouais c'est c'est le problème
+[00:37:14] c'est que tu tu dis bah non je veux pas
+[00:37:15] acheter. Mais quand tu es dans un
+[00:37:16] business où tu fais de la où tu es
+[00:37:17] vraiment en full credit card
+[00:37:19] en fait en credit card c'est vachement
+[00:37:21] plus facile d'annuler tes achats. Nous
+[00:37:22] on n pas du tout ce mindset là mais en
+[00:37:24] fait l'avion s'il a mal été pris
+[00:37:26] bah
+[00:37:27] tu l'annules quoi. tu l' nul. Euh et et
+[00:37:30] ça euh enfin tu vois pour moi il y a
+[00:37:33] plein de tâches comme ça euh où
+[00:37:34] justement tu as internaliser et donc
+[00:37:37] tout ce que tu appelles laptop activity,
+[00:37:39] bah c'est typiquement les les les
+[00:37:43] euh les les trucs que tu pourrais faire
+[00:37:45] en IR. Et je suis pire je suis pire que
+[00:37:47] ça, c'est que pour toi, ça va être
+[00:37:49] encore mieux. C'est que ce que tu vas
+[00:37:50] faire dans l'année, c'est que tu vas
+[00:37:52] parler parce que toi tu adores parler.
+[00:37:54] Exactement. Et donc tu vas donner tes
+[00:37:56] contraintes hyper complexes en parlant à
+[00:37:57] la fois à ton truc. Exactement.
+[00:38:00] Exactement. Mais alors en plus tu vois
+[00:38:01] ça ça me fait penser je pense que allez
+[00:38:04] vous savez quoi ? Je fais une on va
+[00:38:05] faire une prédiction. Je pense que ça ça
+[00:38:08] va avoir le même angle que a eu Home
+[00:38:10] assistant sur la domotique. C'est-à-dire
+[00:38:12] qu'on a tous les mêmes contraintes mais
+[00:38:14] pas tout à fait.
+[00:38:15] C'est toi tu as besoin voilà il faut
+[00:38:16] déposer les gamins machin globalement tu
+[00:38:17] veux prendre un billet d'avion.
+[00:38:19] Les grandes lignes sont là. Je viens
+[00:38:21] enlever le côté fragmentation dans le
+[00:38:22] cas de de la domotique, mais les grandes
+[00:38:24] lignes sont là mais on a des
+[00:38:25] particularités. Tout n'est pas que du
+[00:38:27] contexte, tout aussi est un côté un
+[00:38:28] sujet de d'interface et cetera. Donc
+[00:38:30] peut-être qu'il va se spécialiser
+[00:38:33] un vertical sur ces sujets-là. Moi en
+[00:38:35] tout cas ma thèse de ZML, c'est que l'IA
+[00:38:36] est une primitive, n'est pas un produit
+[00:38:38] et donc bah peut-être qu'il y aura un un
+[00:38:40] agent ou je ne sais pas quoi, un
+[00:38:41] vertical là-dessus. Mais c'est sûr que
+[00:38:44] enfin c'est typiquement
+[00:38:45] une sorte d'agent d'achat d'avion. Euh
+[00:38:47] d'ailleurs, on peut le vibe coder euh
+[00:38:49] que tu mets ensuite sur le store chat
+[00:38:51] GPT ou tous les autres stores à travers
+[00:38:53] un MMCP. Mais je pense, tu vois, c'est
+[00:38:55] typiquement ce genre d'activité que tu
+[00:38:58] joli de parler de grandes lignes pour
+[00:38:59] des achats de billets d'avion. Moi moi
+[00:39:01] j'aime beaucoup. Moi j'aime beaucoup.
+[00:39:02] Mais moi nous une des confes pareil que
+[00:39:05] je cit traveltech API donc on fait ça
+[00:39:07] avec Booking et donc ils essayent d'un
+[00:39:09] peu les API de tout ce qui est booking
+[00:39:10] parce que vu qu'il domine le marché ils
+[00:39:12] essayent avec Airbnb Expedia et toutes
+[00:39:14] les écosystèmes hyper fragmentés. On se
+[00:39:16] rend pas compte la Traveltech, c'est
+[00:39:17] tellement fragmenté. Ils essaient de
+[00:39:19] faire un peu des standards pour
+[00:39:20] les grosses quoi c'est Booking, Expedia,
+[00:39:22] Booking, Expedia et bah Airbnb
+[00:39:25] maintenant ils sont il faut il gros
+[00:39:26] acteur sont plus B2C, ils sont beaucoup
+[00:39:29] plus B2C. Expedia et Booking, ils sont
+[00:39:30] très B2B quoi.
+[00:39:31] Mais on est d'accord que Booking Xpedia
+[00:39:33] c'est les deux gros Mastodon
+[00:39:34] concurrents.
+[00:39:35] Les trop gros web mastodon.
+[00:39:37] Je souis même plus d'expédia. Moi
+[00:39:38] j'utilise ils utilisent.
+[00:39:40] Par exemple, moi j'utilise hôtel.com et
+[00:39:42] en fait derrière c'est ex Non mais voilà
+[00:39:44] hôel.com puis après tu as les dreams, tu
+[00:39:46] as les machins, tu as le truc. Mais ce
+[00:39:47] que je veux dire c'est extrêmement
+[00:39:48] compliqué et les agents pour eux c'est
+[00:39:50] un énorme sujet parce que c'est le rêve
+[00:39:51] de toutes les démos. Même les chercheurs
+[00:39:53] quand il parlaient d'orchestration de
+[00:39:55] service, c'est toujours je veux booker
+[00:39:57] le billet d'avion et l'hôtel. Et je me
+[00:39:59] rappelle le problème c'était je veux
+[00:40:00] pouvoir vérifier si la chambre d'hôtel
+[00:40:02] est disponible, pouvoir prendre l'avion
+[00:40:04] et toujours garantir que la chambre
+[00:40:05] d'hôtel sera disponible quand le billet
+[00:40:07] d'avion sera là. Le cas
+[00:40:08] moi qui voyage pas mal en 2026, je pense
+[00:40:10] que je fais un
+[00:40:11] je vais faire une nouvelle boî nouvelle
+[00:40:13] boî sais pas non peut-être pas mais en
+[00:40:15] tout cas je vais faire un de mes voyages
+[00:40:17] un peu débiles de 10 jours à l'autre
+[00:40:18] bout de la planète où je vais faire tout
+[00:40:20] en
+[00:40:20] full en agent en agent ben la démo. Fais
+[00:40:22] la démo et vasy
+[00:40:23] avec une crédit de card
+[00:40:26] avec au moins tous les hôtels et tous
+[00:40:29] les et tous les avions qui ont été
+[00:40:31] commandés par par un chatbot.
+[00:40:37] et l'assistance aussi. Alors dans ce cas
+[00:40:40] en galère non je plésente mais non mais
+[00:40:42] alors mais juste un truc tu parlais de
+[00:40:43] business model sur le la longue train
+[00:40:45] moi c'est Chris Anderson en 2004 il a
+[00:40:47] fait un livre qui s'appelait The Long
+[00:40:48] Tail parce qu'il disait avec l'arrivée
+[00:40:49] de Google en fait on va avoir une une
+[00:40:51] power la loi 1 sur X et pour ceux qui se
+[00:40:53] rappellent leur cours de math
+[00:40:54] c'était ce qui était intéressant juste
+[00:40:55] pour le pour le contexte c'était la long
+[00:40:56] tail c'était il avait il avait graphé le
+[00:40:58] nombre d'écoutes à l'époque sur pas sur
+[00:41:02] Apple Mus existait pas mais il le nombre
+[00:41:04] d'écoutes sur iTunes des de chansons et
+[00:41:06] il avait vu que ça n'arrivait jamais à
+[00:41:07] zéro. Ouais, c'était une loi 1/ x. Donc
+[00:41:09] la loi que
+[00:41:10] c'était lié à Amazon ce trucl. Moi il a
+[00:41:11] de tout il y a de tout parce qu'en fait
+[00:41:13] c'est ce qu'il prédit que ça soit sur
+[00:41:15] les marketplace que ça soit sur mais le
+[00:41:16] web en particulier notamment via Google
+[00:41:18] c'est qu'en fait tout le monde aura sa
+[00:41:20] tribe tout le monde va trouver sa
+[00:41:21] communauté et c'est une loi 1/ sur X qui
+[00:41:23] ne s'écrase pas vers l'infini elle
+[00:41:25] s'écrase très lentement
+[00:41:26] et c'est pour ça qu'on a des
+[00:41:27] complotistes parce qu' tout le monde
+[00:41:28] trouve sa tribu complotiste. Je crois
+[00:41:30] que les pastèques dominent le monde. Il
+[00:41:31] y a au moins 150 mecs qui croient ça
+[00:41:33] dans le monde. Mais et donc et donc tout
+[00:41:34] le monde trouverait sa communauté.
+[00:41:36] tout le monde pourra monétiser son blog,
+[00:41:38] sa communauté, tu vois, parce que ça
+[00:41:39] s'écrase pas. Et là ce que tu disais
+[00:41:41] avec l'IA, moi ce que ce que j'ai vu
+[00:41:42] c'est que par exemple aujourd'hui Redit
+[00:41:43] est considéré comme tous les forums de
+[00:41:46] sont considérés comme des très élevés
+[00:41:48] dans la dans la recommandation par les I
+[00:41:50] parce que c'est beaucoup d'humains qui
+[00:41:51] écrivent et donc c'est du bruit c'est du
+[00:41:53] c'est du signal je veux dire c'est
+[00:41:55] beaucoup de signal alors que le bullshit
+[00:41:57] entre guillemets commercial et marketing
+[00:41:59] les IA elle elle elle voit pas parce que
+[00:42:00] c'est
+[00:42:01] c'est mon problème numéro 1 sur
+[00:42:02] l'infrastructure vidéolan c'est que le
+[00:42:05] trafic en nombre de hit par seconde sur
+[00:42:08] le forum de vidéolan a quasiment il m'en
+[00:42:10] fait x 50 euh avec du PHP BB donc le
+[00:42:13] truc qui se cal. Euh alors
+[00:42:15] de 2004 euh
+[00:42:17] 2008 je pense que ce PHPB ouais parce
+[00:42:19] que c'est un PHPB3 qui est resté euh
+[00:42:22] alors que le nombre de de de
+[00:42:25] commentaires par semaine euh augmente
+[00:42:28] relativement pe peu et effectivement la
+[00:42:31] plupart c'est des c'est les bottes d'IA
+[00:42:33] parce que les cherchent du signal, elles
+[00:42:34] cherchent de l'entrop elles cherchent de
+[00:42:36] de l'entropie faible, elle cherche
+[00:42:39] humaine tu avais cette cette petite ce
+[00:42:41] petit tric qu'on avait tous qui était un
+[00:42:43] peu connu qui était de dire dès que tu
+[00:42:44] voulais voir je sais pas une review sur
+[00:42:46] un truc, tu rajoutais.com
+[00:42:48] com
+[00:42:48] Ouais
+[00:42:49] pour pas avoir les commentaires Amazon
+[00:42:51] qui étaient faux les machins et que tu
+[00:42:53] avais fais toujours moi je le fais
+[00:42:55] beaucoup euh moi j'utilise beaucoup DG
+[00:42:57] Dog Go moteur de recherche et quand tu
+[00:42:59] finis par redit en fait automatiquement
+[00:43:01] il a compris il met redit.com et tu as
+[00:43:03] tous les trucs qui reddit qui sortent
+[00:43:04] parce que évidemment
+[00:43:06] ça ça te résue le bruit quoi. Donc les
+[00:43:08] références très humaines aujourd'hui et
+[00:43:09] très très unique ont beaucoup plus de
+[00:43:12] valeur parce que les IA leur donnent
+[00:43:13] énormément de force. Il y a un truc qui
+[00:43:15] est dit, on dit qu'il va y avoir un
+[00:43:16] retour alors d'Cun disent l'artisanat
+[00:43:19] mais finalement une revalorisation du du
+[00:43:22] travail humain.
+[00:43:24] B
+[00:43:24] les I moyennent tout. les I euh le LM
+[00:43:26] c'est une fonction de moyenisation quand
+[00:43:28] ils moyennent à peu près la réponse par
+[00:43:30] rapport et donc ils créent ils
+[00:43:31] augmentent l'entropie, ils augmentent le
+[00:43:33] désordre et toi ce que tu veux en aussi
+[00:43:35] bien pour entraîner les IA ou quo en
+[00:43:36] tant qu'humain toi au contraire tu veux
+[00:43:37] une tu veux de l'ordre tu veux une
+[00:43:38] réponse unique singulière tu vois donc
+[00:43:41] il y a vraiment cet aspect-là qui est
+[00:43:42] mais mais ce que dit ce que dit Steve
+[00:43:44] souvent c'est qu'il aime bien parce que
+[00:43:45] ça ça te permet de devenir un
+[00:43:47] spécialiste lia sur plein de sujets je
+[00:43:49] pense que on va retrouver des blogs de
+[00:43:52] spécialistes
+[00:43:53] oui
+[00:43:53] c'està dire que le
+[00:43:55] glob le blog global skybog ça c'est ça
+[00:43:58] c'est fini mais je le revois déjà dans
+[00:44:00] la communauté open source de plus en
+[00:44:01] plus de gens se remett à à bloguer
+[00:44:03] d'ailleurs parce que c'est plus facile
+[00:44:04] de maintenir un blog d'ailleurs avec de
+[00:44:07] l'IA donc au moins c'est plus facile à
+[00:44:08] refabriquer mais parce que ce contenu il
+[00:44:10] est mieux indexé il est il sort de et
+[00:44:13] même d'ailleurs sur les réseaux sociaux
+[00:44:15] sur LinkedIn
+[00:44:17] les blog post je vois maintenant sont
+[00:44:18] vachement plus valorisés que
+[00:44:22] aujourd'hui j'ai rencontré un chien
+[00:44:23] c'était mon
+[00:44:24] écrire avec Lia le poste écrit avec mais
+[00:44:26] je pense que justement il y a un il y a
+[00:44:27] là c'est tu vois c'est un sujet hyper
+[00:44:29] intéressant parce que nous par exemple
+[00:44:30] euh dans le cas ZDML tu vois on est en
+[00:44:32] train de de monter un blog euh bah
+[00:44:34] justement parce que pendant allez
+[00:44:36] peut-être pas 10 ans mais dans un peu
+[00:44:38] moins de 10 ans ce qui avait remplacé je
+[00:44:40] passe les médiums et cetera, mais ce qui
+[00:44:42] avait quasi remplacé le blog c'était le
+[00:44:44] le le SR Twitter euh qui aujourd'hui n'a
+[00:44:47] plus aucune valeur parce qu'il est même
+[00:44:48] pas mis en avant vis-à-vis de tes de tes
+[00:44:50] propres followers. D'ailleurs même le
+[00:44:52] following n'a plus aucun sens sur
+[00:44:53] Twitter maintenant. Euh et du coup il y
+[00:44:56] a quand même un donc tu as une dilution
+[00:44:59] LinkedIn pareil parce que LinkedIn c'est
+[00:45:01] noyé sur les trucs tu sais. Je sais pas
+[00:45:03] si vous connaissez les il y a un je sais
+[00:45:04] plus un compte qui disait les fous de
+[00:45:06] LinkedIn tu vois.
+[00:45:07] Ah bah je vous conseille LinkedIn
+[00:45:08] Lunatic
+[00:45:11] et puis aussi LinkedIn FR aussi sur
+[00:45:13] Redit. C'était
+[00:45:14] genre j'ai enterré j'étais à
+[00:45:16] l'enterrement de ma mère qui est morte
+[00:45:17] dans mes bras. Voilà ce que j'ai appris
+[00:45:19] sur le business là. Bon mais euh et
+[00:45:22] voilà ce que je me suis dit quand quand
+[00:45:23] elle poussait son dernier souffle. Bon
+[00:45:25] mais
+[00:45:26] donc il y a quand même un sujet de
+[00:45:28] finalement de avant ces plateformes
+[00:45:29] étaient des moyens de de nous de nous
+[00:45:31] pousser un petit peu de de générer de
+[00:45:33] l'audience et de générer
+[00:45:36] de l'engagement. clairement, je sais pas
+[00:45:38] si c'est lié à lia en tout cas
+[00:45:39] clairement il y a un retour au blog
+[00:45:41] moi-même maintenant et je me je je
+[00:45:43] reconsomme peut-être parce qu'il y en a
+[00:45:44] plus en plus je reconsomme de plus en
+[00:45:46] plus des blogs
+[00:45:49] des des blogs et ce qui est bien aussi
+[00:45:51] c'est que ça reste quand même un truc
+[00:45:52] qui est quand même très intemporel euh
+[00:45:55] mais pendant tu vois on va dire 2020
+[00:45:58] entre 2019 2023
+[00:46:01] avait complètement remplacé le blog les
+[00:46:03] gens faisaient des tweet storm puis
+[00:46:05] elles étaient indexées et puis c'est ça
+[00:46:06] qui remontait tu Tu vois là c'est
+[00:46:07] complètement fini.
+[00:46:08] Donc le fameux
+[00:46:10] organisation algorithmique de la donnée
+[00:46:12] Google Search avait promis. Peut-être
+[00:46:13] qu'on va le retrouver grâce aux agents
+[00:46:14] qui vont on stoppe le bullshit, qui s'en
+[00:46:16] fout du SEO et qui vont revenir au
+[00:46:18] contenu pur, originel et intéressant.
+[00:46:20] Oui. Puis ça c'est peut-être un petit
+[00:46:21] peu comme comme souligner JB un petit
+[00:46:24] peu plus résistant aussi au côté c'est
+[00:46:26] vrai
+[00:46:27] instantanéité que Google avait en tout
+[00:46:29] cas
+[00:46:30] pousser des choses récentes avant tout.
+[00:46:32] ce que je comprends dans l'absolu. Mais
+[00:46:35] euh c'est vrai qu'il y a un côté un blog
+[00:46:36] une fois qu'il est fait, il y a eu tout
+[00:46:37] le truc avec médium à l'époque tout le
+[00:46:39] monde faisait les blogs avec médium
+[00:46:41] maintenant al substac euh ce qui est un
+[00:46:43] peu différent mais tu vois médium un
+[00:46:45] jour s'est mis à à faire payer non pas
+[00:46:47] les créateurs
+[00:46:48] mais les lecteurs.
+[00:46:48] Mais les lecteurs. Alors là, bon ben
+[00:46:50] c'est c'était c'était la fin
+[00:46:51] et justement c'est comme comme les IA
+[00:46:53] sont capables d'aller chercher bien dans
+[00:46:54] la long tail, ça te permet justement de
+[00:46:57] refaire sortir et notamment toi tu peux
+[00:46:59] donner du contexte d'aller récupérer et
+[00:47:01] de faire ta recherche dans ta long tail
+[00:47:03] de façon très spécialiste comme tu dis
+[00:47:04] souvent et donc je pense que justement
+[00:47:05] c'est pour ça que c'est ça qu' qu'on
+[00:47:07] voit
+[00:47:08] et c'est tant mieux
+[00:47:09] et et surtout les I sont capables de
+[00:47:11] faire des résumés et donc quand tu vois
+[00:47:14] des des des trucs bullshit he je suis
+[00:47:16] désolé mais en fait bah tu vois que le
+[00:47:18] résumé il est très très très court
+[00:47:20] puisqueen fait c'était que de la
+[00:47:22] l'information redite
+[00:47:24] redite rédite c'est pas mal ça c'est le
+[00:47:26] mec savait pas mais il a fait des jeux
+[00:47:28] de mots en français pas mal pas mal pour
+[00:47:30] finir moi je voulais juste qu'on parle
+[00:47:31] de comment on fait pour exister dans ce
+[00:47:33] monde ce qu' ce que les gens on baptisé
+[00:47:35] le GEO tu vois il y a le SEO le search
+[00:47:36] engine optimization tu as le GEO le
+[00:47:38] generative engine optimization donc
+[00:47:40] c'est le nouveau SEO entre guillemets.
+[00:47:41] Comment exister dans le trafic ? Alors
+[00:47:44] bah il faut faire des interfaces que les
+[00:47:46] bottes comprennent que ils s'en foutent
+[00:47:48] des humains en fait. Ça que les agents
+[00:47:51] que les agents comprennent
+[00:47:52] après c'est comme tout c'est que
+[00:47:54] c'est une c'est une situation qui est
+[00:47:56] tranante dans le sens où tu utilises
+[00:47:59] l'agent jusqu'à ce que l'agent devienne
+[00:48:01] un problème pour toi. Dans je m'explique
+[00:48:04] au début l'agent il l'agent ou
+[00:48:05] d'ailleurs à l'époque Google aussi
+[00:48:08] tuamènes du trafic mais à un moment
+[00:48:10] donné tu en deviens trop dépendant. Donc
+[00:48:12] euh il y a Mais en effet euh dans un
+[00:48:14] monde voilà longtail euh hyper fragmenté
+[00:48:18] par euh par envie, par euh par
+[00:48:20] spécialisation
+[00:48:21] et ben l'agent est un générateur de pas
+[00:48:25] dire de trafic mais en tout cas de euh
+[00:48:28] d'audience, de savoir de machin de de
+[00:48:30] fédération. Euh par contre euh moi je
+[00:48:34] mon avis alors j'en vis pas de ça mais
+[00:48:38] mon avis c'est que avant que ça devienne
+[00:48:40] un problème lui donner le plus
+[00:48:41] d'informations possible et puis après
+[00:48:43] une fois que tu es en tu es en savoir
+[00:48:45] est-ce que c'est foutu ou pas foutu
+[00:48:47] après ça c'est un autre sujet.
+[00:48:49] Alors comment le faire dans dans la
+[00:48:51] vraie vie ? il faut avoir euh des
+[00:48:53] informations qui sont beaucoup plus
+[00:48:54] structurées euh que ce qui a été fait
+[00:48:56] avant euh parce que justement la façon
+[00:49:00] dont est fait la le retrieval est
+[00:49:03] beaucoup plus beaucoup plus beaucoup
+[00:49:06] plus importante. Euh il faut être avoir
+[00:49:08] des termes beaucoup plus techniques ou
+[00:49:10] en tout cas beaucoup plus précis. Donc
+[00:49:12] une structure plus plus définie mais
+[00:49:15] quelque chose qui est qui est beaucoup
+[00:49:16] plus précis parce qu'en fait enfin la
+[00:49:18] remarque est en tant que je je donne à
+[00:49:21] des gens c'est désactiver les le les CSS
+[00:49:25] quand vous allez sur votre site.
+[00:49:26] Ah oui ouais
+[00:49:27] et en fait ça
+[00:49:29] les gens les gens non pourquoi faire ça
+[00:49:31] ? Et en fait, quand tu regardes comment
+[00:49:32] ton site il apparaît sans le design, euh
+[00:49:35] ça te donne pas mal d'informations sur
+[00:49:37] la structure que un bot euh va être
+[00:49:40] capable de faire. Euh
+[00:49:41] après, les bottes, ils ont des trucs
+[00:49:42] pour extraire le texte pour extraire.
+[00:49:44] Mais
+[00:49:44] en effet, si tu peux l'aider, c'est
+[00:49:45] toujours bien. Ouais.
+[00:49:46] Ouais. Mais tu vois la question, c'est
+[00:49:48] comment tu optimises ? Aide-le, fais
+[00:49:50] sortir euh ça sert à rien de faire ce
+[00:49:53] qu'on faisait en SEO. Tu faisais
+[00:49:54] rappeler le même terme tout le temps, tu
+[00:49:56] vois. Tu vois, ça c'était la technique
+[00:49:58] classique du SEO. Ça ça sert à rien
+[00:50:00] parce que euh ton ton IA, elle travaille
+[00:50:02] plutôt par cluster. Donc en fait, c'est
+[00:50:03] plus intéressant d'avoir un terme
+[00:50:05] principal euh et d'avoir euh d'utiliser
+[00:50:07] les termes qui sont sémantiquement
+[00:50:09] justes parce que ça l'IA va euh enfin
+[00:50:12] les tokens vont faire que ça va être ça
+[00:50:14] va ça travaille plus par cluster. Euh
+[00:50:17] qu'est-ce que tu peux faire d'autre ?
+[00:50:19] Euh moins moins de bullshit hein, je
+[00:50:21] suis désolé mais en fait euh et ça
+[00:50:22] de contenu.
+[00:50:23] Ouais.
+[00:50:24] Puis il y a des standards aussi qui sont
+[00:50:25] sortis. Il y a le pour remplacer le
+[00:50:26] robot TXT, il y a ll.txt. XT ou llème
+[00:50:29] text des standards un peu
+[00:50:31] qui ne pas respecter
+[00:50:34] respecter mais de toute façon non mais
+[00:50:35] voilà mais c'est juste pour dire il y a
+[00:50:36] des initiatives euh il y a euh il y a
+[00:50:38] comment structurer la donnée dans son
+[00:50:40] lmt txt mais il y a aussi les serveurs
+[00:50:42] MCP quoi. Il y a un peu cette idée.
+[00:50:44] Alors c'est quoi un serveur MCP ? en ça
+[00:50:46] va me CP, c'est
+[00:50:48] Non, mais dans le Non, non, c'est euh
+[00:50:50] c'est tout simple, c'est que
+[00:50:52] euh un un modèle ou un agent euh tu lui
+[00:50:56] donnes avant de lui poser des questions,
+[00:50:57] tu lui donnes un certain nombre de
+[00:50:59] consignes sur ce qu'il peut faire et
+[00:51:00] comment. Donc, tu lui dis voilà, si tu
+[00:51:02] veux récupérer la météo à Paris, j'ai
+[00:51:04] une une un outil qui s'appelle récupérer
+[00:51:07] la météo et il faut lui donner le nom de
+[00:51:09] la ville. Et donc, tu as un schéma, tu
+[00:51:10] lui expliques comment faire et ça c'est
+[00:51:13] le c'est inséré dans le contexte de la
+[00:51:14] conversation. Euh donc c'est une forme
+[00:51:16] de sachant que tu peux faire ça. Voilà
+[00:51:19] ma question. Quand il décide euh
+[00:51:22] d'appeler ton outil euh bah il l'appelle
+[00:51:24] avec ce que tu lui as demandé ce que tu
+[00:51:26] lui as demandé. Le un serveur MCP c'est
+[00:51:28] une manière d'insérer dans le contexte
+[00:51:30] d'autres outils tout simplement. Donc tu
+[00:51:32] peux très bien
+[00:51:33] c'est un guichet quoi. Quand un agent
+[00:51:35] arrive, il arrive avec une intention, il
+[00:51:37] arrive avec des b je vais te donner un
+[00:51:39] exemple. Tu lui dis bah là je peux faire
+[00:51:41] un serveur MCP euh récupérer la météo.
+[00:51:45] Ça se passe comme ça. Et donc l'idée des
+[00:51:46] MCP c'était de dire que tu pouvais
+[00:51:48] brancher de manière
+[00:51:51] tiers ou de manière un peu one click
+[00:51:53] quoi, des choses qui sont insérées dans
+[00:51:55] le contexte qui viennent agrémenter le
+[00:51:58] le la liste des outils que l'agent peut
+[00:52:00] faire. C'est une standardisation.
+[00:52:03] C'est pas une standardisation. Ouais,
+[00:52:04] c'est une standardisation,
+[00:52:06] tu peux dire c'est une standardisation
+[00:52:09] de comment tu appelles un outil tiers,
+[00:52:13] une API de d'outil tiers
+[00:52:14] parce que c'est donc MCP, c'est Enhropie
+[00:52:16] qui avait lancé modèle contexte
+[00:52:18] protocole qui a été rejoint par Open AI,
+[00:52:20] par Google et par quasi tout le monde.
+[00:52:22] C'est un de facto standard. C'est pas du
+[00:52:23] tout un standard RFC. Voilà.
+[00:52:27] ethi ilent faites votre serveur MCP pour
+[00:52:30] que des agents puissent venir interagir
+[00:52:32] avec vous et le fameux cas c'est du un
+[00:52:34] cas connu c'est le e-commerce si moi je
+[00:52:36] demande à un agent d'aller acheter la
+[00:52:38] dernière version de je sais pas le tome
+[00:52:40] 27 de Saintseya en en japonais
+[00:52:44] ouis
+[00:52:45] il faut qu'il aille sur les sites de
+[00:52:46] commerce standardisé pour des pour des
+[00:52:49] pour des LLM c'est une pay standardisé
+[00:52:50] pour des LLM quoi. Je veux dire à un
+[00:52:52] moment ça je veux dire ça va être
+[00:52:55] quasiment tous les trucs qui font du
+[00:52:56] reste vont être capables de te enfin tu
+[00:52:58] vois tu vas voir un module qui va te
+[00:53:00] faire la génération du MCP qui va bien.
+[00:53:02] Non, après tu as des boîtes qui font
+[00:53:03] Alpic fait ça par exemple, c'est comment
+[00:53:06] on fait euh euh un système pour que bah
+[00:53:09] du coup il y a de la discovery et que du
+[00:53:10] coup le je sais pas il sait que il y a
+[00:53:13] Booking et puis il découvre que Booking
+[00:53:16] a un agent MCP et donc du coup il va
+[00:53:18] aller autodiscover parce que tu as quand
+[00:53:20] même à côté ce qui a été entraîné et et
+[00:53:23] le futur et comment tu futur proof et
+[00:53:24] comment tu résoises le truc. Mais
+[00:53:27] parce que là c'est quand même la guerre
+[00:53:27] des protocoles. Enfin, il y a un million
+[00:53:29] de protocoles qui sortent mais il y a
+[00:53:31] Google qui a sorti à tout à agent to
+[00:53:34] agent. Comment que deux agents puissent
+[00:53:36] tu veux un secret ? Tu vas en avoir
+[00:53:37] quatre des protocol
+[00:53:40] ACP IBM avait sorti un truc aussi mais
+[00:53:42] il y a A2P agent to payments pour
+[00:53:45] pouvoir faire du paiement.
+[00:53:46] De toute façon tout ça
+[00:53:47] c'est j'ai bonjour au lieu de faire des
+[00:53:49] API j'ai fait les API pour que mes LLM
+[00:53:52] fonctionnent. tu peux l'appeler comme tu
+[00:53:53] veux. Tout le monde enfin tu vois, tu
+[00:53:55] veux voir agent to et là tu peux mettre
+[00:53:57] à peu près l'intégralité des trucs.
+[00:53:59] C'est enfin c'est pas une enfin c'est
+[00:54:01] pas une révolution. Il faut arrêter euh
+[00:54:03] il faut arrêter de dire que c'est
+[00:54:04] incroyable euh et surtout faut arrêter
+[00:54:06] de faire croire aux gens que c'est très
+[00:54:07] compliqué faire un faire une
+[00:54:10] Non mais par contre c'est très pratique
+[00:54:11] tu vois. Moi moi typiquement
+[00:54:13] ouais mais si tu as bien conçu ton API
+[00:54:16] de façon de métier.
+[00:54:17] Non parce que en fait c'est c'est un peu
+[00:54:18] différent. Moi je te donne un exemple.
+[00:54:20] J'ai euh il y a des gens alors je m'en
+[00:54:22] suis pas servi pour des raisons que vous
+[00:54:24] allez comprendre mais par exemple il y a
+[00:54:26] des gens qui ont fait un serveur MCP
+[00:54:27] pour IDA Pro. Euh pour ceux qui
+[00:54:29] connaissent pas IDA Pro c'est un
+[00:54:30] logiciel de reverse engineering donc
+[00:54:31] pour déciler des programmes.
+[00:54:32] Il faut utiliser Guidra
+[00:54:33] et donc ouais ou GIDR bah il y en a un
+[00:54:35] aussi pour Guidra je crois. Et donc
+[00:54:36] l'idée c'est de dire bah en fait le LLM
+[00:54:39] il comprend vachement bien des fois il
+[00:54:41] arrive à désofusquer le code mais on
+[00:54:44] peut pas lui donner tu vois des
+[00:54:45] centaines de de mégabes de d'assembleur
+[00:54:47] donc on va lui permettre d'interagir et
+[00:54:49] donc d'aller chercher machin ça c'est
+[00:54:51] super efficace tu vois après comment
+[00:54:53] c'est fait bah en fait le fait que ça
+[00:54:55] s'appelle MCP en fait c'est c'est juste
+[00:54:56] du A qu'on lui dit tiens bah va chercher
+[00:54:58] l'info. Tu vois voilà un tool qui permet
+[00:55:00] de de creuser de chercher des fichiers
+[00:55:02] d'écrire des fas une appille à Gidra
+[00:55:04] quoi. Oui, mais ce qui est sympa, c'est
+[00:55:05] que en fait dans la partie MCP
+[00:55:08] euh au-delà du sans parler du protocole,
+[00:55:10] ce que j'aime bien c'est la
+[00:55:11] composabilité, c'est que du coup bah une
+[00:55:13] fois que alors il y a plein de problèmes
+[00:55:14] avec MCP évidemment euh enfin évidemment
+[00:55:17] c'est si on savait pas, il y a plein de
+[00:55:18] problèm plein de problèmes de sécurité
+[00:55:20] notamment. Enfin voilà, faut que la pays
+[00:55:21] soit hypercus et ça aussi c'est une une
+[00:55:24] haut thèse de de que moi je défends
+[00:55:25] énormément, c'est que le futur est
+[00:55:26] composable. En tout cas, le futur doit
+[00:55:28] être composable et donc la
+[00:55:29] composabilité, moi c'est ça que j'aime
+[00:55:30] beaucoup.
+[00:55:32] J'aime beaucoup là-dedans. En tout cas,
+[00:55:33] je pense que c'est ce qu'il faut
+[00:55:34] encourager
+[00:55:34] le fameux Yops. Mais donc juste pour
+[00:55:36] vous en terme de faisabilité parce que
+[00:55:38] il y a aussi les enjeux de sécurité
+[00:55:40] quand ils envoient des OTP quand Non
+[00:55:41] mais ce que je veux dire quand un site
+[00:55:43] maintenant il reconnaît à un agent, il
+[00:55:44] surtout il le bloque, il le laisse pas.
+[00:55:45] Donc c'est pour ça que les serveurs MCP
+[00:55:46] sont là, c'est pour laisser une porte
+[00:55:47] d'entrée un peu autorisée. Mais moi j'ai
+[00:55:49] juste une question pour vous. Quand
+[00:55:51] est-ce que voilà, bah tu t'as dit le le
+[00:55:53] voyage mais quand est-ce que je pourrais
+[00:55:54] acheter un truc sur Amazon ou sur le
+[00:55:56] Boncoin ou sur lashtag.fr fr avec full
+[00:55:59] agent année
+[00:55:59] sans me demander le l'autorisation de
+[00:56:01] paiement cette année
+[00:56:02] à cette année même les banques, tu
+[00:56:03] penses pas qu'elles vont dire non non
+[00:56:04] non
+[00:56:06] mais pas
+[00:56:07] full full agent
+[00:56:08] oui mais c'est c'est l'approche qu'on
+[00:56:10] open c'est que tu Amazon n'autorisera
+[00:56:12] jamais ça sans que ça passe par eux
+[00:56:14] entendu Amazon s'il se branche derrière
+[00:56:17] Open euh ou derrière Chat GPT j'imagine
+[00:56:20] bien qu'il y aura un partenariat machin
+[00:56:22] et cetera mais par contre que Open je
+[00:56:25] sais pas il ont leur browser et que le
+[00:56:27] brower fasse les tâches jusqu'à ce
+[00:56:29] qu'Amazon dise eh e hein tu vois euh ça
+[00:56:33] va en train de se passer en train de se
+[00:56:35] passer hein t tous les agents enfin tous
+[00:56:37] les browsers sont en train de se dire
+[00:56:38] est-ce que je mets pas justement un
+[00:56:39] contexte
+[00:56:42] llm
+[00:56:42] mais c'est une manière de c'est une
+[00:56:44] manière de je pense de de bypasser le
+[00:56:46] truc en disant on va pousser le problème
+[00:56:48] et pourquoi Amazon dirait non tu vois
+[00:56:49] Amazon ils ont le one click buy hein
+[00:56:51] c'estàd que tu arrives tu as un agent
+[00:56:53] connecté ton compte Amazon il te pousse
+[00:56:55] des produits et surtout C'est le moi
+[00:56:57] l'exemple que je donne beaucoup, c'est
+[00:56:58] l'exemple de CarPlay. Tu vois si tu
+[00:57:00] regardes si vous connaissez pas CarPlay
+[00:57:02] 2, CarPlay 2, ça peut remplacer toute
+[00:57:04] l'U d'une voiture.
+[00:57:06] Ouais, mais c'est
+[00:57:07] toutes les constructeurs sont en train
+[00:57:08] de l'enlever. Pas CarPlay 2. Carplay
+[00:57:10] parce qu'à un moment donné, en fait
+[00:57:11] l'interface de la voiture, ça fait
+[00:57:12] partie de la voiture. Et donc, est-ce
+[00:57:14] que tu vas déléguer, tu peux te
+[00:57:15] permettre de déléguer l'interface de la
+[00:57:17] voiture euh qui est un truc qui est
+[00:57:18] maintenant quasi central, hein,
+[00:57:20] l'expérience de la voiture euh bah à
+[00:57:23] Apple. Et donc typ Tesla n'ont jamais
+[00:57:25] intégré. Je crois que c'est Volvo qui
+[00:57:27] est en train de l'enlever qui
+[00:57:28] Ouais, sauf que Volvo, ils vont ils sont
+[00:57:30] full Google Automotive donc ils font ils
+[00:57:33] vont à l'autre côté.
+[00:57:33] Oui, mais en fait ou même par exemple
+[00:57:35] Mercedes, Mercedes dans les dans les
+[00:57:37] Mercedes quand tu quand tu regardes
+[00:57:39] CarPlay par exemple, c'est une
+[00:57:40] expérience qui est réduite c'estàd que
+[00:57:42] c'est dans une fenêtre, c'est pas full
+[00:57:43] screen et personne n'a jamais poussé.
+[00:57:45] Volvo a fait la démo de CarPlay 2 où
+[00:57:47] carrément ça remplace l'omètre, enfin
+[00:57:49] tout quoi, tu vois.
+[00:57:51] C'est c'est la balance pour moi qui est
+[00:57:53] qui est qui est compliquée. Est-ce que
+[00:57:54] un un Amazon va dire "J'accepte
+[00:57:57] maintenant parce que Amazon aujourd'hui
+[00:57:58] c'est eux qui ont les les yeux.
+[00:58:01] J'accepte de me mettre derrière
+[00:58:02] quelqu'un sur l'hôtel de la croissance
+[00:58:04] qui pourra pas pousser mes produits."
+[00:58:06] Donc après, c'est peut-être ce que ils
+[00:58:07] vont pousser bientôt là les les les pubs
+[00:58:10] chat GPT.
+[00:58:11] Pour moi, c'est pour moi, c'est pas
+[00:58:13] clair. Est-ce qu'Amazon par contre
+[00:58:14] aurait peut-être son propre modèle ou ça
+[00:58:17] pose la question d'en gros qui capte les
+[00:58:20] derniers kilomètres vers l'interface
+[00:58:21] utilisateur et c'est pour ça bah
+[00:58:22] dernière question mais sur les
+[00:58:24] browsersia donc comètete perplexity
+[00:58:28] comète Atlas de chat GPT
+[00:58:29] Google Chrome qui a quand même G mini
+[00:58:32] Firefox AR mais
+[00:58:34] vous vous avez testé mais un full
+[00:58:36] browser
+[00:58:36] non mais là en fait là le le game
+[00:58:38] là-dessus si on vraiment làdessus le
+[00:58:39] game il est plié par Google c'est c'est
+[00:58:41] enfin le problème c'est que même si tu
+[00:58:44] es feature parity,
+[00:58:46] il y a un sujet de distribution et un
+[00:58:48] sujet d'échelle. C'estàd que même si tu
+[00:58:49] as la distribution de chat GPT,
+[00:58:51] si demain tu as tous les utilisateurs de
+[00:58:53] Chrome qui passent euh au au au browser
+[00:58:56] chat GPT, bah Chat GPT n'a pas
+[00:58:58] l'infrastructure pour répondre à ça.
+[00:59:00] Et surtout ça leur coûte de l'argent.
+[00:59:01] C'estàd qu'en fait ce qu'il faut quand
+[00:59:02] même pour pour moi Google ils ont les
+[00:59:05] données, ils sont leurs ont leur voilà,
+[00:59:09] ils ont leur comput qui fait que leur
+[00:59:10] comput leur token leur coûte vraiment
+[00:59:12] beaucoup moins cher que que un or de
+[00:59:13] grandeur que 10 fois moins que que Open
+[00:59:17] et en plus ils ont les produits donc ils
+[00:59:19] ont ils ont tout quoi
+[00:59:20] parce que moi j'ai testé une fois chat
+[00:59:21] GPT Atlas alors il te demande un
+[00:59:22] milliard d'autorisation accès à tout ce
+[00:59:24] que toute ta vie tout ton ordinateur tu
+[00:59:27] vois c'est quand même c'est quand même
+[00:59:28] chaud mais quand tu lui demandes
+[00:59:29] d'exécuter des trucs et d'avoir un agent
+[00:59:31] qui qui va chercher des trucs à acheter
+[00:59:33] et tout. Franchement, ça te fait tout le
+[00:59:35] boulot. Après, ils sont souvent arrêtés
+[00:59:37] via des capcha donc, il faut aller
+[00:59:39] l'aider à fait au capcha à chaque fois.
+[00:59:40] Oui, mais je pense que je pense qu'ils
+[00:59:41] ont mis un truc parce que les bottes qui
+[00:59:43] solvent les capcha, enfin les les LM ou
+[00:59:45] les trucs comme ça, ça se fait
+[00:59:47] maintenant. Euh mais par contre, il y a
+[00:59:49] quand même un un un sujet d'échelle.
+[00:59:51] Sais, c'est le problème des mytilles de
+[00:59:52] McDonald's. Je sais pas si pour ceux qui
+[00:59:54] connaissent un petit peu l'histoire,
+[00:59:55] mais euh McDonald's voulait faire un
+[00:59:56] milhake au Mytill et ils ont fait les
+[00:59:59] règles de 3 que s'il devait bah le
+[01:00:01] faire,
+[01:00:03] ils achèteraient toutes les mytilles des
+[01:00:04] États-Unis. Donc ça s'est pas fait.
+[01:00:06] Alors du coup, il y a toujours gens qui
+[01:00:07] dit "Oui, ils sont même pas capables de
+[01:00:08] faire un mecheck et tout." Donc il y a
+[01:00:10] quand même un effet d'échelle. Là, c'est
+[01:00:11] quand même assez colossal dans le cas de
+[01:00:13] Chrome de mettre directement G. En plus
+[01:00:16] gratos, hein, c'est quand même au-delà
+[01:00:18] du gratos, il y a un sujet quand même
+[01:00:20] d'échelle qui est colossal. Google a la
+[01:00:22] distribution en tout cas sur sur le web.
+[01:00:25] Donc c'est une manière aussi de
+[01:00:27] compenser le fait que de dire que si
+[01:00:28] c'est mon si c'est mon browser web qui
+[01:00:30] va sur Amazon et qui achète pour moi
+[01:00:32] vis-à-vis d'Amazon, je suis un The
+[01:00:34] Clear. C'est l'utilisateur qui a décidé.
+[01:00:35] Ouais. Non mais je je vois je vois. Bah
+[01:00:37] écoutez euh est-ce que ça va être
+[01:00:40] l'année des agents ? On va voir. Ça va
+[01:00:42] être assez compliqué. En tout cas Paris
+[01:00:44] retenu hein ton un de tes prochains
+[01:00:45] voyages intégralement full agent. On
+[01:00:48] veut la démo, on veut voir.
+[01:00:49] Mais en tout cas, c'est quand même c'est
+[01:00:50] quand même chouette. Euh il se passe
+[01:00:52] plein de trucs. Euh il y a une moi je me
+[01:00:55] retrouve un peu dans tu vois le début du
+[01:00:57] pas du cloud mais tu vois, il y a tu
+[01:00:59] sens qu'il y a quelque chose qui je
+[01:01:00] trouve ça plus rigolo que le cloud. Non,
+[01:01:01] je suis désolé et et pourtant j'étais
+[01:01:03] j'ai passé mon temps chez Skalway, chez
+[01:01:05] Shadow et cetera mais je trouve que
+[01:01:06] quand même c'est plus rigolo early days
+[01:01:08] tu vois et
+[01:01:08] c'est plus rigolo parce que c'est dans
+[01:01:09] les mains des utilisateurs des humains
+[01:01:11] normaux et pas juste des geeks.
+[01:01:12] En gros, tu as la moitié qui dit "Ah
+[01:01:14] c'est foutu, tout a déjà été fait, il y
+[01:01:16] a plus rien à faire." tu as l'autre
+[01:01:17] moitié qui dit au contraire il y a tout
+[01:01:19] à faire auudessus de ce mais ce qui est
+[01:01:20] important c'est que l'importance du
+[01:01:22] modèle va être de moins en moins
+[01:01:24] importante. Euh le la technologie de
+[01:01:27] fait de l'IA va être de moins en moins
+[01:01:29] importante pour touses ces tâches et
+[01:01:30] l'important c'est le réseau, c'est la
+[01:01:32] connectivité, c'est les API, c'est tout
+[01:01:34] ce qui est je veux dire composabilité
+[01:01:36] pour m'appeler Steve
+[01:01:38] et voilà et surtout après tes agents, je
+[01:01:40] pourrais leur parler.
+[01:01:41] Moi ce que je peux vous dire en tout cas
+[01:01:42] c'est que c'est clair pour personne et
+[01:01:45] quand je dis personne c'est avec un
+[01:01:46] grand P.
+[01:01:47] euh pour avoir ouvert le capot de pas
+[01:01:48] mal d'endroits de par mon métier quoi.
+[01:01:51] C'est clair pour personne comment la
+[01:01:53] stack de valeur va être distribuée. Tout
+[01:01:55] le monde cherche, ça c'est certain. Donc
+[01:01:57] et la deuxième chose c'est que quand on
+[01:01:59] ouvre le capot, on voit plus de scotch
+[01:02:01] euh que de tuyaux, hein, je peux vous
+[01:02:02] dire, et d'engrenage. Donc en fait
+[01:02:04] l'opportunité, elle est elle est là.
+[01:02:06] C'est archi c'est même pas vert si tu
+[01:02:09] veux. C'est c'est il y a peut-être un
+[01:02:11] brun ou deux qui est sorti et donc bah
+[01:02:13] du coup c'est pas pour rien que ça bouge
+[01:02:14] de fou. Mais en tout cas euh parce qu'on
+[01:02:17] entend des fois voilà euh ça y est plié
+[01:02:18] machin. Ah non pas du tout.
+[01:02:20] C'est pas du tout plié et et les
+[01:02:21] vainqueurs sont pas forcément ce auquel
+[01:02:23] les gens pensent. Ouais.
+[01:02:25] Moi je pense qu'il y a il va avoir ce
+[01:02:27] que je disais un petit peu une sorte de
+[01:02:29] de alors les gens veulent veulent dire
+[01:02:31] de la buliia mais je pense qu'il va
+[01:02:32] avoir une certaine contraction sur les
+[01:02:34] les entreprises actuelles de l'IA parce
+[01:02:35] que les gens qui vont se détacher sont
+[01:02:37] clairement pas forcément ce qu'on a
+[01:02:39] déjà. On connaît peut-être pas encore le
+[01:02:40] vrai gagnant de toute façon.
+[01:02:41] Mais c'est comme tout c'est c'est comme
+[01:02:43] tout. c'est tu as le côté un peu group,
+[01:02:47] je fais plus de ce que les autres font.
+[01:02:49] Il y a des chances que en tout cas
+[01:02:50] l'histoire nous raconte qu'à chaque fois
+[01:02:51] ceuxlà il souffrent pour ceux qui
+[01:02:53] arrivent à survivre. Donc l'idée c'est
+[01:02:55] d'être assez gros pour survivre quand ça
+[01:02:56] arrive. Euh et puis tu as ceux qui qui
+[01:03:00] font des choses des fois un petit peu
+[01:03:01] contre-courant. Euh mais quand tu es,
+[01:03:04] j'ai envie de te dire il y a il y a pas
+[01:03:05] grand-chose hein. Si tu es si la
+[01:03:07] physique est d'accord avec toi et que
+[01:03:08] les maths sont d'accord avec toi, bon
+[01:03:10] globalement euh tu es en meilleure
+[01:03:12] position que si euh la vibe Twitter est
+[01:03:15] d'accord avec toi. Mais bon ben écoutez,
+[01:03:17] c'était à la French sur les agents et le
+[01:03:19] web agentique. On espère que ça vous a
+[01:03:20] plu. N'hésitez pas à si vous voulez
+[01:03:23] battre le défi de JB, c'est-à-dire de
+[01:03:26] faire une une commande de billets
+[01:03:28] d'avion directement full agent. Tout le
+[01:03:30] voyage,
+[01:03:30] tout le voyage, tout le voyage. Et si
+[01:03:32] vous voulez faire avant lui, mettez-le
+[01:03:33] en commentaire, mettez la vidéo, on ira
+[01:03:35] voir et on ira commenter. Puis peut-être
+[01:03:36] qu'on la mettra avant, on la comparera à
+[01:03:38] la tienne. Si vous avez aimé l'épisode,
+[01:03:40] n'hésitez pas à vous abonner, à mettre
+[01:03:42] un pouce bleu, à regarder les autres
+[01:03:43] vidéos qui sont complémentaires à
+[01:03:45] celle-là sur ce sujet. C'était à la
+[01:03:47] French avec Steve Morin, Jean-Baptiste
+[01:03:49] Kempf. À la semaine prochaine.
+[01:03:50] Salut.
+[01:03:51] Tu aimes d'autant voyager là ? Tu
+[01:03:53] euh là les prochains là, c'est
+[01:03:55] Bruxelles.
+[01:03:55] Bruxelles pour le FDM. Et en fait avant
+[01:03:58] parce qu'il y a tout le travail sur la
+[01:03:59] European Open Source Academy, les remise
+[01:04:01] des prix.
+[01:04:02] Oh ! Ah ! Les remise de prix !
+[01:04:04] Fait deux to pendant le FDM.
+[01:04:05] Tu as fait des talk sur quoi ?
+[01:04:06] Je sais pas. Un sur VLC FFMPEG on a un
+[01:04:09] peu toutes les bibliothèques open source
+[01:04:11] et un sur le portage de VLCrage
+[01:04:15] automatique sur Risk 5.
+[01:04:17] L'année dernière au F Dem j'étais
+[01:04:18] speaker et il y avait la queue dans la
+[01:04:20] room et j'essayie de rentrer et il y a
+[01:04:22] un mec qui me fait "Tu rentres pas, tu
+[01:04:25] rentres pas, tu vois derrière, tu vois
+[01:04:26] ?" Et je dis mais il me laisse pas
+[01:04:28] parler, tu vois. Il fait non non, tu
+[01:04:29] fais la queue hein, avec ta boxe. Mais
+[01:04:31] mais je suis speaker la rentrer au
+[01:04:34] prochain. Oh pardon pardon pardon.

@@ -1,0 +1,3182 @@
+La dérive idéologique de la Tech (Dark Enlightenment & GAFAM)
+https://www.youtube.com/watch?v=PdhUYxwd1Og
+
+[00:00:00] Bonjour à toutes et à tous et bienvenue
+[00:00:01] dans la French. Aujourd'hui, on va se
+[00:00:03] poser une question autour du mythe de la
+[00:00:05] tech. La tech est-elle ? La tech
+[00:00:07] crée-t-elle une politique et une
+[00:00:08] structure qui nous ? Parce que loin des
+[00:00:10] licornes et du profit à tout prix, il
+[00:00:12] existe en France un bastion de
+[00:00:13] résistance intellectuelle qui est le
+[00:00:15] centre Internet et société. Ce
+[00:00:17] laboratoire du CNRS a pour mission de
+[00:00:19] repenser le numérique comme un bien
+[00:00:20] commun plutôt que comme un produit.
+[00:00:22] Alors, entre réglementation de l'IA,
+[00:00:24] protection de nos libertés et leur
+[00:00:26] projet Riposte, on plonge aujourd'hui
+[00:00:28] avec eux dans cette riposte
+[00:00:29] intellectuelle qui remet le progrès
+[00:00:31] humaniste au cœur du code. Alors,
+[00:00:33] attachez vos ceintures, on passe le
+[00:00:35] numérique français au scanner et tout ça
+[00:00:37] à la French.
+[00:00:54] On est très heureux aujourd'hui de
+[00:00:55] recevoir deux chercheurs qui sont
+[00:00:57] extrêmement pertinents sur leur sujet et
+[00:00:58] qui sont à la pointe et qui viennent de
+[00:00:59] sortir deux livres sur l'enjeu culturel
+[00:01:01] de la tech. Ces deux chercheurs sont
+[00:01:03] Francesca et Olivier.
+[00:01:10] Bienvenue.
+[00:01:11] Salut.
+[00:01:12] Salut.
+[00:01:12] Comment ça ? Tout s'est bien passé pour
+[00:01:14] ? Nickel. On vous reçoit parce que il y
+[00:01:17] a quelques semaines, partout, on a vu
+[00:01:20] le le blog Riposte. On dit Reposte ou
+[00:01:23] Riposte ? Je sais pas comment on dit.
+[00:01:25] Mais comme tu veux, je pense.
+[00:01:26] C'est c'est auto-référencé. C'est celui
+[00:01:28] qui l'écrit
+[00:01:29] [rires]
+[00:01:29] C'est l'appréciation du lecteur. Avec
+[00:01:31] une direction artistique hyper sympa et
+[00:01:32] tout. Donc, on on va en parler.
+[00:01:34] Mais pour pour les auditeurs, est-ce que
+[00:01:36] vous pouvez nous en dire un peu plus sur
+[00:01:37] justement vos recherches et un peu c'est
+[00:01:39] quoi vos vos sujets de ?
+[00:01:40] Alors, moi je suis
+[00:01:43] une spécialiste de la gouvernance de
+[00:01:44] l'Internet. J'ai commencé en regardant
+[00:01:47] les institutions qui ont été créées pour
+[00:01:50] s'occuper de ces questions de voilà,
+[00:01:52] pouvoir sur Internet et sur ses
+[00:01:54] composantes.
+[00:01:55] Et de plus en plus, j'ai j'ai fini par
+[00:01:58] m'intéresser aux architectures
+[00:01:59] techniques et aux infrastructures
+[00:02:01] techniques comme outil de pouvoir. Donc
+[00:02:04] on on pourra sans doute en reparler mais
+[00:02:06] voilà, je suis intéressée à comment
+[00:02:08] différents acteurs inscrivent dans la
+[00:02:10] technique
+[00:02:12] des valeurs, des des enjeux de pouvoir,
+[00:02:14] des équilibres de pouvoir.
+[00:02:15] Donc on va en parler mais c'est aussi
+[00:02:16] bien le chiffrement, c'est aussi bien
+[00:02:18] les protocoles TCP/IP, tout le le fait
+[00:02:21] divers ActivityPub et tous ces tous ces
+[00:02:23] protocoles là, quoi.
+[00:02:25] ?
+[00:02:26] jusqu'à voilà des des architectures très
+[00:02:30] des infrastructures très matérielles
+[00:02:31] comme voilà, comment est-ce qu'on pose
+[00:02:33] un câble à un endroit plutôt qu'un
+[00:02:34] autre, qui qui a un contrôle dessus.
+[00:02:36] ah d'accord, d'accord. Ah oui, oui, bah
+[00:02:38] oui. Oui. Oui, oui, bah oui. Donc selon
+[00:02:39] où on met le câble sous-marin, il peut y
+[00:02:41] avoir un enjeu d'accord.
+[00:02:42] Oui, surtout qui est derrière et qui a
+[00:02:43] payé l'argent pour le l'installer à tel
+[00:02:46] endroit et qui a du contrôle sur les
+[00:02:48] données qui passent dedans.
+[00:02:49] Et ben écoute, on va en parler, je te
+[00:02:50] remercie. Puis toi Olivier, toi aussi tu
+[00:02:52] es connu sur tes sujets.
+[00:02:53] Euh
+[00:02:55] pas tant mais
+[00:02:56] [rires]
+[00:02:56] Les les vrais savent.
+[00:02:57] parents en tout cas. Non, je suis je
+[00:02:59] suis sociologue au CNRS et je travaille
+[00:03:00] sur la tech.
+[00:03:01] A l'origine, je travaillais sur la
+[00:03:02] culture,
+[00:03:04] surtout les industries culturelles et
+[00:03:05] créatives, leur leur organisation, leur
+[00:03:07] économie, leur sociologie et
+[00:03:09] progressivement ça m'a amené à
+[00:03:10] travailler sur la tech et principalement
+[00:03:13] la Silicon Valley.
+[00:03:15] Et puis maintenant, étant donné
+[00:03:16] l'évolution de la Silicon Valley, je
+[00:03:17] travaille de plus en plus sur les
+[00:03:18] relations avec le l'univers politique.
+[00:03:21] Et le switch, tu l'as fait parce que le
+[00:03:24] média est devenu de plus en plus tech ou
+[00:03:27] c'est juste un moment Enfin, ça a été
+[00:03:28] naturel, comment tu as fait le ?
+[00:03:30] Ouais, dans nos carrières
+[00:03:31] universitaires, il y en a vraiment
+[00:03:32] naturel mais disons que
+[00:03:34] j'avais beaucoup travaillé sur le le
+[00:03:36] cinéma, l'industrie du cinéma.
+[00:03:37] Et et quand j'arrivais un peu au terme
+[00:03:40] de ce travail-là, c'était l'arrivée de
+[00:03:41] Netflix en France.
+[00:03:43] Et du coup, c'était un peu naturel que
+[00:03:46] je m'oriente vers cet objet-là et je me
+[00:03:47] suis retrouvé dans la Silicon Valley et
+[00:03:48] là j'ai découvert
+[00:03:50] euh tout le le le le le charme et la
+[00:03:52] brutalité de de cet univers le charme
+[00:03:55] parce que c'est un univers
+[00:03:57] qui est qui est assez ouvert ouvert quoi
+[00:04:00] on peut on peut y aller il y a priori
+[00:04:01] assez peu de barrière à l'entrée
+[00:04:03] pour l'instant
+[00:04:03] et et alors la deuxième partie c'est que
+[00:04:06] et derrière on peut prendre facilement
+[00:04:07] des des murs et plusieurs
+[00:04:09] alors oui on va peut-être en reparler
+[00:04:11] mais et en l'occurrence quand je suis
+[00:04:13] arrivé là-bas j'ai envoyé des mails je
+[00:04:15] suis allé sur site et j'ai eu absolument
+[00:04:17] aucune réponse et donc j'ai je me suis
+[00:04:20] dit que il allait falloir que je trouve
+[00:04:21] d'autres solutions pour
+[00:04:22] continuer à travailler
+[00:04:24] et ben écoute on va parler sur ce sujet
+[00:04:25] qu'on va essayer de de de d'assembler
+[00:04:27] comme il faut
+[00:04:28] mais juste pour un peu donner un peu de
+[00:04:29] contexte donc vous vous travaillez au
+[00:04:31] CIS c'est ça centre enfin comment dire
+[00:04:33] CIS
+[00:04:33] c'est centre internet et société
+[00:04:35] que tu as créé enfin tu as créé cette
+[00:04:36] unité de recherche c'est ça
+[00:04:38] oui alors j'étais co-fondatrice de de
+[00:04:40] l'unité il y a désormais 7 ans avec la
+[00:04:43] genèse et tout plutôt 8
+[00:04:45] et alors c'est un c'est un laboratoire
+[00:04:47] du du CNRS
+[00:04:49] et il on co-pilote anime par ailleurs un
+[00:04:54] réseau de recherche
+[00:04:56] qui est compte près de 800 membres
+[00:04:57] désormais et ça c'est beaucoup plus
+[00:04:59] distribué en France et dans la
+[00:05:02] francophonie voilà
+[00:05:02] et c'est c'est une unité pure CNRS ou
+[00:05:05] c'est une
+[00:05:06] pure CNRS on est on est relativement
+[00:05:08] relativement une
+[00:05:10] bête rare désormais
+[00:05:12] on a que des agents CNRS et voilà et
+[00:05:14] donc c'était Mélanie Dulong de Rosnay et
+[00:05:16] moi qui avons commencé l'aventure et
+[00:05:18] puis
+[00:05:20] des collègues comme Olivier nous ont
+[00:05:21] rejoint
+[00:05:22] très peu après et voilà maintenant
+[00:05:25] c'était une volonté d'être pure CNRS ou
+[00:05:27] c'est juste comme ça ou il y avait pas
+[00:05:28] beaucoup d'universités qui sont sur ce
+[00:05:29] sujet
+[00:05:30] c'était une volonté d'être pure CNRS
+[00:05:32] c'est parce que justement on voulait
+[00:05:33] créer le réseau de recherche avec et on
+[00:05:36] avait pas forcément
+[00:05:38] soit c'était ça soit on créait un
+[00:05:40] laboratoire avec une autre co-tutelle en
+[00:05:42] particulier
+[00:05:43] et voilà on a vu que quand même les
+[00:05:45] collègues étaient bien trop distribués
+[00:05:47] dans dans une variété de
+[00:05:49] d'autres institutions, ça valait mieux
+[00:05:52] d'avoir une petite unité que CNRS qui
+[00:05:55] pilotait quelque chose de distribué,
+[00:05:56] voilà.
+[00:05:57] Et donc le Centre Internet et Société,
+[00:05:58] je vous invite à aller voir hein,
+[00:05:59] franchement alors vos articles sont
+[00:06:00] assez
+[00:06:02] profonds sur les sujets tech, mais vous
+[00:06:05] avez sur aussi une initiative de
+[00:06:07] vulgarisation, hein, c'est ça qui
+[00:06:09] s'appelle Repost ou Repost. La comme je
+[00:06:12] disais la direction artistique, elle est
+[00:06:14] assez sympa, c'est vraiment écran noir,
+[00:06:16] écrit en vert, underscore, tu vois
+[00:06:17] Repost underscore. Et puis il y a mis en
+[00:06:19] lui lire Repost ou Repost et c'est cool.
+[00:06:20] Et et ça c'est donc une initiative de
+[00:06:23] Charline Zetoun.
+[00:06:23] Tout à fait, qui voilà, on a eu la
+[00:06:25] chance de d'avoir Charline nous
+[00:06:28] rejoindre euh
+[00:06:30] il y a un an, je crois qu'on va bientôt
+[00:06:31] fêter son sa première année
+[00:06:34] au CIS et
+[00:06:36] voilà, donc elle nous a rejoint comme
+[00:06:37] responsable science société et vraiment
+[00:06:39] son projet phare depuis
+[00:06:42] depuis bah très peu après qu'elle
+[00:06:44] qu'elle est arrivée, ça a été de de
+[00:06:46] mettre en place ce ce ce site,
+[00:06:49] ce blog
+[00:06:50] qui
+[00:06:51] voilà, désormais a quelques quelques
+[00:06:53] mois de de vie et qui commence à être
+[00:06:56] reconnu comme voilà, une ressource
+[00:06:58] intéressante.
+[00:06:59] Bah écoute, il est su il a été
+[00:07:00] suffisamment vu, un coucou à Charline si
+[00:07:01] elle nous voit ici
+[00:07:03] donc donc voilà.
+[00:07:04] Moi moi justement, je voulais qu'on
+[00:07:05] rentre un peu dans le sujet de vos
+[00:07:06] recherches parce que vous êtes souvent
+[00:07:08] invités séparément où on a l'opportunité
+[00:07:09] de vous avoir tous les deux en même
+[00:07:10] temps et pour la combinatoire de de vos
+[00:07:12] idées.
+[00:07:13] Moi je voulais démarrer un peu par un un
+[00:07:15] premier sujet, c'est dans ton livre
+[00:07:16] alors que je je vais ici montrer ici la
+[00:07:18] tech donc ça c'est la version
+[00:07:19] anglophone, hein, tu avais sorti une
+[00:07:20] version francophone la version
+[00:07:21] anglophone elle est augmentée.
+[00:07:23] Tu refais un peu l'histoire de la tech
+[00:07:25] dans la dans dans la Californie en
+[00:07:27] Silicon Valley.
+[00:07:28] Mais l'idée c'est qu'aujourd'hui on
+[00:07:29] arrive aux lumières sombres, enfin le
+[00:07:31] dark enlightenment, hein, tu vois
+[00:07:33] il y a un mouvement qui qui qui a un peu
+[00:07:34] changé de côté.
+[00:07:36] Comment est-ce que tu décrirais
+[00:07:37] alors il y a tout un livre pour ceux qui
+[00:07:39] s'intéressent qui veulent
+[00:07:41] le longtemps, mais comment est-ce que tu
+[00:07:42] décrirais un peu ce qui s'est passé,
+[00:07:44] comment on a pu arriver du mouvement
+[00:07:45] hippie au mouvement des des
+[00:07:46] néo-réactionnaires ?
+[00:07:48] Euh ouais bah vaste question euh et en
+[00:07:51] fait je suis pas je suis pas
+[00:07:52] complètement d'accord euh avec tout le
+[00:07:55] respect que je te dois Amélie, euh je
+[00:07:57] suis pas complètement d'accord avec le
+[00:07:58] [rires]
+[00:07:58] On est là pour pas d'accord.
+[00:07:58] Ouais mais après on est là pour euh Non
+[00:07:59] non non mais c'est une manière de dire
+[00:08:01] euh
+[00:08:01] effectivement un peu dominante de
+[00:08:02] présenter les choses euh ou l'histoire
+[00:08:05] de la Silicon Valley en fait euh
+[00:08:08] euh le le le développement des nouvelles
+[00:08:10] technologies euh dans cet endroit du
+[00:08:11] monde, le nord de la Californie, elle a
+[00:08:13] commencé bien avant euh les hippies et
+[00:08:15] c'est vrai qu'on a on l'a un peu
+[00:08:16] identifié, on a un peu calqué
+[00:08:17] cette histoire euh des hippies sur le
+[00:08:20] nord de la Californie et parfois euh à
+[00:08:22] l'avantage de certains d'un certain
+[00:08:24] nombre d'industriels hein euh notamment
+[00:08:25] Steve Jobs qui a beaucoup joué
+[00:08:27] là-dessus.
+[00:08:28] qui était vraiment le roi du
+[00:08:29] storytelling et euh et qui qui a
+[00:08:31] beaucoup enchanté la tech avec ce ce
+[00:08:34] discours d'émancipation, de libération.
+[00:08:36] En fait quand on regarde les choses dans
+[00:08:37] le
+[00:08:38] plus long terme
+[00:08:40] euh dès les 49ers, les les les
+[00:08:44] chercheurs d'or, il y avait il y avait
+[00:08:45] un rapport à la technique qui est qui
+[00:08:47] est très fort. Euh il y a un rapport à
+[00:08:49] l'ingénierie hydraulique parce que très
+[00:08:51] vite ils ont eu besoin de technologie
+[00:08:53] pour bah rendre leur leur métier juste
+[00:08:55] vivable. Ça faut s'imaginer ce que
+[00:08:57] c'était d'être un chercheur d'or euh au
+[00:08:59] milieu du 19e siècle. Et puis c'est un
+[00:09:00] endroit agricole donc l'usage des
+[00:09:02] machines il a été aussi très important
+[00:09:03] et puis c'est un endroit qui est loin de
+[00:09:04] tout
+[00:09:05] et qui reste loin de tout d'une certaine
+[00:09:06] façon. Euh et et particulièrement au
+[00:09:08] milieu du 19e siècle où il fallait euh
+[00:09:11] euh parfois euh 3 mois juste pour faire
+[00:09:14] venir une nouvelle de la côte ouest à la
+[00:09:16] côte est. C'était à la limite plus
+[00:09:18] facile de communiquer euh et d'envoyer
+[00:09:19] quelqu'un en Chine que d'envoyer un
+[00:09:21] courrier euh et avec la certitude qu'il
+[00:09:23] arrive. Donc la question des des
+[00:09:24] communications, de l'information euh
+[00:09:26] elle s'est imposée en fait très très
+[00:09:27] vite dans cet endroit. Et dès l'origine
+[00:09:30] de Stanford, l'université hein qui est
+[00:09:31] d'une certaine façon la la première
+[00:09:32] grande institution qui se développe
+[00:09:34] là-bas, 1891, on voit des gens qui
+[00:09:36] s'intéressent à à l'information Euh et
+[00:09:39] du télégramme entre le télégramme et la
+[00:09:41] radio en gros et c'est très étrange mais
+[00:09:43] quasiment il y a un peu les mêmes
+[00:09:45] problématiques qui se posent que celles
+[00:09:46] d'aujourd'hui, c'est-à-dire comment on
+[00:09:47] va développer des nouveaux moyens de
+[00:09:49] communication et d'information pour
+[00:09:50] permettre
+[00:09:51] bah plein de choses en fait
+[00:09:53] et notamment de mieux communiquer entre
+[00:09:54] cet endroit loin de tout et le et le
+[00:09:56] reste du monde et en pensant les choses
+[00:09:58] la problématique par rapport au reste du
+[00:10:00] monde et ça c'est une vraie singularité
+[00:10:01] par rapport à à plein d'autres endroits.
+[00:10:04] Après est-ce que aujourd'hui on est on
+[00:10:06] est
+[00:10:08] dans les lumières ?
+[00:10:10] Les lumières sombres c'est un c'est
+[00:10:11] c'est un terme qui a été développé par
+[00:10:12] Nick Land qui est un qui est un
+[00:10:13] philosophe anglais à l'origine
+[00:10:16] qui s'est un peu un peu perdu dans sa
+[00:10:17] carrière aujourd'hui il est à Hong Kong
+[00:10:20] [grognement]
+[00:10:21] il a quitté l'université de de Warwick
+[00:10:23] et et il y a un autre personnage
+[00:10:26] qui est devenu un peu plus visible qui
+[00:10:28] reprend cette expression Curtis Yarvin
+[00:10:30] qui est un blogueur
+[00:10:33] euh bon moi je continue à je continue à
+[00:10:34] penser c'est vrai qu'on lui accorde
+[00:10:35] beaucoup d'importance par rapport à sa
+[00:10:36] place
+[00:10:38] sociale et et politique en fait c'est
+[00:10:40] quelqu'un
+[00:10:41] qui a une vraie présence dans le groupe
+[00:10:43] de Peter Thiel qui est un groupe
+[00:10:44] influent on va pas le le nier mais qui
+[00:10:46] est pas le tout du tout de la Silicon
+[00:10:49] Valley qui est pas le tout du tout de
+[00:10:50] l'industrie de la tech qui est un qui
+[00:10:52] est un univers qui est beaucoup plus
+[00:10:53] complexe beaucoup plus riche aussi et et
+[00:10:58] effectivement
+[00:10:59] l'industrie de la tech et un certain
+[00:11:00] nombre de ses représentants se sont
+[00:11:02] alliés pour différentes raisons avec
+[00:11:05] Donald Trump
+[00:11:06] et du coup il y a il y a sûrement une
+[00:11:08] commodité ou
+[00:11:09] un excès de vitesse à dire que la
+[00:11:11] Silicon Valley a basculé résolument du
+[00:11:14] côté des des lumières sombres.
+[00:11:15] Ouais quand est-ce que c'est la première
+[00:11:17] fois que tu allais en dans la Silicon ?
+[00:11:18] 2011
+[00:11:19] La première fois que tu allais tu as été
+[00:11:20] quasiment collé
+[00:11:21] 2011 et 2011 et et 2015 plus
+[00:11:23] sérieusement.
+[00:11:24] Et entre 2015 et 2026 est-ce que toi tu
+[00:11:26] as senti une différence ?
+[00:11:28] Bah faut pas oublier que c'est un
+[00:11:29] endroit qui a été
+[00:11:31] la plus grosse différence que je trouve,
+[00:11:32] c'est le Covid.
+[00:11:34] C'est l'effet que ça a laissé sur
+[00:11:36] l'industrie. Ça a changé les manières de
+[00:11:38] de travailler, ben comme beaucoup
+[00:11:40] d'entre nous hein, et beaucoup de
+[00:11:41] secteurs. C'est-à-dire que le le le le
+[00:11:43] rendez-vous face-à-face qui était
+[00:11:45] vraiment une religion euh là-bas, il
+[00:11:47] s'est il s'est quand même beaucoup
+[00:11:48] affaibli. Euh la question de la vitesse
+[00:11:50] elle a encore elle s'est un peu plus
+[00:11:51] dramatisée. Elle a toujours été
+[00:11:53] importante, mais elle ça elle a un peu
+[00:11:54] plus dramatisée.
+[00:11:56] [grognement]
+[00:11:56] Euh
+[00:11:58] moins de moins de compétition
+[00:12:00] franciscaine aussi euh
+[00:12:02] et d'une certaine façon moins de
+[00:12:04] diversité. C'est vrai qu'il y avait il y
+[00:12:05] a
+[00:12:06] en 2015 euh le terme de diversité
+[00:12:08] c'était c'était aussi un un mantra
+[00:12:10] euh phare. Euh voilà, il y a ce cartoon,
+[00:12:12] je me souviens, à Stanford, on voit
+[00:12:14] quatre types euh qui viennent de toutes
+[00:12:16] les de quatre continents différents et
+[00:12:18] qui ont un t-shirt diversity. Euh bon,
+[00:12:20] ce qui montre le paradoxe de à la fois
+[00:12:22] un univers où plein de gens viennent
+[00:12:25] d'horizons euh divers et en même temps
+[00:12:27] euh se conforment à un un un seul
+[00:12:30] un seul idéal euh d'une certaine façon,
+[00:12:32] quoi. Et [grognement] et le gros
+[00:12:33] changement aussi, effectivement, c'est
+[00:12:35] que
+[00:12:38] 2015, c'était vraiment une espèce de de
+[00:12:40] de sommet de climax d'enthousiasme pour
+[00:12:42] la tech, quoi. Il y avait déjà des des
+[00:12:44] critiques très fortes, mais ça faisait
+[00:12:46] rêver, y compris euh notre président de
+[00:12:48] la République euh Emmanuel Macron, quoi,
+[00:12:50] et et pas que lui. Euh aujourd'hui euh
+[00:12:54] la tech fait moins rêver, je crois euh
+[00:12:57] et d'une certaine façon
+[00:12:59] peut-être enfin
+[00:13:00] aux États-Unis, euh en Europe, euh et et
+[00:13:04] et et ailleurs un peu dans le monde,
+[00:13:05] quoi. C'était c'était vraiment cool euh
+[00:13:07] de de faire ses débuts chez Google.
+[00:13:10] Aujourd'hui, c'est pas toujours le cas,
+[00:13:12] ça dépend pour qui.
+[00:13:13] phrase d'Étienne Klein que j'aime bien
+[00:13:14] qui est
+[00:13:15] euh Il disait dans les années 50, on
+[00:13:17] disait "On n'arrête pas le progrès."
+[00:13:18] C'était enthousiaste. Il disait "Depuis
+[00:13:19] les années 2000, c'est "On n'arrête pas
+[00:13:20] le progrès."
+[00:13:21] C'est euh il y a un point et c'est un
+[00:13:22] peu moins enthousiaste et il y a
+[00:13:23] Moi, la première fois que je suis allé
+[00:13:24] dans la Silicon Valley, c'était en 2007,
+[00:13:26] hein. J'ai je suis resté 1 an parce que
+[00:13:27] je travaillais pour le consulat français
+[00:13:29] à San Francisco.
+[00:13:30] Et hum
+[00:13:32] c'était juste avant donc la crise des
+[00:13:34] subprimes.
+[00:13:36] Euh juste avant d'ailleurs aussi
+[00:13:37] l'élection d'Obama. Et hum pour moi
+[00:13:40] c'est là où il y a quand je suis arrivé
+[00:13:41] là il y avait beaucoup beaucoup de
+[00:13:43] d'enthousiasme sur les toutes petites
+[00:13:44] boîtes. Et euh euh je me souviens j'ai
+[00:13:47] visité Twitter il y avait pff
+[00:13:49] 30 employés. Euh
+[00:13:51] et
+[00:13:51] Après Musk il y en avait 30 aussi après
+[00:13:53] ça c'est [rires] vrai.
+[00:13:54] Mais il y avait il y avait ce petit truc
+[00:13:56] et puis après le coup des subprimes vers
+[00:13:57] 2011 tu t'as senti que arriver en fait
+[00:14:00] un afflux financier euh avec des des
+[00:14:03] levées beaucoup plus importantes. Et hum
+[00:14:06] et moi ce que j'ai vu c'est en fait
+[00:14:07] entre 2000 ouais 2008 2000 jusqu'à 2014
+[00:14:10] en fait tu as tu as une fusion de de la
+[00:14:12] finance c'est-à-dire que tu vois alors
+[00:14:14] que tu vois à San Francisco tu sais
+[00:14:15] quand tu es à côté d'Embarcadero c'est
+[00:14:16] la partie financière ils se parlaient
+[00:14:18] pas avec la Silicon Valley. Et tu as
+[00:14:19] cette fusion qui arrive là ce que tu as
+[00:14:21] dit 2014 2015 2016 où c'est
+[00:14:24] le maximum de de de la Silicon Valley
+[00:14:27] hum
+[00:14:28] c'est génial et cetera et pour moi c'est
+[00:14:30] la première élection de Trump qui met un
+[00:14:32] un déjà un premier coup d'arrêt euh où
+[00:14:34] il y a quand même pas mal de gens en
+[00:14:35] Californie qui est qui réagissent très
+[00:14:37] très fortement.
+[00:14:38] On a ralenti toute la partie diversité
+[00:14:40] et c'est sûr que le Covid euh devient
+[00:14:42] fort. Moi je suis assez d'accord moi je
+[00:14:44] vois pas vraiment cette partie Dark
+[00:14:45] Enlightenment euh aussi fort.
+[00:14:47] Par contre c'est vrai que toute la la
+[00:14:49] mafia ex-PayPal euh que ce soit Thiel
+[00:14:52] que ce soit Musk ils sont quand même
+[00:14:53] très [grognement] agressifs et ils ont
+[00:14:55] ils ont ils ont quand même switché très
+[00:14:57] très fort et maintenant ils sont même en
+[00:14:58] train de tirer tout le monde vers Austin
+[00:15:00] en disant non mais il faut arrêter de la
+[00:15:01] la Silicon Valley faut faut faut faut
+[00:15:03] aller à Austin.
+[00:15:04] Hum
+[00:15:05] mais je trouve quand même que il y a une
+[00:15:07] je vais pas dire une vraie résistance
+[00:15:08] mais il y a quand même pas mal de gens à
+[00:15:09] à San Francisco dernièrement qui disent
+[00:15:10] bah écoutez partez au partez au Texas
+[00:15:12] nous on continue hein.
+[00:15:13] Toi Steve toi la Californie enfin toi
+[00:15:14] San Francisco je sais que tu as un
+[00:15:15] rapport un peu
+[00:15:17] euh toi les routes
+[00:15:18] Les routes
+[00:15:18] Ouais j'adore y aller.
+[00:15:20] Mais euh je j'y vivrai pas.
+[00:15:22] [rires]
+[00:15:23] C'est c'est c'est comme c'est c'est Dany
+[00:15:25] Boon qui disait comme dans le Nord quoi,
+[00:15:26] tu es content que non, c'est l'inverse,
+[00:15:28] c'est l'inverse, c'est l'inverse, c'est
+[00:15:30] l'inverse. Ils disent dans le Nord tu
+[00:15:31] pleures deux fois quand tu arrives et
+[00:15:32] quand tu repars.
+[00:15:34] Et là c'est l'inverse, tu es content
+[00:15:35] quand tu arrives et tu es content quand
+[00:15:36] tu repars quoi. Moi j'ai toujours eu un
+[00:15:37] rapport un peu
+[00:15:38] un peu love hate pour y avoir vécu aussi
+[00:15:40] hein là-bas
+[00:15:41] un peu love hate avec l'endroit mais
+[00:15:43] après bon c'est mes sensibilités
+[00:15:47] et j'ai bien senti c'était un petit peu
+[00:15:48] avant moi, c'était 2013 où
+[00:15:52] où où j'y ai vécu. Moi par contre j'ai
+[00:15:53] j'ai pas senti un un truc alors à
+[00:15:55] l'époque
+[00:15:56] j'ai vraiment j'ai pas senti un frein,
+[00:15:57] je trouvais c'était très facile de voir
+[00:15:59] les gens
+[00:16:01] d'avoir des conversations, c'était
+[00:16:02] c'était très sympa puis c'était un peu
+[00:16:03] le pour moi à l'époque jeune startupper
+[00:16:05] c'était l'Eldorado en fait surtout
+[00:16:08] au sens que
+[00:16:10] enfin on va dire
+[00:16:13] moi je venais d'un endroit qui était
+[00:16:14] donc Paris quoi où
+[00:16:17] mon métier c'était
+[00:16:19] l'exécutant on me regardait enfin la
+[00:16:22] première fois qu'on m'a regardé de haut
+[00:16:23] c'était quand je suis arrivé dans les
+[00:16:24] startups à Paris en mode mais tu es qui
+[00:16:25] toi
+[00:16:26] tu es le développeur de qui tu es
+[00:16:28] l'ingénieur de qui tu es l'ingénieur de
+[00:16:29] ? Exactement. Et je tiens à vous dire à
+[00:16:31] quel point vous êtes un symbole de
+[00:16:32] liberté
+[00:16:33] et combien je suis touchée et honorée de
+[00:16:35] travailler avec vous OSS 117.
+[00:16:40] Je suis ravi d'avoir une secrétaire
+[00:16:41] aussi jolie.
+[00:16:42] ?
+[00:16:43] Non je leur dis que je suis ravi d'avoir
+[00:16:45] une secrétaire aussi jolie.
+[00:16:47] Je ne suis pas votre secrétaire.
+[00:16:50] Vous êtes la secrétaire de qui ?
+[00:16:52] Et je venais d'un monde où
+[00:16:56] les gens qui me recevaient étaient tous
+[00:16:57] bien habillés
+[00:16:59] mais en fait c'est pas dans le sens
+[00:17:00] qu'ils se mettent bien dans le sens
+[00:17:01] sous-entendu moi je ne le suis pas voilà
+[00:17:03] [rires] tu vois
+[00:17:05] et donc c'était très
+[00:17:07] hostile mais un petit peu quand même il
+[00:17:09] y avait vraiment il y avait un un delta
+[00:17:11] de température et il y avait un océan
+[00:17:13] qui vous séparait quoi.
+[00:17:15] Donc en arrivant là-bas je me souviens
+[00:17:18] très bien faire des meetings avec des
+[00:17:19] gens
+[00:17:20] très influents, en tout cas des gens que
+[00:17:22] je considérais un petit peu comme comme
+[00:17:24] des modèles qui sont complètement
+[00:17:26] détendus et
+[00:17:29] pour eux, je suis pas l'exception, je
+[00:17:31] suis un peu le cap passant quoi.
+[00:17:34] Et ce côté très accueillant en mode "Ah,
+[00:17:36] je trouve des gens un peu comme moi."
+[00:17:38] ça m'avait vachement plu. Après il y a
+[00:17:39] plein de choses par contre qui m'ont pas
+[00:17:40] plu, c'est pour ça que je suis rentré.
+[00:17:42] Euh
+[00:17:43] et pour moi, c'était en ce sens ce ce
+[00:17:45] côté un peu attirant. Euh mais après moi
+[00:17:48] j'ai j'ai eu un rapport avec les
+[00:17:49] États-Unis un peu particulier puisque
+[00:17:52] il y a quelques enfin 5 ou 6 ans avant,
+[00:17:54] j'avais vécu à New York.
+[00:17:55] Et je me souviens très bien arriver à
+[00:17:56] New York en me disant "Ça y est."
+[00:17:58] Tu vois, j'avais pris un aller simple.
+[00:18:00] [rires]
+[00:18:00] Et tu as laissé passer avec un aller
+[00:18:02] simple ou pas ?
+[00:18:02] Écoute, aujourd'hui ça marche pas. À
+[00:18:04] l'époque à l'époque à l'époque. Euh et
+[00:18:07] et je me souviens très bien après
+[00:18:08] j'avais un visa et tout hein quand même
+[00:18:09] mais euh
+[00:18:11] euh et je me souviens très bien me dire
+[00:18:13] "Ah ah."
+[00:18:14] Ah, c'est c'est pas ce que je enfin
+[00:18:16] je suis venu pour des raisons, j'y suis
+[00:18:18] j'ai adoré pour tout un tas d'autres
+[00:18:19] raisons qui
+[00:18:21] qui n'ont rien à voir avec les les
+[00:18:22] raisons pour lesquelles je suis venu
+[00:18:23] mais il y avait vraiment ce côté Non
+[00:18:24] mais ouais ce j'ai vraiment l'impression
+[00:18:26] de vivre un mirage.
+[00:18:27] New York c'est pas les États-Unis.
+[00:18:28] Après j'ai Non mais
+[00:18:29] New York c'est pas les États-Unis. New
+[00:18:30] York c'est New York.
+[00:18:31] Pareil pour la pareil pour SF, pareil
+[00:18:32] pour la Silicon Valley.
+[00:18:33] pas vrai. La Silicon Valley Non mais je
+[00:18:35] veux dire j'y étais pour tout un tas de
+[00:18:36] raisons.
+[00:18:36] le redneck euh de Texan machin, il est
+[00:18:38] pas il est pas à San Francisco tu vois.
+[00:18:40] Enfin sauf que tu vas à la Silicon
+[00:18:41] Valley, tu marches sur Camino Real,
+[00:18:43] c'est l'endroit le plus au monde, il
+[00:18:45] faut quand même le dire.
+[00:18:46] C'est vraiment c'est c'est c'est
+[00:18:47] vraiment les trucs bas
+[00:18:49] qui sont qui sont très cheap euh
+[00:18:51] pas pas pas de bonne qualité et cetera.
+[00:18:54] Tu as un côté très schlag.
+[00:18:56] c'est schlag, partout c'est
+[00:18:57] schlag.
+[00:18:57] Tu On te dirait On te dirait tu es à Los
+[00:18:59] Angeles ou tu es à Portland, tu dirais
+[00:19:00] oui. Il y a
+[00:19:01] New York, il y a pas d'autres New York.
+[00:19:03] Alors que la Silicon Valley est une des
+[00:19:05] une une chose fausse c'est fort c'est
+[00:19:07] les c'est la concentration de d'argent,
+[00:19:09] c'est la concentration d'investisseurs
+[00:19:11] et de tech mais physiquement c'est ça
+[00:19:14] ressemble à des agios quoi.
+[00:19:16] quand je suis arrivé, je tous tout le
+[00:19:18] mirage que j'avais qui m'avait fait
+[00:19:19] venir pour le coup bah je l'ai vécu un
+[00:19:21] peu comme un mirage c'est-à-dire que je
+[00:19:22] voyais pas tout ce que j'avais j'ai
+[00:19:24] rencontré des gens par contre incroyable
+[00:19:25] donc les interactions humaines étaient
+[00:19:26] super par contre
+[00:19:28] c'est vrai que quand tu arrives
+[00:19:30] le ce ce décorum
+[00:19:33] voilà Silicon Valley on le voit pas du
+[00:19:35] tout. C'est tout est dégueulasse tout
+[00:19:37] est schlague des fois tu as genre ah ça
+[00:19:39] je je reconnais
+[00:19:41] je reconnais Sequoia tiens ah machin et
+[00:19:43] tout mais
+[00:19:46] mais par contre voilà ce ce
+[00:19:48] je venais quand même d'un monde un petit
+[00:19:50] peu différent et ça c'était vachement
+[00:19:52] bien pour moi en tant que développeur
+[00:19:54] enfin ingénieur
+[00:19:55] d'avoir une reconnaissance où j'étais
+[00:19:57] pas bah si tu veux la ressource en tout
+[00:19:59] cas
+[00:20:00] de mon point de vue
+[00:20:01] moi j'ai fait 2000 de 2012 à 2018 sur
+[00:20:03] place mais juste moi j'ai un exemple qui
+[00:20:05] m'avait fait qui m'avait fait rire c'est
+[00:20:06] la Singularity University tu vois donc
+[00:20:08] quand ils l'ont sorti euh euh faut faire
+[00:20:10] des projets pour un milliard de
+[00:20:11] personnes euh la technologie va
+[00:20:13] tellement changer l'homme que on va euh
+[00:20:15] on
+[00:20:16] que on va atteindre 100 150 ans 200 ans
+[00:20:19] l'immortalité un jour faudra penser ces
+[00:20:21] choses-là et tu vas et c'est trois vieux
+[00:20:23] petits bâtiments tout pourri limite des
+[00:20:25] préfabriqués enfin entre l'image qu'ils
+[00:20:27] sont capables de donner et la réalité
+[00:20:29] alors c'est quand même sur un ancien
+[00:20:30] campus de la NASA des années 50
+[00:20:33] [rires]
+[00:20:35] Non mais c'est ah c'est là c'est
+[00:20:36] Coignières pardon j'adore Coignières je
+[00:20:37] les PME ou les PME c'est un c'est les
+[00:20:39] vrais
+[00:20:40] ça et comparé à au l'immeuble de
+[00:20:41] Coignières
+[00:20:42] Non enfin voilà bon c'est juste et
+[00:20:43] vraiment il y a rien tu arrives c'est
+[00:20:44] orange il y a rien
+[00:20:45] Mais comme quoi il y a beaucoup à
+[00:20:45] apprendre hein
+[00:20:46] Mais mais justement donc ça c'est cool.
+[00:20:47] Toi Francesca de ton côté un peu plus
+[00:20:50] politique des réseaux c'est quand même
+[00:20:51] un un aujourd'hui dans le monde
+[00:20:53] numérique dans lequel on vit c'est c'est
+[00:20:54] un cœur
+[00:20:56] c'est enfin c'est le le cœur de la
+[00:20:57] pensée de la politique des réseaux un
+[00:20:59] peu la là-bas ?
+[00:21:01] Euh alors je pense qu'il y a il y a tout
+[00:21:03] un un travail fait par les institutions
+[00:21:06] euh à la fois celles qui ont été créées
+[00:21:09] pour
+[00:21:10] s'occuper de d'une partie de la
+[00:21:12] gouvernance de l'Internet créé exprès de
+[00:21:14] de de de l'ICANN jusqu'à au forum sur la
+[00:21:17] gouvernance de l'Internet et cetera qui
+[00:21:18] ont
+[00:21:20] je crois ils sont
+[00:21:21] assez peu
+[00:21:24] voilà
+[00:21:25] le route ne croise pas trop celle de la
+[00:21:27] de la Silicon Valley comme milieu de
+[00:21:29] développement et de voilà de du règne
+[00:21:33] règne des geek pour ainsi dire [rires]
+[00:21:35] et je pense que à ça se rajoute par
+[00:21:38] ailleurs
+[00:21:39] dans les 10 dernières années et c'est
+[00:21:41] une chose qui a
+[00:21:42] qui a contribué à à ce que Romain Badoir
+[00:21:45] appelle au désenchantement de
+[00:21:47] l'Internet j'aime bien cette cette
+[00:21:49] expression
+[00:21:50] il y a toute la partie
+[00:21:52] liée plutôt à la à la fragmentation et
+[00:21:56] aux souverainetés nationales qui qui
+[00:21:57] compliquent qui compliquent encore la la
+[00:21:59] donne en ce qui concerne voilà
+[00:22:01] une vraie politique globale des
+[00:22:04] des réseaux parce que voilà il y a de
+[00:22:06] plus en plus de pays qui pour une
+[00:22:08] variété de raisons souhaitent
+[00:22:12] être de plus en plus indépendant
+[00:22:15] d'avoir une
+[00:22:17] voilà un Internet national qui puisse
+[00:22:19] autant que possible exister à lui-même
+[00:22:22] et voilà ça c'est vraiment je pense un
+[00:22:24] changement de de paradigme plutôt
+[00:22:26] substantiel aussi par rapport à une
+[00:22:28] certaine vision de
+[00:22:30] d'ouverture qui a qui a pu être portée
+[00:22:32] par voilà des
+[00:22:34] des jours intérieurs de de l'Internet et
+[00:22:37] des technologies numériques y compris
+[00:22:38] par certains dans ce milieu-là
+[00:22:40] Si l'ICANN n'est pas si l'ICANN n'est
+[00:22:42] pas dans la Silicon Valley c'est où que
+[00:22:44] les choses se ?
+[00:22:44] Alors je pense que en général quand on
+[00:22:46] parle de l'Internet et des technologies
+[00:22:48] numériques ça se décide à plein
+[00:22:50] d'endroits en fait moi j'ai j'ai eu une
+[00:22:52] question récurrente qui m'a été posée
+[00:22:53] par les par les médias depuis que j'ai
+[00:22:55] j'ai fait ma première interview sur le
+[00:22:57] média c'est qui gouverne l'Internet et
+[00:22:59] voilà et et et général les
+[00:23:02] il n'y a jamais une réponse voilà
+[00:23:04] univoque à cette à cette question. Et ça
+[00:23:07] a été
+[00:23:08] ça a été by design dès le départ. Voilà,
+[00:23:10] tout d'abord parce que voilà, il y a il
+[00:23:12] y a un certain nombre de technologies
+[00:23:13] fondatrices de de protocoles fondateurs
+[00:23:16] et cetera qui ont été créés pour être
+[00:23:19] distribués
+[00:23:20] ouverts qu'on puisse greffer dessus des
+[00:23:22] trucs et cetera. Et et euh
+[00:23:26] et par ailleurs,
+[00:23:28] il y a il y a vraiment des questions
+[00:23:30] des questions qui se superposent à ça
+[00:23:32] qui est qui ont fait un sorte de euh
+[00:23:35] créer des silos, euh créer des des
+[00:23:38] endroits où voilà, des règles
+[00:23:40] spécifiques sont créées pour gouverner
+[00:23:42] des communautés particulières euh très
+[00:23:44] souvent pas pour les plus nobles de
+[00:23:46] raisons, hein, c'est parce qu'il faut
+[00:23:47] euh capter l'attention de des gens, la
+[00:23:50] garder le plus possible et cetera. Donc,
+[00:23:52] je pense que
+[00:23:53] la réponse à cette question-là, c'est
+[00:23:56] c'est vraiment super
+[00:23:57] Donc, l'ICANN, les RIPE, enfin les
+[00:23:59] Donc, tout ça, c'est c'est assez
+[00:24:01] distribué en fait, c'est ça que tu dis.
+[00:24:03] Oui, je dis que qu'il y a il y a à la
+[00:24:04] fois plusieurs institutions qui servent
+[00:24:07] un principe à gouverner des parties
+[00:24:09] spécifiques euh du réseau que puis
+[00:24:12] par-dessus, euh il y a un ensemble de
+[00:24:14] communautés qui ont créé leurs propres
+[00:24:16] règles. Voilà, on parle notamment voilà
+[00:24:18] des 25 ans de de Wikipédia dernièrement,
+[00:24:21] ça c'est une une communauté qui est pour
+[00:24:23] le pour le bien et pour le mal, je
+[00:24:25] suppose plutôt pour le pour le bien, a
+[00:24:27] créé ses propres règles qui ont su qui
+[00:24:29] ont su tenir le coup de de de la
+[00:24:31] distance. Puis, il y a certaines
+[00:24:33] certaines choses qui sont très largement
+[00:24:35] pilotées par les marchés et les et les
+[00:24:39] les acteurs du marché. Voilà, qui
+[00:24:40] arrivent du coup à privatiser un certain
+[00:24:42] nombre de décisions relatives à la à la
+[00:24:44] gouvernance de l'Internet. Et voilà,
+[00:24:46] une des raisons pour laquelle c'est si
+[00:24:47] compliqué de de répondre à qui gouverne
+[00:24:50] l'Internet, c'est qu'il y a tous ces
+[00:24:51] niveaux de systèmes normatifs qui qui
+[00:24:54] qui s'enchevêtrent et qui euh
+[00:24:55] euh qui prennent dessus par-ci par-là,
+[00:24:59] voilà.
+[00:24:59] Parce qu'Internet au début, quoi, c'est
+[00:25:00] le DARPANET, hein, c'est ça. Ensuite, ça
+[00:25:02] devient un
+[00:25:03] de DARPA DARPA, hein.
+[00:25:04] C'est un challenge de DARPA au début.
+[00:25:05] ARPANET, ouais.
+[00:25:06] Qui lance ARPANET. Ensuite, il y a ? Il
+[00:25:08] y a TCP/IP, la Vint Cerf et j'ai oublié
+[00:25:10] l'autre nom euh le nom de l'autre. Euh
+[00:25:12] tu vois, mais c'est quand même eux qui
+[00:25:12] l'ont ils ont fait un grand nombre de
+[00:25:14] protocoles au début. On a le Web,
+[00:25:16] l'Europe avec le CERN, Tim Berners-Lee
+[00:25:17] qui fait le Web. J'ai oublié, il y a un
+[00:25:19] Français, tout le monde oublie son nom.
+[00:25:20] Je sais pas qui c'est. Euh mais son
+[00:25:22] assistant à la Tim Berners-Lee euh que
+[00:25:23] tout le monde a oublié, mais on se
+[00:25:24] souvient que de Tim Berners-Lee.
+[00:25:25] Ouais, et puis mais en fait ce qui est
+[00:25:26] intéressant
+[00:25:27] revient
+[00:25:27] Ce qui est ce qui est intéressant, c'est
+[00:25:28] quand même il y a beaucoup d'évolutions
+[00:25:29] et de petites évolutions, c'est-à-dire
+[00:25:31] que en fait euh euh tu commences avec
+[00:25:33] tes tes protocoles IP avec de la
+[00:25:35] résolution de nom euh quasiment locale
+[00:25:37] quand c'est juste les universités.
+[00:25:38] Enfin, ton ton ton schéma au début, il
+[00:25:39] est très très simple.
+[00:25:40] Parce que DNS, c'est ça, c'est que des
+[00:25:41] universités américaines au début.
+[00:25:42] Ou même pas au début, eh même pas au
+[00:25:43] début, le DNS
+[00:25:44] C'était une liste gérée par Jon Postel.
+[00:25:48] C'est une liste d'individus qui était en
+[00:25:49] mesure d'avoir un annuaire
+[00:25:51] C'était l'annuaire.
+[00:25:52] C'était l'annuaire, mais surtout le
+[00:25:53] bibliothécaire, quoi.
+[00:25:54] Surtout surtout le
+[00:25:55] En fait, tu tu as tu as euh
+[00:25:57] tu as une un adressage IP qui est
+[00:25:58] quasiment manuel, en fait, et cetera.
+[00:26:00] Là, maintenant, tu parles de de classe
+[00:26:02] A, classe B, classe C. Au début, tu n'as
+[00:26:03] pas ça. C'est c'est ça arrive
+[00:26:05] relativement tard. Et puis ensuite euh
+[00:26:08] tu as tu rajoutes. Aujourd'hui, on fait
+[00:26:10] TCP/IP, mais il y a eu beaucoup d'autres
+[00:26:11] protocoles, de l'IPX, des NetWare, des
+[00:26:14] machins et cetera qui sont rajoutés. Et
+[00:26:16] c'est vraiment fin des années 80 que ça
+[00:26:17] se standardise euh avant justement le
+[00:26:20] Web. Et d'ailleurs, les gens te disent
+[00:26:22] "Ouais, le Web, c'est incroyable."
+[00:26:23] Enfin, le Web, c'est le HTML, enfin, le
+[00:26:26] concept hypertexte, c'est un concept qui
+[00:26:29] prédate, hein. Il y a des choses qui
+[00:26:30] s'appelaient SGML avant le HTML. Il y a
+[00:26:32] Alors, il il le il il package ça bien,
+[00:26:34] mais en fait
+[00:26:36] c'est que des évolutions qui se basent
+[00:26:38] sur des évolutions qui se basent sur des
+[00:26:39] évolutions. Le gros sujet à un moment,
+[00:26:41] ça a été quand même la gouvernance des
+[00:26:42] DNS parce que tu faisais tout à travers
+[00:26:44] les DNS.
+[00:26:45] Mais justement, c'est Solomon Solomon
+[00:26:46] Hykes, hein, qu'on qu'on connaît bien,
+[00:26:47] mais qui dans un de ses keynotes, il
+[00:26:49] disait "Internet, c'est le C'est des
+[00:26:50] seuls systèmes qu'on a jamais redémarré.
+[00:27:01] Tu vois, il a fallu donc on a fait que
+[00:27:02] ajouter ajouter ajouter.
+[00:27:03] une des choses qu'on a dû faire à un
+[00:27:05] moment c'était de rajouter de la
+[00:27:06] sécurité un peu partout parce que
+[00:27:07] justement c'est c'est un écho comme
+[00:27:09] quelque chose de
+[00:27:10] très voilà décentralisé et plutôt voilà
+[00:27:14] entre entre gens qui coopéraient et qui
+[00:27:16] étaient plutôt homogènes entre eux et
+[00:27:18] donc à un moment quand ça s'est
+[00:27:19] globalisé, il a bien fallu rajouter de
+[00:27:21] la sécurité dans le DNS, rajouter de la
+[00:27:23] sécurité un peu partout.
+[00:27:24] Mais on a toujours le problème dans le
+[00:27:25] BGP aujourd'hui hein. Tu tu as quand
+[00:27:27] même encore des gens qui font des
+[00:27:28] erreurs
+[00:27:29] BGP et qui qui reroutent un trafic
+[00:27:31] important.
+[00:27:31] est fascinant avec BGP c'est que c'est
+[00:27:33] c'est c'est quand même le protocole des
+[00:27:35] enfin en tout cas qui fait marcher tout
+[00:27:37] enfin très simple
+[00:27:39] où on va router parce que l'Internet
+[00:27:40] c'est pas un réseau, c'est plein de
+[00:27:42] réseaux branchés et net inter network.
+[00:27:46] Et donc l'idée de BGP c'est de bah de
+[00:27:48] dire où on va enfin pour faire simple
+[00:27:50] entre un point A et un point B où par où
+[00:27:52] on passait les paquets.
+[00:27:54] Et hum
+[00:27:55] Bah vas-y.
+[00:27:56] Beaucoup plus simple.
+[00:27:57] Bah vas-y.
+[00:27:58] Vas-y vas-y vas-y.
+[00:27:58] Vas-y allez.
+[00:27:59] Tu sais ça fait comme la je te coince.
+[00:28:01] Tu te coince.
+[00:28:02] Je te fais fois deux.
+[00:28:04] Internet, c'est un réseau de réseaux.
+[00:28:07] Et c'est comme des pays, quand tu veux
+[00:28:09] envoyer un un un mail, une lettre à la
+[00:28:12] poste, tu vas envoyer à la poste du pays
+[00:28:16] et sauf que là c'est pas des pays, c'est
+[00:28:17] des AS mais ça marche exactement comme
+[00:28:18] ça. Et c'est que tu tu dis bah toutes
+[00:28:21] les lettres qui sont France, donc toutes
+[00:28:23] les lettres pour l'AS
+[00:28:25] 14, tu l'envoies à cette personne et
+[00:28:27] c'est lui qui va faire le tri.
+[00:28:28] fait qu'à la fin
+[00:28:29] [rires]
+[00:28:30] Mais bon,
+[00:28:31] il faut revenir à la poste parce qu'en
+[00:28:32] fait les gens ils savent ce que c'est la
+[00:28:33] poste.
+[00:28:33] et en fait c'est laquelle la la version
+[00:28:35] la plus simple je pense.
+[00:28:40] [rires]
+[00:28:41] Et bam tiens ça te ?
+[00:28:42] Non mais du coup du coup ce qui est ce
+[00:28:43] qui est
+[00:28:44] moi je trouve quand même assez assez
+[00:28:45] chouette
+[00:28:47] et d'une manière générale d'ailleurs sur
+[00:28:49] sur sur internet et d'ailleurs sur tous
+[00:28:50] les protocoles au passage distribués
+[00:28:52] décentralisés c'est que bah en
+[00:28:55] l'occurrence dans le cas de BGP c'est
+[00:28:56] basé sur la confiance quoi.
+[00:28:58] Si tu si tu advertise donc en fait c'est
+[00:29:00] toi qui dit ah bah maintenant ça ça fait
+[00:29:02] ça se passe comme ça.
+[00:29:03] C'est moi qui suis la France.
+[00:29:04] Bah voilà bah des gens vont te à toi et
+[00:29:07] c'est d'ailleurs comme ça que les pays
+[00:29:08] se coupent d'internet en disant ou alors
+[00:29:10] que ça peut certains pays peuvent être
+[00:29:11] coupés par les autres et cetera.
+[00:29:13] Donc c'est un protocole qui est basé sur
+[00:29:14] la confiance
+[00:29:15] donc il y a pas de mais par contre
+[00:29:18] qui est aussi basé sur le fait que bah
+[00:29:19] en fait
+[00:29:20] c'est tu as pas d'intérêt à le faire
+[00:29:21] donc le fais pas sauf quand tu as un
+[00:29:22] intérêt et cetera mais
+[00:29:24] et ça je trouve ça assez fascinant par
+[00:29:25] opposition quand on parle de sécurité à
+[00:29:27] d'autres protocoles qui au contraire
+[00:29:28] sont sont devenus plutôt
+[00:29:32] avec un un aspect un peu hum
+[00:29:34] d'adversité finalement ou de sécurité
+[00:29:37] parce qu'on peut avoir des des usages
+[00:29:38] DNS est un bon exemple.
+[00:29:40] Parce que toi Olivier dans le livre tu
+[00:29:42] as plusieurs chapitres mais tu as
+[00:29:42] d'abord l'espace le lieu tu as la
+[00:29:45] culture. J'aime bien un moment tu réduis
+[00:29:46] en trois points qui sont culture maker
+[00:29:49] culture freedom of work c'est ça et
+[00:29:51] culture communication ce ce dont tu
+[00:29:53] parlais. Enfin tu vois vraiment et et tu
+[00:29:55] découpes un peu chaque partie.
+[00:29:56] Honnêtement c'est plutôt bien fait pour
+[00:29:58] l'avoir vécu c'est et l'aspect
+[00:30:00] sociologue est bien mélangé à l'aspect
+[00:30:02] réel il y a beaucoup de d'interviews. Il
+[00:30:05] y a beaucoup de passages. Le seul point
+[00:30:06] frustrant c'est que j'aimerais savoir
+[00:30:07] qui a dit ça mais je pense que par
+[00:30:08] respect tu tu tu ne mets pas les noms.
+[00:30:10] Mais
+[00:30:12] mais en tout cas il y a plein de moments
+[00:30:13] hyper intéressants de de témoignages.
+[00:30:15] Toi de cet aspect culturel est-ce que tu
+[00:30:17] vois aussi ces choses-là par rapport à
+[00:30:18] ces boîtes-là cette culture qui se
+[00:30:20] retransmet dans où les réseaux ou dans
+[00:30:22] les les de facto standards aussi parce
+[00:30:24] que maintenant les boîtes elles poussent
+[00:30:26] des standards je prends l'exemple
+[00:30:27] d'Entropic avec MCP ou autres
+[00:30:29] elles en ont plus rien à faire de l'IETF
+[00:30:30] de tout ça.
+[00:30:31] Bah mais le le plus gros la plus grosse
+[00:30:33] claque ça a été le what what WG qui a
+[00:30:36] renversé le W3C.
+[00:30:38] C'est qu'en fait on avait quand même un
+[00:30:39] standard sur le web qui était fait par
+[00:30:41] un collectif et puis à un moment
+[00:30:43] il y a quatre boîtes qui ont décidé de
+[00:30:45] faire eux leur propre standard et qui
+[00:30:46] s'est imposé.
+[00:30:48] Le le W3C est quasiment on n'a plus de
+[00:30:50] quasi plus de valeur et c'est Google
+[00:30:54] Apple et les GAFAM qui ont remplacé les
+[00:30:56] C'est le cartel quoi.
+[00:30:58] Comment les choses en sont arrivées ?
+[00:31:04] C'est le cartel, ils ont remplacé les
+[00:31:05] standards du web et alors maintenant
+[00:31:07] c'est re-merdé un peu mais c'était un
+[00:31:09] truc assez distribué le W3C et qui a été
+[00:31:11] complètement claqué par le W Watt WG euh
+[00:31:14] qui
+[00:31:15] C'est genre what the fuck mais what
+[00:31:16] C'est ? Alors je sais pas ça veut dire
+[00:31:18] un truc mais c'est what working group et
+[00:31:19] en fait ils ont changé intégralement
+[00:31:21] toute la direction tout seul.
+[00:31:23] Et et toi tu comment tu le vois de de
+[00:31:24] ton côté ce
+[00:31:25] ce ce truc ?
+[00:31:26] Alors euh c'est une question en fait euh
+[00:31:30] Vous avez cinq
+[00:31:30] infiniment ouais non mais infiniment
+[00:31:31] [rires] euh profonde
+[00:31:34] complexe et et difficile d'y répondre
+[00:31:37] comme ça au débotté.
+[00:31:39] Euh bien sûr qu'il y a une culture hum
+[00:31:42] qui est qui est qui est commune euh
+[00:31:44] parce que c'est des gens qui sont passés
+[00:31:46] par les métiers d'ingénierie hum
+[00:31:49] qui hum sont centrés euh autour de la
+[00:31:52] question de l'information
+[00:31:54] qui euh s'intéressent à la fois aux
+[00:31:57] ingénieries réseaux euh aux
+[00:31:59] mathématiques euh à l'informatique hum
+[00:32:02] et qui viennent un peu hum de tous les
+[00:32:04] endroits du monde et en même temps qui
+[00:32:05] développent constamment des solutions
+[00:32:06] qui sont différentes dans des boîtes ou
+[00:32:09] des formes d'organisations qui ont des
+[00:32:10] traits culturels qui sont un peu
+[00:32:11] différents aussi.
+[00:32:13] Du coup hum moi la la ce que j'essaie de
+[00:32:16] faire et de montrer c'est que c'est de
+[00:32:18] remonter un petit peu à à à l'origine
+[00:32:21] des choses
+[00:32:22] et finalement qu'est-ce qui était commun
+[00:32:24] à travers toute cette diversité qui est
+[00:32:26] un peu hum
+[00:32:27] hum qui qui crée un sentiment de de
+[00:32:30] débordement chez les gens quoi. Les les
+[00:32:32] gens ils se sentent quand même très vite
+[00:32:33] enfin vous vous êtes là-dedans donc il y
+[00:32:34] a un un
+[00:32:35] ludique, il y a un côté excitant, il y a
+[00:32:37] un côté euh challenge.
+[00:32:39] Les deux à la fois, ouais.
+[00:32:40] Non, mais oui oui, je je pense les deux.
+[00:32:42] Mais mais pour les gens qui sont à
+[00:32:43] l'extérieur,
+[00:32:44] euh c'est c'est un peu un raz-de-marée
+[00:32:46] pour eux aussi. Donc moi j'essaie de
+[00:32:47] remonter comme un saumon pour essayer de
+[00:32:49] de de comprendre d'où les choses
+[00:32:50] viennent, dépasser un peu cet aspect euh
+[00:32:53] euh profus ou flou de qui décide quoi et
+[00:32:55] aussi échapper à ce sentiment de tout
+[00:32:58] est nouveau. Parce qu'il y a des inno
+[00:33:00] qui arrivent euh régulièrement. Et et en
+[00:33:02] l'occurrence euh si on fait ça, bah on
+[00:33:04] retombe et c'est ce que j'essaie de
+[00:33:05] dégager dans le livre à aux institutions
+[00:33:07] de la tech, qui est un univers qui se
+[00:33:08] présente vraiment comme
+[00:33:09] privé d'institutions.
+[00:33:11] Et ces institutions euh bah
+[00:33:13] c'est l'entrepreneuriat, c'est le
+[00:33:15] venture capitalisme, c'est l'idée que
+[00:33:17] euh
+[00:33:19] certaines sciences de l'ingénierie sont
+[00:33:20] les meilleurs modes d'organisation euh
+[00:33:22] ever
+[00:33:23] et que euh au bout du bout,
+[00:33:26] l'information
+[00:33:27] euh
+[00:33:29] est euh un principe universel.
+[00:33:33] L'information est un principe universel.
+[00:33:34] Euh ce qu'elle ce qu'elle n'est pas, ce
+[00:33:36] qu'il n'est pas. Euh on a tous des
+[00:33:38] rapports qui sont différents à
+[00:33:39] l'information, euh on a tous un accès
+[00:33:41] qui est différent euh au au mode
+[00:33:42] d'information. Euh la notion même
+[00:33:44] d'information euh
+[00:33:46] dans différentes cultures, différentes
+[00:33:47] religions a un sens différent. C'est
+[00:33:49] pour ça que dans cet euh endroit du
+[00:33:51] monde, il y a et il y a une petite
+[00:33:52] vignette euh sur le sur le livre, sur la
+[00:33:54] pochette, euh se développe un un espèce
+[00:33:57] de standard de de de ce que c'est
+[00:34:00] l'information et et et c'est pour ça
+[00:34:02] aussi que moi je me je me je m'intéresse
+[00:34:04] particulièrement à cet endroit du monde
+[00:34:05] parce que en fait, ce standard, il y est
+[00:34:07] développé là-bas, produit et diffusé
+[00:34:10] avec une efficacité qui a pas
+[00:34:11] d'équivalente, je crois, dans le monde
+[00:34:12] et dans l'histoire.
+[00:34:13] Sens d'universalisme euh de
+[00:34:15] l'information qui s'est imposé.
+[00:34:16] universalismes, euh en fait, il est
+[00:34:18] historiquement construit, socialement
+[00:34:20] euh déterminé économiquement euh aussi
+[00:34:23] institutionnalisé.
+[00:34:23] Quand tu dis information, c'est-à-dire
+[00:34:25] tu le tu le tu le tu le dis au sens de ?
+[00:34:29] Ou euh
+[00:34:30] Ah bah les gens dans cet univers
+[00:34:31] considèrent que les les les données sont
+[00:34:32] souvent des vérités, ouais.
+[00:34:33] D'accord. OK.
+[00:34:34] Oui.
+[00:34:34] [grognement]
+[00:34:34] Oui, alors qu'on sait bien que les
+[00:34:35] données euh sont toujours construites,
+[00:34:37] euh sont toujours partielles, euh sont
+[00:34:42] ne disent jamais la réalité euh complète
+[00:34:44] de euh à la fois du monde et ce que et
+[00:34:46] de la manière dont les gens s'inscrivent
+[00:34:48] là-dedans euh et que c'est juste des
+[00:34:50] petites pièces qui forment un puzzle qui
+[00:34:52] vont servir pour ces gens-là à orienter
+[00:34:54] une décision qu'ils considèrent comme
+[00:34:55] neutre
+[00:34:56] Et est-ce que c'est ouais
+[00:34:58] et supérieure à toutes les autres.
+[00:35:00] que en fait on en tant qu'ingénieur on
+[00:35:02] on se met dans un vernis de
+[00:35:04] d'objectivité euh data driven, tous ces
+[00:35:07] trucs-là, c'était des grands termes à
+[00:35:08] l'époque,
+[00:35:09] ouais, data driven, machin, decision
+[00:35:11] making et cetera. Euh mais qu'en fait on
+[00:35:14] les voit particulièrement euh souvent
+[00:35:16] euh bah réinventer des choses. Euh donc
+[00:35:18] voilà, on parlait la la dernière fois
+[00:35:20] des euh des agents, alors du coup des
+[00:35:22] syndicats d'agents, alors et tu vois
+[00:35:23] machin, parce que
+[00:35:25] et euh il y a un super groupe qui
+[00:35:27] existe, c'est euh Comment la Silicon
+[00:35:28] Valley a réinventé le bus.
+[00:35:30] Ouais, bah en fait toutes les inventions
+[00:35:31] des mecs qui réinventent tout euh, tu
+[00:35:33] vois.
+[00:35:33] C'est c'est assez drôle, et et mais mais
+[00:35:35] du coup euh ma question pour toi, c'est
+[00:35:37] est-ce que il y a un
+[00:35:39] J'ai l'impression qu'il y a aussi une
+[00:35:40] forme de euh
+[00:35:42] euh
+[00:35:44] J'aime pas trop le mot, mais bon,
+[00:35:45] allons-y, de naïveté, c'est-à-dire en
+[00:35:47] fait c'était pas un dessin euh politique
+[00:35:50] au sens euh enfin il y avait un dessin
+[00:35:51] politique au sens l'objectivité c'est
+[00:35:53] mieux que la subjectivité, la data c'est
+[00:35:55] mieux que la vibe et cetera.
+[00:35:56] L'opinion
+[00:35:57] Exactement, mais que du coup en fait on
+[00:35:59] est tombé dans le même euh biais
+[00:36:02] finalement qui est de la subjecti- même
+[00:36:03] si alors maintenant on a des graphes
+[00:36:05] pour montrer, mais ces graphes ils
+[00:36:06] peuvent être présentés de plein de
+[00:36:07] façons différentes.
+[00:36:08] Euh que finalement on est retombé
+[00:36:10] finalement dans un dans un biais et donc
+[00:36:12] du coup dans un finalement un énième
+[00:36:15] discours qui peut être politique, ce que
+[00:36:17] tu veux, machin, mais dans finalement un
+[00:36:18] énième discours par opposition à ce que
+[00:36:20] est-ce que il se revendiquait,
+[00:36:21] c'est-à-dire de l'objectivité pure, de
+[00:36:24] la data et donc d'où ma question à la
+[00:36:26] base, c'était est-ce que du coup il se
+[00:36:27] revendiquent comme la ?
+[00:36:28] Oui.
+[00:36:29] Non, mais c'est vrai qu'avec Francesca
+[00:36:31] enfin nous on s'inscrit dans un courant,
+[00:36:33] une tradition qui essaie de
+[00:36:34] de rappeler que l'objectivité est en
+[00:36:37] partie une illusion, qu'elle recouvre
+[00:36:39] des rapports de pouvoir, qu'elle permet
+[00:36:42] d'inclure des choses mais qu'elle exclut
+[00:36:44] aussi beaucoup de choses et que il faut
+[00:36:47] toujours essayer de revenir au à la fois
+[00:36:50] au mode d'organisation, aux valeurs qui
+[00:36:52] sont pris dans les techniques et aussi à
+[00:36:54] leur histoire pour éclairer ces
+[00:36:56] rapports-là pour avoir un rapport qui
+[00:36:57] est à la fois plus informé pour le coup
+[00:36:59] et puis aussi possiblement plus
+[00:37:01] démocratique pour que les gens puissent
+[00:37:03] s'en ressaisir d'une certaine façon. Et
+[00:37:05] aussi pour que les gens à l'intérieur
+[00:37:06] qui les développent aient un rapport
+[00:37:07] plus réflexif et problématisé que
+[00:37:09] parfois ce qu'ils font et c'est normal.
+[00:37:11] Je veux dire quand on est collé à une
+[00:37:13] réalité ou un univers, on a du mal à se
+[00:37:14] rendre compte de
+[00:37:16] d'où tout ça vient d'une certaine façon
+[00:37:17] et qu'est-ce que ça implique. C'est vrai
+[00:37:19] que moi ce que j'essaie de définir
+[00:37:21] sûrement
+[00:37:22] maladroitement
+[00:37:24] dans le bouquin et en disant qu'il y a
+[00:37:26] une silicone Silicon Valley way de de de
+[00:37:29] de faire les choses. Parce qu'en fait,
+[00:37:30] cet endroit à cet endroit du monde très
+[00:37:31] particulier,
+[00:37:33] on a essayé de faire les deux. On a
+[00:37:34] essayé de de recomposer le monde à
+[00:37:37] partir de cette cette problématique
+[00:37:39] générale de l'information
+[00:37:41] mais aussi de les développer à partir de
+[00:37:44] techniques mais aussi ces techniques qui
+[00:37:46] correspondaient aussi à une
+[00:37:47] à une nouvelle vision ou une vision
+[00:37:49] refondée de l'homme. C'est-à-dire que si
+[00:37:51] vous regardez la naissance de de
+[00:37:52] Stanford, vous avez à la fois l'essence
+[00:37:54] de la génie
+[00:37:56] qui sont vécus comme cutting edge à la
+[00:37:58] base mais de l'autre côté, vous avez des
+[00:38:00] gens qui travaillent sur de la
+[00:38:01] psychologie expérimentale,
+[00:38:02] comportementale, sur la criminologie,
+[00:38:05] sur une sur aussi en biologie, sur
+[00:38:08] l'eugénisme.
+[00:38:09] Transhumanisme.
+[00:38:10] Ouais, alors oui, on appelle ça comme ça
+[00:38:12] aujourd'hui. On
+[00:38:13] on disait pas comme ça il y a il y a 150
+[00:38:15] ans mais c'est un peu cette question-là,
+[00:38:16] c'est-à-dire que c'est dans cet endroit
+[00:38:17] du monde, on a l'impression que en fait
+[00:38:19] tout est possible.
+[00:38:20] Et en un sens, c'est pas faux puisque
+[00:38:22] c'est loin c'est loin de Washington,
+[00:38:24] c'est loin de New York, c'est loin de
+[00:38:26] l'Europe à à fortiori, euh où tout est
+[00:38:29] possible, bah il on va pouvoir refonder
+[00:38:31] à la fois bah le rapport au monde et
+[00:38:34] aussi
+[00:38:35] les les les grands modes d'organisation
+[00:38:37] euh sociaux.
+[00:38:38] Hein, il y a il y a il y a un sociologue
+[00:38:40] qu'on compare parfois à Émile Durkheim
+[00:38:42] qui est un grand sociologue français,
+[00:38:44] fondateur de la discipline, euh Ross euh
+[00:38:46] Edward Ross euh à Stanford euh qui a qui
+[00:38:49] a fait une partie de sa carrière à
+[00:38:50] Stanford, qui s'est fait virer là-bas
+[00:38:51] pour ses propos clairement euh
+[00:38:53] eugénistes et lui il disait euh en fait
+[00:38:55] le monde, le le 20e siècle et puis le le
+[00:38:57] futur va être gouverné par des gens qui
+[00:38:59] qui inventent et c'est son expression
+[00:39:00] des des des religions civiles. Et et en
+[00:39:03] fait d'une certaine façon, les nouvelles
+[00:39:04] technologies dans la Silicon Valley se
+[00:39:05] sont un peu construites
+[00:39:07] comme des religions civiles.
+[00:39:08] Ça c'est hyper hyper intéressant que tu
+[00:39:10] dises ça parce que hein ça c'est un un
+[00:39:11] truc que j'ai trouvé très très fort et
+[00:39:13] pas dans la Silicon Valley mais
+[00:39:14] principalement dans les grosses boîtes
+[00:39:15] de la Silicon Valley. En fait, il y a
+[00:39:17] une sorte de
+[00:39:18] on n'est pas dans la religion, on n'est
+[00:39:20] pas dans la secte mais une sorte de
+[00:39:22] quasi embrigadement. C'est-à-dire que
+[00:39:25] tu te lèves, tu vas chez Google, tu
+[00:39:27] déjeunes chez Google, tu fais du chez
+[00:39:28] Google, tu dé- dis enfin tu fais toutes
+[00:39:30] tes activités sur le campus de Google et
+[00:39:32] en fait euh et ça tu l'as vu avec plein
+[00:39:34] de gens. Moi moi j'ai vu parce que tu
+[00:39:35] vois quand j'y suis arrivé la première
+[00:39:37] fois c'était en 2007, je me suis fait
+[00:39:38] plein de potes à cette époque-là et en
+[00:39:40] 2015-2016, [raclement de gorge]
+[00:39:41] ils ils sortent la tête et ils se
+[00:39:43] rendent compte que bah Google c'est pas
+[00:39:44] la petite boîte euh super sympa et
+[00:39:46] qu'ils se sont fait complètement euh
+[00:39:48] embrigader, bah c'est plus de d'où nos
+[00:39:50] nos ils veulent enfin toi, ils sont
+[00:39:51] vraiment partis et ils sont ils ont pas
+[00:39:53] compris et j'en ai vu plusieurs
+[00:39:55] littéralement péter les plombs.
+[00:39:56] C'est-à-dire que ils n'ont pas compris
+[00:39:57] ce qui s'est passé et ils sont arrivés
+[00:39:59] franchement dans dans dans dans ces dans
+[00:40:01] ces grosses boîtes, tu arrives à tu es
+[00:40:02] assez jeune hein, tu as 22 25 ans euh
+[00:40:06] c'est ta première boîte et tu restes et
+[00:40:07] on t'explique que tu es le meilleur du
+[00:40:08] monde et puis bah à la fin bah tu te
+[00:40:10] rends compte que tu es pas forcément un
+[00:40:12] soit le meilleur du monde, soit que ta
+[00:40:13] boîte est pas aussi géniale. Et et j'ai
+[00:40:15] vu euh notamment chez Google des des
+[00:40:17] gens vraiment euh euh littéralement
+[00:40:19] péter les plombs parce qu'ils étaient
+[00:40:20] dans cette C'était pas religieux, mais
+[00:40:22] tu vois, religion civile, j'aime bien
+[00:40:23] comme terme.
+[00:40:23] Oui oui oui, bah en fait oui oui, euh
+[00:40:26] enfin moi je je le dis plusieurs fois
+[00:40:27] dans dans dans le livre. Euh en fait
+[00:40:30] ouais, quand on est on vient d'Europe,
+[00:40:32] quand on vient de Chine ou quand on
+[00:40:33] vient d'Inde, qui sont en fait les trois
+[00:40:34] euh voilà
+[00:40:35] Foyer.
+[00:40:36] Euh de de de l'industrie de la tech aux
+[00:40:38] États-Unis dans la Silicon Valley en
+[00:40:39] particulier, en fait
+[00:40:42] il y a des structures archaïques du
+[00:40:43] politique qui sont très fortes. C'est
+[00:40:45] l'État, la famille, la religion, des des
+[00:40:47] des communautés comme ça qui sont
+[00:40:48] extrêmement fortes. Quand on arrive dans
+[00:40:49] le nord de la Californie et et
+[00:40:51] aujourd'hui, mais comme il y a 150 ans,
+[00:40:54] elles existent pas en fait, c'est euh
+[00:40:55] ces grandes structures euh sociales. La
+[00:40:58] grande structure sociale là-bas, c'est
+[00:41:00] l'entreprise.
+[00:41:01] Et et en fait euh il y a ça date ça
+[00:41:04] remonte à il y a très longtemps parce
+[00:41:05] que quand les gens arrivaient euh et
+[00:41:06] faisaient de la tech euh y compris à
+[00:41:08] Stanford, qui était pas la grande la
+[00:41:10] grande université qu'on connaît, euh un
+[00:41:12] moyen de de de continuer à faire euh de
+[00:41:14] la tech malgré le manque de financement
+[00:41:16] euh universitaire, c'était de créer son
+[00:41:19] son entreprise. Et donc du coup, il y a
+[00:41:20] une il y a une tradition qui a plus de
+[00:41:22] 100 ans où les gens ont sophistiqué
+[00:41:24] cette manière de vivre ensemble à
+[00:41:26] travers l'entreprise, qui passe à la
+[00:41:27] fois bah par euh des dimensions
+[00:41:30] financières,
+[00:41:31] euh les les stock-options,
+[00:41:32] l'intéressement, euh la la l'avancement
+[00:41:34] de carrière, les les primes, les bonus
+[00:41:36] et cetera. Et puis des dimensions euh
+[00:41:38] culturelles euh très fortes.
+[00:41:40] un un parallèle euh
+[00:41:42] euh bon peut-être qu'il vaut ce qu'il
+[00:41:43] vaut, mais avec tu sais le l'entreprise,
+[00:41:45] on va dire, des années 50 pour faire
+[00:41:47] simple, euh où en gros euh où même avant
+[00:41:50] d'ailleurs euh les mines, euh tu vois,
+[00:41:52] où en fait pendant la France où en fait
+[00:41:54] euh ta vie entière est régie euh par
+[00:41:58] l'entreprise. Moi quand j'étais j'étais
+[00:41:59] chez Google
+[00:42:00] Orange ou Orange aussi
+[00:42:01] Ouais non mais c'est comme ça. Quand
+[00:42:02] j'étais euh j'ai j'ai Google bah moi en
+[00:42:04] 2007 aussi, euh pour le coup à New York,
+[00:42:06] euh c'est clair que euh ma vie c'était
+[00:42:09] euh Google. De toute façon, tous mes
+[00:42:11] besoins étaient comblés par la boîte
+[00:42:13] et c'était incroyable, j'étais mis en
+[00:42:15] valeur, c'était absolument génial
+[00:42:17] hum
+[00:42:18] et donc un petit peu peut-être le
+[00:42:20] parallèle qui vaut ce qu'il vaut mais
+[00:42:21] euh tu vois où en gros l'entreprise je
+[00:42:23] dis je dis les années 50 mais pour faire
+[00:42:24] un
+[00:42:25] mais Michelin quand ils pensaient leur
+[00:42:26] ville Michelin
+[00:42:27] Voilà et cetera et puis du coup il y a
+[00:42:29] eu euh ouais peut-être vers 2015 entre
+[00:42:32] 2015 et 2020 on va dire la désillusion
+[00:42:34] que bah oui enfin ça reste une boîte,
+[00:42:35] elle est contrainte par certaines choses
+[00:42:37] et donc du coup bah finalement cet
+[00:42:38] univers qu'on avait créé euh bah était
+[00:42:43] pas un mirage mais était pas si on va
+[00:42:45] dire singulier que ça
+[00:42:46] euh et que en fait c'était la nouvelle
+[00:42:48] incarnation euh alors certes dans
+[00:42:51] laquelle je suis plus proche que dans
+[00:42:52] mon cas euh Michelin mais euh mais que
+[00:42:55] finalement c'était une énième
+[00:42:57] incarnation du même cycle.
+[00:42:58] Ouais ouais ouais. Bah non je la la
+[00:43:00] comparaison avec Michelin elle est
+[00:43:00] intéressante et je pense qu'elle permet
+[00:43:02] de voir les différences, c'est-à-dire
+[00:43:03] que Michelin en gros et toutes les
+[00:43:05] inventions euh
+[00:43:07] corporate de l'entreprise ont été mises
+[00:43:10] en place au 19e siècle, l'enjeu c'était
+[00:43:12] éviter la révolte sociale.
+[00:43:14] Alors que dans la Silicon Valley,
+[00:43:15] l'enjeu historiquement c'est éviter que
+[00:43:18] tes employés
+[00:43:19] euh quand tu es dirigeant
+[00:43:21] partent à la concurrence claquent la
+[00:43:21] porte.
+[00:43:22] et aillent créer leur leur entreprise et
+[00:43:24] qui est toujours une une réalité très
+[00:43:25] forte qui est qui est une industrie qui
+[00:43:27] se vit comme un une industrie de cols
+[00:43:29] blancs
+[00:43:30] [grognement]
+[00:43:30] et où la la les incitations à créer son
+[00:43:32] entreprise sont extrêmement fortes euh
+[00:43:35] et quand on est ingénieur développeur au
+[00:43:36] bout d'un certain moment en fait c'est
+[00:43:37] quasiment naturel. En fait la question
+[00:43:38] se pose quoi. Euh et c'est c'est c'est
+[00:43:42] vu d'ailleurs comme un un facteur de
+[00:43:44] réalisation personnelle. Euh là je veux
+[00:43:46] dire si tu as pas créé ton entreprise
+[00:43:47] quand tu as 30 ans
+[00:43:48] Tu as raté ta vie quoi.
+[00:43:49] Non tu as peut-être pas raté ta vie mais
+[00:43:51] tu as peut-être raté quelque chose.
+[00:43:52] Tu as raté
+[00:43:53] [rires]
+[00:43:53] quelque chose.
+[00:43:54] Euh tu as manqué quelque chose. Et et du
+[00:43:56] coup il y a sûrement il y a un il y a un
+[00:43:57] il y a un il y a un clivage il y a une
+[00:43:59] un dilemme qui se pose pour les employés
+[00:44:02] qui vivent effectivement dans une
+[00:44:03] totalité
+[00:44:04] parce que
+[00:44:05] on est chez Google, on arrive le matin
+[00:44:06] du petit déj jusqu'au soir il y a des
+[00:44:07] dimensions un peu folkloriques, mais qui
+[00:44:09] sont quand même vraies. Moi ce qui est
+[00:44:11] ce qui m'avait beaucoup frappé, c'est je
+[00:44:12] crois que je le dis dans le livre, c'est
+[00:44:13] un employé qui me dit "Ouais, je suis
+[00:44:15] passé dimanche à la à la boîte." Enfin
+[00:44:17] on dit on discute chez dans ma boîte, et
+[00:44:19] je dis "Mais pourquoi tu es allé ?" Il
+[00:44:20] fait "Bah, je voulais prendre un jus de
+[00:44:21] fruit."
+[00:44:23] Donc on parlait quand même quand même
+[00:44:23] quelqu'un qui est qui gagne 250000
+[00:44:25] dollars
+[00:44:26] Ouais, mais c'est gratuit, c'est
+[00:44:27] gratuit, hein.
+[00:44:27] Exactement. Mais du coup, il est allé
+[00:44:29] là, il a discuté avec quelqu'un, enfin
+[00:44:30] voilà, ça crée une espèce
+[00:44:31] hein. Moi j'allais la nuit et tout,
+[00:44:33] ouais.
+[00:44:34] [rires]
+[00:44:34] Tu fais ce que tu veux de tes nuits.
+[00:44:35] Mais ce que je veux dire c'est que
+[00:44:36] voilà, il y a une il y a il y a
+[00:44:38] ça crée une totalité
+[00:44:40] et et et
+[00:44:42] mais aussi qui est pas qui est pas
+[00:44:43] complète parce que il y a toujours ce
+[00:44:44] cet appel de l'extérieur
+[00:44:46] de d'aller créer son autre boîte,
+[00:44:47] d'aller rejoindre un projet innovant. Et
+[00:44:50] et du coup, c'est c'est un c'est un
+[00:44:52] c'est un peu une dialectique comme ça,
+[00:44:54] et ça explique aussi bah le le la
+[00:44:55] capacité d'enchantement euh de la
+[00:44:57] Silicon Valley parce que il y a pas de
+[00:44:58] révolte sociale, quoi, à la tech.
+[00:45:00] Alors, il y a pas de révolte sociale,
+[00:45:01] euh y compris aussi parce qu'elle s'est
+[00:45:03] organisée pour comme personne
+[00:45:06] contrairement à Hollywood, pour tuer les
+[00:45:07] révoltes sociales, et c'est quelque
+[00:45:09] chose qu'on a qui est documenté
+[00:45:11] maintenant depuis
+[00:45:12] 80 ans, voilà, ce secteur, ces
+[00:45:14] entreprises ont toujours
+[00:45:17] brillé d'astuces pour essayer de de de
+[00:45:19] tuer dans l'œuf tous les les les
+[00:45:20] conflits sociaux qui se développaient.
+[00:45:22] Moi j'ai appris dans le livre, je savais
+[00:45:23] pas, mais c'est Fairchild Semiconductor
+[00:45:25] qui a inventé les stock options. Je ne
+[00:45:26] le savais pas, et pour avec leurs
+[00:45:28] salariés. Alors ce qui est drôle, parce
+[00:45:29] que
+[00:45:30] Mais personne sait qui c'est Fairchild
+[00:45:31] Semiconductor à part toi.
+[00:45:32] Ah ouais, mais c'est un problème. Non,
+[00:45:33] mais c'est un problème. Fairchild
+[00:45:34] Semiconductor
+[00:45:35] Bah ouais, mais sauf que les gens ils
+[00:45:36] connaissent pas, hein.
+[00:45:37] C'est l'une des principales boîtes qui
+[00:45:38] produisait de
+[00:45:40] des semi-conducteurs semi-conducteurs
+[00:45:41] dans les années 60-70, et qui a enfanté
+[00:45:43] un très grand nombre de boîtes, la
+[00:45:45] première est
+[00:45:46] Intel, il y a AMD AMD, enfin il y en a
+[00:45:49] quelques-unes comme ça qui ont
+[00:45:51] qui ont qui qui ont émergé, et par des
+[00:45:53] salariés. Ce que j'aime bien, c'est que
+[00:45:54] ils sont à la fois ils ils mettaient un
+[00:45:56] assez de stock options pour qu'ils
+[00:45:57] restent, mais pas trop pour qu'ils
+[00:45:59] deviennent pas trop riches. Enfin il y
+[00:46:00] Il y il y avait un aspect un peu
+[00:46:01] intéressant là-dessus pour pas qu'ils
+[00:46:02] aient pas le moyen non plus de de de de
+[00:46:04] d'aller monter la boîte quand les stocks
+[00:46:05] sont sont finis quoi. Enfin en tout cas,
+[00:46:07] c'est assez intéressant là-dessus.
+[00:46:08] Et toi qui a qui a fait le travail qui
+[00:46:09] était dans les médias donc j'imagine
+[00:46:11] plutôt autour de Los Angeles,
+[00:46:13] quelle est la ? Comment les gens
+[00:46:14] justement de plutôt du média voient la ?
+[00:46:16] Parce que tu as fait cette transition.
+[00:46:17] c'était Wired il y a il y a il y a
+[00:46:18] quelques années qui avait fait un
+[00:46:20] qui avait fait un gros papier sur euh
+[00:46:22] euh
+[00:46:24] Andreessen Horowitz euh
+[00:46:26] que maintenant qui est devenu une figure
+[00:46:28] publique d'une certaine façon, qui est
+[00:46:29] de longue date qui est de longue date
+[00:46:30] dans la tech.
+[00:46:31] Très grand personnage quoi.
+[00:46:33] Dans l'histoire de de de de la Silicon
+[00:46:34] Valley pour plein de raisons à plein
+[00:46:36] d'endroits, ouais.
+[00:46:37] Euh et euh et et en fait il y avait
+[00:46:39] plein de bouquins sur la naissance
+[00:46:40] d'Hollywood.
+[00:46:41] Et euh et et lui Andreessen avait marre
+[00:46:44] d'en parler, c'est qu'il considérait que
+[00:46:46] d'une certaine façon euh la Silicon
+[00:46:47] Valley était dans les années 2010 là où
+[00:46:49] on était Hollywood dans les années 1910.
+[00:46:52] Un moment de structuration et du coup
+[00:46:53] lui sa logique et sa préoccupation d'une
+[00:46:55] certaine façon, et c'est et c'est ce
+[00:46:56] qu'il fait en fait, c'est créer un
+[00:46:57] studio. Donc ça c'est une manière c'est
+[00:46:59] une manière de le faire. Moi je suis pas
+[00:47:00] complètement convaincu parce qu'en fait
+[00:47:02] il y a une présence industrielle dans la
+[00:47:03] nord de la Californie qui est plus
+[00:47:05] ancienne encore que que dans le sud de
+[00:47:07] la Californie euh et et dans les médias.
+[00:47:10] Ce qui est intéressant de voir aussi,
+[00:47:11] c'est le rapport la danse alors qui est
+[00:47:13] une danse euh
+[00:47:16] euh
+[00:47:17] comment dire euh
+[00:47:19] c'est Danse avec les stars quoi euh qui
+[00:47:20] est qui est qui est une danse
+[00:47:21] extrêmement compliquée à mener entre euh
+[00:47:23] la Silicon Valley et Hollywood. Il y a
+[00:47:25] toujours une un relation organique euh
+[00:47:27] en gros le nord de la Californie faisait
+[00:47:29] les les les effets spéciaux que le sud
+[00:47:32] de la Californie ne savait pas faire et
+[00:47:33] ce qui explique que Lucasfilm, Pixar et
+[00:47:35] cetera voilà existe depuis les années 80
+[00:47:38] dans la dans dans dans le nord de la
+[00:47:39] Californie, existe de longue date.
+[00:47:42] Et et on a vu au cours des années un
+[00:47:43] renversement.
+[00:47:44] C'est-à-dire que là où le pouvoir
+[00:47:47] médiatique capitalistique était dans le
+[00:47:49] sud de la Californie de plus en plus le
+[00:47:51] pouvoir alors non seulement
+[00:47:52] technologique mais aussi
+[00:47:54] financier et aussi en fait médiatique,
+[00:47:57] il devient
+[00:47:58] la
+[00:48:00] propriété des entreprises
+[00:48:02] du du nord de la Californie et ça va
+[00:48:03] assez loin parce que c'est pas juste
+[00:48:05] Netflix ou Apple ou Amazon qui font du
+[00:48:08] contenu, qui achètent des studios, c'est
+[00:48:11] aussi Open AI qui rachète de la petite
+[00:48:14] presse locale.
+[00:48:15] Donc oui, ils se retrouvent à enfin tout
+[00:48:17] faire finalement, les tuyaux, le
+[00:48:19] contenu, euh la tête de gondole et et et
+[00:48:23] parfois la régulation aussi.
+[00:48:24] Et là effectivement, on peut se demander
+[00:48:26] si tout ça va pas un petit peu trop loin
+[00:48:28] et que
+[00:48:28] national, un peu même le roman national
+[00:48:32] euh tu vois au sens large parce que
+[00:48:32] Hollywood
+[00:48:33] Ouais, mais alors après il y a
+[00:48:34] l'argument, tu vois, que ça participe à
+[00:48:35] un roman national.
+[00:48:36] oui, mais il t'a pas échappé que euh il
+[00:48:38] est pas du tout linéaire ce roman
+[00:48:39] national euh aujourd'hui dans
+[00:48:41] aux États-Unis et ailleurs est d'une
+[00:48:42] certaine façon ce qui est assez euh euh
+[00:48:44] troublant.
+[00:48:46] Euh c'est c'est que euh la tech, elle
+[00:48:49] essaie de pousser vers un récit et en
+[00:48:51] fait par la pratique, elle pousse vers
+[00:48:52] l'inverse.
+[00:48:53] Ouais.
+[00:48:54] C'est-à-dire que elle pousse vers le
+[00:48:55] progrès, à faire croire que tout le
+[00:48:57] monde va s'enrichir à la fois des
+[00:48:59] contenus mais aussi de la pratique, mais
+[00:49:01] en fait, elle précarise énormément.
+[00:49:02] C'est ce qui me participe
+[00:49:03] personnellement à mon sentiment de ce
+[00:49:05] que tu parlais tout à l'heure, tu vois,
+[00:49:06] de naïveté, c'est que quand je vois, si
+[00:49:09] tu veux, ce discours pris premier degré,
+[00:49:12] je veux dire comment on peut,
+[00:49:14] tu vois, de prendre ça euh mais premier
+[00:49:16] degré quoi parce que à un moment donné,
+[00:49:17] on a quand même assez j'ai quand même
+[00:49:19] vécu euh cinq fois le cycle à un moment
+[00:49:20] donné, tu vois.
+[00:49:21] Mais parce que je pense que la sixième
+[00:49:22] fois je je l'ai déjà vécu cinq fois, tu
+[00:49:24] vois.
+[00:49:24] Donc la tech en interne, c'est un
+[00:49:25] endroit euh qui qui recrée de
+[00:49:26] l'enchantement parce que on on voit des
+[00:49:28] gens qui s'enrichissent, on voit des
+[00:49:29] technos euh bah qui sont à la fois
+[00:49:31] ludiques et hyper performantes et qui
+[00:49:34] qui redéfinissent euh la manière de
+[00:49:35] faire les choses. Euh mais mais mais en
+[00:49:38] faisant ça, elle désenchante aussi
+[00:49:39] beaucoup d'autres activités quoi.
+[00:49:41] Énormément d'autres activités parce que
+[00:49:43] elles disent euh ce que vous faites
+[00:49:44] c'est obsolète, euh
+[00:49:46] ce que vous faites, la manière de vivre
+[00:49:47] ensemble, bah on va changer les choses.
+[00:49:49] Voilà, il y aura de moins en moins
+[00:49:50] d'institutions sociales et politiques
+[00:49:51] parce qu'en fait
+[00:49:52] voilà, tout ça tout ça est est passé de
+[00:49:54] mode et du coup ça ça tend les
+[00:49:57] ça tend les gens, ça incite les gens à
+[00:49:59] retourner vers des euh
+[00:50:01] des vieux démons de l'histoire ou euh ou
+[00:50:03] des vieilles formes beaucoup plus
+[00:50:04] archaïques d'organisation sociale où ils
+[00:50:06] retrouvent d'une certaine façon un
+[00:50:08] enchantement euh plus réel.
+[00:50:10] moi ça me rappelle quand je faisais de
+[00:50:11] la magie parce que le but de la magie,
+[00:50:12] c'est la diversion, c'est d'avoir un
+[00:50:14] temps d'avance, mais c'est toujours
+[00:50:15] quand tu montres quelque chose, ça se
+[00:50:17] passe ailleurs, tu vois, il se passe
+[00:50:18] quelque chose de différent de ce que tu
+[00:50:20] es en train de dire. Ne jamais croire un
+[00:50:21] magicien quand il vous dit "C'est bien
+[00:50:22] votre carte dans la main." c'est déjà
+[00:50:23] plus votre carte. Donc voilà, mais ça me
+[00:50:25] fait vraiment penser à ça cet aspect de
+[00:50:26] de diversion. Quand tu fais regarder
+[00:50:28] quelque part, en fait, tu es déjà en
+[00:50:29] train de préparer autre chose la
+[00:50:30] prochaine étape derrière, donc voilà.
+[00:50:31] Moi je voulais venir aussi sur l'idée de
+[00:50:33] progrès parce que l'idée de progrès, on
+[00:50:35] l'a eu en Europe assez de manière assez
+[00:50:37] intéressante euh et là, j'ai
+[00:50:39] l'impression que dans un certain
+[00:50:40] imaginaire, eux, ils ont une idée de
+[00:50:42] progrès. Euh tu vois euh est-ce que toi
+[00:50:44] tu le retrouves un peu dans dans tout ce
+[00:50:46] qui est ? Enfin tu vois les ce qui est
+[00:50:48] assez drôle, c'est que à la fois les
+[00:50:50] les mauvais protocoles ou les mauvaises
+[00:50:51] boîtes sont faites potentiellement par
+[00:50:53] des par par par des des Californiens,
+[00:50:55] mais certains salariés partent pour
+[00:50:57] faire l'anti. Tu vois, Open AI
+[00:51:00] Anthropic, Bluesky, enfin Twitter
+[00:51:02] Bluesky. Tu vois, est-ce que tu tu
+[00:51:04] comment tu le vois toi dans les ?
+[00:51:06] Oui.
+[00:51:06] Alors est-ce que la blockchain vient de
+[00:51:08] ? Je sais pas, mais
+[00:51:09] Oui, alors je pense que tout d'abord on
+[00:51:11] peut aussi dire une chose sur voilà, un
+[00:51:14] aspect qui a un peu
+[00:51:16] voilà mis en discussion cette idée de
+[00:51:18] progrès à une grande direction euh je
+[00:51:20] pense vers vers le progrès, ça a été que
+[00:51:22] à un moment on on s'est on a quand même
+[00:51:24] commencé à se dire par exemple qu'il
+[00:51:25] fallait mettre dans les dans les
+[00:51:27] formations des ingénieurs euh des
+[00:51:30] des cours ou des formations certes
+[00:51:32] minoritaires, certes doucement, mais qui
+[00:51:34] avaient à voir avec les controverses
+[00:51:36] sociotechniques. Genre on on commence à
+[00:51:38] dire que il y a plein de sciences,
+[00:51:41] surtout sciences appliquées, qui ne sont
+[00:51:42] pas stabilisées, il y a plein de niveaux
+[00:51:44] d'incertitude euh autour de de ces
+[00:51:47] sciences-là parce que elles sont
+[00:51:48] appropriées par la société et voilà
+[00:51:52] tout tout ce que tout ce que vous voulez
+[00:51:54] de de de l'intelligence artificielle
+[00:51:57] au rythme scolaire voilà là où il y a
+[00:52:01] sans doute des connaissances
+[00:52:02] scientifiques et techniques qui sont
+[00:52:04] pointues et qui sont mobilisées dans les
+[00:52:06] débats autour de ces de ces objets et de
+[00:52:08] ces dispositifs mais il n'y a pas que
+[00:52:10] ça. Voilà on pourra pas trouver une une
+[00:52:13] solution optimale seulement en se basant
+[00:52:16] sur sur ces objets là et donc voilà on a
+[00:52:19] vu au fil au fil des années et je pense
+[00:52:21] que la dernière décennie
+[00:52:23] de désenchantement par rapport aux
+[00:52:25] technologies numériques
+[00:52:27] a vu ce ce genre de de formation là se
+[00:52:30] se multiplier voilà des formations où
+[00:52:33] euh
+[00:52:34] on on comprend et voir même on encourage
+[00:52:37] euh des des personnes qui souhaitent
+[00:52:39] quand même avoir une formation
+[00:52:40] principalement technique et produire les
+[00:52:43] les technologies de demain qui
+[00:52:45] s'interrogent quand même également sur
+[00:52:48] ces ces questions là voilà qu'il peut y
+[00:52:50] avoir des acteurs qui arrivent dans les
+[00:52:52] débats sur ces sur ces technologies là
+[00:52:55] avec des arguments euh qui ne relèvent
+[00:52:57] pas du registre scientifique et
+[00:52:59] technique mais qui sont quand même
+[00:53:01] légitimes à d'autres égards. Voilà du
+[00:53:04] un égard éthique un égard moral et
+[00:53:07] cetera.
+[00:53:07] Est-ce que ça veut dire que les en
+[00:53:09] général les les entreprises ou les gens
+[00:53:11] dans la tech ne ne réfléchissent pas
+[00:53:13] assez à l'éthique euh et et à la morale
+[00:53:15] derrière ou
+[00:53:16] Alors alors
+[00:53:18] je sais pas je je je pense que euh il y
+[00:53:21] a il y a eu sans doute une période je
+[00:53:23] pense la
+[00:53:24] l'âge l'âge d'or notamment des
+[00:53:28] euh des
+[00:53:29] la création des grandes entreprises qui
+[00:53:31] marchaient notamment sur la l'économie
+[00:53:34] de la tension et cetera où ça pas été la
+[00:53:37] la préoccupation dominante
+[00:53:40] ou la où où les valeurs qu'on inscrivait
+[00:53:42] de façon prédominante dans les dans les
+[00:53:44] technologies qui étaient le plus
+[00:53:45] diffusées. Après, je pense qu'il y a
+[00:53:46] toujours eu des
+[00:53:48] des entreprises éthiques aussi.
+[00:53:50] Est-ce que c'est pas un peu le
+[00:53:53] Tu tu vois, je parle en tant
+[00:53:54] qu'ingénieur puis pour avoir vécu
+[00:53:55] beaucoup de ces épisodes en première
+[00:53:56] personne, hein.
+[00:53:57] Euh, c'est un peu comme on déclare
+[00:54:00] qu'une métrique est importante, donc on
+[00:54:02] l'optimise.
+[00:54:03] Et euh, ben en tant qu'ingénieur, c'est
+[00:54:05] un problème d'optimisation et euh
+[00:54:09] euh, on l'a vu ensuite, mais beaucoup,
+[00:54:11] il y a eu beaucoup de désillusions des
+[00:54:12] fois de se rendre compte que ben en fait
+[00:54:15] mon talent ou en tout cas, j'ai fait des
+[00:54:16] choses qui avec le recul ou en tout cas
+[00:54:18] avec un peu plus de euh d'expérience ou
+[00:54:20] l'âge aussi, bien sûr. Euh
+[00:54:23] On aurait donné la priorité à autre
+[00:54:24] chose.
+[00:54:25] Voilà, étaient pas si vertueuses que ça.
+[00:54:28] Euh
+[00:54:29] Hmm.
+[00:54:29] Moi, j'ai un exemple
+[00:54:29] [raclement de gorge] avec UPS que
+[00:54:30] j'avais reçu dans une des conférences.
+[00:54:32] Euh, c'est pour On parlait de data
+[00:54:33] driven tout à l'heure et d'ingénierie.
+[00:54:35] Donc UPS aux aux USA, ils ils font
+[00:54:37] tellement de montées et descentes que
+[00:54:38] souvent ils ont pas de porte passager.
+[00:54:39] Vous avez la porte à gauche, ils ont pas
+[00:54:40] de porte passager.
+[00:54:42] Bon, euh ils ils donc ils mettent pas la
+[00:54:43] ceinture. Ah oui, ils mettent pas la
+[00:54:44] ceinture et la porte passager, il y a
+[00:54:46] pas de porte. Mais donc ils ils
+[00:54:47] Qu'est-ce qu'ils ? Ils s'aperçoivent
+[00:54:49] donc ils ils veulent être data driven.
+[00:54:51] Ils veulent être data driven, donc ils
+[00:54:52] voient le nombre d'accidents du travail
+[00:54:54] euh très élevé, les actionnaires pas
+[00:54:55] contents, pas contents, ça coûte trop
+[00:54:56] cher. Bon, on va mettre des capteurs
+[00:54:58] dans les ceintures pour savoir pour
+[00:55:00] faire en sorte de pousser les gens à
+[00:55:01] mettre la ceinture.
+[00:55:02] Donc on regarde euh euh mon niveau des
+[00:55:05] accidents, il il monte et on normalement
+[00:55:07] le en fonction du du nombre de de temps
+[00:55:10] où le capteur est mis ou le capteur
+[00:55:11] fonctionne et la ceinture est mise, ça
+[00:55:12] devrait descendre. Au bout d'un an, ça
+[00:55:14] descend pas une seule seconde.
+[00:55:16] Ils prennent un consultant, ils le
+[00:55:17] mettent à côté, ils disent "Mais
+[00:55:18] pourquoi en mettant la ceinture plus
+[00:55:19] longtemps, il y a toujours autant
+[00:55:20] d'accidents du ?" Vous l'avez deviné,
+[00:55:22] ils mettaient la ceinture mais ils
+[00:55:23] s'asseyaient dessus pour euh pour
+[00:55:25] ensuite euh faire tout le boulot, quoi.
+[00:55:27] Donc il y a cet aspect aussi data
+[00:55:28] driven, tu vois, la donnée c'est qu'une
+[00:55:30] représentation, c'est c'est qu'une ombre
+[00:55:31] dans la caverne.
+[00:55:32] Ils optimisent la métrique. Mais pour
+[00:55:34] aussi donner un côté positif, il y a
+[00:55:36] aussi cet aspect-là là ils se sont
+[00:55:37] rendus compte que aux États-Unis on a le
+[00:55:38] droit de tourner à droite au feu, on a
+[00:55:40] le droit de tourner à droite au feu même
+[00:55:41] quand il est rouge si tu
+[00:55:42] surtout c'est moins dangereux parce que
+[00:55:43] tu as pas à croiser le feu de
+[00:55:44] Et c'est moins dangereux parce que tu as
+[00:55:45] pas à croiser le feu à gauche et ils se
+[00:55:47] sont rendus compte qu'ils pouvaient
+[00:55:47] faire des grosses économies de de temps
+[00:55:49] et donc de carburant en faisant trois
+[00:55:51] fois droite plutôt qu'à gauche quoi. Je
+[00:55:53] connaissais des gens qui préfèrent aller
+[00:55:54] trois fois droite plutôt qu'à gauche.
+[00:55:56] C'est notre histoire. Euh donc ouais
+[00:55:59] mais c'est vraiment il y a cet aspect de
+[00:56:00] d'ingénierie de on veut tout résoudre
+[00:56:02] par la tech et il y a toujours une
+[00:56:03] solution tech en fait. Ouais mais c'est
+[00:56:05] Mais je je trouve que c'est c'est très
+[00:56:06] culturel aussi. Tu vois par exemple
+[00:56:08] moi j'ai moi j'ai vu moi j'ai eu des
+[00:56:10] cours de de philosophie des sciences,
+[00:56:12] j'ai eu des cours d'histoire des
+[00:56:13] sciences et en gros il y avait écrit
+[00:56:15] quand tu rentrais à Centrale science
+[00:56:17] sans conscience n'est que ruine de l'âme
+[00:56:19] et ça c'est
+[00:56:21] même au niveau des ingés et des gens en
+[00:56:23] informatique en France, c'est très
+[00:56:26] spécifique à cette école qui pour plein
+[00:56:28] de raisons l'a fait, il y en a plein en
+[00:56:30] fait on s'en fiche, on est on a une
+[00:56:32] métrique c'est sortir du code, c'est
+[00:56:33] c'est faire avancer et et tu te rends
+[00:56:35] compte effectivement qu'il y a une
+[00:56:36] certaine désillusion
+[00:56:38] on est à un moment où il y a il y a plus
+[00:56:40] de d'incertitude dans le monde et tu te
+[00:56:41] remets à réfléchir et tu te rends compte
+[00:56:43] quand même en discutant et moi c'est ce
+[00:56:45] qui me choque toujours aux États-Unis,
+[00:56:46] c'est que en fait ils sont spécialistes
+[00:56:48] d'un domaine mais la culture G globale,
+[00:56:50] elle est très très faible même chez les
+[00:56:52] ingés et et en fait ils ont pas
+[00:56:54] on leur a donné une métrique, ils savent
+[00:56:56] pas qui a donné la métrique qui a
+[00:56:57] réfléchi à la métrique. C'est-à-dire
+[00:56:58] qu'ils sont ah bah non on m'a dit de
+[00:56:59] faire ça et je dis mais mais pourquoi et
+[00:57:01] le mais pourquoi qui est peut-être une
+[00:57:02] question très française très françoise
+[00:57:04] franchouillarde mais c'est c'est un peu
+[00:57:06] cette
+[00:57:07] critique de de de tout est de la merde
+[00:57:09] et on se met à tout discuter. Tu te
+[00:57:11] rends compte que c'est très culturel
+[00:57:12] parce que
+[00:57:13] déjà en France en fonction des écoles,
+[00:57:14] c'est pas le même la formation c'est pas
+[00:57:16] la même mais surtout quand tu arrives
+[00:57:17] aux États-Unis et notamment j'ai trouvé
+[00:57:19] principalement
+[00:57:20] dans sur la côte ouest en général où il
+[00:57:22] y a pas cette cette ce ce ce background
+[00:57:25] culturel qui est bah réfléchis un peu
+[00:57:26] pourquoi.
+[00:57:27] Mais mais tu veux dire que si tu avais
+[00:57:28] pas eu science sans sans conscience
+[00:57:30] n'est dire ruine de l'âme, tu aurais mis
+[00:57:31] de la pub dans ? C'est ça que tu ?
+[00:57:33] Bah en fait mais
+[00:57:33] [rires]
+[00:57:33] peut-être mais en fait
+[00:57:34] Et tous les 6 mois on aurait pas les
+[00:57:35] tweets tous les
+[00:57:36] Mais mais dis en fait peut-être en
+[00:57:37] J'ai refusé des dizaines de millions
+[00:57:39] pour pas mettre la pub dans VLC quoi.
+[00:57:40] Mais tu tu tu rigoles mais peut-être
+[00:57:40] enfin tu vois moi quand je suis arrivé
+[00:57:42] en tu vois tu arrives on t'a dit
+[00:57:45] moi c'était un peu différent mais on t'a
+[00:57:46] dit fais une prépa jusqu'en prépa tu as
+[00:57:48] pas réfléchi tu as passé ton concours tu
+[00:57:49] vois
+[00:57:50] et c'est au moment où tu as fini ton
+[00:57:51] concours que tu te mets à réfléchir
+[00:57:53] et effectivement enfin tu vois tu
+[00:57:54] arrives c'est le premier truc c'est
+[00:57:56] écrit en énorme en 4 par 3 et c'est le
+[00:57:58] et c'est le discours d'intégration bah
+[00:57:59] peut-être que effectivement tu te dis
+[00:58:01] Ah ouais et et ça je pense que c'est
+[00:58:03] assez fort et et et globalement tu
+[00:58:05] regardes quand même les les la la la
+[00:58:08] structure du du lycée en France hein si
+[00:58:10] tu fais un lycée général qui est quand
+[00:58:11] même le cas majeur tu as tu as tu
+[00:58:14] as fait tu as fait des tu as fait des
+[00:58:15] commentaires composés tu as tu as fait
+[00:58:17] de la grammaire tu as tu as tu as appris
+[00:58:19] à déconstruire un texte même si tu étais
+[00:58:21] nul et même si tu as rien compris et
+[00:58:23] cetera tu as il y a un certain certaine
+[00:58:25] culture tu as fait de la géo tu as fait
+[00:58:26] de l'histoire tu as fait beaucoup de
+[00:58:28] choses où on t'a appris
+[00:58:30] Tu étais peut-être toujours très bon
+[00:58:31] c'est pas la question mais on t'a c'est
+[00:58:32] rentré quand même un peu cette façon de
+[00:58:34] on réfléchit au truc on redéconstruit un
+[00:58:36] petit peu quitte à un peu trop critiquer
+[00:58:38] certes mais
+[00:58:40] quand tu arrives aux États-Unis je suis
+[00:58:41] désolé le niveau des lycées aux
+[00:58:42] États-Unis mais c'est franchement c'est
+[00:58:45] vraiment catastrophique quoi c'est à
+[00:58:46] dire que et le le le premier cours que
+[00:58:48] tu rentres dans une université
+[00:58:50] américaine dans les collèges c'est
+[00:58:52] apprendre à écrire et faire une
+[00:58:53] dissertation toi tes dissertations tu
+[00:58:55] les faisais depuis la seconde
+[00:58:57] et ils arrivent et donc et ils ont et un
+[00:59:00] peu comme les A levels en Angleterre ils
+[00:59:02] ont trois ou quatre majeurs mineurs qui
+[00:59:05] qui vont
+[00:59:06] qui vont potasser et ils vont aller
+[00:59:07] beaucoup plus loin que nous mais mais ça
+[00:59:09] veut dire que résultat sur leur sujet
+[00:59:11] ils sont très très bons mais ils vont
+[00:59:12] pas réfléchir un peu à ce qui se passe à
+[00:59:13] côté.
+[00:59:14] fine tunés c'est pas des mixture of
+[00:59:15] expert quoi.
+[00:59:17] En fait
+[00:59:18] c'est pas des c'est pas des je veux te
+[00:59:20] dire parce qu'en fait le mixture of
+[00:59:21] expert c'est avec quelqu'un d'autre
+[00:59:22] qu'on va former à faire juste du
+[00:59:24] management et cetera et et ça je pense
+[00:59:26] que
+[00:59:27] ça ça a très bien marché pour faire de
+[00:59:28] la croissance énormément quand là on
+[00:59:30] arrive à un moment où
+[00:59:32] il faut un peu plus réfléchir le monde,
+[00:59:33] on va changer, on va être en
+[00:59:35] multipolaire, c'est une force c'est une
+[00:59:37] force
+[00:59:37] c'est une question peut-être aussi aussi
+[00:59:39] pour toi parce que moi je ce que tu
+[00:59:41] décris je le
+[00:59:42] des fois je le ressens dans certains
+[00:59:43] discours euh
+[00:59:45] alors ça m'énerve parce que je le
+[00:59:46] ressens comme quelqu'un que que de lié à
+[00:59:50] simplement mon expérience de vie et mon
+[00:59:51] âge donc j'ai pas envie de faire le
+[00:59:52] vieux con
+[00:59:52] Tu es vieux tu es vieux tu es vieux
+[00:59:54] assume assume assume
+[00:59:55] mais
+[00:59:57] je le vois souvent un peu comme une
+[00:59:58] forme de naïveté quoi genre je me dis
+[00:59:59] comment on peut être aussi intelligent
+[01:00:01] et aussi naïf sur certains sujets euh et
+[01:00:04] et mais du coup je
+[01:00:05] pour pour faire tu vois la projection
+[01:00:07] euh euh sur les protocoles euh mon
+[01:00:10] expérience en tout cas c'est que euh
+[01:00:12] en tout cas euh
+[01:00:13] tu vois naïve un peu aussi hein c'est
+[01:00:15] que souvent en fait les le le les effets
+[01:00:18] de premier ordre c'est des effets à la à
+[01:00:20] la base techniques la résilience elle
+[01:00:21] est pour des problèmes techniques euh et
+[01:00:25] après se crée du coup on s'aperçoit que
+[01:00:28] ça peut être un peu détourné euh DNS euh
+[01:00:32] ou tiens ah bah tiens maintenant ou
+[01:00:34] simplement détourné euh tu vois
+[01:00:35] politiquement financièrement tu mets ce
+[01:00:37] que tu veux mais que du coup il les
+[01:00:39] effets de c'est c'est raison des effets
+[01:00:41] de second ordre et pas des effets design
+[01:00:43] et que par opposition les protocoles
+[01:00:44] designés avec euh
+[01:00:47] des sujets on va dire
+[01:00:49] politico-financiers enfin enfin on fait
+[01:00:51] ce qu'on veut en tout cas mais avec des
+[01:00:52] buts précis
+[01:00:54] euh bah finalement ça marche pas
+[01:00:56] incroyablement
+[01:00:57] Le seul protocole c'est
+[01:00:59] Le seul c'est la blockchain avec Bitcoin
+[01:01:01] pour moi le seul protocole qui a été
+[01:01:02] pensé dans haut depuis depuis 15 ans
+[01:01:04] seul il y a beaucoup de problèmes enfin
+[01:01:06] tu vois mon mon point c'est qu'il y a
+[01:01:07] une catastrophe dans plein de sujets tu
+[01:01:09] vois il y a les 51 % il y a pourquoi ça
+[01:01:11] s'arrête à 21 millions pourquoi il y a
+[01:01:13] plein de sujets en fait ça existe
+[01:01:15] Il a dit c'est un draft hein
+[01:01:16] Ouais mais c'est pas le problème c'est
+[01:01:17] qu'en fait il y a pas de protocole qui
+[01:01:19] qui est qui soit neutre en fait il y a
+[01:01:21] toujours un biais.
+[01:01:22] Mais justement en terme de protocole
+[01:01:24] neutre,
+[01:01:26] si on fait une petite liste des
+[01:01:26] protocoles un peu
+[01:01:28] en ce moment,
+[01:01:29] tu vois parce que dans ton livre tu
+[01:01:30] parles de DNS, tu dis que DNS ça marche
+[01:01:33] très bien certes, mais c'est utilisé
+[01:01:34] aussi à des fins
+[01:01:36] à des fins de censure. Donc ça
+[01:01:38] Alors oui, je pense que c'est s'il y a
+[01:01:39] un fil rouge dans
+[01:01:41] voilà de ce que que j'essaie de tracer
+[01:01:42] dans ce dans ce livre et bon plus
+[01:01:44] largement dans ce que dans ce que j'ai
+[01:01:45] fait les 15 dernières années, c'est un
+[01:01:46] peu c'est un peu ça, c'est-à-dire c'est
+[01:01:48] que euh on a euh
+[01:01:51] voilà, on peut faire deux types de
+[01:01:53] choses avec les infrastructures
+[01:01:56] d'Internet. Euh la la première alors
+[01:01:59] tout d'abord elles peuvent être des
+[01:02:00] cibles de gouvernance. Voilà, donc on a
+[01:02:02] créé des institutions pour gouverner euh
+[01:02:05] des des bouts des bouts de
+[01:02:07] d'infrastructure, mais puis on peut
+[01:02:08] faire deux autres catégories de choses.
+[01:02:10] On peut euh délibérément inscrire des
+[01:02:14] valeurs dans certaines infrastructures,
+[01:02:16] donc c'est c'est c'est ce qui se passe
+[01:02:17] avec les technologies de de privacy by
+[01:02:19] design. Par exemple voilà, là c'est un
+[01:02:20] acte délibéré, on se dit on on a envie
+[01:02:23] que euh tout ne soit pas inscrit inscrit
+[01:02:26] ex post dans des règles euh des
+[01:02:29] conditions d'utilisation ou ou du droit,
+[01:02:32] on on met des trucs dans la technologie
+[01:02:34] et ça ça va informer au moins en partie
+[01:02:37] comment les gens peuvent l'utiliser et
+[01:02:38] comment ils sont protégés par des des
+[01:02:41] ingérences de d'acteurs, voilà.
+[01:02:42] comme Signal par exemple, c'est ?
+[01:02:44] exemple, donc voilà tout ce qui tout ce
+[01:02:45] qui se passe avec les messageries
+[01:02:46] sécurisées typiquement oui, là là on
+[01:02:48] décide que on on applique du du
+[01:02:50] chiffrement de bout en bout euh d'un à
+[01:02:54] à toutes les communications qui qui se
+[01:02:55] passent par le biais d'une application
+[01:02:58] euh qui est sous-tendue par un protocole
+[01:03:00] euh voilà une créée pour. Donc voilà, ça
+[01:03:02] c'est
+[01:03:03] tu vois, ça reste quand même un dans le
+[01:03:04] cas de finalement c'est hyper
+[01:03:05] intéressant parce que
+[01:03:06] euh il y a la réalité du protocole, de
+[01:03:09] la tech, de
+[01:03:10] euh et mais il y a aussi la réalité de
+[01:03:12] pourquoi on utilise Signal plutôt qu'un
+[01:03:14] autre et
+[01:03:15] Oui, alors c'est ça.
+[01:03:16] dans 90 % ce qui fait qu'on fait du
+[01:03:19] signal, c'est la réputation de signal.
+[01:03:21] Oui.
+[01:03:21] Et pas euh enfin tous les états n'ont
+[01:03:24] pas audité le code.
+[01:03:25] D'ailleurs le code que tu télécharges,
+[01:03:27] est-ce que c'est le code euh qui est que
+[01:03:30] tu ? Tu vois donc il y a tout un tas de
+[01:03:32] sujets la chaîne of trust et tout mais
+[01:03:34] euh ça se base même à la fin des fins,
+[01:03:36] tu vois finalement voilà sur un truc qui
+[01:03:38] est finalement très humain, c'est-à-dire
+[01:03:39] la réputation.
+[01:03:39] Oui, la réputation. Oui, d'ailleurs
+[01:03:40] c'est ce qui est ce que ce que je
+[01:03:42] regarde moi j'ai un j'ai un chapitre sur
+[01:03:43] sur Signal dans le livre est-ce qu'on a
+[01:03:45] regardé avec avec Zenia Muchina, ça a
+[01:03:47] été justement la manière dans laquelle
+[01:03:50] le protocole Signal est devenu un
+[01:03:52] standard de facto justement. Il a il a
+[01:03:54] pu il a pu se passer euh des
+[01:03:56] institutions de de normalisation
+[01:03:58] technique euh et voilà, il a il est
+[01:04:01] devenu quelque chose que beaucoup de
+[01:04:03] gens reconnaissaient comme bon et en
+[01:04:05] partie ça aussi pour des dynamiques de
+[01:04:07] réputation en plus de la de la techno de
+[01:04:09] base parce que comme tu dis c'est
+[01:04:11] Et dans ton livre tu dis que là pour une
+[01:04:13] fois c'est les entreprises en tout cas
+[01:04:14] ou les organisations qui prennent la
+[01:04:16] décision pour les utilisateurs contre
+[01:04:18] les États dans ce cas-là ou en tout cas
+[01:04:20] contre la surveillance quelle qu'elle
+[01:04:21] soit.
+[01:04:21] Oui, alors du coup de là on a là on a en
+[01:04:23] cas de voilà dans le chiffrement et
+[01:04:24] c'est d'ailleurs ce qui le rend une euh
+[01:04:27] un sujet sulfureux dans les débats de
+[01:04:30] autour de la régulation
+[01:04:32] européenne aussi mais un peu partout
+[01:04:34] dans dans le monde. C'est cette grosse
+[01:04:35] tension qu'il y a entre voilà ce que
+[01:04:38] permet de faire le chiffrement pour tous
+[01:04:40] les utilisateurs si ça marche bien. Donc
+[01:04:42] du coup
+[01:04:43] y compris compliquer la vie aux États ou
+[01:04:46] aux autorités qui souhaiteraient aller
+[01:04:47] regarder dans des données qui qui sont
+[01:04:50] du coup chiffrées.
+[01:04:51] C'est c'est tout ce qui s'est passé
+[01:04:52] autour de chat contrôle où on l'a
+[01:04:53] maintenant tous les 6 mois, il revient
+[01:04:55] d'une autre façon, il revient d'une
+[01:04:56] autre façon et dont les les eurodéputés
+[01:04:59] français sont les pires. Hein, je
+[01:05:01] rappelle hein quand même les eurodéputés
+[01:05:02] ont encore voté en étant quasiment tous
+[01:05:05] à vouloir mettre des mouchoirs dans vos
+[01:05:06] téléphones euh et ont été heureusement
+[01:05:09] qu'on a les Allemands et LinkedIn
+[01:05:11] tu vas nous faire encore un pavé euh
+[01:05:13] Non, mais c'est hyper important, c'est
+[01:05:15] qu'il faut le savoir, c'est que euh les
+[01:05:17] les les gens qui se qui luttent pour la
+[01:05:20] vie privée en en Europe, c'est pas les
+[01:05:21] Français.
+[01:05:22] Voilà, donc c'est c'est juste pour euh
+[01:05:23] pour finir le le le tour parce que là là
+[01:05:25] j'ai dit une des deux choses que qu'on
+[01:05:27] peut faire dans le
+[01:05:28] [rires]
+[01:05:28] avec les les les infra, voilà. L'autre
+[01:05:30] chose, et c'est ce qu'on a ce qu'on a
+[01:05:31] regardé à partir de 2015 notamment avec
+[01:05:33] des des collègues américaines par
+[01:05:35] ailleurs, euh c'est que euh il y a ce
+[01:05:37] qu'on a appelé le le le tournant
+[01:05:39] infra-structurel, c'est-à-dire que euh
+[01:05:41] au-delà d'inscrire délibérément des
+[01:05:43] valeurs et des euh et et des équilibres
+[01:05:46] de pouvoir dans les technologies, on a
+[01:05:48] aussi euh détourné ou coopté euh voilà,
+[01:05:51] des des technologies pour faire autre
+[01:05:53] chose que ce qu'elles étaient censées
+[01:05:55] faire comme comme objectif technique de
+[01:05:57] base. Donc typiquement euh euh le le
+[01:05:59] domaine N système, l'annuaire de
+[01:06:01] l'Internet, ça a été la la première
+[01:06:02] technologie que moi j'ai regardé avec ce
+[01:06:04] prisme-là parce que j'étais aux
+[01:06:06] États-Unis en post-doc au moment où euh
+[01:06:09] on discutait beaucoup d'utiliser le DNS
+[01:06:11] comme instrument de euh d'exécution des
+[01:06:14] droits de la propriété intellectuelle.
+[01:06:15] Donc en gros, le fait de se dire euh on
+[01:06:17] va euh pour empêcher euh les les
+[01:06:21] utilisateurs d'avoir accès à des
+[01:06:22] contenus protégés par le droit d'auteur,
+[01:06:24] on va bloquer à la source leur
+[01:06:26] possibilité d'accès à des d'accéder à
+[01:06:27] des contenus. Et donc voilà, les
+[01:06:29] utilisateurs
+[01:06:29] DNS en l'occurrence.
+[01:06:30] Oui, donc donc du coup les les
+[01:06:32] Mais c'est ce qu'on fait d'ailleurs, ?
+[01:06:33] les personnes se se retrouvaient à une
+[01:06:35] pancarte du FBI à la place du site qui
+[01:06:38] qui cherchait à accéder. C'est des
+[01:06:40] voilà, donc ça c'est ça c'est un exemple
+[01:06:41] de voilà, le DNS n'est sûrement pas
+[01:06:44] n'a sûrement pas été créé pour ça. Ça a
+[01:06:46] été fait pour mettre en correspondance
+[01:06:47] des ressources, pas pour euh pour
+[01:06:49] empêcher d'y accéder. Mais voilà, c'est
+[01:06:50] ça a été euh euh ça a été mobilisé de
+[01:06:52] plus en plus comme possible instrument
+[01:06:55] euh politique, du coup entièrement
+[01:06:56] politique euh qui qui devait faire
+[01:06:59] fait pour faire autre chose que que son
+[01:07:01] objectif principal. Donc voilà, euh
+[01:07:03] après de je donne d'autres exemples,
+[01:07:04] mais euh voilà, je pense qu'on peut
+[01:07:06] résumer comme ça ce que
+[01:07:07] Non, mais tu donnes des explications, il
+[01:07:09] y a il y a la il y a la blockchain où tu
+[01:07:10] parles du droit à l'oubli un peu que
+[01:07:11] rien ne va disparaître enfin en tout cas
+[01:07:14] les transactions ne sont pas faites pour
+[01:07:15] disparaître
+[01:07:16] Oui en principe oui, elles sont faites
+[01:07:17] pour pour être et que c'est voilà, c'est
+[01:07:18] le fait de qu'elles restent toujours et
+[01:07:20] qu'elles soient uniques qui qui donnent
+[01:07:22] la solidité au truc en fait.
+[01:07:23] Alors c'est à la fois
+[01:07:25] c'est le pharmacon de Bernard Stiegler
+[01:07:26] quoi, le pharmacon qui est un c'est un
+[01:07:28] mot grec pour dire à la fois à la fois
+[01:07:30] poison et à la fois remède
+[01:07:32] et
+[01:07:34] Tout est poison, rien n'est poison,
+[01:07:36] c'est la dose, tu vois, c'est c'est le
+[01:07:37] niveau qu'on qu'on met. Euh mais donc
+[01:07:39] c'est à la fois génial parce que ça
+[01:07:40] garde tout l'historique des
+[01:07:41] transactions, donc il y a traçabilité
+[01:07:42] totale, mais en même temps il y a
+[01:07:44] traçabilité totale.
+[01:07:45] Et euh tu [rires] peux pas Non mais tu
+[01:07:46] vois
+[01:07:47] Et tu as exactement le même problème
+[01:07:48] dans les dans les trucs de faits divers
+[01:07:50] c'est-à-dire que on te dit c'est c'est
+[01:07:51] c'est génial, le problème c'est que ben
+[01:07:53] tu peux quasiment jamais effacer puisque
+[01:07:55] potentiellement chacun des nœuds de ton
+[01:07:56] réseau a une copie de tout ce qui a été
+[01:07:58] diffusé. Donc il y a des sujets sur
+[01:08:00] lesquels ça marche très bien par exemple
+[01:08:01] un un réseau social c'est génial, mais
+[01:08:03] il y a des certains sujets où en fait
+[01:08:05] euh ben c'est un peu embêtant parce que
+[01:08:06] si jamais quelqu'un poste quelque chose,
+[01:08:08] c'est très difficile de le supprimer
+[01:08:10] parce qu'il faudrait que l'intégralité
+[01:08:11] des pires euh respectent la suppression
+[01:08:14] et il suffit que tu aies un mauvais pire
+[01:08:16] ou deux mauvais pires et ils vont garder
+[01:08:18] l'information.
+[01:08:18] même un sujet quand je dis moi si
+[01:08:19] j'avais été ado aujourd'hui c'est quand
+[01:08:22] même un grave problème.
+[01:08:23] Hmm.
+[01:08:23] Moi je il y a des euh alors moi je je
+[01:08:25] suis un peu un
+[01:08:26] es toujours ado, tu sais.
+[01:08:27] Oui oui absolument. Non mais j'ai un tu
+[01:08:29] sais j'ai j'ai tous mes disques durs de
+[01:08:30] l'époque et donc je les machins, mais
+[01:08:32] une fois pour déconner j'ai j'ai rouvert
+[01:08:33] un il y avait non
+[01:08:35] Heureusement mais il y a il y avait des
+[01:08:37] tous les logs mIRC.
+[01:08:39] Et donc pour la déconne j'ai rouvert.
+[01:08:41] [rires]
+[01:08:43] T'inquiète pas, on a tous fait des
+[01:08:44] erreurs.
+[01:08:44] Non mais je me dis enfin c'est quand
+[01:08:45] même un problème parce que quand tu
+[01:08:46] avais 20 ans
+[01:08:47] Le droit à l'oubli c'est quelque chose
+[01:08:48] de que qui est difficile à à concevoir,
+[01:08:51] mais en fait
+[01:08:52] quand tu l'as vécu je pense
+[01:08:54] Ça s'appelle
+[01:08:55] un citoyen numérique natif.
+[01:08:57] [rires]
+[01:08:58] Par ailleurs il y a des choix sur quoi
+[01:09:00] je
+[01:09:00] Non mais il y a quand même un un [rires]
+[01:09:02] un un sujet important parce que euh que
+[01:09:04] bon, c'est facile de parler du droit à
+[01:09:06] l'oubli quand on fait des trucs
+[01:09:08] je sais pas légaux ou quoi que ce soit,
+[01:09:09] mais simplement l'adolescence, moi j'ai
+[01:09:11] j'ai mais en même temps ça faisait
+[01:09:12] partie de mon de mon processus, tu vois,
+[01:09:14] de d'avoir 20 ans de moi
+[01:09:15] tout est prescrit.
+[01:09:16] En tout cas,
+[01:09:17] le disque dur existe, attention.
+[01:09:18] Ouais, pour avoir travaillé dans le RGPD
+[01:09:20] pendant 5 ans, le droit à l'oubli même
+[01:09:21] avec les entreprises, c'est compliqué,
+[01:09:22] hein, parce que tu crois que c'est un
+[01:09:23] droit à l'oubli, c'est un droit à entre
+[01:09:26] guillemets à la sortie de la production.
+[01:09:28] Alors il y a le dé déréférencement, ça
+[01:09:29] c'est un premier, je suis d'accord, mais
+[01:09:31] le droit à l'effacement des données, le
+[01:09:32] vrai droit à l'effacement, les boîtes
+[01:09:34] décident de la durée pendant lesquelles
+[01:09:35] elles les gardent au-delà de la durée
+[01:09:38] légale entre guillemets de d'effacement,
+[01:09:40] c'est-à-dire tu as une durée pour sortir
+[01:09:42] de la prod, donc tu dis voilà, bonjour,
+[01:09:43] je veux effacer, je veux sortir de la
+[01:09:44] production, mais ils les gardent en
+[01:09:46] archivage légal.
+[01:09:47] Et combien de ?
+[01:09:48] Bah, ceux qui décident, c'est dans la
+[01:09:49] politique c'est dans la Non, mais c'est
+[01:09:50] dans la politique de confidentialité.
+[01:09:52] Et parce qu'en fait le truc c'est que
+[01:09:53] détruire la donnée, c'est un quelque
+[01:09:55] chose actif.
+[01:09:56] Donc donc tu vas pas tu vas pas les
+[01:09:57] réécrire les backups euh, tu vois
+[01:09:59] En fait, c'est l'entreprise qui décide
+[01:10:00] au-delà du montant de la de la donnée de
+[01:10:03] la durée légale quand elle est
+[01:10:04] spécifiée. Mais genre par exemple un
+[01:10:05] diplôme, c'est 50 ans. Les universités
+[01:10:07] doivent garder les diplômes 50 ans pas
+[01:10:08] légalement. Euh, bon, tant mieux, on dit
+[01:10:11] quelque part, mais un diplôme, tu te dis
+[01:10:12] que
+[01:10:13] de paie 10 ans, non, les factures 10
+[01:10:14] ans, tu
+[01:10:14] Mais un un diplôme, tu dis que tu as pas
+[01:10:16] vraiment de raison de pouvoir l'enlever,
+[01:10:18] tu vois, et puis bah c'est quelque chose
+[01:10:19] qui typiquement pourrait être dans une
+[01:10:21] un un type de blockchain, tu es
+[01:10:22] justement tu veux prouver c'est fait une
+[01:10:24] fois et c'est et ça reste ad vitam
+[01:10:27] aeternam, tu as eu ton diplôme ou tu
+[01:10:28] l'as pas eu ou mais
+[01:10:30] cas facile.
+[01:10:30] Mais c'est le cas facile, mais tu vois
+[01:10:32] par exemple des des données euh de de
+[01:10:33] prénom, de nom de famille euh euh alors
+[01:10:36] que tu as eu des changements familiaux,
+[01:10:38] des changements de genre, des
+[01:10:39] changements de ta vie, bah tu veux pas
+[01:10:41] forcément les avoir.
+[01:10:42] politique, t'envoie des selfies un peu
+[01:10:44] particuliers,
+[01:10:45] tu vois, bon, il y a des sujets quand
+[01:10:46] même. Ouais, avec euh bah
+[01:10:48] C'est des cas absolument fictifs, hein.
+[01:10:51] Non mais non mais ce que je veux dire le
+[01:10:52] droit à l'oubli euh quand on demande à
+[01:10:54] se faire effacer ses données
+[01:10:54] aujourd'hui, en fait, elles sont pas
+[01:10:56] effacées, elles sont effacées de la
+[01:10:57] production et elles la gardent en backup
+[01:10:59] pendant une durée qui peut être assez
+[01:11:01] longue.
+[01:11:01] enfin il y a aussi euh c'est pas évident
+[01:11:04] à faire mais le dans le cas de la RGPD
+[01:11:07] l'idée c'est que tu puisses pas
+[01:11:08] identifier nommément la personne.
+[01:11:10] Normalement mais elles sont pas
+[01:11:11] non mais par exemple tu vois
+[01:11:13] je prends l'exemple de Zenly puisque
+[01:11:14] c'est
+[01:11:15] c'est moi partie qui l'a implémenté pas
+[01:11:16] que.
+[01:11:18] L'idée c'était de dire que si euh
+[01:11:21] on enlevait en fait le lien
+[01:11:23] euh il y avait pas d'information dans la
+[01:11:25] DB qui pouvait t'identifier Mehdi. Tu
+[01:11:28] vois. Donc ça veut dire que les les
+[01:11:30] chats sont anonymisés enfin anonymisés
+[01:11:32] dans le sens ils sont hachés quoi. Euh
+[01:11:35] tout ce qui est information en fait tu
+[01:11:36] peux pas aller dans ce sens-là. Par
+[01:11:37] contre
+[01:11:37] Et pour la fiche de paie tu fais ?
+[01:11:39] Ah ouais.
+[01:11:40] Ouais.
+[01:11:40] Ouais. [raclement de gorge] Ouais il
+[01:11:41] faut bien les payer les gens.
+[01:11:42] Elle est elle est nommée à FX FE machin.
+[01:11:45] a qui disent un système de hache de
+[01:11:47] pairage de hache en disant ça gagne en
+[01:11:48] partie.
+[01:11:49] Parce que tu est-ce que ce que tu veux
+[01:11:50] en fait ce que tu veux surtout c'est
+[01:11:51] l'égalité.
+[01:11:52] Oui bah c'est
+[01:11:52] En fait le haching ça veut dire ça.
+[01:11:53] Mon projet de de fin d'étude de enfin un
+[01:11:55] de mes projets de
+[01:11:57] en université c'était un truc pour la
+[01:11:58] recherche contre le SIDA.
+[01:12:01] [grognement]
+[01:12:01] Et en fait tu avais
+[01:12:03] tu avais tu avais un vrai problème c'est
+[01:12:04] que il fallait suivre des populations
+[01:12:06] mais potentiellement le moment où
+[01:12:10] on arrivait tu ne pouvais
+[01:12:13] remettre revenir à aucune personne
+[01:12:15] puisque c'était si jamais les autorités
+[01:12:17] c'était donc pour des ONG si les
+[01:12:18] autorités arrivaient en fait c'était un
+[01:12:20] c'était un vrai sujet. Donc en fait on
+[01:12:21] avait une sorte de de lecteur
+[01:12:23] d'empreinte digitale euh avec deux trois
+[01:12:26] autres informations qu'on qu'on mixait
+[01:12:28] que tu connaissais et qui faisait une
+[01:12:29] sorte de salt et tu avais un un ID. Mais
+[01:12:31] de l'ID tu pouvais pas remonter à la
+[01:12:33] personne parce que tu avais aucune
+[01:12:34] information et puis surtout c'est des
+[01:12:35] endroits où tu avais pas de carte
+[01:12:36] d'identité et cetera. Et donc en fait
+[01:12:38] seule la personne arrivait avec
+[01:12:40] deux trois informations qui étaient
+[01:12:41] physiques plus un code qu'elle avait et
+[01:12:43] c'était la seule façon tu pouvais
+[01:12:44] remonter et pour être sûr de faire
+[01:12:46] n'importe quoi
+[01:12:48] on avait surtout un certain nombre d'ID
+[01:12:50] qui étaient complètement faux qui
+[01:12:51] étaient généré et pour être sûr que euh
+[01:12:54] il il pouvait pas savoir quelle était la
+[01:12:56] population
+[01:12:57] mais il fallait le penser et c'est ce
+[01:12:59] que tu dis, c'est qu'il faut le penser
+[01:13:00] des One, c'est-à-dire qu'il faut penser
+[01:13:01] tout autour d'un identifiant et rajouter
+[01:13:04] en fait la
+[01:13:06] la correspondance humaine identifiée
+[01:13:09] Non non le le la donnée la plus
+[01:13:10] radioactive qu'on ait touché c'était une
+[01:13:13] association
+[01:13:14] évangéliste chrétienne évangéliste qui
+[01:13:17] avait un fichier de conversion des
+[01:13:18] autres religions vers la leur.
+[01:13:21] [rires]
+[01:13:25] Et c'était aussi quand il changeait
+[01:13:26] d'évangélisme genre baptiste ou
+[01:13:28] adventiste ou
+[01:13:29] autre religion à la leur voilà, il y
+[01:13:30] avait donc il y avait vraiment de tout
+[01:13:31] quoi.
+[01:13:31] à la discrétion
+[01:13:35] voilà chacun le le sujet.
+[01:13:37] Pour pour pour un peu
+[01:13:39] finir un peu
+[01:13:40] l'émission parce que le temps passe très
+[01:13:41] vite malheureusement.
+[01:13:43] Justement c'est quoi les derniers points
+[01:13:45] que vous aimeriez peut-être partager
+[01:13:47] notamment sur l'aspect on on a vu des
+[01:13:49] les les les GAFAM, les les
+[01:13:52] sept magnifiques comme ils disent est-ce
+[01:13:53] qu'ils sont magnifiques je sais pas mais
+[01:13:54] en tout cas ils sont sept. Ils ont quand
+[01:13:56] même pris un pouvoir énorme, les
+[01:13:57] valorisations sont devenues énormes, ils
+[01:13:58] ont un enfin moi je me quand je me
+[01:14:00] regarde
+[01:14:02] consommateur moi je suis plus sur
+[01:14:03] Netflix mais quand je regarde un peu le
+[01:14:05] la liste des je suis je suis assez je
+[01:14:07] suis
+[01:14:08] je suis client de plein de trucs. Mais
+[01:14:10] euh
+[01:14:11] où est-ce qu'on en est un peu dans dans
+[01:14:13] cet ? Où est-ce qu'on est la où est-ce
+[01:14:15] qu'on est la tech ?
+[01:14:16] !
+[01:14:18] Ah c'est les sept mercenaires la bonne
+[01:14:20] Mercenaires
+[01:14:20] Ouais
+[01:14:21] c'est pas mal c'est
+[01:14:22] Tu as la bonne traduction
+[01:14:24] Mais en anglais c'est ? C'est magnifique
+[01:14:25] Magnificent seven
+[01:14:26] Magnificent seven mais il disent sept
+[01:14:27] mercenaires
+[01:14:28] Le film ouais
+[01:14:29] Ouais
+[01:14:30] non mais ça ça retombe un peu sur la
+[01:14:32] question que tu posais tout à l'heure,
+[01:14:33] c'est-à-dire où on en est entre la tech
+[01:14:35] et le progrès.
+[01:14:37] Et
+[01:14:38] et c'est une question qu'on peut
+[01:14:39] regarder différemment euh
+[01:14:42] euh
+[01:14:43] déjà on a dans l'histoire on a pas
+[01:14:45] toujours vécu sous le régime du progrès
+[01:14:46] hein. Euh, c'est une invention du 18e
+[01:14:48] siècle.
+[01:14:50] Un moment où euh les les religions,
+[01:14:52] l'institution religieuse s'effondre
+[01:14:55] d'une certaine façon.
+[01:14:56] Euh, et et et du coup, enfin, dans les
+[01:14:59] systèmes religieux, le temps qui vient
+[01:15:01] est toujours pire. C'est une promesse du
+[01:15:02] pire.
+[01:15:05] Et et du coup, la fonction de de des
+[01:15:06] institutions religieuses, c'est de
+[01:15:07] ralentir le temps.
+[01:15:09] C'est ce qu'on appelle en en latin le le
+[01:15:11] catéchone.
+[01:15:13] Dont Peter Thiel est devenu un grand
+[01:15:15] fan.
+[01:15:15] C'est pour ça qu'il s'injecte du sang de
+[01:15:17] de jeunes garçons.
+[01:15:18] c'est pas
+[01:15:19] Euh, le le fait que Peter Thiel
+[01:15:20] s'intéresse particulièrement à la
+[01:15:22] problématisation de la fin des temps
+[01:15:24] est révélateur aussi d'un moment où il
+[01:15:26] attaque.
+[01:15:27] Et comment les gens l'identifient.
+[01:15:29] Euh, la naissance du progrès, c'est il y
+[01:15:31] a plus d'institution religieuse.
+[01:15:34] Le temps qui vient est désirable,
+[01:15:36] notamment parce qu'il il est promesse de
+[01:15:38] meilleur pour les gens.
+[01:15:41] Alors, il est promesse de de meilleur
+[01:15:42] pour les gens par rapport à ? Par
+[01:15:44] rapport à à la à la à l'état de nature
+[01:15:47] ou à la nature ou à la domination de la
+[01:15:48] nature, et ça, je pense qu'il faut quand
+[01:15:49] même toujours y revenir. Et d'ailleurs,
+[01:15:52] Peter Thiel mais d'autres y reviennent,
+[01:15:54] de dire "Attendez, les technologies
+[01:15:56] quand même, ça ça apporte du confort,
+[01:15:59] ça apporte des facilités, ça apporte
+[01:16:01] une maîtrise sur les dimensions les plus
+[01:16:04] physiques. Nous, on vit dans un monde
+[01:16:06] extrêmement confortable, mais on a
+[01:16:07] oublié on a parfois oublié
+[01:16:09] de dire ce que c'est la vie euh il y a
+[01:16:11] 200 ans.
+[01:16:12] Si, on a tous et toutes oublié.
+[01:16:15] Et et d'ailleurs, on l'associerait à un
+[01:16:16] cauchemar, en fait.
+[01:16:17] Et tant mieux quelque part.
+[01:16:18] Oui, non mais voilà, mais la la fonction
+[01:16:20] première de la technologie, c'est ça,
+[01:16:21] c'est de se libérer de la détermination
+[01:16:23] naturelle.
+[01:16:24] Et là-dessus, il y a il y a d'autres euh
+[01:16:27] registres qui se sont additionnés. Euh,
+[01:16:30] le progrès, c'est la lutte contre
+[01:16:31] l'exploitation aussi.
+[01:16:34] Et et donc, ça, c'est une question que
+[01:16:35] la tech ne résout pas.
+[01:16:36] Absolument pas. Au contraire, elle
+[01:16:38] trouve des moyens de sophistiquer
+[01:16:40] l'exploitation. Euh, au lieu d'exploiter
+[01:16:42] des gens qui sont juste là, on va les
+[01:16:44] exploiter un peu plus loin. Et euh,
+[01:16:46] comme on ne le verra pas.
+[01:16:47] On n'en parlera pas, ça sera pas
+[01:16:48] médiatisé. Et d'ailleurs, on les connaît
+[01:16:50] pas vraiment, donc du coup, c'est pas un
+[01:16:50] problème.
+[01:16:51] Enfin, il y a un discours quand même
+[01:16:52] d'émancipation, enfin, qui qui certes
+[01:16:54] n'est pas réalisé, hein.
+[01:16:55] c'est un jeu.
+[01:16:55] Non, mais voilà, d'accord.
+[01:16:56] Non, mais il y a quand même le discours.
+[01:16:57] Non, mais qu'on soit très clair,
+[01:16:58] regardez l'histoire d'Apple, par
+[01:16:59] exemple. Apple c'est une boîte
+[01:17:02] euh euh, qui a pollué euh la totalité
+[01:17:05] des nappes phréatiques sur son lieu
+[01:17:07] d'exploitation où il y avait les usines
+[01:17:08] d'assemblage où on
+[01:17:10] utilisait des des produits extrêmement
+[01:17:11] toxiques euh avec tout un tas de de
+[01:17:13] malformations, de fausses couches pour
+[01:17:15] les employés qui ont eu des enfants et
+[01:17:17] euh et euh une dégradation de leur de
+[01:17:18] leur santé et qui a déplacé ces
+[01:17:20] entreprises, alors elles n'étaient pas
+[01:17:21] les seules, hein, il y avait IBM,
+[01:17:22] Fairchild et cetera, Intel, dont tu as
+[01:17:23] parlé tout à l'heure. Ils les ont
+[01:17:24] déplacées dans d'autres États américains
+[01:17:26] et puis après, ils les ont déplacées euh
+[01:17:27] en Chine.
+[01:17:29] Voilà. Et et et je me souviens très bien
+[01:17:31] de cette image de ils sont encore ils
+[01:17:33] sont toujours en train de rembourser les
+[01:17:34] conséquences que ça a eu sur les nappes
+[01:17:35] phréatiques. Je me souviens très bien de
+[01:17:36] cette image de Steve Jobs, sa dernière
+[01:17:38] sa sa dernière apparition publique 2011,
+[01:17:41] il arrive avec un cancer dernier stade.
+[01:17:44] Il arrive, il a une standing ovation.
+[01:17:47] Alors que 30 ans avant,
+[01:17:49] Apple c'était à la cour des accusés.
+[01:17:52] [grognement]
+[01:17:52] Au même endroit.
+[01:17:53] Et puis
+[01:17:53] Donc donc ça ça c'est une c'est c'est
+[01:17:55] une réussite politique cynique, hein,
+[01:17:57] mais une réussite politique qui est qui
+[01:17:59] est vertigineuse. Mais c'est un
+[01:18:00] mensonge.
+[01:18:01] Oui, parce que San Francisco, enfin,
+[01:18:02] juste je me permets vraiment juste quand
+[01:18:03] tu regardes l'utopie qu'ils vendent au
+[01:18:05] reste de la planète, San Francisco, ça
+[01:18:06] allait pas. Ils s'ils commencent à côté
+[01:18:07] de chez eux
+[01:18:08] Oui.
+[01:18:08] Bah, tu vois, quand tu vas sur Six
+[01:18:09] Street Alors là, une l'utopie, tu vois,
+[01:18:11] bon, mais non, mais d'une certaine façon
+[01:18:13] Je veux dire, Peter Thiel et toute cette
+[01:18:15] clique-là, euh, c'est des gens qui
+[01:18:17] disent "En fait, il faut assumer la
+[01:18:19] domination."
+[01:18:20] Et il le dit pas d'hier, hein. C'est
+[01:18:22] pour ça que je suis un peu mal à l'aise
+[01:18:22] avec cette cette histoire de de de de de
+[01:18:25] Dark Enlightenment, parce que en fait,
+[01:18:27] ça fait depuis la fin des années 80
+[01:18:28] qu'il dit ça. Il dit ces deux choses, il
+[01:18:29] dit "Les technos, c'est euh on prend le
+[01:18:33] contrôle, on reprend la la maîtrise de
+[01:18:34] la nature et de toute façon, il y a de
+[01:18:36] la domination, donc il faut il faut
+[01:18:37] l'assumer.
+[01:18:38] Et face à quoi dans la dans la la
+[01:18:40] tradition philosophique, il y a une
+[01:18:42] autre façon de regarder le progrès qui
+[01:18:44] est lutter contre l'aliénation, ce qu'on
+[01:18:46] appelle l'aliénation.
+[01:18:48] C'est-à-dire le le fait qu'un autre
+[01:18:50] qu'autrui vous vous contrôle ou le fait
+[01:18:52] qu'on n'ait pas la liberté ou la
+[01:18:53] maîtrise de ce qu'on fait.
+[01:18:54] ouais.
+[01:18:55] Voilà. Et de ce point de vue-là, les
+[01:18:57] technos très ambivalentes, non mais très
+[01:18:59] très ambivalentes, très très
+[01:19:00] ambivalentes parce que c'est à la fois
+[01:19:02] voilà, c'est à la fois
+[01:19:05] un potentiel d'expression et
+[01:19:06] d'expérience absolue et y compris quand
+[01:19:09] on est adolescent.
+[01:19:10] Ouais.
+[01:19:10] Et ça, c'est quelque chose qui est très
+[01:19:11] fort pour les communautés d'un
+[01:19:12] d'ingénieurs
+[01:19:14] qui voient pas forcément l'envers et
+[01:19:16] l'envers, c'est que
+[01:19:18] bah, on on peut tomber dedans ou on on
+[01:19:20] peut être contrôlé euh à son tour euh et
+[01:19:23] et l'expérience de pas avoir tout à fait
+[01:19:25] la maîtrise sur sa
+[01:19:27] ses usages numériques aujourd'hui, elle
+[01:19:30] est très forte. Elle est extrêmement
+[01:19:32] forte chez les gens.
+[01:19:32] Est-ce qu'il y a pas un un petit peu une
+[01:19:34] forme de C'est hyper intéressant ce que
+[01:19:36] tu dis, enfin en tout cas, ça met en
+[01:19:37] mots euh plein de ressentis que je peux
+[01:19:39] avoir, mais euh de euh comme tu disais,
+[01:19:41] tu parlais de Peter Thiel,
+[01:19:43] en fait finalement le fait de ralentir,
+[01:19:45] c'est une manière de dire en fait, je
+[01:19:46] vais faire des choses pour 1000 ans.
+[01:19:48] Parce que le meilleur moyen que ça Parce
+[01:19:49] que le l'option du progrès, si demain
+[01:19:51] c'est mieux, alors
+[01:19:52] ça se recycle, enfin ça change, si tu
+[01:19:54] veux. Euh et donc c'est difficile de
+[01:19:56] faire une un empire quelque part, un
+[01:19:58] empire de 1000 ans sur euh des
+[01:20:00] fondations qui sont perpétuellement en
+[01:20:02] renouveau, en changement, en tout cas,
+[01:20:04] dans le demain c'est mieux. Si demain
+[01:20:06] c'est moins bien, alors au contraire, la
+[01:20:07] stabilité est plus facile à obtenir.
+[01:20:10] Mais est-ce que finalement la limite euh
+[01:20:11] il y a pas finalement deux, on va dire
+[01:20:13] pas d'utopie, mais deux euh
+[01:20:16] euh deux idéaux, si je peux dire, c'est
+[01:20:18] un, l'histoire qui est racontée, parce
+[01:20:19] que ça ça peut durer 1000 ans.
+[01:20:21] Donc c'est Jésus, quoi, tu vois. Euh et
+[01:20:24] le deuxième, c'est l'immortalité.
+[01:20:25] Euh c'est-à-dire que finalement euh tu
+[01:20:27] as beau euh machin, et donc jouer un peu
+[01:20:29] les deux tableaux. D'un côté, tu vois,
+[01:20:31] il a fait plein de conférences sur
+[01:20:32] l'Antéchrist, tous ces trucs-là. Bon
+[01:20:34] voilà, il y a de commencer un peu à à
+[01:20:36] mélanger un peu les genres, mais euh un
+[01:20:38] à dire bah bon, d'un côté, je vais faire
+[01:20:41] en sorte que mon ma légende, si tu veux,
+[01:20:43] ma legacy euh tu vois, j'ai
+[01:20:45] L'héritage.
+[01:20:45] Mon héritage, merci. Euh dure 1000 ans.
+[01:20:48] Euh mais de l'autre, je vais aussi,
+[01:20:51] alors soit par euh
+[01:20:54] euh en m'ancrant dans le religieux, en
+[01:20:55] ralentissant le temps, comme tu disais.
+[01:20:57] Euh ou et dans le dans l'autre côté, je
+[01:21:00] vais aller jouer le tableau du fait que
+[01:21:01] bah je vais durer 1000 ans, soit
+[01:21:04] en ayant battu la mort,
+[01:21:06] soit euh par transhumanisme, tu vois,
+[01:21:09] [raclement de gorge] en fait mon esprit
+[01:21:10] perdure.
+[01:21:10] Et tu parles du long-termisme dans le
+[01:21:12] livre.
+[01:21:12] Oui. Euh oui oui, enfin après si je
+[01:21:15] devais réécrire le livre aujourd'hui,
+[01:21:17] euh je je dirais les choses
+[01:21:18] différemment. Je je pense euh
+[01:21:21] euh Peter Thiel est au-delà de la
+[01:21:23] confusion de son discours, parce qu'il y
+[01:21:24] a une dimension confuse. Euh
+[01:21:26] mais mais je pense quand même qu'elle
+[01:21:27] est révélatrice, parce que elle est très
+[01:21:30] claire, en fait. Je pense que ce qu'il
+[01:21:31] nous dit,
+[01:21:33] euh c'est quelque chose de de prégnant
+[01:21:34] pour chacun et chacune d'entre nous. Ce
+[01:21:36] qu'il nous dit, c'est que le progrès est
+[01:21:38] devenu un champ de bataille, parce que
+[01:21:39] les gens ne s'accordent plus
+[01:21:42] euh dans dans ce qu'ils attendent du
+[01:21:44] futur.
+[01:21:45] Et lui, il a une vision très claire par
+[01:21:46] rapport à ça. Il dit l'Antéchrist, c'est
+[01:21:48] Greta Thunberg.
+[01:21:50] C'est elle. Parce que pour dans ce dans
+[01:21:52] son dans sa vision
+[01:21:53] décroissance ?
+[01:21:54] Exactement.
+[01:21:54] D'accord.
+[01:21:55] C'est ce qui va ralentir le progrès.
+[01:21:57] C'est fou ce que tu dis. C'est dingue.
+[01:21:58] cette notion de catéchon, en fait. De
+[01:22:00] ralentir euh l'histoire, empêcher la la
+[01:22:03] la la fin des temps. Et c'est ce que dit
+[01:22:04] Peter Thiel, il dit "Faut pas avoir peur
+[01:22:06] de l'apocalypse. Voilà, elle va nous
+[01:22:08] libérer."
+[01:22:09] C'est c'est c'est une structure, je veux
+[01:22:11] dire, c'est une proposition.
+[01:22:12] C'est le basilic de Roko's basilisk,
+[01:22:14] quoi.
+[01:22:14] Mais par contre,
+[01:22:15] ce que par ce que ce que ce que ce que
+[01:22:16] je crois que quand même particulièrement
+[01:22:18] euh et profondément, en fait,
+[01:22:19] inquiétant,
+[01:22:21] c'est que euh
+[01:22:23] c'est
+[01:22:24] c'est que si on est un tout petit peu
+[01:22:25] attaché à la notion de démocratie,
+[01:22:28] c'est-à-dire de dire OK, on on on n'est
+[01:22:30] pas tous d'accord dans la manière dont
+[01:22:31] on doit prendre les choses, mais on va
+[01:22:32] essayer de s'accorder quand même.
+[01:22:34] Là, la la la la la direction qui est
+[01:22:36] prise, euh, c'est vraiment tourner le
+[01:22:38] dos euh à ça. C'est vraiment tourner le
+[01:22:40] dos à ça.
+[01:22:40] Et justement, moi j'avais une question
+[01:22:41] pour toi Francisca pour pour finir, mais
+[01:22:43] c'était euh la démocra- la les la
+[01:22:45] démocratie, elle est où dans les choix ?
+[01:22:47] Oui. Tu sais, il y a Irénée Irénée
+[01:22:48] Ringel là qui a fait un livre Démocratie
+[01:22:50] partout, non, Technologie partout,
+[01:22:52] Démocratie nulle part.
+[01:22:53] Hmm.
+[01:22:53] C'est euh c'est ça, Technologie partout,
+[01:22:55] Démocratie nulle part. Euh euh enfin ce
+[01:22:57] que que j'ai lu que j'ai bien aimé dans
+[01:22:58] le En fait, les les personnes sont
+[01:22:59] jamais dans les choix technologiques.
+[01:23:01] Alors, c'est vrai qu'il y a des choix
+[01:23:03] techniques où bon, je sais pas si l'avis
+[01:23:04] de tout le monde serait pertinent dans
+[01:23:06] des choix de protocole,
+[01:23:07] Non, mais après sur les valeurs qu'il y
+[01:23:08] a
+[01:23:08] Non, mais sur les valeurs qu'il y a
+[01:23:09] derrière les choix sur les valeurs.
+[01:23:10] Dans les projets techniques, il y a
+[01:23:12] énormément il y a il y a un cimetière de
+[01:23:14] projets techniques créés par démocratie
+[01:23:16] qui ne fonctionnent pas et par contre,
+[01:23:18] d'autres qui sont extrêmement les BDFL
+[01:23:20] versus les comités quoi.
+[01:23:22] Mais justement, on s'en est où un peu le
+[01:23:24] le le rapport avec la société dans les
+[01:23:25] choix ? Parce que là aujourd'hui pour
+[01:23:26] l'instant, c'est c'est tout décidé quoi.
+[01:23:28] Alors oui, comme comme d'habitude, il y
+[01:23:30] a il y a plusieurs niveaux, mais bon, je
+[01:23:32] pense que quand même euh ce que euh ce
+[01:23:36] que les institutions, euh, voilà,
+[01:23:38] peuvent légitimement et utilement
+[01:23:40] espérer de faire euh au stade actuel,
+[01:23:44] euh, c'est de
+[01:23:46] ce que j'appelle préserver la
+[01:23:47] possibilité de l'innovation,
+[01:23:48] c'est-à-dire euh garder un terreau euh
+[01:23:52] pour que il y ait des
+[01:23:54] ou du ? Tu te réfères à Etienne ? Enfin
+[01:23:56] parce que lui il dit
+[01:23:57] Non, mais parce que justement euh là je
+[01:23:58] pense que si si si tu dis progrès, tu
+[01:24:01] euh tu y mets implicitement derrière une
+[01:24:03] certaine vision qui est actuellement
+[01:24:05] assez dominante et qui est qui dérive
+[01:24:07] plutôt euh voilà, de de ces cultures-là.
+[01:24:09] Ah ils se sont approprié le l'idée de ?
+[01:24:11] Bon, moi je je la crois hein. Euh non,
+[01:24:13] mais ce que ce que je veux dire, il y a
+[01:24:14] une idée de progrès qui est française
+[01:24:16] tu tu tu peux le substituer avec progrès
+[01:24:18] si tu veux.
+[01:24:19] Ce ce que je veux dire, c'est par la
+[01:24:20] possibilité de l'innovation, c'est de
+[01:24:22] euh de préserver un ensemble de
+[01:24:25] conditions
+[01:24:26] qui sont nécessairement indiquées en
+[01:24:29] champion voilà pour rencontrer ce qu'il
+[01:24:33] y a actuellement
+[01:24:35] garde garde la possibilité que ça
+[01:24:38] surgisse si un ensemble de conditions se
+[01:24:41] se se présente. Voilà, il faut il faut
+[01:24:43] que il faut qu'il y ait un ensemble de
+[01:24:47] de lois
+[01:24:48] de d'environnement qui qui sont gardés
+[01:24:51] ouverts et ça qui
+[01:24:53] qui garde la possibilité. Voilà, ça je
+[01:24:55] pense que je pense que là les
+[01:24:56] institutions peuvent peuvent le faire et
+[01:24:59] peut-être c'est plutôt que de dire il
+[01:25:02] faudrait appliquer le les principes de
+[01:25:05] de la démocratie classique à la à la
+[01:25:08] régulation de telle ou telle autre
+[01:25:09] technique qui a déjà prouvé voilà que ça
+[01:25:12] ça marche pas super bien.
+[01:25:14] oui je trouve mais Henri Lefebvre 68-69
+[01:25:17] je crois le droit à la ville le fait que
+[01:25:18] les habitants aient le droit de
+[01:25:20] participer aux décisions dans lesquelles
+[01:25:21] ils vont mais on l'a pas dans la tech
+[01:25:23] ça.
+[01:25:24] Alors on l'a
+[01:25:25] si on parle de informer Google par la
+[01:25:28] sagesse des foules non ça ça je crois
+[01:25:30] pas. Par contre il y a il y a
+[01:25:32] heureusement pas que ça.
+[01:25:35] Je donne je donne un exemple
+[01:25:38] de ce qui ce qui me semble opportun.
+[01:25:41] Voilà là il y a
+[01:25:42] il y a toute une alors il y a
+[01:25:45] un
+[01:25:47] principe de la de la littérature un peu
+[01:25:50] en sociologie de l'innovation en
+[01:25:51] sociologie des techniques
+[01:25:54] qui a trait aux infrastructures qui dit
+[01:25:56] les infrastructures elles sont
+[01:25:57] invisibles par défaut, elles sont créées
+[01:25:59] pour être invisibles par défaut, on ne
+[01:26:00] les voit que quand elles marchent mal.
+[01:26:03] Alors là dernièrement
+[01:26:04] on commence à se dire
+[01:26:07] ben peut-être c'est pas que ça en fait
+[01:26:09] c'est c'est une c'est une manière il on
+[01:26:10] les il faut aller les voir mais mais
+[01:26:13] mais ils y sont
+[01:26:16] il y a toute une
+[01:26:18] voilà elles sont par exemple dans des
+[01:26:20] endroits les plus loin possible de des
+[01:26:22] centres de pouvoir qu'on souhaite
+[01:26:24] préserver et cetera parce que ça fait ça
+[01:26:26] fait moche de les voir mais elles sont
+[01:26:27] là. Donc voilà par exemple, on peut se
+[01:26:29] dire il peut y avoir un programme qui
+[01:26:31] soit à la fois politique et
+[01:26:33] et de recherche qui donne qui redonne
+[01:26:36] toute son importance à ces ces autres
+[01:26:38] lieux-là quoi. Il y a les il y a les
+[01:26:40] voir les infrastructures tout le temps
+[01:26:42] visible et probablement tout le temps
+[01:26:44] moche. Là où elles sont. Voilà, ça par
+[01:26:46] exemple on peut essayer de faire ça.
+[01:26:48] moi que je je j'avais beaucoup creusé à
+[01:26:50] l'époque
+[01:26:51] pour le cas du de l'énergie sur les
+[01:26:53] réacteurs nucléaires.
+[01:26:54] Et moi dans ma thèse quoi, c'était que
+[01:26:57] ça devrait être ça ça on aurait le
+[01:26:59] discours serait très différent
+[01:27:00] si ils étaient beaux.
+[01:27:02] Tu vois beau à la fin on définit ce
+[01:27:04] qu'on veut tu vois mais mais beau et il
+[01:27:06] y avait une il y avait une boîte qui
+[01:27:07] avait bien compris ça qui s'appelle
+[01:27:08] Ocloo
+[01:27:10] qui avait fait leur réacteur qui
+[01:27:10] s'appelle l'Aurora. Et bah tu le vois
+[01:27:14] j'ai fait l'expérience
+[01:27:16] où tu mettras le l'incrustation. C'est
+[01:27:19] difficile d'être contre. Du coup alors
+[01:27:21] indépendamment qu'on soit pour ou contre
+[01:27:22] c'est pas le sujet mais je me suis rendu
+[01:27:23] compte que c'était difficile d'être
+[01:27:24] contre quelque chose qui est beau.
+[01:27:26] Tu vois. Tu as le même sujet à à
+[01:27:30] Barcelone au super computer club le leur
+[01:27:33] super calculateur d'IA
+[01:27:35] ils ils sont dans cette dans cette
+[01:27:36] église qui a été refaite c'est c'est une
+[01:27:39] œuvre d'art en fait et ça te donne c'est
+[01:27:41] trop bien les super calculateurs alors
+[01:27:43] que quand tu vas en vrai ben les autres
+[01:27:45] endroits c'est
+[01:27:46] Du coup il y a une forme de
+[01:27:46] réincarnation du du truc mais
+[01:27:48] indépendamment qu'elle se passe du
+[01:27:49] moment où parce que il y a aussi le
+[01:27:50] sujet où quand tu sens que bah quand ça
+[01:27:52] marche plus et si c'est loin bah c'est
+[01:27:54] dur de contrôler quoi a minima ou
+[01:27:56] d'avoir un minimum de contrôle sur sur
+[01:27:58] sur ce qui se passe. Moi moi de d'un
+[01:28:00] d'un point de vue conférence, moi je
+[01:28:01] suis toujours étonné de voir
+[01:28:03] le le barycentre des discussions, des
+[01:28:05] décisions qui est quand même très là-bas
+[01:28:06] pour les faire sortir des US pour
+[01:28:08] arriver en Europe ou ailleurs c'est
+[01:28:10] toujours un peu compliqué. La la
+[01:28:11] fondation Linux par exemple elle est
+[01:28:12] quand même
+[01:28:13] c'est
+[01:28:13] hallucinant comment elle est vers le je
+[01:28:14] crois que le seul qu'on va recevoir
+[01:28:15] bientôt d'ailleurs, le seul projet de la
+[01:28:18] Linux Foundation qui a un barycentre
+[01:28:19] européen, c'est LF énergie. C'est
+[01:28:21] intéressant justement avec les aspects
+[01:28:22] énergétiques dessus. Mais ouais, enfin
+[01:28:24] c'est toujours et voilà, donc il y a une
+[01:28:27] multipolarisation qui est qui arrive.
+[01:28:29] Euh mais est-ce que est-ce que est-ce
+[01:28:31] que avec ce qui se passe ici en ce
+[01:28:32] moment, tu vois, nous
+[01:28:34] on s'appelle à la French parce que
+[01:28:35] l'idée c'est c'est de pas te faire la
+[01:28:37] French Tech mais c'est de la Tech
+[01:28:38] {virgule} à la French, tu vois. C'est
+[01:28:40] vraiment l'idée qui est derrière. Est-ce
+[01:28:41] que les 10 prochaines années, c'est pas
+[01:28:43] Tech {virgule} à la French ici là pour
+[01:28:44] étudier l'écosystème de ce qui se passe
+[01:28:46] ici
+[01:28:47] puisque c'est plus intéressant ce qu'il
+[01:28:48] y a là-bas là.
+[01:28:48] Tu veux dire est-ce que moi je devrais
+[01:28:50] faire ou est-ce que
+[01:28:51] J'essaie j'essaie de d'avoir des
+[01:28:52] financeurs.
+[01:28:54] Il va faire cinq pages le truc et il va
+[01:28:55] dire "Vous avez refait tout pareil que
+[01:28:57] Vous êtes aussi nuls.
+[01:28:59] [rires]
+[01:28:59] Non mais euh
+[01:29:01] je travaillais avec des collègues là
+[01:29:02] justement sur l'écosystème IA en France
+[01:29:04] qui est en fait un écosystème francilien
+[01:29:07] qui est en fait un écosystème sur trois
+[01:29:08] arrondissements qui est en fait un
+[01:29:09] écosystème où ça se passe pas mal dans
+[01:29:11] ce bâtiment.
+[01:29:12] [rires]
+[01:29:13] Donc euh
+[01:29:14] ? Qu'est-ce que tu ?
+[01:29:16] qui va s'appeler normalement une IA made
+[01:29:17] in France euh pour illustrer un peu ce
+[01:29:20] paradoxe quoi.
+[01:29:21] Enfin en tout cas, c'est quand même un
+[01:29:23] drôle que le le chercheur spécialiste de
+[01:29:25] la Tech et la Silicon Valley, tu vois,
+[01:29:27] commence à à
+[01:29:28] diversifier ses recherches sur d'autres
+[01:29:30] écosystèmes. Mais voilà, c'est un
+[01:29:31] C'est un petit
+[01:29:32] oui oui. Mais j'aimerais bien à un
+[01:29:33] moment travailler à autre chose aussi
+[01:29:34] euh voilà.
+[01:29:35] [rires]
+[01:29:36] Et euh voilà, c'est c'est il y a
+[01:29:37] vachement raison sur le coup des
+[01:29:38] arrondissements c'est
+[01:29:39] à faire. Euh pouf euh rien à voir.
+[01:29:44] Bah ouais, vas-y.
+[01:29:45] Non mais du coup non
+[01:29:46] je je je je je je j'en parlerai pas
+[01:29:47] parce que si j'en parle, ça va devenir
+[01:29:48] réel et si je le fais pas, je m'en
+[01:29:49] voudrai après. Donc je préfère ça dire
+[01:29:51] que
+[01:29:51] C'est mais c'est très californien ça
+[01:29:53] d'annoncer un truc que tu as pas encore
+[01:29:54] fait pour t'obliger à le faire, tu vois.
+[01:29:55] Donc voilà, tu es en bah tu es tu as un
+[01:29:57] état encore fixé. La sociologie du vin.
+[01:29:59] Écoutez, j'espère que vous avez passé un
+[01:30:00] bon moment.
+[01:30:00] Merci.
+[01:30:01] Voilà, c'est c'est pas facile pour des
+[01:30:02] chercheurs. Vous avez des des gros
+[01:30:04] livres, des des des des des études
+[01:30:06] profondes. Voilà, c'est jamais simple,
+[01:30:07] donc merci d'avoir fait l'exercice. Euh
+[01:30:09] voilà
+[01:30:10] de réfléchir en plus euh ça nous arrive
+[01:30:12] pas souvent hein. Ouais
+[01:30:13] enfin je parle pour moi hein
+[01:30:15] mais non mais de penser un peu plus loin
+[01:30:17] que parce que moi j'ai quand même mon
+[01:30:18] prisme
+[01:30:19] plus loin que c'est trop cool euh trop
+[01:30:21] bien quoi.
+[01:30:21] Euh le li lol freedom of speech pardon
+[01:30:23] euh du coup on continue pardon.
+[01:30:25] Bah bah écoutez c'était à la French
+[01:30:27] voilà j'espère que vous avez apprécié
+[01:30:29] l'épisode avec Francesca et avec
+[01:30:30] Olivier. Euh à l'écran vous voyez
+[01:30:33] l'heure de livre si ça vous intéresse de
+[01:30:34] d'aller un peu plus loin sur la
+[01:30:35] politique ou les réseaux ou euh la tech
+[01:30:37] on mettra peut-être celui en anglais ou
+[01:30:38] en français je sais pas mais comment il
+[01:30:40] s'appelle celui en français j'ai ?
+[01:30:41] La tech quand la Silicon Valley refait
+[01:30:42] le monde.
+[01:30:42] Voilà la tech quand la Silicon Valley
+[01:30:44] euh refait le monde. Euh voilà bah
+[01:30:46] écoutez je vous souhaite enfin je vous
+[01:30:48] souhaite tout ça rien du tout.
+[01:30:50] Écoutez n'hésitez pas si vous souhaitez
+[01:30:51] si vous avez aimé l'épisode vous pouvez
+[01:30:53] vous abonner vous pouvez liker vous
+[01:30:54] pouvez mettre des commentaires entrer
+[01:30:55] dans le débat il y a tout un aspect
+[01:30:57] aussi
+[01:30:58] euh ice take out tous ces tous ces tous
+[01:31:00] ces mouvements anti-tech qui sont en
+[01:31:02] train de sortir de la Silicon Valley
+[01:31:03] donc n'hésitez pas à voir à en parler
+[01:31:05] puis nous on se retrouve voilà la
+[01:31:06] semaine prochaine pour l'épisode d'à la
+[01:31:07] French. À très bientôt.
+[01:31:09] Salut.
+[01:31:11] En gros tu fais quoi avec Kyber euh
+[01:31:12] [musique] c'est quoi tes si tu dois
+[01:31:13] expliquer un peu parce qu'on a des
+[01:31:14] spécialistes de la gouvernance des
+[01:31:16] réseaux tout ça et euh Kyber je pense
+[01:31:17] que c'est un
+[01:31:18] C'est euh une plateforme et un protocole
+[01:31:21] pour faire du contrôle de machine à
+[01:31:22] distance en très très basse latence et à
+[01:31:24] sur très longue distance. Donc euh être
+[01:31:26] capable de contrôler un robot un drone
+[01:31:28] un tractopelle à 10000 km ou des PC
+[01:31:30] quoi. Et en fait c'est c'est un sujet un
+[01:31:32] peu compliqué

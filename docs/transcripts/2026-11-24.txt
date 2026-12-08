@@ -1,0 +1,2411 @@
+Pourquoi 80% des confs tech Françaises vont disparaitre?
+https://www.youtube.com/watch?v=ezA82u5tHks
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Dans cet
+[00:00:03] épisode, on va parler des conférences
+[00:00:04] tech, des événements de développeurs,
+[00:00:06] développeuses ou ingénieurs. On va voir
+[00:00:07] comment ils se réunissent, quels sont
+[00:00:09] les enjeux avec les sponsors, avec les
+[00:00:11] intervenants, comment est-ce qu'on
+[00:00:12] organise une confe ou comment est-ce
+[00:00:13] qu'on est speaker ou speakuse à une
+[00:00:15] confe
+[00:00:16] personne qui parle à énormément de
+[00:00:17] conférences et une personne qui en
+[00:00:18] organise beaucoup. Et on va voir ça
+[00:00:20] ensemble pendant 1 heure. C'est parti
+[00:00:22] dans la French.
+[00:00:39] Annonce importante, n'oubliez pas, nous
+[00:00:40] avons toujours le Discord d'Ala French.
+[00:00:43] On est aujourd'hui plus de 1500 sur la
+[00:00:45] communauté à venir franco maximiser les
+[00:00:47] événements, à partager nos projets et
+[00:00:49] puis à s'entraider quand c'est possible.
+[00:00:51] Donc n'hésitez pas à rejoindre le
+[00:00:52] Discord à la French si vous n'y êtes
+[00:00:53] pas. C'est ici en bas sur ce lien, vous
+[00:00:55] pouvez rejoindre le Discord. On est dans
+[00:00:57] la French et on va parler des
+[00:00:58] conférences tech événements
+[00:00:59] développeurs. Vous savez quand tous ces
+[00:01:01] développeurs, ces ingénieurs ou
+[00:01:03] ingénieurs eux hein, il y a pas que pas
+[00:01:05] que des hommes hein.
+[00:01:05] Si si,
+[00:01:06] c'est vrai qu'il a il y en a beaucoup en
+[00:01:07] partie mais se réunissent dans ces
+[00:01:10] sortes de rassemblements semi-ruidique,
+[00:01:12] semi
+[00:01:14] semi
+[00:01:15] et parler, ne pas écrit. Voilà où toutù
+[00:01:17] tout se transmet comme ça. Euh et ben
+[00:01:20] parce que là on a deux vous en faites
+[00:01:22] des confins. Qu'est-ce que j'en ai fait
+[00:01:23] ?
+[00:01:24] J'ai j'ai une fois j'ai essayé de se
+[00:01:25] faire la liste de tous les endroits où
+[00:01:27] je suis passé.
+[00:01:27] Ouais
+[00:01:27] et en fait euh
+[00:01:29] c'est j'ai un dossier où j'ai toutes mes
+[00:01:31] présentations mais en fait il y en a
+[00:01:33] tellement où je ressors des
+[00:01:33] présentations existantes que
+[00:01:36] je sais même pas combien j'en ai fait.
+[00:01:37] Tu es une machine à machine à conf quoi
+[00:01:38] quand même à toi.
+[00:01:40] Euh j'en fais beaucoup. Ouais. Euh ce
+[00:01:42] qui est difficile c'est de pas faire
+[00:01:43] toujours la même confe parce que c'est
+[00:01:44] trop chiant. Donc déjà pour moi, moi je
+[00:01:47] je peux pas je peux pas supporter. Donc
+[00:01:49] tu vois, il faut toujours raconter une
+[00:01:50] histoire de de plus. Et donc ça m'est
+[00:01:52] arrivé de refuser des confes parce que
+[00:01:53] j'ai rien à dire de
+[00:01:54] Tu es pas comme
+[00:01:55] Jean Covici qui fait la même confe
+[00:01:57] depuis 25 ans. Je comci donc
+[00:02:00] après c'est toujours voilà relevant donc
+[00:02:03] tant que les gens pas compris tu vois tu
+[00:02:05] sais c'est la stratégie c'est
+[00:02:07] on essaye, on rate on essaye, on rate on
+[00:02:10] essaye, on rate et ce jusqu'à la
+[00:02:11] victoire finale, tu vois. C'est ça.
+[00:02:13] C'est c'est un peu ça quoi.
+[00:02:14] Toi tu en fais un peu moins que tu en
+[00:02:15] fais beaucoup moins beaucoup. Alors bon
+[00:02:17] non non attends déjà j'ai à faire un
+[00:02:18] maestro de la conférence la conf.
+[00:02:21] En plus le pire c'est que tu lui dis de
+[00:02:22] changer de sujet 5 minutes avant il est
+[00:02:23] capable de dire OK. Mais de toute façon
+[00:02:24] on le voit parce que les les
+[00:02:26] nos chers chers téléspectateurs ne se
+[00:02:28] rendent pas compte de JB la capacité
+[00:02:30] qu'il a d'arriver
+[00:02:31] à chaque fois sur les tournages et en
+[00:02:33] moins d'une dizaine de secondes il est
+[00:02:35] prêt, il est déjà live.
+[00:02:36] Il va plus vite qu' LLM dans la
+[00:02:37] réflection.
+[00:02:38] Il arrive à se à
+[00:02:39] vous. Vous êtes gentil mais vous
+[00:02:41] exagérez. Mais c'est vrai que euh
+[00:02:43] moi j'ai besoin de me concentrer, j'ai
+[00:02:45] besoin de 5 minutes de concentration sur
+[00:02:46] un sujet et de toute façon si le sujet
+[00:02:48] j'y connais rien, je vais rien dire
+[00:02:50] quoi. Mais c'est vrai qu'il y a plein de
+[00:02:51] trucs euh tu vois, je me suis retrouvé à
+[00:02:53] parler dans des conférences médicales
+[00:02:55] euh parce que vous savez pas euh
+[00:02:57] et en fait bah on
+[00:02:58] je suis pas j'ai quand même pas mal de
+[00:02:59] connaissances en médical. Je me suis
+[00:03:01] retrouvé des dans les conférences de
+[00:03:03] physique notamment au CERN.
+[00:03:05] Euh
+[00:03:06] tu vois en fait bah
+[00:03:08] en fait il y a il y a tellement de
+[00:03:09] choses qui sont euh
+[00:03:12] j'imis bien mais tu as tellement de
+[00:03:13] trucs c'est un peu pareil quoi. Tu vois,
+[00:03:15] les les les
+[00:03:18] trucs que tu apprends dans l'open
+[00:03:19] source, que que j'ai appris sur la
+[00:03:21] gestion d'équipe, que soit les les tôles
+[00:03:23] que tu t'es pris dans la tête, en fait,
+[00:03:25] ça s'applique à tellement de domaines
+[00:03:27] que
+[00:03:30] et et quand tu vas raconter des
+[00:03:31] histoires, en fait, bah
+[00:03:33] de façon honnête hein, pas à
+[00:03:34] l'américaine où tu racontes du bullshit
+[00:03:37] quoi.
+[00:03:37] Bon côté de l'histoire quoi.
+[00:03:39] Ouais. Et puis même tellement tellement
+[00:03:40] distordu que tu connais plus la pr
+[00:03:42] histoire. Mais en fait bah même les gens
+[00:03:45] qui comprennent pas le sujet en fait ça
+[00:03:46] ça fait un tilt. Ils disent "Ah ouais
+[00:03:48]  c'est intéressant et ça ça c'est
+[00:03:50] un vrai écho chez eux." Donc moi j'aime
+[00:03:52] bien.
+[00:03:53] Le problème c'est que bah
+[00:03:54] moi je reste un je reste un nerd quoi.
+[00:03:56] Donc je suis contrairement à ce que les
+[00:03:58] gens pensent, j'aime pas ça.
+[00:03:59] Donc
+[00:04:00] mais tu peux pas dire ça,
+[00:04:01] je te promets. Mais tu vas tu le
+[00:04:03] problème c'est non mais le truc c'est
+[00:04:04] pas qu'il fait des compes, c'est qu'il
+[00:04:05] fait
+[00:04:06] à travers le monde.
+[00:04:07] Ouais mais en fait je pense que c'est
+[00:04:09] nécessaire mais j'aime pas ça. C'est
+[00:04:10] comme les les podcast, je n'aime pas ça
+[00:04:12] parce qu'en fait ça sent bien on le sent
+[00:04:15] pas besoin de on est on est convaincu,
+[00:04:16] on est d'accord avec toi. En fait c'est
+[00:04:18] pas ça c'est que moi ça me draîne en
+[00:04:20] énergie. C'estàdire qu'ensuite, j'ai
+[00:04:21] besoin de
+[00:04:22] 24 heur
+[00:04:23] 24 heures pour pour tu vois il y a des
+[00:04:25] gens être sur scène ça les énergise. Moi
+[00:04:27] ça me vide mais vraiment ça me vide
+[00:04:29] comme les podcasts les machins et
+[00:04:30] cetera. Faut que je je le fais parce que
+[00:04:31] c'est intéressant et que c'est les gens
+[00:04:32] qui aiment bien ça. Mais c'est érintant,
+[00:04:34] ça te dilue, c'est pour ça que tu as
+[00:04:35] besoin de te concentrer avant avant
+[00:04:37] d'être dilué juste après.
+[00:04:40] Non mais c'est beau, c'est beau, c'est
+[00:04:40] beau. Moi je suis aussi étonné peut all
+[00:04:42] que je trouve Steve pour les fois où je
+[00:04:43] t'ai invité. En fait toi tu parles pas
+[00:04:45] forcément souvent mais quand il va tu
+[00:04:47] mets de la qualité, les slides sont
+[00:04:49] magnifiques, tu sais c'est chiadé.
+[00:04:51] C'est un peu
+[00:04:52] c'est un peu
+[00:04:55] je vais plus trop au conf
+[00:04:57] pour y aller quoi, enfin pour
+[00:04:59] participer.
+[00:05:00] Euh
+[00:05:01] bon en grande partie parce que j'ai en
+[00:05:03] fait c'est devenu enfin j'ai atteint ce
+[00:05:06] moment où c'est devenu devenu une
+[00:05:07] distraction quoi. C'estàd que
+[00:05:09] même des confes pas loin, tu vois, c'est
+[00:05:11] une journée que j'ai pas malheureusement
+[00:05:13] à
+[00:05:14] euh ou très difficile à dépenser.
+[00:05:17] Donc
+[00:05:18] maintenant, j'y vais quand je j'ai
+[00:05:20] quelque chose à dire,
+[00:05:22] enfin au cas pour parler
+[00:05:25] et je consomme encore
+[00:05:28] un peu
+[00:05:30] du contenu de confisons
+[00:05:33] de temps le contenu écrit a vraiment
+[00:05:35] remplacé le contenu
+[00:05:37] ce qui me rend un peu triste parce que
+[00:05:38] j'aime bien le côté un peu spectacle. Tu
+[00:05:40] vas quand tu es speaker des confes même
+[00:05:42] toi JB le
+[00:05:43] comme on dit souvent dans les
+[00:05:44] organisateurs de conf
+[00:05:46] la le imagine tu as quatre tracks en
+[00:05:47] parallèle la 5ème track c'est les
+[00:05:49] couloirs quoi c'est avec les gens
+[00:05:51] rencontrer les gens tu vois ça
+[00:05:52] tu vois là j'étais à la basel con à
+[00:05:54] Amsterdam
+[00:05:55] euh pour donner un
+[00:05:57] à la Non lui c'est maison lui. Euh
+[00:06:01] et euh
+[00:06:02] il y a il y a une ville qui s'appelle
+[00:06:03] Basel en plus. Non
+[00:06:04] en Suisse ouais avec un S. Avec un S.
+[00:06:07] Il
+[00:06:07] appelle ça Basel en anglais.
+[00:06:08] Ouais.
+[00:06:09] Voilà. Est-ce que la basecon est est à
+[00:06:11] Amsterdam
+[00:06:11] c'est nul c'est nul mais c'est
+[00:06:14] nuls une ville en anglais qui a le nom
+[00:06:16] du lang nul
+[00:06:17] non je sais je suis d'accord avec toi
+[00:06:18] c'est nul et
+[00:06:19] s une ville qui s'appelait JavaScript je
+[00:06:20] pense que
+[00:06:21] les confles se ferrait là-bas quo tu
+[00:06:23] non mais tu vois j'y étais pour donner
+[00:06:24] des talks mais par contre
+[00:06:26] c'était quand même sympa de ouais de de
+[00:06:29] d'interagir avec des autres quoi.
+[00:06:30] On a fait un meetup VLC
+[00:06:32] à l'aéroport de Valence
+[00:06:34] parce que c'est VLC
+[00:06:34] parce que c'est VLC. Ah bah tu vois
+[00:06:35] voilà. Non mais eux mais eux c'est des
+[00:06:37] pros de lui c'est un pro des confs lui
+[00:06:39] tu vois. Il va
+[00:06:40] lui il est capable d'aller ah j'ai été
+[00:06:42] euh j'ai été au meetup tu vois PHP
+[00:06:46] en terra d'ellit euh tu vois c'est un
+[00:06:47] peu son ambiance lui tu vois. J'ai des
+[00:06:49] j'ai donné une confe un talk.
+[00:06:51] Alors attention ce qui est important il
+[00:06:53] faut vraiment faire la différence c'est
+[00:06:54] que donner une confe
+[00:06:56] et
+[00:06:57] juste une présentation c'est pas pareil
+[00:06:58] tu vois. Euh l'autre jour là euh je suis
+[00:07:00] allé faire une juste une conférence euh
+[00:07:03] à 42 qui est une présentation de de VLC,
+[00:07:06] les c'est quoi l'open source, c'est quoi
+[00:07:07] l'open source moderne ? C'est pas une
+[00:07:09] enfin c'est pas une conférence parce que
+[00:07:10] moi ce que j'aime bien dans les
+[00:07:11] conférences c'est les couloirs en fait.
+[00:07:13] Euh tu vois euh je crois que la plupart
+[00:07:16] des conférences auxquelles je vais je ne
+[00:07:17] vais jamais au TC
+[00:07:19] jamais jamais jamais jamais jamais. que
+[00:07:22] soit le fausse dem mais même des trucs
+[00:07:23] euh des
+[00:07:24] quelques tal parce que tu picores un peu
+[00:07:26] même pas tu les tout est enregistré tu
+[00:07:28] revois tout après JB je faut avouer par
+[00:07:31] au FD
+[00:07:32] tu vois JB avant d'arriver à sa salle il
+[00:07:34] doit arriver 20 30 40 minutes avant
+[00:07:35] parce que tous les 2 m
+[00:07:37] tu vois tous les 2 m c'est hop
+[00:07:39] on arrive à la salle
+[00:07:40] ouais non c'est même pas ça c'est juste
+[00:07:41] qu'en fait ce qui est intéressant c'est
+[00:07:43] les gens tu vois les enregistrements des
+[00:07:45] confes bon tu vois à part s'il y a des
+[00:07:48] des trucs incroyablement nouveaux
+[00:07:51] C'est
+[00:07:52] le contenu des confes moi est pas est
+[00:07:54] pas ce que je cherche quoi.
+[00:07:55] Parce que en France, on a un bel
+[00:07:55] écosystème de confe de confes beaucoup
+[00:07:58] indépendante, beaucoup associative.
+[00:08:00] Alors, il y a quelques grosses confes
+[00:08:01] les méga confes comme Vivatech. Mais
+[00:08:03] c'est tu vois, c'est celle où je vais le
+[00:08:04] moins finalement. Ouais. Non mais bon
+[00:08:06] après euh après ils ont souvent des
+[00:08:07] keinot speakers un peu incroyables et
+[00:08:09] tout ça. Voilà, il y a eu le Rit un peu
+[00:08:11] qui a eu vraiment un lineup sur l'IA,
+[00:08:13] même si euh
+[00:08:14] c'est I
+[00:08:15] sur l'IA vraiment le R subit, ils ont
+[00:08:16] tous les VC, les investisseurs, les tops
+[00:08:19] entrepreneurs de l'IA, ils ont pas
+[00:08:20] beaucoup de chercheurs he mais ils ont
+[00:08:21] vraiment les entrepreneurs, tu vois.
+[00:08:23] Euh il y a il y a vraiment un écosystème
+[00:08:24] de conf intéressant. Il y a des
+[00:08:26] mastodontes à Grenoble, il y a le
+[00:08:28] Techfest, il y en a quelques-unes un peu
+[00:08:30] grosses comme ça, mais il y a un
+[00:08:31] écosystème de conf de taille plus
+[00:08:33] raisonnable. Moi, c'est celle que je
+[00:08:34] connais, elle est raisonnable, hein.
+[00:08:35] Ouais. Et et justement, alors il y a eu
+[00:08:37] un appel de la FUP, je me permets de le
+[00:08:39] dire ici, un appel de la FUP,
+[00:08:40] l'Association française des utilisateur
+[00:08:42] de PHP.
+[00:08:43] D'accord.
+[00:08:43] Voilà, qui font des événements,
+[00:08:45] notamment un événement qui est le forum
+[00:08:46] PHP et euh et voilà, ils ont lancé un
+[00:08:48] appel parce qu'ils trouvent, c'est la
+[00:08:50] vérité parce que en tant
+[00:08:50] qu'organisateur, moi je le vois, que les
+[00:08:52] confes de taille moyenne est encore plus
+[00:08:54] associative. Donc, c'est pas le métier
+[00:08:55] de trouver des sponsors, tu vois, de de
+[00:08:57] vendre des tickets parce que c'est du
+[00:08:58] marketing. Enfin, il y a une compétition
+[00:08:59] dans la charge mentale. Elles, elles ont
+[00:09:01] énormément de mal à vivre. Donc voilà,
+[00:09:02] il y a une lettre ouverte qui a été
+[00:09:03] faite, qui a été signée par plus de 80
+[00:09:05] signataires. Et donc voilà, si vous
+[00:09:07] aussi vous avez un meetup ou une
+[00:09:08] conférence et que vous souhaitez bah
+[00:09:09] rejoindre l'appel, n'hésitez pas. Voilà,
+[00:09:10] le lien est juste ici. Parce que c'est
+[00:09:12] très dur pour eux quoi. Et c'est très
+[00:09:14] dur pour trois que j'ai identifié moi
+[00:09:16] trois raisons que j'ai identifié. Les
+[00:09:17] sponsors très souvent des vendeurs
+[00:09:19] logiciels. Aujourd'hui, la majorité des
+[00:09:21] confs le budget vient principalement des
+[00:09:22] sponsors logiciels. Ils font leur propre
+[00:09:24] conf. Tu as Google qui fait le
+[00:09:25] Ouais, c'est ça. Tu un
+[00:09:27] tu as Google qui fait le Google Classit,
+[00:09:28] AWS qui fait le AWS Summit à Paris.
+[00:09:31] Tu as Data Bricks qui fait son propre
+[00:09:33] événement, tu as Snowflake qui fait le
+[00:09:35] Snowflake World Tour.
+[00:09:35] Moi ce qu'on m'a dit c'est que c'était
+[00:09:37] pour eux ça devenait une structure de
+[00:09:38] revenu.
+[00:09:39] Alors là où avant aller à des comptes
+[00:09:41] c'était un coût un marketing
+[00:09:43] ça devient une business un part entière.
+[00:09:45] Honnêtement il dépense quand même
+[00:09:46] beaucoup plus que ce qui que ce qui
+[00:09:48] apparemment il gagnent on m' dit bah ils
+[00:09:49] ont des revenus mais ils dépensent plus
+[00:09:51] que ce qu' g par rapport par rapport à
+[00:09:52] la tun Google. C'est faux. Enfin tu vois
+[00:09:54] c'est
+[00:09:54] tu vois Scalway avec Apsov
+[00:09:57] ils ont le 19 novembre ils ont ils ont
+[00:09:59] eu leur conférence au VH cloud. Donc et
+[00:10:01] maintenant tous les vendeurs ont leur
+[00:10:02] propre conf qui suent tous les budgets
+[00:10:04] du quarter en général c'est des budgets
+[00:10:06] par quarter d'ord.
+[00:10:07] Et alors quand c'est une boîte française
+[00:10:08] qui le fait, bah elle a pas trop
+[00:10:09] d'argent et même de ressources des
+[00:10:11] équipes dans ce à ce moment-là. Ce qui
+[00:10:13] se passe aussi c'est que quand je prends
+[00:10:14] l'exemple d'un je sais pas un Snowflex,
+[00:10:16] un databx ou un WS,
+[00:10:18] la Corpus, elle dit "Bah pourquoi tu
+[00:10:20] veux du budget marketing ? Je t'ai mis
+[00:10:21] un événement à toi." Donc il dans les 3
+[00:10:23] mois là, il ils sponsorisont plus autre
+[00:10:25] chose, tu vois ? parce qu'ils ont dit
+[00:10:26] "Bah, on t'a mis, je sais pas 500000 ou
+[00:10:28] 1 million d'euros pour que tu fasses ta
+[00:10:29] conf, tu as plus 50000 € à mettre dans
+[00:10:30] les petits événements." Donc ça c'est le
+[00:10:31] premier point. Le 2è point, c'est qu'il
+[00:10:33] y a euh les entreprises, les les
+[00:10:36] salaires et les revenus des les temps
+[00:10:37] des développeurs ou le temps des
+[00:10:38] ingénieurs, il vaut cher. Hm
+[00:10:40] hm.
+[00:10:40] Donc emmener à quelqu'un en conférence,
+[00:10:42] c'est un jour de salaire, c'est un jour
+[00:10:45] où il produit pas en plus. Enfin, même
+[00:10:47] s'il apprend et on va voir que c'est
+[00:10:48] extrêmement important, c'est un jour où
+[00:10:50] bah c'est peut-être unir,
+[00:10:52] c'est peut-être un hôtel. Et donc ça
+[00:10:54] fait le ticket disons il est entre 200
+[00:10:56] et 1000 € selon les confes quoi. Euh
+[00:10:58] plus une journée de salaire non perdue
+[00:10:59] ce qui fait à peu près du 300 à 500 €
+[00:11:02] chargés
+[00:11:03] plus le billet de train plus machin en
+[00:11:04] fait ça coûte 2000 balles d'envoyer un
+[00:11:06] développeur une journée quoi.
+[00:11:08] Mais tu ce que je veux dire ça fait tu
+[00:11:09] vois ça fait cher quoi. Tu vois
+[00:11:11] et le troisième point c'est que en
+[00:11:12] réaction les conférences surtout les
+[00:11:14] conférences plus commerciales
+[00:11:16] ont inonde le marché de tickets gratuit.
+[00:11:19] Donc, il y a des tickets gratuits. ça
+[00:11:21] devient un peu, parce que une confè,
+[00:11:24] ton coût marginal il baisse une fois que
+[00:11:26] tu as d'argent de sponsor, tu as des
+[00:11:28] gens qui payent les tickets et puis
+[00:11:28] ensuite tu dis:« Bon,
+[00:11:30] il faut que ce soit rempli, j'ai
+[00:11:31] quasiment fait tous mes chiffres» et
+[00:11:33] donc les gens inondent de tickets
+[00:11:34] gratuits pour remplir. Et donc ce qui
+[00:11:35] fait que maintenant il y a une drogue au
+[00:11:37] ticket gratuit et ce qui fait que les
+[00:11:38] gens se disent:« Bah non, je vais
+[00:11:39] attendre à la fin, j'aurai peut-être un
+[00:11:40] truc.» Ah oui, ce cercle, ce ce triangle
+[00:11:44] c'est
+[00:11:45] fait que les ceux dont c'est pas le
+[00:11:46] métier qui ont pas trouvé un modèle ou
+[00:11:47] qui vendent pas assez cher
+[00:11:49] parce que les confes en général ne
+[00:11:51] vendent pas assez cher puisqu'elles ne
+[00:11:52] mettent pas les coûts
+[00:11:54] des bénévoles dans le prix final. Vu
+[00:11:56] qu'elles sont bénévoles, ils mettent pas
+[00:11:57] le coût. Donc si tu veux, tu as vraiment
+[00:11:59] ce cette réptique là. Et donc voilà.
+[00:12:00] Donc, la FUP a fait un appel, en tout
+[00:12:01] cas que nous on a signé avec nos confes,
+[00:12:03] parce que même si nous ça va, mais on
+[00:12:05] veut soutenir un peu. Et le d'ailleurs,
+[00:12:07] le 3 décembre on va en parler, hein!
+[00:12:09] Parce que nous on va faire notre conf à
+[00:12:10] la French, hein! Donc justement, c'est
+[00:12:11] l'occasion d'en parler.
+[00:12:12] mais on va réunir tous ces gens-là sur
+[00:12:13] scène pour bah justement avoir un appel
+[00:12:15] un peu un peu fort devant la communauté
+[00:12:16] Ou en fait que, ce que je voudrais un
+[00:12:18] peu discuter, c'est en fait il y a quand
+[00:12:19] même pas mal de types de confes
+[00:12:20] différent, tu vois. c'estd que
+[00:12:22] moi, j'ai quand même fait beaucoup de
+[00:12:23] conférences très open source,
+[00:12:26] à la limite du IPI hein que tu parles.
+[00:12:29] Donc outre le FD hein, le FD c'est de
+[00:12:31] toute façon, il y a pas de comparaison
+[00:12:32] au FD, le FD c'est unique. Mais tu sais,
+[00:12:35] tu avais des
+[00:12:36] rencontres mondiales du je logiciel
+[00:12:37] libre, plein plein de trucs, un moment
+[00:12:41] désinstalle partie et cetera.
+[00:12:42] le capitol du libre là
+[00:12:43] cap du libre c'est la seule partie
+[00:12:45] installe partie ça fant
+[00:12:46] la capitole du libre qui est donc la
+[00:12:48] conférence open source à Toulouse en
+[00:12:49] novembre c'est la dernière qui reste un
+[00:12:52] peu. Il y a un peu les RMLL
+[00:12:53] mais toutes les autres confes en fait
+[00:12:55] vraiment très très associatives très
+[00:12:57] très
+[00:12:58] très IP, elles sont quasiment toutes les
+[00:13:00] vrais IP quoi. Tu veux dire les vrais
+[00:13:01] vrais IP ?
+[00:13:02] Ouais, elles sont vraiment parties. Tu
+[00:13:03] as toute une partie de de confes qui
+[00:13:05] sont envie de dire un peu amateurs. Donc
+[00:13:07] je pense à Sonych,
+[00:13:10] je pense à
+[00:13:12] plein de petites conférences sur pas
+[00:13:14] forcément sur il y avait une confe là,
+[00:13:16] comment s'appelait ? Crêpe et
+[00:13:18] je sais pas quoi là qui était très CRP
+[00:13:20] et GRP.
+[00:13:22] sur l'inclusion. Euh
+[00:13:24] enfin tu vois, il y a plein où c'est
+[00:13:25] vraiment des gens qui sont bénévoles
+[00:13:27] mais c'est assez pro quoi. Et tu vois
+[00:13:29] là, tu paye un peu le
+[00:13:31] euh le
+[00:13:32] le le
+[00:13:32] pas mal de maker festival. Ouais.
+[00:13:35] Ouais. Des festes. Ouais. Alors faire
+[00:13:36] fest
+[00:13:38] les féries là où tu allais 3 jours au
+[00:13:40] milieu de nulle part.
+[00:13:42] Voilà. Donc qui sont vraiment plus qui
+[00:13:44] sont moins open source mais sont qui
+[00:13:45] sont très associatives
+[00:13:47] très à la main mais qui sont quand même
+[00:13:49] un niveau pro quoi. Mais à chaque fois
+[00:13:51] chaque année tu te demandes comment ils
+[00:13:52] vont et puis après tu as quand même
+[00:13:53] toute une partie qui est soit autour
+[00:13:54] d'une communauté définie PHP, Python,
+[00:13:57] JavaScript, Android FR, Droid Con et
+[00:14:00] cetera qui sont déjà un peu plus
+[00:14:02] quasi pro quoi.
+[00:14:04] Euh
+[00:14:05] et et
+[00:14:06] puis à un moment, il y a eu
+[00:14:08] un truc de ouf, c'était d'autres cloud,
+[00:14:09] d'autres JS, d'autres machins où là
+[00:14:11] c'était vraiment quasiment industriel.
+[00:14:13] C'est Sylvain Zimmer qui avait qui a
+[00:14:15] voulu faire un des confte à la tedis
+[00:14:17] vraiment hyper classe, vraiment
+[00:14:20] un he c'était génial
+[00:14:22] single track
+[00:14:23] et puis voilà. Et puis après, tu as les
+[00:14:25] très gros trucs notamment dans les
+[00:14:26] start-ups, je pense à Slush Webit, euh
+[00:14:30] un peu Web à l'époque à Nant qui était
+[00:14:33] quand même des trucs
+[00:14:34] cit gros Webday hein,
+[00:14:35] c'était très gros. Ça existe encore
+[00:14:37] web today,
+[00:14:38] je sais pas.
+[00:14:38] Je pense que si
+[00:14:40] je crois ils sont un des signataires, il
+[00:14:41] y a marqué web to un endroit des
+[00:14:42] signataires quelque part ça existe quoi.
+[00:14:44] J'y suis plus allé depuis depuis un bout
+[00:14:45] de temps. Puis c'est beaucoup plus web
+[00:14:47] et cetera. Le Web Summit, bah c'est
+[00:14:49] mi-novembre tous les ans, ça a déplacé,
+[00:14:51] c'était à Dublin maintenant je crois
+[00:14:52] c'est à Lisbonne. Euh
+[00:14:54] tu as le GTEX là, bon c'est très Dubaï
+[00:14:55] mais voilà, ils ont mis sur la Berlin,
+[00:14:57] le GTEX Berlin, ils ont fait une énorme
+[00:14:58] confte.
+[00:14:59] Ouais. Donc après tu as GTEx, Vivatex,
+[00:15:01] CES
+[00:15:03] et puis dans pour moi IBC
+[00:15:05] NAB avec IBC Japon, IBC et cetera. Donc
+[00:15:08] en fait, tu as plein plein plein de
+[00:15:09] tailles de conf et et à un moment, il y
+[00:15:11] en avait vraiment vraiment beaucoup et
+[00:15:13] puis là on sent que post Covid
+[00:15:16] il y a un gros il y a un
+[00:15:18] Ouais, ça c'est retombé beaucoup quoi.
+[00:15:20] C'est retombé. Alors ça revient parce
+[00:15:21] que justement le problème de ces confl,
+[00:15:24] manque de tickets, manque de tout ça.
+[00:15:26] Euh donc voilà. Donc donc c'est en train
+[00:15:28] de revenir. Donc nous nous on moi j' moi
+[00:15:30] justement avec Sylvain à l'époque
+[00:15:31] Zimmer, il m'avait dit quand il faisait
+[00:15:32] les confes d'OT, moi je faisais API D et
+[00:15:34] du coup moi je m'occupe des API. Il m'a
+[00:15:35] dit "Moi, je moi je m'occupe des JS, je
+[00:15:38] m'occupe de dot scale, je m'occupe de
+[00:15:39] tout ça." L'idée c'est de faire Paris
+[00:15:40] une place une place une confetec
+[00:15:43] des fest des fest des fest nantes.
+[00:15:46] Ah oui, des fest aussi j'en ai fait.
+[00:15:47] Ouais. Des nord fest aussi.
+[00:15:49] Desfest, il y a la communauté tous ces
+[00:15:50] euh que toute la communauté on va dire
+[00:15:52] clown native.
+[00:15:53] Ouais. CCD
+[00:15:54] KNCD
+[00:15:55] CNCD Paris KCD
+[00:15:57] Cloud Native Provence Clown Native Days
+[00:15:59] France
+[00:16:00] tuis qui ont lancé l'année dernière qu'
+[00:16:01] qu'on fait un beau truc. Euh nous on
+[00:16:03] fait le clown native AI Summit, tu vois
+[00:16:04] pour vraiment pur AI AI Summit. OK.
+[00:16:07] C'est pour le clown Native AI.
+[00:16:08] OK.
+[00:16:09] Summit. Voilà.
+[00:16:10] Et puis la NX Foundation euh avec chaque
+[00:16:12] sous-entité de l'ENX Foundation qui a sa
+[00:16:14] confe ou ses confes avec une aux
+[00:16:16] États-Unis et une en
+[00:16:18] euh
+[00:16:19] une en Europe. Les open source myth ils
+[00:16:21] ont ils ont les Cupcon. Mais tu vois en
+[00:16:23] fait, je pense que c'est un petit peu
+[00:16:24] difficile quoi. C'est que les gens en
+[00:16:25] fait sont été sont un peu je pense un
+[00:16:27] peu submergés par la quantité euh
+[00:16:30] alors que tu vois il y a aucune conf où
+[00:16:33] je suis allé peut-être une ou deux où je
+[00:16:35] me suis dit c'est mal organisé tu vois.
+[00:16:37] En fait le niveau est quand même très
+[00:16:38] très pro. Ouais, le niveau c'est
+[00:16:39] professionnalisé globalement euh parce
+[00:16:41] que en même temps la compétition elle
+[00:16:42] est plus rude quoi. La compétition elle
+[00:16:43] est plus rude et moi j'aime bien c'est
+[00:16:44] les cérémonieles, tu vois. Il y a le
+[00:16:45] kinote, ensuite après tu les premiers
+[00:16:47] kinotes, ensuite après il y a les
+[00:16:48] tracks, il y a les annonces, tu vois,
+[00:16:50] c'est vraiment un truc et euh et c'est
+[00:16:52] super
+[00:16:53] important. Euh et en France vraiment, on
+[00:16:55] a un écosystème assez fourni, assez
+[00:16:57] fourni, mais justement, il commence à y
+[00:16:59] avoir des tensions à cause bah de ce que
+[00:17:01] je te disais, de ces trois la Triforce,
+[00:17:03] quoi.
+[00:17:04] La Triforce. Est-ce que ça veut dire
+[00:17:05] qu'il doit avoir des regroupements de
+[00:17:06] compte ou ?
+[00:17:07] Alors bah toi tu fais ça un peu avec moi
+[00:17:09] une solutions queon a trouvé nous on
+[00:17:12] avait une confe qui faisait 3 4000
+[00:17:13] personnes sur les API APID.
+[00:17:15] On a lancé une confe sur le Green Tech
+[00:17:17] Green io.
+[00:17:19] On a lancé
+[00:17:20] une confe sur l'IA Generation AI. C'est
+[00:17:23] drôle parce qu'en 2022 tu lances
+[00:17:24] Generation AI tu es au top. Aujourd'hui
+[00:17:26] en 2026 le nom il y a un sponsor qui m'a
+[00:17:28] dit le nom il fait mec
+[00:17:30] c'est un mec de San Francisco. Il m'a
+[00:17:31] fait generation fait Generative AI.
+[00:17:32] C'est tellement 2024 quoi, tu vois. Donc
+[00:17:35] voilà. Donc
+[00:17:36] c'est tellement février prèfévrier 2026
+[00:17:38] quoi.
+[00:17:38] C'est tellement février 2026. Non mais
+[00:17:39] voilà. Et ensuite donc on a fait ces
+[00:17:41] confes là et euh on a une confe de
+[00:17:44] résilience digital résilience Europe et
+[00:17:46] clown avec Summit. Donc on arrivait à
+[00:17:48] voir 5 6000 7000 personnes
+[00:17:49] et tu les mets en même temps.
+[00:17:50] On les met en même temps. Mais ce qui se
+[00:17:51] passe c'est qu'on a vu plein de petites
+[00:17:53] confes qui allaient mourir. Plein de
+[00:17:55] petites confetec qui allaient mourir ou
+[00:17:56] qui qui avaient pas les moyens parce
+[00:17:57] qu'ils c'étaaient bénévoles. Donc nous
+[00:17:58] on a adopté un modèle qui est de
+[00:18:00] fédérer. C'est-à-dire qu'on loue des
+[00:18:01] lieux plus grands et on leur dit "Vous
+[00:18:03] êtes 100, vous êtes 200. Ben écoutez,
+[00:18:04] venez nous, il y a déjà les salles qui
+[00:18:05] sont payées, il y a déjà tout ça
+[00:18:07] et ils viennent pour bah fédérer, faire
+[00:18:09] plus gros et permettre de vivre." Donc
+[00:18:10] c'est un des modèles qui existe.
+[00:18:11] OK. Mais ça veut dire que ils ont c'est
+[00:18:13] parce que tu avais tu as un jour où tu
+[00:18:15] as un peu plus d'espace et cetera quoi.
+[00:18:17] Bah on a pris plus grand on a pris plus
+[00:18:18] grand que nos capacités entre guillemets
+[00:18:20] que nous ce qu'on prévoyait et on leur
+[00:18:21] dit ça. Ouais c'est pas linéaire en prix
+[00:18:22] quoi.
+[00:18:23] En fait les
+[00:18:24] on parle vraiment de comment ça se passe
+[00:18:25] derrière mais une fois qu'il a loué un
+[00:18:27] étage et demi de sa salle
+[00:18:29] il pourra pas louer le deuxème et le
+[00:18:30] trème étage à quelqu'un d'autre puisque
+[00:18:32] ça rentre par le premier. OK.
+[00:18:33] Donc le coût marginal de la salle
+[00:18:35] supplémentaire il est très bas. Enfin il
+[00:18:36] est il est plus bas.
+[00:18:38] Donc si tu veux, tu il te le vend quand
+[00:18:40] même hein. Mais
+[00:18:41] évidemment, mais tu t'en sors entre
+[00:18:43] guillemets en ayant euh en une économie
+[00:18:45] d'échelle économie d'échelle où toi tu
+[00:18:47] es sur capacité parce que lui il s'est
+[00:18:48] perdu pour perdu pour lui, enfin entre
+[00:18:49] guillemets,
+[00:18:50] toi tu prends un peu plus et donc tu
+[00:18:51] peux dire à ses ses associations ou ses
+[00:18:54] ou ses indépendants parce que c'est
+[00:18:55] quand même cool de faire sa confe quoi.
+[00:18:57] Franchement, c'est quand même un truc
+[00:18:58] hyper cool.
+[00:18:58] Évidemment. Ouais, clairement.
+[00:18:59] Toi, tu fais ta conf
+[00:19:02] VLC là. Ouais mais moi je suis un
+[00:19:03] méchant.
+[00:19:04] On sait ça
+[00:19:05] tu doas le savoir
+[00:19:07] les cheveux déjà. Ouais,
+[00:19:10] moi la conf VLC, j'en ai besoin parce
+[00:19:11] que c'est vraiment en fait la conférence
+[00:19:13] de l'open source multimédia FFM PEC
+[00:19:15] VLCX264
+[00:19:16] et je veux pas qu'il y ait trop de monde
+[00:19:19] exprès parce qu'en fait
+[00:19:21] une confe tu peux voir jusqu'à
+[00:19:24] ent une confe entre 30 personnes et 100
+[00:19:27] personnes. C'est pas qu'il y a rien
+[00:19:29] organisé mais grosso modo tu prends une
+[00:19:30] salle tu prends trois micros réserves un
+[00:19:33] resto. 80 personnes ça se trouve dans le
+[00:19:34] resto absolument dans n'importe quelle
+[00:19:36] ville du monde.
+[00:19:38] Tu vois, tu as fait un mini CFP, tu fais
+[00:19:40] un mini site web. Franchement, le temps
+[00:19:41] d'organisation de la conf
+[00:19:44] nul. Enfin
+[00:19:45] quelques jours quoi, 5 jours. Quand tu
+[00:19:47] dépasses un truc vers 120, 130, tu vois,
+[00:19:50] c'est le 120 130, en fait, tu dois
+[00:19:53] quasiment avoir un agent d'accueil, tu
+[00:19:55] vois, et puis quelqu'un dit qui
+[00:19:56] distribue les badges parce qu'à 120
+[00:19:57] personnes quand même, ils arrivent le
+[00:19:58] matin, le café, tu vois, tu es tout de
+[00:20:00] suite obligé d'avoir un truc un peu plus
+[00:20:01] pro. Et sur une salle qui doit se louer
+[00:20:04] ou en tout cas faut obtenir une salle
+[00:20:05] d'un de quelqu'un. Alors 120, ça va
+[00:20:07] encore dans les universités pas mal
+[00:20:09] parce que nous on fait pas mal les trucs
+[00:20:10] avec des universités mais ça va.
+[00:20:12] Mais déjà là il faut être beaucoup plus
+[00:20:14] pro.
+[00:20:15] Tu as des annulations, tu dois vraiment
+[00:20:16] avoir un soft quasiment de gestion de
+[00:20:18] confes et quand tu vas au-delà c'est 200
+[00:20:20] 300 en fait tu es quasiment obligé de
+[00:20:21] faire une conférence payante. Et moi mes
+[00:20:23] confes je veux pas payer parce que je
+[00:20:24] veux pas de l'argent parce que je veux
+[00:20:25] pas gérer de l'argent.
+[00:20:27] Je ne veux pas je ne veux pas d'argent
+[00:20:28] je ne veux pas
+[00:20:29] et et donc
+[00:20:30] c'est trop lourd. Ouais mais donc ça
+[00:20:31] veut dire une compa, ça veut dire faire
+[00:20:33] attention, ça veut dire rembourser les
+[00:20:34] gens, ça veut dire que surtout les gens
+[00:20:35] ils ont payé donc en fait ils ont une
+[00:20:37] attente.
+[00:20:38] Ouais.
+[00:20:39] Moi ce que souvent ce que j'ai fait
+[00:20:40] c'est que en fait toi toi tu es en mode
+[00:20:42] licence MIT, tu es en mode euh c'est
+[00:20:44] libre mais
+[00:20:45] non c'est pas ça tu vois l'exemple
+[00:20:46] c'était donc là on vient de faire la
+[00:20:47] confrant la
+[00:20:48] exactement on a fait la confe VLC à Rome
+[00:20:51] là il y a le 15
+[00:20:53] le 15 octobre et je pense que j'ai
+[00:20:55] annoncé la confis
+[00:20:59] et demi avant maximum quoi. Et je savais
+[00:21:01] que j'allais à Rome depuis depuis
+[00:21:03] juillet ou depuis juin quoi. Mais si
+[00:21:05] j'annonce en juin,
+[00:21:06] tu trop de monde.
+[00:21:07] J'aurais plein de gens de Nvidia, plein
+[00:21:09] de gens de Google, tous les gens qui
+[00:21:10] aiment bien ça, tu vois. Ah une
+[00:21:12] conf à Rome en octobre, c'est quand même
+[00:21:14] super cool. Même chose avec Paris en
+[00:21:15] fait.
+[00:21:17] Et en fait, OK, mais en fait, j'ai pas
+[00:21:19] l'énergie pour le faire. Donc, c'est
+[00:21:20] vrai que je suis un peu j'ai une
+[00:21:21] tendance à annoncer très tard et les
+[00:21:24] gens me disent "Ah mais pourquoi tu es
+[00:21:25] si mal organisé ?" Je suis "Oui, c'est
+[00:21:26] parce que je suis mal organisé." Bien
+[00:21:27] sûr, c'est tout à fait mon style en
+[00:21:29] fait.
+[00:21:29] Arrête arrête, c'est Ça y est, tu vas
+[00:21:30] cramer le secret là. Ouais ben c'est bon
+[00:21:32] maintenant au bout de quelques années
+[00:21:33] les gens le savent que je fais ça pour
+[00:21:34] ça mais voilà donc c'est
+[00:21:36] vraiment organiser des confs en fait il
+[00:21:38] y a il y a plusieurs marches il y a la
+[00:21:39] marche ouais vers moi je joue vers 100
+[00:21:41] 150 il y a la marche à 300 et puis la
+[00:21:44] marche à à 800 et ça c'est vraiment
+[00:21:46] à 300 tu peux encore obtenir des salles
+[00:21:47] un peu tu sais critéo des fois ou
+[00:21:50] certaines certaines boîtes ou belles
+[00:21:51] boîtes elles ont des minis enf orange
+[00:21:53] des fois orange gardon si fil leur enfie
+[00:21:54] et tout
+[00:21:55] au-dessus de 500 600 tu dois commencer à
+[00:21:57] louer des trucs donc tout de suite ça
+[00:21:58] devient vite cher et donc là tu as
+[00:22:00] besoin d'un modèle Et le problème c'est
+[00:22:02] qu'à Paris au-dessus de 1000 1500
+[00:22:04] personnes, ça devient très dur d'avoir
+[00:22:06] des salles. Il y en a plus beaucoup
+[00:22:07] quoi. Il y en a vraiment plus beaucoup
+[00:22:08] quoi.
+[00:22:08] Moi je me souviens d'avoir fait des
+[00:22:09] trucs genre grand boulevard la théâtre
+[00:22:11] des variétés. Non, il y a des trucs
+[00:22:12] comme ça. Euh
+[00:22:13] ouais mais tu vois tu les dotes le
+[00:22:14] théâtre machin c'était les dotes.
+[00:22:16] C'était pas tu as une conf de 2000. Tu
+[00:22:18] as une folie bergère. Ils font parfois
+[00:22:19] au fiber. Ouais. Non avant il faisait ça
+[00:22:22] au
+[00:22:23] au
+[00:22:24] casino de Paris.
+[00:22:25] Ouais au casino de Paris aussi. Ouais ça
+[00:22:27] peut être sympass
+[00:22:28] des bureaux de Critéo. Tu sais la rue
+[00:22:30] là. OK
+[00:22:31] mais tu vois000 2005 là ça commence à
+[00:22:33] être très compliqué le web à l'époque
+[00:22:35] ils allaient dans les docs là dans 93 là
+[00:22:37] Qu'est-ce que c'est devenu ce truccl?
+[00:22:38] C'est si ça été revendu à Racouten, puis
+[00:22:40] reracheté, puis arrêté. Voilà, c'est...
+[00:22:42] ils ont été à Londres et tout ça. Il y a
+[00:22:44] eu Adob et qui est venu ici aussi, qui
+[00:22:45] est devenu un peu le Davos de Lia,
+[00:22:47] c'est
+[00:22:49] comme ça qu'il se présente, he.
+[00:22:49] le Davos de Lia
+[00:22:50] ils sont devenus se présentent comme ça
+[00:22:52] et en fait adopt bah là ils ont Ursel
+[00:22:54] Vlen qui qui arrive ils ont tout plein
+[00:22:56] de C du K40 et plein de ministres
+[00:22:57] européens c'est vraiment devenu
+[00:22:58] l'événement politique de l'
+[00:22:59] c'est le Davos de
+[00:23:01] quoi c'est ça
+[00:23:03] ser des mises et claquer des pinces
+[00:23:04] quoi. Ouais, c'est ça. Et il y a plus
+[00:23:05] trop de tech. Ils ont une partie toute
+[00:23:07] petite partie en bas des tech. Voilà.
+[00:23:09] Euh et
+[00:23:10] et et nous just
+[00:23:11] un positionnement après.
+[00:23:12] Ouais, c'est un positionnement ça. Mais
+[00:23:13] après, il y a aussi ils étaient dans l'
+[00:23:15] action summit, il y a des liens
+[00:23:17] artefactsé. Enfin, tu vois, il y a aussi
+[00:23:19] comme ça qui
+[00:23:19] leit
+[00:23:21] c'était bien.
+[00:23:23] Mais là, tu verras, c'est devenu très
+[00:23:24] plus politique. Tu verras le
+[00:23:26] c'est les gens qui ont fait les qui ont
+[00:23:28] dire
+[00:23:29] action summit. celui qui avait été au
+[00:23:31] Grand Palais là.
+[00:23:32] Alors parce qu'il y a deux choses. En
+[00:23:34] 2025
+[00:23:35] la France a accueilli l'action Smith,
+[00:23:37] c'estd le rendez-vous mondial de l'IA.
+[00:23:40] Voilà.
+[00:23:40] Ouais.
+[00:23:41] Et donc pour jouer écosystème donc il
+[00:23:43] faisait un événement février au Grand
+[00:23:45] Palais avec Jens là qui est venu cracher
+[00:23:47] sur l'Europe là,
+[00:23:48] il
+[00:23:49] y avait deux parties. Il y avait la
+[00:23:50] partie payé déjà, ils l'ont payé aux
+[00:23:53] élections aux élections de M terme,
+[00:23:54] c'est il continuera. Mais euh
+[00:23:57] donc il était venu vraiment euh cracher
+[00:23:58] sur euh sur sur l'Europe et euh et donc
+[00:24:02] euh devant tout le monde en était venu
+[00:24:04] plutôt euh donner des leçons.
+[00:24:05] Oui, ben c'est ça. C'est ça. Non mais
+[00:24:06] que c'est c'est ça, je préfère je
+[00:24:08] préfère du crachat que
+[00:24:10] mais voilà
+[00:24:12] et en fait la France ils avaient joué
+[00:24:13] écosystème c'estàd que tu pouvais la
+[00:24:14] faire labelliser ton événement Action
+[00:24:16] Summit
+[00:24:16] qui avait des événements avant
+[00:24:18] d'accord
+[00:24:18] autour après et il y en a un qui
+[00:24:20] s'appelle Adoptay
+[00:24:21] qui est fait par Artefact mode de
+[00:24:23] conseil qui était en novembre qui s'est
+[00:24:24] fait labelliser c'était le dernier
+[00:24:25] officiellement de la
+[00:24:27] et donc ils ont gardé cet aspect un peu
+[00:24:28] politique.
+[00:24:28] D'accord. D'accord. D'accord.
+[00:24:29] Ils ont ils ont gardé cet aspect un peu
+[00:24:31] politique. Nous ça nous fait chier parce
+[00:24:32] qu'ils sont la même semaine que nous
+[00:24:33] avec Generation vraiment. Et puis ils
+[00:24:35] sont ils sont donc nous on a pris un un
+[00:24:38] positionnement AI for science.
+[00:24:40] Donc on a Hugo Dominique copain Médaille
+[00:24:41] Fields,
+[00:24:42] on a David Lo qui vient faire AI for
+[00:24:44] Physics, on a
+[00:24:46] Lubna Benadal de Hugging Face qui vient
+[00:24:48] faire parler de Carbonix comme on arrive
+[00:24:49] à lire l'ADN
+[00:24:50] unm qui lit l'ADN. Donc nous on a pris
+[00:24:52] vraiment le AI for scientific
+[00:24:53] discoveries et on a fait un truc pour
+[00:24:55] vraiment la frontière frontière pour en
+[00:24:56] fait on s'est posé dans le build AI
+[00:24:58] alors qu'il y a le adopt AI en face là.
+[00:25:00] D'accord.
+[00:25:01] Paf
+[00:25:02] c'est une conf d'ingéniering
+[00:25:03] très solide. Il y a Eengineering Mistral
+[00:25:05] qui a fait Eineering Paris. Ouais, enfin
+[00:25:07] c'est Koyeb
+[00:25:08] la startup
+[00:25:09] qui a repris la licence A engineering.
+[00:25:11] Ouais
+[00:25:13] année avec Mistral.
+[00:25:14] Donc c'est Mistral qui l'a qui l'a fait.
+[00:25:16] Donc il y a vraiment un bel écosystème.
+[00:25:17] Et nous on va nous retrouver parce qu'on
+[00:25:19] a on est on est très invité dans les
+[00:25:21] confrouver
+[00:25:22] le 30 à Techrox
+[00:25:24] parce qu'on va faire un une émission
+[00:25:26] live à Techrox avec Techrox. Elle est
+[00:25:28] vraiment cool hein. Ça fait 10 ans jama
+[00:25:30] Et ben ce sera l'occasion.
+[00:25:32] C'est quoi ? Tous les CTO
+[00:25:34] Ouais,
+[00:25:34] VIP Engineering CTO des scalop
+[00:25:36] françaises quoi.
+[00:25:37] C'est ça.
+[00:25:38] C'est où il y a beaucoup d'escalop
+[00:25:39] d'escalup et des gros steaks. Voilà,
+[00:25:41] c'est comme ça que je décrit.
+[00:25:43] Donc on fera un panel là-bas. Euh, il y
+[00:25:45] a les confes que j'organise. Fost
+[00:25:47] prier de
+[00:25:48] premier de Donc ça c'est les confes et
+[00:25:50] le 3, on va avoir notre conf à la
+[00:25:51] French. Alors, on va revenir dessus.
+[00:25:54] On va revenir dessus parce que le le 10
+[00:25:56] on sera à OS XP.
+[00:25:59] Ouais, tu vois ça va être une longue
+[00:26:00] semaine,
+[00:26:01] ça va être de semaines très longues.
+[00:26:02] On fera une émission en live à XP sur
+[00:26:05] en gros
+[00:26:06] comment se casser d'Oracle, comment se
+[00:26:07] casserware, comment se casser d'Atlasian
+[00:26:09] en gros c'est ça donc ça va être cool.
+[00:26:12] Et donc le
+[00:26:13] de Nvidia si je peux me permettre voilà
+[00:26:15] si je peux me permettre.
+[00:26:16] Ouais mais tu peux pas être l'autre
+[00:26:18] juge
+[00:26:18] juge et invité
+[00:26:20] mais on être invité dans le truc. Non
+[00:26:21] mais sinon je me dis que je suis invité
+[00:26:22] et puis au passage hop je je glisse le
+[00:26:24] petit et si vous voulez et ben tu on va
+[00:26:26] te on va te trans en live tu vas faire
+[00:26:28] en live
+[00:26:29] tu vas rien faire tu vas rien faire
+[00:26:31] mais donc justement le 3 décembre on va
+[00:26:33] faire notre conf à la French et ça ça va
+[00:26:34] être cool. Donc ça tout ce dont on parle
+[00:26:36] là on va essayer de l'appliquer.
+[00:26:38] Alors'est-ce qu'on a prévu dans cette ?
+[00:26:40] Mais moi ça me, tu sais, j'ai des échos
+[00:26:41] quand on avait fait le la French Live
+[00:26:43] là,
+[00:26:44] je me rappelle quand on était dans le
+[00:26:46] dans la pièce au fond parce qu'on devait
+[00:26:49] je sais plus quoi, faire un briefing et
+[00:26:50] tout et
+[00:26:52] ouais, je me souviens entendre les les
+[00:26:54] gens
+[00:26:59] et euh et là bah en tout cas, on voit
+[00:27:01] les les
+[00:27:03] ventes quoi.
+[00:27:05] C'est un autre ordre de grandeur.
+[00:27:07] Ça met l'impression.
+[00:27:07] Mais qu'est-ce qu'il viennent regarder
+[00:27:08] ces gens-là ? surtout vu ta tête, tu as
+[00:27:10] vu ?
+[00:27:10] Bah bien oui oui. Moi le premier hein.
+[00:27:13] Donc là, ça va être ça va être assez
+[00:27:15] cool. On va avoir des invités
+[00:27:16] extrêmement spéciaux, des gens qu'on
+[00:27:18] voit rarement, des gens qu'on voit pas
+[00:27:19] souvent, donc ça va être cool. On va
+[00:27:21] aussi avoir des gens qu'on voit beaucoup
+[00:27:23] mais qui on voit pas beaucoup en vrai.
+[00:27:25] Je peux pas tout dire mais on va voir
+[00:27:27] des gens qui sont, on va dire, très
+[00:27:28] suivis et qu'on va pouvoir enfin voir en
+[00:27:30] vrai, en cher et en os. Donc ça c'est
+[00:27:31] cool avec nous. On va avoir des projets
+[00:27:33] un peu
+[00:27:35] spécifiques.
+[00:27:35] Drôl
+[00:27:36] drôle, sympa un peu unique. On a
+[00:27:39] J'ai invité moi.
+[00:27:40] Euh bah ouais, dans les lighting talk,
+[00:27:43] on aura des lighting talk, donc 4
+[00:27:45] minutes des gens qui vont venir parler
+[00:27:46] de sujets inutile donc indispensable.
+[00:27:49] Donc voilà, on va avoir des truc
+[00:27:50] parce que c'est bien plus beau lorsque
+[00:27:51] c'est inutile.
+[00:27:51] Parce que c'est bien plus beau lorsque
+[00:27:52] inutile et plein de surprises. Donc ça
+[00:27:54] voilà donc à l'écran s'affiche le site
+[00:27:56] avec les invités, avec tout ce que vous
+[00:27:58] voyez. Donc ça ça va être cool et on va
+[00:27:59] essayer de mettre en place bah tout ce
+[00:28:00] qu'on tout ce qu'on aime dans les confes
+[00:28:02] quoi.
+[00:28:04] Ce qui est pas évident hein. Moi j'ai vu
+[00:28:05] la la
+[00:28:07] machine logistique que Medy est capable
+[00:28:08] de mettre en route
+[00:28:10] euh depuis son téléphone.
+[00:28:12] C'est impressionnant quand même parce
+[00:28:14] que tu parce que moi j'ai j'ai tendance
+[00:28:16] à parce que
+[00:28:17] tu sais Ouais. Alors ça ça ça et je suis
+[00:28:19] là. Mais
+[00:28:20] non mais oui ce serait bien mais enfin
+[00:28:22] soyons raisonnable de minutes. Ah non
+[00:28:24] mais c'est fait déjà. Ah d'accord. OK.
+[00:28:26] Ça c'est très très impressionnant. Euh
+[00:28:28] en fait
+[00:28:29] la bande passante d'une conférence,
+[00:28:30] c'est-à-dire que le temps vaut beaucoup
+[00:28:32] plus cher plus tu te rapproches quoi.
+[00:28:33] Enfin, comme une release, comme avant
+[00:28:34] tout ça.
+[00:28:35] Non, bien sûr, bien sûr. Mais mais tu
+[00:28:37] vois, il y a déjà il y a deux trucs. Il
+[00:28:38] y a
+[00:28:40] les idées folles, faut être un peu fou
+[00:28:41] pour pour dire
+[00:28:43] on le fait. Voilà. Mais déjà à la French
+[00:28:45] Conférence déjà la French Conférence la
+[00:28:47] French conférence.
+[00:28:47] Mais ce que j'aime bien dans les confes
+[00:28:48] c'est qu'il il y a des back stories.
+[00:28:49] Enfin là
+[00:28:51] avant discuter avec les gens Devox qui
+[00:28:52] une très belle confe aussi. Devox
+[00:28:54] parl
+[00:28:54] qui s'est bien qui s'est bien étendu. Je
+[00:28:56] sais
+[00:28:56] jamais combien il y a de X.
+[00:28:58] Il y en a deux parce qu'il ma il
+[00:29:00] il débox Max.
+[00:29:02] Donc il il y a de Xbox.
+[00:29:03] C'est pas fini là la mode des Max.
+[00:29:04] Non, c'est pas fini. Non. Imax.
+[00:29:05] J'ai pas fini.
+[00:29:07] Euh non mais et mais te rappelles les
+[00:29:09] Dockers Con à l'époque ou d'autres les
+[00:29:11] sponsors ou les ou les ou les kinotes
+[00:29:14] qui 3 minutes avant la conf te disent
+[00:29:15] "Tutain attends ça marche pas la démo."
+[00:29:17] Ah ouais pour avoir fait la kinote
+[00:29:18] Dockercon.
+[00:29:20] Euh c'est en plus euh
+[00:29:23] celle que j'avais donné c'était 5500
+[00:29:24] personnes quand même au Seattle
+[00:29:26] Convention Center machin là.
+[00:29:32] Wi
+[00:29:36] everybody
+[00:29:38]  et vraiment 2 minutes avant le
+[00:29:40] truc marche pas quoi. Tu vois et on a
+[00:29:43] dit yolo, on fait la démo en live
+[00:29:46] s'en fout tu vois. Mais est-ce que moi
+[00:29:47] c'est un truc que j'ai appris les gens
+[00:29:49] enfin j'avais donné une confe
+[00:29:52] justement pour engineer
+[00:29:54] euh station
+[00:29:55] à Station F, on avait montré des algos,
+[00:29:58] euh, bon pour ceux qui sont, pour ceux
+[00:29:59] qui aiment ça, des
+[00:30:01] d'attention logarithmique, voilà, euh,
+[00:30:03] avec du réseau, du DPDK et tout, euh, et
+[00:30:06] ça avait craché
+[00:30:08] la première fois. Après, la deuxième
+[00:30:09] fois, ça a tourné, mais ça avait craché,
+[00:30:10] tout le monde s'est marré euh.
+[00:30:13] Les gens m'avaient dit:« Mais tu es
+[00:30:14] sûr?» et tout, j'étais là:« Oui, oui,
+[00:30:15] oui, oui.
+[00:30:16] C'est plus sympa qu'une vidéo, tu vois.»
+[00:30:18] Euh
+[00:30:18] et euh ça c'est c'est un truc que
+[00:30:20] j'avais appris à force de faire des
+[00:30:21] confres, c'est que
+[00:30:22] en fait c'est un spectacle quoi. Et
+[00:30:23] globalement euh quand euh quand ça
+[00:30:25] foire, bah tout le monde comprend. Euh
+[00:30:27] non mais c'est plus 50 points mec qui
+[00:30:28] fait une démo live même si elle fo
+[00:30:29] exactement. Exactement.
+[00:30:30] C'est même si elle foire.
+[00:30:31] Euh ouais moi j'ai j'ai il y a quand
+[00:30:34] même d'autres types de conférences dont
+[00:30:35] on parle pas trop euh dans dans le monde
+[00:30:37] de l'open source. Il y a beaucoup de non
+[00:30:38] conférences.
+[00:30:39] Ouais. Les conférences. une conférence,
+[00:30:41] c'est-à-dire que c'est des conférences
+[00:30:42] où euh c'est plus que tu tu
+[00:30:47] rapproches plein de gens euh
+[00:30:49] sur un même sujet et en fait il y a pas
+[00:30:51] de
+[00:30:52] il y a pas il y a pas d'agenda. En
+[00:30:53] général, tu as une kinote d'introduction
+[00:30:56] et en fait ce que tu fais c'est que
+[00:30:58] euh tu arrives et
+[00:31:00] il y a un tableau blanc où tu as des
+[00:31:02] gommettes ou tu as des des postites et
+[00:31:04] tu dis bah je vais parler de ça. Et donc
+[00:31:06] pendant 10 minutes, un quart d'heure, il
+[00:31:07] y a il y a plusieurs gens qui mettent
+[00:31:08] des idées de conférence et après tu lui
+[00:31:10] donnes des gommettes
+[00:31:12] ou des points avec un stylo et tu vas
+[00:31:14] mettre des gommettes sur
+[00:31:18] sur les les conférences que tu veux
+[00:31:19] entendre. Et en fonction de ça et en
+[00:31:21] fonction de la popularité, bon, celle où
+[00:31:23] il y a vraiment que deux personnes, bah
+[00:31:24] t'enlèves; celle où on a 200 et, tu les
+[00:31:27] replaces en fait dans, en fonction de la
+[00:31:28] taille des rooms, dans la grande salle.
+[00:31:30] Tu mets celle où il y a il y a tous les
+[00:31:31] gens, et puis euh puis après tu fais un
+[00:31:34] peu de scheduling: tu vois bien qu'il y
+[00:31:35] a des sujets qui sont un peu proches,
+[00:31:35] donc tu les mets pas en tu les mets pas
+[00:31:38] en compétition pour pas que que ça.
+[00:31:40] ça marche plus ça
+[00:31:41] ça marche trop bien. Je l'ai fait
+[00:31:42] mais non parce que alors il y a il y a
+[00:31:44] 53 stickers AI. Oui d'accord. Mais non,
+[00:31:47] justement là, j'étais au Google et je
+[00:31:49] mets
+[00:31:49] c'est c'est ça.
+[00:31:50] J'étais au Google Summer of Code Summit
+[00:31:52] justement. Donc
+[00:31:53] Google Summer of Code Summit
+[00:31:54] Google Summer of Code Summit conf
+[00:31:57] non pas conf mais un
+[00:31:59] conf et donc la le c'est pour moi c'est
+[00:32:01] la première fois où j'ai vu ça en fait
+[00:32:02] Goock Summit. Donc Google of Code, c'est
+[00:32:05] Google tous les étés paye des
+[00:32:07] étudiants pour bosser sur des projets
+[00:32:09] open source de façon à sponsoriser les
+[00:32:10] projets open source. Et euh il y a
+[00:32:13] un sacré nombre d'étudiants tous les
+[00:32:14] ans, euh 3 ou 4000 étudiants qui qui
+[00:32:16] sont payés par Google. Et puis donc les
+[00:32:18] les organisateurs en fait, c'est les
+[00:32:20] assauts euh
+[00:32:22] les nonprofit open source, vidéolan,
+[00:32:23] KDE,
+[00:32:25] guit et cetera. Et donc, en fait, à la
+[00:32:26] fin, bah tu discutes un peu sur
+[00:32:28] qu'est-ce qui s'est passé, comment tu...
+[00:32:30] comment il faut mieux gérer les
+[00:32:31] étudiants, parce que c'est... c'est un
+[00:32:32] truc un peu bizarre, parce que c'est...
+[00:32:33] c'est des gens qui sont payés par Google
+[00:32:35] pour bosser pour toi et ils sont en
+[00:32:36] remote, tu vois. C'est c'est le pire du
+[00:32:38] pire de la complexité. C'est tu dois
+[00:32:40] donner des ordres à un mec qui est pas
+[00:32:41] vraiment que c'est pas toi qui paye. En
+[00:32:43] plus tu le connais pas et tu l'as jamais
+[00:32:44] rencontré dans un projet open source
+[00:32:45] technique genre guit ou
+[00:32:47] ou FFM PEG. Donc tu vois c'est vraiment
+[00:32:49] bienvenue dans le logiciel libre. Ah
+[00:32:50] ouais exactement. Et donc, en fait, à la
+[00:32:52] fin, bah tu vois, tu as euh comment
+[00:32:54] mieux sélectionner les étudiants,
+[00:32:56] l'impact de l'IA,
+[00:32:57] comment euh comment améliorer les outils
+[00:33:00] de suivi,
+[00:33:02] euh euh
+[00:33:02] comment
+[00:33:04] tous les ans, hein, il y a cette con,
+[00:33:05] enfin, hein, comment gérer des étudiants
+[00:33:07] avec des euh
+[00:33:10] des cultures différentes ?
+[00:33:12] Non, ça c'est tous les ans, c'est c'est
+[00:33:13] les Américains, c'est la première fois
+[00:33:14] qu'ils interagissent avec un Indien ou
+[00:33:15] avec un un cino à gérer et c'est et
+[00:33:18] c'est compliqué. Voilà. Mais donc ça en
+[00:33:20] fait en fonction des gens qui viennent
+[00:33:21] auit, tu as pas les mêmes euh
+[00:33:23] Parce que si en plus, si tu as un un
+[00:33:25] japonais et un algérien, euh, vu ce
+[00:33:28] qu'on a vu sur Twitter récemment, tu
+[00:33:29] vois, c'est...
+[00:33:31] et donc voilà, donc c'est assez rigolo
+[00:33:32] euh comme conf.
+[00:33:33] Et euh, et ça en fait, j'en ai vu que
+[00:33:36] dans l'open source des confes vraiment
+[00:33:37] euh mal organisé, mais
+[00:33:39] exprès mal organisé. Ben en fait, c'est
+[00:33:41] c'est bien parce que là euh moi il y en
+[00:33:42] a une que j'aimais beaucoup que je
+[00:33:43] faisais une conférence que à laquelle
+[00:33:45] j'assistais qui c'est Susten OS.
+[00:33:47] C'est une confe avec
+[00:33:49] tous les gens du monde du libre mais en
+[00:33:51] mode euh
+[00:33:52] des mainteneurs ou tout ça. Donc tu
+[00:33:53] avais euh
+[00:33:55] Karen Sandler était là
+[00:33:57] bah tu vois ce genre de personne là et
+[00:33:59] tout. Donc ça c'est vraiment cool. Le
+[00:34:00] programme ce sont les gens.
+[00:34:02] Le programme c'est les gens en fait
+[00:34:03] parce que le programme vous allez le
+[00:34:04] faire. Il y avait Identity Woman je me
+[00:34:06] rappelle en Californie elle faisait le
+[00:34:07] Identity Workshop. Tu vois, c'est sur
+[00:34:09] les mecs qui font l'identité
+[00:34:11] Open ID Connect, tu vois tous ces gensl
+[00:34:13] qui se réunissent et vraiment c'est des
+[00:34:15] confs mémorables et il y a pas de
+[00:34:17] programme mémorable.
+[00:34:18] Donc en terme d'orga avant, c'est cool
+[00:34:20] tu vois ça sympa.
+[00:34:21] Par contre, il faut être au taquet.
+[00:34:23] Ouais.
+[00:34:23] Un facilitateur de malade.
+[00:34:24] C'estd que il faut être au taquet le
+[00:34:25] jour, parce qu'en fait, euh, tu es en
+[00:34:28] train de déplacer le truc. En fait, il y
+[00:34:29] a quelqu'un sur un wiki qui est en train
+[00:34:30] de remettre tout ,et cetera, parce qu'en
+[00:34:31] fait, à la fin, 5 minutes après, il faut
+[00:34:33] lancer que le le truc soit à jour;
+[00:34:36] faut avoir des gens qui fassent le timer
+[00:34:37] et, cetera Donc c'est c'est un peu
+[00:34:39] difficile ça.
+[00:34:40] Et puis il faut aussi que les gens
+[00:34:41] soient pas tous à un niveau de QID 190
+[00:34:44] sur le sujet. Faut un peu de mélange
+[00:34:45] parce que sinon tu as que des gens qui
+[00:34:46] proposent un sujet, tu as pas de
+[00:34:48] followers. Donc il faut une fois une
+[00:34:49] bonne alchimie. C'est vraiment les gens
+[00:34:50] qui font le truc. Mais je me rappelle
+[00:34:51] par contre dans ces confl
+[00:34:53] parce que tu peux pas faire ça à plus de
+[00:34:54] 100. Ouais,
+[00:34:55] les places elles partent en 24 heures et
+[00:34:56] tu vois c'est en mode tout le monde est
+[00:34:57] en mode faut que j'y aille quoi.
+[00:34:59] Et ils sont et il y a peu de
+[00:35:02] il y a peu de shortcut quoi. Il y a peu
+[00:35:03] de
+[00:35:04] tu peux tu beau appeler disant "Ouais,
+[00:35:05] j'ai pas eu ma place, désolé quoi. C'est
+[00:35:07] très égalitaire
+[00:35:08] mais comme quoi
+[00:35:09] parce que les conv c'est pas
+[00:35:10] égalitaires. Moi je peux te dire
+[00:35:11] il y a quand même un esprit euh
+[00:35:14] j'ai toujours moi mon mon
+[00:35:16] côté enfin il a un esprit tu vois
+[00:35:18] géographie de de se retrouver tu vois.
+[00:35:21] J'ai un peu je vais un peu moins à des
+[00:35:22] confes euh
+[00:35:24] parce que je mélange un peu moins avec
+[00:35:26] la faune mais euh
+[00:35:29] mais parce que je fais beaucoup en fait
+[00:35:30] à l'époque tu vois Docker and Co, je
+[00:35:33] fais beaucoup et un peu trop même tu
+[00:35:34] vois.
+[00:35:36] Mais je me souviens de ce que je
+[00:35:37] ressentais quand j'allais faire des
+[00:35:38] lanes ou
+[00:35:39] j'allais à des confes sur des sujets
+[00:35:41] dont j'étais à fond tu vois. Donc
+[00:35:42] j'imagine les gens qui vont tu vois à
+[00:35:44] Devcon ou des trucs comme ça euh
+[00:35:47] c'est quand même sympa quoi. Mais mais
+[00:35:49] j'ai du mal encore tu vois aujourd'hui.
+[00:35:50] Je suis curieux d'ailleurs d'avoir ton
+[00:35:52] avis JB là-dessus. Moi, j'ai j'ai un peu
+[00:35:54] de mal aujourd'hui à me sentir
+[00:35:57] je me verrai pas si tu veux aller à
+[00:35:58] Devcon avec mon kit de war driving
+[00:36:01] euh sur le sac à dos euh
+[00:36:04] et puis distribuer des stickers I love
+[00:36:06] war driving aux gens, tu vois.
+[00:36:07] Ah mais grave que si hein. Ah
+[00:36:08] mais je sais justement alors du coup je
+[00:36:10] Alors nous
+[00:36:11] toi tu es encore à donf. Non mais
+[00:36:12] surtout alors sur
+[00:36:14] comment tu as comment tu as gardé cette
+[00:36:15] âme ?
+[00:36:15] Comment tu as gardé le feu ? le feu mais
+[00:36:17] sur VLC en fait
+[00:36:18] là on a le plus de fun
+[00:36:20] les confsù on a à la fois un stand
+[00:36:23] et de la conf
+[00:36:24] et alors là c'est vraiment est-ce qu'en
+[00:36:27] fait c'est rigolo en fait
+[00:36:28] je devrais aller à une conf VLC tu pas
+[00:36:30] m'inviter à une confe VLC et pour pour
+[00:36:32] sentir quand c'est quand
+[00:36:33] euh
+[00:36:34] on fait d'ailleurs on fait pas une confe
+[00:36:36] mais
+[00:36:38] euh je le sais depuis littéralement 4h
+[00:36:41] le 8 décembre on fête les 25 ans de VLC
+[00:36:45] au grand Oh
+[00:36:46] au grand Rex.
+[00:36:47] Au grand Rex.
+[00:36:48] Grandx.
+[00:36:48] Combien de place ?
+[00:36:49] 2500 places.
+[00:36:50] 2500 places. OK.
+[00:36:52] OK. Il y a game. OK.
+[00:36:54] On va voir les vieux de VLC. Les très
+[00:36:55] vieux de VLC.
+[00:36:56] On va voir remettre prement
+[00:36:57] les samosar et tout machin.
+[00:36:58] Les Samos et tout machin.
+[00:37:01] Et normalement si on se débrouille bien,
+[00:37:03] on va réussir à faire
+[00:37:05] une diffusion de la classe américaine
+[00:37:07] restaurée en HD au grand rque.
+[00:37:09] Est-ce que ce sera la version la V la
+[00:37:12] 100A
+[00:37:13] du coup ?
+[00:37:14] Ouais. La vraie 100 A, pas la 99C.
+[00:37:16] Ouais. Wouh !
+[00:37:18] Alors là, là il y a jeu là.
+[00:37:19] Et donc là, enfin, tu vois,
+[00:37:20] est-ce que c'est Samos Var lui-même qui
+[00:37:22] va amener le
+[00:37:23] C'est vrai. Ah c'est cul. Avec
+[00:37:26] un peu avec un peu de chance, on aura
+[00:37:27] Michel Azanavicius qui
+[00:37:29] venir.
+[00:37:30] Ceux qui connaissent pas le lore, allez
+[00:37:31] voir euh le lor sur la classe américaine
+[00:37:34] remasterisé 99C
+[00:37:35] A, enfin C comme A B C
+[00:37:38] et euh et qui l'a fait et pourquoi et
+[00:37:40] tout et donc euh
+[00:37:41] Mais il y a une condition. Ouais, ça
+[00:37:43] c'est que pour les membres de l'assaut.
+[00:37:44] Et comment on fait pour être membre ?
+[00:37:46] Bah faut demander à être membre.
+[00:37:48] Donc faut arriver, faut venir,
+[00:37:49] faut arriver pour demander devenir
+[00:37:51] membre. Comme ça, on peut voir le film
+[00:37:52] parce que c'est une projection privée.
+[00:37:53] Voilà, parce que c'est une projection
+[00:37:54] privée, c'est important. Mais
+[00:37:56] c'est c'est un quel jour de la semaine ?
+[00:37:58] Mardi,
+[00:37:59] soir.
+[00:38:00] Un soir en plus les mecs qui prent
+[00:38:02] Ouais. Mais mais et mais surtout quand
+[00:38:03] tu nous vois par exemple au FDE, donc
+[00:38:05] cette année au Fausdem, tu vois pendant
+[00:38:07] très longtemps, on avait des
+[00:38:09] des roues, tu lances des trucs. En fait,
+[00:38:11] le stand VLC, c'est une attraction quoi.
+[00:38:13] Que, quand on arrive au, enfin tu vois,
+[00:38:14] par exemple en goodies de VLC
+[00:38:17] là j'étais, au au Gsocit là, je suis
+[00:38:19] arrivé, donc j'ai des côes en Lego,
+[00:38:22] j'ai des porte-clés en Lego, j'ai des
+[00:38:24] des porte-clés VLC, j'ai donc j'ai un
+[00:38:26] cône VLC en Lego, j'ai un, j'ai des
+[00:38:29] capsuleurs VLC, j'ai des t-shirts, j'ai
+[00:38:31] des chaussettes VLC,
+[00:38:32] on a un nombre hallucinant de stickers,
+[00:38:35] on a
+[00:38:36] des fausses cartes postales où on a
+[00:38:37] détourné des films qu'on va faire en
+[00:38:39] affiche. Euh, tu as même un truc en 3D,
+[00:38:41] tu sais, tu te mets comme ça et ça fait
+[00:38:42] le cône en 3D. Euh, tu as des cartes à
+[00:38:44] gratter, tu peux gagner des licences de
+[00:38:45] VLC. Et quand tu arrives sur les
+[00:38:48] licences de
+[00:38:50] C'est génial,
+[00:38:51] c'est génial.
+[00:38:51] J'aime beaucoup.
+[00:38:53] Tu dois mettre avec un avec un tampon
+[00:38:55] approuvé par oracle
+[00:38:56] à côté. Tu
+[00:38:57] asas tu as des chapeaux VLC.
+[00:38:59] Pendant très longtemps, on avait une
+[00:39:00] roue, tu fais tourner la roue et en
+[00:39:01] fonction de la roue, tu as le droit à
+[00:39:02] certains goodis, certains goodis. Là, on
+[00:39:05] avait un truc où il fallait il fallait
+[00:39:07] lancer des balles et pour
+[00:39:10] faire un cône et dessiner un cône avec
+[00:39:11] des balles. En fait, c'est très ludique
+[00:39:13] et tant que c'est très ludique, ça va.
+[00:39:15] Comment on dit ?
+[00:39:16] C'est ce qu'on dit vous hein, le stand
+[00:39:17] VLC, c'est le stand du cône et de la
+[00:39:19] déconne.
+[00:39:20] Ouais.
+[00:39:21] Ouais. Ouais. Mais c'est c'est comme ça.
+[00:39:22] Mais
+[00:39:23] mais c'est vrai aussi au CES, tu vois.
+[00:39:24] En fait, on a fait des stands au CES.
+[00:39:26] Euh
+[00:39:28] dur hein quand même hein. Déjà c'est Las
+[00:39:30] Vegas
+[00:39:31] et enfin c'est 100000 personnes et vous
+[00:39:33] arrivez quand même à tenir le
+[00:39:34] bah le premier stand c'était pour les 3
+[00:39:36] milliards de téléchargement de VLC.
+[00:39:37] Euh on est arrivé
+[00:39:39] chaque année ils font un milliard de
+[00:39:40] plus tu sais.
+[00:39:41] Non justement c'est pas tous les an mais
+[00:39:42] c'est à peu près tout. Ouais enfin c'est
+[00:39:43] c'est cyclique mais mais on y allait et
+[00:39:46] en fait
+[00:39:46] attention ça va coûter cher en bande
+[00:39:47] passante tout ça.
+[00:39:48] On est arrivé
+[00:39:50] on avait rien.
+[00:39:52] On avait 10 téléphones
+[00:39:54] c'est tout.
+[00:39:56] Et on est arrivé à Las Vegas, on est
+[00:39:58] allé au
+[00:39:59] home dépôt, donc le le roi Merlin du
+[00:40:00] coin. On a acheté un panneau
+[00:40:03] enfin deux panneaux de 2,50 de haut et
+[00:40:06] puis dans notre Airbnb, on les a découpé
+[00:40:08] à la à la 6 sauteuse. On les a peint, ça
+[00:40:10] fait un énorme, ils ont une si sauteuse
+[00:40:12] de leur
+[00:40:13] alors déjà alors attends attends attends
+[00:40:14] attends. Déjà vous allez à Las Vegas et
+[00:40:16] vous prenez un Airbnb. Bah oui, pour
+[00:40:18] avoir
+[00:40:18] ils veulent vivre hard les mecs parce
+[00:40:20] que le home dépôt de Las Vegas euh
+[00:40:22] connaissant Las Vegas, il est
+[00:40:23] certainement à 30 km
+[00:40:25] sur et donc en fait on a construit un
+[00:40:27] énorme cône de 2,50.
+[00:40:30] On nous a dit qu'on avait pas le droit
+[00:40:31] de faire de bruit.
+[00:40:32] C'était interdit. Donc en fait, on a
+[00:40:34] trouvé un girophare orange. Donc en fait
+[00:40:35] sur tout le salon, tu sais, tu as le
+[00:40:37] girophare qui passe.
+[00:40:37] Bonjour, je m'appelle Jean Bettis Kemp.
+[00:40:39] Je suis centralien promotion 2006. Je
+[00:40:41] suis le président de Vidéolan, le
+[00:40:43] l'association qui gère le projet VLC. On
+[00:40:45] est ici au CES et on présente les 3
+[00:40:48] milliards de téléchargements qui
+[00:40:49] devraient arriver dans 2 ou 3 heures qui
+[00:40:51] fait que VLC c'est le logiciel français
+[00:40:53] le plus utilisé au monde. C'est open
+[00:40:55] source et
+[00:40:57] ici on est pour montrer quelques
+[00:40:58] innovations qu'on a la version VR de
+[00:41:00] VLC, les nouveaux codec, les nouveaux
+[00:41:02] encodeurs qu'on sur lesquels on
+[00:41:03] travaille et la prochaine version de
+[00:41:04] VLC.
+[00:41:05] Et puis il y avait le nombre de
+[00:41:06] téléchargements de VLC qui qui continue
+[00:41:09] et le moment où c'est passé les 3
+[00:41:10] milliards en fait il y a eu un un
+[00:41:12] attroupement de ouf. On est sorti du
+[00:41:14] champagne qu'on avait pas le droit. Vous
+[00:41:15] avez fait en live les 3 milliards en
+[00:41:16] live les 3 milliards.
+[00:41:17]  c'est bien tombé. On a eu de la
+[00:41:19] chance et puis euh
+[00:41:20] c'est comme dans Kickstarter à la fin tu
+[00:41:21] as un mec qui clique tu vois pour
+[00:41:24] franchement on a eu de la chance et tu
+[00:41:25] vois et donc là en fait on a eu un monde
+[00:41:28] de fou quoi sur sur
+[00:41:30] le le boost enfin genre enfin le CES
+[00:41:32] quand même. Ouais c'est c'est pas une
+[00:41:34] en septembre on était à l'IBC euh et
+[00:41:36] donc là c'était une bousse Kyber VLC
+[00:41:38] et on a refait on a utilisé Kyber pour
+[00:41:41] jouer à Cyberpunk sur un PIUM 3.
+[00:41:44] Alors
+[00:41:45] alors
+[00:41:47] parlons-en de la vidéo JB parce que je
+[00:41:49] regarder parce que c'est la démo est
+[00:41:51] incroyable.
+[00:41:51] La démo elle est incroyable. Et
+[00:41:52] toi tu nous fais juste deux petits bouts
+[00:41:54] de souris là et puis c'est fini tu te
+[00:41:55] casses. Et on é Comment ça ?
+[00:41:57] On va mettre la vidéo en
+[00:41:58] Mais surtout sur tu regardes en fait
+[00:42:00] surtout
+[00:42:01] la bousse complète.
+[00:42:03] Ouais c'est une chambre
+[00:42:03] c'est une chambre d'ados des années 90.
+[00:42:06] Il y a des trucs des Yamaha. Il y a des
+[00:42:08] Oui,
+[00:42:09] il y a un G3
+[00:42:11] euh et tu regardes, il y a des vieux
+[00:42:12] posters de Xfil, des trucs Star Trek et
+[00:42:14] cetera et Julien, il allait chiner des
+[00:42:17] trucs
+[00:42:18] euh euh
+[00:42:19] pour faire cette boost et on a gagné le
+[00:42:21] best of boost. Effectivement, tu avais
+[00:42:22] donc un VLC qui qui le dernier VLC qui
+[00:42:24] tournait sur le Mac G3
+[00:42:26] 98
+[00:42:26] et à côté, tu avais donc
+[00:42:28] VLC et donc Kyber qui tournait sur le
+[00:42:31] Pentium 3. Est-ce que Julien il voulait
+[00:42:32] un processeur de 99
+[00:42:34] ? Pas de pinium 4 parce que c'est 2000,
+[00:42:35] c'est triché, faut que ce soit
+[00:42:37] absolument. Voilà.
+[00:42:39] Après vous êtes passé à ça de la de la
+[00:42:41] grandeur, il a fallu prendre le peintium
+[00:42:43] 2, le en slot one. Ça c'est
+[00:42:44] alors le problème c'est que vraiment
+[00:42:45] vraiment le pinium 2 à 400 MHz, c'est
+[00:42:47] vraiment trop court
+[00:42:48] parce que c'est décodage software.
+[00:42:49] Bah oui, là c'est pas d'accélération
+[00:42:50] matérielle.
+[00:42:52] Donc on a d'ailleurs rétrofit un
+[00:42:53] décodeur.
+[00:42:54] Tu aurais pas pu bricoler un truc avec
+[00:42:56] une S3 ou un truc comme ça ?
+[00:42:58] Peut-être mais tu vois déjà c'est
+[00:42:59] fantastique. J'av ça coûte cher la
+[00:43:01] Ouais, ça commence à coûter cher la démo
+[00:43:03] quoi. Mais tu vois donc on a fait ça.
+[00:43:05] Résultat tu as un nombre hallucinant de
+[00:43:07] gens qui viennent. Il y a une année à
+[00:43:08] l'IBC on avait reconstruit une salle de
+[00:43:10] ciné.
+[00:43:12] Donc on avait acheté des feuilles des
+[00:43:13]  mais vous avez des gens qui
+[00:43:14] s'occupent de ça ? C'est
+[00:43:14] non à deux Julien et moi
+[00:43:17] mais toi tu as du temps toi
+[00:43:18] manifestement. Ce que j'allais dire
+[00:43:19] le dimanche entre 22h4 et 22h12.
+[00:43:22] C'est ça parce que parce que tu
+[00:43:23] comprends entre 22h et enf 22h1 et 22h4,
+[00:43:26] je dois faire ma sieste parce que et
+[00:43:28] donc en fait on prend une journée et en
+[00:43:29] une journée on monte le truc. Donc en
+[00:43:30] fait on l'a un peu préparé mais donc là
+[00:43:32] on est arrivé, on a construit une
+[00:43:33] estrade en bois, des clous et cetera. On
+[00:43:36] a mis de la moquette, on avait quatre on
+[00:43:38] avait quatre
+[00:43:40] le Jean-Pierre Moky du stand, tu sais.
+[00:43:42] Moi ce que
+[00:43:43] Mais attends, mais ça on fait ça à
+[00:43:44] chaque fois et c'est hyper cool. À
+[00:43:46] l'IBC, on en a refait une donc c'était
+[00:43:48] pas en janvier là mais c'était en
+[00:43:50] janvier donc 2000
+[00:43:53] 2025. On a fait une bousse
+[00:43:56] VLC avec Julien déguisé en VLC. On
+[00:43:58] faisait des démos
+[00:44:00] notamment du du
+[00:44:02] Ouais, c'est le grand costaud. Ouais.
+[00:44:04] Avec
+[00:44:05] le sous-titrage automatique en en
+[00:44:08] local. on a eu un monde fou. On
+[00:44:10] avait plus de monde que tout le reste
+[00:44:12] de la French. C'est bon. Alors, c'est un
+[00:44:13] peu plus facile mais bon, tu vois, c'est
+[00:44:17] voilà, on rend les trucs assez ludique
+[00:44:18] et d'ailleurs la conf VLC,
+[00:44:21] on fait un jeu la veille tout le temps.
+[00:44:24] On fait une sorte d'énorme
+[00:44:26] euh ça évolué mais c'est une sorte de
+[00:44:27] chasse au trésor. C'est pour
+[00:44:29] on te donne des énigmes
+[00:44:33] dans la ville, tu vois. Là, on était à
+[00:44:34] Rome, donc tuas tu arrives, tu as une
+[00:44:35] donc on te raconte une petite histoire.
+[00:44:37] Donc là, c'était l'histoire de
+[00:44:39] d'un groupe de sorcières empoisonneuses.
+[00:44:42] Ce que tu as partagé dans le Discord à
+[00:44:44] fond en mode jeu de rôle et tout
+[00:44:45] dans le Discord.
+[00:44:46] Exactement. J'ai déposé dans le Discord
+[00:44:47] à la French et donc tu arrives et en
+[00:44:49] fait tu touches. Donc on a distribué
+[00:44:50] avec un papier un peu spécial pour que
+[00:44:52] les gens donc tout le monde touche et
+[00:44:53] tout le monde a le truc dans la main. OK
+[00:44:54] bah vos
+[00:44:55] papier est empoisonné. Vous allez
+[00:44:56] jusqu'à la fin de la journée et donc là
+[00:44:58] en fait tu dois tu as
+[00:45:00] une 25
+[00:45:02] énigmes qui sont faites pour être
+[00:45:04] difficile à trouver.
+[00:45:06] C'est un peu lm proof. Google proof, ça
+[00:45:08] te donne un lieu, tu vas dans un lieu et
+[00:45:10] là on te demande de trouver un truc que
+[00:45:11] personne ne va regarder. Tu vois le le
+[00:45:13] nombre de
+[00:45:15] de enfin on te trouver une grille d'gût
+[00:45:17] et
+[00:45:18] c'est le Devin Code version
+[00:45:20] devine devine Code.
+[00:45:21] Devine Code ou
+[00:45:22] exactement. Et donc on fait ça tous les
+[00:45:23] ans. Donc la la veille de la conférence,
+[00:45:25] on a donc le Community Day. Euh et donc
+[00:45:28] ben là c'était à Rome. Euh, il était
+[00:45:30] très dur, hein! Il y avait... Et à
+[00:45:32] chaque fois tu as,
+[00:45:33] tu as un concours dans le concours,
+[00:45:34] c'est que tu dois répondre. Mais cette
+[00:45:37] année, par exemple, on est... on avait
+[00:45:38] trouvé des,
+[00:45:39] des, euh, des pièces de monnaie du 2e
+[00:45:42] siècle romaine
+[00:45:44] que nous, à la Dremelle, on avait un peu
+[00:45:45] modifié. Alors je vais vous expliquer
+[00:45:47] après pourquoi on les a un peu modifié
+[00:45:48] et on les a caché dans Rome.
+[00:45:51] Mais tu as
+[00:45:52] les cachés dans ils sont ils sont
+[00:45:53] chauds.
+[00:45:54] C'est ce qu'il raconte là. Il a il a il
+[00:45:56] a dramellisé des pièces de Rome du 2e
+[00:45:57] siècle. Il est relou lui.
+[00:45:59] Alors je t'explique pourquoi après. Et
+[00:46:00] donc
+[00:46:00] trésor national
+[00:46:02] tu gagnes. Si tu récupères une pièce, tu
+[00:46:04] gagnes des points bonus.
+[00:46:06] Une fois que tu prends la pièce l'équipe
+[00:46:07] d'après qu'elle arrive bah elle a pas la
+[00:46:09] pièce. Alors pourquoi on est obligé de
+[00:46:10] les Dremel ? L'année dernière on a fait
+[00:46:12] ça. On c'était les VDD à Londres et donc
+[00:46:14] on avait caché trois clés dans Londres.
+[00:46:16] Mais genre tu vois un en dessous de la
+[00:46:17] colonne là tu sais il fallait ouvrir un
+[00:46:19] truc. Il y a des gens qui ont nous qui
+[00:46:20] ont ramené des fausses clés
+[00:46:22] que ils ont racheté. Et en fait, on
+[00:46:23] s'est dit à Rome, c'est trop facile
+[00:46:24] d'acheter des des pièces de monnaie
+[00:46:26] romain du 2e siècle.
+[00:46:27] Bah oui, c'est trop facile.
+[00:46:29] Non,
+[00:46:29] mais si. Bah oui, mais si les les pièces
+[00:46:31] de monnaie du 2e siècle, t'inquiète,
+[00:46:32] c'est vraiment le truc très facile à
+[00:46:34] trouver. Et donc en fait, bah on
+[00:46:35] fait c'est une vraie pièce de monnaie du
+[00:46:37] 2e siècle faite en résine
+[00:46:40] et donc on les a un petit peu modifié
+[00:46:42] pour faire ça. Et tu vois, on a fait on
+[00:46:43] est allé à Tokyo, on avait une carte qui
+[00:46:45] était
+[00:46:46] faite à la Super Mario Bros
+[00:46:48] et en fait c'est moitié un jeu, moitié
+[00:46:50] une découverte de la ville. En fait, on
+[00:46:51] te fait c'est pour les gens de la conf
+[00:46:53] de Vidéolan et de la comité qui
+[00:46:55] connaissent pas. Et si tu fais ça toute
+[00:46:56] la journée, en fait, tu visites en fait
+[00:46:57] toute la ville.
+[00:46:58] Et ben justement, c'est l'occasion de
+[00:47:00] faire le Kempf contre Kempf de cette
+[00:47:01] semaine avec un sujet, les conférences
+[00:47:03] tech. Est-ce qu'il faut y aller ou
+[00:47:04] est-ce qu'il vaut mieux rester chez soi
+[00:47:05] ?
+[00:47:08] Mais c'est génial. Bah c'est de la
+[00:47:10] merde.
+[00:47:17] Les confes en 2026, ça sert plus à rien.
+[00:47:19] Tout est sur YouTube. Il y a des confes
+[00:47:21] sur tout et n'importe quoi. C'est
+[00:47:23] toujours les mêmes gens qui sont en
+[00:47:24] train de parler, toujours des mêmes
+[00:47:25] sujets. Et il y a rien qui avance à part
+[00:47:27] Lia, mais de toute façon des Confia, il
+[00:47:28] y en a 1743 au km². Tu as même pas
+[00:47:30] besoin d'y aller. Tu en vas à une, tu
+[00:47:32] les as toutes vu. Franchement 2026
+[00:47:34] 2026, pourquoi aller à des confes ? Mais
+[00:47:36] vous en avez pas marre d'être des nerdes
+[00:47:38] devant votre écran à rien faire. Il faut
+[00:47:39] sortir, il faut aller voir d'autres
+[00:47:41] humains. Vous allez attendre quoi ? Que
+[00:47:42] autour de vous, il y a que des robots.
+[00:47:43] Il faut aller en conférence. C'est là
+[00:47:45] que vous rencontrez les gens et puis
+[00:47:46] c'est au détour d'une conférence. C'est
+[00:47:47] à la fin d'un taux que vous avez pensé à
+[00:47:49] quelque chose autre, il faut sortir, il
+[00:47:51] faut aller voir. Il y a toujours des
+[00:47:52] trucs sympas qui se passent en conf. Les
+[00:47:54] confes nécessaire, c'est nécessaire à
+[00:47:56] votre vie sociale et c'est nécessaire à
+[00:47:58] l'écosystème. Aller en conf. Bah en fait
+[00:48:00] c'est ça va
+[00:48:02] impressionnant
+[00:48:02] Avec l'exemple de JB, c'est qu'en fait,
+[00:48:03] on a vu des projets, des boîtes, des
+[00:48:06] marques, des entreprises, des start-up
+[00:48:08] qui sont des icônes par leur présence en
+[00:48:09] confis.
+[00:48:10] Je sais que Twiilio, par exemple, ils
+[00:48:12] ont été connus parce qu'ils étaient
+[00:48:13] prêts pour les développeurs, les
+[00:48:14] Acakaton. Tu vois, euh, Stripe, alors
+[00:48:16] ils étaient pas trop sur les stands,
+[00:48:17] mais quand il parlait au con, tout le
+[00:48:18] monde allait écouter. Il y a vraiment
+[00:48:20] des boîtes qui sont devenues des icônes
+[00:48:21] parce qu'elles avaient cet aspect de
+[00:48:23] rapport avec la communauté tu vois. Mais
+[00:48:24] c'est pas facile à faire parce que
+[00:48:27] alors peut-être queil y avait aussi un
+[00:48:28] côté un peu
+[00:48:30] faut l'incarner. Non mais absolument
+[00:48:31] parce que
+[00:48:32] tu vois j'avais été à reinvent
+[00:48:35] il y a 2 ans
+[00:48:36] WS reinvent donc c'est 80000 person
+[00:48:40] grosse conf de
+[00:48:40] c'est la plus grosse confe tech
+[00:48:43] une boîte
+[00:48:43] non part une boîte parce que c'est le
+[00:48:44] gex geitex Dubaï c'est une la plus
+[00:48:46] grosse
+[00:48:47] connue ouais le guitex avec 250000
+[00:48:49] personnes non le geitex Dubaï c'est
+[00:48:51] vraiment
+[00:48:51] j'ai l'impression que c'est un truc à
+[00:48:52] 40000 personnes
+[00:48:53] avant la guerre
+[00:48:54] Ah oui c'est vrai qu'en ce moment j'ai
+[00:48:55] pas très envie d'aller à Dubaï
+[00:48:57] je sais pas comment tu es parce que tu
+[00:48:58] vois là quand j'étais
+[00:49:00] Bah R là je me dis mais où tu organises
+[00:49:02] un truc comme ça pas là parce que bon
+[00:49:03] déjà 80000 personnes mais tu vois par
+[00:49:05] exemple le non à Las Vegas là
+[00:49:08] quand tu vas manger tu vois c'est d'une
+[00:49:10] efficacité tu fais pas tu fais à peine
+[00:49:13] la queue
+[00:49:14] et tu vois il route l'f tu vois que
+[00:49:15] c'est une une logistique qui est quand
+[00:49:16] même
+[00:49:16] c'est les grands hôtel c'est dans le
+[00:49:17] c'est au Venetian c'est au Badiio c'est
+[00:49:20] au c'est dans les grands hôtels qui ont
+[00:49:21] cette sal
+[00:49:22] j'étais j'étais dans l'hôtel de la conf
+[00:49:24] donc c'était dans le Venetian je crois
+[00:49:26] et
+[00:49:27] j'avais
+[00:49:29] presque 20 minutes de marche
+[00:49:31] de la conf à ma chambre. J'étais dans
+[00:49:33] l'hôtel. Voilà, tu vois, ça donne un peu
+[00:49:36] l'échelle du du truc. Donc je me dis à
+[00:49:37] part dans ces endroits entre guillemets
+[00:49:40] alors entre guillemets bien sûr neuf
+[00:49:42] neuf au sens artificiel ou
+[00:49:43] tu vois
+[00:49:44] je mme pas à Paris bah si porte de
+[00:49:46] Versaill por de Versailles quoi il y
+[00:49:47] avait je te dis le web qui faisaiit 10
+[00:49:49] 15000 20000 personnes à un moment ils
+[00:49:51] ils avaient les doc dans 93 là ils
+[00:49:52] étaient un peu là
+[00:49:53] tu imagines 250000 personnes
+[00:49:54] mais il y a que vivateek aujourd'hui
+[00:49:56] tout le port de Versailles qui peut
+[00:49:57] faire ça quoi mais à Las Vegas tous les
+[00:50:00] beaucoup d'hôtel le Mandalei le Mandaly
+[00:50:02] Bay et tout ça ils ont tous
+[00:50:03] ces capacités là pour pour faire des
+[00:50:05] Moi, j'ai un vrai problème avec AWS
+[00:50:07] :reinvent spécifiquement et Windows
+[00:50:09] Build, c'est qu'en fait et euh et
+[00:50:12] d'ailleurs Apple
+[00:50:14] WWDC,
+[00:50:15] c'est qu'en fait tu payes
+[00:50:18] pour aller voir une boîte, tu te vends
+[00:50:20] ces techno
+[00:50:21] et un moment tu es euh là peut-être,
+[00:50:23] peut-être pas quand même.
+[00:50:24] parce qu'ils peuvent
+[00:50:25] je trouve que les gens sont un peu un
+[00:50:27] peu
+[00:50:27] bah dans le cas WWDC,
+[00:50:29] il y a un pour avoir fait tu vois 8 ans
+[00:50:32] non mais de Zenle mais tu as un vrai
+[00:50:35] c'est Presque un
+[00:50:37] pélerinage quoi. Euh
+[00:50:38] ouais mais c'est pas normal. Enfin tu
+[00:50:39] vois je devrais me payer pour que je
+[00:50:40] vienne à ta conf en fait.
+[00:50:41] Ben c'est ce qu'on disait au début de
+[00:50:42] l'épisode. On a trop l'habitude de de
+[00:50:44] pas payer les tickets au conf.
+[00:50:47] Ouais mais quand c'est une grosse boîte
+[00:50:47] parce que là tu vois une conférence sur
+[00:50:49] le Python, bah c'est une conférence sur
+[00:50:51] le Python, tu vois c'est tout le monde
+[00:50:52] là tu vas chez AWS pour apprendre à
+[00:50:54] utiliser les applis les API d'AWS que tu
+[00:50:57] vas te faire facturer. Non mais dis
+[00:50:58] c'est pas ce qu'ils peuvent c'est aussi
+[00:51:00] per ce qu'ils peuvent. Alors ça coûte
+[00:51:01] beaucoup d'argent. Ça coûte beaucoup
+[00:51:02] d'argent mais quand tu peux bah pourquoi
+[00:51:04] tu ferais pas
+[00:51:05] enfin pour pas mal c'est une Ouais
+[00:51:07] presque une structure de alors je sais
+[00:51:09] pas pour WS mais j'avais eu
+[00:51:11] deux trois échos je sais plus quel conf
+[00:51:13] c'était presque bénéficiaire hein pour
+[00:51:15] pas dire très bénéficiaire
+[00:51:16] ça peut, mais c'est du budget marketing.
+[00:51:18] Et la majorité du temps, ils sont
+[00:51:20] plutôt... tu vois la, Dream Force par
+[00:51:21] exemple Dream, Force quand même, la conf
+[00:51:22] de Sales. Force Dream Force à, à la
+[00:51:24] grande époque de Dream Force, tu avais
+[00:51:25] un quart de San Francisco qui était
+[00:51:26] bloqué, tu vois, c'était tout le
+[00:51:28] centreville, tous les hôtels étaient.
+[00:51:29] pris on fait leur énorme pén le
+[00:51:32] tour
+[00:51:33] vraiment bah oui oui. Non mais Dream
+[00:51:35] Force c'était une dinguerie
+[00:51:36] l'autoroute tu te dis bon
+[00:51:39] hein bon c'est très flique tout ce qu'il
+[00:51:41] font tout ce qu'ils font les tours sont
+[00:51:43] phaliques leurs fusé leurs fusées sont
+[00:51:45] pliqu
+[00:51:47] la tour chef grande la plus grande. Non
+[00:51:49] mais comment quelle taille la plus
+[00:51:51] grande. C'était ça le cahier des
+[00:51:52] charges, tu vois. Non mais d'ailleurs
+[00:51:54] moi ça me fait penser en fait il y a
+[00:51:55] aussi les confes qui meurent
+[00:51:57] et ça on en parle pas trop mais je
+[00:51:58] rappelle par exemple dans le jeu vidéo
+[00:52:00] ah le 3
+[00:52:01] il y avait le 3
+[00:52:02] bien sûr
+[00:52:03] qui a complètement
+[00:52:04] disparu
+[00:52:05] le 3 d'Atlanta. Ouais mais non mais tu
+[00:52:07] vois il y a eu un peu ce côté là avec le
+[00:52:08] 3 où
+[00:52:09] ça a été remplacé par chaque on va dire
+[00:52:13] qui fait son truc par Sony Xbox et puis
+[00:52:15] il est resté un truc en Allemagne là
+[00:52:17] Gamescom. Ouais,
+[00:52:18] mais il y a jamais eu rien qui remplacé
+[00:52:20] aux États-Unis.
+[00:52:22] Moi
+[00:52:22] 3 c'était quand même incroyable les
+[00:52:23] annonces et tout.
+[00:52:25] C'était fou. C'était
+[00:52:26] Il y a la vidéo, si tu peux la mettre,
+[00:52:28] il y a une vidéo pour moi iconique quand
+[00:52:29] il y a Final Fantasy 7 Reburse qui sort.
+[00:52:32] Il y a, je sais plus, je crois que
+[00:52:33] c'était, je sais plus quel,
+[00:52:35] quel
+[00:52:36] magazine de jeux vidéos qui avait fait
+[00:52:37] un live dans un truc, et en fait ça, il
+[00:52:40] s'est filmé dans le studio où, où il
+[00:52:41] découvre les annonces, et il y avait
+[00:52:43] genre mais des dingueries sans
+[00:52:44] dinguerie; donc ça finit sur FF7,
+[00:52:46] tu vois, Reburse, tu vois. D3, what are
+[00:52:48] you doing?
+[00:53:07] Et les mecs, ils pètent un câble et
+[00:53:08] tout, ils sont là, ils montent sur la
+[00:53:09] table en mode "Qu'est-ce que c'est que
+[00:53:10] ça ?" et tout. Mais justement c'est que
+[00:53:12] cet attachement à une marque, à un
+[00:53:14] projet, un jeu vidéo, un produit, il y a
+[00:53:16] que les les comicon si on va si on
+[00:53:17] s'éloigne un peu, tu vois. Mais les les
+[00:53:19] demand tu avais tu avais un côté un peu
+[00:53:21] temporel, c'est
+[00:53:22] c'est ça tu savais que ça allait être le
+[00:53:25] moment où il allait avoir des dingueries
+[00:53:27] sur dingueries sur dingueries. Et les
+[00:53:28] conf en général quand elles sont
+[00:53:29] vraiment cool, tu as aussi des goodies
+[00:53:31] un peu cool, tu vois. Euh
+[00:53:32] ouais, après moi j'étais pas le genre à
+[00:53:34] porter
+[00:53:35] pour dormir.
+[00:53:36] Non, mais il y en a il y en a mais
+[00:53:38] Google par exemple. Google IO, ça coûte.
+[00:53:40] Quand tu es pas invité par Google, ça
+[00:53:41] coûte un peu d'argent, mais tu repars
+[00:53:42] quand même avec des goodies, tu
+[00:53:43] en as pour 200 €. Après, tu as les... tu
+[00:53:45] as les... enfin vous avez connu, je
+[00:53:47] pense connaître, toi, les professionnels
+[00:53:48] des goodies: les mecs qui se pointent,
+[00:53:50] ils ont trois sacs blindés, ils disent:«
+[00:53:51] C'est gratuit, c'est bonjour.»
+[00:53:54] qui s'en va et tu et ben tu vois je l'ai
+[00:53:56] vu de mes yeux c'est fantas payer le
+[00:53:58] ticket ça sert à inviter ces gens-là
+[00:54:00] mais c'est incroyable parce que viennent
+[00:54:01] ils prennent tout en stylo tout
+[00:54:04] mais tu vois là dans la vidéo en fait il
+[00:54:06] y a une confe aux US qui s'appelle NAB
+[00:54:09] pour National American Broadcasting et
+[00:54:12] d'année en année ça shink de 20 %.
+[00:54:14] C'était une conf
+[00:54:16] une des plus grosses de Las Vegas,
+[00:54:17] c'était 80000 personnes. Là, c'est
+[00:54:19] descendu quasiment en quelques années
+[00:54:21] post Covid à 45000
+[00:54:23] et on se demande si l'année prochaine ça
+[00:54:24] va encore exister quoi. Et
+[00:54:27] bah tu vois donc en fait il y a quand
+[00:54:28] même aussi des confes qui un moment
+[00:54:30] collapsent sur
+[00:54:31] après dans le cas de Las Vegas il y a
+[00:54:32] moyen que ça remonte parce que
+[00:54:35] je me pose aussi la question c'est qu'en
+[00:54:36] fait là il y a plein de confes à San
+[00:54:37] Francisco qui sont mortes
+[00:54:39] parce qu'il n'arrivent plus à cause de
+[00:54:40] l'IA et à cause de toutes les confiables
+[00:54:42] parce que tu as à San Francisco tu as
+[00:54:43] une confe sur l'IA tous les jours à peu
+[00:54:44] près jours
+[00:54:45] et en fait toutes les autres confes en
+[00:54:47] fait elles ont été poussées dehors parce
+[00:54:48] qu'elles arrivent même plus à trouver
+[00:54:50] des lieux. Heureusement que nous à la
+[00:54:52] French, on parle très rarement d'IA
+[00:54:53] quoi. On a un peu une sorte de bastion
+[00:54:55] de résistance.
+[00:54:55] Non mais le Moscon Hunter, je prend
+[00:54:57] exemple le Mosconter à San Francisco, il
+[00:54:59] y a 4 ans d'attente.
+[00:55:00] 4 ans d'attente.
+[00:55:01] 4 ans d'attente. Donc c'est-à-dire que
+[00:55:03] faut avoir réservé
+[00:55:04] tout le Mosconi ou lequel ?
+[00:55:05] Le Je parle du gros Mosconi là, le
+[00:55:07] comme le WWDC, le F
+[00:55:09] le West. Euh, tu as 4 ans d'attendre
+[00:55:11] donc si tu veux et il faut payer front
+[00:55:12] hein.
+[00:55:13] Mais après, il y a un truc
+[00:55:13] mais donc tu vois si tu as pas 4 ans
+[00:55:14] d'avance c'est pour ça que tu as que les
+[00:55:16] Apple WC
+[00:55:17] truc comme ça.
+[00:55:18] Mais tu vois euh il y a tellement
+[00:55:19] Moi, il y a un truc que, tiens, je me
+[00:55:21] dis... je suis curieux d'avoir ton avis,
+[00:55:22] et euh, et toi aussi JB, en tant que
+[00:55:24] que
+[00:55:25] personne qui va beaucoup dans les
+[00:55:26] confes. Moi, il y a un truc que je peux
+[00:55:27] plus,
+[00:55:28] c'est les, pardon hein, c'est les
+[00:55:30]  d'hôtels américains là, avec
+[00:55:31] leur moquettes.
+[00:55:32] les comptes dans les hôtels. Rien que
+[00:55:34] maintenant je vois les photos, j'ai une
+[00:55:35] sorte de pédalon
+[00:55:39] tu vois. Je suis assis chez moi dans mon
+[00:55:40] lit, j'ai des mal au talon. Alors ce qui
+[00:55:42] se passe c'est que les salles de conf
+[00:55:45] dépasses 1500 2000, tu en as plus
+[00:55:47] beaucoup.
+[00:55:47] Ouais,
+[00:55:48] elles sont souvent très prises.
+[00:55:49] Voilà. Et c'est compliqué d'avoir un
+[00:55:51] lieu qui qui a une une image. À 300 500,
+[00:55:53] tu vois. Nous une fois en Australie, on
+[00:55:54] avait fait une confe dans une ancienne
+[00:55:55] gare désaffectée, tu vois.
+[00:55:57] Donc c'est cool. Tu vois, on avait
+[00:55:58] l'histoire du train, les API, c'est les
+[00:56:00] nouveaux rails, c'est les nouveaux, tu
+[00:56:02] vois, qui connectent les systèmes et
+[00:56:03] tout. Donc tu vois, on avait un
+[00:56:04] historique, tu vois, mais au-dessus de
+[00:56:05] 1500, 2000, tu as que des commentaires
+[00:56:07] des lieux qui sont faits pour ça. Donc
+[00:56:08] je prends exemple ici là, tu vois la la
+[00:56:10] G
+[00:56:11] cette histoire avec la la moquette.
+[00:56:13] Non mais
+[00:56:13] je peux plus la moquette moi.
+[00:56:15] Ben ouais mais c'est parce que alors
+[00:56:16] c'est sûrement pour des raisons
+[00:56:17] pratiques.
+[00:56:18] Non mais je pense qu'il y a une raison
+[00:56:19] hein.
+[00:56:19] Mais il y a des raisons mais en plus
+[00:56:20] elles sont dégueulasses. Elles sont des
+[00:56:22] couleurs des qui tourent coup la tête.
+[00:56:23] Mais en vrai je pense que il y a il y a
+[00:56:25] le côté parce que cheignore les
+[00:56:27] Américains adorent la moquette
+[00:56:29] semblement la plus épaisse possible.
+[00:56:32] Moi je vois l'écosystème là-dedans, tu
+[00:56:34] vois. Je déjà rien que j'y pense. Mais
+[00:56:35] il y aussi un truc particulièrement avec
+[00:56:37] Las Vegas, c'est s cette histoire de tu
+[00:56:39] vois pas la lumière du jour
+[00:56:41] à reinvent. Un moment donné, je suis
+[00:56:43] sorti de la confe et il y avait euh une,
+[00:56:46] une, mais une fenêtre qui devait faire
+[00:56:47] peut-être 20 cm, tu vois, euh 20 cm par
+[00:56:50] 20 ou 20, 30 cm par cm où je voyais
+[00:56:52] dehors pour la première fois depuis
+[00:56:53] genre 3 jours. Je te jure, mec, que j'ai
+[00:56:55] fait une crise d'angoisse quand tu
+[00:56:56] visites.
+[00:56:56] parce que j'ai vu qu'il faisait nuit, je
+[00:56:57] me rend suis rendu compte que je n'avais
+[00:56:59] aucune idée
+[00:57:00] en fait quand il fait enfin comment dire
+[00:57:02] quand tu visites des lieux quand il y a
+[00:57:03] de la lumière du jour, c'est la première
+[00:57:04] chose qu'ils disent. Ils disent regardez
+[00:57:06] la kinote ou la salle de d'expo, elle a
+[00:57:08] la lumière du jour. Ça, c'est
+[00:57:09] extrêmement important parce qu'ils
+[00:57:10] savent que la vraie lumière du jour, la
+[00:57:12] vraie lumière du jour, ils savent que
+[00:57:13] c'est important. Si tu as quelques
+[00:57:14] fenêtres, quelques trucs, ou quand tu as
+[00:57:15] une belle vue, tu vois,
+[00:57:17] bah c'est... ils font ça de manière
+[00:57:18] professionnelle. Et alors, le deuxième
+[00:57:20] truc que j'avais remarqué, alors c'est
+[00:57:21] peut-être une rumeur, c'est que je
+[00:57:23] n'étais pas fatigué, et alors on m'a, on
+[00:57:25] m'a
+[00:57:26] laissé entendre que.
+[00:57:28] il monte voilà il monte un petit peu le
+[00:57:29] l'oxygénation de l'air. Ouais mais ça
+[00:57:31] c'est classique dans les casinos. Mais
+[00:57:32] c'est Las Vegas, c'est pas les confes.
+[00:57:33] Non moi
+[00:57:34] non. Ouais mais mais du coup ils ont une
+[00:57:35] forme de moi si tu veux maintenant j'ai
+[00:57:36] associé dans ma tête, je vois cette
+[00:57:38]  de moquette, je vois tu sais les
+[00:57:40] les trucs à la Ouais, tu vois ce que je
+[00:57:42] veux dire. Ouais.
+[00:57:43] Euh
+[00:57:43] c'est faux truc quoi. Sur DeC les photos
+[00:57:45] tous les jours. Maintenant je veux des
+[00:57:46] photos de Defcon, j'ai du PTSD tu vois.
+[00:57:48] Non moi je vais dire un truc qui me
+[00:57:49] gonfle à l'infini maintenant c'est les
+[00:57:52] tours de coup tu vois c'est des tours de
+[00:57:54] coup
+[00:57:54] qui sont pas réversibles
+[00:57:55] qui
+[00:57:56] s'attachent au centre.
+[00:57:57] Ouais
+[00:57:58] ouais. et du coup toujours du mauvais
+[00:57:59] côté
+[00:58:00] mais à limite si ça tourne c'est pas
+[00:58:01] grave. Donc tu entends, il y a des
+[00:58:02] confes en fait, ils ont imprimé ton nom
+[00:58:04] des deux côtés, mais la plupart des
+[00:58:05] confes de l'autre côté en fait, ils
+[00:58:06] t'ont mis, ils t'ont mis des sponsors ou
+[00:58:08] ton QR code. Et donc en fait, et toi tu
+[00:58:10] te déplaces et une fois sur deux, les
+[00:58:11] gens ils regardent et ils savent pas
+[00:58:12] très bien qui tu es. Et ça tellement
+[00:58:14] d'ailleurs tiens voilà une billion de
+[00:58:15] dollar
+[00:58:16] une sorte de name tag où tu es pas en
+[00:58:18] mode je sais pas si vous arrivez bonjour
+[00:58:20] tu sais les gens il
+[00:58:22] tu sais c'est super c'est les méta glacé
+[00:58:24] ouais mais sais c'est super bizarre tu
+[00:58:25] sais à chaque fois de
+[00:58:26] tu sais tu tu rencontres des gens et tu
+[00:58:28] sais Ah ouais salut tu es déchet
+[00:58:30] ah oui d'accord ouis c'est ça voilà
+[00:58:33] c'est ça le petit coup d'œil en mode
+[00:58:34] le petit coup d'œil il est malaisant
+[00:58:35] quand même. Ouais. Oua.
+[00:58:36] Alors moi un moment, tu sais, j'avais le
+[00:58:38] truc fait par Fausasia là, le
+[00:58:40] euh
+[00:58:41] le tag euh avec un qui un LCD, tu vois.
+[00:58:43] Euh Ah oui, d'acc.
+[00:58:44] Et donc tu as écrit en gros et tu
+[00:58:45] t'écris en gros c'est Jean-Baptiste tu
+[00:58:47] au moins tu es au courant, tuas pas Ah
+[00:58:49] écrit en police 2 là alors que tu es
+[00:58:51] fatigué. Une fois j'étais au
+[00:58:53] au vin Séure 20 venus de Séure donc à
+[00:58:55] l'ACil avaient fait un événement
+[00:58:56] qui s'appelait le Séure de
+[00:58:58] Séure
+[00:58:59] Non, mais et en fait, on avait des bades
+[00:59:01] sans nom,
+[00:59:02] tu sais. Ils ont essayé de faire un
+[00:59:03] truc: le badge a que un badge qui
+[00:59:04] autorisé à rentrer, mais il y avait pas
+[00:59:05] de nom. Et ben, c'est trop bizarre de
+[00:59:07] parler à des gens sans avoir leur badge,
+[00:59:08] sans le nom des gens, sans rien du tout.
+[00:59:09] ben je me demande si c'est pas mieux
+[00:59:10] pour de vra en fait tu sais pas à qui tu
+[00:59:12] t'adresses quoi. Non mais tu vois quand
+[00:59:14] tu veux critiquer tu sais pas
+[00:59:15] tu critiques tout le monde c'est tout
+[00:59:17] tu vois non tu écris tu sais frère tu
+[00:59:20] vois
+[00:59:20] salut frère frère frère Pierre salut
+[00:59:23] Pierre salut Pierre salut Pierre
+[00:59:24] salut Pierre
+[00:59:25] salut Pierre
+[00:59:26] salut Pierre
+[00:59:27] salut Pierre
+[00:59:27] qu'est-ce qu'il dans les confè
+[00:59:29] il y a surtout ça qui me Non mais il y a
+[00:59:31] plein de trucs il y a plein de trucs
+[00:59:33] non c'est cool après
+[00:59:34] non mais vous vous êtes des vétéran moi
+[00:59:36] tu vois c'est genre de truc moi ça me je
+[00:59:37] suis fatigué avant d' all
+[00:59:38] ce qui me fait rire tu fais un programme
+[00:59:39] de malade tu fais une ambiance de malade
+[00:59:42] tu mets de budget dans la nourr de la
+[00:59:44] nourriture comme tu peux, tu vois.
+[00:59:45] Voilà. Mais tu mets des salles, tu mets
+[00:59:47] des vraiment tu fais le gros taf. À la
+[00:59:49] fin, les gens, ils disent programme
+[00:59:50] 9/10, c'est tu demandes les trucs.
+[00:59:51] Programme 9/ 10, ambiance 9/ 10,
+[00:59:53] networking 9/ 10, bouffe 2/ 10. Oui,
+[00:59:56] tu vois. Ensuite, ils mettent lieu 9/
+[00:59:59] 10, mo total
+[01:00:01] 2/ 10
+[01:00:02] parce que la bouffe, tu
+[01:00:03] parce que la bouffe, c'est la bouffe,
+[01:00:05] c'est le truc qui maxe le la note.
+[01:00:07] Ouais, mais là-dessus, franchement
+[01:00:08] reinvent
+[01:00:09] impressionnant.
+[01:00:10] Ouais, ben tu l'as payé hein. Tu
+[01:00:11] pas toi, tu é invité si tu payé. Dernier
+[01:00:13] truc,
+[01:00:14] toi qui m dit, toi qui organise, s'il te
+[01:00:15] plaît, s'il te plaît, me fais pas
+[01:00:18] envoyer mes slides avant
+[01:00:20] parce qu'ils sont fait la dernière
+[01:00:21] seconde, à la dernière seconde en live
+[01:00:22] sur le pist machin et le deuxème le
+[01:00:25] deuxième c'est tout bête, j'aimerais
+[01:00:27] avoir le retour, pas le retour de ce qui
+[01:00:28] est affiché,
+[01:00:29] le presenter là. Voilà, voilà ça pour
+[01:00:31] avoir que je connaisse mon slide.
+[01:00:33] Ouais,
+[01:00:34] ça c'est ça c'est extrêmement dur à
+[01:00:35] obtenir.
+[01:00:36] Ouais. Non
+[01:00:37] contre Kemp
+[01:00:39] non tu
+[01:00:39] utilises un libre office et tu fais
+[01:00:40] majuscule F5 plutôt que d'utiliser tes
+[01:00:42] trucs de majuscule raconte
+[01:00:44] juste te dit quelques conf
+[01:00:45] mais je te donne juste un exemple
+[01:00:47] pourquoi tu les salles de conf c'est
+[01:00:49] 1500 balles le retour donc si tu veux en
+[01:00:50] fait ça ça se peut hein
+[01:00:52] mais donc c'est c'est juste que c'est
+[01:00:53] juste que alors ça dépenda des ça mais
+[01:00:55] c'est quasiment 100 là voilà New York on
+[01:00:58] on paye 100 tu vois le juste le retour
+[01:01:00] le temps le temps
+[01:01:01] c'estàd que l'écran est là
+[01:01:02] mais mais tu payes
+[01:01:04] pay
+[01:01:05] tu payes laure tu payes pas l'écran
+[01:01:06] D'accord. D'accord.
+[01:01:07] Juste pour te donner à New York Convin
+[01:01:09] c'est des voyou mais on travaille plus
+[01:01:11] avec eux. Donc voilà. Mais le temps pour
+[01:01:12] avoir le temps affiché de l'autre côté
+[01:01:14] de la salle c'est 250 par jour. Juste
+[01:01:16] une horloge, tu vois, une horloge machin
+[01:01:18] tu vois. C'est c'est une dinguerie.
+[01:01:21] C'est des oscros. Donc nous on ouvre un
+[01:01:22] PC même si on est pro mais on se dit non
+[01:01:24] pas pas 50 € le temps. Ouais. Puis
+[01:01:25] surtout par
+[01:01:26] on ouvre un PC devant ou un un iPad et
+[01:01:28] on met le temps, tu vois qui truc. Mais
+[01:01:29] est-ce que voilà, c'est vraiment en fait
+[01:01:31] que je fasse ça avec un iPad, un truc
+[01:01:32] pour parce que moi ça sincèrement quand
+[01:01:34] je donne des talks,
+[01:01:35] c'est le premier truc qui m'agace parce
+[01:01:37] que je sais que mon talk au lieu d'être
+[01:01:39] enfin une entre guillemets un show, ça
+[01:01:41] va être
+[01:01:43] comme ça.
+[01:01:44] Non non non non.
+[01:01:45] Ouais ouais, c'est ça.
+[01:01:46] Slide suivant, je redécouvre le Ah oui,
+[01:01:47] merde. Alors, non. Pire, c'est le
+[01:01:49] speaker qui fait qui fait
+[01:01:51] bah oui.
+[01:01:51] Ah non,
+[01:01:52] bah oui.
+[01:01:53] Ah voilà, c'est ça. Non, mais alors qu'
+[01:01:54] font pas grandchose, tu vois, pour que
+[01:01:55] ce soit ludique.
+[01:01:57] L'autre truc qui me saoule aussi dans
+[01:01:59] les comptes. Ouais, je sais, j'arrête
+[01:02:00] les trucs qui me gonflent,
+[01:02:02] c'est les panels.
+[01:02:03] En panel, c'est bien parce que tu te
+[01:02:04] pointes, tu as pas besoin de présenter.
+[01:02:06] Ça c'est les panels. Ça c'est commence à
+[01:02:08] l'overette. Et en vrai, le nombre de
+[01:02:09] panels où on m'invite, il y a
+[01:02:12] trois de réunions de préparation. Ah
+[01:02:13] ouiou
+[01:02:16] et chaque personne déjà
+[01:02:18] sa pourquoi vous savez pourquoi parce
+[01:02:20] que les gens comme vous on les connaît.
+[01:02:21] Moi je moi les speakers je demande pas
+[01:02:23] les slides à l'avance parce que je sais
+[01:02:24] que ça sera fait tr 2 heures avant
+[01:02:26] et encore ou le soir d'avant parce que
+[01:02:29] les mecs ils ont des démos donc ils
+[01:02:30] veulent pas envoyer parce que parfois il
+[01:02:31] y a des enjeux de c de dealité.
+[01:02:33] Le seul truc c'est que les corporates,
+[01:02:36] ils veulent savoir qu'est-ce qu'ils vont
+[01:02:37] parler, ils veulent savoir tout ça. Et
+[01:02:38] donc en fait, dès que dans un panel, tu
+[01:02:39] as un mec un peu d'une banque ou tu as
+[01:02:41] un mec un peu de, et ben en fait, ou de
+[01:02:42] l'État ou machin et, il faut le préparer
+[01:02:44] 10 fois parce qu'ils veulent pas en te
+[01:02:46] dire j'ai enie, c'est son problème à
+[01:02:48] lui, hein. Moi l'intérêt du panel c'est
+[01:02:50] que je me pointe euh justement sans
+[01:02:52] préparer. Moi la préparation c'est une
+[01:02:53] anxiété de malade. Oui, mais eux des
+[01:02:55] fois, ils sont, tu sais, en fait, on se
+[01:02:56] rend pas compte, mais je prends exemple:
+[01:02:57] nous on a une confe sur où il y a
+[01:02:59] beaucoup de gens du monde bancaire à New
+[01:03:00] York,
+[01:03:01] ils nous disent: «Il y a besoin de 3
+[01:03:02] mois pour valider de quoi je vais
+[01:03:03] parler.» Donc en fait, tu dois faire des
+[01:03:05] panels de préparation pour savoir de
+[01:03:06] quoi il va parler ou pas, quoi. Enfin
+[01:03:08] voilà. Donc, écoutez, nous c'était pour
+[01:03:10] faire un point un point sur les confes
+[01:03:11] un peu. Voilà, si vous aimez, si vous
+[01:03:12] allez à des confes, mettez-les dans les
+[01:03:14] commentaires ou dites-nous les confes
+[01:03:15] que vous appréciez
+[01:03:15] et quelles sont les nouvelles confes
+[01:03:16] qu'on connaît pas auquel il faut qu'on a
+[01:03:18] ?
+[01:03:18] Et ben justement, c'est ça qui vont nous
+[01:03:19] c'est ça qu'ils vont nous dire. Voilà,
+[01:03:20] parce que hésitez pas à nous inviter.
+[01:03:22] Alors, on est sélectif mais voilà. On on
+[01:03:25] voudra bien venir à votre conf voilà en
+[01:03:27] mode tourner un truc tourner un truc. Ce
+[01:03:28] que j'aimerais bien savoir c'est des
+[01:03:29] confes où on devrait aller. Mais
+[01:03:31] j'aimerais bien savoir pourquoi.
+[01:03:32] Qu'est-ce qui vous vous fait aller à
+[01:03:33] cette compte ? À part que bon, elle est
+[01:03:35] pas loin. Ouais. À part que euh voilà,
+[01:03:37] il y a aussi un enjeu de région Paris
+[01:03:38] qu'on on adressera dans un autre
+[01:03:39] épisode. Mais euh donc nous, où est-ce
+[01:03:41] qu'on va nous retrouver ? Le 30 novembre
+[01:03:44] entre 11h et 15h, on tournera un épisode
+[01:03:46] à Techrox. Donc ça ça va être cool.
+[01:03:48] Oui monsieur
+[01:03:49] avec un épisode sur un CTO ne devrait
+[01:03:50] pas dire ça ou une CTO ne devrait pas
+[01:03:52] dire ça. Donc on va accueillir plusieurs
+[01:03:53] CTO, on est en train de les regrouper en
+[01:03:56] ce moment qui viendront raconter des
+[01:03:57] anecdotes qu'ils n'ont pas
+[01:03:58] eu le droit de dire à l'époque ou qu'il
+[01:04:00] ne devrai pas dire. Euh voilà le 1 et 2.
+[01:04:03] Donc moi il y a Generation AI, c'est la
+[01:04:04] confia que j'organise donc dans lequel
+[01:04:06] vous serez speaker aussi mais AI for
+[01:04:08] Science avec tous les modèles frontières
+[01:04:10] Mistral Anthopique Open Air et tout ça.
+[01:04:12] Le 2 et 3
+[01:04:13] Digital Résilience Europe ça c'est pour
+[01:04:15] la comp vraiment de résilience numérique
+[01:04:17] dans lequel tu interviens et toi aussi
+[01:04:18] avec
+[01:04:20] Khaled avec sur sur les puces.
+[01:04:22] Le 3 décembre c'est la Conf à la French
+[01:04:24] là toute la journée on est tous ensemble
+[01:04:25] et si vous avez qu'une journée à venir
+[01:04:27] c'est celle-là.
+[01:04:28] Celle-là
+[01:04:28] c'est vraiment celle-là. toutes les
+[01:04:30] surprises euh seront présentes. Une
+[01:04:32] journée de French franco maximisation
+[01:04:34] de la tech de la baguette de la
+[01:04:36] chocolatine
+[01:04:37] du po chocolat au chocolatine. Mais on
+[01:04:38] verra justement
+[01:04:39] attention.
+[01:04:40] Et le 10 décembre on sera à OSXP, on
+[01:04:43] fera le keynote de fin avec un épisode
+[01:04:44] live JB Steve et moi complètement
+[01:04:47] fatigué de la semaine mais justement
+[01:04:50] c'est là qu'on va se lâcher et sans
+[01:04:51] filtre et c'est pour ça qu'on sera
+[01:04:52] là-bas.
+[01:04:53] Et ben écoutez on se retrouve à la
+[01:04:55] semaine prochaine en live. Par contre,
+[01:04:57] ça sera du live là. Je parle plus de se
+[01:04:59] voir en épisode. Là, ça sera du live en
+[01:05:00] vrai
+[01:05:01] pour la conférence à la French. À très
+[01:05:03] vite.
+[01:05:03] Salut. Ciao.
+[01:05:05] Ça, il va être très timé cet épisode,
+[01:05:06] mais c'est pas grave.
+[01:05:07] Et c'est la première fois qu'on s'est
+[01:05:08] fait un peu chambrer sur les
+[01:05:10] sur les titres hein. Oui, oui, c'est
+[01:05:12] vrai.
+[01:05:13] Sur Ram apocalypse là.
+[01:05:14] Non, Ramp Apocalypse non, c'est juste
+[01:05:16] chambre. commente commente ça fait
+[01:05:17] monter l'algo
+[01:05:18] d'ailleurs faut faire gaffe he il y a
+[01:05:19] une fois il écrit au lieu écrit VMware
+[01:05:22] il y a VMW
+[01:05:26] on dirait
+[01:05:27] c'est le war c'est preuve que c'est pas
+[01:05:28] fait par Yeah.
