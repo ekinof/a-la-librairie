@@ -8,7 +8,7 @@ use DateTimeImmutable;
 use Doctrine\ORM\Mapping as ORM;
 
 /**
- * The class that uses this trait implements Timestampable,
+ * The class that uses this trait implements TimestampableInterface,
  * so that TimestampListener sets the dates.
  */
 trait TimestampTrait

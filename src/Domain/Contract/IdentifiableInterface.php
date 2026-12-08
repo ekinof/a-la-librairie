@@ -9,7 +9,7 @@ use Symfony\Component\Uid\Uuid;
 /**
  * UuidTrait provides the method.
  */
-interface Identifiable
+interface IdentifiableInterface
 {
     public function getId(): Uuid;
 }

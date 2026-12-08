@@ -8,7 +8,7 @@ use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Uid\Uuid;
 
 /**
- * The class that uses this trait implements Identifiable
+ * The class that uses this trait implements IdentifiableInterface
  * and sets the id with Uuid::v7() in its constructor.
  */
 trait UuidTrait

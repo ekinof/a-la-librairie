@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace App\Domain\Entity;
 
-use App\Domain\Contract\Identifiable;
-use App\Domain\Contract\Timestampable;
+use App\Domain\Contract\IdentifiableInterface;
+use App\Domain\Contract\TimestampableInterface;
 use App\Domain\Enum\UserRoleEnum;
 use App\Domain\Trait\TimestampTrait;
 use App\Domain\Trait\UuidTrait;
@@ -22,7 +22,7 @@ use Symfony\Component\Uid\Uuid;
 #[ORM\Entity]
 #[ORM\Table(name: 'users')]
 #[ORM\UniqueConstraint(name: 'uniq_users_email', columns: ['email'], options: ['where' => '(deleted_at IS NULL)'])]
-class User implements Identifiable, Timestampable, UserInterface, PasswordAuthenticatedUserInterface
+class User implements IdentifiableInterface, TimestampableInterface, UserInterface, PasswordAuthenticatedUserInterface
 {
     use UuidTrait;
     use TimestampTrait;

@@ -10,7 +10,7 @@ use DateTimeImmutable;
  * TimestampListener sets the dates of the entities that implement this interface.
  * TimestampTrait provides the methods.
  */
-interface Timestampable
+interface TimestampableInterface
 {
     public function markAsCreated(DateTimeImmutable $now): void;
 

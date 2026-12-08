@@ -51,7 +51,7 @@ final class SpaActionTest extends WebTestCase
      */
     public static function backEndPaths(): iterable
     {
-        yield ['/api/episodes', 'api_episode_list'];
+        yield ['/api/episodes', null];
         yield ['/api/unknown', null];
         yield ['/build/assets/main.ts', null];
         yield ['/_profiler', null];

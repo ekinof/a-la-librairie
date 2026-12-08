@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace App\Domain\Entity;
 
-use App\Domain\Contract\Identifiable;
-use App\Domain\Contract\Timestampable;
+use App\Domain\Contract\IdentifiableInterface;
+use App\Domain\Contract\TimestampableInterface;
 use App\Domain\Trait\TimestampTrait;
 use App\Domain\Trait\UuidTrait;
 use Doctrine\ORM\Mapping as ORM;
@@ -13,7 +13,7 @@ use Symfony\Component\Uid\Uuid;
 
 #[ORM\Entity]
 #[ORM\Table(name: 'podcasts')]
-class Podcast implements Identifiable, Timestampable
+class Podcast implements IdentifiableInterface, TimestampableInterface
 {
     use UuidTrait;
     use TimestampTrait;

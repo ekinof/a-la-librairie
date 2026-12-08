@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace App\Application\Episode;
+namespace App\Application\DTO;
 
 use App\Domain\Entity\Episode;
 
 /**
  * The episode as the API returns it. assets/types/episode.ts mirrors this class.
  */
-final readonly class EpisodeView
+final readonly class EpisodeDTO
 {
     public function __construct(
         public string $id,

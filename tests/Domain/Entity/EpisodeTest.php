@@ -72,6 +72,20 @@ final class EpisodeTest extends TestCase
         self::assertCount(0, $episode->getBooks());
     }
 
+    public function testTheCommitHashOfABookIsTheStartOfTheSha1OfTheTitles(): void
+    {
+        $episode = new Episode(
+            new Podcast('À la French', 'https://www.youtube.com/@alafrench'),
+            "On a testé le futur de l'IA Vocale avec Neil Zeghidour",
+            'S01E04',
+            'on-a-teste-le-futur-de-l-ia-vocale-avec-neil-zeghidour',
+            'https://www.youtube.com/watch?v=E5c6gpNI2rY',
+            new \DateTimeImmutable('2026-01-13'),
+        );
+
+        self::assertSame('5c3d1ee', $episode->getCommitHash(new Book('Les Furtifs', 'Alain Damasio')));
+    }
+
     private function createEpisode(): Episode
     {
         return new Episode(

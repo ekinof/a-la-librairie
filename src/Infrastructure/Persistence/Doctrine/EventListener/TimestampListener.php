@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace App\Infrastructure\Persistence\Doctrine\EventListener;
 
-use App\Domain\Contract\Timestampable;
+use App\Domain\Contract\TimestampableInterface;
 use Doctrine\Bundle\DoctrineBundle\Attribute\AsDoctrineListener;
 use Doctrine\ORM\Event\PrePersistEventArgs;
 use Doctrine\ORM\Event\PreUpdateEventArgs;
@@ -24,7 +24,7 @@ final readonly class TimestampListener
     {
         $entity = $args->getObject();
 
-        if ($entity instanceof Timestampable) {
+        if ($entity instanceof TimestampableInterface) {
             $entity->markAsCreated($this->clock->now());
         }
     }
@@ -33,7 +33,7 @@ final readonly class TimestampListener
     {
         $entity = $args->getObject();
 
-        if ($entity instanceof Timestampable) {
+        if ($entity instanceof TimestampableInterface) {
             $entity->markAsUpdated($this->clock->now());
         }
     }

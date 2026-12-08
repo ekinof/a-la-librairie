@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace App\Domain\Entity;
 
-use App\Domain\Contract\Identifiable;
-use App\Domain\Contract\Timestampable;
+use App\Domain\Contract\IdentifiableInterface;
+use App\Domain\Contract\TimestampableInterface;
 use App\Domain\Trait\TimestampTrait;
 use App\Domain\Trait\UuidTrait;
 use DateTimeImmutable;
@@ -24,7 +24,7 @@ use Symfony\Component\Uid\Uuid;
     columns: ['podcast_id', 'short_title'],
     options: ['where' => '(deleted_at IS NULL)'],
 )]
-class Episode implements Identifiable, Timestampable
+class Episode implements IdentifiableInterface, TimestampableInterface
 {
     use UuidTrait;
     use TimestampTrait;
@@ -138,5 +138,14 @@ class Episode implements Identifiable, Timestampable
     public function removeBook(Book $book): void
     {
         $this->books->removeElement($book);
+    }
+
+    /**
+     * The timeline shows each book of the episode as a git commit. The hash depends only on the
+     * two titles, so that it does not change when the fixtures are loaded again with new ids.
+     */
+    public function getCommitHash(Book $book): string
+    {
+        return substr(sha1($this->title . "\n" . $book->getTitle()), 0, 7);
     }
 }

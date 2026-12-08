@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace App\Domain\Entity;
 
-use App\Domain\Contract\Identifiable;
-use App\Domain\Contract\Timestampable;
+use App\Domain\Contract\IdentifiableInterface;
+use App\Domain\Contract\TimestampableInterface;
 use App\Domain\Enum\SpeakerRoleEnum;
 use App\Domain\Trait\TimestampTrait;
 use App\Domain\Trait\UuidTrait;
@@ -14,7 +14,7 @@ use Symfony\Component\Uid\Uuid;
 
 #[ORM\Entity]
 #[ORM\Table(name: 'speakers')]
-class Speaker implements Identifiable, Timestampable
+class Speaker implements IdentifiableInterface, TimestampableInterface
 {
     use UuidTrait;
     use TimestampTrait;
