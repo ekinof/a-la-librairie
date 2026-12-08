@@ -22,7 +22,7 @@ services:
       # The Vite dev server serves the front-end files and the HMR websocket.
       CADDY_SERVER_EXTRA_DIRECTIVES: reverse_proxy /build/* node:5173
       # See https://xdebug.org/docs/all_settings#mode
-      XDEBUG_MODE: "${XDEBUG_MODE:-develop}"
+      XDEBUG_MODE: "${XDEBUG_MODE:-off}"
       APP_ENV: "${APP_ENV:-dev}"
     extra_hosts:
       # Ensure that host.docker.internal is correctly defined on Linux

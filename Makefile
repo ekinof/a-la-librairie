@@ -1,6 +1,7 @@
 # Executables
 DOCKER_COMP = docker compose
-PHP_CONT    = $(DOCKER_COMP) exec php
+# The CI has no TTY: docker compose exec needs -T there. GitHub Actions sets CI=true.
+PHP_CONT    = $(DOCKER_COMP) exec $(if $(CI),-T) php
 PHP         = $(PHP_CONT) php
 COMPOSER    = $(PHP_CONT) composer
 SYMFONY     = $(PHP) bin/console
@@ -10,9 +11,13 @@ PHPCBF      = $(PHP_CONT) vendor/bin/phpcbf
 PHPMD       = $(PHP_CONT) vendor/bin/phpmd
 RECTOR      = $(PHP_CONT) vendor/bin/rector
 ARKITECT    = $(PHP_CONT) vendor/bin/phparkitect
+PARATEST    = $(PHP_CONT) vendor/bin/paratest
+
+# The number of ParaTest processes. Each process uses its own database: app_test1, app_test2...
+PROCESSES  ?= 4
 
 .DEFAULT_GOAL = help
-.PHONY        : help up down composer sf \
+.PHONY        : help up down xdebug.on xdebug.off composer sf test.db test test.coverage \
                 style.phpstan style.phpcs style.phpcs-fix style.phpmd \
                 style.rector style.rector-fix style.arkitect style.check style.fix
 
@@ -26,6 +31,12 @@ up: ## Start the containers
 down: ## Stop the containers
 	@$(DOCKER_COMP) down --remove-orphans
 
+xdebug.on: ## Restart the php container with Xdebug enabled (step debugging and development helpers)
+	@XDEBUG_MODE=develop,debug $(DOCKER_COMP) up --detach --wait php
+
+xdebug.off: ## Restart the php container with Xdebug disabled
+	@XDEBUG_MODE=off $(DOCKER_COMP) up --detach --wait php
+
 ## Composer and Symfony
 composer: ## Run a composer command, e.g. make composer c='req symfony/orm-pack'
 	@$(eval c ?=)
@@ -34,6 +45,21 @@ composer: ## Run a composer command, e.g. make composer c='req symfony/orm-pack'
 sf: ## Run a Symfony console command, e.g. make sf c=about
 	@$(eval c ?=)
 	@$(SYMFONY) $(c)
+
+## Tests
+test.db: ## Create and migrate the test databases: app_test for bin/phpunit, app_test1 to app_testN for ParaTest
+	@$(PHP_CONT) sh -c 'for token in "" $$(seq 1 $(PROCESSES)); do \
+		TEST_TOKEN=$$token php bin/console --env=test doctrine:database:create --if-not-exists --quiet \
+		&& TEST_TOKEN=$$token php bin/console --env=test doctrine:migrations:migrate --no-interaction --quiet \
+		|| exit 1; \
+	done'
+
+test: ## Run the tests in parallel with ParaTest, e.g. make test c='--filter=Book'
+	@$(eval c ?=)
+	@$(PARATEST) --processes=$(PROCESSES) $(c)
+
+test.coverage: ## Generate the code coverage report in var/coverage/
+	@$(DOCKER_COMP) exec $(if $(CI),-T) -e XDEBUG_MODE=coverage php vendor/bin/paratest --processes=$(PROCESSES) --coverage-html=var/coverage
 
 ## Code quality
 style.phpstan: ## Run PHPStan (level 8)
