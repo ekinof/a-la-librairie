@@ -12,14 +12,15 @@ PHPMD       = $(PHP_CONT) vendor/bin/phpmd
 RECTOR      = $(PHP_CONT) vendor/bin/rector
 ARKITECT    = $(PHP_CONT) vendor/bin/phparkitect
 PARATEST    = $(PHP_CONT) vendor/bin/paratest
+NPM         = $(DOCKER_COMP) exec $(if $(CI),-T) node npm
 
 # The number of ParaTest processes. Each process uses its own database: app_test1, app_test2...
 PROCESSES  ?= 4
 
 .DEFAULT_GOAL = help
-.PHONY        : help up down xdebug.on xdebug.off composer sf test.db test test.coverage \
+.PHONY        : help up down xdebug.on xdebug.off composer sf test.db test test.coverage test.js \
                 style.phpstan style.phpcs style.phpcs-fix style.phpmd \
-                style.rector style.rector-fix style.arkitect style.check style.fix
+                style.rector style.rector-fix style.arkitect style.js style.check style.fix
 
 help: ## Show this help
 	@grep -E '(^[a-zA-Z0-9\./_-]+:.*?##.*$$)|(^##)' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}{printf "\033[32m%-20s\033[0m %s\n", $$1, $$2}' | sed -e 's/\[32m##/[33m/'
@@ -61,6 +62,9 @@ test: ## Run the tests in parallel with ParaTest, e.g. make test c='--filter=Boo
 test.coverage: ## Generate the code coverage report in var/coverage/
 	@$(DOCKER_COMP) exec $(if $(CI),-T) -e XDEBUG_MODE=coverage php vendor/bin/paratest --processes=$(PROCESSES) --coverage-html=var/coverage
 
+test.js: ## Run the front-end tests with Vitest
+	@$(NPM) test
+
 ## Code quality
 style.phpstan: ## Run PHPStan (level 8)
 	@$(PHPSTAN) analyse --memory-limit=512M
@@ -82,6 +86,9 @@ style.rector-fix: ## Apply the Rector changes
 
 style.arkitect: ## Check the architecture rules with PHPArkitect
 	@$(ARKITECT) check
+
+style.js: ## Check the TypeScript types of the front end
+	@$(NPM) run type-check
 
 style.check: style.phpstan style.phpcs style.phpmd style.rector style.arkitect ## Run all the checks
 

@@ -6,5 +6,5 @@
             "@/*": ["./assets/*"]
         }
     },
-    "include": ["assets/**/*.ts", "assets/**/*.vue", "vite.config.ts"]
+    "include": ["assets/**/*.ts", "assets/**/*.vue", "tests/js/**/*.ts", "vite.config.ts", "vitest.config.ts"]
 }
