@@ -1,7 +1,10 @@
 name: CI
 
+# A branch other than main gets the CI through its pull request, so that a push doesn't run the jobs twice.
 on:
-  push: ~
+  push:
+    branches:
+      - main
   pull_request: ~
   workflow_dispatch: ~
 

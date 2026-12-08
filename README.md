@@ -103,7 +103,9 @@ See [Debugging with Xdebug](docs/xdebug.md) to configure the IDE.
 
 ### Continuous integration
 
-`.github/workflows/ci.yaml` runs on each push and pull request. The name of a
+`.github/workflows/ci.yaml` runs on each pull request and on each push to `main`.
+A branch without pull request doesn't run it: open a pull request, or start
+the workflow by hand from the Actions tab. The name of a
 back-end job starts with `Symfony:` and its id with `symfony-`. A front-end job
 uses `Vue:` and `vue-`.
 
