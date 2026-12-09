@@ -12,7 +12,7 @@ PHPMD       = $(PHP_CONT) vendor/bin/phpmd
 RECTOR      = $(PHP_CONT) vendor/bin/rector
 ARKITECT    = $(PHP_CONT) vendor/bin/phparkitect
 PARATEST    = $(PHP_CONT) vendor/bin/paratest
-YARN        = $(DOCKER_COMP) exec $(if $(CI),-T) node yarn
+YARN        = $(DOCKER_COMP) exec $(if $(CI),-T) node corepack yarn
 
 # The number of ParaTest processes. Each process uses its own database: app_test1, app_test2...
 PROCESSES  ?= 4

@@ -10,3 +10,24 @@ services:
       APP_SECRET: ${APP_SECRET}
       MERCURE_PUBLISHER_JWT_KEY: ${CADDY_MERCURE_JWT_SECRET}
       MERCURE_SUBSCRIBER_JWT_KEY: ${CADDY_MERCURE_JWT_SECRET}
+      CADDY_GLOBAL_OPTIONS: auto_https off
+    ports: !reset []
+    networks:
+      default: {}
+      web:
+        aliases:
+          - a-la-librairie-web
+
+volumes:
+  # Keep the existing volume names while changing the Compose project from "app".
+  caddy_data:
+    name: app_caddy_data
+  caddy_config:
+    name: app_caddy_config
+  database_data:
+    name: app_database_data
+
+networks:
+  web:
+    external: true
+    name: web

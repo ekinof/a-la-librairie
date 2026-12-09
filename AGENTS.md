@@ -115,7 +115,7 @@ The application can tell what exists:
 - `bin/console debug:config <root key>`: the configuration as resolved;
 - `bin/console debug:router`, `debug:container --env-vars`, `debug:messenger`,
   `debug:event-dispatcher`...;
-- `bin/console lint:container`, `lint:yaml config/`, `lint:twig templates/`: to
+- `bin/console lint:container`, `lint:yaml config/`: to
   catch errors before running;
 - `vendor/symfony/<package>/CHANGELOG.md`: what each version added, deprecated
   or removed. Read the sections of the recent versions before you use a

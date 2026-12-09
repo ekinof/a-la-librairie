@@ -43,7 +43,7 @@ You don't need PHP, Composer or Node.js on your machine: they run in the contain
      `composer install`.
      Each start runs the Doctrine migrations.
    - `database`: PostgreSQL 19.
-   - `node`: the Vite dev server. It runs `yarn install`, then serves the front
+   - `node`: the Vite dev server. It runs `corepack yarn install`, then serves the front
      end with hot reload.
 
 4. Load data. Choose one of the 2 options:
@@ -78,7 +78,7 @@ Stop the containers with `make down`.
 | Run all the code checks | `make style.check` |
 | Fix the code style | `make style.fix` |
 | Add a PHP package | `make composer c='require vendor/package'` |
-| Add a JS package | `docker compose exec node yarn add package` |
+| Add a JS package | `docker compose exec node corepack yarn add package` |
 | Check the TypeScript types | `make style.js` |
 | Read the logs | `docker compose logs -f php` and `var/log/dev.log` |
 
@@ -113,7 +113,7 @@ uses `Vue:` and `vue-`.
   jobs load them, with `.github/actions/start-app`.
 - **Symfony: Doctrine schema** migrates a test database, then runs `doctrine:schema:validate`.
 - **Symfony: Static analysis** runs `composer validate`, the Symfony linters
-  (container, YAML, Twig), PHPStan, PHP_CodeSniffer, PHP Mess Detector, Rector
+  (container and YAML), PHPStan, PHP_CodeSniffer, PHP Mess Detector, Rector
   and PHPArkitect.
 - **Symfony: Tests** runs `make test.db`, then `make test`.
 - **Vue: Static analysis** checks the TypeScript types and builds the front end.
@@ -133,7 +133,7 @@ builds a new image and replaces the container.
 The `Dockerfile` runs these steps, so you don't run them by hand:
 
 1. `composer install --no-dev` from `composer.lock`.
-2. `yarn install --frozen-lockfile` from `yarn.lock`, then `yarn build`, which
+2. `corepack yarn install --immutable` from `yarn.lock`, then `corepack yarn build`, which
    type-checks the Vue code and generates the front end in `public/build/`.
 3. `composer dump-autoload --classmap-authoritative`.
 4. `composer dump-env prod`, which compiles the `.env` files into `.env.local.php`.
@@ -146,10 +146,11 @@ committed on the server is not in the image, except the files that
 
 ### Requirements
 
-- A Linux server with Docker Compose v2.10 or later.
-- A domain name with a DNS `A` record that points to the server. Caddy gets the
-  TLS certificate from Let's Encrypt, which doesn't accept a bare IP address.
-- Ports 80 and 443 open (TCP, and UDP for HTTP/3).
+- Docker Compose v2.24.4 or later.
+- A DNS `A` record for the site domain pointing to the server.
+- The shared `caddy-proxy` project must be running on the `web` Docker network.
+  The proxy owns ports 80 and 443 and handles TLS. The application does not
+  publish host ports.
 
 ### Configure the secrets
 
@@ -159,6 +160,7 @@ secrets in it. Write them in a file outside the repository, for example
 `/etc/a-la-librairie/prod.env`, readable by root only:
 
 ```dotenv
+COMPOSE_PROJECT_NAME=a-la-librairie
 SERVER_NAME=your-domain.example.com
 APP_SECRET=<random value>
 POSTGRES_PASSWORD=<random value>
@@ -167,6 +169,12 @@ CADDY_MERCURE_JWT_SECRET=<random value>
 
 Generate each random value with `openssl rand -hex 32`. Keep a copy of the file
 in a safe place: the database is unreadable without `POSTGRES_PASSWORD`.
+
+The production Compose file keeps the current Docker volumes
+(`app_database_data`, `app_caddy_data` and `app_caddy_config`) when the project
+name changes from `app` to `a-la-librairie`.
+Before the migration, verify these names with `docker volume ls` and make a
+database backup. The old project must be stopped before the new project starts.
 
 To shorten the commands below, define an alias:
 
@@ -183,7 +191,8 @@ alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-
    cd a-la-librairie
    ```
 
-2. Build the image and start the containers:
+2. Make sure the shared proxy is running and the `web` network exists. Build
+   the image and start the containers:
 
    ```console
    dc build --pull
@@ -198,7 +207,14 @@ alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-
    dc exec -T database psql -U app -d app < scripts/import.sql
    ```
 
-4. Open `https://your-domain.example.com`.
+4. Add this route to the proxy Caddyfile, then open
+   `https://your-domain.example.com`:
+
+   ```caddyfile
+   your-domain.example.com {
+       reverse_proxy a-la-librairie-web:80
+   }
+   ```
 
 ### Update
 
@@ -208,7 +224,7 @@ alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-
    git pull --ff-only
    ```
 
-   Never edit files, and never run `composer update` or `yarn install`, on the
+   Never edit files, and never run `composer update` or `corepack yarn install`, on the
    server. A change goes through a commit.
 
 2. Build the new image. This step installs the vendors from `composer.lock`,
@@ -244,6 +260,22 @@ old schema.
 If the image looks stale after a build, build it again without the Docker cache:
 `dc build --pull --no-cache`.
 
+### Rename the existing Compose project
+
+The current production containers use the Compose project name `app`. Before
+pulling the commit that changes the Compose configuration, back up the
+database, verify the existing volume names with `docker volume ls`, and stop
+the old project using its current Compose files:
+
+```console
+dc -p app down
+```
+
+Do not add `-v`. The new production Compose file maps the project to the
+existing `app_*` volumes. Then pull the commit, start the shared proxy, and
+build and start the application under the `a-la-librairie` project name. This
+cutover causes a short interruption.
+
 ### Update the front end only
 
 When a deployment changes only `assets/`, `package.json` or `yarn.lock`,
@@ -258,20 +290,16 @@ dc up --detach --wait
 ```
 
 Docker reuses the layer of the Composer dependencies. The build runs
-`yarn install --frozen-lockfile` again only when `package.json` or `yarn.lock`
-changed, then `yarn build` and the last steps of the `Dockerfile`.
+`corepack yarn install --immutable` again only when `package.json` or `yarn.lock`
+changed, then `corepack yarn build` and the last steps of the `Dockerfile`.
 
 Without Docker:
 
 ```console
 git pull --ff-only
-yarn install --frozen-lockfile
-yarn build
+corepack yarn install --immutable
+corepack yarn build
 ```
-
-Then restart FrankenPHP: its workers keep `public/build/.vite/entrypoints.json`
-in memory, so they would still link the files of the old build. PHP-FPM reads
-the file on each request and needs no restart.
 
 ### Without Docker
 
@@ -281,8 +309,8 @@ same steps by hand, in this order:
 ```console
 git pull --ff-only
 composer install --no-dev --classmap-authoritative --no-interaction
-yarn install --frozen-lockfile
-yarn build
+corepack yarn install --immutable
+corepack yarn build
 composer dump-env prod
 APP_ENV=prod bin/console cache:clear
 APP_ENV=prod bin/console doctrine:migrations:migrate --no-interaction --all-or-nothing

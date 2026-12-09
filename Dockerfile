@@ -93,12 +93,14 @@ FROM node:24-alpine AS node_builder
 
 WORKDIR /app
 
-COPY --link package.json yarn.lock ./
-RUN yarn install --frozen-lockfile --non-interactive
+ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 
-COPY --link tsconfig.json vite.config.ts ./
+COPY --link package.json yarn.lock .yarnrc.yml ./
+RUN corepack yarn install --immutable
+
+COPY --link tsconfig.json vite.config.ts index.html ./
 COPY --link assets assets
-RUN yarn build
+RUN corepack yarn build
 
 # Builder for the prod FrankenPHP image
 FROM frankenphp_base AS frankenphp_prod_builder
