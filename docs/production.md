@@ -76,45 +76,50 @@ Example with Git:
 git clone git@github.com:<username>/<project-name>.git
 ```
 
-Go into the directory containing your project (`<project-name>`),
-and start the app in production mode:
+Go into the directory containing your project (`<project-name>`). Set
+`COMPOSE_PROJECT_NAME=a-la-librairie` in the production environment file.
+The shared `caddy-proxy` project must own ports 80 and 443 and create the
+external Docker network named `web`. The app's FrankenPHP Caddy serves HTTP
+on that network; the shared proxy handles TLS.
 
 ```console
 # Build fresh production image
-docker compose -f compose.yaml -f compose.prod.yaml build --pull --no-cache
+docker compose --env-file /etc/a-la-librairie/prod.env \
+  -f compose.yaml -f compose.prod.yaml build --pull --no-cache
 
 # Start container
-SERVER_NAME=your-domain-name.example.com \
-APP_SECRET=ChangeMe \
-CADDY_MERCURE_JWT_SECRET=ChangeThisMercureHubJWTSecretKey \
-docker compose -f compose.yaml -f compose.prod.yaml up --wait
+docker compose --env-file /etc/a-la-librairie/prod.env \
+  -f compose.yaml -f compose.prod.yaml up --detach --wait
 ```
 
-Be sure to replace `your-domain-name.example.com` with your actual domain name
-and to set the values of `APP_SECRET`, `CADDY_MERCURE_JWT_SECRET`
-to cryptographically secure random values.
+Add this Caddy route in the proxy project. The proxy obtains the TLS
+certificate and serves the site at `https://your-domain-name.example.com`:
 
-Your server is up and running, and a HTTPS certificate has been automatically
-generated for you.
-Go to `https://your-domain-name.example.com` and enjoy!
+```caddyfile
+your-domain-name.example.com {
+    reverse_proxy a-la-librairie-web:80
+}
+```
+
+The production Compose file keeps the existing `app_*` volumes when the
+project changes from `app` to `a-la-librairie`. Before the one-time rename,
+back up the database and verify that the volumes are named
+`app_database_data`, `app_caddy_data` and `app_caddy_config`. Stop the old
+project with its current Compose files before pulling the new configuration:
+
+```console
+docker compose --env-file /etc/a-la-librairie/prod.env \
+  -f compose.yaml -f compose.prod.yaml -p app down
+```
+
+Do not add `-v`. Then pull the new commit, start the proxy, and start the app
+with the updated Compose files. The cutover causes a short interruption.
 
 > [!CAUTION]
 >
 > Docker can have a cache layer, make sure you have the right build
 > for each deployment or rebuild your project with `--no-cache` option
 > to avoid cache issues.
-
-## Disabling HTTPS
-
-Alternatively, if you don't want to expose an HTTPS server but only an HTTP one,
-run the following command:
-
-```console
-SERVER_NAME=:80 \
-APP_SECRET=ChangeMe \
-CADDY_MERCURE_JWT_SECRET=ChangeThisMercureHubJWTSecretKey \
-docker compose -f compose.yaml -f compose.prod.yaml up --wait
-```
 
 ## Deploying on Multiple Nodes
 

@@ -146,10 +146,11 @@ committed on the server is not in the image, except the files that
 
 ### Requirements
 
-- A Linux server with Docker Compose v2.10 or later.
-- A domain name with a DNS `A` record that points to the server. Caddy gets the
-  TLS certificate from Let's Encrypt, which doesn't accept a bare IP address.
-- Ports 80 and 443 open (TCP, and UDP for HTTP/3).
+- Docker Compose v2.24.4 or later.
+- A DNS `A` record for the site domain pointing to the server.
+- The shared `caddy-proxy` project must be running on the `web` Docker network.
+  The proxy owns ports 80 and 443 and handles TLS. The application does not
+  publish host ports.
 
 ### Configure the secrets
 
@@ -159,6 +160,7 @@ secrets in it. Write them in a file outside the repository, for example
 `/etc/a-la-librairie/prod.env`, readable by root only:
 
 ```dotenv
+COMPOSE_PROJECT_NAME=a-la-librairie
 SERVER_NAME=your-domain.example.com
 APP_SECRET=<random value>
 POSTGRES_PASSWORD=<random value>
@@ -167,6 +169,12 @@ CADDY_MERCURE_JWT_SECRET=<random value>
 
 Generate each random value with `openssl rand -hex 32`. Keep a copy of the file
 in a safe place: the database is unreadable without `POSTGRES_PASSWORD`.
+
+The production Compose file keeps the current Docker volumes
+(`app_database_data`, `app_caddy_data` and `app_caddy_config`) when the project
+name changes from `app` to `a-la-librairie`.
+Before the migration, verify these names with `docker volume ls` and make a
+database backup. The old project must be stopped before the new project starts.
 
 To shorten the commands below, define an alias:
 
@@ -183,7 +191,8 @@ alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-
    cd a-la-librairie
    ```
 
-2. Build the image and start the containers:
+2. Make sure the shared proxy is running and the `web` network exists. Build
+   the image and start the containers:
 
    ```console
    dc build --pull
@@ -198,7 +207,14 @@ alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-
    dc exec -T database psql -U app -d app < scripts/import.sql
    ```
 
-4. Open `https://your-domain.example.com`.
+4. Add this route to the proxy Caddyfile, then open
+   `https://your-domain.example.com`:
+
+   ```caddyfile
+   your-domain.example.com {
+       reverse_proxy a-la-librairie-web:80
+   }
+   ```
 
 ### Update
 
@@ -243,6 +259,22 @@ old schema.
 
 If the image looks stale after a build, build it again without the Docker cache:
 `dc build --pull --no-cache`.
+
+### Rename the existing Compose project
+
+The current production containers use the Compose project name `app`. Before
+pulling the commit that changes the Compose configuration, back up the
+database, verify the existing volume names with `docker volume ls`, and stop
+the old project using its current Compose files:
+
+```console
+dc -p app down
+```
+
+Do not add `-v`. The new production Compose file maps the project to the
+existing `app_*` volumes. Then pull the commit, start the shared proxy, and
+build and start the application under the `a-la-librairie` project name. This
+cutover causes a short interruption.
 
 ### Update the front end only
 
