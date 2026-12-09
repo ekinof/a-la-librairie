@@ -140,13 +140,13 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-          cache: npm
-      - name: Install the npm dependencies
-        run: npm ci --no-audit --no-fund
+          cache: yarn
+      - name: Install the Yarn dependencies
+        run: yarn install --frozen-lockfile --non-interactive
       - name: Check the TypeScript types
-        run: npm run type-check
+        run: yarn type-check
       - name: Build the front end
-        run: npx vite build
+        run: yarn vite build
 
   vue-tests:
     name: "Vue: Tests"
@@ -160,8 +160,8 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-          cache: npm
-      - name: Install the npm dependencies
-        run: npm ci --no-audit --no-fund
+          cache: yarn
+      - name: Install the Yarn dependencies
+        run: yarn install --frozen-lockfile --non-interactive
       - name: Run the tests with Vitest
-        run: npm test
+        run: yarn test

@@ -38,6 +38,7 @@ describe('EpisodePage', () => {
             routes: [
                 { path: '/', name: 'timeline', component: { template: '<div />' } },
                 { path: '/episodes/:slug', name: 'episode', component: EpisodePage },
+                { path: '/livres', name: 'books', component: { template: '<div />' } },
             ],
         });
         await router.push('/episodes/a');

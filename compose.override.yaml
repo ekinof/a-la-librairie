@@ -32,7 +32,7 @@ services:
     image: node:24-alpine
     user: "${UID:-1000}:${GID:-1000}"
     working_dir: /app
-    command: sh -c "npm install && npm run dev"
+    command: sh -c "yarn install --frozen-lockfile && yarn dev"
     volumes:
       - ./:/app
     environment:
