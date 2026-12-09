@@ -97,8 +97,6 @@ jobs:
         run: docker compose exec -T php bin/console lint:container
       - name: Lint the YAML files
         run: docker compose exec -T php bin/console lint:yaml config --parse-tags
-      - name: Lint the Twig templates
-        run: docker compose exec -T php bin/console lint:twig templates
       - name: PHPStan
         run: make style.phpstan
       - name: PHP_CodeSniffer
@@ -142,11 +140,11 @@ jobs:
           node-version: 24
           cache: yarn
       - name: Install the Yarn dependencies
-        run: yarn install --frozen-lockfile --non-interactive
+        run: corepack yarn install --immutable
       - name: Check the TypeScript types
-        run: yarn type-check
+        run: corepack yarn type-check
       - name: Build the front end
-        run: yarn vite build
+        run: corepack yarn build
 
   vue-tests:
     name: "Vue: Tests"
@@ -162,6 +160,6 @@ jobs:
           node-version: 24
           cache: yarn
       - name: Install the Yarn dependencies
-        run: yarn install --frozen-lockfile --non-interactive
+        run: corepack yarn install --immutable
       - name: Run the tests with Vitest
-        run: yarn test
+        run: corepack yarn test

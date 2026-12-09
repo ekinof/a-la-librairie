@@ -97,7 +97,7 @@ Without the firewall, this is all you need. To let Claude Code run autonomously,
 ## Symfony Language Server
 
 The dev image ships the [Symfony Language Server](https://github.com/symfony/language-tools) as
-`/usr/local/bin/symfony-lsp`. It knows about routes, services, Twig, translations, environment
+`/usr/local/bin/symfony-lsp`. It knows about routes, services, translations, environment
 variables, Messenger, Security, forms, Doctrine and the rest of the framework, so an agent gets
 real definitions and diagnostics instead of guesses. It complements a general PHP language server
 such as Intelephense, it does not replace it.
@@ -116,7 +116,7 @@ Declare the server in `opencode.json` at the root of the project:
   "lsp": {
     "symfony": {
       "command": ["symfony-lsp"],
-      "extensions": [".php", ".twig", ".yaml", ".yml", ".xml"]
+      "extensions": [".php", ".yaml", ".yml", ".xml"]
     }
   }
 }

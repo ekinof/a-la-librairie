@@ -25,7 +25,7 @@ final class SpaActionTest extends WebTestCase
 
         self::assertResponseIsSuccessful();
         self::assertSelectorExists('#app');
-        self::assertSelectorExists('script[src="/build/assets/app.js"]');
+        self::assertSelectorExists('script[src="/build/assets/main.ts"]');
     }
 
     public function testThePageOfTheBooksExists(): void
