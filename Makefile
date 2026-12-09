@@ -12,7 +12,7 @@ PHPMD       = $(PHP_CONT) vendor/bin/phpmd
 RECTOR      = $(PHP_CONT) vendor/bin/rector
 ARKITECT    = $(PHP_CONT) vendor/bin/phparkitect
 PARATEST    = $(PHP_CONT) vendor/bin/paratest
-NPM         = $(DOCKER_COMP) exec $(if $(CI),-T) node npm
+YARN        = $(DOCKER_COMP) exec $(if $(CI),-T) node yarn
 
 # The number of ParaTest processes. Each process uses its own database: app_test1, app_test2...
 PROCESSES  ?= 4
@@ -63,7 +63,7 @@ test.coverage: ## Generate the code coverage report in var/coverage/
 	@$(DOCKER_COMP) exec $(if $(CI),-T) -e XDEBUG_MODE=coverage php vendor/bin/paratest --processes=$(PROCESSES) --coverage-html=var/coverage
 
 test.js: ## Run the front-end tests with Vitest
-	@$(NPM) test
+	@$(YARN) test
 
 ## Code quality
 style.phpstan: ## Run PHPStan (level 8)
@@ -88,7 +88,7 @@ style.arkitect: ## Check the architecture rules with PHPArkitect
 	@$(ARKITECT) check
 
 style.js: ## Check the TypeScript types of the front end
-	@$(NPM) run type-check
+	@$(YARN) type-check
 
 style.check: style.phpstan style.phpcs style.phpmd style.rector style.arkitect ## Run all the checks
 

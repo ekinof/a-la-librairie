@@ -93,12 +93,12 @@ FROM node:24-alpine AS node_builder
 
 WORKDIR /app
 
-COPY --link package.json package-lock.json ./
-RUN npm ci --no-audit --no-fund
+COPY --link package.json yarn.lock ./
+RUN yarn install --frozen-lockfile --non-interactive
 
 COPY --link tsconfig.json vite.config.ts ./
 COPY --link assets assets
-RUN npm run build
+RUN yarn build
 
 # Builder for the prod FrankenPHP image
 FROM frankenphp_base AS frankenphp_prod_builder
