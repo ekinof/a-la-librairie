@@ -37,11 +37,11 @@ export default {
     timeline: {
         title: 'Le journal des épisodes',
         lead:
-            "La ligne verte, c'est l'émission. Chaque épisode est une étiquette. S'il parle de livres, une branche est ouverte, "
+            "La ligne verte, c'est le podcast À la French. Chaque épisode est une étiquette. S'il parle de livres, une branche est ouverte, "
             + "chaque livre y devient un commit, puis la branche est fusionnée et l'étiquette posée sur le commit de fusion. "
             + "Sans livre, l'étiquette est posée sur main telle quelle, sans nouveau commit.",
         legend: {
-            main: "main · l'émission",
+            main: 'main · le podcast',
             branch: "branche d'épisode",
             tagOnly: 'étiquette seule · sans livre',
         },
@@ -75,7 +75,7 @@ export default {
     },
     books: {
         title: 'Les livres',
-        lead: "Tous les livres évoqués dans l'émission, du plus récent au plus ancien. Sous chaque livre, les épisodes qui en parlent.",
+        lead: "Tous les livres évoqués dans le podcast, du plus récent au plus ancien. Sous chaque livre, les épisodes qui en parlent.",
         count: 'aucun livre | {n} livre · du plus récent au plus ancien | {n} livres · du plus récent au plus ancien',
         citedIn: 'Cité dans',
         loadMore: 'Charger plus de livres',
