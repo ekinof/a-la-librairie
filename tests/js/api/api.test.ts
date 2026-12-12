@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { getBookFilters, searchBooks } from '@/api/books';
+import { searchBooks } from '@/api/books';
 import { getEpisode, searchEpisodes } from '@/api/episodes';
 
 function mockFetch(status: number, body: unknown = {}) {
@@ -53,18 +53,5 @@ describe('searchBooks', () => {
         mockFetch(500);
 
         await expect(searchBooks()).rejects.toThrow('POST /api/books/search returned 500');
-    });
-});
-
-describe('getBookFilters', () => {
-    it('posts the criteria as JSON and returns the types and the tags', async () => {
-        const filters = { types: ['essay'], tags: ['ecology'] };
-        const fetchMock = mockFetch(200, filters);
-
-        await expect(getBookFilters({ type: 'essay', tags: [] })).resolves.toEqual(filters);
-        expect(fetchMock).toHaveBeenCalledWith('/api/books/filters', expect.objectContaining({
-            method: 'POST',
-            body: JSON.stringify({ type: 'essay', tags: [] }),
-        }));
     });
 });

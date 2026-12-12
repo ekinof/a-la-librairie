@@ -1,25 +1,35 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue';
+import { computed, onMounted, ref, useTemplateRef, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { getBookFilters, searchBooks } from '@/api/books';
+import { searchBooks } from '@/api/books';
 import BookCover from '@/components/BookCover.vue';
 import BookFilters from '@/components/BookFilters.vue';
 import { useInfiniteList } from '@/composables/useInfiniteList';
-import type { BookFilters as AvailableFilters, BookTag, BookType } from '@/types/book';
+import type { BookFilters as AvailableFilters, BookPage, BookTag, BookType } from '@/types/book';
 import { shorten } from '@/utils/format';
 
 const PAGE_SIZE = 24;
-// The same delay as the episode search. Clicks on several filters in a row send one search and one
-// request for the filters, so that the client stays under the rate limit of the API.
-const DEBOUNCE_MS = 250;
 
 const { t } = useI18n();
 const sentinel = useTemplateRef<HTMLElement>('sentinel');
 const type = ref<BookType | null>(null);
 const tags = ref<BookTag[]>([]);
-// The types and the tags that still match a book. Null until the first answer: then the filters disable
-// nothing, and the search still works. During a load and after an error, the previous answer stays.
+// The types and the tags that still match a book, from the last answer of the search. Null until the first
+// answer: then the filters disable nothing. After an error, the previous answer stays.
 const available = ref<AvailableFilters | null>(null);
+
+// useInfiniteList ignores the pages of older filters: the same goes for their filters.
+let generation = 0;
+
+async function loadPage(page: number): Promise<BookPage> {
+    const current = generation;
+    const result = await searchBooks({ page, limit: PAGE_SIZE, type: type.value, tags: tags.value });
+    if (current === generation) {
+        available.value = result.filters;
+    }
+
+    return result;
+}
 
 const {
     items: books,
@@ -29,44 +39,16 @@ const {
     hasMore,
     reset,
     loadMore,
-} = useInfiniteList(
-    (page) => searchBooks({ page, limit: PAGE_SIZE, type: type.value, tags: tags.value }),
-    sentinel,
-);
+} = useInfiniteList(loadPage, sentinel);
 
 const countLabel = computed(() => t('books.count', total.value));
 const filtered = computed(() => type.value !== null || tags.value.length > 0);
 
-let filtersGeneration = 0;
-
-// The answer for older filters is ignored when it arrives after the answer for the current ones.
-async function loadFilters(): Promise<void> {
-    const current = ++filtersGeneration;
-    try {
-        const result = await getBookFilters({ type: type.value, tags: tags.value });
-        if (current === filtersGeneration) {
-            available.value = result;
-        }
-    } catch {
-        // The previous answer stays: it is closer to the truth than no answer.
-    }
-}
-
-onMounted(() => {
-    reset();
-    void loadFilters();
-});
-let timer: ReturnType<typeof setTimeout> | undefined;
-
+onMounted(reset);
 watch([type, tags], () => {
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-        reset();
-        void loadFilters();
-    }, DEBOUNCE_MS);
+    generation++;
+    reset();
 });
-
-onBeforeUnmount(() => clearTimeout(timer));
 </script>
 
 <template>

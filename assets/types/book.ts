@@ -1,5 +1,5 @@
 import type { Episode } from '@/types/episode';
-import type { PaginationCriteria } from '@/types/page';
+import type { Page, PaginationCriteria } from '@/types/page';
 
 // Mirrors App\Domain\Enum\BookTypeEnum, in the order of the filters.
 export const BOOK_TYPES = ['essay', 'business', 'science-fiction', 'science', 'manual', 'comic', 'history'] as const;
@@ -52,17 +52,19 @@ export interface CitedBook {
     episodes: Episode[];
 }
 
-// Mirrors App\Application\DTO\BookFiltersPayloadDTO.
-export interface BookFiltersCriteria {
+// Mirrors App\Application\DTO\SearchBooksPayloadDTO. A book must have all the tags.
+export interface BookSearchCriteria extends PaginationCriteria {
     type?: BookType | null;
     tags?: BookTag[];
 }
-
-// Mirrors App\Application\DTO\SearchBooksPayloadDTO. A book must have all the tags.
-export interface BookSearchCriteria extends PaginationCriteria, BookFiltersCriteria {}
 
 // Mirrors App\Application\DTO\BookFiltersDTO: the types and the tags that still match a book.
 export interface BookFilters {
     types: BookType[];
     tags: BookTag[];
+}
+
+// Mirrors App\Application\DTO\BookPageDTO.
+export interface BookPage extends Page<CitedBook> {
+    filters: BookFilters;
 }

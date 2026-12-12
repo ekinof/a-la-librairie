@@ -126,39 +126,70 @@ final class SearchBooksActionTest extends WebTestCase
     }
 
     /**
-     * @param array<string, mixed> $criteria
-     * @param list<string>         $titles
+     * @param array<string, mixed>                          $criteria
+     * @param list<string>                                  $titles
+     * @param array{types: list<string>, tags: list<string>} $filters
      */
     #[DataProvider('filters')]
-    public function testItFiltersByTypeAndByTags(array $criteria, int $total, array $titles): void
+    public function testItFiltersByTypeAndByTags(array $criteria, array $titles, array $filters): void
     {
         $this->createEpisode('S01E01', '2025-09-01', [
             $this->createBook('Les Furtifs', 'Alain Damasio', type: BookTypeEnum::SCIENCE_FICTION, tags: [BookTagEnum::DYSTOPIA]),
             $this->createBook('The Expanse', 'James S. A. Corey', type: BookTypeEnum::SCIENCE_FICTION, tags: [BookTagEnum::SPACE, BookTagEnum::RESOURCES]),
             $this->createBook("L'Âge des low tech", 'Philippe Bihouix', type: BookTypeEnum::ESSAY, tags: [BookTagEnum::LOW_TECH, BookTagEnum::RESOURCES]),
-            $this->createBook('Sans genre', 'Personne'),
+            $this->createBook('Sans genre', 'Personne', tags: [BookTagEnum::WEB]),
         ]);
+        // A book that no episode cites gives no type and no tag.
+        $this->createBook('Jamais cité', 'Personne', type: BookTypeEnum::COMIC, tags: [BookTagEnum::CHESS]);
         $this->entityManager->flush();
 
         $this->client->jsonRequest('POST', '/api/books/search', $criteria);
 
         self::assertResponseIsSuccessful();
         $page = $this->responseData();
-        self::assertSame($total, $page['total']);
+        self::assertSame(\count($titles), $page['total']);
         self::assertSame($titles, array_column($page['items'], 'title'));
+        self::assertSame($filters, $page['filters']);
     }
 
     /**
-     * @return iterable<string, array{array<string, mixed>, int, list<string>}>
+     * The filters are the types and the tags that still match a book. The selected type does not
+     * restrict the types: another type can replace it.
+     *
+     * @return iterable<string, array{array<string, mixed>, list<string>, array{types: list<string>, tags: list<string>}}>
      */
     public static function filters(): iterable
     {
-        yield 'no filter' => [['tags' => []], 4, ["L'Âge des low tech", 'Les Furtifs', 'Sans genre', 'The Expanse']];
-        yield 'a type' => [['type' => 'science-fiction'], 2, ['Les Furtifs', 'The Expanse']];
-        yield 'a tag' => [['tags' => ['resources']], 2, ["L'Âge des low tech", 'The Expanse']];
-        yield 'all the tags' => [['tags' => ['resources', 'space']], 1, ['The Expanse']];
-        yield 'a type and a tag' => [['type' => 'essay', 'tags' => ['resources']], 1, ["L'Âge des low tech"]];
-        yield 'nothing matches' => [['type' => 'essay', 'tags' => ['dystopia']], 0, []];
+        yield 'no filter' => [
+            ['tags' => []],
+            ["L'Âge des low tech", 'Les Furtifs', 'Sans genre', 'The Expanse'],
+            ['types' => ['essay', 'science-fiction'], 'tags' => ['dystopia', 'low-tech', 'resources', 'space', 'web']],
+        ];
+        yield 'a type' => [
+            ['type' => 'science-fiction'],
+            ['Les Furtifs', 'The Expanse'],
+            ['types' => ['essay', 'science-fiction'], 'tags' => ['dystopia', 'resources', 'space']],
+        ];
+        yield 'a tag' => [
+            ['tags' => ['resources']],
+            ["L'Âge des low tech", 'The Expanse'],
+            ['types' => ['essay', 'science-fiction'], 'tags' => ['low-tech', 'resources', 'space']],
+        ];
+        yield 'all the tags' => [
+            ['tags' => ['resources', 'space']],
+            ['The Expanse'],
+            ['types' => ['science-fiction'], 'tags' => ['resources', 'space']],
+        ];
+        yield 'a type and a tag' => [
+            ['type' => 'essay', 'tags' => ['resources']],
+            ["L'Âge des low tech"],
+            ['types' => ['essay', 'science-fiction'], 'tags' => ['low-tech', 'resources']],
+        ];
+        yield 'nothing matches' => [
+            ['type' => 'essay', 'tags' => ['dystopia']],
+            [],
+            ['types' => ['science-fiction'], 'tags' => []],
+        ];
     }
 
     /**
@@ -216,7 +247,7 @@ final class SearchBooksActionTest extends WebTestCase
      */
     private function responseData(): array
     {
-        /** @var array{items: list<array<string, mixed>>, page: int, limit: int, total: int} */
+        /** @var array{items: list<array<string, mixed>>, page: int, limit: int, total: int, filters: array{types: list<string>, tags: list<string>}} */
         return json_decode((string) $this->client->getResponse()->getContent(), true, flags: JSON_THROW_ON_ERROR);
     }
 }

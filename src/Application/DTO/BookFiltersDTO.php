@@ -8,7 +8,8 @@ use App\Domain\Enum\BookTagEnum;
 use App\Domain\Enum\BookTypeEnum;
 
 /**
- * The types and the tags that still match a book. assets/types/book.ts mirrors this class.
+ * The types and the tags that still match a book, among the books that the episodes cite.
+ * assets/types/book.ts mirrors this class.
  */
 final readonly class BookFiltersDTO
 {
