@@ -1,3 +1,4 @@
+import type { BookTag, BookType } from '@/types/book';
 import type { PaginationCriteria } from '@/types/page';
 
 // Mirrors App\Application\DTO\EpisodeDTO.
@@ -24,6 +25,8 @@ export interface Book {
     title: string;
     author: string;
     isbn: string | null;
+    type: BookType | null;
+    tags: BookTag[];
     // The hash that the timeline shows for the book: the start of sha1(episode title + "\n" + book title).
     commitHash: string;
 }

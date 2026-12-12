@@ -24,7 +24,7 @@ final readonly class SearchBooksHandler
      */
     public function __invoke(SearchBooksQuery $query): PageDTO
     {
-        $books = $this->bookRepository->findCited($query->offset(), $query->limit);
+        $books = $this->bookRepository->findCited($query->offset(), $query->limit, $query->type, $query->tags);
         $episodesByBook = $this->episodeRepository->findCitingEpisodes($books);
 
         return new PageDTO(
@@ -37,7 +37,7 @@ final readonly class SearchBooksHandler
             ),
             $query->page,
             $query->limit,
-            $this->bookRepository->countCited(),
+            $this->bookRepository->countCited($query->type, $query->tags),
         );
     }
 }

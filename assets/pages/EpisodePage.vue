@@ -112,8 +112,8 @@ watch(
         <template v-if="episode.books.length > 0">
             <p class="section-prompt">$ git log --oneline main..ep-{{ tagName }}</p>
             <ul class="shelf">
-                <li v-for="(book, index) in episode.books" :key="book.id" class="shelf__item">
-                    <BookCover :title="book.title" :author="book.author" :index="index" />
+                <li v-for="book in episode.books" :key="book.id" class="shelf__item">
+                    <BookCover :title="book.title" :author="book.author" :type="book.type" />
                     <span class="shelf__meta">{{ book.commitHash }}<template v-if="book.isbn"> · ISBN {{ book.isbn }}</template></span>
                 </li>
             </ul>

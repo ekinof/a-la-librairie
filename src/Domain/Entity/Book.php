@@ -6,6 +6,8 @@ namespace App\Domain\Entity;
 
 use App\Domain\Contract\IdentifiableInterface;
 use App\Domain\Contract\TimestampableInterface;
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use App\Domain\Trait\TimestampTrait;
 use App\Domain\Trait\UuidTrait;
 use Doctrine\ORM\Mapping as ORM;
@@ -35,6 +37,11 @@ class Book implements IdentifiableInterface, TimestampableInterface
             new Assert\Isbn(type: Assert\Isbn::ISBN_13),
         ])]
         private ?string $isbn = null,
+        #[ORM\Column(nullable: true, enumType: BookTypeEnum::class)]
+        private ?BookTypeEnum $type = null,
+        /** @var list<BookTagEnum> */
+        #[ORM\Column(type: 'json', enumType: BookTagEnum::class, options: ['jsonb' => true])]
+        private array $tags = [],
         ?Uuid $id = null,
     ) {
         $this->id = $id ?? Uuid::v7();
@@ -55,10 +62,28 @@ class Book implements IdentifiableInterface, TimestampableInterface
         return $this->isbn;
     }
 
-    public function update(string $title, string $author, ?string $isbn): void
+    public function getType(): ?BookTypeEnum
+    {
+        return $this->type;
+    }
+
+    /**
+     * @return list<BookTagEnum>
+     */
+    public function getTags(): array
+    {
+        return $this->tags;
+    }
+
+    /**
+     * @param list<BookTagEnum> $tags
+     */
+    public function update(string $title, string $author, ?string $isbn, ?BookTypeEnum $type, array $tags): void
     {
         $this->title = $title;
         $this->author = $author;
         $this->isbn = $isbn;
+        $this->type = $type;
+        $this->tags = $tags;
     }
 }

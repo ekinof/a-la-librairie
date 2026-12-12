@@ -1,15 +1,25 @@
 <script setup lang="ts">
-import { computed, onMounted, useTemplateRef } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { searchBooks } from '@/api/books';
+import { getBookFilters, searchBooks } from '@/api/books';
 import BookCover from '@/components/BookCover.vue';
+import BookFilters from '@/components/BookFilters.vue';
 import { useInfiniteList } from '@/composables/useInfiniteList';
+import type { BookFilters as AvailableFilters, BookTag, BookType } from '@/types/book';
 import { shorten } from '@/utils/format';
 
 const PAGE_SIZE = 24;
+// The same delay as the episode search. Clicks on several filters in a row send one search and one
+// request for the filters, so that the client stays under the rate limit of the API.
+const DEBOUNCE_MS = 250;
 
 const { t } = useI18n();
 const sentinel = useTemplateRef<HTMLElement>('sentinel');
+const type = ref<BookType | null>(null);
+const tags = ref<BookTag[]>([]);
+// The types and the tags that still match a book. Null until the first answer: then the filters disable
+// nothing, and the search still works. During a load and after an error, the previous answer stays.
+const available = ref<AvailableFilters | null>(null);
 
 const {
     items: books,
@@ -19,11 +29,44 @@ const {
     hasMore,
     reset,
     loadMore,
-} = useInfiniteList((page) => searchBooks({ page, limit: PAGE_SIZE }), sentinel);
+} = useInfiniteList(
+    (page) => searchBooks({ page, limit: PAGE_SIZE, type: type.value, tags: tags.value }),
+    sentinel,
+);
 
 const countLabel = computed(() => t('books.count', total.value));
+const filtered = computed(() => type.value !== null || tags.value.length > 0);
 
-onMounted(reset);
+let filtersGeneration = 0;
+
+// The answer for older filters is ignored when it arrives after the answer for the current ones.
+async function loadFilters(): Promise<void> {
+    const current = ++filtersGeneration;
+    try {
+        const result = await getBookFilters({ type: type.value, tags: tags.value });
+        if (current === filtersGeneration) {
+            available.value = result;
+        }
+    } catch {
+        // The previous answer stays: it is closer to the truth than no answer.
+    }
+}
+
+onMounted(() => {
+    reset();
+    void loadFilters();
+});
+let timer: ReturnType<typeof setTimeout> | undefined;
+
+watch([type, tags], () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+        reset();
+        void loadFilters();
+    }, DEBOUNCE_MS);
+});
+
+onBeforeUnmount(() => clearTimeout(timer));
 </script>
 
 <template>
@@ -35,13 +78,15 @@ onMounted(reset);
         </div>
     </section>
 
+    <BookFilters v-model:type="type" v-model:tags="tags" :available="available" />
+
     <div class="log-status">
         <span>{{ countLabel }}</span>
     </div>
 
     <ul class="shelf shelf--spaced">
-        <li v-for="(book, index) in books" :key="book.id" class="shelf__item">
-            <BookCover :title="book.title" :author="book.author" :index="index" />
+        <li v-for="book in books" :key="book.id" class="shelf__item">
+            <BookCover :title="book.title" :author="book.author" :type="book.type" />
             <div class="cited-in">
                 <h2 class="cited-in__heading">{{ $t('books.citedIn') }}</h2>
                 <ul class="cited-in__list">
@@ -63,7 +108,7 @@ onMounted(reset);
             <button type="button" class="pixel-button" :disabled="loading" @click="loadMore">{{ $t('books.loadMore') }}</button>
         </template>
         <p v-else-if="books.length === 0 && !error">
-            {{ $t('books.empty') }}
+            {{ filtered ? $t('books.emptyFiltered') : $t('books.empty') }}
         </p>
     </div>
 </template>

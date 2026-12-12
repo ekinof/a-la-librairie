@@ -10,6 +10,8 @@ use App\Domain\Entity\Book;
 use App\Domain\Entity\Episode;
 use App\Domain\Entity\Speaker;
 use App\Domain\Entity\User;
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use App\Domain\Enum\SpeakerRoleEnum;
 use App\Domain\Enum\UserRoleEnum;
 use App\Infrastructure\Import\DataImporter;
@@ -82,6 +84,27 @@ final class DataImporterTest extends KernelTestCase
         self::assertSame('Nouveau titre', $this->findEpisode()->getTitle());
     }
 
+    public function testItSetsTheTypeAndTheTagsOfABook(): void
+    {
+        $this->import($this->data());
+
+        $book = $this->findBook('9782253033134');
+        self::assertSame(BookTypeEnum::ESSAY, $book->getType());
+        self::assertSame([BookTagEnum::PHILOSOPHY, BookTagEnum::LANGUAGE], $book->getTags());
+    }
+
+    public function testItUpdatesTheTagsOfABook(): void
+    {
+        $this->import($this->data());
+
+        $data = $this->data();
+        $data['books'][0]['tags'] = [BookTagEnum::LANGUAGE];
+        $report = $this->import($data);
+
+        self::assertSame(['created' => 0, 'updated' => 1], $report->counts['books']);
+        self::assertSame([BookTagEnum::LANGUAGE], $this->findBook('9782253033134')->getTags());
+    }
+
     public function testItUpdatesTheSlugOfTheSameEpisode(): void
     {
         $this->import($this->data());
@@ -107,7 +130,7 @@ final class DataImporterTest extends KernelTestCase
         // Doctrine runs the INSERTs before the UPDATEs: the new book must wait for the old one to free the ISBN.
         $data = $this->data();
         $data['books'][1]['isbn'] = '9782070360420';
-        $data['books'][] = ['id' => '0193a2b4-0000-7000-8000-000000000023', 'title' => 'La Peste', 'author' => 'Albert Camus', 'isbn' => '9782070360024'];
+        $data['books'][] = ['id' => '0193a2b4-0000-7000-8000-000000000023', 'title' => 'La Peste', 'author' => 'Albert Camus', 'isbn' => '9782070360024', 'type' => BookTypeEnum::ESSAY, 'tags' => []];
         $data['episodes'][0]['books'] = ['9782253033134', '9782070360420', '9782070360024'];
         $report = $this->import($data);
 
@@ -224,10 +247,18 @@ final class DataImporterTest extends KernelTestCase
         return $episode;
     }
 
+    private function findBook(string $isbn): Book
+    {
+        $book = $this->entityManager->getRepository(Book::class)->findOneBy(['isbn' => $isbn]);
+        self::assertInstanceOf(Book::class, $book);
+
+        return $book;
+    }
+
     /**
      * @return array{
      *     speakers: list<array{id: string, firstName: string, lastName: string, role: SpeakerRoleEnum, handle: ?string}>,
-     *     books: list<array{id: string, title: string, author: string, isbn: string}>,
+     *     books: list<array{id: string, title: string, author: string, isbn: string, type: BookTypeEnum, tags: list<BookTagEnum>}>,
      *     episodes: list<array{id: string, shortTitle: string, title: string, slug: string, youtubeUrl: string, date: string, location: ?string, speakers: list<string>, books: list<string>}>,
      * }
      */
@@ -239,8 +270,8 @@ final class DataImporterTest extends KernelTestCase
                 ['id' => '0193a2b4-0000-7000-8000-000000000012', 'firstName' => 'John', 'lastName' => 'Smith', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
             ],
             'books' => [
-                ['id' => '0193a2b4-0000-7000-8000-000000000021', 'title' => 'Le Nom de la rose', 'author' => 'Umberto Eco', 'isbn' => '9782253033134'],
-                ['id' => '0193a2b4-0000-7000-8000-000000000022', 'title' => "L'Étranger", 'author' => 'Albert Camus', 'isbn' => '9782070360024'],
+                ['id' => '0193a2b4-0000-7000-8000-000000000021', 'title' => 'Le Nom de la rose', 'author' => 'Umberto Eco', 'isbn' => '9782253033134', 'type' => BookTypeEnum::ESSAY, 'tags' => [BookTagEnum::PHILOSOPHY, BookTagEnum::LANGUAGE]],
+                ['id' => '0193a2b4-0000-7000-8000-000000000022', 'title' => "L'Étranger", 'author' => 'Albert Camus', 'isbn' => '9782070360024', 'type' => BookTypeEnum::ESSAY, 'tags' => [BookTagEnum::PHILOSOPHY]],
             ],
             'episodes' => [
                 [

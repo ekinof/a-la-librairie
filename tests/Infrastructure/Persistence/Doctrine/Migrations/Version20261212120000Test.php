@@ -77,8 +77,8 @@ final class Version20261212120000Test extends KernelTestCase
             VALUES (gen_random_uuid(), 'Jean-Baptiste', 'Kempf', 'owner', '@jbkempf', now(), now());
             INSERT INTO episodes (id, title, short_title, slug, youtube_url, date, location, created_at, updated_at)
             VALUES (gen_random_uuid(), 'Le monde en PLS', 'S01E02', 'le-monde-en-pls-a-cause-du-code', 'https://www.youtube.com/watch?v=J9CWp5AQz5E', '2025-12-19', 'Néon Noir', now(), now());
-            INSERT INTO books (id, title, author, isbn, created_at, updated_at)
-            VALUES (gen_random_uuid(), 'L''Âge de l''accès', 'Jeremy Rifkin', '9782707132901', now(), now());
+            INSERT INTO books (id, title, author, isbn, tags, created_at, updated_at)
+            VALUES (gen_random_uuid(), 'L''Âge de l''accès', 'Jeremy Rifkin', '9782707132901', '[]', now(), now());
             INSERT INTO episode_speakers (episode_id, speaker_id) SELECT e.id, s.id FROM episodes e CROSS JOIN speakers s;
             INSERT INTO episode_books (episode_id, book_id) SELECT e.id, b.id FROM episodes e CROSS JOIN books b;
             SQL);

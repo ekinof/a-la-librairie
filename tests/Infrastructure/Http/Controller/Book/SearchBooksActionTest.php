@@ -6,6 +6,8 @@ namespace App\Tests\Infrastructure\Http\Controller\Book;
 
 use App\Domain\Entity\Book;
 use App\Domain\Entity\Episode;
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use App\Tests\Foundry\Factory\BookFactory;
 use App\Tests\Foundry\Factory\EpisodeFactory;
 use DateTimeImmutable;
@@ -39,7 +41,7 @@ final class SearchBooksActionTest extends WebTestCase
 
     public function testItReturnsTheCitedBooksWithTheirEpisodesTheMostRecentlyCitedFirst(): void
     {
-        $furtifs = $this->createBook('Les Furtifs', 'Alain Damasio', '9782370490742');
+        $furtifs = $this->createBook('Les Furtifs', 'Alain Damasio', '9782370490742', BookTypeEnum::SCIENCE_FICTION, [BookTagEnum::DYSTOPIA]);
         $rifkin = $this->createBook("L'Âge de l'accès", 'Jeremy Rifkin');
         $this->createBook('Jamais cité', 'Personne');
         $this->createEpisode('S01E02', '2025-12-19', [$rifkin]);
@@ -59,6 +61,8 @@ final class SearchBooksActionTest extends WebTestCase
             'title' => 'Les Furtifs',
             'author' => 'Alain Damasio',
             'isbn' => '9782370490742',
+            'type' => 'science-fiction',
+            'tags' => ['dystopia'],
             'episodes' => [
                 [
                     'id' => $s01e04->getId()->toRfc4122(),
@@ -123,6 +127,42 @@ final class SearchBooksActionTest extends WebTestCase
 
     /**
      * @param array<string, mixed> $criteria
+     * @param list<string>         $titles
+     */
+    #[DataProvider('filters')]
+    public function testItFiltersByTypeAndByTags(array $criteria, int $total, array $titles): void
+    {
+        $this->createEpisode('S01E01', '2025-09-01', [
+            $this->createBook('Les Furtifs', 'Alain Damasio', type: BookTypeEnum::SCIENCE_FICTION, tags: [BookTagEnum::DYSTOPIA]),
+            $this->createBook('The Expanse', 'James S. A. Corey', type: BookTypeEnum::SCIENCE_FICTION, tags: [BookTagEnum::SPACE, BookTagEnum::RESOURCES]),
+            $this->createBook("L'Âge des low tech", 'Philippe Bihouix', type: BookTypeEnum::ESSAY, tags: [BookTagEnum::LOW_TECH, BookTagEnum::RESOURCES]),
+            $this->createBook('Sans genre', 'Personne'),
+        ]);
+        $this->entityManager->flush();
+
+        $this->client->jsonRequest('POST', '/api/books/search', $criteria);
+
+        self::assertResponseIsSuccessful();
+        $page = $this->responseData();
+        self::assertSame($total, $page['total']);
+        self::assertSame($titles, array_column($page['items'], 'title'));
+    }
+
+    /**
+     * @return iterable<string, array{array<string, mixed>, int, list<string>}>
+     */
+    public static function filters(): iterable
+    {
+        yield 'no filter' => [['tags' => []], 4, ["L'Âge des low tech", 'Les Furtifs', 'Sans genre', 'The Expanse']];
+        yield 'a type' => [['type' => 'science-fiction'], 2, ['Les Furtifs', 'The Expanse']];
+        yield 'a tag' => [['tags' => ['resources']], 2, ["L'Âge des low tech", 'The Expanse']];
+        yield 'all the tags' => [['tags' => ['resources', 'space']], 1, ['The Expanse']];
+        yield 'a type and a tag' => [['type' => 'essay', 'tags' => ['resources']], 1, ["L'Âge des low tech"]];
+        yield 'nothing matches' => [['type' => 'essay', 'tags' => ['dystopia']], 0, []];
+    }
+
+    /**
+     * @param array<string, mixed> $criteria
      */
     #[DataProvider('invalidCriteria')]
     public function testInvalidCriteriaAreRejected(array $criteria): void
@@ -140,11 +180,17 @@ final class SearchBooksActionTest extends WebTestCase
         yield 'more than 50 items per page' => [['limit' => 51]];
         yield 'page 0' => [['page' => 0]];
         yield 'page whose offset does not fit in an integer' => [['page' => 9_000_000_000_000_000_000]];
+        yield 'an unknown type' => [['type' => 'novel']];
+        yield 'an unknown tag' => [['tags' => ['space', 'cooking']]];
+        yield 'several types' => [['type' => ['essay', 'comic']]];
     }
 
-    private function createBook(string $title, string $author, ?string $isbn = null): Book
+    /**
+     * @param list<BookTagEnum> $tags
+     */
+    private function createBook(string $title, string $author, ?string $isbn = null, ?BookTypeEnum $type = null, array $tags = []): Book
     {
-        return BookFactory::createOne(['title' => $title, 'author' => $author, 'isbn' => $isbn]);
+        return BookFactory::createOne(['title' => $title, 'author' => $author, 'isbn' => $isbn, 'type' => $type, 'tags' => $tags]);
     }
 
     /**

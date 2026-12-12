@@ -7,6 +7,8 @@ namespace App\Infrastructure\Import;
 use App\Domain\Entity\Book;
 use App\Domain\Entity\Episode;
 use App\Domain\Entity\Speaker;
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use App\Domain\Enum\SpeakerRoleEnum;
 use DateTimeImmutable;
 use Doctrine\ORM\EntityManagerInterface;
@@ -29,7 +31,14 @@ use UnexpectedValueException;
  *     role: SpeakerRoleEnum,
  *     handle: ?string,
  * }
- * @phpstan-type BookRow array{id: string, title: string, author: string, isbn: string}
+ * @phpstan-type BookRow array{
+ *     id: string,
+ *     title: string,
+ *     author: string,
+ *     isbn: string,
+ *     type: BookTypeEnum,
+ *     tags: list<BookTagEnum>,
+ * }
  * @phpstan-type EpisodeRow array{
  *     id: string,
  *     shortTitle: string,
@@ -105,7 +114,7 @@ final readonly class DataImporter
         foreach ($books as $row) {
             $book = $existingBooks[$this->normalize($row['id'])] ?? null;
             if (null !== $book && !$book->isDeleted()) {
-                $book->update($row['title'], $row['author'], $row['isbn']);
+                $book->update($row['title'], $row['author'], $row['isbn'], $row['type'], $row['tags']);
                 $this->validate($book);
             }
         }
@@ -130,9 +139,7 @@ final readonly class DataImporter
 
         $booksByIsbn = [];
         foreach ($books as $row) {
-            $booksByIsbn[$row['isbn']] = $existingBooks[$this->normalize($row['id'])] ?? $this->validate($this->persist(
-                new Book($row['title'], $row['author'], $row['isbn'], Uuid::fromString($row['id'])),
-            ));
+            $booksByIsbn[$row['isbn']] = $existingBooks[$this->normalize($row['id'])] ?? $this->createBook($row);
         }
         foreach ($episodes as $row) {
             $episode = $existingEpisodes[$this->normalize($row['id'])] ?? $this->createEpisode($row);
@@ -192,6 +199,21 @@ final readonly class DataImporter
         }
 
         return $book;
+    }
+
+    /**
+     * @param BookRow $row
+     */
+    private function createBook(array $row): Book
+    {
+        return $this->validate($this->persist(new Book(
+            $row['title'],
+            $row['author'],
+            $row['isbn'],
+            $row['type'],
+            $row['tags'],
+            Uuid::fromString($row['id']),
+        )));
     }
 
     /**

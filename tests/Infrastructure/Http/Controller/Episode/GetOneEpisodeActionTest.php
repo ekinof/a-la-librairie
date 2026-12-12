@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Tests\Infrastructure\Http\Controller\Episode;
 
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use App\Domain\Enum\SpeakerRoleEnum;
 use App\Tests\Foundry\Factory\BookFactory;
 use App\Tests\Foundry\Factory\EpisodeFactory;
@@ -59,7 +61,13 @@ final class GetOneEpisodeActionTest extends WebTestCase
             'handle' => null,
         ]);
         $deletedSpeaker = SpeakerFactory::createOne();
-        $book = BookFactory::createOne(['title' => 'Le Nom de la rose', 'author' => 'Umberto Eco', 'isbn' => '9782253033134']);
+        $book = BookFactory::createOne([
+            'title' => 'Le Nom de la rose',
+            'author' => 'Umberto Eco',
+            'isbn' => '9782253033134',
+            'type' => BookTypeEnum::ESSAY,
+            'tags' => [BookTagEnum::PHILOSOPHY, BookTagEnum::LANGUAGE],
+        ]);
         $deletedBook = BookFactory::createOne();
         foreach ([$owner, $guest, $deletedSpeaker] as $speaker) {
             $episode->addSpeaker($speaker);
@@ -104,6 +112,8 @@ final class GetOneEpisodeActionTest extends WebTestCase
                     'title' => 'Le Nom de la rose',
                     'author' => 'Umberto Eco',
                     'isbn' => '9782253033134',
+                    'type' => 'essay',
+                    'tags' => ['philosophy', 'language'],
                     'commitHash' => substr(sha1("Le premier épisode\nLe Nom de la rose"), 0, 7),
                 ],
             ],
