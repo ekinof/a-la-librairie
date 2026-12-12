@@ -9,7 +9,7 @@ use Symfony\Component\Uid\Uuid;
 
 /**
  * The class that uses this trait implements IdentifiableInterface
- * and sets the id with Uuid::v7() in its constructor.
+ * and sets the id in its constructor: the given id, or Uuid::v7().
  */
 trait UuidTrait
 {

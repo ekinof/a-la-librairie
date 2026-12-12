@@ -35,8 +35,9 @@ class Book implements IdentifiableInterface, TimestampableInterface
             new Assert\Isbn(type: Assert\Isbn::ISBN_13),
         ])]
         private ?string $isbn = null,
+        ?Uuid $id = null,
     ) {
-        $this->id = Uuid::v7();
+        $this->id = $id ?? Uuid::v7();
     }
 
     public function getTitle(): string
@@ -52,5 +53,12 @@ class Book implements IdentifiableInterface, TimestampableInterface
     public function getIsbn(): ?string
     {
         return $this->isbn;
+    }
+
+    public function update(string $title, string $author, ?string $isbn): void
+    {
+        $this->title = $title;
+        $this->author = $author;
+        $this->isbn = $isbn;
     }
 }

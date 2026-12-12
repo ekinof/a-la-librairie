@@ -19,7 +19,6 @@ function episode(index: number): EpisodeDetails {
         shortTitle: `S01E${String(index).padStart(2, '0')}`,
         slug: `episode-${index}`,
         date: '2026-01-13',
-        podcast: 'À la French',
         youtubeUrl: 'https://www.youtube.com/watch?v=IoWJFSSDrik',
         location: null,
         speakers: [],

@@ -66,7 +66,6 @@ final class SearchBooksActionTest extends WebTestCase
                     'shortTitle' => 'S01E04',
                     'slug' => 's01e04',
                     'date' => '2026-01-13',
-                    'podcast' => $s01e04->getPodcast()->getName(),
                 ],
             ],
         ], $page['items'][1]);

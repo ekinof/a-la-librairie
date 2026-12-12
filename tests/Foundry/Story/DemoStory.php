@@ -7,7 +7,6 @@ namespace App\Tests\Foundry\Story;
 use App\Domain\Enum\SpeakerRoleEnum;
 use App\Tests\Foundry\Factory\BookFactory;
 use App\Tests\Foundry\Factory\EpisodeFactory;
-use App\Tests\Foundry\Factory\PodcastFactory;
 use App\Tests\Foundry\Factory\SpeakerFactory;
 use App\Tests\Foundry\Factory\UserFactory;
 use DateTimeImmutable;
@@ -33,11 +32,6 @@ final class DemoStory extends Story
             ['firstName' => 'Mehdi', 'lastName' => 'Medjaoui', 'role' => SpeakerRoleEnum::OWNER, 'handle' => '@medjawii'],
             ['firstName' => 'Steeve', 'lastName' => 'Morin', 'role' => SpeakerRoleEnum::OWNER, 'handle' => '@steeve'],
         ])->create();
-
-        $podcast = PodcastFactory::createOne([
-            'name' => 'À la French',
-            'youtubeUrl' => 'https://www.youtube.com/@alafrench',
-        ]);
 
         $neilZeghidour = SpeakerFactory::createOne([
             'firstName' => 'Neil',
@@ -94,7 +88,6 @@ final class DemoStory extends Story
 
         foreach ($episodes as $index => $episode) {
             EpisodeFactory::createOne([
-                'podcast' => $podcast,
                 'title' => $episode['title'],
                 'shortTitle' => sprintf('S01E%02d', $index + 1),
                 'slug' => $episode['slug'],

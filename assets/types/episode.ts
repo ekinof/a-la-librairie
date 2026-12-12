@@ -7,7 +7,6 @@ export interface Episode {
     shortTitle: string;
     slug: string;
     date: string;
-    podcast: string;
 }
 
 // Mirrors App\Application\DTO\SpeakerDTO.

@@ -23,9 +23,8 @@ final readonly class DoctrineEpisodeRepository implements EpisodeRepositoryInter
     {
         /** @var ?Episode */
         return $this->entityManager->createQueryBuilder()
-            ->select('episode', 'podcast', 'speaker', 'book')
+            ->select('episode', 'speaker', 'book')
             ->from(Episode::class, 'episode')
-            ->join('episode.podcast', 'podcast')
             ->leftJoin('episode.speakers', 'speaker')
             ->leftJoin('episode.books', 'book')
             ->where('episode.slug = :slug')
@@ -61,9 +60,8 @@ final readonly class DoctrineEpisodeRepository implements EpisodeRepositoryInter
 
         /** @var list<Episode> */
         return $this->entityManager->createQueryBuilder()
-            ->select('episode', 'podcast', 'speaker', 'book')
+            ->select('episode', 'speaker', 'book')
             ->from(Episode::class, 'episode')
-            ->join('episode.podcast', 'podcast')
             ->leftJoin('episode.speakers', 'speaker')
             ->leftJoin('episode.books', 'book')
             ->where('episode.id IN (:ids)')
@@ -103,9 +101,8 @@ final readonly class DoctrineEpisodeRepository implements EpisodeRepositoryInter
 
         /** @var list<Episode> $episodes */
         $episodes = $this->entityManager->createQueryBuilder()
-            ->select('episode', 'podcast', 'book')
+            ->select('episode', 'book')
             ->from(Episode::class, 'episode')
-            ->join('episode.podcast', 'podcast')
             ->join('episode.books', 'book')
             ->where(sprintf('episode.id IN (%s)', $citing->getDQL()))
             ->andWhere('episode.deletedAt IS NULL')

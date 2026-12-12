@@ -6,7 +6,6 @@ namespace App\Tests\Domain\Entity;
 
 use App\Domain\Entity\Book;
 use App\Domain\Entity\Episode;
-use App\Domain\Entity\Podcast;
 use App\Domain\Entity\Speaker;
 use App\Domain\Enum\SpeakerRoleEnum;
 use PHPUnit\Framework\TestCase;
@@ -21,9 +20,7 @@ final class EpisodeTest extends TestCase
 
     public function testItKeepsItsProperties(): void
     {
-        $podcast = new Podcast('À la librairie', 'https://www.youtube.com/@alalibrairie');
         $episode = new Episode(
-            $podcast,
             'Le premier épisode',
             'S01E01',
             'le-premier-episode',
@@ -32,7 +29,6 @@ final class EpisodeTest extends TestCase
             'Paris',
         );
 
-        self::assertSame($podcast, $episode->getPodcast());
         self::assertSame('Le premier épisode', $episode->getTitle());
         self::assertSame('S01E01', $episode->getShortTitle());
         self::assertSame('le-premier-episode', $episode->getSlug());
@@ -75,7 +71,6 @@ final class EpisodeTest extends TestCase
     public function testTheCommitHashOfABookIsTheStartOfTheSha1OfTheTitles(): void
     {
         $episode = new Episode(
-            new Podcast('À la French', 'https://www.youtube.com/@alafrench'),
             "On a testé le futur de l'IA Vocale avec Neil Zeghidour",
             'S01E04',
             'on-a-teste-le-futur-de-l-ia-vocale-avec-neil-zeghidour',
@@ -89,12 +84,36 @@ final class EpisodeTest extends TestCase
     private function createEpisode(): Episode
     {
         return new Episode(
-            new Podcast('À la librairie', 'https://www.youtube.com/@alalibrairie'),
             'Le premier épisode',
             'S01E01',
             'le-premier-episode',
             'https://www.youtube.com/watch?v=abc',
             new \DateTimeImmutable('2026-12-08'),
         );
+    }
+
+    public function testUpdateChangesTheProperties(): void
+    {
+        $episode = $this->createEpisode();
+
+        $episode->update('Le second épisode', 'S01E02', 'le-second-episode', 'https://www.youtube.com/watch?v=def', new \DateTimeImmutable('2026-12-15'), 'Lyon');
+
+        self::assertSame('Le second épisode', $episode->getTitle());
+        self::assertSame('S01E02', $episode->getShortTitle());
+        self::assertSame('le-second-episode', $episode->getSlug());
+        self::assertSame('https://www.youtube.com/watch?v=def', $episode->getYoutubeUrl());
+        self::assertEquals(new \DateTimeImmutable('2026-12-15'), $episode->getDate());
+        self::assertSame('Lyon', $episode->getLocation());
+    }
+
+    public function testUpdateKeepsTheDateInstanceWhenTheDateIsEqual(): void
+    {
+        // Doctrine compares objects by identity: a new instance with the same value would trigger an UPDATE.
+        $episode = $this->createEpisode();
+        $date = $episode->getDate();
+
+        $episode->update('Le premier épisode', 'S01E01', 'le-premier-episode', 'https://www.youtube.com/watch?v=abc', new \DateTimeImmutable('2026-12-08'), null);
+
+        self::assertSame($date, $episode->getDate());
     }
 }
