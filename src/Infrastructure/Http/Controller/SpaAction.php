@@ -6,6 +6,7 @@ namespace App\Infrastructure\Http\Controller;
 
 use App\Domain\Entity\Episode;
 use App\Domain\Repository\EpisodeRepositoryInterface;
+use LogicException;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\ServiceUnavailableHttpException;
@@ -55,14 +56,11 @@ final readonly class SpaAction
     private function html(): string
     {
         if ('prod' !== $this->environment) {
-            $html = @file_get_contents($this->projectDir . '/index.html');
-            if (false === $html) {
-                throw new ServiceUnavailableHttpException(null, 'The front end entry point is not available.');
-            }
+            $html = $this->read('/index.html', 'The front end entry point is not available.');
 
             $entry = '<script type="module" src="' . self::ENTRY . '"></script>';
             if (!str_contains($html, $entry)) {
-                throw new \LogicException('The Vite entry script is missing from index.html.');
+                throw new LogicException('The Vite entry script is missing from index.html.');
             }
 
             return str_replace(
@@ -73,9 +71,15 @@ final readonly class SpaAction
             );
         }
 
-        $html = @file_get_contents($this->projectDir . '/public/build/index.html');
+        return $this->read('/public/build/index.html', 'The front end is not built: run "corepack yarn build".');
+    }
+
+    private function read(string $file, string $message): string
+    {
+        $path = $this->projectDir . $file;
+        $html = is_file($path) ? file_get_contents($path) : false;
         if (false === $html) {
-            throw new ServiceUnavailableHttpException(null, 'The front end is not built: run "corepack yarn build".');
+            throw new ServiceUnavailableHttpException(null, $message);
         }
 
         return $html;
