@@ -134,6 +134,10 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
+      # setup-node calls yarn to find the cache folder: without Corepack, it gets the global Yarn 1,
+      # which refuses the "packageManager" field of package.json.
+      - name: Enable Corepack
+        run: corepack enable
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
@@ -154,6 +158,10 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
+      # setup-node calls yarn to find the cache folder: without Corepack, it gets the global Yarn 1,
+      # which refuses the "packageManager" field of package.json.
+      - name: Enable Corepack
+        run: corepack enable
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
