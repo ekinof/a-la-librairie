@@ -4,10 +4,11 @@ declare(strict_types=1);
 
 namespace App\Tests\Foundry\Story;
 
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use App\Domain\Enum\SpeakerRoleEnum;
 use App\Tests\Foundry\Factory\BookFactory;
 use App\Tests\Foundry\Factory\EpisodeFactory;
-use App\Tests\Foundry\Factory\PodcastFactory;
 use App\Tests\Foundry\Factory\SpeakerFactory;
 use App\Tests\Foundry\Factory\UserFactory;
 use DateTimeImmutable;
@@ -34,11 +35,6 @@ final class DemoStory extends Story
             ['firstName' => 'Steeve', 'lastName' => 'Morin', 'role' => SpeakerRoleEnum::OWNER, 'handle' => '@steeve'],
         ])->create();
 
-        $podcast = PodcastFactory::createOne([
-            'name' => 'À la French',
-            'youtubeUrl' => 'https://www.youtube.com/@alafrench',
-        ]);
-
         $neilZeghidour = SpeakerFactory::createOne([
             'firstName' => 'Neil',
             'lastName' => 'Zeghidour',
@@ -46,10 +42,24 @@ final class DemoStory extends Story
             'handle' => null,
         ]);
 
-        $ageOfAccess = BookFactory::createOne(['title' => "L'Âge de l'accès", 'author' => 'Jeremy Rifkin', 'isbn' => null]);
-        $lesFurtifs = BookFactory::createOne(['title' => 'Les Furtifs', 'author' => 'Alain Damasio', 'isbn' => null]);
+        $ageOfAccess = BookFactory::createOne([
+            'title' => "L'Âge de l'accès",
+            'author' => 'Jeremy Rifkin',
+            'isbn' => null,
+            'type' => BookTypeEnum::BUSINESS,
+            'tags' => [BookTagEnum::DIGITAL_ECONOMY],
+        ]);
+        $lesFurtifs = BookFactory::createOne([
+            'title' => 'Les Furtifs',
+            'author' => 'Alain Damasio',
+            'isbn' => null,
+            'type' => BookTypeEnum::SCIENCE_FICTION,
+            'tags' => [BookTagEnum::DYSTOPIA],
+        ]);
         $continuousApiManagement = BookFactory::new()->with([
             'author' => 'Mehdi Medjaoui, Erik Wilde, Ronnie Mitra, Mike Amundsen',
+            'type' => BookTypeEnum::MANUAL,
+            'tags' => [BookTagEnum::API, BookTagEnum::SOFTWARE_ARCHITECTURE],
         ])->sequence([
             ['title' => 'Continuous API Management', 'isbn' => '9781492043553'],
             ['title' => 'Continuous API Management, 2nd Edition', 'isbn' => '9781098103521'],
@@ -94,7 +104,6 @@ final class DemoStory extends Story
 
         foreach ($episodes as $index => $episode) {
             EpisodeFactory::createOne([
-                'podcast' => $podcast,
                 'title' => $episode['title'],
                 'shortTitle' => sprintf('S01E%02d', $index + 1),
                 'slug' => $episode['slug'],

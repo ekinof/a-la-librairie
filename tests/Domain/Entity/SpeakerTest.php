@@ -34,4 +34,16 @@ final class SpeakerTest extends TestCase
         self::assertSame(SpeakerRoleEnum::OWNER, $speaker->getRole());
         self::assertSame('@janedoe', $speaker->getHandle());
     }
+
+    public function testUpdateChangesTheProperties(): void
+    {
+        $speaker = new Speaker('Jane', 'Doe', SpeakerRoleEnum::GUEST);
+
+        $speaker->update('Janet', 'Doherty', SpeakerRoleEnum::OWNER, '@jane');
+
+        self::assertSame('Janet', $speaker->getFirstName());
+        self::assertSame('Doherty', $speaker->getLastName());
+        self::assertSame(SpeakerRoleEnum::OWNER, $speaker->getRole());
+        self::assertSame('@jane', $speaker->getHandle());
+    }
 }

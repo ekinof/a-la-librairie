@@ -18,6 +18,9 @@ doctrine:
             App:
                 dir: '%kernel.project_dir%/src/Domain/Entity'
                 prefix: 'App\Domain\Entity'
+        dql:
+            string_functions:
+                JSONB_CONTAINS: App\Infrastructure\Persistence\Doctrine\Dql\JsonbContainsFunction
 
 when@test:
     doctrine:

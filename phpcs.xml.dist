@@ -23,6 +23,11 @@
     <rule ref="SlevomatCodingStandard.Namespaces.AlphabeticallySortedUses"/>
     <rule ref="SlevomatCodingStandard.Classes.ClassStructure"/>
 
+    <!-- One row of data per line, with titles longer than a line. -->
+    <rule ref="Generic.Files.LineLength">
+        <exclude-pattern>src/Infrastructure/Import/Data/</exclude-pattern>
+    </rule>
+
     <file>bin/</file>
     <file>config/</file>
     <file>public/</file>

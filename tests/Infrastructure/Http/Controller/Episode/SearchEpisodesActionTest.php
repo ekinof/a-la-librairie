@@ -5,10 +5,8 @@ declare(strict_types=1);
 namespace App\Tests\Infrastructure\Http\Controller\Episode;
 
 use App\Domain\Entity\Episode;
-use App\Domain\Entity\Podcast;
 use App\Tests\Foundry\Factory\BookFactory;
 use App\Tests\Foundry\Factory\EpisodeFactory;
-use App\Tests\Foundry\Factory\PodcastFactory;
 use DateTimeImmutable;
 use Doctrine\ORM\EntityManagerInterface;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -40,10 +38,9 @@ final class SearchEpisodesActionTest extends WebTestCase
 
     public function testWithoutCriteriaItReturnsTheFirstPageOfTheEpisodesThatAreNotDeleted(): void
     {
-        $podcast = PodcastFactory::createOne(['name' => 'À la French']);
-        $this->createEpisode('Le premier épisode', 'S01E01', '2025-09-01', $podcast);
-        $this->createEpisode('Le deuxième épisode', 'S01E02', '2025-10-01', $podcast, 'https://www.youtube.com/watch?v=abcdefghijk');
-        $deleted = $this->createEpisode('Un épisode supprimé', 'S01E03', '2025-11-01', $podcast);
+        $this->createEpisode('Le premier épisode', 'S01E01', '2025-09-01');
+        $this->createEpisode('Le deuxième épisode', 'S01E02', '2025-10-01', 'https://www.youtube.com/watch?v=abcdefghijk');
+        $deleted = $this->createEpisode('Un épisode supprimé', 'S01E03', '2025-11-01');
         $deleted->delete(new DateTimeImmutable());
         $this->entityManager->flush();
 
@@ -60,7 +57,6 @@ final class SearchEpisodesActionTest extends WebTestCase
             'shortTitle' => 'S01E02',
             'slug' => 's01e02',
             'date' => '2025-10-01',
-            'podcast' => 'À la French',
             'youtubeUrl' => 'https://www.youtube.com/watch?v=abcdefghijk',
             'location' => null,
             'speakers' => [],
@@ -199,11 +195,9 @@ final class SearchEpisodesActionTest extends WebTestCase
         string $title,
         string $shortTitle,
         string $date,
-        ?Podcast $podcast = null,
         ?string $youtubeUrl = null,
     ): Episode {
         $attributes = [
-            'podcast' => $podcast ?? PodcastFactory::new(),
             'title' => $title,
             'shortTitle' => $shortTitle,
             'slug' => strtolower($shortTitle),

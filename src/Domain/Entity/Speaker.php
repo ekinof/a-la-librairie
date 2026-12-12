@@ -28,8 +28,9 @@ class Speaker implements IdentifiableInterface, TimestampableInterface
         private SpeakerRoleEnum $role,
         #[ORM\Column(nullable: true)]
         private ?string $handle = null,
+        ?Uuid $id = null,
     ) {
-        $this->id = Uuid::v7();
+        $this->id = $id ?? Uuid::v7();
     }
 
     public function getFirstName(): string
@@ -50,5 +51,13 @@ class Speaker implements IdentifiableInterface, TimestampableInterface
     public function getHandle(): ?string
     {
         return $this->handle;
+    }
+
+    public function update(string $firstName, string $lastName, SpeakerRoleEnum $role, ?string $handle): void
+    {
+        $this->firstName = $firstName;
+        $this->lastName = $lastName;
+        $this->role = $role;
+        $this->handle = $handle;
     }
 }

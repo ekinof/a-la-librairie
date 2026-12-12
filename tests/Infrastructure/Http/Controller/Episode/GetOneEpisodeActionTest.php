@@ -4,10 +4,11 @@ declare(strict_types=1);
 
 namespace App\Tests\Infrastructure\Http\Controller\Episode;
 
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use App\Domain\Enum\SpeakerRoleEnum;
 use App\Tests\Foundry\Factory\BookFactory;
 use App\Tests\Foundry\Factory\EpisodeFactory;
-use App\Tests\Foundry\Factory\PodcastFactory;
 use App\Tests\Foundry\Factory\SpeakerFactory;
 use DateTimeImmutable;
 use Doctrine\ORM\EntityManagerInterface;
@@ -40,7 +41,6 @@ final class GetOneEpisodeActionTest extends WebTestCase
     public function testItReturnsTheEpisodeWithItsSpeakersAndItsBooks(): void
     {
         $episode = EpisodeFactory::createOne([
-            'podcast' => PodcastFactory::new(['name' => 'À la French']),
             'title' => 'Le premier épisode',
             'shortTitle' => 'S01E01',
             'slug' => 'le-premier-episode',
@@ -61,7 +61,13 @@ final class GetOneEpisodeActionTest extends WebTestCase
             'handle' => null,
         ]);
         $deletedSpeaker = SpeakerFactory::createOne();
-        $book = BookFactory::createOne(['title' => 'Le Nom de la rose', 'author' => 'Umberto Eco', 'isbn' => '9782253033134']);
+        $book = BookFactory::createOne([
+            'title' => 'Le Nom de la rose',
+            'author' => 'Umberto Eco',
+            'isbn' => '9782253033134',
+            'type' => BookTypeEnum::ESSAY,
+            'tags' => [BookTagEnum::PHILOSOPHY, BookTagEnum::LANGUAGE],
+        ]);
         $deletedBook = BookFactory::createOne();
         foreach ([$owner, $guest, $deletedSpeaker] as $speaker) {
             $episode->addSpeaker($speaker);
@@ -82,7 +88,6 @@ final class GetOneEpisodeActionTest extends WebTestCase
             'shortTitle' => 'S01E01',
             'slug' => 'le-premier-episode',
             'date' => '2025-09-01',
-            'podcast' => 'À la French',
             'youtubeUrl' => 'https://www.youtube.com/watch?v=abcdefghijk',
             'location' => 'Paris',
             'speakers' => [
@@ -107,6 +112,8 @@ final class GetOneEpisodeActionTest extends WebTestCase
                     'title' => 'Le Nom de la rose',
                     'author' => 'Umberto Eco',
                     'isbn' => '9782253033134',
+                    'type' => 'essay',
+                    'tags' => ['philosophy', 'language'],
                     'commitHash' => substr(sha1("Le premier épisode\nLe Nom de la rose"), 0, 7),
                 ],
             ],

@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace App\Tests\Foundry;
 
 use App\Domain\Entity\Episode;
-use App\Domain\Entity\Podcast;
 use App\Domain\Entity\Speaker;
 use App\Domain\Entity\User;
 use App\Domain\Enum\SpeakerRoleEnum;
@@ -37,8 +36,6 @@ final class DemoStoryTest extends KernelTestCase
     {
         DemoStory::load();
 
-        $podcast = $this->entityManager->getRepository(Podcast::class)->findOneBy(['name' => 'À la French']);
-        self::assertInstanceOf(Podcast::class, $podcast);
         self::assertSame(3, $this->entityManager->getRepository(Speaker::class)->count(['role' => SpeakerRoleEnum::OWNER]));
 
         $episodes = $this->entityManager->getRepository(Episode::class)->findBy([], ['shortTitle' => 'ASC']);

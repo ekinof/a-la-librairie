@@ -1,15 +1,35 @@
 <script setup lang="ts">
-import { computed, onMounted, useTemplateRef } from 'vue';
+import { computed, onMounted, ref, useTemplateRef, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { searchBooks } from '@/api/books';
 import BookCover from '@/components/BookCover.vue';
+import BookFilters from '@/components/BookFilters.vue';
 import { useInfiniteList } from '@/composables/useInfiniteList';
+import type { BookFilters as AvailableFilters, BookPage, BookTag, BookType } from '@/types/book';
 import { shorten } from '@/utils/format';
 
 const PAGE_SIZE = 24;
 
 const { t } = useI18n();
 const sentinel = useTemplateRef<HTMLElement>('sentinel');
+const type = ref<BookType | null>(null);
+const tags = ref<BookTag[]>([]);
+// The types and the tags that still match a book, from the last answer of the search. Null until the first
+// answer: then the filters disable nothing. After an error, the previous answer stays.
+const available = ref<AvailableFilters | null>(null);
+
+// useInfiniteList ignores the pages of older filters: the same goes for their filters.
+let generation = 0;
+
+async function loadPage(page: number): Promise<BookPage> {
+    const current = generation;
+    const result = await searchBooks({ page, limit: PAGE_SIZE, type: type.value, tags: tags.value });
+    if (current === generation) {
+        available.value = result.filters;
+    }
+
+    return result;
+}
 
 const {
     items: books,
@@ -19,11 +39,16 @@ const {
     hasMore,
     reset,
     loadMore,
-} = useInfiniteList((page) => searchBooks({ page, limit: PAGE_SIZE }), sentinel);
+} = useInfiniteList(loadPage, sentinel);
 
 const countLabel = computed(() => t('books.count', total.value));
+const filtered = computed(() => type.value !== null || tags.value.length > 0);
 
 onMounted(reset);
+watch([type, tags], () => {
+    generation++;
+    reset();
+});
 </script>
 
 <template>
@@ -35,13 +60,15 @@ onMounted(reset);
         </div>
     </section>
 
+    <BookFilters v-model:type="type" v-model:tags="tags" :available="available" />
+
     <div class="log-status">
         <span>{{ countLabel }}</span>
     </div>
 
     <ul class="shelf shelf--spaced">
-        <li v-for="(book, index) in books" :key="book.id" class="shelf__item">
-            <BookCover :title="book.title" :author="book.author" :index="index" />
+        <li v-for="book in books" :key="book.id" class="shelf__item">
+            <BookCover :title="book.title" :author="book.author" :type="book.type" />
             <div class="cited-in">
                 <h2 class="cited-in__heading">{{ $t('books.citedIn') }}</h2>
                 <ul class="cited-in__list">
@@ -63,7 +90,7 @@ onMounted(reset);
             <button type="button" class="pixel-button" :disabled="loading" @click="loadMore">{{ $t('books.loadMore') }}</button>
         </template>
         <p v-else-if="books.length === 0 && !error">
-            {{ $t('books.empty') }}
+            {{ filtered ? $t('books.emptyFiltered') : $t('books.empty') }}
         </p>
     </div>
 </template>

@@ -48,11 +48,13 @@ You don't need PHP, Composer or Node.js on your machine: they run in the contain
 
 4. Load data. Choose one of the 2 options:
 
-   - the full data of the podcast, from `scripts/import.sql`. The script expects
-     an empty database:
+   - the full data of the podcast, from `src/Infrastructure/Import/Data/`. Run the
+     command again after each change of the data: it creates the missing rows and
+     updates the others, found by their id. Add `--dry-run` to see the changes
+     without writing them:
 
      ```console
-     docker compose exec -T database psql -U app -d app < scripts/import.sql
+     make sf c='app:data:import'
      ```
 
    - the demo fixtures (the first 5 episodes), from `tests/Foundry/Story/DemoStory.php`:
@@ -70,6 +72,8 @@ Stop the containers with `make down`.
 | Task | Command |
 | --- | --- |
 | Run a console command | `make sf c='debug:router'` |
+| Import the podcast data after a change in `src/Infrastructure/Import/Data/` | `make sf c='app:data:import'` |
+| See what the import would change | `make sf c='app:data:import --dry-run'` |
 | Create the test databases (once, and after a new migration) | `make test.db` |
 | Run the tests in parallel | `make test` |
 | Run some tests | `make test c='--filter=Book'` |
@@ -201,10 +205,10 @@ alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-
 
    The container runs the Doctrine migrations when it starts.
 
-3. Import the data, on the first deployment only:
+3. Import the data:
 
    ```console
-   dc exec -T database psql -U app -d app < scripts/import.sql
+   dc exec php bin/console app:data:import
    ```
 
 4. Add this route to the proxy Caddyfile, then open
@@ -245,7 +249,19 @@ alias dc='docker compose -f compose.yaml -f compose.prod.yaml --env-file /etc/a-
    nothing to clear. FrankenPHP restarts its workers, so OPcache holds the new
    code.
 
-4. Check the app:
+4. Import the data. The command changes only what differs from
+   `src/Infrastructure/Import/Data/`, so it can run after each deployment.
+   A database loaded with the old `scripts/import.sql` has random ids: the
+   migration `Version20261212120000` gives these rows the ids of the data when
+   the container starts, so run the command only after that start. The command
+   does not change a deleted row, and it lists the deleted rows that are in the
+   data:
+
+   ```console
+   dc exec php bin/console app:data:import
+   ```
+
+5. Check the app:
 
    ```console
    dc ps
@@ -314,6 +330,7 @@ corepack yarn build
 composer dump-env prod
 APP_ENV=prod bin/console cache:clear
 APP_ENV=prod bin/console doctrine:migrations:migrate --no-interaction --all-or-nothing
+APP_ENV=prod bin/console app:data:import
 ```
 
 Then restart PHP-FPM or FrankenPHP, so that OPcache drops the old code.

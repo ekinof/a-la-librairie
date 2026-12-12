@@ -1,18 +1,12 @@
 <script setup lang="ts">
 import { computed } from 'vue';
+import type { BookType } from '@/types/book';
+import { bookColor } from '@/utils/bookColor';
 import { shorten } from '@/utils/format';
 
-const props = defineProps<{ title: string; author: string; index: number }>();
+const props = defineProps<{ title: string; author: string; type: BookType | null }>();
 
-// The cover and spine colors of the design, one pair after the other.
-const COLORS: ReadonlyArray<readonly [string, string]> = [
-    ['#5b9bff', '#2f6ad0'],
-    ['#3bd16f', '#1f9a4b'],
-    ['#b3a6ff', '#7e6ee0'],
-    ['#f2b35a', '#c9852c'],
-];
-
-const colors = computed(() => COLORS[props.index % COLORS.length]);
+const color = computed(() => bookColor(props.type));
 // A long title gets a smaller size, so that it fits in five lines.
 const titleSize = computed(() => {
     const length = props.title.length;
@@ -33,7 +27,7 @@ const titleSize = computed(() => {
         role="img"
         :aria-label="`${title}, ${author}`"
         :title="`${title}, ${author}`"
-        :style="{ '--cover': colors[0], '--spine': colors[1] }"
+        :style="{ '--cover': `var(--cover-${color})`, '--spine': `var(--spine-${color})` }"
     >
         <span class="cover__spine" aria-hidden="true"></span>
         <span class="cover__rule cover__rule--top" aria-hidden="true"></span>

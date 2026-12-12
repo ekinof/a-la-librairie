@@ -17,7 +17,6 @@ final readonly class EpisodeDTO
         public string $shortTitle,
         public string $slug,
         public string $date,
-        public string $podcast,
     ) {
     }
 
@@ -29,7 +28,6 @@ final readonly class EpisodeDTO
             $episode->getShortTitle(),
             $episode->getSlug(),
             $episode->getDate()->format('Y-m-d'),
-            $episode->getPodcast()->getName(),
         );
     }
 }

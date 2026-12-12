@@ -26,7 +26,6 @@ final class EpisodeFactory extends PersistentObjectFactory
         $title = rtrim(self::faker()->sentence(5), '.');
 
         return [
-            'podcast' => PodcastFactory::new(),
             'title' => $title,
             'shortTitle' => sprintf(
                 'S%02dE%02d',

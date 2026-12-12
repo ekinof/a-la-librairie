@@ -15,7 +15,6 @@ function episode(slug: string, title: string): EpisodeDetails {
         shortTitle: 'S01E02',
         slug,
         date: '2026-01-13',
-        podcast: 'À la French',
         youtubeUrl: 'https://www.youtube.com/watch?v=IoWJFSSDrik',
         location: null,
         speakers: [],

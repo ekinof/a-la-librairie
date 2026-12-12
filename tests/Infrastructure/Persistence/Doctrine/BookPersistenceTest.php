@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace App\Tests\Infrastructure\Persistence\Doctrine;
 
 use App\Domain\Entity\Book;
+use App\Domain\Enum\BookTagEnum;
+use App\Domain\Enum\BookTypeEnum;
 use Doctrine\DBAL\Exception\UniqueConstraintViolationException;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Bundle\FrameworkBundle\Test\KernelTestCase;
@@ -24,6 +26,20 @@ final class BookPersistenceTest extends KernelTestCase
     {
         $this->entityManager->getConnection()->rollBack();
         parent::tearDown();
+    }
+
+    public function testItStoresTheTypeAndTheTags(): void
+    {
+        $book = new Book('Les Furtifs', 'Alain Damasio', type: BookTypeEnum::SCIENCE_FICTION, tags: [BookTagEnum::DYSTOPIA]);
+        $this->entityManager->persist($book);
+        $this->entityManager->flush();
+        $this->entityManager->clear();
+
+        $found = $this->entityManager->find(Book::class, $book->getId());
+
+        self::assertInstanceOf(Book::class, $found);
+        self::assertSame(BookTypeEnum::SCIENCE_FICTION, $found->getType());
+        self::assertSame([BookTagEnum::DYSTOPIA], $found->getTags());
     }
 
     public function testTwoBooksCannotShareAnIsbn(): void

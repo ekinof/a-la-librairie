@@ -1,7 +1,6 @@
-import type { BookSearchCriteria, CitedBook } from '@/types/book';
-import type { Page } from '@/types/page';
+import type { BookPage, BookSearchCriteria } from '@/types/book';
 
-export async function searchBooks(criteria: BookSearchCriteria = {}): Promise<Page<CitedBook>> {
+export async function searchBooks(criteria: BookSearchCriteria = {}): Promise<BookPage> {
     const response = await fetch('/api/books/search', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },

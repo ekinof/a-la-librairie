@@ -20,8 +20,8 @@ use Symfony\Component\Uid\Uuid;
 #[ORM\Table(name: 'episodes')]
 #[ORM\UniqueConstraint(name: 'uniq_episodes_slug', columns: ['slug'], options: ['where' => '(deleted_at IS NULL)'])]
 #[ORM\UniqueConstraint(
-    name: 'uniq_episodes_podcast_short_title',
-    columns: ['podcast_id', 'short_title'],
+    name: 'uniq_episodes_short_title',
+    columns: ['short_title'],
     options: ['where' => '(deleted_at IS NULL)'],
 )]
 class Episode implements IdentifiableInterface, TimestampableInterface
@@ -44,9 +44,6 @@ class Episode implements IdentifiableInterface, TimestampableInterface
     private Collection $books;
 
     public function __construct(
-        #[ORM\ManyToOne]
-        #[ORM\JoinColumn(nullable: false)]
-        private Podcast $podcast,
         #[ORM\Column]
         private string $title,
         #[ORM\Column]
@@ -59,15 +56,11 @@ class Episode implements IdentifiableInterface, TimestampableInterface
         private DateTimeImmutable $date,
         #[ORM\Column(nullable: true)]
         private ?string $location = null,
+        ?Uuid $id = null,
     ) {
-        $this->id = Uuid::v7();
+        $this->id = $id ?? Uuid::v7();
         $this->speakers = new ArrayCollection();
         $this->books = new ArrayCollection();
-    }
-
-    public function getPodcast(): Podcast
-    {
-        return $this->podcast;
     }
 
     public function getTitle(): string
@@ -98,6 +91,26 @@ class Episode implements IdentifiableInterface, TimestampableInterface
     public function getLocation(): ?string
     {
         return $this->location;
+    }
+
+    public function update(
+        string $title,
+        string $shortTitle,
+        string $slug,
+        string $youtubeUrl,
+        DateTimeImmutable $date,
+        ?string $location,
+    ): void {
+        $this->title = $title;
+        $this->shortTitle = $shortTitle;
+        $this->slug = $slug;
+        $this->youtubeUrl = $youtubeUrl;
+        $this->location = $location;
+
+        // Doctrine compares objects by identity: a new instance of the same date would trigger an UPDATE.
+        if ($date->format('Y-m-d') !== $this->date->format('Y-m-d')) {
+            $this->date = $date;
+        }
     }
 
     /**
