@@ -111,6 +111,23 @@ final readonly class DataImporter
         $existingBooks = $this->findExisting(Book::class, array_column($books, 'id'), $deleted);
         $existingEpisodes = $this->findExisting(Episode::class, array_column($episodes, 'id'), $deleted);
 
+        $this->updateExisting($books, $existingBooks, $episodes, $existingEpisodes);
+        $changes = $this->collectChanges([], $write);
+
+        $this->createAndLink($speakersByName, $books, $existingBooks, $episodes, $existingEpisodes);
+        $changes = $this->collectChanges($changes, $write);
+
+        return $this->report($changes, $deleted);
+    }
+
+    /**
+     * @param list<BookRow>          $books
+     * @param array<string, Book>    $existingBooks
+     * @param list<EpisodeRow>       $episodes
+     * @param array<string, Episode> $existingEpisodes
+     */
+    private function updateExisting(array $books, array $existingBooks, array $episodes, array $existingEpisodes): void
+    {
         foreach ($books as $row) {
             $book = $existingBooks[$this->normalize($row['id'])] ?? null;
             if (null !== $book && !$book->isDeleted()) {
@@ -131,12 +148,22 @@ final readonly class DataImporter
                 );
             }
         }
+    }
 
-        $changes = $this->collectChanges([]);
-        if ($write) {
-            $this->entityManager->flush();
-        }
-
+    /**
+     * @param array<string, Speaker> $speakersByName
+     * @param list<BookRow>          $books
+     * @param array<string, Book>    $existingBooks
+     * @param list<EpisodeRow>       $episodes
+     * @param array<string, Episode> $existingEpisodes
+     */
+    private function createAndLink(
+        array $speakersByName,
+        array $books,
+        array $existingBooks,
+        array $episodes,
+        array $existingEpisodes,
+    ): void {
         $booksByIsbn = [];
         foreach ($books as $row) {
             $booksByIsbn[$row['isbn']] = $existingBooks[$this->normalize($row['id'])] ?? $this->createBook($row);
@@ -155,13 +182,6 @@ final readonly class DataImporter
                 $row['books'],
             ));
         }
-
-        $changes = $this->collectChanges($changes);
-        if ($write) {
-            $this->entityManager->flush();
-        }
-
-        return $this->report($changes, $deleted);
     }
 
     /**
@@ -301,11 +321,13 @@ final readonly class DataImporter
     }
 
     /**
+     * Adds the pending changes to the ones found so far, then writes them when $write is true.
+     *
      * @param array<int, array{object, 'created'|'updated'}> $changes the changes found so far, by object id
      *
      * @return array<int, array{object, 'created'|'updated'}>
      */
-    private function collectChanges(array $changes): array
+    private function collectChanges(array $changes, bool $write): array
     {
         $unitOfWork = $this->entityManager->getUnitOfWork();
         $unitOfWork->computeChangeSets();
@@ -322,6 +344,10 @@ final readonly class DataImporter
             if (null !== $owner) {
                 $changes[spl_object_id($owner)] ??= [$owner, 'updated'];
             }
+        }
+
+        if ($write) {
+            $this->entityManager->flush();
         }
 
         return $changes;
