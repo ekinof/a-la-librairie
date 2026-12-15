@@ -1,0 +1,3801 @@
+l'IA et les robots changent la lutte contre le cancer (avec Julien Welmant)
+https://www.youtube.com/watch?v=3xla1L5JSbI
+
+[00:00:00] Bienvenue dans la French, le podcast qui
+[00:00:01] a une certaine idée de la tech. Dans cet
+[00:00:03] épisode, on va parler de médecine, on va
+[00:00:05] parler de science et on va parler d'IA.
+[00:00:07] On a invité un médecin qui a changé
+[00:00:09] comment il travaille grâce à l'IA,
+[00:00:11] comment sa clinique fonctionne, comment
+[00:00:12] son département, comment il soigne grâce
+[00:00:14] à l'IA. Et on va en discuter avec Steve
+[00:00:16] et Gibé. C'est parti dans la French.
+[00:00:34] On est dans la French et donc on va
+[00:00:36] aborder le sujet de l'IA et de la santé,
+[00:00:38] un sujet assez léger. On va parler d'un
+[00:00:40] sujet assez euh assez sympa, qui est le
+[00:00:42] sujet euh bah du cancer.
+[00:00:44] Voilà, super.
+[00:00:45] [rires]
+[00:00:47] Qui est qui est le sujet euh du cancer.
+[00:00:48] Bah, autant le traiter avec légèreté
+[00:00:50] parce que là on va recevoir un invité
+[00:00:51] que on a envie de recevoir bah qui ici,
+[00:00:53] quoi. Voilà, euh Je pense que voilà,
+[00:00:55] c'est
+[00:00:55] Voilà, je je pense que c'est le on est
+[00:00:58] dans un très, très, très haut niveau là.
+[00:01:00] Donc euh donc voilà, bah en tout cas, on
+[00:01:01] va voir aujourd'hui bah quelles sont les
+[00:01:03] avancées en termes en termes de tech
+[00:01:04] parce qu'il est assez geek. Et cet
+[00:01:05] invité, c'est Julien Velmant.
+[00:01:09] Here comes a new challenger.
+[00:01:14] Coucou Julien.
+[00:01:15] Salut Julien.
+[00:01:15] Bienvenue. Bonjour tout le monde.
+[00:01:16] On dit Velman ou Welmant ?
+[00:01:17] Velman.
+[00:01:18] Velman.
+[00:01:18] Comme wagon.
+[00:01:19] Comme wagon, comme euh ouapiti.
+[00:01:20] Ouais, voilà. Après, tout le monde me
+[00:01:21] donne cet exemple.
+[00:01:22] Voilà. [rires]
+[00:01:25] Comme euh comme tout le monde.
+[00:01:27] Pourquoi d'ailleurs wagon, ça se dit
+[00:01:28] wagon ?
+[00:01:28] Eh ben, pourquoi pas ?
+[00:01:29] Et écoute.
+[00:01:30] Voilà.
+[00:01:31] Vous avez deux heures.
+[00:01:31] Euh
+[00:01:32] Wagner, wagon euh euh voilà, on on on on
+[00:01:35] le saura on le saura euh en description
+[00:01:37] de l'épisode. Non, on est très content
+[00:01:38] de t'avoir. On on t'a vu dans plein de
+[00:01:41] médias justement expliquer les choses,
+[00:01:42] mais je trouvais que peu de gens
+[00:01:44] t'avaient vraiment abordé sur le sujet
+[00:01:46] tech parce que vraiment tu as tu as
+[00:01:47] développé une stack IA, en tout cas
+[00:01:49] aussi pour le robot Miroki que tu as mis
+[00:01:51] dans dans ton dans le bunker. On va voir
+[00:01:52] ce que c'est, on va en parler.
+[00:01:53] [grognement] Mais vraiment, il y a cet
+[00:01:55] aspect-là que on avait rarement entendu.
+[00:01:56] Donc là, on est venu un peu te euh te
+[00:01:58] challenger, en tout cas, vraiment euh en
+[00:01:59] savoir le
+[00:02:01] Ben, écoute euh alors, est-ce que tu
+[00:02:02] peux nous dire, bah justement, toi,
+[00:02:03] qu'est-ce que tu fais? Quel est ton
+[00:02:04] métier? Et pourquoi? [rires]
+[00:02:07] Donc moi, je suis euh radiothérapeute.
+[00:02:09] Donc c'est le médecin qui va traiter le
+[00:02:11] cancer avec des rayons. Il y a plusieurs
+[00:02:13] euh traitements du cancer. Les gens
+[00:02:15] connaissent très facilement la chimio.
+[00:02:16] Euh maintenant, on connaît ça un peu
+[00:02:18] l'immunothérapie, c'est c'est sorti,
+[00:02:19] c'était à la mode.
+[00:02:20] Et euh les rayons, c'est un peu moins
+[00:02:21] connu. Ça a, en plus, mauvaise presse
+[00:02:23] puisque dans l'idée euh des personnes un
+[00:02:24] peu plus âgées, c'est rayons égale
+[00:02:25] brûlure. Et donc euh on est resté sur
+[00:02:27] euh sur cette idée-là un peu. Donc même
+[00:02:29] euh mes confrères savent pas trop ce que
+[00:02:30] je fais. Ça c'est vraiment C'est pour ça
+[00:02:32] que je t'ai dit euh tu dis radiologue,
+[00:02:33] on on on a on s'est repris plusieurs
+[00:02:35] fois. C'est le truc qui sort toujours.
+[00:02:36] On s'arrête à radio, on on n'écoute pas
+[00:02:37] la fin et je suis passé très vite à
+[00:02:39] radiologue. Alors, en soirée, c'est un
+[00:02:40] avantage euh puisque euh les filles
+[00:02:42] retiennent que radiologue. Ça plaît
+[00:02:43] beaucoup plus que bah je m'occupe du
+[00:02:45] cancer, quoi. Au début, je me présentais
+[00:02:46] comme ça. Et tu te rends bien que j'ai
+[00:02:47] vite arrêté. Euh
+[00:02:48] Oui. Enfin, tu t'en occupes euh tu euh
+[00:02:50] tu tu t'en occupes
+[00:02:51] Ouais, je casse la gueule, c'est sûr,
+[00:02:52] c'est sûr. Mais bon, c'est voilà, en
+[00:02:54] soirée, je t'ai passé pas quoi.
+[00:02:55] Ouais.
+[00:02:56] En soirée, ça passait pas.
+[00:02:57] Ouais, bah écoute euh c'est cool. Et
+[00:02:58] donc tu es à Montpellier, c'est ça?
+[00:03:00] Dans un dans un hôpital qui s'appelle
+[00:03:02] Alors, je travaille sur deux endroits.
+[00:03:04] Je travaille à l'Institut du cancer de
+[00:03:05] Montpellier. Donc c'est des instituts
+[00:03:06] qu'on retrouve dans toute la France qui
+[00:03:07] sont vraiment dédiés au traitement du
+[00:03:08] cancer. Donc il y a tous les traitements
+[00:03:10] du cancer au même endroit. Et en
+[00:03:12] parallèle de ça, je codirige un centre
+[00:03:14] de radiothérapie euh où là je fais
+[00:03:15] plutôt la partie adulte. Donc je fais
+[00:03:17] les enfants dans cette partie euh dans
+[00:03:18] l'Institut du cancer, et les adultes
+[00:03:20] dans le centre à côté.
+[00:03:21] Ton Institut du cancer, c'est un peu
+[00:03:22] comme euh Institut Gustave Roussy, ce
+[00:03:24] C'est la même chose, ça fait partie euh
+[00:03:26] Oscar Lambret, à Lille ou des choses
+[00:03:28] comme ça, quoi.
+[00:03:28] Tout ça, c'est ce qu'on appelle, voilà,
+[00:03:29] les centres de lutte contre le cancer.
+[00:03:30] C'est vraiment des pôles d'excellence
+[00:03:31] dédiés à la recherche et le traitement
+[00:03:33] du cancer.
+[00:03:34] Alors, justement, euh en particulier,
+[00:03:36] toi, tu es aussi connu parce que tu fais
+[00:03:37] de la radio radiothérapie pour les
+[00:03:39] enfants. Euh alors, tu fais adulte,
+[00:03:40] enfant, que enfant?
+[00:03:41] Oui, que les deux.
+[00:03:42] Les deux. Euh bah un adulte, c'est un
+[00:03:43] enfant qui a vieilli, hein. Euh voilà.
+[00:03:45] Ouais, c'est quoi la différence entre
+[00:03:46] traiter un enfant et un adulte?
+[00:03:47] Tu as grandi.
+[00:03:48] Tu as grandi, à part euh te dire que tu
+[00:03:49] as pas les mêmes doses.
+[00:03:51] Alors, l'idée, c'est le retentissement
+[00:03:52] que tu vas avoir. C'est-à-dire que là et
+[00:03:55] là
+[00:03:56] Ah, c'est fou. Non, mais moi, je suis
+[00:03:57] euh halluciné.
+[00:03:59] Alors, [raclement de gorge] l'idée,
+[00:04:00] c'est de dire à partir du moment où tu
+[00:04:01] vas irradier des cellules, tu vas
+[00:04:03] bloquer leur division.
+[00:04:04] Normalement, c'est le but.
+[00:04:05] Et ouais, c'est le but, sauf que quand
+[00:04:07] tu es sur un adulte, les cellules en
+[00:04:08] division, principalement, c'est les
+[00:04:09] cellules de la de la tumeur. Le reste,
+[00:04:11] en gros, tu as un renouvellement euh à
+[00:04:13] peu près à l'équilibre, c'est-à-dire que
+[00:04:14] tu as une qui une qui vit et une qui
+[00:04:16] meurt. Donc, le renouvellement, il est
+[00:04:17] il est il est à peu près à l'équilibre.
+[00:04:18] Chez l'enfant, tout son corps est en
+[00:04:20] croissance.
+[00:04:21] Oui, donc
+[00:04:21] Donc, tout son corps est susceptible
+[00:04:23] d'être sensible, très sensible aux
+[00:04:25] rayons. Et donc, ce qui va se passer,
+[00:04:26] c'est quand tu vas irradier l'enfant, tu
+[00:04:28] vas stopper la croissance des organes
+[00:04:31] sur le trajet de la tumeur.
+[00:04:32] Parce que quand tu fais ton rayonnement
+[00:04:33] ionisant, ce que tu fais, c'est que tu
+[00:04:34] vas aller abîmer l'ADN de la cellule ou
+[00:04:36] les choses dans la cellule
+[00:04:37] Ouais.
+[00:04:38] et pour empêcher la reproduction de la
+[00:04:40] cellule, qu'elle puisse pas se
+[00:04:41] reproduire correctement. C'est comme ça
+[00:04:42] que ça marche un peu la radiothérapie.
+[00:04:43] Et là, tu vas le faire pour de l'enfant,
+[00:04:44] mais en fait, c'est pas bien parce que
+[00:04:45] tu vas lui C'est peut-être des cellules
+[00:04:47] qui devraient croître en fait.
+[00:04:48] Voilà, c'est-à-dire que tu vas
+[00:04:49] effectivement détruire les cellules de
+[00:04:50] la tumeur, mais en parallèle, tu vas
+[00:04:52] aussi détruire les cellules bah du
+[00:04:53] cerveau si tu irradies le cerveau, euh
+[00:04:55] du poumon si tu irradies le poumon, de
+[00:04:56] l'os si tu irradies l'os. Et donc, si tu
+[00:04:58] fais ça, bah tu arrêtes la croissance de
+[00:05:00] l'enfant localement à l'endroit où tu
+[00:05:02] tires. Donc, si tu irradies un bras
+[00:05:04] Ah ouais.
+[00:05:05] euh et qu'il a l'âge de 5 ans, bah il
+[00:05:07] reste en position euh sur cette
+[00:05:08] partie-là à 5 ans.
+[00:05:09] Un peu à l'américaine quand ils ramènent
+[00:05:11] la démocratie, quoi. Tu vois, c'est un
+[00:05:12] peu un Au moins, la croissance s'arrête.
+[00:05:15] Ah, c'est à vie. Mais l'idée l'idée,
+[00:05:17] c'est l'endroit que tu vas irradier,
+[00:05:18] alors c'est local. C'est euh mais mais
+[00:05:20] l'idée, c'est que
+[00:05:20] Ah, c'est ça ne croîtra plus jamais.
+[00:05:21] Bah, ça croîtra mais très très très
+[00:05:23] lentement du coup, très très très
+[00:05:24] lentement. Et du coup, tu as tu peux
+[00:05:25] avoir une asymétrie.
+[00:05:26] Oh là. Tu as détruit tu as détruit l'ADN
+[00:05:29] de la cellule, donc elle peut pas se
+[00:05:30] reproduire. Oui, mais elle meurt. Enfin,
+[00:05:32] peut-être qu'elle est renouvelée par Eh
+[00:05:33] ben non, parce que c'était elle qui
+[00:05:34] était
+[00:05:35] C'est elle qui était là en fait. C'était
+[00:05:36] elle qui Son son job, c'était c'était ça
+[00:05:38] quoi. Donc après, tu as d'autres
+[00:05:39] cellules qui vont pouvoir venir, mais
+[00:05:40] c'est beaucoup plus lent. Alors, quand
+[00:05:41] il irradie sur une portion,
+[00:05:44] ça a un impact, mais maintenant, on sait
+[00:05:45] le gérer. On peut essayer de diffuser un
+[00:05:47] peu la dose pour moins le le la
+[00:05:48] concentrer. Mais quand tu fais par
+[00:05:50] exemple des irradiations corporelles
+[00:05:51] totales, puisque ça nous arrive dans les
+[00:05:53] leucémies avant la greffe, tu irradies
+[00:05:54] les enfants des pieds à la tête.
+[00:05:56] Et donc du coup, bah là, tu ralentis la
+[00:05:58] croissance des pieds à la tête. Donc,
+[00:05:59] c'est des enfants qui sont globalement
+[00:06:00] plus petits, des enfants qui ont
+[00:06:02] globalement un QI un peu plus faible,
+[00:06:04] des enfants qui ont des problèmes
+[00:06:05] digestifs, des enfants qu'ils ont un
+[00:06:07] problème endocrinien, cardiaque,
+[00:06:08] pulmonaire. Enfin, c'est, euh,
+[00:06:10] globalement, c'est la pire des
+[00:06:11] consultations de de radiothérapie euh
+[00:06:13] pédiatrique, hein.
+[00:06:14] Oui, et donc, en gros, c'est toujours
+[00:06:15] l'idée du bénéfice-risque, quoi. C'est
+[00:06:17] toujours euh, c'est toujours ça. Mais
+[00:06:18] justement, alors, déjà, juste pour
+[00:06:19] comprendre, parce que euh on a beaucoup
+[00:06:21] de gens qui nous regardent euh euh qui
+[00:06:22] ont différents euh euh backgrounds,
+[00:06:24] disons ça comme ça.
+[00:06:25] Mais déjà, radiologue, radiothérapeute,
+[00:06:27] parce que tout le monde fait la
+[00:06:28] distinction. Je l'ai faite dans les
+[00:06:30] Enfin
+[00:06:30] Voilà, la [raclement de gorge]
+[00:06:31] distinction.
+[00:06:31] Personne fait la distinction, tout le
+[00:06:32] monde fait l'erreur.
+[00:06:33] Contre-camp.
+[00:06:34] Donc euh tout le monde fait tout le
+[00:06:35] monde fait l'erreur, je l'ai faite
+[00:06:36] encore en préparant l'émission. Euh,
+[00:06:39] comment tu peux expliquer la différence
+[00:06:40] entre les deux et le process de l'un à
+[00:06:42] l'autre, quoi.
+[00:06:42] En gros, dans radiothérapie, tu as le
+[00:06:44] mot thérapie. Donc thérapie, c'est
+[00:06:45] traitement. Donc le radiothérapeute,
+[00:06:47] c'est celui qui se sert des rayons pour
+[00:06:48] traiter. Le radiologue, c'est celui qui
+[00:06:50] se sert des rayons pour voir. Log, c'est
+[00:06:51] la connaissance. Donc c'est qui se sert
+[00:06:52] des rayons pour connaître quelque chose,
+[00:06:53] donc pour connaître un diagnostic. Donc
+[00:06:55] le radiologue, lui, il fait un scanner,
+[00:06:57] il fait une IRM, il fait une imagerie
+[00:06:58] quelle qu'elle soit, pour voir à
+[00:07:00] l'intérieur du corps ce qui se passe. Et
+[00:07:01] ça s'arrête là. Le radiothérapeute, il
+[00:07:04] va se servir de cette image pour
+[00:07:06] préparer son traitement, et ensuite, il
+[00:07:08] va se servir des rayons pour traiter,
+[00:07:09] donc pour détruire la maladie. Donc tu
+[00:07:11] as tu as vraiment une partie euh
+[00:07:12] traitement, thérapie. Voilà. Donc c'est
+[00:07:14] deux choses complètement différentes.
+[00:07:16] Euh moi, j'ai besoin du radiologue parce
+[00:07:17] que c'est lui qui fait mes images euh en
+[00:07:19] partie pour calibrer ma machine, mais
+[00:07:21] euh derrière, si je m'arrête juste à
+[00:07:23] l'étape de euh je sais qu'il y a la
+[00:07:24] tumeur, bah euh ça sert à rien. Donc il
+[00:07:26] faut que j'aille sur la partie thérapie.
+[00:07:27] Mais souvent, les gens tombent que
+[00:07:28] radio. Donc ils s'arrêtent à j'ai fait
+[00:07:30] une radio. Et du coup, ça finit en
+[00:07:31] radiologue.
+[00:07:31] Ouais. On a fait un épisode sur la
+[00:07:33] sécurité où on disait qu'il y avait ceux
+[00:07:35] qui trouvaient les failles de sécurité
+[00:07:36] et ceux qui les patchaient. Le
+[00:07:37] radiologue, il les il les voit, entre
+[00:07:39] guillemets, il les trouve, et toi, tu
+[00:07:40] les patches, quoi. Tu tu patches euh tu
+[00:07:42] patches le cancer.
+[00:07:42] Exactement, exactement. Ouais.
+[00:07:42] Exactement.
+[00:07:43] Moi Moi, j'ai une petite question euh
+[00:07:45] Qu'est-ce qui Tu étais geek avant d'être
+[00:07:48] radiothérapeute ?
+[00:07:49] Oui, geek depuis toujours. J'ai j'ai eu
+[00:07:51] un ordi, à la rigueur, c'était un
+[00:07:53] Pentium 1, c'était euh Windows 3.1 avec
+[00:07:56] le lecteur disquette, voilà. Euh mon
+[00:07:58] premier jeu, c'était Command & Conquer
+[00:08:00] 95 sur Windows 95.
+[00:08:02] Unité prête. Unité prête. En attente.
+[00:08:03] Unité prête.
+[00:08:03] C'est ça, exactement.
+[00:08:04] En attente. Entraînement.
+[00:08:06] Unité prête.
+[00:08:09] Exactement, exactement.
+[00:08:10] Oui, je le ferai. Ah non, c'est autre
+[00:08:11] chose ça.
+[00:08:11] Ça ça c'est donc voilà, donc ça c'était
+[00:08:13] les premiers trucs et euh et euh toute
+[00:08:15] ma vie on m'a dit euh tu es bon en
+[00:08:16] maths, tu feras euh tu feras ingénieur.
+[00:08:19] Dans ma famille, c'est tu es ingénieur
+[00:08:20] ou tu es prof, de toute façon tu as pas
+[00:08:21] le choix, c'est l'un ou l'autre.
+[00:08:23] Et euh j'étais bon en maths, mais
+[00:08:24] j'étais pas très bon en maths non plus,
+[00:08:25] voilà, j'aimais bien la bio. Et je pense
+[00:08:27] que pour pour dire non, moi je ferai ce
+[00:08:30] que ce que je dis, je veux faire autre
+[00:08:31] chose. Donc un jour, je me suis réveillé
+[00:08:32] en terminale, euh je dis je veux faire
+[00:08:35] médecin. Euh il y a aucun médecin dans
+[00:08:36] la famille. Euh je me suis réveillé
+[00:08:39] vraiment spontanément en disant je veux
+[00:08:40] faire médecin, je veux être médecin.
+[00:08:41] Médecin, au sens large. OK.
+[00:08:42] Après, je me suis dit je veux être
+[00:08:42] neurologue. Donc j'ai fait médecine. Euh
+[00:08:44] j'ai raté la première année de médecine
+[00:08:45] parce que je je me suis reposé sur mes
+[00:08:47] acquis. Je me suis basé sur mes acquis
+[00:08:48] de j'ai des facilités et puis il fallait
+[00:08:50] bosser quand même. Et du coup euh je
+[00:08:51] veux faire neurologue parce que je
+[00:08:52] trouve que le fonctionnement du cerveau,
+[00:08:53] c'est incroyable, comment on apprend,
+[00:08:55] comment on se connaît avec les neurones
+[00:08:57] et cetera. Puis je passe en service et
+[00:08:58] vraiment c'est ça me ça me convient pas.
+[00:09:01] On fait des diagnostics, mais on traite
+[00:09:02] personne. Enfin, tu guéris personne. Oui
+[00:09:04] oui, je je passe en stage là-bas et en
+[00:09:06] fait on on guérit personne. C'est-à-dire
+[00:09:07] que tu as des maladies, tu as la
+[00:09:08] sclérose en plaques, on peut ralentir
+[00:09:09] mais on ne guérit pas. Ta Parkinson, on
+[00:09:10] ralentit mais on ne guérit pas. Tu as
+[00:09:12] Alzheimer, on ralentit mais on ne guérit
+[00:09:13] pas et cetera et cetera. Donc c'était
+[00:09:14] pas satisfaisant. Donc je dis je vais
+[00:09:16] faire autre chose. Ensuite, deuxième,
+[00:09:18] c'était je vais faire de la gériatrie.
+[00:09:20] Les les personnes âgées parce que le
+[00:09:21] vieillissement, comment on vieillit,
+[00:09:23] vieillissement harmonieux, la longévité
+[00:09:24] et cetera, c'était mon truc.
+[00:09:25] machinerie de l'histoire, du
+[00:09:26] vieillissement ?
+[00:09:27] Oui oui, bien sûr. J'ai fait du
+[00:09:28] biohacking. Moi, j'ai une période où je
+[00:09:30] je je je prenais des
+[00:09:31] Ouais, d'accord. Voilà, OK. OK, là je me
+[00:09:32] projette pas mal là du coup. OK.
+[00:09:33] Alors, si tu veux, donc je te montrerai,
+[00:09:35] j'ai une stack euh personnelle santé où
+[00:09:37] je mouline dans un LM local pour
+[00:09:38] analyser tous mes datas de santé et
+[00:09:40] cetera. J'ai fait le séquençage de mon
+[00:09:41] génome et cetera.
+[00:09:42] Brian Johnson, attention. Et ouais, non,
+[00:09:43] j'ai poussé le truc.
+[00:09:44] J'ai poussé le truc et j'ai arrêté.
+[00:09:46] OK.
+[00:09:46] J'ai arrêté depuis que je fais de la
+[00:09:47] cancérologie parce que j'ai une autre
+[00:09:49] philosophie de la vie depuis qu'il s'est
+[00:09:50] installé. Donc j'ai un peu laissé un peu
+[00:09:52] un peu laissé ça. Mais donc j'arrive à
+[00:09:55] euh le concours de l'internat qui se
+[00:09:56] fait en 6e année. Et euh et du coup, je
+[00:09:59] sais pas ce que je veux faire. Je veux
+[00:10:01] pas faire neurologue, je veux pas faire
+[00:10:02] gériatre et le reste, ça m'intéresse pas
+[00:10:04] trop. Et donc je suis à
+[00:10:04] Il y a plus vraiment de médecine
+[00:10:05] interne.
+[00:10:06] Ah, voilà. Et puis et puis je voulais
+[00:10:07] pas enfin ça m'intéressait pas parce que
+[00:10:09] je voulais pas rester qu'à l'hôpital. Et
+[00:10:11] je me dis bon, euh dans 6 semaines c'est
+[00:10:13] le concours, je sais pas ce que je vais
+[00:10:14] faire. Et donc là horrible parce que
+[00:10:15] vraiment gros coup de mou, je sais pas
+[00:10:16] pourquoi je bosse. Bosser pour un
+[00:10:18] chiffre au concours, moi c'est pas mon
+[00:10:19] truc. Et euh et donc je me mets à
+[00:10:21] à prendre une feuille et je designe mon
+[00:10:23] job de rêve. Je dis euh moi je veux
+[00:10:26] pouvoir faire de la recherche, pouvoir
+[00:10:27] faire de l'enseignement. Je veux pouvoir
+[00:10:29] bosser à l'hôpital mais je veux pouvoir
+[00:10:31] partir dans le privé si jamais un jour
+[00:10:32] j'ai envie. Je veux pas faire de garde
+[00:10:34] parce que ça me fait chier et si je peux
+[00:10:35] ne pas bosser le weekend, c'est cool.
+[00:10:37] J'ai enlevé toutes les spé qui
+[00:10:38] correspondaient pas à ça. Y restait
+[00:10:40] radiologie
+[00:10:41] Radiologie
+[00:10:41] et il restait oncologie. Ben j'ai mixé
+[00:10:43] les deux, j'ai fait radiothérapie et
+[00:10:44] j'ai jamais regretté. Voilà, c'était euh
+[00:10:46] factuel quoi. Et la pédiatrie, c'était
+[00:10:48] euh pareil, le hasard, hein. Un jour euh
+[00:10:51] euh ma chef qui faisait de la pédiatrie
+[00:10:53] à l'époque avant moi, euh vient me voir
+[00:10:55] un soir, je suis en train de contourer
+[00:10:56] justement, ça fait 10 heures que je suis
+[00:10:57] sur mon mon contour là. Et elle vient me
+[00:10:59] voir, elle me dit "Ah Julien, je t'ai vu
+[00:11:00] avec les patients aujourd'hui, avec les
+[00:11:01] jeunes, quand j'étais pas là, on m'a dit
+[00:11:02] que c'est toi qui était en train de
+[00:11:03] t'occuper. J'ai vu que t'avais trop bien
+[00:11:05] géré, que t'étais vachement à l'aise
+[00:11:06] avec eux."
+[00:11:06] Tu jouais à Super Smash Bros Melee,
+[00:11:08] enfin bon, tu vois quoi.
+[00:11:09] Voilà et quand je partirai à la
+[00:11:12] retraite, il me faut un remplaçant.
+[00:11:13] Est-ce que ça t'intéresse que euh que je
+[00:11:15] te forme pour prendre ma place, quoi?
+[00:11:17] Moi j'avais jamais réfléchi comme ça, tu
+[00:11:19] vois, c'est un truc euh j'ai réfléchi,
+[00:11:21] j'ai dit bah pourquoi pas,
+[00:11:21] effectivement, j'aime bien les enfants
+[00:11:22] et why not quoi. Et ça s'est fait comme
+[00:11:24] ça.
+[00:11:24] Ça s'est
+[00:11:25] Parce que c'est un peu pour moi le enfin
+[00:11:27] l'oncologie pédiatrique au sens large
+[00:11:29] quoi, c'est un peu le final boss des
+[00:11:32] Le boss final
+[00:11:32] Bah, c'est vrai qu'une fois que t'as
+[00:11:33] fait ça, après t'es un peu rodé, ouais.
+[00:11:34] Surtout que quand tu as vu un premier
+[00:11:35] gamin décédé, je pense que tu as tu as
+[00:11:37] fait tu as voilà, c'est pour ça que je
+[00:11:38] te dis la philosophie de vie
+[00:11:38] Ouais, là Ouais ouais, c'est ça
+[00:11:39] Le biohacking si tu veux, maintenant euh
+[00:11:41] voilà, c'est bon, voilà, il y a il y a
+[00:11:42] d'autres trucs, je suis passé à autre
+[00:11:43] chose quoi.
+[00:11:43] C'est un peu hubristique à côté quoi
+[00:11:45] Quand tes potes te disent qu'ils ont une
+[00:11:46] amende à 35 € et qu'ils ont passé une
+[00:11:47] mauvaise journée
+[00:11:49] Ça c'est un vrai problème. Euh parce que
+[00:11:51] du coup pour m'atteindre maintenant,
+[00:11:52] c'est très compliqué. C'est-à-dire
+[00:11:52] qu'effectivement moi, il y a quasiment
+[00:11:54] rien de grave. Et euh dernière fois, on
+[00:11:57] a crevé sur l'autoroute, c'était la
+[00:11:58] galère. Moi pour moi, c'était euh oui
+[00:12:00] bien sûr oui
+[00:12:01] [rires] crever les pneus. Euh bah pour
+[00:12:03] moi c'est enfin ça
+[00:12:04] Non mais bien sûr ouais.
+[00:12:05] Effectivement euh parce que je dis à ma
+[00:12:07] fille, hein, tant que tu as ta tête, tes
+[00:12:08] deux bras, tes deux jambes et que tu
+[00:12:08] arrives à penser, euh tout va bien quoi.
+[00:12:10] Ah donc enfin tu rigoles quoi, c'est
+[00:12:12] Ah oui oui, franchement il y
+[00:12:12] a il y a il y a plus rien qui me Le truc
+[00:12:15] en retard, tant pis, mon train a sauté,
+[00:12:17] bah tant pis, enfin tant pis quoi, il y
+[00:12:19] a plus grave quoi.
+[00:12:19] Ce qui est fou, c'est que tu es pas
+[00:12:20] apathique. Parce que le un des conseils,
+[00:12:22] enfin un des trucs un peu communs quoi,
+[00:12:24] c'est
+[00:12:24] Ouais.
+[00:12:25] ton œil te fait tomber dans l'apathie
+[00:12:26] parce que bah voilà, euh c'est une forme
+[00:12:27] de protection aussi hein, mais euh
+[00:12:29] Non, ouais, j'ai j'ai Mais c'est
+[00:12:30] un peu comme un morceau dans l'étranger
+[00:12:31] qui laisse qui traverse sa vie parce
+[00:12:33] qu'il n'a plus aucun sens, tu vois, ça a
+[00:12:34] du sens quoi.
+[00:12:34] Ah moi, ça a du sens, ouais ouais, je
+[00:12:36] clairement.
+[00:12:36] Bah ouais, enfin là, c'est c'est quand
+[00:12:38] même quelque chose. À quoi ressemble une
+[00:12:39] tes journées ? C'est-à-dire, c'est quoi
+[00:12:41] vraiment euh tu vois ce que tu fais tous
+[00:12:42] les jours, ça ressemble à quoi ?
+[00:12:44] Donc il y a plusieurs euh il y a
+[00:12:47] plusieurs plusieurs parties dans le
+[00:12:48] métier. Là, la première partie la plus
+[00:12:50] euh importante, c'est la partie de
+[00:12:51] consultation. C'est-à-dire que tu vois
+[00:12:52] les gens en consultation euh et tu vas
+[00:12:55] dire si oui ou non effectivement il faut
+[00:12:56] faire des rayons. Parce que des fois les
+[00:12:58] gens, ils viennent te voir, euh l'équipe
+[00:13:00] médicale pense qu'il faut faire des
+[00:13:01] rayons, mais c'est pas forcément le cas
+[00:13:03] à chaque fois.
+[00:13:04] Euh donc toi, tu décides si on fait des
+[00:13:05] rayons. Ensuite, tu expliques comment ça
+[00:13:07] va se passer. C'est l'étape la plus
+[00:13:08] importante, c'est en gros euh on va vous
+[00:13:10] traiter, mais qu'est-ce qui va se passer
+[00:13:12] derrière, comment vous allez réagir,
+[00:13:13] quels sont les effets secondaires que
+[00:13:14] vous allez pouvoir ressentir et
+[00:13:16] qu'est-ce qu'on peut en attendre. Est-ce
+[00:13:18] que c'est pour vous guérir, est-ce que
+[00:13:19] c'est pour enlever un symptôme ou autre.
+[00:13:20] Donc ça, c'est la première partie.
+[00:13:22] Ensuite, une fois que tu as fait ça, le
+[00:13:24] patient lui euh il rentre à la maison et
+[00:13:27] tu vas ensuite lui faire faire un
+[00:13:28] scanner de préparation. Ce scanner,
+[00:13:30] c'est dans l'idée de faire une sorte de
+[00:13:32] jumeau numérique, je disais tout à
+[00:13:33] l'heure, c'est un peu le jumeau
+[00:13:35] numérique avant et toi aussi. Nous, on
+[00:13:36] fait ça depuis très longtemps. Euh en
+[00:13:39] fait, on va virtualiser le patient pour
+[00:13:40] ensuite pouvoir travailler sur lui alors
+[00:13:42] qu'il est plus dans la pièce. Donc, on
+[00:13:44] fait un double. Il rentre à la maison et
+[00:13:45] ensuite moi, je vais positionner les
+[00:13:47] faisceaux, apprendre à la machine ce
+[00:13:48] qu'elle doit faire pour traiter la
+[00:13:50] maladie au bon endroit et éviter les
+[00:13:52] organes qui sont autour, puisque c'est
+[00:13:53] ça le l'enjeu de la radiothérapie: c'est
+[00:13:55] tirer au bon endroit sans détruire trop
+[00:13:56] ce qu'il y a autour.
+[00:13:57] Bien sûr, ouais.
+[00:13:57] Une fois que j'ai fait ça, ensuite, il y
+[00:13:59] a la partie euh préparation globale,
+[00:14:02] c'est-à-dire on va euh s'attacher à
+[00:14:03] vérifier que euh la dose que moi je
+[00:14:05] demande, elle soit délivrée au bon
+[00:14:07] endroit euh avec la bonne cinétique et
+[00:14:09] cetera. Donc ça, c'est des physiciens
+[00:14:11] qui s'en occupent. Ils vont faire en
+[00:14:12] fait, ils vont lancer plein de
+[00:14:13] simulations, c'est pour ça qu'on a une
+[00:14:14] grosse puissance de calcul en
+[00:14:15] radiothérapie. C'est pour ça que l'IA
+[00:14:17] est rentrée chez nous en premier puisque
+[00:14:18] on avait beaucoup de data et de la
+[00:14:20] puissance de calcul avec nos machines,
+[00:14:21] parce que nous, c'est des machines qui
+[00:14:22] lancent de la simulation et elle va
+[00:14:23] étudier les milliards de possibilités
+[00:14:25] que la machine peut prendre pour traiter
+[00:14:26] de manière la plus optimale possible le
+[00:14:28] meilleur compromis entre bénéfice et
+[00:14:30] risque, quoi. Une fois qu'elle me sort
+[00:14:31] ça, elle me sort un un un résultat qui
+[00:14:34] est voilà la simulation que je trouve la
+[00:14:36] plus euh pertinente. Qu'est-ce que tu en
+[00:14:38] penses ? Et donc moi, je viens et je
+[00:14:39] juge cette simulation. Si elle me va, je
+[00:14:41] l'accepte.
+[00:14:42] Et si elle me va pas, je demande une
+[00:14:43] autre simulation. Il faut savoir que
+[00:14:45] historiquement, quand on a commencé,
+[00:14:47] quand moi j'ai commencé la
+[00:14:48] radiothérapie, quand tu lançais la
+[00:14:49] simulation, tu appuyais sur le bouton
+[00:14:51] puis tu partais, tu revenais le
+[00:14:52] lendemain et euh 12 heures après,
+[00:14:53] t'avais ta simulation. Et si elle était
+[00:14:55] pas bonne, bah tu réappuyais sur le
+[00:14:57] bouton et tu repartais pour 12 heures
+[00:14:58] euh en attendant. Donc ça prenait
+[00:15:00] énormément de temps. Aujourd'hui, avec
+[00:15:02] les montées en puissance des GPU, c'est
+[00:15:04] beaucoup plus rapide, mais un calcul, ça
+[00:15:06] prend quand même une bonne heure pour
+[00:15:07] euh pour arriver à terme.
+[00:15:08] Donc tu vois, ZDL, euh voilà, tu vois,
+[00:15:10] c'est pour des calculs comme ça
+[00:15:11] d'inférence.
+[00:15:12] Licence euh pour Julien.
+[00:15:13] Licence à vie.
+[00:15:15] J'ai regardé un peu comment ça marchait.
+[00:15:16] Ça peut être intéressant de faire des
+[00:15:17] des
+[00:15:17] Non mais j'ai, moi aussi. Moi aussi. Ah
+[00:15:19] euh ça c'est intéressant de de faire de
+[00:15:21] d'avoir des réflexions là-dessus. Euh
+[00:15:24] Une fois que tu as fait ça, donc il y a
+[00:15:25] des fois où la simulation, elle est très
+[00:15:26] facile, c'est-à-dire que si tu as une
+[00:15:27] tumeur au bout du doigt, il y a rien à
+[00:15:28] protéger.
+[00:15:29] Donc tu peux mettre le maximum au bout
+[00:15:30] du doigt, il y a rien autour. Si tu
+[00:15:31] commences à avoir une tumeur qui est à
+[00:15:32] côté de l'œil, ben il faut faire un
+[00:15:33] compromis. Est-ce que je détruis la
+[00:15:35] tumeur mais j'accepte de détruire un peu
+[00:15:36] l'œil ou est-ce que je protège à fond
+[00:15:38] l'œil mais j'accepte de laisser un peu
+[00:15:39] la maladie euh prendre le pas. Et donc
+[00:15:41] là, c'est plus dur et c'est là où bah
+[00:15:43] avec le patient, tu étudies les
+[00:15:44] compromis. Euh moi, j'avais un patient
+[00:15:46] que je lui raconte toujours, qui était
+[00:15:47] musicien, il m'a dit moi les oreilles,
+[00:15:48] c'est toute ma vie. Donc tant pis si la
+[00:15:49] tumeur elle revient, je préfère mourir
+[00:15:51] avec le violon à la main que euh que de
+[00:15:53] plus entendre ma musique, quoi. Et donc
+[00:15:54] euh on avait choisi, on a fait le pas de
+[00:15:56] dire bah on traite moins la maladie
+[00:15:58] parce que le monsieur, il voulait à tout
+[00:15:59] prix garder son oreille, quoi.
+[00:16:00] C'est incroyable.
+[00:16:11] [musique]
+[00:16:49] [musique]
+[00:16:55] [musique]
+[00:17:01] Est-ce que euh Je C'est dur de prendre
+[00:17:05] du recul avec euh
+[00:17:07] avec enfin avec tout ça quoi, mais euh
+[00:17:10] peut-être pour être un petit peu terre à
+[00:17:11] terre, qu'est-ce qui fait qu'une
+[00:17:12] simulation ne peut peut ne pas te
+[00:17:14] convenir ?
+[00:17:15] Pourquoi, enfin, tout entendu que il y a
+[00:17:18] un optimal, qu'est-ce qui fait que tu as
+[00:17:19] pas pu injecter, si tu veux, l'optimal
+[00:17:21] que tu avais en tête dans le système ?
+[00:17:23] En gros, tu sais que pour chaque tumeur,
+[00:17:25] tu as une dose qui lui est associée. Tu
+[00:17:27] sais que pour le cancer de le cancer de
+[00:17:28] la prostate, il faut mettre telle dose,
+[00:17:29] le cancer du poumon, il faut mettre
+[00:17:30] telle dose.
+[00:17:31] La dose correspond à quoi, au niveau de
+[00:17:33] destruction, enfin
+[00:17:34] Niveau de destruction, oui, c'est ça.
+[00:17:35] Globalement, c'est ça, le niveau de
+[00:17:37] destruction que tu attends, voilà. Et
+[00:17:38] donc tu pars du principe
+[00:17:39] Ça, ça dépend, attends, OK.
+[00:17:40] au niveau d'énergie en joules
+[00:17:42] Ah oui, non, bien sûr, bien sûr.
+[00:17:43] absorbée par kilogramme de matière.
+[00:17:45] Ce qu'on appelle le gray. Le gray,
+[00:17:46] c'est-à-dire que c'est c'est c'est On
+[00:17:48] n'utilise plus euh, tu vois, ce que les
+[00:17:51] radons, les machins et cetera ou le
+[00:17:53] sievert qui est un peu l'autre partie.
+[00:17:55] Là, tu es vraiment sur
+[00:17:55] Ouais. composants, en plus, ouais
+[00:17:57] Ça, c'est pas ça mesure pas la même
+[00:17:58] chose. Là, c'est vraiment la quantité
+[00:18:00] d'énergie en joules par kilo absorbé.
+[00:18:03] Ouais.
+[00:18:04] Donc ça veut dire, grosso modo, la
+[00:18:05] puissance que tu as mis dans les
+[00:18:06] cellules.
+[00:18:07] C'est ça.
+[00:18:07] Donc ça, tu sais, en gros, il y a des
+[00:18:09] des abacs. Par tumeur, tu sais quelle
+[00:18:11] dose il faut mettre. Et puis tu sais, en
+[00:18:13] parallèle, quelle dose chacun de tes
+[00:18:15] organes peut encaisser.
+[00:18:17] Juste sur l'histoire de de la dose que
+[00:18:18] la qu'il faut mettre, ça correspond à
+[00:18:21] euh on va dire un optimal au-dessus les
+[00:18:23] effets enfin, ça a pas vraiment
+[00:18:25] d'intérêt. En dessous, c'est pas assez.
+[00:18:27] C'est exactement ça.
+[00:18:27] Mais qu'est-ce que tu enfin
+[00:18:30] L'optimal, il correspond à quoi ? Il
+[00:18:31] correspond à on a arrêté euh la
+[00:18:33] reproduction, on a détruit même des
+[00:18:36] cellules euh tumorales et donc en fait,
+[00:18:39] on a une rémission. C'est c'est quoi ce
+[00:18:42] c'est c'est enfin
+[00:18:42] C'est la dose théoriquement ta crête.
+[00:18:44] C'est la ouais, c'est la crête, c'est
+[00:18:45] théoriquement la dose où tu as détruit
+[00:18:46] toute ta tumeur.
+[00:18:47] Donc tu as détruit toute ta tumeur,
+[00:18:49] d'accord. Ah donc si tu envoyais cette
+[00:18:52] dose dans on va dire en 3D dans la
+[00:18:54] matière de la tumeur, la tumeur
+[00:18:55] disparaît.
+[00:18:56] Ouais, exactement. Ça c'est le meilleur
+[00:18:56] des cas.
+[00:18:56] Donc si tu cherches à atteindre ça.
+[00:18:58] Voilà. Le problème, c'est que quand tu
+[00:19:00] as c'est ben, surprend un truc de jeux
+[00:19:02] vidéo, c'est euh quand tu as un seul mec
+[00:19:04] tout seul et que c'est ton ennemi, je
+[00:19:05] veux dire c'est facile à tirer. Si tu es
+[00:19:07] par contre, tu es en plein milieu de
+[00:19:08] Tokyo et qu'il y a un mec et il y a
+[00:19:10] plein de passants qui passent, pour le
+[00:19:11] toucher sans buter les mecs qui
+[00:19:13] traversent, c'est beaucoup plus dur.
+[00:19:14] Il y a le tir ami, quoi.
+[00:19:15] Il y a le tir ami.
+[00:19:16] Il y a du tir ami. Exactement, c'est du
+[00:19:17] friendly fire. C'est c'est exactement la
+[00:19:18] même chose, c'est du friendly fire.
+[00:19:20] C'est j'ai ma tumeur, donc j'ai la dose
+[00:19:24] que je dois délivrer, mais autour de la
+[00:19:25] tumeur, il y a plein d'organes qui eux
+[00:19:27] peuvent pas dépasser une certaine dose.
+[00:19:29] Juste pour comprendre, parce que euh
+[00:19:30] est-ce que tu peux nous expliquer
+[00:19:31] comment fonctionne une cellule
+[00:19:32] cancéreuse ? Parce que ça permet de
+[00:19:34] comprendre comment on la traite après.
+[00:19:36] C'est quoi une cellule cancéreuse ?
+[00:19:37] C'est une cellule qui a qui s'est
+[00:19:39] déréglé, qui se surdéveloppe et qui se
+[00:19:40] développe sans limite. Il y a plus ce
+[00:19:42] qu'on appelle d'apoptose, il y a plus de
+[00:19:43] mort cellulaire. Elle se développe, elle
+[00:19:45] se développe sans arrêt. C'est un peu ça
+[00:19:46] comme comme ça qu'on pourrait le décrire
+[00:19:47] ?
+[00:19:47] C'est ça. Ce qu'il faut bien comprendre,
+[00:19:48] ce que les gens savent pas forcément,
+[00:19:50] c'est qu'au départ, c'est une cellule de
+[00:19:51] à toi, hein. C'est pas un truc
+[00:19:52] extérieur, c'est une cellule à toi qui,
+[00:19:54] au fur et à mesure de ses divisions, a
+[00:19:56] fait des erreurs de recoplage. Et au
+[00:19:58] début, quand tu fais une erreur de
+[00:19:59] recoplage, ça a pas trop d'impact, mais
+[00:20:01] plus t'en fais, plus ça va avoir de
+[00:20:02] l'impact. Je donne cet exemple à chaque
+[00:20:04] fois, c'est si tu recopies sur ton
+[00:20:05] voisin, je recopie il a 20 sur 20. Je
+[00:20:08] recopie, j'ai fait une erreur, j'ai 19
+[00:20:09] sur 20. Toi, tu vas recopier ma copie,
+[00:20:10] tu vas avoir 18 parce que tu vas
+[00:20:11] recopier en faisant une petite bourde et
+[00:20:12] cetera et cetera. Jusqu'à arriver à la
+[00:20:14] fin où le dernier mec qui recopie le mec
+[00:20:16] qui a 2 sur 20 avant, bah il passe pas
+[00:20:17] il passe pas son année en fait. Donc là
+[00:20:19] la tumeur, c'est ça. C'est pour ça que
+[00:20:20] ça ça prend du temps.
+[00:20:21] Pour parler euh Pour parler IA, c'est au
+[00:20:22] bout du
+[00:20:22] contexte, il devient
+[00:20:23] Exactement.
+[00:20:24] calcul, tu as des petites, il devient
+[00:20:26] bête.
+[00:20:26] Ou le modèle collaps, euh les
+[00:20:28] entraînements sur les données
+[00:20:29] Voilà, exactement. Sauf que tu peux pas
+[00:20:29] compacter, tu peux pas tu peux pas des
+[00:20:30] petites erreurs, voilà, accumulées euh
+[00:20:32] Et donc c'est ça qui fait que c'est pour
+[00:20:33] ça que c'est c'est c'est une maladie euh
+[00:20:35] globalement, normalement, de la personne
+[00:20:36] plus âgée. Au départ, c'est c'est ce
+[00:20:37] qu'on
+[00:20:38] Oui, parce qu'il faut un temps, une
+[00:20:39] temporalité, bien sûr.
+[00:20:40] Il faut un temps de de de de de d'erreur
+[00:20:42] en fait.
+[00:20:42] qui a pas de chance surtout euh du coup.
+[00:20:43] Parce que est-ce que euh la mutation,
+[00:20:46] est-ce que la mutation euh qui va pas,
+[00:20:48] quoi. Euh, c'est de l'aléatoire ou
+[00:20:51] est-ce que ça peut être aussi, euh, la
+[00:20:53] succession, enfin c'est-à-dire…
+[00:20:55] Évidemment qu'il y a, j'imagine, parce
+[00:20:57] que sinon il y aurait pas d'enfant, euh,
+[00:20:58] cancéreux. Mais, euh, est-ce qu'il y a
+[00:21:01] aussi une composante?
+[00:21:03] La succession d'erreurs fait que la
+[00:21:05] chance que tu as d'avoir une erreur, bah
+[00:21:07] elle augmente, enfin l'erreur de trop,
+[00:21:09] euh, augmente.
+[00:21:10] Ou est-ce que, simplement, il y a
+[00:21:11] vraiment une un côté cumulatif aussi
+[00:21:13] dans les erreurs qui créent une
+[00:21:15] Il y a un petit peu les deux.
+[00:21:16] C'est-à-dire que tu as une partie qui
+[00:21:17] est euh qui est qui va être génétique,
+[00:21:19] mais finalement, c'est pas la plus
+[00:21:20] grande partie des cancers.
+[00:21:21] D'accord.
+[00:21:22] Euh il y a une partie où vraiment c'est
+[00:21:23] de l'aléatoire, mais plus tu vas tirer
+[00:21:24] la pièce, plus tu as de chances de
+[00:21:26] tomber sur l'aléatoire.
+[00:21:26] Oui, exactement. D'accord, OK.
+[00:21:27] Et donc c'est pour ça qu'on dit les
+[00:21:28] facteurs environnementaux ont un grand
+[00:21:29] impact puisque, en fait, plus tu vas
+[00:21:31] augmenter tes facteurs environnementaux,
+[00:21:32] plus tu vas tirer ta pièce en fait.
+[00:21:34] Hmm. Hmm.
+[00:21:35] Moi, j'avais vu une super animation où
+[00:21:36] ça montrait les rayons UV comment ils
+[00:21:38] cassent l'ADN. Après, l'ADN se
+[00:21:39] recompose, mais s'il se recompose avec
+[00:21:41] des erreurs, ça, il peut commencer à
+[00:21:43] Bah, voilà.
+[00:21:43] Oui, euh tes tes chances d'avoir une,
+[00:21:44] enfin voilà, plus tu tires la pièce
+[00:21:46] La copie elle commençait à se dégrader,
+[00:21:47] quoi.
+[00:21:47] C'est ça. C'est ça. Et donc ensuite,
+[00:21:49] voilà, tu tu perds cette capacité
+[00:21:50] d'apoptose. L'apoptose, c'est le suicide
+[00:21:52] cellulaire. C'est-à-dire que la la
+[00:21:53] machinerie est bien faite. Normalement,
+[00:21:54] quand une cellule est plus capable de de
+[00:21:57] se diviser, elle va, euh, elle va, quand
+[00:22:00] elle ouvre son livre, son codex pour,
+[00:22:01] euh, pour lire son son ADN, elle dit:«
+[00:22:03] Bah, en fait, je sais plus faire, bah
+[00:22:05] mon seul truc que j'ai à faire, c'est me
+[00:22:06] suicider.» Et donc là, bah tant mieux,
+[00:22:08] tu passes à autre chose. Et là, la
+[00:22:09] cellule elle dit bah tant pis, je m'en
+[00:22:10] fous, je me débrouille quand même. Mais
+[00:22:11] c'est ça qui fait que bah la machine
+[00:22:12] s'emballe et que
+[00:22:13] Et
+[00:22:17] c'est Comme l'agent Smith dans Matrix,
+[00:22:18] quoi.
+[00:22:18] Ouais, mais surtout aussi, il faut
+[00:22:19] savoir, il y a aussi un certain nombre
+[00:22:20] de fois où, en fait, c'est le système
+[00:22:21] immunitaire, en fait, qui détecte qu'une
+[00:22:22] cellule fonctionne pas très bien et va
+[00:22:23] l'aider à se suicider ou va la suicider,
+[00:22:24] quoi. Et quand tu es un quand tu as une
+[00:22:26] cancer
+[00:22:26] Comment on dit VRS quoi, on va t'aider à
+[00:22:28] suicider quoi.
+[00:22:28] Ouais, exact. Et et une cellule
+[00:22:30] cancéreuse, c'est qu'en fait
+[00:22:32] Elle continue à se reproduire alors
+[00:22:33] qu'elle est dysfonctionnelle.
+[00:22:36] Euh et surtout, mais elle est
+[00:22:38] suffisamment Elle ressemble trop à une
+[00:22:40] cellule saine que ton système
+[00:22:42] immunitaire est pas capable de le tuer.
+[00:22:43] Parce qu'en fait, je pense que tout le
+[00:22:44] monde fabrique des cellules cancéreuses
+[00:22:46] et c'est normal, mais ton système
+[00:22:47] immunitaire, il y en a très peu. Et là,
+[00:22:49] c'est le cas où le système immunitaire
+[00:22:50] n'y arrive pas et elle se et elle
+[00:22:52] prolifère et elle prolifère et en
+[00:22:54] proliférant, elle prend de plus en plus
+[00:22:55] de place, d'énergie et elle elle casse
+[00:22:57] le fonctionnement de l'organe. Et ce qui
+[00:22:59] est très gênant, c'est qu'ensuite elle
+[00:23:00] va continuer, elle va essaimer et là, tu
+[00:23:02] en as partout.
+[00:23:03] Mais j'ai une question pour toi euh
+[00:23:05] Julien euh
+[00:23:07] pour reprendre ce que disait JB.
+[00:23:09] Euh est-ce que euh enfin
+[00:23:12] cette cellule qui se qui mute suffis pas
+[00:23:16] suffisamment pour être cancéreuse, pas
+[00:23:17] assez pour être détectée par le système
+[00:23:18] immunitaire.
+[00:23:20] Pourquoi il y a une infinité de
+[00:23:21] mutations qui remplit cette case, tu
+[00:23:23] vois. Euh, j'imagine que dans l'histoire
+[00:23:26] de la cancérologie, on a... on s'est
+[00:23:27] dit:« Tiens, il y a une...
+[00:23:29] il y a... il y a un... il y a un gène
+[00:23:30] qui doit être certainement codé, un
+[00:23:32] passe-partout», et en fait, finalement
+[00:23:34] la, la probabilité, c'est la probabilité
+[00:23:35] que ce gène-là mute comme il faut et,
+[00:23:37] paf, ça y est, tu vois. Mais euh je je
+[00:23:39] ma compréhension de surface hein, c'est
+[00:23:41] C'est tout à fait ça.
+[00:23:42] c'est pas le cas.
+[00:23:42] Si si, c'est ça, c'est ça.
+[00:23:43] Mais, mais est-ce que c'est, est-ce que
+[00:23:45] c'est un gène dans l'absolu, euh, ou
+[00:23:48] est-ce que c'est, euh, peut-être un
+[00:23:49] assemblage de gènes, comme on disait
+[00:23:50] tout à l'heure, voilà, il y a un peu des
+[00:23:51] deux, mais, euh, ou est-ce que c'est un
+[00:23:54] gène par exemple pour moi?
+[00:23:56] Tu vois, est-ce qu'il y a un côté il y a
+[00:23:57] un côté un peu unique, comme tu dis,
+[00:23:58] c'est tes cellules qui deviennent
+[00:23:59] cancéreuses. Donc c'est ton corps contre
+[00:24:01] ton corps. Mais euh, s'il y a, si tu
+[00:24:03] veux, cette euh... est-ce qu'il y a, si
+[00:24:06] tu veux, cette mutation quelque part
+[00:24:08] qu'on retrouve du coup, parce que bah
+[00:24:09] oui, c'est la mutation euh dans ce
+[00:24:11] cas-là qui fait nous qui nous fait
+[00:24:12] passer sous le radar, et dans ce cas-là,
+[00:24:13] pourquoi ça ne marche pas d'attaquer
+[00:24:15] cette mutation en particulier?
+[00:24:16] Alors ça marche. Donc en fait
+[00:24:17] Ça marche.
+[00:24:18] Donc c'est c'est c'est tes cellules,
+[00:24:20] mais on a un génome commun. Comme on est
+[00:24:21] des humains, on a des génomes communs.
+[00:24:23] Donc on a des gènes en commun.
+[00:24:24] Ouais. D'accord. Ouais.
+[00:24:24] Et on a deux types de gènes qui qui
+[00:24:26] marchent dans les dans les cancers. Il y
+[00:24:28] a des ce qu'on appelle des
+[00:24:29] proto-oncogènes, des gènes qui vont
+[00:24:31] favoriser les cancers, favoriser la
+[00:24:33] croissance.
+[00:24:33] C'est une famille de gènes ?
+[00:24:34] C'est une famille de gènes, voilà. Et
+[00:24:36] cela, à l'état de base, ils sont
+[00:24:38] endormis, ils ne fonctionnent pas.
+[00:24:40] Ils sont utiles que quand
+[00:24:41] OK. C'est une sorte de rustine génétique
+[00:24:42] ou un truc comme ça ?
+[00:24:42] Non non, c'est euh ils sont activés que
+[00:24:44] quand tu as besoin de croissance. C'est
+[00:24:45] En fait, c'est des facteurs de
+[00:24:46] croissance qui vont dire là il faut les
+[00:24:47] gars, allez-y, on se multiplie. Et à
+[00:24:49] l'inverse, tu as des gènes qui sont
+[00:24:51] suppresseurs de tumeurs et ils sont là
+[00:24:53] pour enlever les les les les anomalies.
+[00:24:55] Et cela, à l'état de base, ils sont
+[00:24:56] activés pour justement détecter quand il
+[00:24:57] y a une anomalie. Et si tu as une
+[00:24:59] mutation sur cela, si tu as une mutation
+[00:25:01] qui active un gène qui favorise les
+[00:25:03] cancers, bah du coup euh là où il était
+[00:25:05] endormi, bah là tu le réveilles et là tu
+[00:25:07] l'actives à fond. Et là, c'est parti. Ou
+[00:25:09] à l'inverse, le truc qui te protégeait,
+[00:25:10] tu l'endors et du coup, il y a plus rien
+[00:25:12] qui te protège.
+[00:25:12] D'accord.
+[00:25:13] Et ça, on a tous On les on les a tous en
+[00:25:14] commun, si tu veux.
+[00:25:16] Et du coup, euh,
+[00:25:19] imaginons dans une... dans un scénario
+[00:25:20] hypothétique de, euh, de... tu sais, je
+[00:25:23] parle pas d'épigénétique, mais tu sais,
+[00:25:25] de si on pouvait réécrire un peu ton
+[00:25:27] ADN, euh, est-ce qu'on pourrait aller
+[00:25:29] corriger cette mutation au sein des
+[00:25:31] cellules cancéreuses et elle
+[00:25:33] retrouverait un fonctionnement normal?
+[00:25:34] Alors, tu pourrais, théoriquement. C'est
+[00:25:36] juste qu'aujourd'hui
+[00:25:36] Technique, OK, d'accord.
+[00:25:37] aujourd'hui, c'est pas possible. Mais
+[00:25:39] mais voilà, mais théoriquement, si tu
+[00:25:41] réécrivais euh le code complet euh tu
+[00:25:44] pourrais euh effacer ça, ouais.
+[00:25:45] Ça deviendrait bon voilà, une masse de
+[00:25:47] de voilà une masse, mais euh
+[00:25:48] Ça reviendrait peut-être à la normale,
+[00:25:49] on sait pas trop comment ça marcherait,
+[00:25:50] mais théoriquement, dans le concept,
+[00:25:52] c'est faisable. Euh tu avais euh à
+[00:25:54] l'époque CRISPR Cas9 qui avait euh fait
+[00:25:56] beaucoup parler de de lui. Euh c'était
+[00:25:58] le ciseau ADN qui te permettait de
+[00:25:59] couper et de remettre une séquence. Euh
+[00:26:02] pour l'instant, ça reste encore
+[00:26:03] Ouais, parce qu'à l'heure des CRISPR,
+[00:26:05] enfin, tu sais, même des des virus ou
+[00:26:07] même de l'ADN messager, euh, l'ARN,
+[00:26:09] pardon, messager, euh, j'imagine que
+[00:26:11] c'est des,
+[00:26:12] c'est des avenues qui sont encore
+[00:26:14] probablement explorées, mais c'est quoi,
+[00:26:17] toi, ton niveau de d'espoir, euh, de ce
+[00:26:20] genre de méthodologie ?
+[00:26:21] Alors, celle-là, je pense qu'elle est
+[00:26:22] ultra complexe.
+[00:26:23] OK.
+[00:26:24] Je pense que euh la la
+[00:26:27] la voie du du système immunitaire est
+[00:26:28] plus intéressante, il y a
+[00:26:29] l'immunothérapie.
+[00:26:30] Ouais.
+[00:26:30] L'immunothérapie, c'est quoi? En gros,
+[00:26:32] c'est euh une un produit qu'on t'injecte
+[00:26:34] qui va réapprendre à ton organisme
+[00:26:35] immunitaire à faire le job. C'est en
+[00:26:37] gros, ta police, elle elle est fatiguée
+[00:26:38] parce que tu lui as tellement tapé la
+[00:26:39] tête avec les facteurs environnementaux
+[00:26:41] que elle se met au repos. Et donc, c'est
+[00:26:42] là où elle laisse passer euh un peu tout
+[00:26:45] le monde. Et donc là, en gros, tu
+[00:26:46] injectes l'immunothérapie et tu tu tu
+[00:26:48] ramènes tes tes tes flics à l'école et
+[00:26:50] tu leur redemandes de de se remettre en
+[00:26:52] mode super commando.
+[00:26:52] Tu changes la la doctrine de policiers.
+[00:26:55] Exactement.
+[00:26:55] [rires] Exactement.
+[00:26:56] Exactement.
+[00:26:57] Avec les événements récents, euh pour
+[00:26:58] traiter les choses différemment. Voilà
+[00:27:01] et euh
+[00:27:01] Exactement.
+[00:27:02] Là, il y a les dernières euh avancées,
+[00:27:04] ce serait éventuellement faire un vaccin
+[00:27:06] anticancéreux. C'est-à-dire de dire
+[00:27:07] Il sera généraliste, tu penses?
+[00:27:08] Non. Non, il sera hyper hyper ciblé,
+[00:27:10] hein. Mais
+[00:27:11] Ciblé de quelle dans quelle dimension?
+[00:27:12] Bah, l'idée, c'est euh
+[00:27:13] Le type de cancer, les gens
+[00:27:15] Le type de cancer.
+[00:27:16] Le type de cancer.
+[00:27:16] Uniquement celle qui est à l'étude,
+[00:27:17] c'est pour les les tumeurs cérébrales.
+[00:27:19] Euh, effectivement, euh l'idée, c'est de
+[00:27:21] te dire: avant que ça arrive ou quand
+[00:27:23] c'est en train d'arriver, on t'injecte
+[00:27:25] un truc et, encore une fois, qui va euh
+[00:27:26] super tuner ton euh ton système
+[00:27:28] immunitaire, qui va pouvoir lui-même, de
+[00:27:30] lui-même, combattre la maladie sans que
+[00:27:31] tu aies besoin d'un autre produit
+[00:27:32] complémentaire.
+[00:27:33] Pour l'instant, c'est vraiment euh
+[00:27:35] purement exploratoire, mais en tout cas,
+[00:27:36] cette piste, elle est hyper
+[00:27:36] intéressante.
+[00:27:37] En tout cas, sur le principe, euh
+[00:27:38] C'est faisable.
+[00:27:39] C'est dingue. Et et la radiothérapie,
+[00:27:41] c'est quand même assez euh enfin c'est
+[00:27:43] déjà, le premier radiothérapeute, tu
+[00:27:44] m'as appris qu'il était français.
+[00:27:45] Hmm.
+[00:27:46] Hein, c'est ça? Et je sais plus comment
+[00:27:47] il s'appelle.
+[00:27:47] Delpègne. Delpègne, ouais.
+[00:27:48] Victor Delpègne, c'est ça? Euh voilà,
+[00:27:50] mais il y a toute une histoire de
+[00:27:51] Qui a quel année?
+[00:27:52] de test and euh 96 1896
+[00:27:58] Enfin, ça la découverte, c'est 1896.
+[00:27:58] OK. La découverte du rayonnement du
+[00:27:59] rayonnement
+[00:28:00] comme traitement, on va dire. C'est
+[00:28:02] qu'en fait, au départ, les mecs, donc il
+[00:28:03] y a eu euh le truc classique de euh le
+[00:28:05] la radiologie de la main de madame
+[00:28:06] Röntgen, vous savez, celle qu'on voit
+[00:28:07] facilement avec le l'anneau. Alors, pour
+[00:28:09] la petite anecdote, ça, c'était une
+[00:28:11] image qui a été refaite.
+[00:28:13] La première image, elle date de la
+[00:28:14] veille.
+[00:28:14]  même ça, c'est un fake news,
+[00:28:16] Ouais ouais, ça c'est la première fake
+[00:28:18] news. Avec la bague. Ça, c'est l'image
+[00:28:20] du lendemain faite pour le journal,
+[00:28:21] super belle, refaite 10 fois, euh
+[00:28:23] retouchée, là. La première, tu la vois,
+[00:28:24] elle est dégueu. C'est vraiment tu as
+[00:28:25] l'impression d'avoir euh une main avec
+[00:28:27] deux doigts comme ça. Euh donc voilà,
+[00:28:29] ça, c'était pour la petite histoire.
+[00:28:30] Mais
+[00:28:31] Mais elle dit elle dit, je crois,
+[00:28:32] elle a dit j'ai vu ma mort
+[00:28:33] Ah bah, elle a
+[00:28:33] vu la photo
+[00:28:34] Quand elle a vu la photo, elle a vu son
+[00:28:35] squelette, elle a dit j'ai vu ma mort
+[00:28:36] quoi, tu vois. J'ai vu euh voilà.
+[00:28:38] Potentiel avec la bague esthétique, on
+[00:28:40] va dire, on aime ou on aime pas mais
+[00:28:41] c'est esthétique. Autant la première
+[00:28:42] effectivement tu, pour Halloween, tu
+[00:28:43] fais un carton.
+[00:28:45] [musique]
+[00:28:48] Je suis déguisé en radio de Hannah
+[00:28:50] C'est ça. Et donc euh ce, c'est à ce
+[00:28:52] moment-là qu'on qu'on a commencé à se
+[00:28:54] rendre compte que le rayonnement, qu'il
+[00:28:56] soit photon ou radioactif, pouvait avoir
+[00:28:58] un impact sur les tissus biologiques.
+[00:29:00] Comment on s'en est rendu compte? C'est
+[00:29:01] les mecs ils avaient trouvé un bout du
+[00:29:02] radium par terre, ou un truc radioactif,
+[00:29:04] et il avait mis dans une petite pipette.
+[00:29:06] Puis la pipette, il l'avait mis euh dans
+[00:29:07] la blouse
+[00:29:08] Comme tout bon médecin, dans la blouse.
+[00:29:09] Dans la blouse quoi. Et puis au bout de
+[00:29:11] 3 semaines, les mecs ils avaient enlevé
+[00:29:12] la blouse et en fait ils avaient un la
+[00:29:13] peau qui commençait à à faire un trou
+[00:29:15] quoi. Et donc les mecs sont décédés très
+[00:29:16] rapidement euh parce que en fait ça
+[00:29:18] avait euh ça avait flingué la peau,
+[00:29:20] voilà.
+[00:29:21] Et donc ensuite les mecs se sont dit
+[00:29:21] attends, ça a fait un trou. Mais si on
+[00:29:23] fait ça euh sur euh des euh grosses
+[00:29:27] boules de tumeur qu'on voit bien et
+[00:29:28] qu'on met ça un petit peu tous les
+[00:29:29] jours, est-ce qu'on peut pas faire la
+[00:29:29] même chose mais du coup faire diminuer
+[00:29:31] euh la tumeur. Mais au lieu de faire en
+[00:29:32] continu parce que ça fait un gros
+[00:29:33] cratère, est-ce qu'on peut pas faire un
+[00:29:35] peu tous les jours. Donc les mecs ont
+[00:29:36] pris leur petit tube et tous les jours,
+[00:29:37] ils allaient voir au début c'était des
+[00:29:38] des chèvres qui avaient des des
+[00:29:39] lymphomes, donc des gros tumeurs des
+[00:29:41] ganglions. Et tous les jours, ils
+[00:29:42] mettaient la petite euh le petit le
+[00:29:44] petit tube dessus, une fois par jour, 10
+[00:29:45] minutes comme ça. Et en fait comme ça,
+[00:29:46] ils ont fait fondre le ganglion. C'est
+[00:29:48] pour ça que depuis la curiethérapie on
+[00:29:49] fait ça par séance, une fois par jour,
+[00:29:52] pour justement étaler un petit peu tous
+[00:29:53] les jours.
+[00:29:53] Vous allez me dire c'est pour ça qu'on
+[00:29:54] fait ça que sur les chèvres maintenant.
+[00:29:55] Mais non. [rires]
+[00:29:56] Mais donc ça veut dire que quand même
+[00:29:58] radiothérapeute, c'est donc
+[00:29:59] l'utilisation de rayons ionisants. Mais
+[00:30:01] ça veut dire quoi, tu fais alpha, bêta,
+[00:30:03] gamma
+[00:30:03] Alors, globalement tu fais globalement
+[00:30:05] du photon
+[00:30:06] un petit peu de proton. Et en
+[00:30:07] curiethérapie, c'est là où tu pars sur
+[00:30:09] le mode radioactif effectivement avec du
+[00:30:10] césium Bah donc du photon.
+[00:30:11] D'accord.
+[00:30:12] Explique euh peut-être alpha, bêta,
+[00:30:13] gamma Mais comment ça? Ah moi je veux
+[00:30:14] bien mais euh Mais en plus comme tu
+[00:30:16] comme il parle en photon en photon,
+[00:30:18] proton et tout, il faut peut-être faire
+[00:30:19] le lien aussi. Moi j'aurais dit moi
+[00:30:20] c'est pour moi c'était que du gamma,
+[00:30:21] non?
+[00:30:22] Non non.
+[00:30:22] Alors il y a il y a il y a du gamma hein
+[00:30:24] D'accord. Ou peut-être du bêta
+[00:30:27] Donc en fait les les les rayonnements
+[00:30:29] nucléaires sont euh classés en fonction
+[00:30:33] de euh quelle est la particule
+[00:30:35] élémentaire que tu vas envoyer. D'accord
+[00:30:37] ? Donc soit tu vas envoyer euh des
+[00:30:40] protons, soit tu vas envoyer des
+[00:30:44] électrons, soit tu vas envoyer des
+[00:30:46] photons. Et donc c'est euh Et
+[00:30:48] évidemment, plus ta particule est
+[00:30:50] grosse, plus elle est facile à arrêter.
+[00:30:52] Euh.
+[00:30:54] Par exemple, de fait, les les atomes et
+[00:30:56] les protons, c'est ce qu'il y a de plus
+[00:30:57] facile, hein. Une feuille de papier, ça
+[00:30:58] l'arrête. Soit c'est des choses qui sont
+[00:31:00] beaucoup plus
+[00:31:00] Mais dans ce cas-là, elle est chargée,
+[00:31:01] aussi. Elle est plus chargée que
+[00:31:02] Et soit c'est des choses où il faut euh
+[00:31:05] du euh euh du blindage pour passer à
+[00:31:08] travers.
+[00:31:08] Alors, proton, faut du blindage quand
+[00:31:09] même, hein.
+[00:31:11] Oui, mais pas pour un euh pour certains
+[00:31:12] atomes quand même.
+[00:31:13] Oui, pas pour certains atomes, mais le
+[00:31:14] le proton qu'on utilise en traitement,
+[00:31:16] euh il y a quand même un bon cœur avec 2
+[00:31:17] m de
+[00:31:18] Mais quand tu continues, hein, tu vas tu
+[00:31:19] Sur 2 m de plomb. Ouais, 2 m de plomb, 2
+[00:31:21] m de béton, 10 cm de plomb. C'est un
+[00:31:22] rayonnement gamma associé.
+[00:31:23] C'est le neutron, en fait, qui qui est
+[00:31:25] créé euh le truc qui qui qui traverse.
+[00:31:27] Mais ensuite, bah tu vois, tu as des
+[00:31:28] neutrinos, il te faut euh
+[00:31:31] 100 km de béton et de granite pour
+[00:31:33] l'arrêter. Voilà, bah vous faites pas
+[00:31:34] encore ça, euh vous faites pas encore
+[00:31:35] des traitements aux neutrinos. Mais
+[00:31:37] donc, en fait, c'est c'est important
+[00:31:38] parce que euh
+[00:31:40] aujourd'hui, enfin, tu vois, c'est pas
+[00:31:41] juste des rayons X, il y a plusieurs
+[00:31:43] technologies qui te envoient pas les
+[00:31:45] mêmes, parce que les rayons X, hein
+[00:31:47] Un rayonnement, ouais.
+[00:31:48] c'est un rayonnement électromagnétique,
+[00:31:50] donc comme la lumière, mais à une autre
+[00:31:54] à une autre fréquence et à une autre
+[00:31:55] longueur d'onde.
+[00:31:56] Mais l'histoire de la radio de la
+[00:31:57] radiologie, radiothérapie de la des
+[00:32:00] rayons X, elle est drôle. Dans les
+[00:32:01] années 20 jusqu'aux années 60 aux USA,
+[00:32:03] on prenait on faisait des des rayons X
+[00:32:05] des pieds des enfants ou des adultes
+[00:32:08] pour euh leurs chaussures, pour faire
+[00:32:09] des chaussures sur mesure ou quoi que ce
+[00:32:11] soit. Tu sais, c'était normal, on se
+[00:32:12] rendait pas compte. Ah, ouais, ouais. Tu
+[00:32:12] sais, dans les années dans les années
+[00:32:14] 30, euh il y avait, tu sais, les les
+[00:32:16] lampes, enfin les, pardon, les montres
+[00:32:17] fluorescentes au radium au radium ou à
+[00:32:20] l'uranium, hein.
+[00:32:21] Et tu et tu
+[00:32:21] Bah, ça fait chauffage en même temps. Tu
+[00:32:22] sais, on s'est rendu compte que c'était
+[00:32:23] toxique.
+[00:32:23] Ouais, quand à cause du cancer de la
+[00:32:25] langue et de la gorge, des nanas qui
+[00:32:27] parce qu'ils s'étaient peintes avec des
+[00:32:28] petits pinceaux, et donc elles le
+[00:32:29] faisaient et elles humidifiaient avec
+[00:32:31] leur langue.
+[00:32:32] Et donc, elles mettaient du radium sur
+[00:32:33] la langue tous les jours, comme ça, et
+[00:32:34] donc du coup, bah cancer de la langue.
+[00:32:36] Et parce que c'est et c'était des des
+[00:32:38] montres hyper cool parce qu'en fait ça
+[00:32:40] Ça continue, ouais. Tu pouvais le voir
+[00:32:42] la nuit, quoi.
+[00:32:43] Bah, tu peux toujours voir, encore.
+[00:32:44] Non, [rires] mais tu sais que
+[00:32:45] aujourd'hui, si tu en as, il y a une une
+[00:32:47] task force dédiée euh genre de l'État,
+[00:32:50] qui vient chez toi, hazmat et tout, pour
+[00:32:52] décommissionner ce genre de truc. Encore
+[00:32:54] aujourd'hui, les montres, tu sais,
+[00:32:55] fluorescentes et tout.
+[00:32:56] Tu avais même des pulls au radon, à un
+[00:32:57] moment.
+[00:32:58] Non, tu peux parler de la Bretagne, par
+[00:32:59] exemple. Ouais, Bretagne, le granite
+[00:33:01] granite breton, tu vois, ça a ils ont le
+[00:33:03] chauffage intégré au bâtiment, quoi.
+[00:33:04] [rires]
+[00:33:04] Et donc la plupart des choses que tu
+[00:33:05] fais aujourd'hui, c'est euh euh c'est du
+[00:33:09] rayon gamma. Non, c'est du rayon, c'est
+[00:33:10] du photon.
+[00:33:11] C'est du photon.
+[00:33:12] 90 % c'est du photon.
+[00:33:13] Du coup, on parle
+[00:33:13] En fait, c'est le plus facile à gérer,
+[00:33:15] en fait. La machine, elle est assez
+[00:33:16] petite. Euh le le bunker qu'il te faut,
+[00:33:19] il est pas trop grand, trop euh trop
+[00:33:21] blindé non plus.
+[00:33:21] Ça, parce qu'en fait, tu tu fais les
+[00:33:22] rayons dans un bunker, tu disais, 2 m de
+[00:33:24] béton, des centimètres de plomb.
+[00:33:26] 2 m, c'est ça. Dans tous les axes.
+[00:33:27] Dans tous les axes, pour que les rayons,
+[00:33:28] parce que ça va avoir un aspect
+[00:33:29] important pour la suite, hein. Parce que
+[00:33:30] ça veut dire que les gens prennent des
+[00:33:31] rayons dans ce bunker.
+[00:33:33] Et euh et ben, les rayons et que dans ce
+[00:33:35] bunker, quoi et que dans ce bunker. Donc
+[00:33:36] Que dans ce bunker, ouais.
+[00:33:37] Mais mais du coup, j'ai j'ai une
+[00:33:38] question pour toi, parce que on on on
+[00:33:39] parle du euh enfin le truc, c'est
+[00:33:41] souvent le radon en Bretagne, que en
+[00:33:43] fait, il y a il y a une dose de
+[00:33:44] rayonnement euh naturelle, entre
+[00:33:46] guillemets, hein, évidemment. Euh enfin
+[00:33:49] pour le coup, naturel, mais je veux
+[00:33:50] dire, une dose euh optimale pour créer
+[00:33:53] une
+[00:33:54] une protection naturelle. Euh j'avais
+[00:33:56] j'avais lu ça sur euh en particulier les
+[00:33:59] alors, je sais plus quelle espèce, qui,
+[00:34:00] en gros, bah c'était les euh les animaux
+[00:34:03] à Pripyat, tu vois, donc à Tchernobyl,
+[00:34:06] pour faire simple.
+[00:34:07] Que en gros, tu as une immunité qui se
+[00:34:09] développe, bah un peu par sélection
+[00:34:10] naturelle, quoi. Euh et que si tu en as
+[00:34:13] pas, bah tu es vulnérable. Si tu en as
+[00:34:15] trop, évidemment, tu tu meurs. Mais que
+[00:34:17] t'en avoir un peu, euh bah c'est pas si
+[00:34:20] mal non plus.
+[00:34:20] On peut avoir un
+[00:34:21] Donc ça se pour développer une immunité
+[00:34:22] euh une immunité.
+[00:34:24] À choisir, je préfère pas en avoir.
+[00:34:25] Euh c'est ouais bon bah
+[00:34:26] Tant pis, j'ai pas l'immunité à choisir
+[00:34:28] perso. [rires] Je veux pas savoir si je
+[00:34:29] suis dans le groupe de ceux qui vont euh
+[00:34:30] s'en sortir ou pas, quoi.
+[00:34:31] Comme il disait, tu as tu as toujours
+[00:34:32] cette ce truc latent en permanence, où
+[00:34:35] tu peux peut-être avoir des cellules
+[00:34:35] cancéreuses qui sont détruites sans euh
+[00:34:37] créer de cancer, mais euh
+[00:34:38] C'est sûr. Mais il y a une partie de ce
+[00:34:40] sera détruit, une partie de ce sera créé
+[00:34:41] par
+[00:34:41] Ouais, c'est ça, ouais. Donc les
+[00:34:43] cancers, c'est mondial, c'est plusieurs
+[00:34:45] quoi, millions, dizaines de millions de
+[00:34:46] personnes par an.
+[00:34:47] Hum, bien sûr bah c'est la première euh
+[00:34:49] top, c'est toujours euh coup d'à coup
+[00:34:50] avec les maladies cardiovasculaires dans
+[00:34:51] les pays développés quoi, top 1 ou top
+[00:34:53] 2, mais euh c'est euh ça fait partie des
+[00:34:54] maladies du siècle, c'est évident.
+[00:34:56] D'accord, donc maladie du siècle. Et en
+[00:34:57] particulier, toi tu t'occupes, tu es en
+[00:34:58] France, tu travailles en France. Euh et
+[00:35:01] donc en particulier, tu t'occupes
+[00:35:02] Ouais.
+[00:35:02] d'un sujet un peu lourd, du cancer euh
+[00:35:04] des enfants.
+[00:35:04] Hum.
+[00:35:05] Euh, c'est combien de cancers d'enfants
+[00:35:06] dans le monde, c'est traité, c'est
+[00:35:08] Dans le monde, en tout, c'est 400 000
+[00:35:09] par an, à peu près.
+[00:35:10] 300 000 parents, enfants
+[00:35:11] À l'échelle du monde, d'accord.
+[00:35:12] Ouais. Et un enfant, on les traite à
+[00:35:14] partir de combien de temps?
+[00:35:15] Pardon. Alors, en radiothérapie, c'est
+[00:35:16] le premier enfant qu'on traite, en
+[00:35:17] général, c'est 18 mois.
+[00:35:18] Oh là là.
+[00:35:18] Et après euh bon bah tu peux dire enfant
+[00:35:20] jusqu'à quel temps. Après, on a
+[00:35:21] développé les les AJA, donc adolescents,
+[00:35:23] jeunes adultes, qui vont en général
+[00:35:24] jusqu'à 25 ans, parce qu'on s'est rendu
+[00:35:26] compte que bah ils étaient plus vraiment
+[00:35:27] des enfants.
+[00:35:28] Ils ont pas vraiment les, ils ont plus
+[00:35:29] les questions des enfants, mais ils ont
+[00:35:30] pas encore les problématiques des
+[00:35:32] adultes. Ils sont plus entre les deux.
+[00:35:33] Est-ce que je me marie, est-ce que je
+[00:35:35] fonde une famille, est-ce que j'achète
+[00:35:37] une maison, est-ce que je fais un
+[00:35:37] crédit. Euh donc ils sont entre deux,
+[00:35:39] donc on avait on a créé une section
+[00:35:41] spéciale dédiée pour eux, pour répondre
+[00:35:42] aussi à ces à ces interrogations-là.
+[00:35:43] Pourquoi pas avant 18 mois?
+[00:35:45] Avant 18 mois, c'est comme on disait
+[00:35:46] hein, comme ça bloque la croissance,
+[00:35:47] pour le coup, c'est beaucoup trop
+[00:35:48] délétère et malheureusement euh on
+[00:35:50] essaye avec autre chose. Voilà.
+[00:35:52] Et donc toi, tu es, tu t'es fait
+[00:35:53] connaître entre autres parce que, euh,
+[00:35:56] tu t'es, tu t'es rendu compte— alors
+[00:35:57] c'est l'histoire de Charlène, un peu,
+[00:35:58] que tu racontes souvent— mais parce que
+[00:36:00] ces bunkers, les bunkers dans lesquels
+[00:36:02] on fait le truc, euh, les médecins, ils
+[00:36:03] peuvent pas rester.
+[00:36:04] Aucun humain en fait, c'est-à-dire que
+[00:36:06] le médecin non, le manipulateur non, et
+[00:36:07] les parents non plus. C'est ce qui
+[00:36:09] aimerait rester, c'est les parents pour
+[00:36:10] euh pour accompagner leur enfant,
+[00:36:11] puisque dans dans tous leurs
+[00:36:13] traitements, il y a toujours papa, maman
+[00:36:14] en fait. Pour euh la chimio, il y a
+[00:36:16] papa, maman à côté de toi. Euh pour euh
+[00:36:17] le scanner, papa, maman peuvent mettre
+[00:36:19] un tablier, la dose est tellement plus
+[00:36:20] faible que tu prends un petit tablier
+[00:36:21] avec un peu de plomb et puis ça suffit.
+[00:36:23] Là, c'est tellement puissant que
+[00:36:25] personne peut rester. Pas papa, maman,
+[00:36:26] pas ton chien, pas voilà, tu as tu as
+[00:36:28] ton doudou à la rigueur, mais c'est tout
+[00:36:29] quoi.
+[00:36:30] Et euh Et donc ils sont tous seuls quoi.
+[00:36:32] Ouais, ils sont tous seuls.
+[00:36:32] Ils ont 4 ans et 5 ans, ils sont tout
+[00:36:33] seuls.
+[00:36:34] Voilà.
+[00:36:34] Oh là là. Et ils doivent sûrement rester
+[00:36:37] calme, ils doivent s'allonger, enfin tu
+[00:36:38] vois, ils ont sûrement un truc euh
+[00:36:40] Hum. J'imagine que c'est un endroit un
+[00:36:41] peu, bon enfin la cause pour laquelle
+[00:36:43] ils sont là et puis euh euh et puis
+[00:36:45] c'est un endroit bon bah qui est
+[00:36:47] j'imagine bah médical quoi. Ouais et euh
+[00:36:50] j'imagine que tu l'agrémentes et tout
+[00:36:51] mais enfin il y a quand même un but
+[00:36:53] médical au premier, j'imagine. Donc
+[00:36:55] c'est
+[00:36:56] Et combien de temps dure la
+[00:36:58] En général c'est, en général c'est donc
+[00:37:00] c'est tous les jours euh pendant euh
+[00:37:02] donc c'est du lundi au vendredi, 10
+[00:37:04] minutes par jour au minimum. Ça peut
+[00:37:05] aller jusqu'à une heure par jour.
+[00:37:06] Jusqu'à une heure.
+[00:37:07] Ouais, parfois une heure par jour et
+[00:37:08] pendant un mois, voire parfois un peu
+[00:37:10] plus. Voilà.
+[00:37:11] Mais parce que c'est c'est quoi avant
+[00:37:13] Avant un mois.
+[00:37:13] avant ce que tu as fait justement dont
+[00:37:14] on va parler, mais ça se passait comment
+[00:37:17] ?
+[00:37:17] Bah avant
+[00:37:17] Comment tu demandes à un enfant de 4 ans
+[00:37:18] de rester allongé tout seul alors qu'il
+[00:37:20] demande pas, tu vois.
+[00:37:22] Alors bah ça se fait en fait,
+[00:37:23] c'est-à-dire quand t'as pas le choix,
+[00:37:24] t'as pas le choix quoi.
+[00:37:25] C'est-à-dire que
+[00:37:25] Il a 3 heures, il le fait pas, enfin tu
+[00:37:27] vois.
+[00:37:27] Si bah il pleure, il essaye, puis on est
+[00:37:30] on a on a plein de trucs hein. On a euh
+[00:37:31] tu as des casques de réalité virtuelle,
+[00:37:33] tu as tu peux mettre des doudous, on
+[00:37:34] leur met de la musique, tu peux leur
+[00:37:35] mettre un film, euh tu as papa maman qui
+[00:37:38] peuvent à la rigueur être à l'interphone
+[00:37:39] si vraiment c'est trop compliqué. Enfin
+[00:37:41] on on on a on a des trucs. Mais pour moi
+[00:37:43] c'était c'était pas suffisant parce que
+[00:37:45] ça ça te faisait quand même pas de
+[00:37:46] présence. Tu avais tu avais un
+[00:37:47] divertissement, on t'effaçait le cerveau
+[00:37:49] pendant 10 minutes, mais euh mais
+[00:37:51] t'étais quand même tout seul quoi.
+[00:37:52] Voilà.
+[00:37:52] Mais ça Tu peux quand même mettre des
+[00:37:54] écrans.
+[00:37:54] Tu peux mettre des écrans et juste ils
+[00:37:55] durent pas très longtemps.
+[00:37:56] Ouais, c'est ça ma question.
+[00:37:57] Il faut que tu les plombes, exactement.
+[00:37:59] C'est ça. Tu achètes tous tes écrans
+[00:38:00] pour qu'ils tiennent un peu plus
+[00:38:01] longtemps.
+[00:38:02] C'est des écrans plombés.
+[00:38:03] Ah ouais, d'accord.
+[00:38:03] Ah, c'est des écrans plombés dédiés pour
+[00:38:05] ça. Ou bien au début nous quand on avait
+[00:38:06] pas d'écran plombé, on avait une petite
+[00:38:08] tablette et la tablette bah tu la
+[00:38:09] changes tous les 3 mois quoi.
+[00:38:10] C'est jetable quoi.
+[00:38:11] Ah bah oui oui, parce que dès qu'elle
+[00:38:12] prend trois shoots, bah c'est fini quoi.
+[00:38:14] Et vous avez fait un abaque de quelles
+[00:38:16] sont les tablettes qui tiennent le plus
+[00:38:17] ?
+[00:38:17] Non.
+[00:38:18] Franchement, franchement, [rires] il y a
+[00:38:19] un moyen.
+[00:38:19] Non non, parce que quand tu les changes
+[00:38:20] tous les 3 mois, vraiment tu prends la
+[00:38:21] tablette low cost quoi, tu cherches pas
+[00:38:23] à prendre
+[00:38:23] Bah ouais mais justement, tu peux
+[00:38:24] changer, tous les 3 mois tu peux changer
+[00:38:26] pour voir combien
+[00:38:30] Ouais, tu peux mettre ton On a
+[00:38:30] l'hôpital, tu sais les dépenses
+[00:38:32] publiques, tout ça, c'est compliqué.
+[00:38:33] Et donc vous avez euh vous avez
+[00:38:34] travaillé sur un un ciel, c'est ça, tu
+[00:38:36] t'es rendu compte que en en mettant un
+[00:38:38] ciel, ça pouvait
+[00:38:38] Non, c'est pas moi, c'est pas moi qui me
+[00:38:39] suis rendu compte hein, c'est que ça
+[00:38:40] fait un moment qu'on s'est rendu compte
+[00:38:42] que bah quand tu faisais une ouverture
+[00:38:43] vers l'extérieur quand bien même elle
+[00:38:44] était factice, les gens le vivaient
+[00:38:46] mieux. Donc on a fait des études qui ont
+[00:38:47] montré qu'à peu près tu diminues de 20 %
+[00:38:49] l'anxiété de ça. Donc aujourd'hui, dans
+[00:38:50] tous les bunkers, il y a une ouverture
+[00:38:52] vers l'extérieur. Alors nous, à la
+[00:38:54] clinique, c'est c'est sous l'eau et tu
+[00:38:55] vois des tortues qui passent, quoi.
+[00:38:56] Et là, vous avez un écran quand l'enfant
+[00:38:57] Tu as un grand écran, en fait. Tu as un
+[00:38:58] grand écran quand tu es allongé et que
+[00:38:59] tu vois et qui te dit bah en gros, c'est
+[00:39:01] pas fermé parce qu'effectivement, tu as
+[00:39:02] pas de fenêtre, hein. Tu as rien. C'est,
+[00:39:03] encore une fois, 2 m de béton, 1 cm de
+[00:39:04] plomb. Donc c'est comme si c'était
+[00:39:06] ouvert.
+[00:39:06] On peut pas mettre Oui ou un dessin
+[00:39:08] animé, tu vois.
+[00:39:08] Bah tu pourrais. Tu pourrais. Encore une
+[00:39:10] fois, le dessin animé marche, mais
+[00:39:12] éteint le
+[00:39:14] voilà, c'est une diversion. C'est pas
+[00:39:15] une présence. C'est pour ça que le robot
+[00:39:16] avait ce petit truc en plus.
+[00:39:17] Ouais, donc quand même Non mais enfin,
+[00:39:19] c'est quand même intéressant parce que
+[00:39:21] c'est enfin
+[00:39:22] c'est
+[00:39:25] 12 seconds later
+[00:39:27] On on traite au millimètre près.
+[00:39:29] C'est-à-dire qu'effectivement, l'enfant
+[00:39:30] doit pas bouger. Euh et donc on a
+[00:39:33] plusieurs choses. Effectivement, ça nous
+[00:39:34] arrive de mettre des contentions sur les
+[00:39:35] enfants, hein, de les de les attacher.
+[00:39:36] Alors, on les sangle pas comme des des
+[00:39:38] bêtes, mais disons qu'on fait euh Alors
+[00:39:40] nous, on appelle ça un peu le bouclier
+[00:39:42] euh ou la robe de la princesse, ce genre
+[00:39:44] de chose. Donc c'est une espèce de
+[00:39:44] moulage qu'on leur fait sur le corps euh
+[00:39:46] pour les aider à pas bouger, en fait.
+[00:39:47] Donc c'est pendant la préparation, on
+[00:39:49] fait ça euh pour qu'il bouge pas.
+[00:39:51] C'est un moulage sur leur corps, hein.
+[00:39:52] Ouais, sur leur corps. En fait, c'est
+[00:39:53] une espèce de plastique euh
+[00:39:55] thermoformable. Tu trempes dans l'eau
+[00:39:57] tiède, tu leur appliques et en séchant,
+[00:39:58] en refroidissant, ça durcit et ça fait
+[00:40:00] l'empreinte du corps. Et tous les jours,
+[00:40:01] on leur met ça juste pour pas qu'il
+[00:40:02] bouge, en fait.
+[00:40:03] C'est à usage unique.
+[00:40:05] Ah oui, tu as une très grosse
+[00:40:05] préparation.
+[00:40:06] C'est à usage entre guillemets unique,
+[00:40:06] ouais.
+[00:40:07] Ah, c'est à usage unique. C'est que pour
+[00:40:08] le gamin.
+[00:40:08] D'accord.
+[00:40:09] Que pour le gamin. Et après, ils peuvent
+[00:40:10] le décorer, euh voilà, faire un
+[00:40:11] bouclier, faire euh voilà, une robe, ce
+[00:40:14] que tu veux. Enfin en tout cas, après,
+[00:40:15] on fait ce qu'il faut pour que ce soit
+[00:40:16] euh motivant, mais voilà, c'est c'est
+[00:40:18] comme ça qu'on qu'on évite qu'il soit
+[00:40:20] Donc donc tu as ce bunker très médical,
+[00:40:22] très euh très froid entre guillemets,
+[00:40:25] avec des appareils, tout ça. L'enfant
+[00:40:27] doit rester. Et et et à un moment, tu te
+[00:40:29] dis bon, il y a pas un truc à faire,
+[00:40:31] quoi.
+[00:40:32] Bah, si tu veux, c'est venu euh sur euh
+[00:40:35] une situation particulière, hein. Euh il
+[00:40:39] y a trois 3 ans à peu près, je je traite
+[00:40:41] une gamine et c'était le pire traitement
+[00:40:43] que j'ai fait. C'est-à-dire que la
+[00:40:44] gamine, je suis désolé Steve, hein. Euh
+[00:40:46] la gamine euh tumeur de l'épaule avec
+[00:40:49] des métastases pulmonaires et métastases
+[00:40:50] cérébrales. Donc, on lui enlève
+[00:40:52] l'épaule. Donc, le chirurgien lui enlève
+[00:40:54] toute l'omoplate. Et donc, moi, je dois
+[00:40:56] irradier l'endroit où il y avait
+[00:40:57] l'omoplate, les poumons et le crâne.
+[00:41:00] Quel âge?
+[00:41:00] 5 ans. Donc, pour te dire, le pire
+[00:41:03] traitement que j'ai fait. Traitement sur
+[00:41:04] 2 mois, euh plus d'une heure, une heure
+[00:41:06] et demie par euh par jour. Et euh cette
+[00:41:09] petite, faut savoir qu'elle est venue
+[00:41:11] tous les jours et tous les jours, elle
+[00:41:12] pleurait au moins une heure avant de
+[00:41:13] commencer son traitement. Tous les
+[00:41:14] jours. Et on a tout essayé. Les casques,
+[00:41:17] les doudous, papa, maman, euh tout.
+[00:41:20] Vraiment, on a tout ce qui existait, on
+[00:41:22] a tout essayé. Et ça marchait pas. Le
+[00:41:23] seul truc qui marchait, c'était moi qui
+[00:41:25] devais aller dans la pièce et qui devais
+[00:41:27] engueuler cette pauvre gamine pour dire
+[00:41:28] bon, maintenant, ça suffit, tu
+[00:41:28] t'allonges. Donc, cette petite gamine,
+[00:41:29] elle avait rien demandé à personne. Et
+[00:41:31] moi, j'étais le gros con qui allait
+[00:41:32] l'engueuler pour qu'elle s'allonge.
+[00:41:33] Donc, autant dire que elle l'a mal vécu.
+[00:41:35] Je l'ai mal vécu. Enfin, personne l'a
+[00:41:36] bien vécu, quoi. Les parents, voilà.
+[00:41:38] C'est nul.
+[00:41:39] Et donc, à la fin de cette expérience
+[00:41:41] euh un peu compliquée pour tout le
+[00:41:42] monde, je me dis c'est plus possible,
+[00:41:43] quoi.
+[00:41:44] Moi, faire ça comme ça, euh non, c'est
+[00:41:46] pas possible. Ça me c'est c'était
+[00:41:47] insupportable. Donc, je me dis il faut
+[00:41:48] trouver une solution. Sauf que comme on
+[00:41:50] avait tout essayé, j'étais un peu euh un
+[00:41:52] peu perdue. Et donc là, je me dis il
+[00:41:53] faut, voilà, il faut trouver une
+[00:41:54] solution.
+[00:41:55] Et sauf que, tu sais, quand tu cherches
+[00:41:56] un truc activement, tu le trouves
+[00:41:57] jamais. C'est quand tu t'y attends pas
+[00:41:59] que ça te tombe sur la gueule. Et donc
+[00:42:00] euh bah je pars au Japon
+[00:42:01] Japan
+[00:42:02] parce que j'adore aller au Japon, on en
+[00:42:03] reparlera.
+[00:42:04] Mais d'ailleurs, sur ton LinkedIn, pour
+[00:42:05] ceux qui suivent euh Julien Veylmann, ou
+[00:42:06] ta newsletter qu'on mettra en avant, euh
+[00:42:09] tu tu vas souvent au Japon et tu reviens
+[00:42:11] avec beaucoup de culture et de beaucoup
+[00:42:12] d'inside du Japon, quoi.
+[00:42:13] J'ai toujours beaucoup d'inside,
+[00:42:15] toujours. Ouais, c'est vrai. C'est vrai.
+[00:42:16] Et donc là, je vais au Japon et je fais
+[00:42:17] une grosse marche. Je vais me balader
+[00:42:19] dans la forêt et tout. Et puis euh je
+[00:42:20] rentre et je me prends une flotte
+[00:42:21] incroyable. Et puis, je suis fatigué,
+[00:42:23] euh un peu râle-bol à la fin de la
+[00:42:24] journée, hypoglycémie et cetera. Et je
+[00:42:26] rentre dans une un magasin et là, il y a
+[00:42:27] un robot qui arrive avec un grand
+[00:42:29] sourire et qui me tend une serviette.
+[00:42:31] [rires]
+[00:42:31] Je me dis, le truc tellement
+[00:42:33] japonais.
+[00:42:33] Ah ouais, non mais tellement japonais,
+[00:42:34] toi. Et
+[00:42:35] et
+[00:42:35] et je me dis, ouah, mais mais ça
+[00:42:37] ça m'a fait du bien, tu vois. C'était
+[00:42:38] une boîte de conserve, mais euh voilà,
+[00:42:40] j'étais pas bien à ce moment-là, j'avais
+[00:42:41] besoin, j'étais trempé, il m'a tendu une
+[00:42:42] serviette. Alors, c'était les petits
+[00:42:43] mouchoirs en papier, nuls
+[00:42:45] Nul, mais c'est pas grave. Mais mais
+[00:42:46] mais l'effort y était là, quoi. L'effort
+[00:42:48] était là.
+[00:42:49] Et là, je clique, je me dis attends. Il
+[00:42:50] y a des robots qui vont des endroits où
+[00:42:52] on peut pas aller. Sur Mars, les
+[00:42:54] centrales nucléaires et cetera.
+[00:42:55] Centrales nucléaires, ouais.
+[00:42:55] Il y a des robots qui avec juste un
+[00:42:57] smile comme ça, peuvent faire ta
+[00:42:58] journée. Est-ce qu'on ferait pas un
+[00:43:00] robot qui avec le smile pourrait aller
+[00:43:01] dans un endroit où on peut pas aller, le
+[00:43:02] bunker.
+[00:43:03] Bon Dieu, mais c'est bien sûr.
+[00:43:06] C'est ça qu'il faut faire, en fait.
+[00:43:08] C'est évident, c'est ça, quoi.
+[00:43:09] Oh, c'est joli. Tu as transformé le
+[00:43:10] bunker en bon cœur.
+[00:43:11] En bon cœur, exactement.
+[00:43:12] Tu l'as pas fait exprès, mais c'est
+[00:43:13] [rires]
+[00:43:13] c'est joli.
+[00:43:14] Exactement. Et donc au début, hyper
+[00:43:16] motivé, je me dis ben vas-y, je vais
+[00:43:18] construire mon robot. Donc [rires]
+[00:43:21] j'achète mon petit Arduino, je regarde,
+[00:43:23] je prends des cours et tout et puis je
+[00:43:24] commence à bidouiller. Mais c'est très
+[00:43:25] long. Donc au bout de 3 mois, je dis
+[00:43:27] bon, euh je suis quand même docteur,
+[00:43:28] j'ai d'autres trucs, enfin il y a que 24
+[00:43:29] heures dans une journée, je vais me
+[00:43:30] rendre à l'évidence, c'est pas possible.
+[00:43:32] Mais ça m'a appris le vocabulaire du
+[00:43:34] roboticien. Je connais, en tout cas, je
+[00:43:36] sais, je peux discuter, voilà, je peux
+[00:43:38] discuter avec un roboticien, je connais
+[00:43:39] le jargon.
+[00:43:39] Le jargon. Puis t'as pas de main gauche
+[00:43:40] quand même, hein. On en parlera
+[00:43:42] peut-être après, mais tous les trucs que
+[00:43:43] t'as fait
+[00:43:44] On peut en parler, on peut en parler.
+[00:43:45] On a verni quand même, hein.
+[00:43:46] Et donc ensuite, je dis bah je vais
+[00:43:47] aller voir le laboratoire de robotique à
+[00:43:48] Montpellier, il y a un laboratoire de
+[00:43:49] robotique. Je vais le voir, je dis bah
+[00:43:50] voilà, euh [raclement de gorge]
+[00:43:53] bah est-ce qu'on pourrait pas construire
+[00:43:54] un robot, avec un thésard, deux masters,
+[00:43:56] un petit projet sur 3 ans, on se fait un
+[00:43:58] truc comme ci comme ça. Et puis voilà,
+[00:44:00] dans ma tête, moi c'était facile, quoi.
+[00:44:01] Et le mec me dit bah oui oui, c'est 5
+[00:44:03] millions d'euros, 5 ans de
+[00:44:04] développement.
+[00:44:06] Je dis bon bah, ni l'un ni l'autre, on
+[00:44:07] va chercher autre chose. Et là pareil,
+[00:44:09] je bloque, j'ai pas pas d'idée, pas de
+[00:44:12] rien qui vient.
+[00:44:14] Et puis par hasard, encore une fois, je
+[00:44:15] suis sur internet, je scroll ou je sais
+[00:44:16] pas quoi et puis je vois un article qui
+[00:44:18] dit Miroki, un robot pour faire de la
+[00:44:20] logistique sociale. Puis je regarde, le
+[00:44:22] robot était mignon, j'aimais bien.
+[00:44:24] Euh j'aime bien le concept, je dis bah
+[00:44:25] c'est c'est celui-là que je veux, en
+[00:44:26] fait. Franchement, il correspond en tout
+[00:44:27] points ce que j'avais dans la tête, je
+[00:44:28] veux celui-là.
+[00:44:29] En plus, il est cool, il est
+[00:44:30] Et voilà, il avait la bonne bouille et
+[00:44:31] je me dis franchement, c'est pour les
+[00:44:33] enfants, c'est pour les enfants, c'est
+[00:44:34] parfait.
+[00:44:34] Il est enchanté, on dirait un elfe, un
+[00:44:35] lutin, machin.
+[00:44:36] Donc je regarde un peu sur internet, je
+[00:44:38] trouve le premier email que ça, je
+[00:44:40] retrouve le premier numéro de téléphone
+[00:44:41] et j'appelle au culot vraiment, je dis
+[00:44:42] bah bonjour, je suis personne, je suis
+[00:44:44] médecin.
+[00:44:45] Je suis médecin, je suis personne, mais
+[00:44:46] voilà, j'ai j'ai un problème, j'ai des
+[00:44:47] enfants qui ont besoin d'un robot, j'ai
+[00:44:49] besoin de votre robot. Est-ce que vous
+[00:44:49] voulez qu'on fasse un truc ensemble.
+[00:44:51] Je suis la personne que t'as pas envie
+[00:44:52] de voir, alors [rires] alors vois-moi
+[00:44:54] avant que tu sois obligé de me voir
+[00:44:56] quoi, tu vois.
+[00:44:57] Et et là, le mec au téléphone me dit bah
+[00:44:58] oui, enfin, ça donne tellement de sens à
+[00:45:00] la tech qu'on veut faire, vas-y on le
+[00:45:01] fait. Vas-y on le fait.
+[00:45:02] Et c'est Jérôme d'Enchanté Tools.
+[00:45:04] Voilà. Alors à l'époque c'est pas Jérôme
+[00:45:05] parce que c'est pas Jérôme que j'ai eu
+[00:45:06] direct, j'ai pris le premier numéro,
+[00:45:07] c'était je sais même plus qui c'était
+[00:45:09] mais en tout cas derrière c'est Jérôme
+[00:45:10] qui dit on y va parce que ça donne du
+[00:45:11] sens, voilà.
+[00:45:13] C'était pas Richard, non, c'était
+[00:45:14] Éléonore, exactement. Mais voilà, mais
+[00:45:16] c'était le premier numéro, j'ai trouvé
+[00:45:18] quelqu'un de l'équipe qui était là et
+[00:45:19] j'ai dit vraiment au culot, j'ai appelé
+[00:45:21] en disant je suis personne et j'ai juste
+[00:45:22] besoin de votre robot parce qu'il est
+[00:45:23] trop cool quoi. Voilà.
+[00:45:24] Et l'aventure commence comme ça.
+[00:45:25] Et l'aventure commence et donc tu
+[00:45:27] commences à installer ce robot. Euh
+[00:45:29] Alors avant de l'installer, non. Parce
+[00:45:30] que d'abord, il faut dire à l'hôpital,
+[00:45:33] bonjour, on va installer un robot
+[00:45:34] humanoïde avec un enfant euh dans une
+[00:45:38] pièce de radiothérapie où personne ne
+[00:45:39] peut aller.
+[00:45:41] Et là euh l'hôpital te dit quand même
+[00:45:43] bah non. Monsieur,
+[00:45:44] Pourquoi tu demandes ?
+[00:45:45] Vous allez vous allez voilà, maintenant
+[00:45:47] je demande plus. Mais [rires]
+[00:45:48] mais euh
+[00:45:49] T'as un retour visuel de la de la du
+[00:45:50] bunker ou euh
+[00:45:51] T'as un retour visuel, ouais.
+[00:45:52] T'as un retour visuel. Mais en gros
+[00:45:53] Avec des caméras blindées.
+[00:45:54] Exactement. Exactement. Mais on me fait
+[00:45:56] comprendre si tu veux que euh euh bah il
+[00:45:59] faut que je retourne jouer à la console
+[00:46:00] quoi.
+[00:46:00] Ah oui non alors là non.
+[00:46:01] Parce que parce que là euh bah c'est
+[00:46:03] trop, enfin, si tu veux c'est trop
+[00:46:05] outside the box quoi. C'est un truc,
+[00:46:07] c'est c'est trop futuriste.
+[00:46:08] Ah oui non non non.
+[00:46:08] Je veux dire enfin c'est un robot qui
+[00:46:10] parle, qui bouge et qui veut accompagner
+[00:46:11] un enfant là où un humain peut pas aller
+[00:46:12] quoi.
+[00:46:13] Mais tu sens que c'est un sujet de
+[00:46:15] parce que pas familier parce que là j'ai
+[00:46:17] envie de te dire euh
+[00:46:18] Tu connais pas l'administratif de
+[00:46:19] l'hôpital toi.
+[00:46:19] Ouais, non mais c'est-à-dire que moi là
+[00:46:21] j'ai envie de retourner des tables en
+[00:46:22] fait là, si tu veux.
+[00:46:23] Mais parce que toi tu tu as la vision
+[00:46:24] J'ai pas moi euh
+[00:46:25] Tu as tu as la vision du truc mais en
+[00:46:27] gros le robot à l'époque coûtait 100000
+[00:46:29] euros. Et en gros 100000 euros
+[00:46:30] Oui, il fallait le payer.
+[00:46:31] Alors déjà voilà, il fallait le payer,
+[00:46:32] on l'a fait, voilà. Mais euh non, c'est
+[00:46:34] juste l'hôpital te dit bah avec 100000
+[00:46:35] euros on peut faire autre chose en fait.
+[00:46:37] Oui, c'est pas Non, voilà, OK.
+[00:46:38] Et et
+[00:46:39] et voilà et donc tu dis j'entends hein,
+[00:46:40] je comprends. Mais moi j'ai envie d'un
+[00:46:42] robot quoi.
+[00:46:43] Non mais j'espère que l'hôpital s'est
+[00:46:44] pas dit euh vous voulez quoi, améliorer
+[00:46:46] euh aider à sauver plus d'enfants ou
+[00:46:48] aider à améliorer le traitement des
+[00:46:49] enfants? Non non, désolé, c'est pas ça.
+[00:46:51] Non mais justement, ce que tu dis,
+[00:46:52] finalement, c'est c'est hyper important:
+[00:46:54] c'est que euh ça, on va dire, ça
+[00:46:57] désabsurdise, même, enfin, au-delà euh
+[00:46:59] de ce qui s'est passé, euh c'est pas,
+[00:47:02] comme tu dis, avec 100000 € on peut
+[00:47:03] faire euh, si le but, juste, c'est de
+[00:47:04] sauver plus d'enfants, peut-être qu'on
+[00:47:05] peut sauver, enfin tu vois.
+[00:47:07] Il y a un raisonnement, bon, c'est pas
+[00:47:08] ce qui rend l'histoire pas simple.
+[00:47:09] Je comprends le raisonnement. Je
+[00:47:10] comprends le raisonnement au départ.
+[00:47:11] Même si on n'est pas d'accord et moi je
+[00:47:12] suis
+[00:47:12] Mais moi je voulais un robot.
+[00:47:13] Ouais.
+[00:47:13] J'ai dit euh bon en fait, je m'en fous
+[00:47:14] euh de toute façon les sous, c'est nous
+[00:47:15] qui sommes allés les chercher, donc de
+[00:47:16] toute façon, il faut que le robot il
+[00:47:17] existe.
+[00:47:17] Parce que vous avez levé de l'argent,
+[00:47:18] c'est ça, vous avez levé de l'argent.
+[00:47:19] On a alors, il y a une une maman qui a
+[00:47:20] malheureusement perdu sa fille et qui
+[00:47:21] nous a aidé à à lever des fonds. Donc on
+[00:47:24] a fait, c'était du crowdfunding hein, on
+[00:47:25] est allé, je suis allé dans les petites
+[00:47:26] mairies du quartier euh pitcher le le
+[00:47:29] projet et des petites papis mamies ont
+[00:47:30] donné 10 balles, 20 balles euh
+[00:47:32] à coup de 10 balles, 20 balles.
+[00:47:33] à coup de 10 balles, 20 balles, on a
+[00:47:34] récolté 160000 balles euh pour acheter
+[00:47:36] le robot, quoi.
+[00:47:36] Ça fait du pitch hein. Ça fait du pitch.
+[00:47:38] Et donc on l'a appelé le robot du cœur.
+[00:47:41] Parce que c'est la générosité des gens.
+[00:47:43] Le bon cœur.
+[00:47:43] Le bon cœur, voilà. Et donc l'étude
+[00:47:45] clinique qu'on va lancer s'appelle
+[00:47:47] Cocoro.
+[00:47:48] Ah, c'est joli.
+[00:47:49] Cocoro, le cœur en japonais.
+[00:47:50] Ouais.
+[00:47:51] Et donc c'est un acronyme parce que il
+[00:47:52] fallait bien que je cale du japonais
+[00:47:53] dans le truc. Donc c'est Kids Oncology
+[00:47:55] Companion for Optimized Radiotherapy
+[00:47:57] Outcome.
+[00:47:57] Ça, les chercheurs, les médecins, vous
+[00:47:59] êtes trop forts à trouver des acronymes.
+[00:48:00] Ouais, toujours, toujours. Tu me mets
+[00:48:01] n'importe quel mot et je trouve un
+[00:48:02] [rires] acronyme.
+[00:48:03] Ouais ouais.
+[00:48:03] Oh, tu as l'étude Wolverine, tu as
+[00:48:04] l'étude Star Trek, tu as l'étude voilà.
+[00:48:06] Donc moi j'ai j'ai calé mon japonais,
+[00:48:07] donc c'est l'étude Cocoro. Donc l'étude
+[00:48:09] Cocoro a commencé là début septembre
+[00:48:11] pour étudier l'anxiété. Ouais. Là, c'est
+[00:48:13] l'idée c'est que ça fait 2 ans, même
+[00:48:15] plus de 2 ans qu'on fait ça maintenant
+[00:48:16] en routine. Tous nos enfants sont
+[00:48:18] traités avec le robot et ça a
+[00:48:19] complètement changé la manière dont on
+[00:48:20] fait le le soin.
+[00:48:21] Alors, ça veut dire quoi? C'est-à-dire
+[00:48:22] que ton robot, il est là pendant toute
+[00:48:24] la session?
+[00:48:25] En fait, il accompagne l'enfant du début
+[00:48:26] à la fin, de des premières consultations
+[00:48:28] jusqu'aux euh sessions de traitement. Et
+[00:48:30] donc l'idée, c'est qu'on a tout un focus
+[00:48:31] de scénarios avant les sessions pour
+[00:48:34] qu'il y ait un lien qui se crée. On fait
+[00:48:35] des jeux, des histoires et cetera. Et
+[00:48:37] une fois que tu as ce lien qui se crée,
+[00:48:38] bah du coup bah le l'enfant il va avec
+[00:48:39] son pote dans la dans la pièce de
+[00:48:41] radiothérapie.
+[00:48:41] D'accord. C'est Et euh ton robot, il il
+[00:48:44] supporte comment? Il supporte mieux que
+[00:48:46] les tablettes ou pas?
+[00:48:46] Alors Il supporte bien. Donc on a donc
+[00:48:48] avant avant de le mettre, il a fallu
+[00:48:49] effectivement tester ça. Donc on a fait
+[00:48:51] appel à des mecs qui d'habitude
+[00:48:52] irradient des satellites pour voir si
+[00:48:53] ils tiennent le choc.
+[00:48:54] Parce que là, surtout je pense à l'écran
+[00:48:55] en fait du Miroki.
+[00:48:57] Alors en fait, si tu
+[00:48:58] de
+[00:48:58] il y a de la projection, mais il
+[00:49:00] y a de la projection finalement dans un
+[00:49:01] seul sens puisque la machine, elle tire
+[00:49:02] sur un plan unique. Donc tant que tu le
+[00:49:04] mets pas dans le plan unique et que tu
+[00:49:05] le dérives un peu du plan, tu prends un
+[00:49:07] peu de dose, mais pas suffisamment pour
+[00:49:09] Donc même le gamin, OK, tu lui dis
+[00:49:10] Ça veut dire que tu déplaces
+[00:49:12] Ouais. Ah ouais, donc tu déplaces le
+[00:49:13] robot quand même.
+[00:49:14] Non, en fait, tu le mets à sa place, à
+[00:49:16] la bonne place fixe dans le dans la
+[00:49:17] pièce.
+[00:49:17] Il bougera pas. Il bougera pas pendant
+[00:49:19] OK.
+[00:49:19] OK, mais il pourra réagir avec le l'UI
+[00:49:20] et cetera, mais il bouge pas.
+[00:49:21] Oui, bien sûr. Mais il est présent et il
+[00:49:22] interagit.
+[00:49:23] Et donc quand tu l'as calculé pour
+[00:49:24] éviter qu'il prenne trop de rayons quand
+[00:49:25] même.
+[00:49:25] C'est ça.
+[00:49:26] C'est ça. Et surtout, et donc ça, à la
+[00:49:27] rigueur, c'était pas très grave parce
+[00:49:28] qu'à la rigueur, tu changes l'écran du
+[00:49:29] robot. C'est chiant, mais tu peux le
+[00:49:30] faire.
+[00:49:31] Ouais.
+[00:49:31] Ce qu'on voulait pas surtout, c'est que
+[00:49:32] il renvoie pas de la dose. Non, il
+[00:49:34] renvoie pas de la dose. Que quand tu
+[00:49:35] mets un appareil électronique
+[00:49:36] Ah, ouais, ça
+[00:49:36] il prend et il absorbe et c'est abîmé,
+[00:49:39] mais souvent il renvoie une partie de la
+[00:49:40] dose. Donc en fait, si t'avais renvoyé
+[00:49:42] une partie de la dose à l'enfant,
+[00:49:42] c'était catastrophique.
+[00:49:44] Donc ça pareil, on s'est assuré que il y
+[00:49:45] ait pas de renvoi de la dose de la part
+[00:49:46] du robot. Une fois que tu sais que le
+[00:49:48] robot est safe pour lui-même et safe
+[00:49:49] pour l'enfant, là, on a eu le droit de
+[00:49:51] le mettre dans le bunker. Donc au
+[00:49:52] départ, c'était que des scénarios en
+[00:49:53] dehors du bunker. Et maintenant, on fait
+[00:49:55] le début de A à Z et on a transformé
+[00:49:57] l'expérience.
+[00:49:57] Et le changement, c'est quoi?
+[00:49:59] Bah en gros, avant, on avait des enfants
+[00:50:00] qui pleuraient quand ils venaient au
+[00:50:01] rayon. Aujourd'hui, on a des enfants qui
+[00:50:03] courent pour venir au rayon.
+[00:50:05] Du coup, si ton gamin, il vient en rayon
+[00:50:06] en courant avec le sourire, bah les
+[00:50:08] parents sont plus détendus. Si les
+[00:50:11] parents sont plus détendus, les
+[00:50:12] soignants, ils sont plus détendus. Et
+[00:50:13] donc du coup, l'ensemble est plus
+[00:50:14] détendu.
+[00:50:15] Et si tu es plus détendu pendant tout
+[00:50:17] ton traitement, qu'est-ce qui se passe
+[00:50:19] un an après quand tu rappelles les
+[00:50:20] gosses, tu dis c'était comment les
+[00:50:21] rayons? C'était trop cool les rayons.
+[00:50:23] Déjà que tu les rappelles Déjà que tu
+[00:50:24] les rappelles et tu les as au téléphone.
+[00:50:25] Non, mais c'est cool, quoi.
+[00:50:26] Ouais. Bah tu les vois, mais je veux
+[00:50:27] dire tu les ils reviennent une fois par
+[00:50:28] an, mais tu as changé la narrative du
+[00:50:30] soin. Tu as changé la manière dont ils
+[00:50:32] ont vu leur soin. Tu as pas changé la
+[00:50:33] technique. C'est toujours la même
+[00:50:35] machine, la même dose, les mêmes
+[00:50:36] séances, tout pareil. Tu as changé la
+[00:50:37] manière dont ils se sont raconté
+[00:50:39] l'histoire. Et pourquoi ça a un impact?
+[00:50:41] C'est que normalement, ces
+[00:50:42] traitements-là, ils sont très fortement
+[00:50:44] pourvoyeurs de syndrome de stress
+[00:50:45] post-traumatique.
+[00:50:47] C'est-à-dire que c'est des enfants qui
+[00:50:48] sont tellement traumatisés par ces
+[00:50:49] traitements lourds, la chirurgie lourde,
+[00:50:50] la chimio, les rayons, qu'en fait, 10
+[00:50:52] ans après, ils ont peur des médecins.
+[00:50:53] Ils ont peur de la blouse blanche. Donc
+[00:50:55] ils vont plus se faire soigner. Donc ils
+[00:50:56] arrêtent leur suivi une fois qu'ils ont
+[00:50:58] été traités. Et c'est là que tu les
+[00:50:59] perds en fait. C'est-à-dire qu'ils
+[00:51:00] rechutent et tu les vois pas. Ils ont
+[00:51:01] des effets secondaires et tu les vois
+[00:51:02] pas et ça, ça a un vrai coût
+[00:51:03] médico-économique. Donc on se dit si on
+[00:51:05] change la narrative en disant finalement
+[00:51:07] mes traitements, c'était pas si
+[00:51:08] horrible, ils auront moins peur de la
+[00:51:09] blouse et du coup, ils continueront à se
+[00:51:11] faire soigner et du coup, tu les
+[00:51:11] rattrapes.
+[00:51:12] Un un point de vue personnel, moi il y a
+[00:51:13] 20 ans, j'ai malheureusement perdu un
+[00:51:14] cousin de 8 ans, cancer du cerveau. À la
+[00:51:17] fin, il supportait plus les traitements,
+[00:51:19] enfin il supportait plus et à la fin, il
+[00:51:20] en voulait plus quoi. Il avait 8 ans et
+[00:51:22] tu te dis à 8 ans, tu peux avoir une
+[00:51:23] espèce de force, tu vois, à dire si tu
+[00:51:25] nous regardes, voilà. Mais euh
+[00:51:27] euh et euh il y a ce côté euh tu vois,
+[00:51:30] il en pouvait plus quoi.
+[00:51:30] Au bout d'un moment, tu peux plus,
+[00:51:31] ouais.
+[00:51:31] Il en pouvait plus. Donc si ça aide à
+[00:51:33] rendre les choses supportables, en tout
+[00:51:34] cas, voilà, c'est
+[00:51:35] Et sans changer la technique,
+[00:51:36] c'est-à-dire qu'on traite pas mieux ni
+[00:51:37] moins bien, c'est la même chose. C'est
+[00:51:38] juste l'histoire qu'on raconte autour
+[00:51:41] qui est pas la même.
+[00:51:41] Est-ce que ça ça change vraiment rien ?
+[00:51:42] C'est-à-dire, est-ce que tu peux pas te
+[00:51:43] dire:« Il y a des fois où justement,
+[00:51:45] quand tu fais ton ton plan de
+[00:51:46] d'irradiation, tu vas dire, bah en fait,
+[00:51:47] finalement, je vais faire plutôt euh
+[00:51:49] euh
+[00:51:50] euh 18 séances un peu plus fortes parce
+[00:51:53] que comme ça, je préfère faire 18
+[00:51:54] séances que 24 pour faire moins peur à
+[00:51:56] l'enfant», mais c'est pas optimal, et
+[00:51:57] là, tu peux pas te dire:« Bah
+[00:51:58] finalement, je change mon plan»?
+[00:51:59] Pour l'enfant, c'est très très très
+[00:52:01] protocolisé. Tu changes pas les les
+[00:52:03] trucs
+[00:52:04] Ouais,
+[00:52:05] c'est une posologie quoi.
+[00:52:06] Ouais, c'est ça, c'est une manière de
+[00:52:06] C'est qu'une dose par jour de temps de
+[00:52:08] truc pendant temps de truc, c'est une
+[00:52:09] posologie hein. C'est tout pareil hein.
+[00:52:11] Et et la posologie est stricte.
+[00:52:12] Ah bah chez les enfants, elle est ouais,
+[00:52:14] elle est assez
+[00:52:14] Est-ce que du coup peut-être pour
+[00:52:16] rebondir euh sur ce que dit JB, est-ce
+[00:52:18] que ça t'a permis de peut-être
+[00:52:20] l'optimiser ?
+[00:52:21] Non, parce que ça vraiment c'est
+[00:52:22] D'accord, c'était déjà optimisé.
+[00:52:23] Ouais.
+[00:52:24] OK.
+[00:52:24] Ce que ce que tu peux dire, sans jamais
+[00:52:26] pouvoir le prouver, c'est que ça
+[00:52:27] participe quelque part peut-être à la
+[00:52:28] guérison. C'est-à-dire que si tu es
+[00:52:29] mieux dans ta tête et dans ton truc, tu
+[00:52:31] peux, mais tu pourras jamais le prouver
+[00:52:33] parce qu'il y a trop de facteurs; mais
+[00:52:34] tu peux te dire:« Si tu vis mieux ton
+[00:52:35] traitement de manière générale, bah la
+[00:52:36] finalité globale, elle, elle sera
+[00:52:38] meilleure.»
+[00:52:38] Et puis peut-être que
+[00:52:39] Ouais. Après, j'ai envie de le croire.
+[00:52:39] Je sais pas si c'est vrai mais moi j'ai
+[00:52:40] envie de le croire.
+[00:52:41] Non mais Si les enfants pleurent pas 1
+[00:52:42] heure pour y aller, déjà c'est moins de
+[00:52:43] stress pour les enfants, pour les
+[00:52:44] parents, pour tout le monde. Et puis
+[00:52:45] peut-être qu'enfin les radiothérapeutes
+[00:52:47] feront les rendez-vous à l'heure.
+[00:52:48] [rires]
+[00:52:51] On n'est pas les plus en retard,
+[00:52:52] honnêtement.
+[00:52:53] C'est
+[00:52:53] C'est qui les plus en retard ?
+[00:52:54] Si c'est parce que si c'est parce que
+[00:52:55] c'est
+[00:52:55] Pédiatre, je pense.
+[00:52:56] Je pense les pédiatres,
+[00:52:58] Ouais, pédiatre
+[00:52:59] Non mais si c'est parce que on se rend
+[00:53:01] pas compte des fois pourquoi les
+[00:53:02] médecins sont en retard, mais si c'est
+[00:53:02] parce que c'est un enfant qui pleurait
+[00:53:04] parce qu'on pouvait pas, enfin, tu vois
+[00:53:05] euh tu attendras, tu vois, c'est pas
+[00:53:07] grave quoi. C'est C'est C'est ce que
+[00:53:08] j'essaie d'expliquer aux gens, mais des
+[00:53:09] fois ils comprennent pas. Et et il y a
+[00:53:09] d'autres gens qui font d'autres choses
+[00:53:10] que toi maintenant, non ?
+[00:53:11] Aujourd'hui, si tu veux, c'est c'est une
+[00:53:13] première mondiale, donc il y avait que
+[00:53:14] nous, mais mon objectif maintenant,
+[00:53:15] c'est d'aller ailleurs. On disait tout à
+[00:53:16] l'heure, il y a 400 000 enfants par an
+[00:53:18] euh qui ont un cancer en France, dans le
+[00:53:19] monde, il y en a un tiers qui va y avoir
+[00:53:21] qui va avoir de la radiothérapie.
+[00:53:23] L'objectif, c'est que tous ces enfants,
+[00:53:24] ils l'aient. Donc on a commencé, donc il
+[00:53:25] y a Rennes qui est intéressé, l'Institut
+[00:53:27] Curie qui est intéressé.
+[00:53:28] Tu vas à Chicago, à l'ASCO, présenter
+[00:53:29] les trucs.
+[00:53:30] Déjà, j'étais à l'astro aussi à à
+[00:53:32] Boston, il y a 15 jours. Donc eux, ils
+[00:53:34] sont intéressés aussi. Là, je vais à
+[00:53:35] Tokyo la semaine prochaine, parce qu'il
+[00:53:36] y a un mec qui s'est dit, tiens, ça a
+[00:53:38] l'air pas mal aussi. Donc l'idée, c'est
+[00:53:39] doucement de d'aller mettre ça un peu
+[00:53:41] partout.
+[00:53:41] Et et quand tu y vas, tu y vas avec ton
+[00:53:42] robot ?
+[00:53:43] Alors, quand c'est possible, oui. Quand
+[00:53:44] la start-up peut me suivre, oui. Quand
+[00:53:46] c'est pas possible, bah j'y vais tout
+[00:53:47] seul et j'ai des photos, des diapos.
+[00:53:48] Tu as fait ça juste pour voyager, quoi.
+[00:53:49] Ouais.
+[00:53:50] Mais ça c'est le bénéfice secondaire,
+[00:53:51] mais oui, clairement.
+[00:53:52] J'allais dire, tu as tu as combien de
+[00:53:53] robots ?
+[00:53:54] Alors, moi, j'ai aucun robot. Moi, je
+[00:53:55] moi, je suis euh je suis juste un
+[00:53:57] médecin qui utilise le robot. Euh, c'est
+[00:53:58] D'accord. Il y a un robot qui est à
+[00:53:59] l'hôpital.
+[00:54:00] C'est un robot à l'hôpital, voilà.
+[00:54:01] À l'hôpital, d'accord. OK. Donc oui,
+[00:54:02] donc si tu veux le ramener, il faut que
+[00:54:03] tu arrives à trouver un autre robot euh
+[00:54:05] similaire.
+[00:54:05] Alors, non, parce que du coup, comme on
+[00:54:06] travaille avec la la start-up et que la
+[00:54:07] start-up nous suit sur ce projet-là,
+[00:54:09] quand on veut aller à Boston, ils sont
+[00:54:10] venus avec un robot avec nous, quoi.
+[00:54:12] Euh, quand on est allé à à quand on là à
+[00:54:14] Tokyo, il pouvait pas parce que ça ça se
+[00:54:16] goupillait mal. Mais le jour où on
+[00:54:17] retourne à Tokyo et qu'il y a un bel
+[00:54:18] event, ils viendront avec le robot pour
+[00:54:20] le montrer, quoi.
+[00:54:20] Et d'ailleurs, petite anecdote que tu
+[00:54:22] nous disais, quand vous faites des
+[00:54:23] colloques de radiothérapeute euh vous
+[00:54:26] essayez de de pas prendre les mêmes
+[00:54:27] avions, de pas, enfin, tu vois, c'est
+[00:54:30] Bah tu imagines, quoi. Tu as un avion,
+[00:54:31] tu prends l'ASCO, tu disais l'ASCO à à
+[00:54:33] Chicago, tu as 50 000
+[00:54:34] Euh, oui, oui. Alors, moi, pour moi,
+[00:54:35] c'est c'est pour moi, c'est l'exemple
+[00:54:37] typique, c'est-à-dire qu'en fait, tu as
+[00:54:39] un problème euh à Chicago au moment de
+[00:54:40] l'ASCO, tu tu as une perte de
+[00:54:42] connaissances mondiale, quoi.
+[00:54:43] Ah, mais tu mets le cancer bien, ce
+[00:54:45] qu'on disait, si le cancer était un
+[00:54:46] ennemi, clairement, c'était ça qui
+[00:54:48] Parce que vous êtes quoi, vous êtes 50
+[00:54:49] 000 Ouais, à la louche, hein, ouais.
+[00:54:50] Tous les oncologues du monde,
+[00:54:51] et au même endroit.
+[00:54:52] Ouais, pendant 3 jours.
+[00:54:53] Voilà, pendant 3 jours. What could go
+[00:54:55] wrong, quoi.
+[00:54:55] Ouais. Et voilà, c'est ça. Euh
+[00:54:56] Et et et et tous les types d'oncologue.
+[00:54:58] Donc tu vas avoir euh euh des oncologues
+[00:55:00] chimio, hein, plutôt, des gens qui vont
+[00:55:01] être plutôt en
+[00:55:02] Ceux qui font la prostate, ouais.
+[00:55:03] C'est plus important que l'ONU, enfin,
+[00:55:05] tu tu c'est plus important que le G7,
+[00:55:06] quoi.
+[00:55:06] Mais Chicago, il
+[00:55:08] y a
+[00:55:08] On sait on sait à quoi sert un
+[00:55:09] oncologue, tu vois.
+[00:55:10] Mais à Chicago, il y a tous les grands
+[00:55:12] euh
+[00:55:13] euh collab de médecine, en fait, restent
+[00:55:14] à Chicago, sur vraiment beaucoup.
+[00:55:16] Oui, il y a beaucoup de Chicago
+[00:55:17] C'est ce que je veux dire, tu imagines,
+[00:55:19] enfin, il y a plus d'oncologue, enfin,
+[00:55:20] c'est c'est
+[00:55:21] C'est la galère. Non, mais surtout, en
+[00:55:22] fait, c'est c'est pas ça, c'est que
+[00:55:23] surtout tu perds beaucoup de
+[00:55:24] connaissances qui n'est pas de la
+[00:55:25] connaissance très écrite. Parce que ça
+[00:55:27] reste quand même des trucs où, tu vois,
+[00:55:30] je vais pas dire que c'est la la recette
+[00:55:31] de cuisine, mais mais tu vois, par
+[00:55:32] exemple, donc euh pas, pas pour la
+[00:55:34] radiothérapie, mais pour l'onco euh
+[00:55:36] chimio, en fait, tu as euh tu as des
+[00:55:38] abaques euh, tu vois, tu fais ça en
+[00:55:40] première instance, tu fais ça en
+[00:55:41] deuxième instance. Toutes les
+[00:55:42] tous les trucs sont Et puis quand il y a
+[00:55:44] rien qui a marché, les deux trucs ont
+[00:55:45] pas marché, et ben tu as chaque euh
+[00:55:47] chaque groupe de cancéros qui a C'est
+[00:55:49] pas des recettes de cuisine, mais tiens,
+[00:55:50] on a testé ça, ça a marché ça.
+[00:55:51] En radiothérapie, on a la même chose,
+[00:55:52] hein.
+[00:55:53] Et c'est très difficile à mesurer, parce
+[00:55:54] qu'en fait, tu tu mesures par rapport à
+[00:55:56] par rapport à à euh à des études. Mais
+[00:55:59] tu vois, quand tu refais une autre
+[00:56:00] étude, est-ce que tu compares par
+[00:56:01] rapport au placebo, par rapport à...
+[00:56:02] Donc en fait, tu as quand même beaucoup
+[00:56:04] de de know-how et et de knowledge qui
+[00:56:06] est pas,
+[00:56:07] qui est diffus. Et donc tu as beaucoup
+[00:56:08] de de Pour ça que c'est très long à
+[00:56:09] former, c'est que ouais, tu devrais
+[00:56:11] faire ça, tu as pensé à ça. Ah ouais,
+[00:56:12] mais tu vois, là, c'est un cancer qui
+[00:56:13] est plutôt de ce côté-là. Alors
+[00:56:15] C'est la partie artistique. C'est pour
+[00:56:16] ça qu'on dit que la médecine, c'est une
+[00:56:17] science, mais c'est aussi un art parce
+[00:56:18] que ça tu as cette partie justement de
+[00:56:20] d'intangible, de d'expérience. Et des
+[00:56:23] fois, tu te bases juste sur un tableau
+[00:56:24] de chasse, c'est-à-dire tu te dis bah
+[00:56:25] les rocos disent ça et là,
+[00:56:26] effectivement, on est hors roco. Moi,
+[00:56:28] j'ai vu le cas une fois, donc bah je
+[00:56:29] vais refaire la même chose. Je sais
+[00:56:30] Je sais pas, c'est sur un cas, donc ça
+[00:56:32] vaut rien scientifiquement, mais je le
+[00:56:33] sens comme ça, quoi.
+[00:56:34] Et et justement donc euh donc le temps
+[00:56:37] de radiothérapeute, il est important
+[00:56:39] parce que tu es limité, enfin 24 heures
+[00:56:40] par jour et et puis il faut dormir et
+[00:56:42] puis tout ça, et puis il faut vivre.
+[00:56:44] Euh mais euh donc toi, tu t'es développé
+[00:56:46] toute une stack, tu la publies sur
+[00:56:47] LinkedIn ou dans tes newsletter, tu as
+[00:56:49] toute une stack
+[00:56:49] Hmm.
+[00:56:50] logiciel, IA euh justement pour euh
+[00:56:53] améliorer ou l'expérience ou ta
+[00:56:55] productivité ou quoi que ce soit. Est-ce
+[00:56:56] que tu peux nous la décrire euh cette
+[00:56:58] cette stack ?
+[00:56:59] Alors, déjà, il faut comprendre qu'il y
+[00:57:00] a une stack qui est euh maintenant
+[00:57:01] commune aux radiothérapeutes. Donc ce
+[00:57:03] que je disais, la partie de préparation
+[00:57:05] du dossier, c'est ce qu'on appelle la
+[00:57:06] partie de contourage. Donc en en c'est
+[00:57:08] prendre le jumeau numérique et faire en
+[00:57:09] sorte que le jumeau numérique soit le
+[00:57:10] plus complet possible. Ce qu'il faut se
+[00:57:12] rendre compte, c'est que tu récupères un
+[00:57:13] scanner. Un scanner, c'est une imagerie
+[00:57:15] en coupe. Donc tu as des centaines de
+[00:57:16] coupes qui passent par chaque endroit du
+[00:57:18] corps avec des coordonnées. Et donc à
+[00:57:20] l'époque, je devais euh contourer,
+[00:57:22] c'est-à-dire dessiner sur chaque coupe
+[00:57:23] chaque organe. Je veux dire, ça, c'est
+[00:57:25] le poumon. Ça, c'est le cœur. Et sur la
+[00:57:27] la coupe du dessus, ça, c'est le poumon.
+[00:57:29] Ça, c'est le cœur. Ça, c'est le Et ça
+[00:57:31] sur les 100 coupes. Donc quand tu
+[00:57:33] faisais un un un dossier, par exemple,
+[00:57:35] un cancer de la gorge, donc tu as tu as
+[00:57:36] plein d'organes à contourer, tu pouvais
+[00:57:38] passer 10 12 heures sur un dossier. Et
+[00:57:40] quand ça a planté et que t'avais pas
+[00:57:41] sauvegardé, tu avais la rage.
+[00:57:43] À faire des ronds, quoi.
+[00:57:43] À faire des ronds. C'était du Photoshop.
+[00:57:45] Euh voilà. Donc là-dessus est arrivé
+[00:57:47] l'IA. Donc effectivement, je disais, on
+[00:57:48] avait beaucoup de data et de la
+[00:57:49] puissance de calcul. Donc on a pu faire
+[00:57:50] ça. Là, c'était il y a 5 ans à peu près.
+[00:57:52] Il y a 5 ans. Et donc là, on a eu les
+[00:57:54] premiers euh outils. Donc euh euh il yen
+[00:57:56] a plusieurs qui existent, hein, Limbus,
+[00:57:58] TeraPanacea, euh Workstation, il y en a
+[00:58:00] plusieurs qui existent euh qui font qui
+[00:58:03] préparent cette partie-là.
+[00:58:03] C'est des outils dédiés à ce domaine, à
+[00:58:05] la radiothérapie. OK.
+[00:58:06] Dédiés à la radiothérapie, ouais. Et à
+[00:58:07] et à ce au contourage spécifique. C'est
+[00:58:09] même pas un outil radiothérapie online.
+[00:58:10] C'est que ce truc-là.
+[00:58:11] OK. Bah, autant 12 heures pour un
+[00:58:12] oncologue, ouais ouais.
+[00:58:13] Donc aujourd'hui, tu passes de 12 heures
+[00:58:15] avec cet outil à 1 heure.
+[00:58:16] 1 heure quand même.
+[00:58:17] Ouais. 1 heure quand même. Mais je veux
+[00:58:18] dire, tu passes de de 12 à 1, quoi.
+[00:58:20] Ouais ouais, non, bien sûr, bien sûr.
+[00:58:20] Euh la prostate, tu passes de 1 heure à
+[00:58:22] 10 minutes, quoi.
+[00:58:23] Parce que c'est pas automatique ?
+[00:58:24] Qu'est-ce qui L'heure est L'heure
+[00:58:26] [raclement de gorge] est dédiée à quoi
+[00:58:26] du coup alors ?
+[00:58:27] Maintenant, c'est automatique. Alors,
+[00:58:27] l'heure est dédiée à toute la partie
+[00:58:29] d'organe à risque. C'est l'IA l'a fait.
+[00:58:30] C'est-à-dire qu'elle est capable de
+[00:58:31] faire le poumon. Voilà, elle sait ce que
+[00:58:33] c'est un poumon, elle sait ce que c'est
+[00:58:34] un œsophage. C'est-à-dire Ce qu'elle ne
+[00:58:35] sait pas encore, et ça va arriver, c'est
+[00:58:38] c'est quoi la tumeur. Mon rôle, mon plus
+[00:58:40] mon rôle le plus important à moi, c'est
+[00:58:41] de définir sur ce scanner où est la
+[00:58:43] tumeur et où est-ce qu'elle peut aller.
+[00:58:44] Ah, oui.
+[00:58:45] Et ça, c'est c'est encore la partie
+[00:58:47] Voilà, ça c'est la partie
+[00:58:48] radiothérapeute, c'est celle qu'on a pas
+[00:58:49] encore automatisée. C'est celle qui est
+[00:58:51] beaucoup plus dure à à formaliser dans
+[00:58:52] un algorithme.
+[00:58:52] Et où est-ce qu'elle peut aller. Ouais.
+[00:58:54] Ouais. Donc c'est cette heure-là, elle
+[00:58:55] sert à ça, à se dire la tumeur, je sais
+[00:58:57] qu'elle est là et qu'elle peut aller là.
+[00:58:59] Et comme ça, ensuite, je dis à la
+[00:59:00] machine, bah voilà, là, je t'ai dit que
+[00:59:01] c'était la tumeur, tu tires à fond
+[00:59:02] là-dedans. Et là, c'est les organes, tu
+[00:59:04] tires surtout pas là-dedans.
+[00:59:04] Ah, moi, j'ai quand même une question
+[00:59:05] euh
+[00:59:07] Donc tu as un soft de contourage.
+[00:59:10] Comment
+[00:59:11] Comment tu le passes à la machine ?
+[00:59:12] Parce que j'imagine que comme d'hab,
+[00:59:14] toutes ces machines horribles euh,
+[00:59:16] connaissant l'informatique médicale
+[00:59:18] Ouais, CSV, truc
+[00:59:19] Non, mais j'ai, il y a rien qui est
+[00:59:19] compatible, quoi. Rien n'est compatible
+[00:59:21] avec rien. Tu as le Pax Fuji qui marche
+[00:59:23] pas avec le truc GE. Euh, c'est des
+[00:59:26] interfaces euh, des années euh, 1930 de
+[00:59:29] l'informatique. Enfin, c'est
+[00:59:31] Alors là, l'avantage, c'est qu'on a un
+[00:59:32] soft qui est dédié pour la machine.
+[00:59:34] C'est-à-dire qu'effectivement, le plus
+[00:59:35] dur, c'est de passer du scan à ce qu'on
+[00:59:37] appelle le TPS, donc le traitement
+[00:59:39] planning system, qui va parler à la
+[00:59:41] machine. Donc ça, c'est le plus
+[00:59:41] D'accord. Mais ton logiciel de
+[00:59:42] contourage, il est dans le TPS ?
+[00:59:43] Non, pas forcément. Il peut l'être ou
+[00:59:45] pas. Il y a des TPS qui l'incluent ou
+[00:59:46] pas. S'il l'inclut pas, bah c'est juste
+[00:59:48] des fichiers DICOM avec des coordonnées,
+[00:59:49] en fait. C'est du X, Y, Z.
+[00:59:50] D'accord. Mais donc ça veut dire que ton
+[00:59:52] Ça veut dire que ton ton ton soft de
+[00:59:55] contourage, il part du scan et il te
+[00:59:57] sort du DICOM en in, en out, mais avec
+[01:00:00] les trucs, mais quand même dans un
+[01:00:01] format compatible pour que le TPS de la
+[01:00:02] machine puisse le comprendre.
+[01:00:03] Puisse le comprendre, voilà. Et après,
+[01:00:04] une fois que tu es sur le TPS, là, pour
+[01:00:05] le coup, c'est euh, tout le même langage
+[01:00:07] de A à Z.
+[01:00:08] Et donc tu as, toi, tu as développé ton
+[01:00:09] propre logiciel de contourage ou c'est
+[01:00:11] euh
+[01:00:11] Non, pour le coup, ça, c'était déjà très
+[01:00:13] bien, donc euh, je paye pour l'utiliser.
+[01:00:14] C'est Osiris, c'est ça ? C'est
+[01:00:16] Ça, c'était l'ancien. Euh, ça c'est
+[01:00:17] l'ancien, je disais 2023 à peu près,
+[01:00:18] Osiris. Euh, tu en as maintenant des
+[01:00:21] nouveaux, je disais Terra Panacea,
+[01:00:22] Workstation, Limbus. Et cela, ils
+[01:00:23] marchent super bien. Enfin, je veux
+[01:00:24] dire, c'est des trucs euh, aujourd'hui,
+[01:00:25] je reviendrai jamais en arrière.
+[01:00:26] C'est-à-dire que ça
+[01:00:26] D'accord. Donc si euh, le contourage, il
+[01:00:28] y avait l'histoire avec Osiris en 2023
+[01:00:30] que déjà on n'arrivait plus à faire la
+[01:00:32] distinction entre un contourage humain
+[01:00:33] ou un contourage machine. Et là, tu sais
+[01:00:35] plus. Ça marche quoi. Ça juste ça
+[01:00:37] marche.
+[01:00:37] Ouais, ça marche. Alors, il y a toujours
+[01:00:38] des petites erreurs. Il faut toujours
+[01:00:39] faire attention. Mais elles sont
+[01:00:41] toujours au même endroit. C'est un peu
+[01:00:42] systématique et cetera. Donc on arrive à
+[01:00:44] à corriger. En tout cas, maintenant, on
+[01:00:45] sait et et en tout cas, ça nous fait
+[01:00:46] gagner un temps tellement fou que
+[01:00:48] aujourd'hui, il y a plus de discussion.
+[01:00:49] Personne ne
+[01:00:49] Donc on gagne du temps.
+[01:00:50] ne Quand l'outil est en panne, je
+[01:00:52] préfère attendre qu'il soit réparé
+[01:00:53] plutôt que de reprendre à l'ancienne,
+[01:00:54] quoi.
+[01:00:54] Ouais. Donc on gagne de du temps de
+[01:00:55] radiothérapeute, quoi.
+[01:00:56] Ouais. Et donc on peut prendre plus de
+[01:00:57] gens, ce qui permet de diminuer les
+[01:00:59] temps d'attente. C'est-à-dire qu'avant,
+[01:01:00] tu tu prenais les gens euh, 2 mois, 3
+[01:01:02] mois. Là, aujourd'hui, en une semaine,
+[01:01:04] tu peux prendre les gens, quoi.
+[01:01:04] D'accord.
+[01:01:05] En une semaine ? Bah, tu peux. Après, ça
+[01:01:06] dépend des plannings, mais je veux
+[01:01:07] vraiment en une, deux, trois semaines
+[01:01:09] max, tu prends les gens, quoi.
+[01:01:09] Non, mais ouais. Disons que c'est
+[01:01:10] intéressant. Ça veut dire que, enfin, ça
+[01:01:12] euh, c'est, c'est, c'est fascinant parce
+[01:01:14] que finalement le, le, le délai
+[01:01:18] finalement qu'on associait bah aussi
+[01:01:20] aussi mais du coup mais par effet de
+[01:01:21] bord euh au manque de gens en fait,
+[01:01:23] c'était parce que ces gens étaient
+[01:01:24] occupés à faire des choses qui étaient
+[01:01:26] importantes mais finalement euh, euh
+[01:01:28] très répétitives et très répétables euh
+[01:01:31] avec les bons outils, quoi.
+[01:01:32] Un sujet d'outils, exactement. Donc il y
+[01:01:33] avait un gros sujet d'inefficacité aussi
+[01:01:35] de ton temps. Alors tu tu faisais pas
+[01:01:37] rien, ce que je veux dire, mais quand tu
+[01:01:38] disais quand tu dois détourer euh 100
+[01:01:40] fois le même organe
+[01:01:41] Hmm. Ah oui, c'est puis il y a pas à
+[01:01:42] rajouter les nuls, je veux dire euh je
+[01:01:43] veux dire c'est c'est c'était pas en
+[01:01:45] tant que médecin ou autre, tu es pas
+[01:01:46] fait pour ça. Ça ça a pas d'intérêt
+[01:01:48] quoi.
+[01:01:48] Ça ça a jamais été euh Enfin je je
+[01:01:51] comprends les problématiques mais ça a
+[01:01:52] jamais ça a jamais Personne s'est jamais
+[01:01:53] dit qu'on allait outsourcer par exemple
+[01:01:56] le détourage. Alors évidemment, c'est
+[01:01:58] compliqué mais bon.
+[01:01:58] Si ça ça ça se faisait mais même comme
+[01:01:59] ça, c'était un humain qui le faisait et
+[01:02:01] euh c'était quand même long. Euh voilà,
+[01:02:03] et après il y a eu des outils avant les
+[01:02:05] avènements IA et autres, où tu avais des
+[01:02:07] espèces de déformation élastique où tu
+[01:02:08] essayais; tu avais un espèce de modèle,
+[01:02:10] tu avais un un mec tout fin, un mec
+[01:02:12] intermédiaire, un mec un peu gros, et on
+[01:02:13] essayait de replacer entre les deux. Tu
+[01:02:15] étais euh euh on avait des poumons de
+[01:02:17] référence et on essayait de s'adapter au
+[01:02:18] poumon que tu avais mais c'était pas
+[01:02:20] c'était jamais bon quoi.
+[01:02:20] Enfin en même temps, tu as une tumeur
+[01:02:21] pour euh toi, tes enfants ou je touche
+[01:02:24] du bois, enfin euh le radiologue il fait
+[01:02:26] le détourage, je m'en fous. Tu tu
+[01:02:28]  [rires]
+[01:02:30] T'inquiète pas, tout le monde l'a fait,
+[01:02:31] tout le monde l'a fait.
+[01:02:31]  mais j'ai j'ai Non mais le Non
+[01:02:33] mais le radiothérapeute, bien sûr.
+[01:02:35] Le radiothérapeute, il fait le
+[01:02:36] détourage, il passe 10h, 12h, je m'en
+[01:02:37] fous, je vais pas déléguer ça à
+[01:02:37] quelqu'un d'autre.
+[01:02:38] Non mais moi moi moi je fais le
+[01:02:39] détourage, il y a pas de problème hein.
+[01:02:40] Voilà, c'est
+[01:02:40] Je clique mal du coup.
+[01:02:42] Ouais.
+[01:02:43] J'ai l'impression de pas avoir fait Non
+[01:02:44] mais c'est c'est c'est enfin c'est
+[01:02:45] fascinant.
+[01:02:46] Donc c'est
+[01:02:47] Donc le détourage, tu gagnes du temps.
+[01:02:49] Tout ce qui est, je sais pas, j'imagine
+[01:02:50] compte-rendu, enfin tous les trucs
+[01:02:51] chiants de médecin
+[01:02:52] Donc ça, pour le coup, ça existait
+[01:02:53] beaucoup moins. Donc ça, c'est ça que
+[01:02:54] j'ai construit moi en fait du partant du
+[01:02:56] principe que euh il y avait plein
+[01:02:58] d'outils comme tu disais, truc d'hôpital
+[01:03:00] en CSV dégueulasse euh 93 qui marche
+[01:03:03] pas. Tu cliques, tu attends 20 secondes
+[01:03:05] avant que ça arrive, tu dois faire 25
+[01:03:06] clics pour arriver au document que tu
+[01:03:07] veux. Enfin ça, c'était insupportable.
+[01:03:09] Donc j'ai dit bah il faut il faut il
+[01:03:11] faut trouver autre chose. Il faut il
+[01:03:12] faut trouver autre chose et euh c'était
+[01:03:15] l'année dernière, je crois, la GTC euh
+[01:03:16] Paris, c'était l'année dernière. Ouais.
+[01:03:17] Ouais.
+[01:03:18] On
+[01:03:18] quand même un médecin radiothérapeute
+[01:03:19] qui nous parle de la GTC, tu vois.
+[01:03:21] Ouais, j'allais j'allais j'allais y
+[01:03:22] venir après. J'étais à la GTC, donc il y
+[01:03:24] avait Jensen qui qui fait son speech et
+[01:03:26] puis il présente son Spark en disant
+[01:03:27] voici le nouveau Spark, vous pourrez
+[01:03:29] l'avoir sur le coin du bureau et cetera.
+[01:03:30] Je dis, celui-là quand il sort
+[01:03:32] This is Nvidia's new DGX
+[01:03:35] and
+[01:03:37] we call it DGX Spark.
+[01:03:39] Ah, soulignons quand même, euh j'étais à
+[01:03:41] la GTC, il le dit, c'est hyper casual,
+[01:03:43] tu vois, et nous on est on on écoute ça,
+[01:03:45] on on
+[01:03:45] Non mais GTC Paris, c'est en même temps
+[01:03:46] que Vivatech.
+[01:03:47] Je sais, mais on relève pas le truc,
+[01:03:49] mais mais
+[01:03:49] Non, on relève pas, mais rien, tu vois,
+[01:03:51] il y a un radiothérapeute, moi je vais
+[01:03:52] pas à Lasco, tu vois. Euh
+[01:03:55] Il a peut-être, mais
+[01:03:56] La crotte de Lasco, mais c'est le seul
+[01:03:57] truc de Lasco, quoi.
+[01:03:58] Non, mais j'ai vu Moi, j'ai beaucoup vu
+[01:03:59] de VLC dans les cabinets, c'est vrai. Et
+[01:04:00] donc je vois le DGX, je me dis bah
+[01:04:01] celui-là, le jour où il sort, tu peux
+[01:04:02] être sûr que euh qu'il y en a sur mon
+[01:04:04] bureau, quoi.
+[01:04:04] Il y en a sur mon bureau.
+[01:04:05] Ça reste en France, quoi. Hop là.
+[01:04:05] Et euh et puis je l'oublie et puis à un
+[01:04:07] moment, je vais à un autre une autre
+[01:04:09] conférence et puis le conférencier
+[01:04:11] montre un Spark en disant bah voilà,
+[01:04:12] j'ai acheté ça et j'ai monté mes petits
+[01:04:14] agents dessus et tout. Je dis, ah
+[01:04:15] j'avais j'avais oublié et tout, trop
+[01:04:16] bien. Le lendemain, j'en ai acheté un. 3
+[01:04:18] jours après, je le recevais et euh on a
+[01:04:20] commencé à builder ça alors avec un un
+[01:04:22] de mes collègues au boulot qui est notre
+[01:04:23] notre dev au boulot. On a dit bah vas-y,
+[01:04:26] on on refait nos outils parce qu'on en a
+[01:04:27] marre des outils qui coûtent un bras,
+[01:04:28] marre des outils qui marchent pas.
+[01:04:30] Vas-y, on refait nos outils. Et donc je
+[01:04:31] lui dis moi, j'ai j'ai un projet depuis
+[01:04:33] très longtemps euh de me faire un Jarvis
+[01:04:35] médical. C'est vraiment euh Iron Man, tu
+[01:04:37] dois euh je veux faire ça, je veux faire
+[01:04:39] ça, fais moi ci, fais moi ça, voilà. Et
+[01:04:41] donc je dis bah vas-y, on le fait.
+[01:04:43] Enfin, Iron, ça se vend pas, c'est le
+[01:04:44] plomb plutôt, euh l'edman, tu vois.
+[01:04:46] L'edman, bien vu, bien vu. L'edman. Mais
+[01:04:48] euh si tu veux des noms de tes projets,
+[01:04:50] vas-y, je suis chaud.
+[01:04:50] OK, moi j'en ai plein, t'inquiète, j'ai
+[01:04:51] j'ai un nombre de projets qui voilà. Euh
+[01:04:53] et donc je je me dis bah il faut qu'on
+[01:04:55] fasse ça. Et euh et je voulais un nom un
+[01:04:57] peu qui claque, donc on a appelé ça
+[01:04:59] Atlas.
+[01:04:59] Donc c'était assistant de traitement et
+[01:05:01] de liaison pour l'aide aux soins.
+[01:05:02] Et ouais, les
+[01:05:02] En fait, les
+[01:05:03] j'allais dire
+[01:05:03] j'allais dire il a un super pouvoir
+[01:05:05] parce que euh de par ton métier, enfin
+[01:05:07] radiothérapeute et de par ta capillarité
+[01:05:09] un peu geek, enfin je veux dire enfin tu
+[01:05:11] as quand même les, on va dire, le le le
+[01:05:14] les connaissances et le savoir et
+[01:05:15] l'appétence pour tes ambitions aussi.
+[01:05:17] Enfin, tu vois, c'est pas tout le monde
+[01:05:18] qui peut faire ces outils, quoi. Nous,
+[01:05:19] enfin c'est notre, on dedans, si tu
+[01:05:21] veux, mais
+[01:05:21] Hmm.
+[01:05:22] euh, mais du coup, il a réussi à croiser
+[01:05:24] avec son job en cette histoire de de
+[01:05:26] toujours détourner les acronymes.
+[01:05:28] Ouais, ouais.
+[01:05:28] Tu vois, de rétro-ingénieur un acronyme,
+[01:05:30] tu vois.
+[01:05:30] C'est ça. Mais là, tu vois
+[01:05:31] Très fort.
+[01:05:31] Et donc, ça et sachant que Atlas porte
+[01:05:33] la clinique. Tu vois, parce que Atlas,
+[01:05:34] [grognement]
+[01:05:35] hein, c'est c'est ça, voilà, il y a
+[01:05:36] quand même de la réflexion.
+[01:05:37] Et donc, il fait quoi?
+[01:05:38] Et donc, il fait quoi? Donc, il a deux
+[01:05:39] deux fonctionnalités. Il y a une partie
+[01:05:40] purement médicale qui va être vraiment
+[01:05:41] la partie euh je fais mes comptes-rendus
+[01:05:43] médicaux. Donc euh
+[01:05:44] Donc, c'est un médical, quoi.
+[01:05:45] Ouais, mais un peu plus que ça.
+[01:05:46] C'est-à-dire que pour le coup, tu peux
+[01:05:47] faire du speech to speech. Donc, tu peux
+[01:05:49] lui dire fais moi mon ordonnance de
+[01:05:50] Doliprane et voilà, comme à Jarvis,
+[01:05:51] hein. Tu lui dis je veux une ordonnance
+[01:05:52] de Doliprane, fais moi
+[01:05:53] C'est ce que devrait être un un
+[01:05:54] C'est ce que devrait être un un
+[01:07:20] qui est par ordre chronologique. Imagine
+[01:07:22] le temps qu'il te faut pour traiter un
+[01:07:23] Infernal.
+[01:07:24] Alors que là, tu fous dedans Atlas, il
+[01:07:25] te le met en chronologie, tu cliques, ça
+[01:07:26] s'inflige ça s'affiche instantanément.
+[01:07:28] Tu as pas à cliquer et attendre que ça
+[01:07:29] charge pendant 10 secondes. Là, tu
+[01:07:30] cliques, ça s'installe tout seul. Et en
+[01:07:31] fait, ça, mis bout à bout, toute la
+[01:07:33] journée, bah tu gagnes, j'ai calculé, à
+[01:07:34] peu près 1h ou 1h30 de temps par jour,
+[01:07:36] quoi, juste avec ça.
+[01:07:37] Waouh.
+[01:07:38] Ça, c'est la partie euh médicale. Donc
+[01:07:40] on a plein de plein de contrôles. Donc
+[01:07:41] en gros, c'est euh euh on a un système
+[01:07:44] d'OCR, une passe de OCR avec euh on a
+[01:07:46] testé, je vais regarder un peu, on a
+[01:07:47] testé Ctelem et Marker qui font une
+[01:07:49] passe d'OCR. Ensuite, c'est envoyé à
+[01:07:50] plusieurs LLM. Il y a un LLM de lecture.
+[01:07:52] Donc c'est euh souvent c'est Gemma 4 qui
+[01:07:54] fait la lecture. Ensuite, il y a
+[01:07:55] DeepSeek qui va récupérer pour faire le
+[01:07:57] raisonnement. Et il y a Kimi qui vient
+[01:07:58] en deuxième relecture du premier pour
+[01:08:00] dire est-ce que le premier a pas dit de
+[01:08:01] la merde. Donc tu as une espèce de
+[01:08:02] relecture comme ça. Et à la fin, tu as
+[01:08:04] une synthèse qui est sortie en disant
+[01:08:05] voici le compte-rendu. Et le
+[01:08:06] compte-rendu, il a été fait avec euh mon
+[01:08:08] euh template médical de base.
+[01:08:10] C'est-à-dire qu'il sait exactement
+[01:08:11] quelle data aller chercher et quelle est
+[01:08:13] la bonne data à quel endroit.
+[01:08:14] Mais ton template, il est toujours
+[01:08:15] pareil, donc ça va, tu fais ça deux fois
+[01:08:16] et puis il le fait, quoi.
+[01:08:17] Alors, le problème du LLM, c'est que il
+[01:08:19] y a une petite partie euh un petit peu
+[01:08:21] artistique, comme on dit des fois
+[01:08:22] Ouais, comme avec les euh les les
+[01:08:24] radiothérapies.
+[01:08:25] Voilà, c'est ça. Donc tu es un peu
+[01:08:26] obligé de faire du grep un peu de temps
+[01:08:27] en temps pour aller chercher à droite, à
+[01:08:28] gauche. Mais on arrive à faire
+[01:08:30] Du grep.
+[01:08:30] On arrive [rires] à faire
+[01:08:32] On arrive à faire des trucs
+[01:08:33] J'adore. J'adore.
+[01:08:34] à des trucs sympas. Ça, c'est la
+[01:08:35] première partie, donc la partie plutôt
+[01:08:37] médicale, euh qui marche pas mal. La
+[01:08:39] deuxième partie qui est hyper
+[01:08:39] intéressante, c'est ce que j'appelais le
+[01:08:41] companion brain. C'est on a essayé de
+[01:08:43] repenser Atlas non pas au-dessus de la
+[01:08:45] pyramide de la clinique, mais en
+[01:08:46] infrastructure de sous-couche, que tous
+[01:08:48] les flux passent par Atlas. Et du coup,
+[01:08:50] moi, en tant que dirigeant de la
+[01:08:51] structure, parce que moi je suis aussi
+[01:08:51] dirigeant de la structure, je vois tous
+[01:08:53] les flux de patients, les flux de
+[01:08:54] trésorerie, les flux de machines.
+[01:08:56] Puisque moi, j'ai des... j'ai refait des
+[01:08:57] jumeaux numériques de mes machines pour
+[01:08:58] savoir exactement, euh, comment
+[01:09:00] fonctionnent mes machines: quels sont
+[01:09:01] les temps d'arrêt, quelles sont les
+[01:09:02] heures creuses, les heures pleines, pour
+[01:09:03] planifier encore mieux les patients,
+[01:09:04] pour pouvoir absorber encore plus de
+[01:09:06] patients, pour réduire, encore une fois,
+[01:09:07] le plus le temps d'attente des patients.
+[01:09:09] Donc ça permet d'avoir une vision que
+[01:09:10] j'avais jamais eue. C'est-à-dire que
+[01:09:10] toutes ces données, encore une fois,
+[01:09:11] elles sont dans mon logiciel de base,
+[01:09:13] mais elles sont tellement mal exposées
+[01:09:14] que je m'en suis jamais servi. Là, de
+[01:09:16] les sortir et de pouvoir les remanier
+[01:09:17] comme je veux avec Atlas, je peux faire
+[01:09:19] des graphes, je peux faire des jumeaux,
+[01:09:20] je peux faire des agents qui vont aller
+[01:09:21] chercher à droite, à gauche. Et ça, ça
+[01:09:23] change la vie. Vraiment, c'est du cheat
+[01:09:24] code, quoi.
+[01:09:24] Mais mais je je
+[01:09:25] Enfin, ça me donne un peu le vertige ce
+[01:09:27] que tu racontes, parce que quelque part,
+[01:09:29] ça paraît évident, entre guillemets,
+[01:09:30] enfin pour nous autres, si je puis dire,
+[01:09:32] technologistes. Mais je, je, je, t'ai en
+[01:09:35] train de me dire, je, dans dans ton
+[01:09:38] domaine, si finalement ces
+[01:09:39] compétences-là, faire ces outils-là,
+[01:09:41] pour moi les compétences, c'est-à-dire
+[01:09:42] de faire ces outils de programmation, va
+[01:09:44] pas devenir, euh, presque un d'abord un
+[01:09:46] super-pouvoir et puis peut-être même un,
+[01:09:47] un trron, parce que, euh, typiquement,
+[01:09:50] là, là, tu, tu as des gains de,
+[01:09:52] de, c'est un vers, vertigineux quoi.
+[01:09:54] [raclement de gorge] Ouais ouais.
+[01:09:55] En fait, c'est ça qui est c'est
+[01:09:56] complexité, erreur.
+[01:09:57] Mais ça se basait sur la chance, c'est
+[01:09:58] juste que tu aimais ça et que tu l'as
+[01:09:59] fait, tu vois.
+[01:10:00] Oui oui, bien sûr. Mais je pense
+[01:10:01] qu'aujourd'hui, ça vaut le coup en tout
+[01:10:02] cas que des prototypes émergent par
+[01:10:04] cette partie-là. Tu peux pas finaliser
+[01:10:06] un proto, c'est-à-dire si j'avais pas eu
+[01:10:07] mon développeur avec moi, j'aurais
+[01:10:09] jamais fait un truc aussi poussé et
+[01:10:10] cetera. Mais d'avoir un prototype qui
+[01:10:11] part d'un vrai problème terrain avec des
+[01:10:14] vraies bases euh complètes pour dire ça,
+[01:10:16] ça va marcher, et ensuite que ce soit
+[01:10:17] récupéré par une équipe pour monter un
+[01:10:18] vrai truc qui soit euh scalable, tu
+[01:10:20] vois, ça a un vrai intérêt. Moi, j'ai un
+[01:10:22] copain tout bête, hein, qui a fait un
+[01:10:23] planning pour le service. C'est un
+[01:10:25] planning, hein, c'est un truc tout con.
+[01:10:26] Mais comme il sait exactement comment
+[01:10:27] marche le service, les systèmes de garde
+[01:10:29] et cetera, le planning, il est parfait.
+[01:10:30] Mais si tu avais demandé à un mec de te
+[01:10:32] faire un planning pour ton service, il
+[01:10:33] aurait été rincé, en fait.
+[01:10:34] Il aurait été rincé. Alors que là, en
+[01:10:35] fait, le mec il a fait un planning, le
+[01:10:36] planning, il est parfait. Mais par
+[01:10:37] contre, il est valable que pour ce
+[01:10:38] service. Donc tu peux pas forcément le
+[01:10:40] transposer dans un
+[01:10:41] C'est ce qu'on avait appelé il y a 1 an,
+[01:10:42] on avait prédit les disposables software
+[01:10:44] ou les
+[01:10:44] Ouais, les
+[01:10:44] Ouais. jetables, dans le sens où que tu
+[01:10:46] fais à la volée pour un cas métier
+[01:10:48] unique et euh voilà qui correspond. Tu
+[01:10:49] es pas obligé de t'adapter au software
+[01:10:52] qui, lui, est fait pour tout le monde.
+[01:10:53] Et donc tu dois tordre ton service pour
+[01:10:54] rentrer dans ce logiciel, quoi.
+[01:10:55] C'est C'est exactement ça. Ben, c'est on
+[01:10:57] on est là-dessus. Et ça, pour le coup,
+[01:10:58] euh oui, c'est un super-pouvoir parce
+[01:11:00] que tu as vraiment tu peux débloquer
+[01:11:01] beaucoup de trucs en médecine là-dessus,
+[01:11:02] quoi. Donc dictez vos
+[01:11:03] Tu l'as déployé où ?
+[01:11:04] Que sur ma clinique pour l'instant.
+[01:11:06] Pour l'instant. Sur ta clinique.
+[01:11:08] Oui.
+[01:11:08] Pas dans l'hôpital.
+[01:11:09] Non.
+[01:11:09] On est d'accord. Jamais l'hôpital te
+[01:11:11] permettra de déployer des trucs comme
+[01:11:12] ça.
+[01:11:12] Bah, pour l'instant, c'est un peu
+[01:11:13] complexe. Après, euh quand je leur ai
+[01:11:14] montré, c'était quand même très
+[01:11:15] intéressé, hein. Parce que pour la
+[01:11:17] partie dirigeante, vraiment, c'est c'est
+[01:11:19] c'est du gold mine, hein.
+[01:11:20] Non, mais dans dans dans Alors,
+[01:11:22] évidemment, il faut que tu restes faire
+[01:11:23] ton métier parce que il est aussi
+[01:11:24] important qu'il y ait des
+[01:11:25] radiothérapeutes et qui ça je truc. Mais
+[01:11:28] euh tu dans 5 ans, tu pourrais euh euh
+[01:11:30] faire des premières cliniques AI native
+[01:11:33] et euh déployer un modèle et lever 150
+[01:11:35] millions d'euros et les déployer.
+[01:11:37] Non, c'était pas ça. En fait, en fait,
+[01:11:39] l'informatique médicale, c'est abusé.
+[01:11:41] Les prix sont abusés. Les the ERP
+[01:11:43] médicaux, les Macesson et cetera, c'est
+[01:11:45] des fortunes. On dépense des
+[01:11:47] Oui, bien sûr.
+[01:11:48] Beaucoup d'argent.
+[01:11:49] des milliards. Des milliards.
+[01:11:51] [rires]
+[01:11:52] Des milliards.
+[01:11:55] Des milliards. J'ai inventé. Vous voyez
+[01:11:56] ce que ça fait déjà un milliard
+[01:11:58] L'informatique médicale, c'est
+[01:11:59] absolument abusé. Euh et et toute la
+[01:12:02] partie euh toute la partie en imagerie,
+[01:12:04] la partie PACS. Donc le PACS, c'est donc
+[01:12:07] un AS médical pour faire du DICOM. Il te
+[01:12:11] facture en moyenne
+[01:12:13] le le JA octet
+[01:12:16] 10 fois le prix de l'achat de trucs que
+[01:12:18] tu achètes dans le commerce. C'est Ah,
+[01:12:20] hallucinant.
+[01:12:21] Pour donner une idée.
+[01:12:22] Il faut pour contourner et faire une
+[01:12:24] planification de traitement, une ce
+[01:12:25] qu'on appelle une station de traitement.
+[01:12:27] Donc c'est juste un ordinateur avec un
+[01:12:28] gros GPU, mais c'est pas un GPU de fou,
+[01:12:30] hein. C'est c'est un GPU vraiment voilà.
+[01:12:32] Tu sais combien ça coûte? 90 K.
+[01:12:35] 90000 euros.
+[01:12:37] Ouais. Tout est comme ça en médecine.
+[01:12:38] Et c'est un ordi vraiment euh
+[01:12:40] Parce que tu
+[01:12:40] Mon Mac est plus puissant, hein. Non
+[01:12:42] mais tu comprends, il faut que ce soit
+[01:12:43] certifié.
+[01:12:44] Voilà, il faut que ce soit certifié. Et
+[01:12:46] mais pourquoi ça doit être certifié?
+[01:12:48] Mais à l'heure du du disposable
+[01:12:49] software, il y a quelqu'un qui va pas
+[01:12:51] avoir accès à ce aux moyens ou en tout
+[01:12:53] cas à ces à ces à ces outils qui va
+[01:12:55] aller refaire
+[01:12:56] Déjà, tu utilises les MCP réa du moment
+[01:12:58] où tu peux reverser
+[01:12:59] Bah, c'est ça, exactement.
+[01:13:00] et puis tu as envie d'aller
+[01:13:02] [rires] tu as envie d'aller euh Moi,
+[01:13:04] j'ai essayé, j'ai refait j'ai refait
+[01:13:05] avec ça pour tester parce que ça
+[01:13:06] m'amusait, Dragon NaturallySpeaking, le
+[01:13:07] logiciel de
+[01:13:08] Oh là, ça existe encore ça?
+[01:13:09] Ouais ouais, mais j'ai retrouvé un vieux
+[01:13:10] CD. J'avais retrouvé un vieux CD, j'ai
+[01:13:12] testé. Donc ça marchait extrêmement
+[01:13:13] bien. Donc effectivement, tu pourrais
+[01:13:14] reverse beaucoup de ces logiciels là et
+[01:13:17] voilà.
+[01:13:17] Et surtout Ils sont habitués ils sont
+[01:13:19] habitués et l'hôpital te t'oblige et
+[01:13:21] cetera. Et en fait, ils ont dit oui,
+[01:13:22] mais comme c'est hospitalier, il faut
+[01:13:24] faire attention à la sécurité. Et en
+[01:13:26] fait tu as un truc de dictaphone, il
+[01:13:29] doit être
+[01:13:30] il doit être en quoi c'est un
+[01:13:32] dictaphone, quoi. Et ça te coûte
+[01:13:33] On a on a refait
+[01:13:34] Mais tu vois, c'est genre 250 euros par
+[01:13:36] mois, par poste.
+[01:13:37] Ouais, c'est ça. C'est ça.
+[01:13:39] Les trucs de
+[01:13:39] donc sur Atlas on l'a refait du coup.
+[01:13:41] Moi, j'espère bien. Oh bonjour, j'ai
+[01:13:42] branché
+[01:13:43] Julien, il a fait la certification,
+[01:13:45] c'est moi. Allez hop.
+[01:13:46] Non mais Julien, là les agents Dans la
+[01:13:47] clinique, tu peux dire c'est moi le
+[01:13:49] patron, donc on va on va, il y a plein
+[01:13:50] de trucs qu'on va
+[01:13:50] Ouais, c'est ça. qu'on va aller vite
+[01:13:51] quoi.
+[01:13:51] C'est ça.
+[01:13:52] J'allais dire là là les agences, ça doit
+[01:13:53] ça va être un séisme pour euh pour ce
+[01:13:56] domaine-là. Ah mais moi un petit MCP euh
+[01:13:58] voice to voice pour commander ma
+[01:14:00] machine, je prends, hein.
+[01:14:02] Et Et
+[01:14:02] Donne-moi la dozil Et bien, hein.
+[01:14:05] Donc
+[01:14:06] donc euh euh analyse des documents, euh
+[01:14:09] remise en ordre chronologique, enfin tu
+[01:14:11] vois pour te ressortir les infos. Euh il
+[01:14:13] y a il y a quoi, il y a c'est de l'OCR
+[01:14:15] aussi
+[01:14:15] Il y a l'OCR pour pour récupérer toutes
+[01:14:17] les data des des patients, ouais.
+[01:14:18] Messagerie aussi
+[01:14:19] Ouais, on a fait une espèce de Slack euh
+[01:14:21] du coup interne à la clinique pour
+[01:14:22] s'échanger des trucs plus rapidement. On
+[01:14:24] a le, voilà, on a le le whisper pour
+[01:14:26] pour dicter plus vite.
+[01:14:28] Euh on a
+[01:14:28] Tu as la gestion des des
+[01:14:30] On a la gestion des agendas, ça c'était
+[01:14:32] déjà le cas. On a euh ben la charge des
+[01:14:34] machines, hein, ce que je disais, pour
+[01:14:35] voir l'optimisation des machines en
+[01:14:36] temps réel et cetera. Et ce qui est
+[01:14:37] bien, c'est que c'est tout en local.
+[01:14:38] Tu héberges en local, ouais.
+[01:14:39] Franchement, j'ai j'ai rien, je veux
+[01:14:40] dire j'ai payé mon mon Spark une fois à
+[01:14:42] l'époque où ça payait ça coûtait que
+[01:14:43] 4800 balles.
+[01:14:44] Euh
+[01:14:45] Ça coûte combien?
+[01:14:45] deux fois [raclement de gorge] deux deux
+[01:14:46] Ouais, enfin
+[01:14:47] à peu près, hein.
+[01:14:48] Chose comme ça, ouais.
+[01:14:48] Voilà, à peu près fois deux et c'est
+[01:14:49] beaucoup plus
+[01:14:49] Alors que c'est pas ouf, hein, comme
+[01:14:51] matériel, hein.
+[01:14:52] Bah c'est c'est assez lambda, hein.
+[01:14:53] C'est 120 Go par seconde, hein, donc en
+[01:14:55] LLM, ça souffre un peu.
+[01:14:56] Et
+[01:14:57] et alors c'est pour ça que nous on a
+[01:14:58] fait des techniques du coup où on le
+[01:14:59] fait rêver. Donc en gros, on l'appelle
+[01:15:01] moi j'appelle ça du dream et en fait il
+[01:15:02] travaille beaucoup la nuit. Ah oui,
+[01:15:04] c'est une préparation la nuit quand nous
+[01:15:05] on s'en sert pas. Comme ça, il y a une
+[01:15:06] préparation à l'avance euh avec des
+[01:15:09] alertes à machine. Donc en gros, il
+[01:15:10] prépare le dossier, il sait quand le
+[01:15:12] dossier est prêt. Si le dossier est pas
+[01:15:13] prêt, il envoie à la secrétaire euh pour
+[01:15:15] dire voilà, il manque tel dossier. Donc
+[01:15:17] Julien, il a besoin de tel dossier euh
+[01:15:18] avant et donc du coup ça envoie un
+[01:15:19] message automatiquement via le Slack
+[01:15:20] interne. Et du coup la secrétaire, elle
+[01:15:22] a son mail qui est déjà préparé, comme
+[01:15:23] ça elle a juste à aller chercher le
+[01:15:24] document et comme ça moi j'arrive à la
+[01:15:25] consulte, tout est déjà prêt, quoi.
+[01:15:27] Tu l'as inventé le terme rêvé ou c'est
+[01:15:28] un truc de parce que tu sais, il y a les
+[01:15:29] hallucinations, il y a les lobotomies
+[01:15:31] Non mais j'aimais bien dire en fait moi
+[01:15:32] donc pour la pour pour la stack, moi,
+[01:15:34] j'ai un second cerveau numérique, vous
+[01:15:35] connaissez probablement le terme. Donc à
+[01:15:37] l'époque, j'avais ça mais il y avait pas
+[01:15:38] d'IA dedans, donc c'était un truc où il
+[01:15:40] y avait juste à empiler des trucs. Et
+[01:15:42] aujourd'hui que j'ai branché mon IA
+[01:15:43] dedans, c'est un truc incroyable,
+[01:15:44] c'est-à-dire que j'ai 15000 notes,
+[01:15:45] 600000 relations.
+[01:15:46] Et donc je peux absolument tout faire
+[01:15:47] avec. Et donc du coup, j'ai fait un
+[01:15:49] système biologique dedans où il est
+[01:15:50] capable de muter et de rêver. Et donc
+[01:15:52] toutes les nuits, il mute pour chercher,
+[01:15:54] ben voilà, on disait la mutation, tu as
+[01:15:55] la mutation qui dit euh euh soit ça tend
+[01:15:58] vers le mauvais, donc des fois il me
+[01:15:59] sort des trucs merdiques et du coup je
+[01:16:00] les jette, c'est le cancer, je le jette.
+[01:16:02] Euh des fois il mute, ça donne rien.
+[01:16:03] Donc il me dit j'ai muté mais il s'est
+[01:16:04] rien passé. Et des fois, tu as
+[01:16:05] l'entre-deux, il t'a trouvé une
+[01:16:06] dinguerie, une pépite que t'avais pas
+[01:16:07] trouvée. Et celle-là, tu la tu la mets,
+[01:16:09] tu la rajoutes dans
+[01:16:09] Mais quand tu stockes tes données, tu as
+[01:16:10] une sorte de rag en interne euh
+[01:16:12] Sur le sur l'atlas ou sur le second
+[01:16:14] cerveau ?
+[01:16:14] Ouais. Les deux.
+[01:16:15] Euh c'est du rag en interne et le le
+[01:16:16] second cerveau, c'est du MD euh en en
+[01:16:18] dur sur ton
+[01:16:19] C'est juste des C'est juste plein de
+[01:16:20] plein de plein de MD, quoi.
+[01:16:21] Ouais, plein de MD. Avec
+[01:16:22] [raclement de gorge] un un knowledge
+[01:16:23] graph pour euh juste pour avoir le
+[01:16:24] Et comment tu fais le knowledge graph?
+[01:16:26] Avec Graphistry.
+[01:16:28] J'ai 600000 relations, j'ai j'ai
+[01:16:30] construit ça, tu as 600000 relations et
+[01:16:31] comme ça tu fais euh je fais une
+[01:16:33] commande slash query et tu peux
+[01:16:34] interroger
+[01:16:34] Mais comment on achète Atlas ? Comment
+[01:16:36] on
+[01:16:36] C'est une dinguerie.
+[01:16:37] Le le second cerveau avec les les c'est
+[01:16:39] une dinguerie parce que ça fait 10 ans
+[01:16:40] que je collige tout ce que je vois, ce
+[01:16:41] que je lis, ce que j'entends, ce que
+[01:16:42] donc tous les guides que j'ai vu, tous
+[01:16:43] les outils, tous les machins. Et après,
+[01:16:45] du coup, je peux lui dire bah trouve-moi
+[01:16:46] un workflow là-dedans. Il va me dire bah
+[01:16:47] si tu copies ce GitHub plus ce plus ce
+[01:16:49] Git, tu peux faire un workflow complet
+[01:16:51] pour aller t'extraire tel truc, tel
+[01:16:52] truc. J'ai fait un truc très rigolo la
+[01:16:53] dernière fois, on a fait un un j'ai pris
+[01:16:57] un scanner d'un patient, euh j'ai
+[01:16:59] extrait l'humérus, euh j'en ai fait un
+[01:17:01] modèle 3D.
+[01:17:02] Je l'ai envoyé à un print on demand 3D
+[01:17:03] et je l'ai envoyé à un copain qui était
+[01:17:05] euh qui était médecin. Donc il a réussi
+[01:17:06] à récupérer le l'os en 3D, extrait à
+[01:17:08] partir du scanner, tout en
+[01:17:10] tout comme ça, quoi. C'est pour montrer
+[01:17:13] en consulte en fait au patient, voilà le
+[01:17:14] voilà comment vous êtes opéré, voilà
+[01:17:15] machin, quoi.
+[01:17:16] Pas plus d'avoir une radio en disant bah
+[01:17:17] là c'est votre [raclement de gorge]
+[01:17:18] Ouais. C'est juste je voulais tester le
+[01:17:19] j'ai récupéré une image, j'en ai fait un
+[01:17:21] modèle 3D, je l'ai imprimé et je l'ai
+[01:17:22] récupéré, quoi. Pour le cosplay, c'est
+[01:17:24] génial.
+[01:17:24] Tu tu poses pas la question à un moment
+[01:17:26] donné, enfin je pense que oui, mais de
+[01:17:27] de de ce qu'est les ça, quoi.
+[01:17:29] Euh Parce que là ce que tu fais, enfin
+[01:17:30] ça, après en tant que technologiste, ça
+[01:17:31] me fait rêver et je trouve ça
+[01:17:33] hallucinant, mais
+[01:17:34] mais
+[01:17:35] Mais je sais pas comment
+[01:17:36] faire.
+[01:17:36] Ouais, la pénétration et la revente,
+[01:17:38] enfin la re... Elle est longue quoi,
+[01:17:40] parce que tout le monde... Non mais pas
+[01:17:40] forcément d'un point de vue
+[01:17:41] entrepreneurial, mais juste d'un point
+[01:17:42] de vue, là, là, on parle de de, enfin
+[01:17:44] là, ça dépasse tout, là, euh... Mais
+[01:17:45] même, même en omniprésent, tu vas avoir
+[01:17:47] une autre clinique de radiothérapie, ils
+[01:17:48] ont leurs autres habitudes, ils vont...
+[01:17:50] Ouais. et cetera. Ils sont pas
+[01:17:51] exactement dans le même modèle.
+[01:17:53] Ouais mais à 250 au moins le dictaphone
+[01:17:54] quoi, au moins 250 balles le dictaphone
+[01:17:56] par personne, il y a un truc à faire,
+[01:17:57] non ?
+[01:17:57] Non puis avec le 3MCP de Ribgrap, c'est
+[01:18:00] parti hein, euh tu vois. Non mais il y a
+[01:18:02] des trucs à faire mais c'est vrai que
+[01:18:04] bon.
+[01:18:04] Bon, on y va, on on on va faire on va
+[01:18:06] faire la clinique. Mais c'est quoi,
+[01:18:07] c'est Claude côte ma clinique ? C'est un
+[01:18:08] peu ça le le prompt de départ ?
+[01:18:10] Euh Claude côte, c'est mon harnais, mais
+[01:18:12] ça dépend quel harnais je prends
+[01:18:13] effectivement et après j'enchaîne avec
+[01:18:15] plusieurs, hein, c'est euh soit codex,
+[01:18:17] soit Claude, soit des euh des locaux
+[01:18:20] quand je
+[01:18:20] En gros, tu t'es embrouillé, tu t'es dit
+[01:18:21] je vais coder ma clinique, allez, j'en
+[01:18:22] ai marre.
+[01:18:23] Non mais en fait, je me suis dit bah je
+[01:18:24] j'ai envie de tester, j'essaie et ça me
+[01:18:26] rend service donc euh quand ça rend
+[01:18:28] service, tu sais, tu trouves vite
+[01:18:29] l'intérêt, hein.
+[01:18:29] C'est fou. Pour finir, je juste ton
+[01:18:30] point sur l'état de l'IA aujourd'hui
+[01:18:32] dans le métier de radiothérapeute. Là,
+[01:18:33] tu t'es fait une stack sur quand même
+[01:18:34] beaucoup de fonctions support.
+[01:18:35] Hmm.
+[01:18:36] Hein, il y a quand même beaucoup de
+[01:18:37] choses que vous gardez euh le
+[01:18:38] diagnostic, enfin je suis sûr bah le les
+[01:18:40] manipulations ou l'orientation des
+[01:18:41] rayons, enfin je suis sûr que tout ça,
+[01:18:43] c'est pas encore fait par l'IA, même si
+[01:18:44] voilà. Aujourd'hui, l'IA, quelles sont
+[01:18:46] les prochaines étapes pour le métier de
+[01:18:48] radiothérapeute, tu vois, pour ou là
+[01:18:50] elle pourra aider quoi.
+[01:18:51] Alors, il y a il y a quelqu'un qui a
+[01:18:52] développé une stack complète pour faire
+[01:18:53] le traitement de A à Z, c'est-à-dire que
+[01:18:54] même la partie de« je délimite la
+[01:18:56] tumeur», qui est censée être le truc, le
+[01:18:57] Graal du radiothérapeute, même ça, ça
+[01:18:59] vient d'être cassé.
+[01:19:00] Donc euh je pense que dans deux 3 ans,
+[01:19:01] tu auras un workflow A à Z qui fera la
+[01:19:03] partie technique. Toi, tu feras vraiment
+[01:19:05] la partie euh je vois les patients, je
+[01:19:06] leur explique et je leur tiens la main
+[01:19:08] quoi.
+[01:19:08] OK. Enfin de A à X quoi.
+[01:19:09] De A à X du coup, de A à X effectivement
+[01:19:10] sur les photons.
+[01:19:11] Donc
+[01:19:12] moins de physicien.
+[01:19:13] Euh alors si, ben il faudra quand même
+[01:19:15] du contrôle, mais en tout cas peut-être
+[01:19:16] moins de moins besoin de physicien,
+[01:19:17] ouais, c'est sûr. C'est sûr.
+[01:19:19] Donc ça
+[01:19:19] Donc ça c'est la première partie. Et la
+[01:19:20] deuxième partie, alors c'est des outils
+[01:19:22] moi que j'aime pas trop. Euh ce que je
+[01:19:23] disais, c'est la partie euh des outils
+[01:19:25] d'aide de prise à la décision. Là, si tu
+[01:19:28] regardes Atlas, Atlas, c'est un truc
+[01:19:29] pour lever les frictions.
+[01:19:31] Ça m'empêche pas de penser.
+[01:19:33] Oui.
+[01:19:33] Le problème, si tu demandes à un médecin
+[01:19:35] qui est déjà surchargé d'utiliser des
+[01:19:37] aides des des outils d'aide à la
+[01:19:39] décision, qu'est-ce qui va se passer ?
+[01:19:41] Il va s'en servir et comme le jour où il
+[01:19:42] est débordé, bah il fera plus appel à
+[01:19:43] son intelligence à lui, il dira bon bah
+[01:19:45] de toute façon j'ai pas le temps donc
+[01:19:46] euh ce que dit l'IA c'est bon et puis
+[01:19:47] basta quoi.
+[01:19:48] Et surtout il aura pas entraîné son sa
+[01:19:50] décision.
+[01:19:51] Voilà. Voilà. Alors que si finalement tu
+[01:19:53] enlèves d'abord les frictions dans
+[01:19:54] toutes les trucs administratifs de merde
+[01:19:55] qui nous saoulent, le dossier mal
+[01:19:56] classé, le machin, là tu regagnes du
+[01:19:58] temps pour bien avoir le temps de penser
+[01:19:59] et là tu fais bien ton job. Et après tu
+[01:20:00] introduis les outils d'aide à la
+[01:20:01] décision. Mais si tu fais dans l'autre
+[01:20:03] sens, tu libères pas du temps mental. Et
+[01:20:05] le médecin, ce qui va se passer, les
+[01:20:06] jeunes ce qu'ils vont faire, hein, ils
+[01:20:07] vont plus réfléchir; ils vont dire:«
+[01:20:08] Attends, l'IA elle m'a donné ça, de
+[01:20:10] toute façon dans 95 % des cas, ce
+[01:20:11] qu'elle dit c'est juste, donc eh bah
+[01:20:13] c'est tout, on le prend.» Voilà et là
+[01:20:14] l'erreur elle est là là c'est là c'est
+[01:20:15] dangereux. Donc ça c'est un peu
+[01:20:16] C'est la même problématique qu'on a en
+[01:20:18] code.
+[01:20:18] Ouais [rires] mais
+[01:20:19] Non mais c'est c'est c'est ce que tu
+[01:20:20] c'est ce que tu as vu aussi chez euh
+[01:20:22] chez les radiologues. Désolé hein pour
+[01:20:23] mes amis radiologues, mais euh en
+[01:20:26] théorie, un radiologue, c'est pas juste
+[01:20:28] le mec qui prend le cliché hein. Il est
+[01:20:30] censé faire l'analyse et la lecture.
+[01:20:31] Ouais il logue, ce qu'il disait ouais
+[01:20:32] ouais ouais.
+[01:20:33] Et en fait tu regardes plein de trucs de
+[01:20:34] radiologie, euh c'est un truc, il y a
+[01:20:37] deux lignes, euh c'est à peine fait euh
+[01:20:40] euh c'est d'ailleurs la secrétaire ou
+[01:20:41] euh ou l'assistant à temps plein et
+[01:20:43] cetera. Personne n'a vraiment regardé le
+[01:20:45] cliché et tu le donnes au médecin parce
+[01:20:46] que souvent en fait c'est tu tu vas
+[01:20:48] faire un cliché pour un médecin. Et
+[01:20:49] donc, en fait, le métier de radiologue,
+[01:20:51] en fait, bah il y a il y a encore des
+[01:20:53] bons radiologues qui font vraiment toute
+[01:20:54] la partie euh d'analyse, mais, bah en
+[01:20:56] fait, comme de toute façon après tu as
+[01:20:57] un autre médecin, et bah ça va plus
+[01:20:58] rapide et hop tu passes et donc euh tu
+[01:21:00] Il y avait la petite anecdote, je crois
+[01:21:01] que c'était en 2012 avec la fameuse
+[01:21:02] radio et le gorille sur la radio où ils
+[01:21:04] avaient mis bah c'est c'est aussi pour
+[01:21:06] montrer que comme quoi quand on est
+[01:21:07] focus, on se trompe pas. Ils avaient mis
+[01:21:08] une radio et ils avaient dessiné un
+[01:21:10] petit gorille qui était euh qui faisait
+[01:21:12] euh que je crois euh 40 fois la taille
+[01:21:14] d'un nodule quoi, tu vois.
+[01:21:15] Et ils ont dit euh est-ce que vous
+[01:21:16] remarquez quelque chose ? Et les
+[01:21:17] radiologues, vu qu'ils cherchaient des
+[01:21:19] nodules, ils ont pas vu un gorille. Mais
+[01:21:20] franchement, une fois que tu le vois le
+[01:21:21] gorille, tu le vois, tu vois. Ouais mais
+[01:21:22] c'est ça. Typique, tu sais du du gorille
+[01:21:23] avec le le Je vous ai dit la vidéo.
+[01:21:24] Ouais la vidéo compter le nombre de
+[01:21:26] passes et en fait tu as un mec derrière
+[01:21:27] qui comme ça et l'ours qui fait du
+[01:21:28] moonwalk, tu vois, que tu que tu vois
+[01:21:30] pas bah Ouais. Bah là c'est pareil.
+[01:21:30] C'est pareil. Et et justement, tu sais,
+[01:21:32] il y a une phrase de euh Gramsci qui est
+[01:21:33] un un penseur politique révolutionnaire,
+[01:21:36] et qui disait "Un nouveau monde euh un
+[01:21:38] un un ancien monde se meurt, un nouveau
+[01:21:40] monde tarde à apparaître et dans cette
+[01:21:42] clair-obscur naissent les monstres, tu
+[01:21:43] vois. Et là l'IA, elle a quand même fait
+[01:21:45] deux Alors, ça a beaucoup évolué depuis
+[01:21:46] deux trois ans, mais elle nous a quand
+[01:21:47] même fait deux trois trucs un peu
+[01:21:49] chelous. L'histoire de la règle, moi ça
+[01:21:51] m'a fait rire l'histoire de la règle là,
+[01:21:52] euh, tu sais avec la taille des tumeurs.
+[01:21:53] Donc l'histoire de la règle, c'est quoi?
+[01:21:54] C'est euh on a voulu entraîner une IA
+[01:21:57] pour détecter les tumeurs de la peau. Et
+[01:21:59] donc on lui a fait passer plein de
+[01:22:00] photos en disant voilà, tout ça euh
+[01:22:02] c'est des cellules, c'est des euh des
+[01:22:04] tumeurs, il y en a des bénignes, des
+[01:22:05] malignes et cetera. Et euh l'IA a conclu
+[01:22:07] que à chaque fois qu'il y avait une
+[01:22:08] règle dans la photo, la règle était la
+[01:22:10] tumeur.
+[01:22:10] Une règle qui mesure, tu vois, une règle
+[01:22:12] qui mesure.
+[01:22:12] Mais parce qu'en fait ce qui se passait,
+[01:22:14] c'est que les mecs quand ils
+[01:22:15] Bah oui, bien sûr.
+[01:22:16] les dermatos, quand ils voyaient un truc
+[01:22:18] qui était vraiment douteux, ils
+[01:22:19] prenaient la règle. Pas pour toutes les
+[01:22:20] tumeurs, mais pour toutes les tumeurs
+[01:22:21] douteuses, ils prenaient la règle. Donc
+[01:22:22] à chaque fois qu'il y avait une tumeur
+[01:22:23] douteuse, il y avait une règle. Donc
+[01:22:24] l'IA avait dit bah dès qu'il y a une
+[01:22:25] règle, c'est que c'est douteux quoi.
+[01:22:26] C'est la règle est est le
+[01:22:27] C'est le cheval blanc version euh Ça a
+[01:22:29] beaucoup évolué, mais il y avait Google
+[01:22:30] qui avait sorti qui avait inventé une
+[01:22:32] partie du cerveau. Euh tu vois, ils
+[01:22:33] avaient dans un papier, ils avaient
+[01:22:34] inventé
+[01:22:34] Hmm. Non mais enfin c'est c'est mais
+[01:22:36] enfin cela dit, enfin c'est du classique
+[01:22:37] cas de ce qu'on appelle overfitting.
+[01:22:39] Bien sûr.
+[01:22:39] Mais euh
+[01:22:40] Le ganglion, voilà, c'est ça, le
+[01:22:41] ganglion.
+[01:22:42] Ce qui est ce qui est ce qui est ce qui
+[01:22:44] est plutôt, on va dire moi ce qui me
+[01:22:46] rend un peu euh hopeful euh
+[01:22:49] optimiste, pardon, voilà. Moi ce qui me
+[01:22:51] rend plutôt euh optimiste, c'est que ce
+[01:22:53] ce ce sujet en fait overfitting, c'est
+[01:22:54] un concept qui se démocratise beaucoup.
+[01:22:56] C'est-à-dire que des gens qui avaient
+[01:22:57] peu d'appétence, savaient même pas ce
+[01:22:58] que c'est, bah dans leur métier, ils le
+[01:23:00] voient et donc ils se sont mordus une
+[01:23:01] fois, deux fois, puis après ils ont un
+[01:23:03] peu le... Après, ça se corrige beaucoup.
+[01:23:04] Tu vois, en médecine, il y a il y a 6
+[01:23:06] mois, tu nous faisais une recherche de
+[01:23:07] la littérature sur ChatGPT, tu avais des
+[01:23:09] articles qui existaient pas.
+[01:23:10] Ouais, bien sûr.
+[01:23:11] Je sortais, maintenant aujourd'hui, j'ai
+[01:23:12] retesté, j'ai pas trouvé, tu vois.
+[01:23:14] Il y a il y a deux autres anecdotes que
+[01:23:15] j'ai trouvé drôle, il y a aussi avec la
+[01:23:17] masse de données sur les radios, on
+[01:23:18] arrive à retrouver l'origine ethnique
+[01:23:20] des personnes
+[01:23:21] Hmm.
+[01:23:22] rien avec la radio, tu vois, parce que
+[01:23:23] Mais on sait pas comment en fait. C'est
+[01:23:24] c'est la black box du deep learning et
+[01:23:26] tu sais pas comment, mais ils y
+[01:23:27] arrivent.
+[01:23:27] C'est des comportements émergents euh Et
+[01:23:29] le dernier truc moi que je trouvais
+[01:23:30] cool, c'est il y a certaines tumeurs qui
+[01:23:33] se que les certains animaux arrivent à
+[01:23:35] sentir. Des pigeons et des chiens
+[01:23:37] arrivent à sentir certaines tumeurs
+[01:23:38] cancéreuses euh plutôt mammaires, c'est
+[01:23:40] ça? Hmm.
+[01:23:41] Il y a le pancréas et le sein, ouais.
+[01:23:42] Ouais. Et ça on sait pas trop
+[01:23:44] C'est truc euh ouais euh c'est une
+[01:23:45] hormone, on sait pas trop, hein.
+[01:23:46] Mais ils arrivent, ouais. D'ailleurs, on
+[01:23:47] sait pas si c'est vrai ou on sait pas
+[01:23:49] comment ils font.
+[01:23:49] Ah si, si. On sait que c'est vrai. On
+[01:23:51] arrive à détecter. Mais on sait pas si
+[01:23:52] c'est phéromone, on sait pas s'il y a un
+[01:23:53] autre signal euh euh infrarouge ou quoi
+[01:23:55] que ce soit. On sait pas finalement
+[01:23:56] comment ça marche, hein. On dit que
+[01:23:57] c'est l'odorat, mais en fait, on n'est
+[01:23:58] même pas sûr que ce soit l'odorat, hein.
+[01:23:59] Est-ce que tu as un message à partager?
+[01:24:01] Tu vois, est-ce que tu as un message? Je
+[01:24:02] sais que tu on déjà, il y a ta
+[01:24:04] newsletter euh Médecin Malin.
+[01:24:06] Hmm.
+[01:24:06] C'est ça euh
+[01:24:06] Ça c'est pour aider les médecins
+[01:24:07] justement à se former à l'IA parce qu'on
+[01:24:08] s'est rendu compte que bah les médecins
+[01:24:09] ne connaissaient absolument pas.
+[01:24:11] Médecin Malin.
+[01:24:11] Euh et du coup, on a on fait ça avec un
+[01:24:13] un copain qui est radiothérapeute comme
+[01:24:15] moi, Sylvain. Salut Sylvain d'ailleurs,
+[01:24:17] si m'écoute. Il écoute beaucoup le le
+[01:24:19] podcast.
+[01:24:19] Salut Sylvain. Salut Sylvain.
+[01:24:21] Et euh et du coup euh il on a monté ça
+[01:24:22] pour aider. Donc on fait euh des
+[01:24:24] conférences et des et des des trucs sur
+[01:24:26] YouTube pour euh démocratiser le truc.
+[01:24:28] En fait, juste mettre la main à la pâte,
+[01:24:29] comprendre ce que ça existe, comprendre
+[01:24:31] l'overfitting, euh faire attention et
+[01:24:33] surtout nous, on insiste beaucoup, ne
+[01:24:34] pas mettre les données patient dans des
+[01:24:36] chat GPT et compagnie parce que ben il
+[01:24:37] faut pas le faire, quoi.
+[01:24:39] Ouais, donc dans des DGI Spark euh voilà
+[01:24:41] Voilà, en local ou sur des clouds HDS
+[01:24:43] dédiés et cetera, mais pas dans Chat
+[01:24:44] GPT, quoi.
+[01:24:45] Ouais. Euh moi, je je voudrais un point
+[01:24:47] parce que tu es venu avec un pull
+[01:24:48] Pokémon, c'est ça?
+[01:24:50] Donc euh bah c'est ton pull préféré. Tu
+[01:24:51] es un grand fan de Lego. On est un grand
+[01:24:53] fan de Lego là ici euh là aussi là. Euh
+[01:24:55] mais
+[01:24:56] Ouais.
+[01:24:56] Oh. Mais toi aussi et toi aussi.
+[01:24:58] Non mais moi je les ai.
+[01:24:59] Voilà.
+[01:25:00] Moi, je les achète.
+[01:25:00] Toi tu les as
+[01:25:01] si tu avais vu mon bureau, il faut
+[01:25:02] regarder mon bureau.
+[01:25:02] Ouais, il faut regarder sur les photos
+[01:25:03] de mon bureau. C'est ça qui est le plus
+[01:25:04] intéressant.
+[01:25:04] Ah.
+[01:25:05] Toi tu les gardes Toi tu les gardes sous
+[01:25:06] blister et tout en mode euh
+[01:25:07] Ah moi, je les regarde, c'est pour me
+[01:25:08] rappeler que j'ai pas le temps de les
+[01:25:09] construire, mais euh
+[01:25:10] Voilà. [rires] C'est c'est ça. Lui,
+[01:25:11] quand il est stressé, il les fait. Et
+[01:25:13] euh et en fait, pour tous les parents
+[01:25:15] qui s'inquiètent que leurs enfants
+[01:25:16] aiment les jeux vidéo, euh voilà, que
+[01:25:17] sont geeks ou quoi que ce soit, voilà,
+[01:25:20] regardez.
+[01:25:20] Regardez, ça peut servir. Regardez
+[01:25:22] alors. Lui, il a quand même double euh
+[01:25:23] double compétence. Lui, il a quand même
+[01:25:25] Ouais, c'est plus que de de
+[01:25:26] l'amateurisme, c'est plus qu'il a un peu
+[01:25:27] Alors, pour ceux qui pensent que les
+[01:25:28] jeux vidéo, donc moi j'ai en ce moment,
+[01:25:30] je développe des jeux vidéo pour la
+[01:25:31] santé. Donc j'ai fait trois jeux déjà.
+[01:25:33] Euh
+[01:25:34] OK.
+[01:25:35] qui sont
+[01:25:35] Je me dis j'ai j'ai du temps.
+[01:25:36] Mais en fait, encore une fois Tout le
+[01:25:37] temps qu'il a économisé grâce à ça.
+[01:25:39] Oui, bah cela dit, oui, il y a 11 heures
+[01:25:40] maintenant qu'il a
+[01:25:41] 12 heures détourné par patient.
+[01:25:42] Et du coup, j'ai fait des jeux qui qui
+[01:25:43] ont vachement bien marché hein sur euh
+[01:25:45] comment euh le premier c'est pour
+[01:25:46] apprendre les les traitements en
+[01:25:47] cancérologie. Le deuxième, c'est j'ai
+[01:25:49] refait euh Subway Surfer. Vous vous
+[01:25:50] rappelez Subway Surfer ?
+[01:25:51] Hmm, bien sûr.
+[01:25:52] Subway Surfer, l'hôpital. Et le
+[01:25:54] troisième [rires] que j'ai fait, j'ai
+[01:25:54] fait un survivor euh vraiment un un
+[01:25:56] survivor médical où tu tu as des petites
+[01:25:58] bactéries et cetera. C'est assez fun.
+[01:26:00] Donc c'est sur mon site web, si vous
+[01:26:00] voulez voir, c'est c'est rigolo.
+[01:26:02] Incroyable. Ton site, d'ailleurs, ton
+[01:26:03] site, il est incroyable.
+[01:26:04] Ouais, il est incroyable.
+[01:26:04] Parce que moi, j'ai été euh quand on
+[01:26:07] préparait l'émission, j'avais j'avais
+[01:26:08] été et je m'attendais à trouver un site,
+[01:26:09] tu vois, bon, un site quoi.
+[01:26:11]  il s'est fait chier. C'est genre
+[01:26:13] c'est c'est bien quoi. Tu vois, c'est tu
+[01:26:15] as poussé le truc hein.
+[01:26:16] Bah, c'est le le second cerveau, Claude
+[01:26:17] Code et encore une fois, savoir ce que
+[01:26:18] tu veux en fait. C'est ça le plus
+[01:26:20] Incroyable. Tu as tu as deux chiffres
+[01:26:22] pour euh pour euh pour donner espoir.
+[01:26:24] Euh grâce à ta stack, tu estimes que tu
+[01:26:26] peux tu as tu as augmenté ta
+[01:26:27] productivité pour voir des patients et
+[01:26:28] te concentrer de combien
+[01:26:30] ?
+[01:26:30] Je saurais pas dire, mais en tout cas,
+[01:26:31] je dis une heure une heure par jour de
+[01:26:32] gagné, c'est sûr.
+[01:26:33] Sûr ? Et même le détourage et tous les
+[01:26:35] trucs comme ça ?
+[01:26:35] Euh ouais, plus que ça encore, plusieurs
+[01:26:37] heures grâce à ça. Mais aujourd'hui, je
+[01:26:38] suis ça tous les radiothérapeutes
+[01:26:39] l'utilisent.
+[01:26:39] Ouais. Ouais.
+[01:26:40] Euh une heure avec Atlas et surtout,
+[01:26:41] c'est de la de la sérénité mentale.
+[01:26:43] C'est-à-dire comme ça me pointe les
+[01:26:44] erreurs possibles que j'aurais pu faire,
+[01:26:46] ça t'allège ta charge mentale quoi.
+[01:26:47] Mais surtout, attends, il y a des enfin,
+[01:26:48] il y a des
+[01:26:50] euh dépendant de la stack, même euh avec
+[01:26:52] euh le robot, il y a des peut-être qu'il
+[01:26:55] a sauvé des dizaines de vies euh pas
+[01:26:57] maintenant, peut-être, mais dans 10 ans,
+[01:26:58] comme tu disais
+[01:26:59] Peut-être.
+[01:27:00] qui revenaient pas euh Ouais, c'est sûr.
+[01:27:02] qui allait peut-être
+[01:27:03] peut-être télé-médecin
+[01:27:06] Moi, ça me donne le vertige. Mais je
+[01:27:07] moi, j'en suis persuadé hein euh ça me
+[01:27:09] donne le vertige.
+[01:27:09] Et sur la recherche quand même sur le le
+[01:27:11] traitement du cancer, sur les la
+[01:27:12] radiothérapie, ça avance, ça progresse.
+[01:27:14] Ouais ouais, ça progresse à fond. L'IA
+[01:27:16] va vraiment bouleverser tout ça. On n'a
+[01:27:17] pas parlé de tout ce qui était modèles
+[01:27:18] prédictifs et cetera, mais en
+[01:27:20] cancérologie avec euh l'avènement de la
+[01:27:21] génétique et cetera, on va on va vivre
+[01:27:23] des choses
+[01:27:23] C'est un peu un âge d'or un peu aussi
+[01:27:24] maintenant.
+[01:27:25] Pour vous aussi ?
+[01:27:26] Bah, chaque année, chaque chaque euh
+[01:27:29] chaque décennie a eu son âge d'or hein.
+[01:27:30] Il y a eu les nouvelles chimio, il y a
+[01:27:31] eu l'immunothérapie, là, il y a l'IA. À
+[01:27:33] chaque fois, il y a eu des des des des
+[01:27:35] sauts un petit peu. Mais là, j'avoue que
+[01:27:36] si tu croises l'IA, la génétique, la
+[01:27:38] biologie moléculaire et cetera
+[01:27:38] Ouais. Ça généralise, ouais.
+[01:27:40] C'est pour ça qu'on disait aujourd'hui,
+[01:27:41] on dit plus le cancer, c'est vraiment
+[01:27:42] c'est il y a il y a un cancer par
+[01:27:43] personne quoi, c'est vraiment ça.
+[01:27:44] Ouais. Ouais, donc euh bah m'écoute,
+[01:27:46] j'espère qu'on te reverra jamais. On
+[01:27:48] préfère me voir au bar que
+[01:27:49] effectivement, ensuite, c'est ce que je
+[01:27:50] dis à chaque fois.
+[01:27:50] Voilà, voilà. Te voir au bar, en tout
+[01:27:51] cas, voilà, et j'espère que vous aussi,
+[01:27:53] voilà, euh que vous ça sera le seul
+[01:27:55] endroit où où où vous verrez Julien.
+[01:27:57] Faut aller voir la la la vidéo là du euh
+[01:28:00] avec Charline à la fin. Euh alors j'ai
+[01:28:02] du mal à la retrouver. Elle est euh il y
+[01:28:04] en a une autre que vous avez fait, mais
+[01:28:06] celle avec Charline à la fin.
+[01:28:07] Alors, toi, il y a pas de vidéo avec
+[01:28:07] Charline, en fait.
+[01:28:08] Ah, c'était pas Charline ?
+[01:28:09] Non, c'est c'est c'est Georgina, en
+[01:28:10] fait. C'est la première qu'on a traité
+[01:28:11] avec le robot.
+[01:28:12] C'est Ah, oui, pardon. D'accord.
+[01:28:13] Charline, c'était celle qui Oui, tout à
+[01:28:14] fait.
+[01:28:14] Euh Charline a a eu Charline a a mis le
+[01:28:15] doigt au robot puisque Charline était
+[01:28:17] avant. toujours là, hein. Euh Charline
+[01:28:18] est toujours en vie.
+[01:28:19] Et bah tant mieux. Tant mieux. Coucou
+[01:28:20] Charline.
+[01:28:20] Euh j'étais j'ai hésité longtemps à
+[01:28:20] aller la regarder, hein, euh savoir si
+[01:28:20] elle était toujours là ou pas, parce que
+[01:28:20] toi, c'est c'est un petit kiff, hein. Et
+[01:28:20] puis un jour, j'ai dit, il faut quand
+[01:28:20] même le faire, et du coup, elle était
+[01:28:20] toujours là.
+[01:28:30] Et voilà, donc la première qui est sur
+[01:28:32] effectivement, c'est Georgina, et elle,
+[01:28:33] c'est incroyable. Enfin, tu vois la
+[01:28:34] vidéo, c'est
+[01:28:34] Bah moi, ça m'a ça m'a bouleversé. Enfin
+[01:28:37] Trouvé bien.
+[01:28:38] Bon, j'arrête parce qu'à chaque fois
+[01:28:39] que, [rires] bon bah voilà.
+[01:28:41] Ah non, mais moi, depuis tout à l'heure,
+[01:28:43] je me retiens, donc euh bon bref. Non,
+[01:28:45] mais c'est enfin j'ai pas de mots, c'est
+[01:28:48] c'est pour moi, c'est probablement de
+[01:28:50] tous les Al à la French, on a fait des
+[01:28:51] trucs quand même sympas, hein, mais
+[01:28:52] c'est de loin le plus qui a le plus de
+[01:28:54] sens pour moi, là.
+[01:28:55] Ouais, bah
+[01:28:55] Ouais.
+[01:28:57] Bah, je trouve que c'est euh
+[01:28:58] Notre à
+[01:28:59] Encore une fois, merci beaucoup de
+[01:29:00] m'avoir invité sur le plateau.
+[01:29:00] Merci à toi, franchement.
+[01:29:01] Non, bref.
+[01:29:03] L'idée, bah moi, mon but, c'est de en
+[01:29:05] fait, de partager tout ça, c'est-à-dire
+[01:29:07] que c'est un c'est un truc qu'on qu'on
+[01:29:08] construit tous ensemble. La santé, c'est
+[01:29:09] ce que je dis, ça ça nous concerne tous,
+[01:29:10] hein. Euh et donc c'est pas que les
+[01:29:12] médecins qui feront un truc, c'est les
+[01:29:13] médecins et des des mecs qui font de la
+[01:29:15] tech et des mecs qui font de la com et
+[01:29:16] des mecs qui font et c'est tous ensemble
+[01:29:18] qu'on fait des trucs. Si tu regardes
+[01:29:19] depuis la nuit des temps, c'est quand il
+[01:29:20] y a plein de gens ensemble qui ont fait
+[01:29:22] des trucs ensemble qu'on a fait des
+[01:29:23] super trucs quoi, c'est pas que des mecs
+[01:29:24] dans leur coin.
+[01:29:25] Ouais.
+[01:29:25] Euh donc voilà, donc d'en parler, ça
+[01:29:26] permet de
+[01:29:27] Mais c'est le final boss.
+[01:29:28] passer le bon message, quoi.
+[01:29:29] Non, mais tu vois, pour moi, c'est c'est
+[01:29:31] euh c'est incroyablement inspirant euh
+[01:29:33] même vis-à-vis sur la dimension de
+[01:29:35] l'entrepreneuriat parce que il y a un
+[01:29:37] sujet qui est euh j'avais pas ce qui
+[01:29:40] enfin je pense que je peux mieux faire.
+[01:29:42] Bon, déjà, c'est pas mal. Et je le fais,
+[01:29:44] tu vois. Et euh et alors avec une
+[01:29:47] dimension qui me donne le vertige parce
+[01:29:48] que on parle d'un job qui est un pas
+[01:29:50] facile. Enfin, tu vois, c'est pas comme
+[01:29:51] si euh voilà, tu fais ton 9h 17h et puis
+[01:29:54] tu as beaucoup de temps machin, c'est
+[01:29:55] quand même, enfin je suppose hein, un
+[01:29:57] job quand même très prenant. Euh comme
+[01:29:59] tu disais, tu as deux activités, euh en
+[01:30:01] plus tu gères ta clinique, enfin tu
+[01:30:02] vois, machin, machin.
+[01:30:04] Et et
+[01:30:05] et prendre le problème comme ça, si je
+[01:30:07] puis dire, hein, de front, en tout cas
+[01:30:09] de cette manière, c'est incroyablement
+[01:30:11] inspirant euh aussi sur cette
+[01:30:12] dimension-là, tu vois.
+[01:30:13] Hmm.
+[01:30:14] Donc euh moi euh je propose qu'on
+[01:30:16] finisse la French là-dessus. C'était le
+[01:30:18] dernier épisode de la French. C'est le
+[01:30:20] dernier, [rires] enfin, mic drop. Ouais,
+[01:30:21] c'est ça. Ta baseline, c'est ça, c'est
+[01:30:23] la santé devrait être sympa, cool.
+[01:30:26] Health should be fun. Health should be
+[01:30:27] fun, c'est ça, c'est on n'est pas obligé
+[01:30:28] que ce soit euh sérieux, enfin c'est
+[01:30:30] sérieux mais pas obligé que ce soit
+[01:30:31] chiant.
+[01:30:31] C'est sérieux mais pas triste. Voilà,
+[01:30:32] c'est ça. On n'est pas obligé de le
+[01:30:34] rendre triste et du coup on peut faire,
+[01:30:35] voilà, des jeux, des robots, euh, qui
+[01:30:38] changent pas le côté technique, hein,
+[01:30:39] j'insiste. ça change pas le la manière
+[01:30:40] dont on fait le soin, mais c'est ça
+[01:30:42] change la manière dont on prend soin. Tu
+[01:30:44] sais, il y a le care, le cure, bah c'est
+[01:30:46] tech care quoi, c'est la manière dont on
+[01:30:47] prend soin et ça joue aussi vachement et
+[01:30:49] je trouve qu'on le fait pas encore
+[01:30:50] assez. Et c'est là-dessus qu'on devrait
+[01:30:51] s'inspirer euh de l'expérience qu'on
+[01:30:54] fait vivre dans les jeux vidéo ou dans
+[01:30:55] le luxe. Ces ces gens-là, ils ont
+[01:30:56] compris comment on faisait vivre une
+[01:30:57] expérience aux gens. Je pense qu'il faut
+[01:30:59] calquer ce que ces gens-là ont fait pour
+[01:31:00] le transférer dans le soin, pour faire
+[01:31:02] des expériences de soin euh autour de ce
+[01:31:04] qu'on fait déjà, la chirurgie, les
+[01:31:05] rayons, la chimio et cetera et cetera.
+[01:31:07] Si vous n'êtes pas encore abonnés, c'est
+[01:31:08] le moment. Abonnez-vous, likez,
+[01:31:10] commentez, rejoignez la communauté. Et
+[01:31:12] vous pouvez aussi rejoindre le Discord à
+[01:31:14] la French. On est déjà plus de 1500 à
+[01:31:16] franco-maximiser les événements
+[01:31:18] ensemble. Alors n'hésitez pas à nous
+[01:31:19] rejoindre et à venir profiter et délirer
+[01:31:22] avec nous.
+[01:31:23] Mais
+[01:31:23] mais écoute, je pense que c'est voilà,
+[01:31:25] santé à vous. Voilà, santé, c'est ce
+[01:31:27] qu'on peut souhaiter. Et puis euh
+[01:31:29] franchement, merci d'être venu dans la
+[01:31:30] French.
+[01:31:30] Merci Julien.
+[01:31:31] Merci Julien.
+[01:31:32] Quel honneur.
+[01:31:32] Je sais pas qui on peut avoir après. Ah
+[01:31:34] bah là euh je propose qu'après on fasse
+[01:31:36] un épisode que tous les trois déjà.
+[01:31:38] [rires]
+[01:31:39] Parce qu'il y a personne qui peut passer
+[01:31:40] juste après. Merci beaucoup Julien.
+[01:31:42] Merci Julien.
+[01:31:42] Merci et puis euh bonne continuation et
+[01:31:45] et euh et adieu.
+[01:31:46] Adieu, c'est ça. C'est ça. [rires]
+[01:31:49] C'était à la French avec Julien Velmans
+[01:31:50] sur l'IA, la médecine, la cancérologie.
+[01:31:52] Et puis on a parlé de robotique, tout
+[01:31:54] ça, de données hébergées en local. On se
+[01:31:56] revoit la semaine prochaine. Salut.
+[01:31:58] Ciao. Elle te dit, elle est dans le
+[01:32:01] métro, sur la Yamanote, elle rigole en
+[01:32:03] me regardant, elle fait gaijin desu avec
+[01:32:05] un grand sourire.
+[01:32:06] Et je lui réponds, iie, iie, gaikokujin,
+[01:32:09] qui est en fait le En fait
+[01:32:11] Nani?
+[01:32:12]  Nani? En fait, gaijin, ça veut
+[01:32:14] dire vraiment, c'est la personne de
+[01:32:16] loin, enfin c'est l'étranger, quoi.
+[01:32:18] Alors que gaikokujin, qui est le vrai
+[01:32:19] mot, c'est la personne qui vient de
+[01:32:21] l'étranger. Donc en fait, en théorie,
+[01:32:23] c'est censé être le mot qui est pas
+[01:32:25] qui est pas euh dé-rogatoire. Donc déjà
+[01:32:26] pour savoir ça Hmm, et cetera. Et puis
+[01:32:28] en plus, je lui dis, et surtout je fais,
+[01:32:29] furansujin desu.
+[01:32:30] Et là
+[01:32:31] Et là Et là, je suis pas étranger, je
+[01:32:32] suis français.
+[01:32:32] Et là, plus 50, plus 50 points [rires]
+[01:32:34] de bonus.
+[01:32:35] Ça, c'est la
+[01:32:42] [musique]
+[01:32:49] [musique]

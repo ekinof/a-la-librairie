@@ -54,5 +54,6 @@ final class SpeakerData
         ['id' => '01a26957-98c6-7270-a350-fb602c2eeac0', 'firstName' => 'Boris', 'lastName' => 'Dolley', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
         ['id' => '01a26957-98c7-747d-b4c4-155129293815', 'firstName' => 'Alexandre', 'lastName' => 'Daubois', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
         ['id' => '01a26957-98c8-769a-97e9-56d260e9d0ca', 'firstName' => 'Hugo', 'lastName' => 'Duminil-Copin', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a27aa4-8c5c-7024-bf0f-74ba722f7829', 'firstName' => 'Julien', 'lastName' => 'Welmant', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
     ];
 }
