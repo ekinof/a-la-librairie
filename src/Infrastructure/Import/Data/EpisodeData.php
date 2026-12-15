@@ -508,5 +508,17 @@ final class EpisodeData
             'speakers' => [...SpeakerData::OWNERS, 'Hugo Duminil-Copin'],
             'books' => ['9782021617092', '9783662572641'],
         ],
+        // Le transcript écrit « Julien Velmant » : Julien Welmant, comme dans le titre de la vidéo.
+        [
+            'id' => '01a27aa4-8c66-79a9-8416-2caf17fcb948',
+            'shortTitle' => 'S02E13',
+            'title' => "l'IA et les robots changent la lutte contre le cancer (avec Julien Welmant)",
+            'slug' => 'l-ia-et-les-robots-changent-la-lutte-contre-le-cancer-avec-julien-welmant',
+            'youtubeUrl' => 'https://www.youtube.com/watch?v=3xla1L5JSbI',
+            'date' => '2026-12-15',
+            'location' => 'Néon Noir',
+            'speakers' => [...SpeakerData::OWNERS, 'Julien Welmant'],
+            'books' => [],
+        ],
     ];
 }
