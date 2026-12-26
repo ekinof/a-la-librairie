@@ -1,0 +1,2842 @@
+Le Métier de CTO : Claude Technology Officer? 9 CTO se confient en live.
+https://www.youtube.com/watch?v=AHP8WD-0gIk
+
+[00:00:00] et que j'ai supprimé la base de prod une
+[00:00:01] demi-heure avant.
+[00:00:02] Pendant à peu près 6 heures, il y avait
+[00:00:03] plus aucune commande du site internet
+[00:00:06] qui était un des plus gros sites
+[00:00:07] e-commerce de l'époque en France.
+[00:00:09] Tous les autres sites ont commencé à
+[00:00:10] tomber.
+[00:00:11] On est le premier du mois, il y a des
+[00:00:12] gens avec des machettes devant les
+[00:00:13] bureaux de la banque.
+[00:00:14] L'idée du siècle, c'est quoi ? J'efface
+[00:00:15] mon exécutable.
+[00:00:16] Les commerciaux arrivaient dans le
+[00:00:17] bureau, ils disaient "Ah euh on a vendu
+[00:00:19] un client là, c'est quoi ton PC ? C'est
+[00:00:21] un Linux ? Ouais ouais, vas-y donne, on
+[00:00:22] va le mettre en ba
+[00:00:23] Un DSI faux qui n'avait pas compris tous
+[00:00:25] les problèmes d'autorisation sur l'IA,
+[00:00:26] qui s'est développé un agent pour aller
+[00:00:28] valider des transactions bancaires.
+[00:00:30] Il mettait ses pieds sur la table,
+[00:00:32] complètement confiant. Alors lui, on l'a
+[00:00:34] pris.
+[00:00:34] Là, je me suis levé, j'ai dit "Stop, on
+[00:00:36] arrête."
+[00:00:37] C'est assez simple, tu as 30 minutes
+[00:00:38] pour faire en sorte que ça fonctionne ou
+[00:00:40] sinon bah on se revoit pas lundi matin,
+[00:00:41] quoi. Moi, ça m'a quand même valu un
+[00:00:43] surnom, on m'appelait on m'appelait
+[00:00:44] l'effaceur pendant euh 4 ans, 4 ans où
+[00:00:46] j'ai bossé là-bas.
+[00:00:47] Très sympa.
+[00:00:47] Bienvenue dans la French. Dans cet
+[00:00:49] épisode, on va parler du métier de CTO
+[00:00:51] et quel meilleur endroit de le faire
+[00:00:52] qu'à la conférence Tech Rocks
+[00:00:57] qui réunit tous les CTO de France et de
+[00:00:59] Navarre. C'est parti dans la French.
+[00:01:14] [musique]
+[00:01:17] JB Steve, on est sur la scène principale
+[00:01:20] de Tech Rocks.
+[00:01:20] Quel bel endroit.
+[00:01:21] Et c'est vraiment un bel endroit, le
+[00:01:22] théâtre parisien magnifique là, euh les
+[00:01:24] belles conf
+[00:01:25] Oh ça, c'est Il y a encore des
+[00:01:32] [rires]
+[00:01:50] [rires]
+[00:01:57] je trouve que c'est une recette qui
+[00:01:58] marche.
+[00:01:58] Ouais, ça a pas de prix. Ça
+[00:02:00] Si, ça a un prix, ça a un prix. Enfin,
+[00:02:01] ça [rires] a un prix. Mais ce que je
+[00:02:02] veux dire, par contre, c'est monotrack,
+[00:02:03] tu vois, tu peux pas faire euh Mais
+[00:02:05] est-ce que c'est vraiment une mauvaise
+[00:02:06] chose que ce soit monotrack ? Moi,
+[00:02:07] j'aime bien parce que je le pense comme
+[00:02:09] un spectacle.
+[00:02:10] Ouais. Mais c'est Alors, le problème du
+[00:02:12] monotrack, c'est que bah c'est un
+[00:02:13] spectacle et parfois, il y en a qui sont
+[00:02:15] un peu moins spectateurs. Ah bah oui, la
+[00:02:16] barre est plus haute. Tu vois, donc et
+[00:02:18] parfois, ça peut être un peu Le la
+[00:02:19] difficulté, c'est que si tu as une conf
+[00:02:21] pas très bien au milieu de la journée,
+[00:02:22] ça te ça te Ouais.
+[00:02:23] Ah, mais bon, l'alternative, c'est les
+[00:02:25] trucs dans les hôtels nuls avec la
+[00:02:26] moquette là. Non, je peux plus moi. La
+[00:02:28] moquette avec des motifs horribles là et
+[00:02:30] et 4 cm de machin là, hmm. Voilà, je
+[00:02:32] préfère ça. Tu sais, dans le hangar,
+[00:02:32] mais dedans, c'est des Ouais, tu as
+[00:02:34] aussi le le le style, tu sais, euh euh
+[00:02:36] en amphi de grosse boîte. Mais en fait,
+[00:02:39] c'est c'est tellement corporate, c'est
+[00:02:40] tellement aseptisé que c'est froid.
+[00:02:41] C'est froid. C'est des zombies pour des
+[00:02:42] âgés, tu sais. Et puis euh Et donc, le
+[00:02:44] sujet sur le métier de CTO, euh Attends,
+[00:02:47] mais [rires]
+[00:02:48] on on n'a pas déjà fait un épisode sur
+[00:02:49] le CTO ? On a fait The CTO is the new
+[00:02:50] CTO, mais là vraiment, l'idée, c'est de
+[00:02:52] parler des transformations du métier de
+[00:02:53] de métier de CTO. Déjà, les différents
+[00:02:55] types de CTO, vraiment, c'est c'est un
+[00:02:56] profil qui est pas forcément connu. Ah
+[00:02:58] oui. Donc, il y a les bons et les
+[00:02:59] mauvais CTO. Donc Alors, le bon CTO Le
+[00:03:01] bon CTO, il prompte. Le bon CTO, il
+[00:03:03] [rires] Bon, et le mauvais CTO, il a pas
+[00:03:05] bon, il mais bon C'est un mauvais CTO
+[00:03:07] quoi. Et puis surtout, deuxième partie,
+[00:03:09] c'est à l'ère de l'IA, en quoi le métier
+[00:03:11] de CTO, il va changer. Donc euh donc
+[00:03:12] voilà. Ouais, moi, j'adore la deuxième
+[00:03:13] partie parce que je fais plein de conf
+[00:03:14] en ce moment là-dessus, donc euh j'avais
+[00:03:16] pas que tu tu avais préparé un épisode
+[00:03:17] là-dessus. Et ben écoute, ça tombe bien.
+[00:03:20] Quand tu liras les briefs, tu verras.
+[00:03:22] [rires]
+[00:03:23] Alors, on voit les dessous de la dessous
+[00:03:26] les dessous Non non non, mais voilà, je
+[00:03:27] plaisante, je plaisante bien sûr. Non,
+[00:03:28] donc Derrière le décor.
+[00:03:29] Non, il plaisante pas du tout.
+[00:03:30] Oh là là là [rires] là. Pas du tout.
+[00:03:32] Rien du tout. Mais est-ce que est-ce que
+[00:03:34] Heureusement qu'on a dit quand même,
+[00:03:35] hein.
+[00:03:36] est-ce que Claude ou Codex est-ce que
+[00:03:37] Claude ou Codex lit les briefs ? Non, il
+[00:03:39] les découvre au moment du prompt. En
+[00:03:40] fait, il a un agent, tu vois, qui qui
+[00:03:42] lit les briefs qui est fait par un agent
+[00:03:43] qui lui envoie genre un texto, tu sais.
+[00:03:45] C'est ça. Sois là-bas à telle heure.
+[00:03:46] Sois là-bas. Donc, le métier de CTO, euh
+[00:03:49] alors euh toi, tu as été VP Engineering.
+[00:03:51] Ouais. Voilà, euh très proche du CTO.
+[00:03:54] Très très proche du CTO quand même. Non,
+[00:03:55] mais dans le sens où euh Oui oui. il a à
+[00:03:57] un moment euh de ce que j'ai compris, il
+[00:03:59] avait pris des positions très
+[00:04:00] managériales et vous assuriez la partie
+[00:04:01] un peu CTO technique euh sans trahir de
+[00:04:03] grands secrets.
+[00:04:03] Ouais, c'est ouais, c'est ça ouais.
+[00:04:04] Donc c'était un peu ça. Et toi, tu étais
+[00:04:06] CTO chez Scaleway.
+[00:04:06] J'étais CTO chez Scaleway, j'étais CTO
+[00:04:08] de Blade Shadow à l'époque de Cloud
+[00:04:10] Gaming. Et puis j'étais VP of
+[00:04:12] Engineering de vente privée et bah je
+[00:04:13] pense c'était comme Steve. Euh c'était
+[00:04:16] euh véritablement en fait le le CTO
+[00:04:19] Julien Mangeard en fait, il avait il
+[00:04:20] était plutôt CEO de la business unit euh
+[00:04:23] VP tech mais qui qui était une gérait
+[00:04:26] quasiment pas indépendamment mais en
+[00:04:27] tout cas vraiment comme comme ça et il
+[00:04:29] gérait énormément de problématiques plus
+[00:04:31] que technique quoi.
+[00:04:32] Donc déjà, le terme CTO, c'est quoi?
+[00:04:34] C'est en anglais Chief Technology
+[00:04:35] Officer.
+[00:04:36] C'est ça. Directeur technique en France.
+[00:04:37] En français, ouais, directeur technique.
+[00:04:39] C'est un truc que tu utilises pas hein.
+[00:04:40] On utilise plus souvent. Il y a un
+[00:04:41] vernis moins, j'ai pas ça ça ça capture
+[00:04:44] moins le l'essence. Enfin pas l'essence
+[00:04:46] mais le tu vois.
+[00:04:47] Parce que le CTO, il c'est technologie
+[00:04:48] quoi, c'est pas technique. Technique, ça
+[00:04:49] fait technicien. Technologique, ça fait
+[00:04:51] tu vois, ça fait ingénieur.
+[00:04:52] Oui, ouais. Chief, tu vois en plus chief
+[00:04:53] Chief officer, tu vois.
+[00:04:55] Ouais, c'est ça. Il y a appuyé euh
+[00:04:56] Officier, chef officier
+[00:04:58] Ouais, mais normalement directeur,
+[00:05:00] directeur, c'est comme officier, tu
+[00:05:01] vois, c'est quand même pas mal.
+[00:05:01] Ouais, directeur, tu as un côté un peu
+[00:05:02] monsieur le directeur, tu vois.
+[00:05:04] Et j'ai et j'ai lu une citation hier
+[00:05:05] soir qui m'a bien fait rire. La
+[00:05:06] technologie, c'est ce qu'un père ou une
+[00:05:08] mère apprend à ses enfants et la
+[00:05:10] technique, c'est ce qu'un enfant apprend
+[00:05:12] à son père ou sa mère, tu vois. Et je
+[00:05:13] trouvais ça j'aimais bien l'idée,
+[00:05:14] j'aimais bien l'idée, tu vois, en disant
+[00:05:16] bah on devient obsolète mais par contre
+[00:05:17] les grands principes, la science sont
+[00:05:19] là. Euh donc ouais, métier CTO et donc
+[00:05:21] on dit parfois, il y en a qui essaient
+[00:05:23] de catégoriser le métier de CTO en
+[00:05:24] différents, il y a différentes nuances
+[00:05:26] de CTO quoi. C'est-à-dire c'est un poste
+[00:05:28] mais tu as quoi? Tu as du, il y a les
+[00:05:29] CTO qui ont une appétence au management,
+[00:05:31] vraiment la culture, les CTO qui ont une
+[00:05:32] appétence au produit, parfois qu'on
+[00:05:34] appelle les City PO, Chief Technology
+[00:05:35] Product Officer.
+[00:05:36] Tu as les CTO aussi qui le CTO, il doit
+[00:05:39] aussi s'occuper un peu de la partie euh
+[00:05:41] euh de la partie tech pure, profonde,
+[00:05:44] systèmes distribués, archi haute
+[00:05:45] performance, IA ou ainsi de suite. Et
+[00:05:48] dans il y a aussi une partie parfois
+[00:05:49] vente parce que le CTO, il est souvent
+[00:05:51] en fonction support des fois pour
+[00:05:52] convaincre des investisseurs, convaincre
+[00:05:54] des grands clients que bah ça va marcher
+[00:05:56] ou que ça tient la route. Le CTO, il
+[00:05:58] donc il doit être ces quatre-là à
+[00:05:59] différents moments quoi.
+[00:05:59] Ça c'est le field CTO.
+[00:06:00] Le field CTO, souvent c'est ça ouais.
+[00:06:01] Ouais, mais ça ça dépend ça dépend pas
+[00:06:03] mal de la maturité et du business, tu
+[00:06:05] vois. Apparemment, moi je vois chez
+[00:06:06] Scaleway, euh j'ai commencé et ce que
+[00:06:09] j'ai fait probablement peut-être le
+[00:06:10] mieux chez Scaleway, c'était une
+[00:06:11] réorganisation. Donc c'était pur
+[00:06:12] management, alors que tu vois, on me
+[00:06:13] connaît pas forcément comme le mec le le
+[00:06:15] mieux
+[00:06:16] J'ai pas manager, j'aurais bien voulu
+[00:06:17] voir ça moi.
+[00:06:17] Alors, je suis un assez mauvais manager
+[00:06:20] direct hein. Euh je suis plutôt un bon
+[00:06:21] leader, mais en niveau orga, en fait, je
+[00:06:23] suis assez bon. Euh Tu es architecte
+[00:06:25] quoi, tu es tu Non, parce que c'est de
+[00:06:26] l'orga, ouais, si tu veux, mais c'est de
+[00:06:27] l'orga. Après, j'ai chez Scaleway, j'ai
+[00:06:28] fait quand même pas mal de trucs qui
+[00:06:29] étaient quand même très tech, euh des
+[00:06:31] décisions techniques qui ont impacté euh
+[00:06:33] euh tout de façon à ce que ils ont ça se
+[00:06:35] soit transforme d'un d'un d'un d'un
+[00:06:37] hébergeur à un vrai cloud provider. Et à
+[00:06:39] la nombre de produits qui sont sortis
+[00:06:42] sous ta gouverne, de qualité pour
+[00:06:44] rattraper un petit un hyper scaler,
+[00:06:46] c'était impressionnant. Et et de bonne
+[00:06:48] facture, tu vois. C'était hallucinant et
+[00:06:49] c'était aussi dû euh euh par la la la
+[00:06:52] CPO qui était là au début de mon mandat
+[00:06:54] et après elle est partie, qui s'appelle
+[00:06:56] Adrienne. Elle avait euh vachement euh
+[00:06:59] euh vachement aplani les trucs. Et puis
+[00:07:01] moi, j'ai commencé par un audit parce
+[00:07:02] qu'en fait, je devais pas être CTO, donc
+[00:07:03] j'ai commencé par un audit. C'est pour
+[00:07:03] ça que j'ai fait. Et donc en fait, en
+[00:07:05] auditant, en fait, tu fais un peu une
+[00:07:06] comparaison. Mais à la fin, tu vois,
+[00:07:07] j'étais quasiment euh et d'ailleurs euh
+[00:07:09] euh à la fin euh je m'étais un peu
+[00:07:12] désengagé de de Scaleway jusqu'à un
+[00:07:13] nouveau CTO arrive. Et en fait, je me
+[00:07:15] suis retrouvé quasiment vendeur, quoi.
+[00:07:16] C'est-à-dire qu'en fait, j'allais voir
+[00:07:17] bah d'ailleurs plein de gros comptes de
+[00:07:19] LVMH
+[00:07:20] LVMH, Airbus, euh métropole de Toulouse,
+[00:07:23] euh la plateforme de données de santé
+[00:07:24] HDH et cetera. Et en fait, ce que tu
+[00:07:26] vends, c'est une vision parce qu'en
+[00:07:27] fait, notamment quand tu es dans des
+[00:07:28] boîtes en forte croissance, la tech,
+[00:07:30] elle est pas là en fait, elle y est pas
+[00:07:31] encore. Et tu peux essayer de dire que
+[00:07:33] elle va y être, mais en tout cas, il
+[00:07:34] faut expliquer. Et donc il faut
+[00:07:35] expliquer euh la technique. Il fallait
+[00:07:36] il faut expliquer donc pendant le cas du
+[00:07:38] cloud un peu où tu vas, c'est quoi ta
+[00:07:40] stratégie et cetera. Et résultat, en
+[00:07:41] fait, c'est hyper important parce que il
+[00:07:43] faut un CTO qui sache parler aux
+[00:07:44] clients, euh mais qui aussi soit quand
+[00:07:46] même technique parce que normalement tu
+[00:07:48] as tu as la vision. Donc euh en fonction
+[00:07:50] des boîtes, tu as pas déjà le même
+[00:07:52] profil, mais même dans une boîte, bah en
+[00:07:53] fait, ton ton rôle, il évolue pas mal.
+[00:07:55] Toi, quand tu étais VP Engineering chez
+[00:07:57] Zenly, tu étais proche du CTO, un peu
+[00:07:59] qui, quand la boîte a grossi, de ce que
+[00:08:01] j'en sais, il est parti sur des
+[00:08:02] fonctions un peu plus, euh, managériales
+[00:08:04] et tout, vraiment, je crois, avec
+[00:08:05] Corentin notamment; mais vous avez
+[00:08:06] vraiment repris la partie groupe tech,
+[00:08:08] qui tâche hard du truc quoi. Euh ouais,
+[00:08:11] donc donc ces technos là, elles sont
+[00:08:12] quand même importantes. Enfin, Zenly, vu
+[00:08:14] votre nombre d'utilisateurs, c'était il
+[00:08:16] fallait du CTO extra tech quoi.
+[00:08:18] Pour contexte, Zenly, on était le
+[00:08:20] premier client de Google Cloud en
+[00:08:21] Europe, en volume,
+[00:08:23] D'accord.
+[00:08:23] euh avant que Spotify euh 4 ans après
+[00:08:26] Spotify, elle est passée devant nous,
+[00:08:27] mais c'était nous les premiers. On avait
+[00:08:29] de l'ordre de entre 10 et 15 millions de
+[00:08:31] requêtes par seconde euh d'internet.
+[00:08:34] Oh là. Alors, pour rappeler, Zenly,
+[00:08:35] c'était cette app de géolocalisation
+[00:08:37] entre amis ou avec ton réseau.
+[00:08:38] Ouais.
+[00:08:38] Et euh elle avait le super avantage à
+[00:08:40] l'époque, contrairement à Find My
+[00:08:41] Friends de d'Apple, d'être hyper euh
+[00:08:44] rapide à rafraîchir.
+[00:08:45] Ouais.
+[00:08:45] Et de pas bouffer la batterie.
+[00:08:46] Pas en temps réel, pas bouffer la
+[00:08:47] batterie et puis cross platform parce
+[00:08:48] que euh Find My, c'était que sur
+[00:08:50] Ouais. Et cross platform aussi. Ouais,
+[00:08:51] c'était ouais, Find My Friends, ouais,
+[00:08:52] c'est ça.
+[00:08:52] Et euh
+[00:08:53] C'était que sur iPhone, que sur iOS et
+[00:08:55] et vous, ça marchait sur Android.
+[00:08:55] Ouais. Et il y avait il y avait des gros
+[00:08:57] sujets euh d'architecture euh et du
+[00:08:59] coup, des gros sujets de recrutement,
+[00:09:01] des gros sujets de euh bah c'était une
+[00:09:04] grosse machine. Et puis surtout, il
+[00:09:05] fallait le faire tourner pour être un
+[00:09:07] peu véloce quoi et agile, il fallait le
+[00:09:08] faire tourner idéalement avec le moins
+[00:09:10] de personnes possible puisque
+[00:09:12] faut pas être lourd quoi, tu vois.
+[00:09:14] Euh, et donc ça, c'est un truc qu'on a
+[00:09:16] très bien réussi, que j'essaie de
+[00:09:17] réappliquer évidemment à à chez Zenly.
+[00:09:20] Mais euh, c'est un truc pour lequel on
+[00:09:22] avait plutôt bien réussi, puisque
+[00:09:23] l'ordre de grandeur, euh à, au pic de
+[00:09:25] d'infra, il y avait trois SRE quoi,
+[00:09:27] trois et demi, on va dire.
+[00:09:29] Après, il y avait des gens qui étaient
+[00:09:30] backend, qui faisaient un peu le qui
+[00:09:31] était un peu fluide, mais euh
+[00:09:33] Trois et demi, on en avait quatre, j'ai
+[00:09:34] pas trouvé la virgule.
+[00:09:35] Non, mais à l'époque de de Snap, ils
+[00:09:37] étaient 300 hein pour le même volume de
+[00:09:39] de requêtes quoi.
+[00:09:40] Ouais.
+[00:09:40] Donc euh donc c'est pas qu'ils étaient
+[00:09:42] évidemment, ils étaient plus
+[00:09:43] intelligents, mais euh évidemment. Mais
+[00:09:45] non, mais surtout meilleurs outils, on
+[00:09:46] faisait vraiment des des des gros
+[00:09:48] leviers. Donc il y avait un vrai sujet
+[00:09:50] euh ouais euh engineering au sens euh
+[00:09:53] bah l'engineering qui tâche. Et aussi
+[00:09:55] parce que c'est une manière de, de, de
+[00:09:58] donner, en fait, on va dire euh aux gens
+[00:10:00] que tu as envie de recruter, quoi,
+[00:10:01] quelque chose dans lequel ils peuvent se
+[00:10:02] projeter en disant:« Ah mais eux, ils
+[00:10:03] font du, de l'infrastructure, de, de
+[00:10:05] l'engineering sérieux, puisque ces
+[00:10:07] gens-là sont dans la nature, ils sont
+[00:10:09] euh,
+[00:10:10] euh ils là. Il suffit juste de leur dire
+[00:10:12] regarde euh il y a des trucs euh il y a
+[00:10:15] des trucs qui tâchent quoi. Donc euh
+[00:10:16] Mais mais là, je vois quelques startups
+[00:10:18] qui qui ont donc avec des fondateurs un
+[00:10:19] peu de de haut haut niveau mais quand le
+[00:10:22] CTO, entre autres, il est de grande
+[00:10:24] qualité technique, parce qu'il a fait
+[00:10:26] des il a fait des boîtes ou quoi que ce
+[00:10:27] soit, la valeur des boîtes, elle elle
+[00:10:29] devient elle devient folle. Enfin
+[00:10:30] Poolside, c'est avec le CTO de GitHub,
+[00:10:32] donc quand même, tu vois, CTO de GitHub
+[00:10:34] euh mais ils ont levé 500 millions
+[00:10:36] immédiatement, tu vois.
+[00:10:37] Ouais, mais ça ça c'est ça c'est quand
+[00:10:38] même relativement récent, tu vois. Là là
+[00:10:40] tu parles des
+[00:10:41] Non mais bien sûr, bien sûr. Oui, c'est
+[00:10:41] vrai. Ça je parle du récent, bien sûr.
+[00:10:43] Parce que globalement, donc on va parler
+[00:10:45] pré-IA et pré et cetera, quand même, la
+[00:10:47] plupart des startups et des scale-up euh
+[00:10:49] c'est des SAS quoi. C'est des SAS euh et
+[00:10:52] tu regardes par exemple les licornes de
+[00:10:53] la French Tech, hein, plus de la moitié,
+[00:10:55] c'est des SAS sur un business, tu vois,
+[00:10:57] de la paye, des rendez-vous et cetera,
+[00:10:59] ce qui est très très cool hein.
+[00:11:00] Marketplace et cetera. Mais tu vois euh
+[00:11:02] et donc la partie euh produit, elle est
+[00:11:05] assez forte euh au début et puis la
+[00:11:07] partie scaling. Parce qu'en fait, par
+[00:11:09] exemple euh euh scaler une marketplace,
+[00:11:12] pour avoir vu un peu comment tu comment
+[00:11:13] ça fonctionne chez Mirakl, c'est quand
+[00:11:15] même pas trivial. Tu vois, tu as tout de
+[00:11:17] suite, très très vite, des gros sujets
+[00:11:18] de données, de l'informatique
+[00:11:19] distribuée. Et puis bah comme tu sais
+[00:11:21] bien, hein, dès qu'on commence à rentrer
+[00:11:22] un peu dans dans des données
+[00:11:23] distribuées, c'est vite l'enfer. Donc tu
+[00:11:25] vois, tu as tu as quand même des
+[00:11:26] Mais mais c'est c'est, tu vois
+[00:11:30] tu as des équipes d'ingénierie, euh ça
+[00:11:33] reste quand même un peu produit et tech
+[00:11:35] quoi. Là aujourd'hui, tu as de la tech
+[00:11:36] qui tâche, comme dirait euh
+[00:11:38] euh comme dirait Steve, ou de la tech
+[00:11:39] incarnée, comme dirait Steve. Euh c'est
+[00:11:41] que en fait là tu rentres dans un truc
+[00:11:43] où
+[00:11:43] Comme dirait Steve.
+[00:11:43] c'est la partie tech, c'est le
+[00:11:47] c'est le prédominant. Et et c'est normal
+[00:11:48] parce que, en fait, aujourd'hui, tu te
+[00:11:49] rends compte que ce qu'on va appeler
+[00:11:51] DeepTech ou je sais pas ou NewTech,
+[00:11:54] parce que je crois que
+[00:11:54] HardTech, HardTech.
+[00:11:55] Mais tu vois
+[00:11:55] En même DeepTech, tu vois, ouais, je
+[00:11:57] verrai plutôt HardTech parce que
+[00:11:58] DeepTech, c'est un peu galvaudé,
+[00:11:59] chercheurs euh dans leur coin euh
+[00:12:00] Ouais, DeepTech, c'est un peu En
+[00:12:02] général, c'est la science, un truc de
+[00:12:03] labo qui sort vers le marché en général,
+[00:12:04] tu vois. Mais en fait, et c'est
+[00:12:05] important, c'est qu'en fait, il faut
+[00:12:07] avoir quelque chose qui soit difficile à
+[00:12:08] reproduire. Et ça, les investisseurs
+[00:12:10] sont quand même beaucoup là-dessus.
+[00:12:11] C'est euh c'est quoi ton moat? Alors,
+[00:12:13] ils te disent ça parce que maintenant
+[00:12:13] Ton fossé ou ta barrière à l'entrée,
+[00:12:15] dirons en français.
+[00:12:16] Non mais c'est juste que eux, ils ont
+[00:12:17] redécouvert un mot il y a 3 semaines
+[00:12:18] alors que ça fait 6 ans que tout le
+[00:12:19] monde l'utilise. Euh
+[00:12:20] Ça dépend des investisseurs, mais
+[00:12:21] [rires] oui oui.
+[00:12:21] Ah j'exagère un petit peu, mais mais et
+[00:12:23] donc en fait c'est il faut que ce soit
+[00:12:25] difficile à reproduire parce que
+[00:12:26] aujourd'hui, si un prompt Claude te
+[00:12:28] permet ou ou Codex te permet de
+[00:12:31] reproduire exactement le truc, en fait
+[00:12:32] tu tu perds euh
+[00:12:34] euh tu tu perds la valeur. Donc en fait,
+[00:12:36] il faut apporter quelque chose de plus
+[00:12:37] et le le plus, c'est vraiment une
+[00:12:39] expertise technique très très forte sur
+[00:12:41] euh un sujet. Tu vois, tu vas tu vas
+[00:12:43] connaître bien une base de données et
+[00:12:44] donc bien un algo de convergence. En
+[00:12:45] fait, ça va te faire que bah ça va te
+[00:12:47] réduire tes coûts par 5 ou par 10 et
+[00:12:48] c'est ça en fait qui va être une une
+[00:12:50] vraie une une une une euh une vraie
+[00:12:53] vision. Et le deuxième point, c'est que
+[00:12:55] des CTO qu'ont été un peu visibles euh
+[00:12:58] mais surtout qu'on gérait des équipes de
+[00:12:59] 100 personnes, 200 personnes ou 500 1000
+[00:13:02] et cetera, tu sais que quand la boîte va
+[00:13:04] scaler, ils vont être capables de scaler
+[00:13:05] avec. Et parce qu'en fait, tu l'as vu
+[00:13:07] énormément et moi je l'ai vu quand je
+[00:13:08] faisais de de de l'audit pour des fonds
+[00:13:10] d'investissement. En fait, c'est les
+[00:13:12] boîtes, elles elles marchent très bien
+[00:13:13] et l'équipe technique, elle monte à 20
+[00:13:15] personnes et là tu as un petit quoi, et
+[00:13:16] quand il passe de 20 à 100 personnes, tu
+[00:13:18] as un énorme quoi. Le CTO en fait, il
+[00:13:20] est encore lui qui mettait encore des
+[00:13:21] trucs en prod.
+[00:13:23] Vu des mille fois hein. Mais non, mais
+[00:13:25] t'inquiète pas, il y a que lui. Et il
+[00:13:26] devient spof et puis surtout il arrive,
+[00:13:28] il est tellement spof qu'il arrive plus
+[00:13:29] à décider.
+[00:13:30] Spof pour single point of failure ou
+[00:13:31] goulot d'étranglement.
+[00:13:33] Oui Point central de d'échec.
+[00:13:35] D'échec, ouais.
+[00:13:36] Donc donc goulot d'étranglement en à la
+[00:13:38] French
+[00:13:38] Et donc, en fait, c'est tu vois, c'est
+[00:13:39] ce OK, le mec de de GitHub, tu sais que
+[00:13:42] bah si pool side il y a mille ingés, il
+[00:13:43] saura faire, tu vois, parce qu'il l'a
+[00:13:45] vu, même s'il l'a pas, c'est pas lui qui
+[00:13:47] a tout fait. Et donc en fait, tu vois,
+[00:13:48] il y a il y a cette question de euh
+[00:13:50] expertise technique très très forte et
+[00:13:51] capacité à à scaler très très
+[00:13:53] rapidement.
+[00:13:53] Est-ce que c'est pas un enjeu de taille
+[00:13:54] aussi, tu vois, quand tu démarres au
+[00:13:55] début, le CTO, il a un peu un rôle, il
+[00:13:57] est un peu plus le tech coder
+[00:13:58] Ah mais c'est complètement un enjeu de
+[00:13:59] taille euh
+[00:14:00] Voilà. Quand ça grossit euh
+[00:14:01] C'est complètement un enjeu de taille et
+[00:14:02] euh et de toute enfin moi après mon
+[00:14:05] expérience ce qui vaut ce qu'elle vaut,
+[00:14:06] c'est euh les les les étapes.
+[00:14:08] C'est complètement lié au nombre de
+[00:14:10] d'ingénieurs euh et part du du en en
+[00:14:13] aval de ça au nombre de sujets parce
+[00:14:14] qu'il y a toujours plus de sujets avec
+[00:14:15] de gens. Et donc il faut bien à un
+[00:14:17] moment donné euh router quoi. Et
+[00:14:19] globalement les enfin je parle sous sous
+[00:14:21] euh contrôle de JB aussi, mais c'est 10,
+[00:14:23] 30 et 50.
+[00:14:24] Les les vraiment les les étapes euh où
+[00:14:27] ça fait vraiment des grosses embardées.
+[00:14:29] À partir de 50, ça devient plus des
+[00:14:31] mêmes problèmes en volume mais c'est
+[00:14:34] globalement la même topologie.
+[00:14:35] En gros, c'est des problèmes de nature
+[00:14:38] différente 10, 30, 50 et après c'est que
+[00:14:40] du
+[00:14:40] Voilà. Et à partir de 50, voilà c'est
+[00:14:42] ça. Euh et puis surtout tu as des
+[00:14:44] problèmes de volume, typiquement, je
+[00:14:45] sais pas euh des problèmes RH euh
+[00:14:49] simplement parce que par le volume,
+[00:14:50] quand tu as 200 personnes, il y a 1 %
+[00:14:52] des gens, ils sont fous. Bah voilà, t'en
+[00:14:53] as deux quoi. Non mais tu vois et donc
+[00:14:55] euh c'est donc c'est des sujets mais qui
+[00:14:56] du coup prennent beaucoup de temps parce
+[00:14:58] que bah il faut bien les régler quoi, tu
+[00:14:59] vois. C'est de l'ordre de l'
+[00:15:00] Non mais c'est vrai. Et et surtout en
+[00:15:01] fait au début tu quand tu es une petite
+[00:15:03] team en fait, c'est tout bête mais les
+[00:15:04] questions RH euh ouais, tu t'en fous, tu
+[00:15:06] t'en fiches. Mais en fait quand tu es
+[00:15:07] 50, 100, 200, en fait tu as forcément un
+[00:15:09] ou deux ou trois arrêts maladie dont un
+[00:15:11] de longue durée, tu as tu as quelqu'un,
+[00:15:13] son chien a été écrasé. Enfin tu vois,
+[00:15:14] c'est c'est c'est c'est enfin tu vois
+[00:15:16] C'est rare d'avoir toute l'équipe en
+[00:15:18] même temps euh dispo en fait,
+[00:15:20] simplement.
+[00:15:20] Avec les congés et les machins, tu vois.
+[00:15:21] Les congés, les voilà comme tu dis les
+[00:15:23] circonstances, tu vois.
+[00:15:24] Et puis même tu es en train d'onboder
+[00:15:25] plein de gens. Donc notamment tu es en
+[00:15:27] en croissance et en fait quand tu
+[00:15:28] onboder des gens, bah en fait le temps
+[00:15:30] qu'ils arrivent alors que tu les as
+[00:15:31] signé, ça prend un certain temps. Et
+[00:15:32] puis ils te disent bah non mais en fait
+[00:15:34] je veux bien arriver à partir de telle
+[00:15:35] date parce que tu as besoin de gens mais
+[00:15:36] mais quand même j'ai ça fait euh 6 ans
+[00:15:38] que j'ai prévu mes mon mon mois et demi
+[00:15:40] de vacances en Nouvelle-Zélande et
+[00:15:41] cetera. Enfin tu vois, c'est des
+[00:15:42] problématiques toutes bêtes mais en fait
+[00:15:43] euh au niveau capacité de de
+[00:15:46] de
+[00:15:47] de fabriquer, en fait c'est long et
+[00:15:48] surtout euh ton problème numéro 1, c'est
+[00:15:51] le partage de la connaissance. Et c'est
+[00:15:52] ce que dit Steve, quand tu es 50, ça
+[00:15:53] veut dire que tu as au moins un niveau
+[00:15:54] managérial, voire parfois deux avec tes
+[00:15:57] stagiaires. Et donc en fait là bah tu as
+[00:15:59] de la, que ce soit malin ou pas malin,
+[00:16:01] tu as de la perte de formation.
+[00:16:02] Ouais ouais. Et non mais tu vois mais
+[00:16:04] rien qu'imagine une boîte qui est en
+[00:16:05] hyper croissance qui doit recruter 100
+[00:16:06] personnes, ça ça fait quasiment un
+[00:16:08] recrutement tous les deux jours. Vous
+[00:16:09] Bien sûr. Donc ça veut dire qu'il doit
+[00:16:11] faire deux trois entretiens par jour.
+[00:16:12] Parce que ça veut dire que sur 300
+[00:16:13] candidats, 600 candidats par an. Et puis
+[00:16:14] il faut orchestrer ça ça fait de chipper
+[00:16:16] des trucs.
+[00:16:16] Il faut chiper des trucs et enfin
+[00:16:18] l'entretien il est à 14h30 donc ta
+[00:16:19] journée elle est foutue, tu vois.
+[00:16:20] Et l'onboarding il est quand même pas
+[00:16:22] trivial et l'onboarding il est pas
+[00:16:23] trivial.
+[00:16:24] Ouais non mais c'est un c'est un métier
+[00:16:26] gros grosse sous pression quoi, tu vois.
+[00:16:27] Mais après le le le sujet il est euh
+[00:16:30] comment dirais-je, ça fait partie des
+[00:16:31] modèles pour moi en tout cas, ça fait
+[00:16:32] partie des modalités d'application de ce
+[00:16:34] métier, mais à la base euh enfin CTO
+[00:16:39] évidemment c'est un rôle.
+[00:16:41] Mais pour pas mal de start-up, CTO c'est
+[00:16:43] aussi le statut, c'est parce que tu
+[00:16:44] étais fondateur, tu vois et c'est pas la
+[00:16:46] même chose hein.
+[00:16:46] Ouais.
+[00:16:47] Tu vois. Et euh
+[00:16:48] Ah bah ça c'est une bonne remarque,
+[00:16:49] parce que le nombre de fois où tu as un
+[00:16:50] CTO qui est fantoche et tu as trois VP
+[00:16:53] of engineering qui font tout parce qu'en
+[00:16:54] fait il était euh il a encore 5 % des
+[00:16:57] parts alors on ose pas trop.
+[00:16:58] Mais parce que et puis, mais si tu veux,
+[00:16:59] c'est... la, parce que le statut est et
+[00:17:01] le rôle, c'est circonstanciel quoi,
+[00:17:03] c'est euh... Et donc, simplement, ne
+[00:17:04] serait-ce que connaître, ou en tout cas
+[00:17:06] avoir conscience que c'est deux choses
+[00:17:07] différentes avec des prérogatives
+[00:17:09] différentes, des approches différentes,
+[00:17:10] des attentes aussi différentes, euh,
+[00:17:12] vis-à-vis des gens. Bah à la fin ce que
+[00:17:14] ça donne, ce que ce que tu as ce que en
+[00:17:16] tout cas nous la recette du succès à
+[00:17:18] Zenly et maintenant maintenant à ZML,
+[00:17:20] vis-à-vis du recrutement parce que c'est
+[00:17:21] ça aussi le sujet fondamental.
+[00:17:23] C'est une boîte qui commence par Z.
+[00:17:24] Voilà, exactement, c'est bah voilà,
+[00:17:26] c'est bon voilà on a fini l'épisode.
+[00:17:28] Non mais c'est en fait est-ce que tu es
+[00:17:29] en amont du marché du travail ou en aval
+[00:17:31] du marché du travail. Et si tu es en
+[00:17:33] aval, bah soudainement tout est urgent,
+[00:17:35] tout est compliqué. Et du coup c'est là
+[00:17:37] que on va dire s'infiltre les impuretés,
+[00:17:39] quoi.
+[00:17:40] Pas les gens hein, mais je tous les
+[00:17:41] problèmes, euh tu as recruté la mauvaise
+[00:17:43] personne ou alors d'un coup tu sais que
+[00:17:45] si tu te plantes c'est la cata. Donc du
+[00:17:47] coup bah tu es hyper euh comment
+[00:17:49] dirais-je, attentif, tu vois parano sur
+[00:17:51] qui t'embauche et donc du coup tout est
+[00:17:52] long, tout est machin, tout tu
+[00:17:54] processises tout pour dire bon bah je me
+[00:17:56] couvre machin.
+[00:17:57] Euh ou tu es en amont. Euh si tu es pas
+[00:17:59] en amont, tu es en tu es en amont et
+[00:18:01] dans ce cas-là, il y a plein de
+[00:18:02] problèmes que tu n'auras pas
+[00:18:03] structurellement. Tu vois le coût de
+[00:18:05] l'erreur, simplement le fait d'être
+[00:18:06] crédible quand tu parles. Tu vois, le le
+[00:18:08] le CTO, alors que ce soit statut ou
+[00:18:10] rôle, est-ce qu'il est crédible? Même si
+[00:18:12] ton rôle de de CTO c'est pas forcément
+[00:18:13] de pusher des euh des commits en prod,
+[00:18:16] mais pourquoi pas après tout.
+[00:18:17] Euh est-ce que tu tu crédible quand tu
+[00:18:19] parles aux gens et est-ce que les gens
+[00:18:19] ont l'impression de parler à des à un
+[00:18:22] pair entre guillemets technique? Euh
+[00:18:24] est-ce qu'ils te respectent pour le
+[00:18:24] rôle, est-ce qu'ils te respectent pour
+[00:18:25] le statut? Est-ce que c'est les deux?
+[00:18:26] Tout ça, ça contribue si tu veux. Et à
+[00:18:28] la fin, en bout de chaîne,
+[00:18:30] en bout de chaîne, ça finit par des
+[00:18:32] process en moins idéalement. Euh et ça
+[00:18:35] fonctionne de manière un peu plus
+[00:18:36] organique que de tout mettre, tu vois,
+[00:18:39] comportementaliser ou tout anticiper.
+[00:18:40] Mais si tu veux leur de coder, enfin, il
+[00:18:41] y a des après, il y en a qui aiment bien
+[00:18:42] coder par aussi par envie, mais si tu
+[00:18:44] veux, c'est à à partir de combien de
+[00:18:46] personnes vraiment le ce métier, il a
+[00:18:47] changé quoi, complètement.
+[00:18:48] Bah, déjà, plus personne ne code, donc
+[00:18:50] de toute façon euh [rires]
+[00:18:51] Moi, je même pas j'écris même plus, je
+[00:18:53] dicte, tu vois.
+[00:18:53] Je je en vrai,
+[00:18:55] en vrai, je pense que c'est du code,
+[00:18:57] shipper du code en prod, tu vois, dans
+[00:18:58] le sens En fait, euh tu as un vrai shift
+[00:19:01] à 10 euh et puis après, tu as un vrai
+[00:19:04] shift euh au premier niveau de
+[00:19:06] management.
+[00:19:07] Donc en fait, finalement, ce que tu vas
+[00:19:09] voir, c'est que euh tu as de moins en
+[00:19:11] moins de temps, de moins en moins de
+[00:19:12] temps jusqu'au moment où en fait, tu as
+[00:19:13] 10 12 personnes et donc tu as plus de
+[00:19:15] temps parce que tu fais quasiment que du
+[00:19:16] management. À un moment, le CTO, il dit
+[00:19:18] ouh là là, ben j'en ai marre et il
+[00:19:20] trouve un niveau de management, que ce
+[00:19:22] soit des tech leads qu'ils ont pas
+[00:19:23] vraiment des managers, soit des vrais
+[00:19:25] managers, des pur managers. Là, il se
+[00:19:27] redécalle un petit peu de temps et il a
+[00:19:29] le re-problème vers 50 et jusqu'au
+[00:19:31] moment à ce que dit Steve, après, en
+[00:19:33] fait, c'est lui qui va décider s'il a un
+[00:19:34] pur euh
+[00:19:35] Parce que la perte d'information vient
+[00:19:36] structurellement, c'est même pas malin,
+[00:19:38] vient la politique.
+[00:19:39] Ouais.
+[00:19:39] du coup. Mais puisque tu es obligé de de
+[00:19:42] de décider avec le niveau d'information
+[00:19:43] que tu as et
+[00:19:45] Mais c'est pas le métier, c'est c'est
+[00:19:46] pas VP engineering, c'est pas VP
+[00:19:48] engineering le CTO. C'est pas le DSI
+[00:19:50] dans les grands groupes. Alors, voilà,
+[00:19:51] exactement, j'allais dire le gros mot,
+[00:19:53] DSI. En fait, c'est assez important
+[00:19:55] parce que cette dualité, en fait, elle
+[00:19:57] dépend beaucoup. Est-ce que au-dessus du
+[00:19:59] CTO, tu as un DSI ou pas? Alors, les
+[00:20:01] startups en général, non, même si on l'a
+[00:20:03] vu, mais dans les grands groupes, est-ce
+[00:20:05] que le CTO euh c'est il est à côté du
+[00:20:07] DSI, il est en dessous, qu'est-ce qui se
+[00:20:09] passe là-dessus? Et ça, ça ça ça change
+[00:20:11] pas mal parce qu'en fait, tu as des CTO
+[00:20:13] qui sont qui ont vraiment une quasiment
+[00:20:16] une euh ouais, une fibre DSI parce
+[00:20:18] qu'ils ont aussi la casquette DSI.
+[00:20:20] Ouais, le DSI, directeur des systèmes
+[00:20:21] d'information, qui est un peu celui qui
+[00:20:23] organise euh la la, comment comment on
+[00:20:26] pourrait dire euh comment on pourrait
+[00:20:27] qualifier un DSI ?
+[00:20:28] Le webmestre. [rires]
+[00:20:31] Non, mais c'est celui qui architecte qui
+[00:20:33] architecte les les flux des technologies
+[00:20:34] Honnêtement, moi, c'est
+[00:20:35] moi, je suis pas d'accord du tout.
+[00:20:36] Contre-Kempf.
+[00:20:37] Pas du tout fongible. Et euh d'ailleurs,
+[00:20:39] aujourd'hui, euh quand je vois et et et
+[00:20:41] quand je vois des euh des des des boîtes
+[00:20:42] du CAC 40 qui me disent "Ah, JB, euh
+[00:20:44] faut on veut faire un truc IA, qu'est-ce
+[00:20:45] qu'on fait ?" La première question que
+[00:20:47] je leur pose, c'est est-ce que vous avez
+[00:20:49] un CTO et est-ce qu'il est au board ?
+[00:20:51] Et en général, ils me disent "Ah
+[00:20:53] Ah, ouais.
+[00:20:53] Ah. Le board, allez, hop là.
+[00:20:55] Et et et c'est la première question,
+[00:20:56] parce qu'en fait, un DSI,
+[00:20:58] fondamentalement, c'est une fonction
+[00:21:00] support et c'est une fonction de coût.
+[00:21:02] Quand tu es DSI, ton seul sujet, c'est
+[00:21:04] gérer euh tes fournisseurs, ton
+[00:21:06] outsourcing et les postes de travail.
+[00:21:08] C'est, comme on dit souvent, le DSI,
+[00:21:09] c'est le directeur financier de l'IT. Et
+[00:21:11] l'idée, c'est de le transformer en euh
+[00:21:13] Alors que, mais alors ça, ça
+[00:21:15] ça, ouais, voilà.
+[00:21:16] Ouais, mais sauf qu'en fait, le CTO,
+[00:21:17] c'est pas ça. Le CTO, c'est qu'il
+[00:21:19] apporte de la tech pour soit te faire
+[00:21:20] gagner plus d'argent, soit te donner un
+[00:21:22] avantage compétitif, soit te réduire
+[00:21:24] fortement les coûts. Et ça, en fait,
+[00:21:26] alors, toi, pour toi, c'est évident,
+[00:21:27] mais pour plein de boîtes du CAC 40 et
+[00:21:29] des trucs comme ça, c'est un changement
+[00:21:31] fondamental.
+[00:21:32] en fait. C'est plutôt c'est plutôt ça le
+[00:21:33] le truc, c'est que je suis d'accord avec
+[00:21:35] toi et je le constate, hein, mais je le
+[00:21:36] déplore. C'est-à-dire que pour moi, en
+[00:21:38] fait, euh d'ailleurs, c'est pour ça que
+[00:21:39] pour moi, le terme de DSI, en plus, il a
+[00:21:41] vraiment un côté, pour le coup,
+[00:21:42] webmestre, col bleu euh tu vois.
+[00:21:45] D'ailleurs, la question du board est
+[00:21:45] hyper intéressante, parce que
+[00:21:46] Qui gère les licences qui gère les
+[00:21:47] licences Oracle, les licences VMware et
+[00:21:48] cetera.
+[00:21:49] Exactement, exactement. Mais non, mais
+[00:21:50] surtout, c'est une manière de dire
+[00:21:51] est-ce que vous êtes sérieux sur le
+[00:21:52] sujet ? Euh il est au board ? Mais
+[00:21:53] certainement pas. On va pas mettre euh
+[00:21:54] Ah, bah ça commence bien ton histoire.
+[00:21:56] Et en fait, surtout, c'est que euh et et
+[00:21:58] la raison, c'est qu'en fait, c'est
+[00:21:59] est-ce que ta technique peut être un
+[00:22:01] gain de performance et de valeur. Et et
+[00:22:03] c'est c'est c'est ça le sujet.
+[00:22:04] Normalement, un CTO, il est il est
+[00:22:06] capable, en fait, de faire un vrai
+[00:22:07] changement, un vrai chiffre dans ta
+[00:22:08] boîte. Et j'ai vu euh quelques boîtes de
+[00:22:11] assez grosses, hein, donc on parle de
+[00:22:12] chaque boîte qui ont plusieurs qui dont
+[00:22:13] le chiffre d'affaires est en plusieurs
+[00:22:14] milliards, qu'on fait ce shift. Et en
+[00:22:16] quelques années, en fait, euh, c'est un
+[00:22:18] vrai shift et c'est un, c'est un vrai
+[00:22:19] shift parce que, euh, d'abord, euh, ton
+[00:22:22] ton ton CTO, euh, technique, parce qu'il
+[00:22:24] a une base technique, parce qu'il a une
+[00:22:25] envie, un truc très très simple que j'ai
+[00:22:26] vu, euh, et qui marche très bien, c'est
+[00:22:28] Everything as code. Tu vois. HR as code.
+[00:22:32] Euh parce que quand tu regardes les tous
+[00:22:33] les trucs de SIRH, sur les gros machins,
+[00:22:35] tu as 5000 personnes, 6000
+[00:22:37] personnes, le truc est jamais à jour.
+[00:22:38] Les RH, de toute façon, légalement,
+[00:22:40] elles te mettent à jour que
+[00:22:41] l'organigramme, mais que le jour où ça a
+[00:22:43] été validé et que l'avenant a été signé.
+[00:22:45] Le mec, il fait pas Ouais, mais sauf
+[00:22:46] qu'en fait, ça fait 6 mois qu'il est en
+[00:22:47] prod à côté. Donc, enfin, tu vois,
+[00:22:48] toutes tes autorisations. Ou euh on
+[00:22:50] parlait de process, on en a parlé pas
+[00:22:51] mal de process. Les process, ça peut
+[00:22:52] être très chiant. Mais en fait, si tu
+[00:22:54] fais tes process as code, en fait, c'est
+[00:22:55] même assez bien parce que ça veut dire
+[00:22:57] que quand tu arrives et que tu, tu as
+[00:22:58] un, tu as un, tu as euh un ISO 27001, un
+[00:23:01] PCI DSS et, cetera, tu donnes quasiment,
+[00:23:03] en fait, euh euh ton code. Et donc, en
+[00:23:05] fait, c'est c'est ce ce changement que
+[00:23:06] tu as souvent, qui est plus d'acheteur,
+[00:23:08] mais qui est un peu euh fabricant, le
+[00:23:09] CTO. Et tu vois, ça tu retombes sur un
+[00:23:11] peu ce côté make or buy. Et là, avec
+[00:23:13] l'IA, comme fabriquer soi-même, ça
+[00:23:16] change. En fait, justement, les gens qui
+[00:23:18] ont cette idée de on va utiliser l'IA au
+[00:23:20] cœur de l'entreprise et ça pas et je
+[00:23:22] vais pas acheter des SAS euh qui vont
+[00:23:24] gérer en fait l'extérieur de mon SI,
+[00:23:25] mais je vais mettre de l'IA au cœur avec
+[00:23:27] des problématiques au cœur. Pour moi,
+[00:23:29] ça, c'est le changement important. Et
+[00:23:30] donc, on va voir, et on voit déjà, euh
+[00:23:32] des CTO qui étaient à la Tech Rock euh
+[00:23:34] là et qui géraient que des scale-up, qui
+[00:23:36] vont passer dans des boîtes plus grosses
+[00:23:37] et encore plus grosses. Et ça, c'est un
+[00:23:39] vrai changement. Aux États-Unis, tu l'as
+[00:23:40] déjà vu. Et ça fait des boîtes
+[00:23:42] technologiques hyper bonnes.
+[00:23:43] Justement, il y a c'est dans le livre de
+[00:23:44] Jeff Lawson, le CEO de Twilio, qui
+[00:23:46] s'appelle Ask Your Developer, il dit tu
+[00:23:47] peux pas acheter la différenciation.
+[00:23:49] Donc si tu tu vas dans un deuxième côté
+[00:23:52] qui est, on voit nous dans les confs,
+[00:23:54] qui sont plutôt des confs pour
+[00:23:55] d'architectes et des SI, qui disent
+[00:23:56] avant, l'IT était là pour supporter le
+[00:23:58] métier et le business. Aujourd'hui,
+[00:24:00] l'IT, c'est le business et c'est le
+[00:24:03] métier.
+[00:24:03] Oui, mais ça
+[00:24:03] Si tu veux, tu peux tu vas pas créer ton
+[00:24:05] différenciateur si tu le fais pas
+[00:24:06] toi-même. Donc, le CTO, il vient pour
+[00:24:08] remettre de la culture des développeurs
+[00:24:09] et reparler technologie au milieu des
+[00:24:11] trucs. Et moi, la question, tu parles
+[00:24:12] d'IA, c'est est-ce qu'au fond le Alors,
+[00:24:15] je vais être un peu controversant,
+[00:24:16] controversial, controversé, contre,
+[00:24:18] voilà.
+[00:24:19] Controversé.
+[00:24:20] Contre controversifiant. Contre
+[00:24:21] controversagementifiant.
+[00:24:23] C'est est-ce que CTO, aujourd'hui, c'est
+[00:24:24] pas Cloud Technology Officer ? Non, pas
+[00:24:27] du tout, justement. Parce qu'en fait, et
+[00:24:28] ça c'est c'est le truc le plus
+[00:24:30] important, c'est que comme on a dit
+[00:24:31] qu'il y avait plein de casquettes, il y
+[00:24:33] a la partie avant le code et après le
+[00:24:35] code qui sont importants. Et donc, la
+[00:24:36] partie avant le code, c'est ce que tu
+[00:24:38] appelles grossièrement« produit», même
+[00:24:39] si on devrait l'appeler... Tu vois, ça
+[00:24:41] s'est appelé« produit», avant ça
+[00:24:42] s'appelait« cahier des charges
+[00:24:43] fonctionnel», avant ça s'appelait« PRD»,
+[00:24:44] avant ça s'appelait« bêta corne» ou quoi
+[00:24:46] que ce soit: c'est comprendre le métier.
+[00:24:48] Et justement, je l'ai vu et on en
+[00:24:50] parlait pas mal justement chez Vente
+[00:24:52] Privée. En fait, il y avait il y avait
+[00:24:53] des business PO qui étaient en dehors de
+[00:24:54] la tech et le CTO Julien Mangard, il il
+[00:24:57] regrettait ça beaucoup et il avait
+[00:24:58] raison parce qu'en fait aujourd'hui, la
+[00:25:00] partie production de code, elle est
+[00:25:02] moins forte. Donc, en fait, il faut
+[00:25:03] absolument absorber ce qu'on appelle—
+[00:25:04] des, j'appelle ça business PO— mais tu
+[00:25:06] vois, les les gens qui ont le vrai
+[00:25:08] besoin business, ils doivent rentrer
+[00:25:10] dans le scope de la tech. Parce que la
+[00:25:11] partie avant, elle est hyper importante,
+[00:25:13] parce que si tu demandes à Claude de
+[00:25:15] faire n'importe quoi, il va faire
+[00:25:16] n'importe quoi.
+[00:25:17] Et et
+[00:25:18] et si tu as pas bien fait le process et
+[00:25:20] tu comprends pas ce qu'il faut faire,
+[00:25:21] ils vont faire n'importe quoi. C'est
+[00:25:22] juste la partie production de code qui
+[00:25:23] prenait 80 % du temps, elle prend plus
+[00:25:24] que 20 % du temps. Mais après, il faut
+[00:25:26] être en prod. Là, maintenant, le legacy
+[00:25:28] et tout ça.
+[00:25:28] Mais surtout euh surtout la partie
+[00:25:30] production de code, ça a rarement été
+[00:25:33] malgré, pareil, je vais être un peu
+[00:25:35] controversiant aussi.
+[00:25:36] C'est le code, c'est c'est rarement le
+[00:25:38] le le vrai euh le vrai goulot
+[00:25:40] d'étranglement. C'est les
+[00:25:41] spécifications, c'est qu'est-ce qu'on
+[00:25:43] fait qui est et puis ça change 50 fois,
+[00:25:45] donc du coup
+[00:25:46] Le nombre de fois où j'ai vexé les gens
+[00:25:47] en disant mais tu sais, si mes
+[00:25:48] développeurs ils développent 4 jours 4
+[00:25:51] heures par jour, je suis content. J'en
+[00:25:53] fonds
+[00:25:53] Ah mais c'est une journée historique 4
+[00:25:54] heures par jour.
+[00:25:55] Et les gens ils me font mais non, mais
+[00:25:56] pas du tout et cetera. Mais je fais
+[00:25:57] attends, vas-y vas-y. Tu commences le
+[00:25:58] matin, tu as le truc, les gens te lisent
+[00:26:00] les mails, tu as tu as ta session Scrum
+[00:26:02] parce qu'à un moment c'était il fallait
+[00:26:02] être agile, donc tout le monde avait ton
+[00:26:03] truc Scrum. Il était déjà 10h30 et il
+[00:26:06] s'était rien passé.
+[00:26:06] Ouais, mais ça c'est un truc du flow,
+[00:26:07] c'est pareil. C'est genre le
+[00:26:08] Bah ouais, mais
+[00:26:08] le le la non interruption, ça c'est un
+[00:26:11] concept quand tu l'as pas vécu tu l'as
+[00:26:12] pas vécu. Tu vois, le fait de dire que
+[00:26:14] tiens, tu as eu mon email, ça ça te
+[00:26:16] flingue 3 heures de travail. C'est réel
+[00:26:18] si tu veux. Et donc ça a des effets euh
+[00:26:21] à plusieurs ordres, y compris, tu vois.
+[00:26:23] Et pour moi aussi, c'est le rôle du CTO
+[00:26:24] de dire bon, je structure le travail,
+[00:26:27] mais c'est ce qu'on appelait nous à
+[00:26:28] l'époque les stories ou les moonshots.
+[00:26:30] C'est-à-dire, et ça pour le coup Claude
+[00:26:32] ou enfin l'IA pour ça c'est c'est super
+[00:26:33] parce que dans la dans le séquençage
+[00:26:37] parce que finalement le job du CEO pour
+[00:26:38] moi, c'est de dire on fait tout en même
+[00:26:40] temps. Et le job du CTO, c'est de dire
+[00:26:41] on fait tout dans un ordre. Et donc
+[00:26:44] alors évidemment, c'est toujours une
+[00:26:45] tension mais c'est structurel.
+[00:26:46] Et parfois tu fais en out of order.
+[00:26:48] Bah voilà, et donc du coup, l'avantage
+[00:26:50] maintenant que j'ai trouvé moi
+[00:26:51] personnellement à à l'IA, c'est que je
+[00:26:53] je peux décider en amont si oui ou non
+[00:26:55] ça vaut le coup, parce que au lieu de au
+[00:26:57] lieu de dire« ça va me prendre 4 jours à
+[00:26:59] tester» et puis en fait ces 4 jours, je
+[00:27:00] les ai pas avant 2 mois, tu vois. Bah en
+[00:27:02] fait, ça me prend 2 heures à prototyper.
+[00:27:04] Oui, non. Oui, OK, peut-être ça upgrade
+[00:27:06] et on va le faire pour de vrai. Mais
+[00:27:07] donc le métier de CTO, il change avec
+[00:27:09] l'IA ?
+[00:27:09] Pour moi, il change énormément et
+[00:27:11] surtout il va être renforcé,
+[00:27:12] c'est-à-dire que les bons CTO vont être
+[00:27:14] encore meilleurs et vont avoir une
+[00:27:16] valeur encore plus forte et les mauvais
+[00:27:17] CTO vont être encore plus
+[00:27:18] catastrophiques.
+[00:27:19] Il faut savoir faire la différence.
+[00:27:20] Mais ouais, mais en fait justement,
+[00:27:21] c'est-à-dire que le bon CTO, il va aller
+[00:27:23] chercher du produit, il va aller
+[00:27:24] chercher justement euh il va chercher en
+[00:27:28] fait des améliorations business. Il va
+[00:27:29] être capable de gérer un peu du process
+[00:27:32] et simplifier les process en interne en
+[00:27:34] utilisant peut-être des agents et
+[00:27:35] cetera. Mais tu vois, tu fais un agent,
+[00:27:37] il fait il fait ce que tu veux, mais si
+[00:27:38] tu as écrit ton process avant en code
+[00:27:40] hein bien sûr, bah en fait, ça va être
+[00:27:41] vachement plus plus fort. Et puis à la
+[00:27:43] fin, il est là pour soutenir le business
+[00:27:45] et que ça marche. La prod, elle marche,
+[00:27:47] pas j'ai éteint un truc pendant 6 heures
+[00:27:48] parce que j'ai appuyé sur le mauvais
+[00:27:48] bouton.
+[00:27:49] Oui, mais l'IA elle est devenue
+[00:27:49] tellement prépondérante qu'il il doit
+[00:27:51] quand même comprendre beaucoup mieux ce
+[00:27:53] qu'il y a. Le CTO un peu qui s'occupait
+[00:27:55] pas trop Ah c'est oui, bah en fait
+[00:27:57] Il doit quand même devenir expert du
+[00:27:58] truc, quoi.
+[00:27:58] Mais je pense que il a toujours fallu
+[00:27:59] être expert, même quand tu es manager,
+[00:28:01] il a fallu être expert. Pourquoi ? Parce
+[00:28:02] que, euh, en fait, comme on disait à un
+[00:28:04] moment donné, si ton vrai job c'est de
+[00:28:06] faire avancer la boîte, en fait, tous
+[00:28:08] les, les, les tech lead, tous les, les
+[00:28:09] rôles de tous les gens qui sont par
+[00:28:11] exemple au début d'une boîte, ils
+[00:28:13] tendent tous vers faire de la build.
+[00:28:15] Parce qu'à un moment donné, c'est la
+[00:28:16] build qui devient le bottleneck et quand
+[00:28:17] tu gagnes 2 minutes sur une build fois
+[00:28:20] 100 personnes, et bah tu vois, c'est
+[00:28:22] c'est ça qui ça débloque la boîte quoi.
+[00:28:24] Donc tôt ou tard la build ou
+[00:28:26] l'infrastructure de de dev, on va dire
+[00:28:27] la devex comme on dit des fois, ça
+[00:28:29] devient le le goulot d'étranglement de
+[00:28:31] en en cas le facteur limitant de de la
+[00:28:33] boîte et donc le job du CTO, c'est
+[00:28:34] d'enlever les facteurs limitants. Et
+[00:28:36] donc bah tu tu tu tu tu redescends dans
+[00:28:40] dans ce truc là et puis à la fin aussi
+[00:28:42] le produit.
+[00:28:43] Puisque à la moi pour moi euh euh CEO
+[00:28:46] qui pour moi est le chef du produit hein
+[00:28:48] dans mon dans mon référentiel, le CTO,
+[00:28:50] ça peut pas être un étranger au truc.
+[00:28:52] Donc moi je serais plus tu vois CPO euh
+[00:28:55] que euh que
+[00:28:56] que tu vois tech pure.
+[00:28:58] De toute façon chez DML, tu es CEO, CTO,
+[00:29:00] CPO euh
+[00:29:00] Voilà ouais moi tout euh tout, tu vois
+[00:29:03] euh chef chef du dojo euh tu vois.
+[00:29:05] Euh maréchal à vie enfin bon. Mais mais
+[00:29:08] mais mais c'est ça le le truc c'est que
+[00:29:11] si le job c'est de c'est de faire
+[00:29:13] avancer c'est de faire que la boîte
+[00:29:14] ship, il y a un côté ship et il y a un
+[00:29:15] côté surtout efficacité au fait de
+[00:29:17] shipper. Les process, les tools, la
+[00:29:19] manière de réfléchir.
+[00:29:20] La maintenance, le legacy, la prod, le
+[00:29:23] devops.
+[00:29:23] Ah ça c'est Et ben ce sont les 50
+[00:29:24] nuances de CTO et justement là on est à
+[00:29:27] Tech Rocks et on va recevoir plusieurs
+[00:29:28] CTO qui vont venir nous raconter leurs
+[00:29:29] histoires. Un CTO, une CTO ne devrait
+[00:29:32] pas dire ça et donc on va
+[00:29:33] Ça veut dire quoi ne pas dire ça? C'est
+[00:29:35] toutes les conneries que tu as faites?
+[00:29:36] Bon, elles sont un peu prescrites alors
+[00:29:37] donc tu as le droit de le dire.
+[00:29:37] Bah c'est les conneries soit les
+[00:29:38] conneries qui sont soit prescrites, soit
+[00:29:40] qui sont anonymisées euh dans le temps
+[00:29:42] et dans l'espace pour
+[00:29:43] Avec du RGPD euh [rires]
+[00:29:44] Avec du RGPD avec du euh du SHA 256 pour
+[00:29:47] euh justement plus potentiellement plus
+[00:29:49] les
+[00:29:49] les les reconnaître. Et ben c'est parti,
+[00:29:51] on va les recevoir.
+[00:29:52] Super. Ah bah attention, magie.
+[00:29:54] On est dans la French pour la deuxième
+[00:29:55] partie de l'épisode sur le thème un CTO
+[00:29:57] ne devrait pas dire ça. Des histoires de
+[00:29:59] CTO euh on va dire anonymisées dans le
+[00:30:02] temps et dans l'espace mais pour avoir
+[00:30:03] le droit d'être raconté en live dans la
+[00:30:04] French. Et on accueille Jérôme Grondin.
+[00:30:07] Salut Jérôme.
+[00:30:07] Salut. Salut Medi.
+[00:30:08] Tu passes un bon moment à Tech Rocks?
+[00:30:09] Super moment, pour l'instant c'est top.
+[00:30:11] Au milieu de tous les CTO de
+[00:30:12] l'écosystème.
+[00:30:13] Exactement.
+[00:30:13] Et toi tu es CTO de Next CFO.
+[00:30:15] Exactement, c'est ça.
+[00:30:16] Donc tu es CTO pour des CFO.
+[00:30:18] Je suis un CTO pour des CFO mais euh
+[00:30:19] j'ai j'ai pas de doute qu'on va ouvrir
+[00:30:21] un jour les les Next CTO.
+[00:30:22] Les Next CTO. Et alors que Next CFO,
+[00:30:24] vous faites quoi?
+[00:30:25] Voilà. Next CFO, pour résumer, on est un
+[00:30:27] cabinet de recrutement euh pour bah pour
+[00:30:30] recruter des CFO plutôt haut niveau et
+[00:30:32] basé sur la cooptation. Donc
+[00:30:34] aujourd'hui, on a à peu près 500 membres
+[00:30:36] et quand les entreprises viennent nous
+[00:30:38] voir pour recruter un CFO, on va piocher
+[00:30:40] parmi ces ces 500 membres.
+[00:30:41] Et ben écoute, euh c'est cool. Donc si
+[00:30:42] vous avez besoin d'un CFO, vous pouvez
+[00:30:43] aller voir.
+[00:30:44] Et et donc quelles sont les anecdotes
+[00:30:46] que, en tant que CTO, tu n'aurais pas le
+[00:30:48] droit de nous dire mais que tu as
+[00:30:48] accepté de partager aujourd'hui ?
+[00:30:50] Voilà. Ah euh alors, j'en ai une qui est
+[00:30:51] euh qui est un peu un classique mais euh
+[00:30:54] en 2006, donc au tout début, moi, j'ai
+[00:30:56] commencé à bosser en 2005.
+[00:30:57] Euh en 2006, je me suis retrouvé à à
+[00:31:00] fabriquer le premier site Internet euh
+[00:31:01] de l'INA, donc pour l'Institut National
+[00:31:03] de l'Audiovisuel. Euh site qui est sorti
+[00:31:05] quasiment, tu vois, la même année que
+[00:31:07] YouTube, Dailymotion et cetera.
+[00:31:09] Euh et on a préparé le site pendant un
+[00:31:11] an, il y avait des vidéos à encoder, il
+[00:31:12] y avait pas mal de choses comme ça à
+[00:31:13] faire. Et euh le le jour où euh le
+[00:31:17] président de l'INA devait présenter euh
+[00:31:19] au ministre de la Culture la version du
+[00:31:21] site, euh une demi-heure avant,
+[00:31:23] effectivement, moi, j'étais connecté en
+[00:31:24] MySQL à l'époque sur phpMyAdmin euh et
+[00:31:27] j'ai supprimé une base de données en me
+[00:31:29] disant bah je supprime ma base de dev et
+[00:31:30] puis je vais la recréer euh de zéro.
+[00:31:32] Et en fait, ce qui s'est passé, c'est
+[00:31:33] que j'ai supprimé la base de prod.
+[00:31:35] Une demi-heure avant la la démo du
+[00:31:37] ministre.
+[00:31:37] Merde ! Voilà, une demi-heure avant et
+[00:31:38] donc il a fallu que je prévienne d'abord
+[00:31:40] ma DSI en l'appelant et en lui disant
+[00:31:42] écoute, j'ai un petit problème, j'ai
+[00:31:43] supprimé complètement la base de prod.
+[00:31:45] Euh donc ça, déjà, c'est c'est assez
+[00:31:47] compliqué à faire. Évidemment, je me
+[00:31:48] suis fait incendier parce que à une
+[00:31:50] demi-heure d'une présentation, c'est
+[00:31:51] compliqué. Et après, elle m'a dit bah
+[00:31:52] écoute, c'est assez simple, tu as 30
+[00:31:54] minutes pour faire en sorte que ça
+[00:31:55] fonctionne ou sinon bah on se revoit pas
+[00:31:57] lundi matin, quoi.
+[00:31:58] Euh donc voilà, donc on a copié des
+[00:32:00] bases. À cette époque-là, la la préprod
+[00:32:02] était en ligne; il y avait aussi des
+[00:32:03] données de prod dessus, donc, euh,
+[00:32:05] voilà, on a joué un petit peu avec ça et
+[00:32:06] puis on l'a rappelé, on a rappelé le
+[00:32:08] président de l'INA en lui disant:« Euh,
+[00:32:09] n'allez pas sur cette adresse-là, allez
+[00:32:11] plutôt ici», en espérant qu'il qu'il
+[00:32:13] aille au bon endroit. Et euh
+[00:32:14] Et là, la démo bout de ciel.
+[00:32:14] Et la démo est passée. Et la démo est
+[00:32:16] passée et je pense que le ministre, très
+[00:32:18] honnêtement, voilà, il il a regardé ça
+[00:32:20] très gentiment en disant c'est super
+[00:32:22] mais à mon avis, il avait autre chose à
+[00:32:23] faire.
+[00:32:23] Bon. C'est bravo, c'est incroyable.
+[00:32:24] Bravo, c'est génial. On regarde même pas
+[00:32:26] quoi. Mais ce que je veux dire, c'est
+[00:32:27] surtout va pas là, pas pas ici, tu sais,
+[00:32:28] c'est
+[00:32:28] Voilà, ça ça c'était un peu notre
+[00:32:30] crainte, c'était effectivement, on a
+[00:32:31] essayé de le guider parce que tout
+[00:32:32] marchait pas du tout en en préprod. Donc
+[00:32:33] euh
+[00:32:34] Voilà, il y a que le lien en haut à
+[00:32:35] droite qui marche. Donc tu visites mais
+[00:32:37] tu cliques sur rien. Ça, c'est comme
+[00:32:38] dans La Vérité si je mens, quand il
+[00:32:39] ouvre la porte, tu fais croire
+[00:32:42] Tu fais croire qu'il y a une fausse
+[00:32:43] usine.
+[00:32:43] Il y a une fausse usine, tout ça. Donc,
+[00:32:44] ouais, une demi-heure avant, et
+[00:32:45] heureusement que les ministres regardent
+[00:32:47] pas trop trop euh le contenu.
+[00:32:48] Non non, et même le président de Linag,
+[00:32:49] je pense que, voilà, il a il a dû, très
+[00:32:51] concrètement, je pense qu'il a montré la
+[00:32:52] home page et c'est tout, hein.
+[00:32:53] Mais pourquoi on fait des applis si
+[00:32:54] personne ne regarde?
+[00:32:55] Ouais. [rires]
+[00:32:56] Non, mais ça ça décrit quand même une
+[00:32:57] une asymétrie que tu as sur euh, on va
+[00:32:59] dire, toute l'avant démo et puis la
+[00:33:01] démo, quoi. Souvent la démo, elle est
+[00:33:03] beaucoup moins, on va dire, elle est
+[00:33:05] elle est vraiment, voilà, très gonflée
+[00:33:07] avant parce qu'il y a des enjeux
+[00:33:08] terribles.
+[00:33:09] Ah, oui.
+[00:33:09] Ouais.
+[00:33:09] Et puis euh bah en fait, en vrai, ouais,
+[00:33:11] comme tu dis, il regarde le truc, il
+[00:33:12] dit, ah, génial, et il s'en va, tu vois.
+[00:33:14] Ah, et toi, ça fait 3 mois que tu bosses
+[00:33:15] dessus euh
+[00:33:16] Ouais ouais, non, clairement euh
+[00:33:17] L'asymétrie est flagrante.
+[00:33:18] Moi, je me rappelle, c'était en San
+[00:33:19] Francisco 2014, on faisait WebShell,
+[00:33:22] donc un langage de script pour euh,
+[00:33:24] entre guillemets, orchestrer les API.
+[00:33:26] Et on a fait une démo avec les API SMS
+[00:33:28] d'Orange, mais en en Californie. Donc on
+[00:33:30] était en voiture, j'étais avec Thibor,
+[00:33:31] coucou Thibor. Euh et donc on avait une
+[00:33:33] clé 3G dans l'ordinateur pour essayer de
+[00:33:36] de, tu vois, et la démo elle marchait
+[00:33:37] pas. Donc on avait Thibault et Arnaud,
+[00:33:38] mes deux associés, qui étaient en France
+[00:33:40] avec 9h de plus
+[00:33:41] Ouais.
+[00:33:41] en train d'essayer de monitorer le truc,
+[00:33:42] parce que la démo elle marchait une fois
+[00:33:44] sur deux. Et donc, avant d'aller chez
+[00:33:45] Evenbrite, avant d'aller chez Oracle,
+[00:33:47] chez Adobe, on testait la démo, mais
+[00:33:49] genre on était vraiment au téléphone,
+[00:33:50] c'est bon, ça touche plus, touche plus,
+[00:33:52] tu vois. Et on devait tenir 20 25
+[00:33:53] minutes. Et Thibor, il était en texto
+[00:33:55] avec eux pour dire, est-ce que ça marche
+[00:33:56] encore, ou avant que je le dise. Et il y
+[00:33:58] a des rendez-vous où ça marchait pas.
+[00:33:59] Ouais.
+[00:33:59] Donc on devait faire semblant.
+[00:34:01] Tu vois que
+[00:34:01] Ah, donc c'est lui qui envoyait le
+[00:34:03] texto, ah, vous voyez.
+[00:34:03] Bah Non, mais ce que je veux dire, alors
+[00:34:05] quand ça marchait bien, c'était vraiment
+[00:34:06] top parce que en quatre langages, en
+[00:34:08] quatre lignes, tu avais euh mélangé une
+[00:34:09] vingtaine d'API, et donc on voyait le
+[00:34:11] SMS. D'ailleurs, SMS qui était pas
+[00:34:12] américain, il comprenait pas c'est qui
+[00:34:13] Orange. Mais bon, ça marchait pas avec
+[00:34:15] leurs API à eux. Mais ce que je veux
+[00:34:16] dire, la démo, c'est quand même un vrai
+[00:34:18] truc, quoi.
+[00:34:18] Ouais, c'est toujours un vrai sujet et
+[00:34:20] ouais. Moi, ça m'a quand même valu un
+[00:34:22] surnom, on m'appelait on m'appelait
+[00:34:23] l'effaceur pendant euh
+[00:34:25] 4 ans, 5 ans où j'ai bossé là-bas.
+[00:34:26] Très sympa. L'effaceur, ouais. Mais le
+[00:34:27] film L'effaceur, il est sorti à peu près
+[00:34:28] en même temps.
+[00:34:29] Ouais, c'est à peu près ça, je crois.
+[00:34:30] Ouais, c'est exactement ça.
+[00:34:31] Et est-ce que tu as une autre histoire à
+[00:34:32] nous raconter?
+[00:34:33] Euh autre histoire, alors ça, c'est euh
+[00:34:35] un petit peu avant, je j'étais en
+[00:34:37] alternance et je bossais dans les
+[00:34:38] médias. Donc je travaillais chez RTL,
+[00:34:40] Fun Radio et
+[00:34:41] Euh et à cette époque-là, alors euh dans
+[00:34:44] dans dans les stations de radio à cette
+[00:34:45] époque-là, il y avait deux deux systèmes
+[00:34:47] informatiques. Un système euh pour
+[00:34:48] l'antenne, qui gérait vraiment le le les
+[00:34:50] musiques d'antenne, les publicités, pour
+[00:34:51] qu'elles soient timées, pour qu'elles
+[00:34:53] soient euh logguées, et cetera, parce
+[00:34:54] que le l'annonceur, il payait euh à la
+[00:34:56] minute de de publicité qui était passée.
+[00:34:58] Et puis euh le système informatique,
+[00:34:59] j'allais dire classique, bureautique, et
+[00:35:01] cetera. Euh et en, alors je sais plus en
+[00:35:03] quelle année c'était, ça devait être
+[00:35:04] 2002-2003, il y a eu une crue de la
+[00:35:06] Seine. Et les salles informatiques de
+[00:35:09] RTL et Fun Radio étaient euh dans dans
+[00:35:11] dans un local qui était juste à côté de
+[00:35:13] la Seine, et donc euh en sous-sol.
+[00:35:15] Et donc on s'est retrouvés avec des
+[00:35:16] salles serveurs qui étaient euh avec
+[00:35:18] l'eau de la Seine qui était en train de
+[00:35:19] monter. Euh et nous, enfin moi à cette
+[00:35:22] époque-là, je me rappelle, c'était
+[00:35:23] c'était le soir, il devait être 19
+[00:35:24] heures, 20 heures, on était deux euh à
+[00:35:26] bosser encore là-bas, et on s'est dit
+[00:35:27] bah l'eau monte, donc il faut qu'on
+[00:35:28] fasse quelque chose, faut soit qu'on
+[00:35:30] décale des machines, soit qu'on les
+[00:35:31] éteigne, et cetera.
+[00:35:33] Donc on est rentré dans la salle, mais
+[00:35:34] tu vois euh en enlevant les chaussures,
+[00:35:36] en remontant le jean et et en y allant
+[00:35:38] les pieds dans l'eau. On a essayé de
+[00:35:40] décaler les serveurs, tu vois, en tirant
+[00:35:41] dessus, en essayant de les remettre un
+[00:35:42] peu plus haut, mais sans trop tirer sur
+[00:35:44] les câbles.
+[00:35:44] Ah pour gagner, ouais, ouais, là.
+[00:35:45] Voilà, pour essayer de les les faire
+[00:35:46] fonctionner. Et bon, on a fait comme on
+[00:35:48] a pu, on a mis des cartons, des chaises
+[00:35:49] et tout ça. Donc on on on pensait avoir
+[00:35:51] sauvé le monde à ce moment-là, euh tu
+[00:35:52] vois.
+[00:35:52] Ouais, bah vous avez le sauveur quand
+[00:35:53] même, vous étiez allés, vous étiez
+[00:35:54] allés, tout ça.
+[00:35:54] et donc le lendemain matin, on est
+[00:35:56] arrivés et on s'est fait euh hurler
+[00:35:58] dessus et incendier, parce qu'en fait
+[00:36:00] euh c'est c'est les salles informatiques
+[00:36:02] comme ça, elles ont un espèce de de faux
+[00:36:03] plancher, tu vois, comme un faux
+[00:36:04] plafond, euh qui est fait pour isoler,
+[00:36:06] pour avoir le moins possible
+[00:36:07] d'électricité statique, et puis surtout
+[00:36:09] faire passer des câbles et des câbles
+[00:36:10] d'alimentation.
+[00:36:11] Et en fait, nous, on s'est retrouvés à
+[00:36:12] mettre les pieds dans l'eau alors qu'il
+[00:36:13] y avait des câbles électriques dans tous
+[00:36:14] les sens.
+[00:36:15] Ah bah oui.
+[00:36:16] Donc euh voilà, donc nous, encore une
+[00:36:18] fois, on pensait avoir sauvé le truc,
+[00:36:19] mais euh on s'est fait euh on s'est fait
+[00:36:21] vraiment incendier parce que euh fallait
+[00:36:22] absolument pas rentrer dans une salle
+[00:36:23] comme ça, fallait laisser tomber et puis
+[00:36:25] voilà.
+[00:36:26] Ouais, ouais.
+[00:36:26] Ce qui cramait allait cramer, mais on
+[00:36:27] Bah, quelque part euh tant mieux que tu
+[00:36:30] t'es fait incendier, en fait euh enfin,
+[00:36:32] je veux dire, ça ça prouve que tu avais
+[00:36:33] les priorités dans le bon ordre, quoi.
+[00:36:34] Et que t'étais vivant.
+[00:36:35] Ouais, ouais, oui, c'est clair.
+[00:36:36] Et que t'étais vivant.
+[00:36:36] T'étais vivant.
+[00:36:37] C'est ça, moi que j'étais vivant, ouais,
+[00:36:38] ouais, c'est clair.
+[00:36:39] On va t'incendier. T'es vivant, mais
+[00:36:40] qu'est-ce que tu fous là ? Bah t'es pas
+[00:36:41] mort. Vous êtes pas morts, espèce de
+[00:36:43] connards. On va faire un truc que tu vas
+[00:36:45] kiffer, on va t'incendier et on va
+[00:36:47] t'humilier parce qu'en fait
+[00:36:48] C'est ça.
+[00:36:48] À défaut de t'électrocuter.
+[00:36:49] ça veut dire que tu es vivant, tu vois.
+[00:36:50] Ça veut dire
+[00:36:51] Bah, mais c'est euh ouais, c'était une
+[00:36:52] belle leçon ça, pour le coup, ouais.
+[00:36:53] Ouais. Mais en fait, donc vous avez
+[00:36:55] voulu bien faire en sauvant le truc et
+[00:36:57] en fait ça restait que du matériel et ça
+[00:36:59] restait que
+[00:36:59] Ouais, exactement et je pense que c'est
+[00:37:00] un c'est un c'est un c'est un trait de
+[00:37:02] caractère que tu as dans pas mal de
+[00:37:04] situations quand tu es CTO. Parfois, tu
+[00:37:05] essaies de tu vois, d'absolument aller
+[00:37:07] chercher à résoudre le truc, absolument,
+[00:37:09] tout de suite, surtout. Tu vois, et
+[00:37:11] c'est toujours pareil, c'est un vendredi
+[00:37:12] soir, c'est un weekend. Tu fais ça à ce
+[00:37:14] moment-là et en général, ouais, tu peux
+[00:37:16] tu peux faire des des des grosses
+[00:37:17] conneries, quoi.
+[00:37:18] Tu sais, j'imagine le patron de la
+[00:37:18] boîte, il fait bon on les vire ou on les
+[00:37:21] promeut. Tu vois. C'est des héros ou
+[00:37:23] c'est des zéros, tu vois. C'est des euh
+[00:37:25] c'est pas simple, hein, tu vois.
+[00:37:25] Ouais, c'est ça. Ouais, exactement.
+[00:37:26] Ouais ouais, c'est très compliqué.
+[00:37:27] Ah, juré. Donc donc merci, mais il faut
+[00:37:28] pas refaire.
+[00:37:29] Non, pas voilà, exactement, pas refaire.
+[00:37:30] Donc s'il y a un incendie dans euh la
+[00:37:33] salle des serveurs ou un incendie, s'il
+[00:37:34] y a une inondation, ou une inondation
+[00:37:36] aussi, barrez-vous, voilà. Vous appelez
+[00:37:38] les pompiers ou quelqu'un, mais voilà,
+[00:37:39] vous gérez pas le truc.
+[00:37:40] C'est ça.
+[00:37:40] Enfin trop cool. Est-ce que tu as une
+[00:37:41] autre une dernière histoire ou que tu
+[00:37:42] peux penser ou
+[00:37:43] Euh, des anecdotes euh Ouais, alors ça
+[00:37:46] c'est plus c'est plus euh plus récent,
+[00:37:49] dans un peu dans le monde des startups
+[00:37:50] et pour et je pense qu'on l'a tous un
+[00:37:52] peu vécu, mais moi j'ai j'ai travaillé
+[00:37:53] pendant 6 ans pour une boîte qui
+[00:37:54] s'appelait Chauffeur Privé.
+[00:37:55] Ah, Chauffeur Privé, ouais.
+[00:37:56] Voilà, et qui était dans dans le domaine
+[00:37:57] du VTC et euh
+[00:37:59] et euh bah on a eu un peu, je sais pas
+[00:38:02] si vous vous rappelez, mais on il y a eu
+[00:38:03] une époque où on a rebrandé toutes les
+[00:38:05] cars, toutes les gares parisiennes euh
+[00:38:07] avec des affiches
+[00:38:08] Ah.
+[00:38:09] euh avec des slogans genre on peut pas
+[00:38:10] avoir l'Uber et l'argent du beurre.
+[00:38:12] Ouais.
+[00:38:12] Pour le le le le
+[00:38:13] Ah, la campagne de pub Chauffeur Privé.
+[00:38:15] Voilà, exactement, la campagne de pub.
+[00:38:16] Et à cette époque-là, moi je savais pas
+[00:38:18] du tout, moi je venais d'arriver dans la
+[00:38:19] boîte et donc on m'a demandé de refaire
+[00:38:21] l'application mobile, de de bosser
+[00:38:22] dessus à fond.
+[00:38:23] Et j'ai appris bien plus tard qu'en fait
+[00:38:25] la boîte avait euh grosso modo un mois
+[00:38:27] de cash. Et cette campagne de pub était
+[00:38:30] un peu le tu vois le
+[00:38:31] Le dernier coup de
+[00:38:31] le dernier coup à lancer, exactement,
+[00:38:33] avant que bah soit la boîte cartonne,
+[00:38:34] soit la boîte s'écroule. Bon, il se
+[00:38:35] trouve que
+[00:38:36] Dernier coup de collier, quoi. Soit elle
+[00:38:37] cartonne, soit elle cartonne, quoi.
+[00:38:39] Ouais, exactement. Et euh et ça a plutôt
+[00:38:40] bien euh ça a plutôt bien réussi, mais
+[00:38:42] euh
+[00:38:42] Ah ouais, sur un coup de
+[00:38:43] Ouais, sur un coup comme ça, sur un coup
+[00:38:44] de pub, ça ça a bien lancé là.
+[00:38:46] Sur un coup de
+[00:38:46] c'est foutu, foutu. On on met tout tout
+[00:38:48] sur le rouge. Tu as la loterie, quoi.
+[00:38:50] Exactement, ouais, ça Mais ça a
+[00:38:50] complètement marché et c'est une
+[00:38:52] histoire qu'on entend un peu plus
+[00:38:53] fréquemment euh
+[00:38:54] Euh alors souvent on le on le sait pas
+[00:38:56] au moment où ça se produit, mais euh
+[00:38:57] Donc toi, tu as rejoint une boîte qui
+[00:38:58] avait plus qu'un mois de cash quoi,
+[00:38:59] c'est ça ?
+[00:38:59] Ouais, exactement. Je ne savais pas et
+[00:39:01] je l'ai découvert bien après, mais euh
+[00:39:03] mais c'était plus
+[00:39:03] Ça, c'est à la russe. Tu sais,
+[00:39:04] bienvenue, ils te mettent une
+[00:39:06] une une médaille. En fait, le truc est
+[00:39:08] en train de couler, mais toi, tu savais
+[00:39:10] pas que tu viens dans le
+[00:39:11] Ouais, c'est ça. Mais ça, c'est...
+[00:39:13] c'est... Je pense que c'est... que ça
+[00:39:14] arrive à... Voilà, c'est arrivé à
+[00:39:15] beaucoup d'entre nous de... d'avoir des
+[00:39:16] cas comme ça où... où tu rejoins des
+[00:39:18] boîtes qui sont plutôt sur la fin, alors
+[00:39:19] que toi, tu as l'impression que c'est...
+[00:39:20] c'est... c'est en train de se lancer.
+[00:39:21] Nous, on a eu ça, des gens qui sont
+[00:39:22] arrivés le jour Il arrive à 9h30, à 10h,
+[00:39:26] Evan Spiegel qui dit on arrête. [rires]
+[00:39:29] Oui, parce que donc pour la petite
+[00:39:30] histoire, Zenly, donc rachetée par
+[00:39:32] Snapchat, mais ils ont un coup People
+[00:39:33] service pour une raison qui euh qui leur
+[00:39:35] appartient.
+[00:39:35] Ouais.
+[00:39:35] De merde.
+[00:39:36] Mais voilà, mais donc à 9h30 là qui
+[00:39:38] vient, il fait bienvenue dans la
+[00:39:39] Non, mais on savait pas, 9h 10h Holens
+[00:39:41] euh avec Evan Spiegel qui dit euh
+[00:39:44] Euh
+[00:39:46] C'est fini.
+[00:39:47] Hop, [raclement de gorge] hop and down.
+[00:39:49] C'est bon.
+[00:39:50] Oh, c'était sympa.
+[00:39:51] Ouais, c'était un peu c'était tard,
+[00:39:52] ouais.
+[00:39:53] 30 minutes géniales. [rires]
+[00:39:55] Bon. On va quand même manger
+[00:39:57] On va manger.
+[00:39:58] Non. Donc euh ouais, mais il y avait un
+[00:40:00] plan, enfin c'était pas immédiat quoi,
+[00:40:02] si ?
+[00:40:02] Ah, à l'américaine.
+[00:40:03] Ah, ça peut aller vite, ouais.
+[00:40:04] À l'américaine.
+[00:40:04] Et du coup, on a sorti la carte à la
+[00:40:06] française.
+[00:40:07] De [rires]
+[00:40:07] Ouais, c'est ça. Ça marche pas comme ça
+[00:40:10] chez nous.
+[00:40:11] Code du travail, tu sais comme ça.
+[00:40:12] Parce que c'était en mode bon bah Non,
+[00:40:13] je Non, je vais pas dire parce que j'ai
+[00:40:14] pas envie de machin, mais voilà.
+[00:40:16] Non, mais [rires] On peut imaginer que à
+[00:40:17] l'américaine, ça rebondit.
+[00:40:18] dire, un petit réalignement de manière
+[00:40:20] de procéder.
+[00:40:21] Voilà, c'est euh bon bah dans deux
+[00:40:22] semaines, c'est fini. Ah
+[00:40:25] Moi, j'ai connu ça pour le coup, pendant
+[00:40:26] le confinement. Euh deuxième semaine du
+[00:40:29] premier confinement là, quand tout le
+[00:40:30] monde est rentré chez soi.
+[00:40:31] Euh nous, au bout de la deuxième
+[00:40:32] semaine, on nous a annoncé qu'on allait
+[00:40:33] être licencié à la fin du confinement,
+[00:40:35] mais à cette époque-là, on imaginait que
+[00:40:36] la fin du confinement, c'était euh tu
+[00:40:38] vois, le mois de mars ou avril quoi,
+[00:40:39] c'est pas que c'était juin. Euh et donc
+[00:40:41] nous, on nous a demandé clairement de ne
+[00:40:43] pas dire Moi et nous, on avait Moi
+[00:40:45] j'avais à cette époque-là, il y avait
+[00:40:46] une tech de 140 personnes et on devait
+[00:40:48] pas leur dire que ils être licenciés euh
+[00:40:50] à la fin du confinement.
+[00:40:51] Ça ça c'est dur quand même, ça c'est
+[00:40:52] dur. Tu dois dire bonjour à tout le
+[00:40:54] monde le matin
+[00:40:54] Exactement.
+[00:40:55] et en fait toi tu sais que tout le monde
+[00:40:56] va partir.
+[00:40:56] Et donc en fait on a tenu 3 jours et au
+[00:40:58] bout de 3 jours on s'est dit c'est pas
+[00:40:59] possible, on est obligé de le dire aux
+[00:41:00] personnes, tu vois.
+[00:41:01] Ouais, j'ai un karma quoi.
+[00:41:01] Ouais ouais, c'est ça, exactement. Donc
+[00:41:03] on leur a dit mais c'est
+[00:41:04] Donc c'est vous qui avez été virés.
+[00:41:05] Non non, on a été virés comme tout le
+[00:41:07] monde hein, mais euh mais effectivement
+[00:41:08] ouais ça c'était c'était cette phase-là
+[00:41:10] est est plus compliquée ouais.
+[00:41:12] Non, c'est dur, c'est dur. Tu sais quand
+[00:41:13] tu sais que Après ça devient humain,
+[00:41:15] c'est une relation humaine. Tu vois il y
+[00:41:16] en a qui dit "Ah bah moi c'est trop
+[00:41:17] cool, ma peur des selles va bientôt
+[00:41:19] finir, je vais me marier, je vais
+[00:41:20] acheter une maison." Attends attends
+[00:41:22] Comment euh
+[00:41:23] Oui.
+[00:41:23] Euh comment, attends
+[00:41:23] Temporise un peu tes
+[00:41:28] Euh temporise. Avant, c'est deux
+[00:41:29] semaines avant ton voyage.
+[00:41:30] Voilà, c'est ça.
+[00:41:30] Ouais, avance ton voyage ou ou tout ça.
+[00:41:32] Ben écoute Jérôme, merci, merci
+[00:41:34] beaucoup, c'était vraiment cool. Et puis
+[00:41:36] on se dit à très bientôt, à une
+[00:41:36] prochaine.
+[00:41:37] marche, salut.
+[00:41:38] Salut.
+[00:41:39] Si vous voulez parler à d'autres CTO,
+[00:41:40] des ingénieurs, des entrepreneurs et si
+[00:41:42] vous voulez continuer la discussion sur
+[00:41:44] l'épisode en cours, vous pouvez vous
+[00:41:45] inscrire au Discord à la French. On a un
+[00:41:47] Discord dédié à la communauté. On est
+[00:41:49] déjà plus de 1500 à l'heure de l'épisode
+[00:41:51] et vous pouvez venir discuter, échanger,
+[00:41:53] partager vos projets en communauté et
+[00:41:55] une communauté d'entraide
+[00:41:56] principalement. Donc on vous attend dans
+[00:41:58] le Discord à la French, le lien
+[00:41:59] s'affiche à l'écran discord.gg/alafrench
+[00:42:02] et on se retrouve soit dans le Discord,
+[00:42:04] soit dans l'épisode dans lequel on
+[00:42:06] retourne tout de suite.
+[00:42:07] Et on continue notre épisode sur un CTO
+[00:42:09] ne devrait pas dire ça avec Adnan. Salut
+[00:42:11] Adnan.
+[00:42:11] Salut.
+[00:42:12] Salut.
+[00:42:12] Tu vas bien ?
+[00:42:13] Ça va très bien.
+[00:42:14] Ben écoute, déjà j'adore le nom de votre
+[00:42:15] boîte. C'est quoi Sherlock ?
+[00:42:16] Sherlock, alors à la base on faisait du
+[00:42:18] cadenas partagé pour vélo.
+[00:42:19] Sherlock.
+[00:42:20] Ah, excellent.
+[00:42:20] Cadenas partagé Sherlock.
+[00:42:21] Mais déjà rien que ça, c'est brillant.
+[00:42:23] Et et à force de galérer avec les
+[00:42:24] villes, on a pivoté, on fait de
+[00:42:26] l'assurance vélo uniquement maintenant.
+[00:42:27] Ah bah tu et bah et donc vous
+[00:42:29] investiguez comme Sherlock Sherlock
+[00:42:31] Holmes.
+[00:42:32] Euh ça rejoindra et puis on s'amusait
+[00:42:34] pour les produits à appeler des trucs
+[00:42:36] Watson, Microsoft et cetera. On s'amuse
+[00:42:39] sur la thématique.
+[00:42:40] Donc tu es CTO de Sherlock et toi, c'est
+[00:42:41] quoi l'histoire que tu as pas le droit
+[00:42:42] de raconter ? Enfin que tu as pas le
+[00:42:43] droit, que tu ne devrais pas raconter.
+[00:42:45] Que je devrais pas raconter. Alors j'ai
+[00:42:47] j'ai plusieurs anecdotes. Euh la
+[00:42:48] première, c'était dans une expérience
+[00:42:50] passée. Euh j'avais devs à peu près à
+[00:42:54] gérer avec un petit étage de de de
+[00:42:57] managers en dessous de moi et on se fait
+[00:42:58] tous convoquer dans le bureau du patron,
+[00:43:00] gentiment.
+[00:43:00] À 80.
+[00:43:01] Euh non non, les managers moins un et et
+[00:43:04] moi.
+[00:43:04] OK.
+[00:43:04] Et le patron nous annonce gentiment que
+[00:43:07] voilà, ça c'est euh tel gars, euh c'est
+[00:43:09] le nouveau CTO de la boîte.
+[00:43:12] Euh ça fait bizarre.
+[00:43:14] Ça fait bizarre.
+[00:43:15] Très solide.
+[00:43:16] Euh donc euh mes mes managers, ils
+[00:43:18] étaient là en mode mais non, mais ça va
+[00:43:20] pas le faire. Moi, j'étais euh genre
+[00:43:22] abasourdi.
+[00:43:24] Bon, au final euh je suis parti euh un
+[00:43:27] peu après, mais après quand même que le
+[00:43:29] CTO qu'il avait recruté, il l'ait
+[00:43:32] finalement dégagé. [rires]
+[00:43:34] Mais mais j'avoue euh
+[00:43:37] Donc c'est-à-dire en fait, ils le
+[00:43:38] dégagent et donc là, ils vont recompter
+[00:43:39] sur toi.
+[00:43:40] Bah là, il m'a dit tu veux rester,
+[00:43:42] machin. Je lui fais bah si tu es capable
+[00:43:43] de faire ça, euh je sais pas de quoi tu
+[00:43:45] es capable. Donc non, je vais pas rester
+[00:43:47] en fait. Puis il est revenu un an plus
+[00:43:49] tard pour me proposer beaucoup d'argent,
+[00:43:51] j'aurais peut-être dû accepter
+[00:43:52] d'ailleurs, [rires] euh en mode euh un
+[00:43:55] truc et il a fini par vendre sa boîte il
+[00:43:57] y a il y a 2 ans
+[00:43:58] En pièces.
+[00:43:59] une belle exit.
+[00:44:00] Ah bon, ça va, ça va.
+[00:44:01] Une très très belle exit parce qu'en
+[00:44:02] fait, je suis arrivé dans la boîte,
+[00:44:03] c'était du client lourd et du serveur
+[00:44:04] on-premise et euh contre son avis à lui,
+[00:44:08] on a bougé sur du SaaS et du Web et du
+[00:44:10] mobile.
+[00:44:11] Donc dans les années récentes. Donc euh
+[00:44:14] oui, ça a permis euh je pense qu'il
+[00:44:17] puisse vendre son truc au lieu que ça
+[00:44:18] meure. Donc euh
+[00:44:19] Donc il t'en doit une partie, quoi.
+[00:44:20] Il m'en doit une partie. Bon, il m'a
+[00:44:22] payé un déj. Bon, c'est c'est déjà ça.
+[00:44:24] Un déj, c'est sympa. Bon, ça dépend où
+[00:44:25] est le déj.
+[00:44:25] Ça dépend où. Ça dépend où.
+[00:44:25] Ah d'accord, donc [rires] ouais, donc tu
+[00:44:26] apprends que un nouveau CTO arrive
+[00:44:31] et et quand il s'en va, on te dit est-ce
+[00:44:32] que tu veux rester et tu fais Mic drop,
+[00:44:34] tu vois.
+[00:44:35] Ouais, c'est un peu ça. J'en ai une
+[00:44:37] deuxième un peu plus rigolote. Euh
+[00:44:40] j'avais au tout début de Sherlock,
+[00:44:41] j'avais recruté deux personnes. Alors ce
+[00:44:43] qui était rigolo, c'est qu'il y en avait
+[00:44:44] un qui était motivé de ouf et l'autre
+[00:44:47] pas du tout. Et en fait, les deux
+[00:44:49] étaient partis ensemble en Corée faire
+[00:44:51] une partie de leurs études et donc je me
+[00:44:52] suis servi de l'un pour convaincre le et
+[00:44:54] donc j'ai eu les deux. Et euh 3 mois, 4
+[00:44:57] mois plus tard dans le stage, euh il y
+[00:44:59] en a un qui vient me voir en mode "Ouais
+[00:45:01] mais moi mon stage, c'était sur de l'IA,
+[00:45:02] on n'a pas encore fait d'IA, ça ça te
+[00:45:04] dérange que je pipote le
+[00:45:07] Le test.
+[00:45:08] le Non le, comment ça, le rapport de
+[00:45:10] stage.
+[00:45:10] Le rapport de stage.
+[00:45:10] Je fais "Bah non, attends, il reste un
+[00:45:12] mois et demi, viens, on va faire un truc
+[00:45:13] rigolo." Et euh donc on s'est dit euh
+[00:45:16] par rapport à notre problématique, nous,
+[00:45:17] on s'installait sur les potelets qu'il y
+[00:45:18] avait sur les bords des routes et en
+[00:45:21] demandant aux villes, elles savaient pas
+[00:45:22] où ils étaient. Et on s'est dit "Bah
+[00:45:23] tiens, on va faire une IA qui détecte
+[00:45:24] les potelets euh partout dans la ville."
+[00:45:26] Et donc on a passé euh deux semaines à
+[00:45:29] labelliser des potelets euh et à scraper
+[00:45:32] des choses qu'on aurait pas dû scraper
+[00:45:34] pour euh détecter les potelets dans une
+[00:45:37] ville.
+[00:45:37] Et ce qui est rigolo, c'est que plus
+[00:45:39] tard, on a fait Paris. Enfin, on devait
+[00:45:41] faire Paris. Et Paris a ses données en
+[00:45:44] open data. Et on a comparé leurs données
+[00:45:46] en open data avec nos données.
+[00:45:49] Et on s'est aperçu que leurs données en
+[00:45:51] open data étaient fausses. Donc au
+[00:45:52] début, c'était bizarre. Donc je suis
+[00:45:53] allé vérifier sur place. Non, il y en a
+[00:45:56] un de moins. À un autre endroit. Non, il
+[00:45:58] y en a un de moins. À un autre endroit.
+[00:45:59] Non, il y en a un de moins. À un autre
+[00:46:01] endroit. Non, il y en a un de moins.
+[00:46:02] C'est bizarre, c'est à chaque fois un de
+[00:46:03] moins. Moi, j'ai quand même l'impression
+[00:46:05] que la mairie de Paris, elle se fait
+[00:46:06] entuber. Le promoteur, il dit "J'en
+[00:46:07] installe quatre mais il en met trois, il
+[00:46:09] en facture quatre."
+[00:46:10] Et ils ont fait ça à l'échelle de la
+[00:46:11] ville.
+[00:46:11] Ah ouais, non, incroyable, exceptionnel.
+[00:46:13] Oh, c'est bon.
+[00:46:14] Ça se dit ouais.
+[00:46:15] Ah non, ça s'est arrêté là euh ouais.
+[00:46:17] Ah, ah, ah.
+[00:46:17] Ah bon, on leur a remonté l'info [rires]
+[00:46:19] mais euh Ça s'est arrêté là. Jusqu'à
+[00:46:20] maintenant.
+[00:46:21] Jusqu'à maintenant.
+[00:46:22] Et tu l'as remonté l'info à la mairie de
+[00:46:23] Paris ?
+[00:46:24] Ah, on a remonté l'info mais on a jamais
+[00:46:25] eu de nouvelles euh Enfin après
+[00:46:27] Donc là, ça veut dire que il ça veut
+[00:46:29] dire Attends, attends, attends.
+[00:46:29] Hidalgo démission.
+[00:46:30] Parce que là, c'est fantastique. Ça veut
+[00:46:32] dire que là, si maintenant là Faites
+[00:46:34] l'exercice. [rires]
+[00:46:36] Nos auditeurs, nos chers auditeurs vont
+[00:46:37] sur le truc open data
+[00:46:39] Ouais.
+[00:46:39] et vont voir où est-ce qu'il y a des
+[00:46:41] potelets.
+[00:46:41] Ça a été corrigé, tu as vérifié que ça a
+[00:46:42] pas été corrigé depuis ? Je sais pas.
+[00:46:43] Non, j'ai pas vérifié. On
+[00:46:44] Ben écoute, tu sais quoi ? Dans les
+[00:46:46] commentaires, vous allez voir, on va
+[00:46:47] vérifier.
+[00:46:48] Soyez le bon nombre, soit il y en a un
+[00:46:50] de moins.
+[00:46:50] Soit il y en a un ?
+[00:46:51] Soit il y a le bon nombre, soit il y en
+[00:46:53] a un de moins.
+[00:46:53] Voilà. Et ben écoute Mais toujours tu tu
+[00:46:54] as a qu'il y en avait toujours un de
+[00:46:55] moins
+[00:46:55] C'est toujours Quand il y
+[00:46:56] en a un moins, c'est toujours un.
+[00:46:57] Et c'est jamais un de plus.
+[00:46:58] J'ai jamais vu un de plus.
+[00:46:59] Jamais deux de moins.
+[00:46:59] Mais on fait un dataset.
+[00:47:01] Bah, c'est pas
+[00:47:01] Tu vois, reporter versus réel.
+[00:47:03] Non, mais ça se trouve, c'est celui qui
+[00:47:03] C'est pas off by one error, non ?
+[00:47:05] Ouais, ça pourrait être, mais c'est
+[00:47:05] Ouais, enfin by one error facturé, donc
+[00:47:07] euh
+[00:47:07] Ouais, bah ça, on sait rien, c'est
+[00:47:08] peut-être pas facturé.
+[00:47:09] Ah ouais, vous comptez vous comptez à
+[00:47:10] partir donc on repart de moins deux.
+[00:47:11] Donc
+[00:47:11] donc c'est pour ça, du coup euh
+[00:47:14] D'accord, OK. Donc ouais, vous avez
+[00:47:16] trouvé le truc grâce à un stagiaire qui
+[00:47:17] avait pas fait d'IA et vous êtes allé
+[00:47:18] labelliser le truc.
+[00:47:19] Ouais ouais, après des des anecdotes,
+[00:47:21] j'en ai euh pas en tant que CTO
+[00:47:22] forcément, mais il y a une vingtaine
+[00:47:24] d'années à la BNP, on avait fait un test
+[00:47:26] de BCP.
+[00:47:28] Quelle bonne idée.
+[00:47:30] Euh la banque d'investissement est
+[00:47:32] repartie en deux heures. Ça va, c'est
+[00:47:34] long, mais ça va. La banque de détail en
+[00:47:37] France est repartie à la fin de la
+[00:47:38] journée. C'est long, mais ça va. La
+[00:47:40] banque de détail dans les marchés
+[00:47:41] émergents, ça a mis une semaine et
+[00:47:42] demie.
+[00:47:43] Ah ouais.
+[00:47:43] Et du coup, il y avait des gens dans des
+[00:47:45] pays africains qui m'appelaient en mode
+[00:47:46] on est le premier du mois, il y a des
+[00:47:48] gens avec des machettes devant les
+[00:47:49] bureaux de la banque, qu'est-ce que je
+[00:47:50] fais ?
+[00:47:51] Donc on s'est réuni
+[00:47:52] Ouais ouais, parce que il y a l'update
+[00:47:54] euh
+[00:47:55] Envoie-leur [rires] le correctif.
+[00:47:56] Dis-leur qu'il y a l'update Ubuntu euh
+[00:47:58] Bon, on a même fait passer des messages
+[00:47:59] dans les centres commerciaux au Maroc
+[00:48:01] pour dire les gars de BNP, ils marchent
+[00:48:02] pas. Donc c'était vraiment coupure
+[00:48:03] totale. Et en fait, on s'est on s'est vu
+[00:48:06] avec mon boss et on a dit bah écoute, on
+[00:48:08] va faire sur papier. Donc j'ai appelé
+[00:48:10] les gars un par un et je leur ai dit bah
+[00:48:11] tu prends un papier, tu prends un
+[00:48:12] crayon, tu notes combien d'argent tu as
+[00:48:14] donné à qui.
+[00:48:15] Waouh.
+[00:48:16] On s'est fait convoquer avec mon boss
+[00:48:18] après, on s'en est pris une cinglante.
+[00:48:20] Pas possible, vous êtes des fous, c'est
+[00:48:22] n'importe quoi et cetera. Bon, deux
+[00:48:25] semaines après, le système revient. Donc
+[00:48:26] on fait la réconciliation, on débite les
+[00:48:28] comptes et cetera. Il y a pas une
+[00:48:30] personne qui avait triché. Il y a pas
+[00:48:31] une personne qui avait demandé plus
+[00:48:33] d'argent que ce qu'il avait réellement
+[00:48:34] sur son compte.
+[00:48:35] Et c'était quoi la raison du down ?
+[00:48:37] Euh il y avait quelqu'un qui avait
+[00:48:39] appuyé sur le bouton FM200 à l'époque
+[00:48:41] dans la salle serveur, qui avait coupé
+[00:48:43] le courant. Ça fait descendre un gaz et
+[00:48:47] en gros bah c'est censé basculer sur un
+[00:48:49] site de secours, sauf que les bascules,
+[00:48:51] comme elles sont rarement testées
+[00:48:53] Bah, elles marchent pas.
+[00:48:53] bah elles marchent pas. Et bah, le
+[00:48:56] serveur, il a beau redémarrer, en fait
+[00:48:59] tous les services qu'il y a, surtout que
+[00:49:00] c'est c'est DSI euh euh
+[00:49:04] où tout le monde parle à tout le monde
+[00:49:05] et cetera, c'est c'est un enfer et plus
+[00:49:07] personne ne sait comment ça marche pour
+[00:49:08] euh pour euh la grosse majorité et c'est
+[00:49:10] compliqué.
+[00:49:11] Ah donc grosse grosse histoire. Bah
+[00:49:12] merci d'avoir raconté ça Adnan, merci
+[00:49:14] pour cette anecdote. Et voilà, espérant
+[00:49:15] que tu passes un bon Tech Rocks.
+[00:49:16] Avec plaisir. Merci Adnan.
+[00:49:17] Merci.
+[00:49:18] Merci.
+[00:49:18] Merci. Tchuss.
+[00:49:19] Et on continue à recevoir les meilleurs
+[00:49:20] CTO français à Tech Rocks et là on est
+[00:49:23] avec Marek. Salut Marek.
+[00:49:24] Salut Marek.
+[00:49:25] Salut Marek.
+[00:49:25] Salut. Tu vas bien ?
+[00:49:27] Oui. Je viens de prendre impressionnant
+[00:49:29] le setup, hein.
+[00:49:30] Le setup est.
+[00:49:30] La lumière, les caméras
+[00:49:31] Les lumières. Bon, tu es qui alors, tu
+[00:49:33] fais quoi [rires]
+[00:49:34] ?
+[00:49:34] Alors moi, je
+[00:49:35] Tu tu parles d'où
+[00:49:37] [souffle coupé] ?
+[00:49:37] Aujourd'hui, je suis field CTO chez
+[00:49:38] Teodo sur le l'off AIS DLC.
+[00:49:41] OK.
+[00:49:41] Donc j'accompagne mes clients à bosser
+[00:49:42] avec l'IA, grosso modo,
+[00:49:44] dans le [grognement] processus dev.
+[00:49:46] OK, d'accord Teodo. Belle très belle
+[00:49:48] ESN, enfin, je sais même plus, enfin il
+[00:49:51] y a il y a il y a différentes parties,
+[00:49:52] différents trucs, vraiment un un un
+[00:49:54] lingot français, c'est pas une pépite
+[00:49:55] quoi, tu sais c'est
+[00:49:57] Bah moi, j'aime bien, ça fait 16 ans que
+[00:49:58] je suis chez Teodo et je notamment euh
+[00:50:01] crée le l'entité mobile du groupe dont
+[00:50:03] j'étais CTO pendant euh plus de 10 ans.
+[00:50:05] OK. OK, ça marche. Alors, quelles sont
+[00:50:07] les anecdotes que tu n'aurais pas le
+[00:50:08] droit de dire mais exceptionnellement
+[00:50:10] que finalement tu vas révéler
+[00:50:11] immédiatement.
+[00:50:13] Alors la la première, c'est une anecdote
+[00:50:15] de dev.
+[00:50:16] Je sais qu'on est censé parler à CTO
+[00:50:18] mais
+[00:50:18] OK.
+[00:50:19] j'étais un tech lead en train de devenir
+[00:50:21] peut-être CTO un jour en mission chez un
+[00:50:24] client, une grande entreprise française
+[00:50:26] qui vend de la déco, de l'immobilier,
+[00:50:28] vous voyez un peu.
+[00:50:30] Auchan quoi.
+[00:50:31] Euh Pas Auchan. [souffle coupé]
+[00:50:33] [rires]
+[00:50:34] Et euh donc étant déjà un jeune dev tech
+[00:50:37] lead très confiant, j'intervenais sur
+[00:50:40] les parties les plus dur de la de du
+[00:50:42] logiciel euh parce que c'était un vieux
+[00:50:45] legacy PHP qui a démarré sur un serveur
+[00:50:48] qui était sous la table du patron et
+[00:50:50] cetera, vraiment l'histoire de dingue du
+[00:50:52] site web.
+[00:50:53] Et donc il y avait une euh un gros
+[00:50:55] fichier qui faisait partir les
+[00:50:56] commandes. Je sais pas, deux 3000
+[00:50:59] lignes, personne les comprenait,
+[00:51:00] personne voulait y toucher, fallait
+[00:51:03] Donc je m'y mets, je bosse pendant
+[00:51:04] quelques jours, et là, je vois une
+[00:51:06] petite fonction qui s'appelle petit util
+[00:51:08] qui s'appelle if is valid
+[00:51:11] avec le pointeur vers la commande.
+[00:51:12] Aïe aïe aïe aïe aïe aïe. Là, ça commence
+[00:51:14] très fort là.
+[00:51:15] Oh là là.
+[00:51:15] Tu sais que celle-là, elle elle tient
+[00:51:16] tout.
+[00:51:16] Elle tient tout le système.
+[00:51:18] Normalement is valid, bah c'est censé
+[00:51:20] être idempotent, c'est c'est juste un
+[00:51:22] checker, c'est juste un if. Moi, j'avais
+[00:51:24] déjà un validateur de commande qui était
+[00:51:26] écrit. Bam, je remplace.
+[00:51:29] Je continue.
+[00:51:31] Tu mets en prod, tu vas bouffer.
+[00:51:32] Allez.
+[00:51:33] Ça [rires] part en prod. Le lendemain
+[00:51:35] matin, euh le CTO de la boîte me dit
+[00:51:37] Marek, plus aucune commande part de
+[00:51:38] l'entrepôt.
+[00:51:40] Toutes les commandes qui sont arrivées
+[00:51:42] sur le site, elles sont bloquées quelque
+[00:51:43] part dans le système et la fonction qui
+[00:51:45] faisait la moulinette pour faire partir
+[00:51:48] les commandes des entrepôts, elle se
+[00:51:49] déclenche pas. Bon, alors, regardez ce
+[00:51:51] que fait is valid. Donc is valid a en
+[00:51:52] effet sept sous lignes. Et la dernière
+[00:51:55] ligne de is valid, c'est celle qui
+[00:51:57] renvoie les commandes des entrepôts.
+[00:52:00] Donc j'ai cassé pendant euh du coup 6
+[00:52:03] heures, elle avait un side effect de
+[00:52:04] ouf.
+[00:52:04] Ah, elle avait un side effect.
+[00:52:04] Ah, OK, le
+[00:52:05] Pendant à peu près 6 heures, il y avait
+[00:52:06] plus aucune aucune commande du site
+[00:52:08] internet qui était un des plus gros
+[00:52:10] sites e-commerce de l'époque en France.
+[00:52:12] Ne partait pas.
+[00:52:13] Très solide, très solide.
+[00:52:14] Donc à cause de mon refactoring.
+[00:52:15] Et donc c'est pour ça que j'ai jamais
+[00:52:16] reçu
+[00:52:17] Alors du coup
+[00:52:17] Non, je suis pas d'accord. À cause de la
+[00:52:19] fonction qui fait pas ce qu'elle dit.
+[00:52:20] Ouais.
+[00:52:20] Mais non, mais arrête.
+[00:52:21] Mais non. Attends, mais c'est pas
+[00:52:22] possible. Une fonction is valid, elle
+[00:52:23] doit elle normalement elle doit rien
+[00:52:24] faire, elle te dit juste c'est valide ou
+[00:52:25] pas.
+[00:52:25] Oui, oui.
+[00:52:26] Alors ça, c'est comme ça, c'est c'est un
+[00:52:28] très bel exemple et bravo de le dire,
+[00:52:29] parce que c'est comme ça que tu apprends
+[00:52:30] un peu l'humilité. Tu sais, quand tu es
+[00:52:32] genre full patate, full stamina, en mode
+[00:52:34] tout est beau, tout est tout est
+[00:52:36] structuré, tout devrait, et la réalité
+[00:52:38] te rattrape, tu vois.
+[00:52:39] La seule
+[00:52:39] Les les la les deux choses difficiles en
+[00:52:41] informatique, c'est nommer les choses et
+[00:52:43] la cohérence de cache.
+[00:52:44] Et la troisième, c'est off by one.
+[00:52:46] Et off by one errors.
+[00:52:48] Ouais, mais off by one c'était
+[00:52:49] c'était du bon dommage
+[00:52:50] Parce que la blague, c'est Non, parce
+[00:52:52] que is valid, ça veut juste dire que tu
+[00:52:54] c'est valide, mais en fait, normalement,
+[00:52:56] tu fais rien quoi, c'est juste un truc
+[00:52:57] qui
+[00:52:58] qui qui a un checker quoi, c'est pas un
+[00:52:59] actionnaire.
+[00:52:59] Ouais, mais je te disais, ça doit être
+[00:53:00] idempotent, c'est juste Donc OK, donc
+[00:53:03] euh si vous avez eu 6 heures de retard
+[00:53:04] sur un meuble, voilà, c'est à cause
+[00:53:06] d'une fonction isValidate.
+[00:53:07] Non mais là sur les, sur les trucs de
+[00:53:09] daron, de toute façon, il y a et il y a
+[00:53:11] ça aussi, hein, parce que c'est aussi un
+[00:53:12] truc d'humilité. Parce que tu vois, les
+[00:53:13] ingénieurs qu'ont eu à gérer de la prod
+[00:53:16] et ceux qui n'ont pas encore eu à gérer
+[00:53:17] de la prod ou simplement par leur
+[00:53:19] métier, ils sont pas forcément... Quand
+[00:53:20] je parle de prod, je parle pas de, je
+[00:53:22] sais pas, une app iOS, hein, je te parle
+[00:53:23] d'un truc.
+[00:53:24] Qui a des liens dans le monde physique
+[00:53:25] quoi.
+[00:53:26] Ouais ouais, c'est-à-dire que que quand
+[00:53:27] c'est quand c'est down, c'est down.
+[00:53:28] Des chauffeurs, des fluides, des trucs
+[00:53:30] quoi.
+[00:53:30] C'est ça. Voilà, et bah je peux te dire
+[00:53:32] que ça t'apprend euh deux trois choses
+[00:53:33] là sur la vie qui sont euh et puis le
+[00:53:35] stressomètre à 13000.
+[00:53:36] Parce que quand ça marche plus, ça
+[00:53:37] marche plus. Tu vois.
+[00:53:38] Et puis euh du code legacy.
+[00:53:40] Et le
+[00:53:41] Et du code legacy. Parce que si t'as pas
+[00:53:43] connu toucher au code legacy, tu vois
+[00:53:45] pas les les legacy que tu es en train de
+[00:53:46] produire toi-même.
+[00:53:48] Ah.
+[00:53:48] Ça c'est un c'est un truc ça euh en
+[00:53:50] souvent, ça met à peu près euh la dette,
+[00:53:53] elle met à peu près entre un an et demi
+[00:53:54] et deux ans à venir taper à la porte.
+[00:53:56] C'est pour ça que les types ils arrivent
+[00:53:57] et on dit tiens, plus 10k ailleurs ou
+[00:54:00] gérer ta dette. Bah [rires] tu imagines
+[00:54:02] bien qu'ils se tirent.
+[00:54:03] Mais d'ailleurs les huissiers, ils
+[00:54:05] mettent aussi un 18 à 24 mois avant de
+[00:54:06] venir [rires] taper quand t'as une dette
+[00:54:07] hein. Tu vois donc finalement
+[00:54:09] Une dette, c'est une dette.
+[00:54:10] Une dette, c'est une dette.
+[00:54:10] Euh pire que la dette euh de code hein,
+[00:54:12] c'est la dette d'architecture hein.
+[00:54:14] Oui. Bien sûr.
+[00:54:15] Où t'as où t'as des trucs ingérables à
+[00:54:17] Mais comme j'ai dans une boîte, t'as
+[00:54:19] deux trucs que tu veux jamais fixer, la
+[00:54:21] culture et le dag, c'est-à-dire le
+[00:54:23] graphe de dépendance. Quand c'est mal
+[00:54:24] architecturé,
+[00:54:26] passé un moment, c'est forever. Tu vois.
+[00:54:29] Eh ben écoute, des grands enseignements.
+[00:54:30] Est-ce que t'as une autre histoire à
+[00:54:31] nous raconter.
+[00:54:33] Ah j'ai une j'ai une autre histoire.
+[00:54:34] Ah j'ai une histoire.
+[00:54:36] Ah j'ai une histoire.
+[00:54:37] Plus de CTO maintenant.
+[00:54:38] Comment ?
+[00:54:39] Plus de CTO maintenant.
+[00:54:41] Euh ce qu'il faut savoir c'est qu'un CTO
+[00:54:43] dans une boîte de service, on fait
+[00:54:45] beaucoup de vente. On fait énormément du
+[00:54:47] facing client, il y a bien évidemment
+[00:54:48] gestion des équipes, toute la partie
+[00:54:50] leadership technique, mais aussi la
+[00:54:52] vente.
+[00:54:54] Et donc à un moment euh pour ma boîte,
+[00:54:56] Theodo mobile de l'époque, euh je me
+[00:54:58] retrouve à discuter avec un CTO d'un
+[00:55:01] super beau projet, vraiment un des
+[00:55:02] meilleurs projets qu'on a
+[00:55:04] qu'on a pu faire, une appli médicale qui
+[00:55:06] sert à accélérer la recherche pour des
+[00:55:08] maladies euh neurodégénératives.
+[00:55:11] Super projet, on est vraiment hyper
+[00:55:13] embarqués. En plus du point de vue
+[00:55:15] business, c'est hyper intéressant. C'est
+[00:55:16] un gros projet pour nous.
+[00:55:18] Un projet mobile. Donc pression
+[00:55:20] maximale. Et euh l'idée, c'était de
+[00:55:23] capter les données de santé du patient
+[00:55:24] grâce aux capteurs du téléphone. C'est
+[00:55:26] une app mobile.
+[00:55:28] Donc on s'est dit, bon allez, il faut
+[00:55:30] récupérer les data, il faut calculer euh
+[00:55:32] récupérer vraiment tous les capteurs et
+[00:55:33] un tous les capteurs et ensuite renvoyer
+[00:55:35] la data sur un serveur pour faire des
+[00:55:36] calculs du ML là-dessus et cetera.
+[00:55:40] Je me retrouve en rendez-vous. Première
+[00:55:42] question de mon client, super
+[00:55:43] architecture, tout est validé et cetera.
+[00:55:45] Et la volumétrie des données. Alors,
+[00:55:47] j'ai tous les capteurs du téléphone,
+[00:55:49] j'ai une fréquence de 60 hertz, je dois
+[00:55:51] tout renvoyer.
+[00:55:52] [rires]
+[00:55:53] Facile. 700 Mo par heure sur en 5 G.
+[00:55:56] J'ai même absolument pas réfléchi à la
+[00:55:58] question.
+[00:55:59] Et j'étais comme ça en train de me dire
+[00:56:01] mince, je suis en train de louper la
+[00:56:04] vente de mon plus beau projet dans
+[00:56:06] l'histoire.
+[00:56:08] Ce qui m'a sauvé. J'ai à côté dans
+[00:56:10] l'équipe, j'avais mon CTO euh notre CTO
+[00:56:13] Dataia. Un gars génial, mathématicien et
+[00:56:17] docteur en maths.
+[00:56:20] Il regarde moi, il regarde le client, il
+[00:56:21] dit bon, c'est facile. Et il commence à
+[00:56:23] calculer à voix haute toute la
+[00:56:25] volumétrie des données avec des
+[00:56:26] hypothèses de qu'est-ce qui renvoie
+[00:56:27] chaque capteur pour prouver que au
+[00:56:29] final, il y a aucun problème.
+[00:56:31] Donc
+[00:56:31] Ce qui est beau, c'est que
+[00:56:32] Donc mon collègue data m'a sauvé la
+[00:56:34] Ce qui est beau, c'est [rires] que bon
+[00:56:35] déjà, il y a il y a plusieurs
+[00:56:36] dimensions, c'est que là où ça va péter
+[00:56:38] parce que le gars se dit mais en fait,
+[00:56:40] ils ont pas pensé à ça, quelle bande de
+[00:56:42] tocards. L'autre, il sort en disant j'ai
+[00:56:44] un cerveau, je le fais de tête. Et en
+[00:56:46] plus, il injecte. En fait, on l'a pas
+[00:56:48] fait parce que c'est pas parce qu'on
+[00:56:49] était des tocards, c'est parce qu'il y
+[00:56:50] avait pas besoin.
+[00:56:51] Tu [rires] vois. Du coup, ah
+[00:56:54] En fait, ce
+[00:56:55] Je peux bien vous afficher le
+[00:56:56] raisonnement, mais euh
+[00:56:56] Mais bon euh Vous avez besoin vous avez
+[00:56:58] besoin qu'on vous l'écrive ou
+[00:56:59] Ah Oh bah si vous voulez.
+[00:57:00] Blagues à part, ils ont le problème avec
+[00:57:02] le Linky. Tu sais, quand ils ont
+[00:57:04] commencé à faire le Linky, euh bah ils
+[00:57:06] se sont rendu compte que il y avait à à,
+[00:57:08] à la fin, il y avait 20 millions de
+[00:57:09] Lyncée, et il voulait récupérer la la
+[00:57:12] [rires]
+[00:57:13] la la consommation et plein d'autres
+[00:57:15] choses instantanée, euh plusieurs fois
+[00:57:18] par seconde, sur 20 millions de Lyncée.
+[00:57:20] Oh, ça va.
+[00:57:21] Et bah en fait, ça fait quand même
+[00:57:22] beaucoup beaucoup de chiffres.
+[00:57:23] Ouais, ça fait beaucoup de chiffres.
+[00:57:24] Alors, on parle de la prod, finalement,
+[00:57:26] la data, c'est l'expérience de la prod
+[00:57:27] aussi, tu tu as dit tout à l'heure,
+[00:57:29] hein.
+[00:57:30] Alors, tu peux juste pas avoir de data
+[00:57:31] comme ça, il y a rien à stocker.
+[00:57:32] Pas de prod, pas de data, c'est c'est la
+[00:57:34] règle de la
+[00:57:36] C'est voilà.
+[00:57:36] Pas de [rires] pas de data, pas de data,
+[00:57:38] pas de problèmes.
+[00:57:39] Voilà. Que d'époque. Voilà.
+[00:57:41] Quelle époque. C'est joli ça.
+[00:57:44] Non, tu as dit que d'époque.
+[00:57:44] J'ai dit que d'époque, mais quelle
+[00:57:45] époque, ça fonctionne aussi, hein.
+[00:57:46] Ah, que d'époque. Mais quelle époque,
+[00:57:47] quelle époque ça marche. Quelle époque
+[00:57:49] avec euh CH.
+[00:57:50] Quelle époque avec oui, CH. Bien sûr,
+[00:57:52] bien sûr, bien sûr. Merci beaucoup
+[00:57:53] Marex, merci pour euh avoir révélé ces
+[00:57:55] deux histoires.
+[00:57:57] Et maintenant, on reçoit Céline. Salut
+[00:57:59] Céline. Salut Céline.
+[00:58:00] Salut, bonjour. Merci pour Oui, merci
+[00:58:02] pour l'invitation.
+[00:58:03] Tu vas bien ? Céline a une extinction de
+[00:58:04] voix, mais voilà, elle va quand même
+[00:58:05] essayer de nous révéler euh [rires]
+[00:58:08] euh des trucs cool. Ben écoute, toi tu
+[00:58:09] tu es CTO de
+[00:58:11] J'ai quitté Lemonway récemment.
+[00:58:13] Donc tu étais l'ex CTO de Lemonway.
+[00:58:14] Ex CTO de Lemonway et avant, j'ai fait
+[00:58:16] aussi d'autres boîtes. Euh j'ai j'étais
+[00:58:18] chez Before Bank,
+[00:58:19] Ouais.
+[00:58:19] Vision, une start-up dans l'IA.
+[00:58:21] J'étais euh aussi chez euh Mangopay
+[00:58:23] Mangopay
+[00:58:24] Il y a un peu plus de 2 ans. Et euh et
+[00:58:27] donc là, c'est jusqu'à 2019. Et ensuite,
+[00:58:28] j'avais fait deux entreprises, l'équipe
+[00:58:31] pendant 8 ans et demi. Euh donc rien à
+[00:58:33] voir. Et encore rien à voir chez
+[00:58:35] DatanSystem au début de ma carrière.
+[00:58:36] Ouais, parce que l'équipe, enfin, tu as
+[00:58:38] fait beaucoup de paiements. Et les
+[00:58:39] médias, ils galèrent sur le paiement,
+[00:58:40] donc euh je suis d'accord que c'est pas
+[00:58:42] du tout la même chose. Non, je
+[00:58:43] plaisante. Écoute, toi, c'est quoi
+[00:58:45] l'histoire euh les histoires que tu peux
+[00:58:46] ou que tu ne devrais pas nous raconter.
+[00:58:48] Alors, il y a plein d'histoires autour
+[00:58:50] du recrutement, par exemple.
+[00:58:51] Ah bah vas-y, ça ça croque, ça croque
+[00:58:52] là, c'est bon ça.
+[00:58:53] À la fois euh voilà des candidats,
+[00:58:55] candidates que j'ai reçues euh et aussi
+[00:58:58] des fois des des questions que je pose.
+[00:59:00] Euh alors, je vais je vais pas donner
+[00:59:02] euh les dates ni de noms, voilà, on
+[00:59:03] Non non, bien sûr.
+[00:59:05] Euh mais je crois qu'il y a une histoire
+[00:59:07] qui m'a marqué. Euh j'avais recruté
+[00:59:09] quelqu'un, donc ça, ça s'est a vu
+[00:59:10] pendant l'entretien. Donc euh la
+[00:59:11] personne fait son onboarding. Et puis
+[00:59:14] euh en fait au bout d'une semaine, je me
+[00:59:16] dis mais c'est pas possible, à chaque
+[00:59:17] fois que cette personne passe à côté
+[00:59:19] d'un ordinateur, ça commence à bugger.
+[00:59:21] Euh [rires] cette personne a toujours
+[00:59:22] des problèmes avec son propre laptop.
+[00:59:24] Euh et tu sais, c'est ces histoires de
+[00:59:27] magnétisme, on y croit pas trop mais je
+[00:59:28] pense qu'il y a quelque chose comme ça.
+[00:59:29] C'est Magnéto, quoi. Il arrive et en
+[00:59:31] fait tout tout tous les trucs
+[00:59:32] magnétiques autour pète, quoi.
+[00:59:33] Voilà, j'avais envie de dire mais il
+[00:59:35] faut en fait faut pas faire de
+[00:59:36] l'informatique parce que ça marche pas.
+[00:59:37] Mais genre il passait à côté et c'est
+[00:59:39] tout ce qu'il touchait euh ça cassait,
+[00:59:40] quoi.
+[00:59:41] Oui, ouais. Bah euh c'était pas noir ou
+[00:59:43] blanc, tu vois, mais il y a il y a quand
+[00:59:44] même un faisceau qui faisait que ouais,
+[00:59:46] il y a des il y a des écrans qui qui
+[00:59:47] buggaient ou les les ordis.
+[00:59:49] Des écrans.
+[00:59:50] C'est le chat noir. En fait, il avait
+[00:59:51] une clé USB dans sa Ouais, [rires] c'est
+[00:59:52] clair qu'il se balade avec son aimant,
+[00:59:54] en fait.
+[00:59:55] C'est Moi, je je sais pas. Donc euh
+[00:59:58] alors de mémoire, c'était une mission,
+[00:59:59] on a j'ai mis fin à la mission en fait,
+[01:00:00] c'était
+[01:00:01] [rires]
+[01:00:02] Ah oui, quand même.
+[01:00:03] Ah oui, ouais.
+[01:00:03] Oui, oui, oui, oui, ça marche pas.
+[01:00:04] C'est peut-être un mec envoyé par des
+[01:00:05] réparateurs de PC, tu vois. [rires] Un
+[01:00:07] mec qui vient, tu vois, il vient tout un
+[01:00:08] saboteur.
+[01:00:09] Peut-être.
+[01:00:09] Ah bah maintenant, tu sais euh post
+[01:00:11] Jensen, tu peux tout envisager, hein. Ah
+[01:00:12] bah euh attention, hein. Tout est Tout
+[01:00:16] est possible.
+[01:00:16] On a eu l'espion, donc c'est
+[01:00:17] Donc le chat noir, le chat noir, le gros
+[01:00:19] chat noir, quoi.
+[01:00:19] Ouais, le chat noir, le chat noir.
+[01:00:19] Mais comment tu gères ça?
+[01:00:22] Bah, c'est vrai que c'est [rires]
+[01:00:23] c'est pas évident. Alors, je me souviens
+[01:00:24] plus exactement euh comment j'ai tourné
+[01:00:26] mais tu vois, comme c'était une mission,
+[01:00:28] bon j'ai euh
+[01:00:29] Tu as dit bah en fait le client est pas
+[01:00:30] content.
+[01:00:31] Oui. Oui, enfin moi en tant que cliente,
+[01:00:32] en fait ça convient pas et euh on va
+[01:00:34] chercher notre personne.
+[01:00:35] OK.
+[01:00:35] Tu tu me dis excuse-moi mais tu as une
+[01:00:37] Jonas, quoi. C'est pas pour toi ça.
+[01:00:40] Mais on dans le respect, bien sûr.
+[01:00:41] Touche tes cinq ordinateurs. [rires]
+[01:00:44] Il y a un Windows, un Linux, un Mac.
+[01:00:46] C'est pour voir, tu vois bien qu'il y a
+[01:00:48] un problème. Allez, tu dégages. [rires]
+[01:00:52] Cool.
+[01:00:52] Non, c'est fantastique.
+[01:00:53] J'en ai d'autres, alors pas du tout dans
+[01:00:54] le même style, mais d'autres qui ont
+[01:00:55] vraiment la confiance en entretien. Et
+[01:00:57] euh
+[01:00:59] il y en a un, enfin c'était limite, il
+[01:01:01] mettait ses pieds sur la table, tu vois,
+[01:01:03] le dossier euh bien en arrière et euh
+[01:01:06] enfin complètement confiant. Alors lui,
+[01:01:09] on l'a pris. Parce que j'étais avec euh
+[01:01:11] [rires]
+[01:01:13] Non, mais en fait on a on a fait un
+[01:01:14] binôme bah moi en tant que manager
+[01:01:16] d'équipe.
+[01:01:16] Avec une table. On a fait un binôme avec
+[01:01:17] une table.
+[01:01:18] Non, mais on on passait l'entretien en
+[01:01:19] binôme, moi en tant que manager et puis
+[01:01:21] j'avais une personne euh technique. Et
+[01:01:23] euh et mon collègue me dit non non, mais
+[01:01:25] il est vraiment super bon, faut vraiment
+[01:01:27] le prendre.
+[01:01:29] Je dis bah j'hésite un peu, mais bon OK,
+[01:01:30] de toute façon il va travailler avec toi
+[01:01:32] donc euh c'est allons-y. Mais c'est vrai
+[01:01:34] que au final tu tu vois que le le gars
+[01:01:37] il était déjà à son max hein pendant
+[01:01:38] l'entretien donc bah il a pris ses
+[01:01:40] aises, il était euh un peu difficile à
+[01:01:43] gérer, tu vois. Euh après donc euh il y
+[01:01:46] a un moment ça s'est terminé, mais ça
+[01:01:47] dure un moment.
+[01:01:48] Ouais.
+[01:01:49] Donc au début de remettre un peu le
+[01:01:50] l'ego dans le groupe pour le groupe, au
+[01:01:52] nom du groupe et pas le l'individu un
+[01:01:54] peu brillant, mais
+[01:01:55] Ouais ouais, oui oui c'est ça. Donc ça
+[01:01:56] ça m'a servi de leçon parce que par la
+[01:01:58] suite je fais je fais attention, tu vois
+[01:01:59] quelqu'un qui a qui a trop d'ego ou qui
+[01:02:01] a un un caractère euh qui va être
+[01:02:04] compliqué d'intégrer dans le collectif.
+[01:02:06] Il il avait quel âge à peu près? Enfin
+[01:02:07] combien d'années d'expérience?
+[01:02:09] Ah euh ouais, je pense qu'il avait au
+[01:02:12] moins 10 15 ans d'expérience euh
+[01:02:13] OK, parce que moi moi tu vois j'ai vu
+[01:02:14] des trucs comme ça des des gars qui
+[01:02:16] sortent d'école et franchement en
+[01:02:18] entretien ils sont
+[01:02:20] ils se croient vraiment hyper
+[01:02:21] bons et cetera et puis bon
+[01:02:22] Ouais, ils ont raison, ils ont raison.
+[01:02:24] Bon, tu les calmes
+[01:02:24] Il y a un combo other de leur dire ouais
+[01:02:26] ouais, bien sûr.
+[01:02:27] Oui, oui oui.
+[01:02:28] Mais 15 ans d'expérience comme ça.
+[01:02:29] Et faite de Dunning-Kruger, tu vois le
+[01:02:30] mec il justement il croit que il est
+[01:02:31] extrêmement bon et justement.
+[01:02:32] Mais peut-être il est, c'est même pas
+[01:02:34] peut-être, je pense qu'il était vraiment
+[01:02:35] très bon techniquement, mais c'est juste
+[01:02:37] tu vois quand tu es intégré à une équipe
+[01:02:39] et que il y a pas que tes idées qui qui
+[01:02:40] passent, c'est un peu compliqué ouais.
+[01:02:42] c'est vrai que c'est c'est un truc,
+[01:02:44] c'est une erreur euh que j'ai eu la
+[01:02:45] chance de faire plutôt dans ma carrière.
+[01:02:47] C'est-à-dire je n'ai pas, en tout cas à
+[01:02:49] ce jour, je n'ai pas trouvé de cas où
+[01:02:51] embaucher comme on appelle ça en anglais
+[01:02:53] le genius asshole, tu vois.
+[01:02:55] C'est là où la diva si tu veux. De cas
+[01:02:58] où ça valait le coup. Ça ne vaut jamais
+[01:03:00] le coup, tu le payes toujours très cher
+[01:03:02] et comme je dis toujours c'est le groupe
+[01:03:04] prévaut peu importe le skill set, c'est
+[01:03:06] le groupe d'abord. S'il y a pas le
+[01:03:07] groupe
+[01:03:08] Il y a
+[01:03:08] Il y a pas ça ça ne marche pas, il y a
+[01:03:10] pas de boîte. Ah
+[01:03:11] Il y a une exception Non, [rires]
+[01:03:14] justement justement pas. Il Il une
+[01:03:15] exception à ça, c'est quand tu as une
+[01:03:16] mission déterminée avec un début, une
+[01:03:18] fin et il est tout seul. Oui, voilà,
+[01:03:19] c'est ça, mais c'est quand même pas de
+[01:03:21] groupe, quoi. Tu as tu as un outcome, il
+[01:03:22] faut sortir un outcome.
+[01:03:23] Ouais, mais ça c'est ça ça c'est hyper
+[01:03:24] rare parce que l'outcome, il s'intègre
+[01:03:26] dans quelque chose, donc tu as toujours
+[01:03:27] une interface.
+[01:03:28] C'est hyper rare. Non, mais c'est pas Tu
+[01:03:29] vois, par exemple, moi, j'ai eu le cas
+[01:03:30] une fois où il fallait donc migrer
+[01:03:32] quelque chose. À la fin, soit c'est
+[01:03:33] migré, soit c'est pas migré, quoi. Tu tu
+[01:03:34] fais
+[01:03:35] Ah oui, d'accord.
+[01:03:35] Et donc en fait, il était tout seul.
+[01:03:37] Oui,
+[01:03:37] Hmm.
+[01:03:37] Tu compartimentalises et puis terminé.
+[01:03:39] Tu compartimentalises, tu avais une
+[01:03:40] autre équipe qui écrivait les tests et
+[01:03:41] si les tests passaient, après, de toute
+[01:03:43] façon, le code, tu le jettes, quoi.
+[01:03:44] Hmm, d'accord. Ah oui, d'accord, OK, OK.
+[01:03:46] Mais donc voilà, et le mec, il a fait
+[01:03:48] une migration en 4 mois ce que le le
+[01:03:52] client final pensait que ça prendrait 48
+[01:03:54] mois et il l'a fait en 4 mois.
+[01:03:56] Il a été payé une fortune et à la fin,
+[01:03:57] on lui a dit, on a plus de mission pour
+[01:03:59] toi.
+[01:03:59] Il s'appelait Claude Astral. Tu vois, tu
+[01:04:00] imagines [rires] quand même.
+[01:04:01] Non, c'était avant Claude, ouais,
+[01:04:02] c'était avant Claude. Mais le code est
+[01:04:04] Il s'appelait peut-être Claude,
+[01:04:05] d'ailleurs, juste Claude.
+[01:04:06] Jean-Claude.
+[01:04:07] Jean Est-ce que Ouais,
+[01:04:08] Non non, mais effectivement, une autre
+[01:04:10] expérience, euh bah quelqu'un qui Alors,
+[01:04:13] c'était pas le même, s'il avait pas méga
+[01:04:14] confiance, mais il était insupportable
+[01:04:16] avec les autres en collectif.
+[01:04:17] Et en fait, on l'a mis sur un projet à
+[01:04:19] part, voilà, de migration et ça s'est
+[01:04:21] super bien passé parce qu'il était tout
+[01:04:22] seul.
+[01:04:23] Ouais, ou de projet de R&D, de
+[01:04:24] faisabilité, tu vois. Mais donc
+[01:04:25] Ouais, même là, parce que tu as quand
+[01:04:26] même.
+[01:04:27] Ouais, voilà, c'est ça, c'est, c'est
+[01:04:29] vraiment. Mais en tout cas, so far, j'ai
+[01:04:30] jamais vu le le cas où, on va dire, dans
+[01:04:33] un temps euh moyen, c'est-à-dire 6 mois
+[01:04:35] quoi, plus, ça valait le coup; ça
+[01:04:38] revient toujours à te manger.
+[01:04:38] Ouais, non mais en CDI, avec des
+[01:04:40] contraintes pour euh potentiellement
+[01:04:42] arrêter le contrat et tout, là, ça peut
+[01:04:43] être très chiant.
+[01:04:43] Non, après, non, après, cela dit, moi
+[01:04:45] aussi mon expérience, c'est que c'est
+[01:04:47] pas euh, comment dire, c'est pas euh tu
+[01:04:50] prends, tu prends pas. Tu peux prendre
+[01:04:51] des gens comme ça qui ont ce biais-là et
+[01:04:54] c'est bien d'avoir des gens qui ont ce
+[01:04:55] biais-là, attention, hein. Mais il faut
+[01:04:57] mettre l'environnement autour où, tu
+[01:04:59] vois, il faut
+[01:05:00] il faut, on va dire, former la tôle,
+[01:05:02] quoi.
+[01:05:02] Mais nous nous, on
+[01:05:03] Et si tu formes la tôle, ça se passe
+[01:05:04] bien.
+[01:05:05] Je le citerai pas, mais on en connaît un
+[01:05:06] qui était un peu le le tenex engineer,
+[01:05:08] tu vois, l'ingénieur tenex qui,
+[01:05:10] soi-disant, valait mieux que les autres
+[01:05:11] et qui et qui faisait chier ses équipes
+[01:05:13] à mort et, tu vois, qui pourrissait
+[01:05:14] l'ambiance.
+[01:05:15] Assis à sa gauche.
+[01:05:15] Et ben 10 ans après, il est CTO. [rires]
+[01:05:18] Et je sais, en ayant discuté avec lui,
+[01:05:19] qu' il regrette son comportement de
+[01:05:21] l'époque parce que maintenant il en a
+[01:05:22] aussi des comme ça.
+[01:05:23] Non, est-ce que c'est pas le propre
+[01:05:24] C'est pour ça que je te dis, moi je je
+[01:05:25] j'incombe pas la personne parce que
+[01:05:28] c'est un peu le propre aussi, voilà, tu
+[01:05:30] as la tu es dans la tu es dans ta
+[01:05:31] vingtaine, tu es full stamina.
+[01:05:33] Tu vois, tout est facile, tout est
+[01:05:35] surtout, tout est carré et puis c'est à
+[01:05:36] l'environnement de te dire non. Ouais,
+[01:05:39] non. En gros, il faut un village pour
+[01:05:40] faire un développeur, c'est un peu ce
+[01:05:41] que tu dis, quoi. C'est beau, c'est
+[01:05:42] beau.
+[01:05:43] C'est beau. Est-ce que tu as une petite
+[01:05:45] histoire encore à nous raconter ou
+[01:05:47] Euh, j'aimerais bien parler de la de la
+[01:05:49] prise de référence. Euh
+[01:05:51] Vas-y. Ah, c'est cool, ça.
+[01:05:51] Alors, en général, moi, je suis pas trop
+[01:05:53] pour la prise de référence parce que,
+[01:05:55] euh, soit tu vas tomber sur, euh, bah
+[01:05:58] l'ami, euh, de la personne, donc il va
+[01:06:01] dire que que des choses bien, soit c'est
+[01:06:03] ça s'est peut-être mal passé, mais la
+[01:06:04] personne, elle veut pas le reprendre.
+[01:06:05] Donc euh en fait, elle va elle va y
+[01:06:08] aller dans dans le positif. C'est c'est
+[01:06:10] toujours un petit peu délicat. Et euh,
+[01:06:12] et aussi, j'ai, j'ai, j'ai un cas: j'ai
+[01:06:14] quelqu'un en entretien. Il passait le
+[01:06:16] process, et puis euh, mon mon collègue
+[01:06:18] qui était son manager m'a dit: «Ah
+[01:06:20] ouais, mais je suis allé demander à un
+[01:06:22] ancien collègue parce qu'il le
+[01:06:23] connaissait de la boîte où il est.»
+[01:06:24] Euh, en fait, ça se passe pas bien, j'ai
+[01:06:26] pas des bons retours." Et là, ça m'a mis
+[01:06:28] le doute parce que moi, dans
+[01:06:28] l'entretien, je trouvais que ça se
+[01:06:29] passait super bien. Et euh et donc j'ai
+[01:06:32] vraiment hésité, mais j'ai dit "Non,
+[01:06:33] enfin, on va y aller quand même parce
+[01:06:34] que moi, je sais pas, dans l'ancienne
+[01:06:36] boîte, c'est peut-être Je sais pas,
+[01:06:38] c'est peut-être justement l'ancienne
+[01:06:38] boîte qui allait pas."
+[01:06:39] Et franchement, j'ai bien fait de pas
+[01:06:41] l'écouter. Euh et donc attention à la
+[01:06:44] prise de référence.
+[01:06:44] Ah, d'accord, ça a bien marché.
+[01:06:45] Et oui, ça a bien marché, c'est c'est
+[01:06:47] devenu l'un de mes meilleurs éléments,
+[01:06:48] en fait. Euh donc euh
+[01:06:51] Moi, j'ai une question. Comment on tombe
+[01:06:53] dans le paiement ?
+[01:06:54] Comment on tombe dans le paiement ? Euh
+[01:06:56] c'est pour moi, en tout cas, c'est par
+[01:06:57] hasard parce que en partant de l'équipe,
+[01:07:00] euh je me suis mis à mon compte euh et
+[01:07:03] en cherchant une mission, on m'a appelé
+[01:07:04] euh euh chez Mangopay euh pour remplacer
+[01:07:07] la CTO pendant son congé maternité. Donc
+[01:07:08] c'était une mission euh tu vois de 6
+[01:07:10] mois. Euh et Mangopay, je cherchais pas
+[01:07:12] spécialement dans le paiement, mais moi
+[01:07:13] je cherche euh je cherche une mission de
+[01:07:15] CTO. Et euh finalement, tu fais le même
+[01:07:18] métier. Mais que ça soit un domaine,
+[01:07:20] enfin du paiement ou des médias, c'est
+[01:07:22] c'est un petit peu un métier similaire
+[01:07:24] parce que euh, à cette époque-là, moi je
+[01:07:26] suis plus développeuse. Donc, j'ai pas
+[01:07:27] besoin d'être expert dans le paiement,
+[01:07:29] j'ai pas besoin d'être euh euh la
+[01:07:30] meilleure développeuse, mais euh donc,
+[01:07:33] c'est plutôt sur des qualités, enfin
+[01:07:35] humaines, d'organisation que qu'on m'a
+[01:07:36] recruté.
+[01:07:37] Et euh et moi j'ai trouvé ça génial
+[01:07:39] parce que moi j'adore les environnements
+[01:07:40] qui bougent très très vite. Et donc une
+[01:07:42] scale-up dans dans le paiement, ça m'a
+[01:07:43] m'a vraiment plu. Mais tu vois, après
+[01:07:45] ManoMano, je suis partie dans une une
+[01:07:47] start-up qui fait de l'IA, donc pas du
+[01:07:48] tout du paiement.
+[01:07:49] Il y avait même une partie hardware. Moi
+[01:07:50] j'avais pas pas fait de hardware. Euh
+[01:07:52] donc c'est génial, j'ai appris appris
+[01:07:54] énormément. Euh et puis après, oui, on
+[01:07:56] m'a rappelé euh dans dans le domaine
+[01:07:57] bancaire et puis Lemon Way, c'est c'est
+[01:07:59] un concurrent de ManoMano, donc euh
+[01:08:00] c'est une belle API de paiement euh
+[01:08:02] franco-européenne, quoi. C'est c'est
+[01:08:04] vraiment ça, quoi.
+[01:08:04] Ouais ouais. Oui oui. Oui ouais. Ouais
+[01:08:05] ouais.
+[01:08:05] Et moi, juste un truc sur les
+[01:08:06] références: je me rappelle, c'était
+[01:08:07] Salomon à l'époque, euh, en Californie
+[01:08:09] là, quand on discutait, et il me
+[01:08:10] disait:« Les références là-bas, c'est...
+[01:08:13] c'est, je sais pas si c'est un peu le
+[01:08:13] cas en France, mais en gros, si le mec
+[01:08:15] est bon, tu dis qu'il est bon.» S'il est
+[01:08:16] pas bon, tu dis juste oui, il a
+[01:08:18] travaillé ici. Et c'est le message un
+[01:08:20] peu
+[01:08:21] c'est le message, tu vois. C'est le
+[01:08:22] message un peu pour dire je on n'est pas
+[01:08:25] des on n'est pas des des connards à à
+[01:08:26] dire du mal parce que c'était peut-être
+[01:08:26] l'entreprise, c'était peut-être ça. Mais
+[01:08:27] oui, on peut vous dire ce vrai qu'il a
+[01:08:28] travaillé.
+[01:08:28] Ah, je retiens ça.
+[01:08:28] Je confirme qu'il est passé là-bas.
+[01:08:29] Ouais. Ouais.
+[01:08:31] Non mais après
+[01:08:31] après, c'est compliqué parce que c'est
+[01:08:32] vrai que tu as pas envie de torpiller la
+[01:08:33] personne quoi, mais
+[01:08:34] Ouais.
+[01:08:34] mais ouais, mais après, tu vois euh
+[01:08:35] C'est un petit écosystème, tu vois.
+[01:08:37] euh il y a un cas où euh si tu vois euh
+[01:08:40] ça se passe pas bien euh ça s'est bien
+[01:08:43] pas bien passé, il faut il faut dire la
+[01:08:45] vérité parce que l'autre personne en
+[01:08:46] face
+[01:08:46] Ouais.
+[01:08:47] le ce qui peut se passer, c'est que tu
+[01:08:48] perds 6 mois, 8 mois pour te rendre
+[01:08:51] compte d'un truc qu'on aurait pu savoir.
+[01:08:53] Non non, pas aux yeux Non non, mais même
+[01:08:55] indépendamment
+[01:08:55] Aux US, ça se passe 6 mois. Pour moi,
+[01:08:56] aux US
+[01:08:57] moi, ça change
+[01:08:57] Ouais.
+[01:09:00] Tu perds
+[01:09:00] Ouais, non, c'est vrai. Bah, à un moment
+[01:09:01] donné, tu as
+[01:09:01] Mais moi moi moi je moi je donne des
+[01:09:03] références régulièrement, je suis très
+[01:09:04] cash, hein.
+[01:09:05] Ouais, mais c'est, c'est peut-être la
+[01:09:06] version à la French, mais en tout cas,
+[01:09:07] voilà, elle me disait juste là-bas:« Vu
+[01:09:09] que on veut pas être connu comme une
+[01:09:10] boîte qui, euh, qui a une mauvaise
+[01:09:12] réputation, je sais pas quoi, on dit
+[01:09:13] juste oui: il" a, c'est vrai qu'il a
+[01:09:14] travaillé ici"» et vous en pensez quoi ?
+[01:09:16] Il a travaillé ici.
+[01:09:16] Tu tu dans le contexte aussi, parce que
+[01:09:18] pour une personne dans un contexte
+[01:09:19] donné, une équipe donnée, ça fonctionne
+[01:09:21] pas, mais dans un autre, ça fonctionne
+[01:09:22] très bien.
+[01:09:22] Ouais. Oui, c'est ça. Ah, bien sûr. Mais
+[01:09:24] il faut le dire parce que euh bah
+[01:09:25] potentiellement, ça a des si dis pas et
+[01:09:27] bah les autres potentiellement ils dans
+[01:09:28] la souffrance ils découvrent que ça ira
+[01:09:30] pas quoi.
+[01:09:30] Ouais mais quand c'est une autre boîte
+[01:09:31] que tu connais pas, c'est compliqué
+[01:09:32] d'aller dans une certaine vérité, tu
+[01:09:34] vois euh.
+[01:09:35] Non mais tu peux être factuel en disant
+[01:09:36] bah voilà avec nous avec nous il s'est
+[01:09:38] passé ça ça ça ça ça. Euh et voilà mais
+[01:09:40] c'est pas forcément et puis après les
+[01:09:42] gens ils font leur ils font leur choix
+[01:09:43] hein.
+[01:09:43] Ouais. Et en fait c'est un journaliste
+[01:09:44] de machin et [rires] tu vois.
+[01:09:45] Après bizarrement les gens à qui ça
+[01:09:46] s'est pas bien passé, ils me donnent pas
+[01:09:48] comme référence.
+[01:09:48] Ouais aussi. Ah bah c'est ouais c'est
+[01:09:50] pas mais bon ton dernier job t'es un peu
+[01:09:52] obligé de le donner quoi.
+[01:09:53] Ouais.
+[01:09:53] Tu es pas obligé de le donner hein.
+[01:09:54] Non mais ce que je veux dire, en tout
+[01:09:55] cas ils vont ils vont aller le chercher,
+[01:09:57] ils vont aller poser la question quoi.
+[01:09:59] À un moment, il y avait tellement de
+[01:10:00] demande de tech et de et de managers et
+[01:10:02] de managers techniques et de CTO que
+[01:10:04] plein de gens ils prenaient sans bah tu
+[01:10:06] vois à un moment Alors ça va revenir
+[01:10:07] parce que là le marché il s'est inversé.
+[01:10:09] À un moment on avait tellement de manque
+[01:10:10] de tech que ils allaient pas, bah tu
+[01:10:12] vois il y avait quelqu'un et tu
+[01:10:13] regardais pas
+[01:10:13] Oui il y en a qui disaient euh même
+[01:10:14] quand tu faisais des feedbacks négatifs,
+[01:10:15] ils disaient tant pis on prend.
+[01:10:17] Tant pis on prend.
+[01:10:18] Après j'ai pas trouvé personne.
+[01:10:18] Mais après j'ai envie de te dire ils
+[01:10:19] font leur choix hein.
+[01:10:20] Ouais pourquoi tu m'enlèves? Pourquoi
+[01:10:21] personne Pourquoi je passe une demi
+[01:10:22] heure avec toi alors?
+[01:10:24] Et comme tu dis, il y a des trucs où ça
+[01:10:25] s'est très bien passé et puis d'autres
+[01:10:26] où ça se
+[01:10:27] Non moi ça m'est arrivé deux ou trois
+[01:10:27] fois justement de leur dire justement
+[01:10:29] bah je sais que vous allez le prendre
+[01:10:31] parce que si vous m'appelez c'est que
+[01:10:31] vous avez déjà fait vos références
+[01:10:32] avant. Il me dit oui oui. Je dis bah
+[01:10:34] alors voilà les défauts et voilà comment
+[01:10:36] il faudrait corriger et voilà ce qu'on a
+[01:10:37] pas pu faire. Et il y a une fois un mec
+[01:10:39] m'a m'a rappelé quelques mois plus tard,
+[01:10:40] il m'a dit en fait tu avais raison et
+[01:10:42] cetera, il est très bien mais en fait on
+[01:10:44] a fait ce que tu avais dit. Mais ça j'ai
+[01:10:45] trouvé ça assez rigolo.
+[01:10:46] Alors si tu veux un avis, c'est pas de
+[01:10:48] soucis. Si tu veux le vrai avis, c'est
+[01:10:49] 1200 balles. [rires]
+[01:10:51] Ouais c'est clair.
+[01:10:52] Je te vends juste un devis, tu sais.
+[01:10:54] Ouais.
+[01:10:54] Quoi? Tu sais pas
+[01:10:56] pas de mots dans le truc, juste devis,
+[01:10:58] référence call.
+[01:10:59] Tu veux un avis? Tu veux un avis? Et bah
+[01:11:00] tiens un devis.
+[01:11:01] 30 minutes, c'est 1200 balles.
+[01:11:02] Non mais tu vois tu as des gens en fait
+[01:11:04] ils sont ils sont hyper ils sont dans
+[01:11:05] des équipes hyper techniques et en fait
+[01:11:07] finalement tu te rends compte que en
+[01:11:08] fait en tant que ce qu'on appelle
+[01:11:09] maintenant FDE, ils seraient meilleurs.
+[01:11:11] Tu vois des gens qui qui ont dit moi je
+[01:11:13] fais pas du tout de management mais mais
+[01:11:14] en fait finalement tu le sens qu'ils
+[01:11:15] sont bons en management mais euh dans
+[01:11:17] dans l'OTT, tu peux pas le faire et
+[01:11:19] cetera. Enfin il y a plein de choses
+[01:11:20] comme ça qui qui fonctionnent. Tout le
+[01:11:21] monde est pas bien partout quoi.
+[01:11:23] Bah merci beaucoup Céline, merci d'être
+[01:11:25] venue. Ta voix a tenu, c'est cool.
+[01:11:26] Merci. Super.
+[01:11:27] Et puis à très bientôt.
+[01:11:29] bonne journée.
+[01:11:29] Salut.
+[01:11:29] Salut.
+[01:11:30] Si vous appréciez l'épisode, si vous
+[01:11:31] êtes CTO, si vous travaillez dans
+[01:11:33] l'équipe d'un CTO, si vous vous
+[01:11:34] intéressez à tous ces sujets tech qu'on
+[01:11:35] aborde dans La French, vous pouvez vous
+[01:11:37] abonner pour être au courant des
+[01:11:38] prochaines vidéos; vous pouvez liker la
+[01:11:39] vidéo pour la faire monter dans
+[01:11:40] l'algorithme ou la commenter pour
+[01:11:42] engager la discussion avec nous. On
+[01:11:43] répond à tous les commentaires, alors
+[01:11:44] profitez-en quoi. Et on en profite pour
+[01:11:46] vous souhaiter de bonnes fêtes de fin
+[01:11:47] d'année, un joyeux Noël et une bonne
+[01:11:49] année 2027. À très bientôt.
+[01:11:52] Je travaillais pour un moteur de
+[01:11:53] recherche et en 1ère semaine, en pleine
+[01:11:55] période d'essai, j'ai wipé ma prod.
+[01:11:57] J'ai réussi à prédire quasiment les les
+[01:11:58] résultats de l'élection présidentielle
+[01:12:00] de 2012 et c'est le résultat, c'était
+[01:12:02] 404.
+[01:12:03] La pire astreinte de ma carrière, donc
+[01:12:05] 2012 ou 2013, je sais plus, l'ouragan
+[01:12:07] Sandy à New York. New York est inondé.
+[01:12:09] Arrêtez de nous dire que le problème,
+[01:12:11] c'est le code. C'est pas vrai.
+[01:12:12] Il m'a demandé de nettoyer mes registres
+[01:12:14] en Python.
+[01:12:14] Cette façon de faire, moi, j'aime pas et
+[01:12:16] je quitte la salle et j'ai pas envie de
+[01:12:17] travailler avec vous.
+[01:12:18] 800 000 requêtes par seconde.
+[01:12:19] Sauf que bah il a fait l'inverse, il a
+[01:12:21] coupé les groupes et remis le courant.
+[01:12:23] Il est passé euh dans les spams le mail,
+[01:12:24] on l'a pas vu quoi. C'est chiant, tout
+[01:12:26] le monde vient nous demander de faire
+[01:12:27] des corrections et d'ajouter des
+[01:12:28] fonctionnalités. Bienvenue dans mon
+[01:12:30] monde.
+[01:12:31] Donc le mec est venu nous voir pour nous
+[01:12:32] dire votre choix de firewall, PF, c'est
+[01:12:34] pas professionnel.
+[01:12:35] Bon, en vrai, vous en savez rien.
+[01:12:37] Et si ça te plaît, tu me payes les deux.
+[01:12:38] Le client est roi, mais en France, on
+[01:12:40] leur coupe la tête au roi, hein. Quand
+[01:12:41] c'est pas logique, c'est historique.
+[01:12:42] Créer, c'est facile, hein. Maintenir,
+[01:12:43] c'est difficile.
+[01:12:44] Variable égale none, ça passe. Ça sert à
+[01:12:46] rien, mais ça passe.

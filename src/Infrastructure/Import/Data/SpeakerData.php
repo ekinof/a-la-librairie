@@ -55,5 +55,9 @@ final class SpeakerData
         ['id' => '01a26957-98c7-747d-b4c4-155129293815', 'firstName' => 'Alexandre', 'lastName' => 'Daubois', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
         ['id' => '01a26957-98c8-769a-97e9-56d260e9d0ca', 'firstName' => 'Hugo', 'lastName' => 'Duminil-Copin', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
         ['id' => '01a27aa4-8c5c-7024-bf0f-74ba722f7829', 'firstName' => 'Julien', 'lastName' => 'Welmant', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2b1e6-942e-7880-acf6-8e86a3fd35b6', 'firstName' => 'Jérôme', 'lastName' => 'Grondin', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2b1e6-9430-7ad6-b186-ca63ff82010c', 'firstName' => 'Adnan', 'lastName' => 'Aita', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2b1e6-9432-7c7b-b1c5-b386a95eb7df', 'firstName' => 'Marek', 'lastName' => 'Kalnik', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2b1e6-9434-7eb3-a5d3-4738f3a4c37b', 'firstName' => 'Céline', 'lastName' => 'Bayer', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
     ];
 }
