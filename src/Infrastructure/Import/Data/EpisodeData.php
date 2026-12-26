@@ -520,5 +520,18 @@ final class EpisodeData
             'speakers' => [...SpeakerData::OWNERS, 'Julien Welmant'],
             'books' => [],
         ],
+        // En direct de Tech.Rocks : Jérôme Grondin (Next CFO), Adnan Aita (Sharelock), Marek Kalnik (Theodo), Céline Bayer (ex-Lemonway).
+        // Le transcript écrit « Sherlock » et « Teodo », et ne donne pas le nom de famille d'Adnan.
+        [
+            'id' => '01a2b1e6-942c-766f-b3a8-c79b57c584bf',
+            'shortTitle' => 'S02E14',
+            'title' => 'Le Métier de CTO : Claude Technology Officer? 9 CTO se confient en live.',
+            'slug' => 'le-metier-de-cto-claude-technology-officer-9-cto-se-confient-en-live',
+            'youtubeUrl' => 'https://www.youtube.com/watch?v=AHP8WD-0gIk',
+            'date' => '2026-12-22',
+            'location' => 'Paris (Tech.Rocks)',
+            'speakers' => [...SpeakerData::OWNERS, 'Jérôme Grondin', 'Adnan Aita', 'Marek Kalnik', 'Céline Bayer'],
+            'books' => ['9780063018297'],
+        ],
     ];
 }
