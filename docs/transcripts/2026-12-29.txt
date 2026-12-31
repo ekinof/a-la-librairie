@@ -1,0 +1,2544 @@
+CTO : pour le meilleur et pour le pire!
+https://www.youtube.com/watch?v=rdV-Ua-N398
+
+[00:00:00] où je travaille pour un moteur de
+[00:00:01] recherche et en la première semaine en
+[00:00:03] pleine période d'essè, j'ai wipé ma
+[00:00:04] prod. J'ai réussi à prédire quasiment
+[00:00:06] les les résultats de l'élection
+[00:00:08] présidentielle de 2012 et c'est le
+[00:00:10] résultat c'était 404.
+[00:00:11] Là, je me suis levé, j'ai dit stop, on
+[00:00:13] arrête.
+[00:00:14] La pire astreinte de ma carrière donc
+[00:00:16] 2012 ou 2013, je sais plus, l'oragan
+[00:00:18] Sandy à New York. New York est inondé.
+[00:00:20] Arrêtez de nous dire que le problème
+[00:00:21] c'est le code. C'est pas vrai. Il m'a
+[00:00:23] demandé de nettoyer mes registres en
+[00:00:24] Python.
+[00:00:25] Les commerciaux arrivaient dans le
+[00:00:26] bureau, il disent "Ah, on a vendu un
+[00:00:27] client là, c'est quoi ton PC
+[00:00:29] C'est un Linux. Ouais. Ouais. Vas-y
+[00:00:30] donne, on va le mettre en BA.
+[00:00:31] Tous les autres sites ont commencé à
+[00:00:33] tomber.
+[00:00:33] Cette façon de faire, moi j'aime pas et
+[00:00:35] je quitte la salle et j'ai pas envie de
+[00:00:36] travailler avec vous. Un CFO qui n'avait
+[00:00:38] pas compris tous les problèmes
+[00:00:39] d'autorisation sur Lien, qui s'est
+[00:00:40] développé un agent pour aller valider
+[00:00:42] des transactions bancaires.
+[00:00:44] L'idée du siècle, c'est quoi ? J'efface
+[00:00:45] mon exécutable
+[00:00:46] 800000 roquettes par seconde.
+[00:00:47] Sauf que bah il a fait l'inverse, il a
+[00:00:49] coupé les groupes et remis le courant.
+[00:00:51] Il est passé dans les spams, le mail, on
+[00:00:52] l'a pas vu quoi. C'est chiant. Tout le
+[00:00:54] monde vient nous demander de faire des
+[00:00:55] corrections et d'ajouter des
+[00:00:56] fonctionnalités. Bienvenue dans mon
+[00:00:58] monde.
+[00:00:59] Donc le mec est venu nous voir nous dire
+[00:01:00] votre choix de firewall pf c'est pas
+[00:01:02] professionnel.
+[00:01:03] Bon en vrai vous en savez rien.
+[00:01:05] Si ça te plaît tu me payes les deux.
+[00:01:06] Le client est roi mais en France on leur
+[00:01:07] coupe la tête au roi.
+[00:01:08] Quand c'est pas logique c'est
+[00:01:09] historique. Créer c'est facile maintenir
+[00:01:11] c'est difficile.
+[00:01:12] Variable égal non ça passe ça sert à
+[00:01:14] rien mais ça passe.
+[00:01:15] Je suis en train de louper la vente de
+[00:01:16] mon plus beau projet dans l'histoire.
+[00:01:35] On est dans la French pour la deuxième
+[00:01:36] partie sur le thème un CTO ne devrait
+[00:01:38] pas dire ça. Des histoires de CTO
+[00:01:41] euh on va dire anonymisé dans le temps
+[00:01:42] et dans l'espace mais pour avoir le
+[00:01:43] droit d'être raconté en live dans la
+[00:01:45] French. Et pour rappel, on a Techrox.
+[00:01:50] On continue l'épisode avec un revenant,
+[00:01:53] quelqu'un qui est déjà venu mais qui
+[00:01:55] nous fait un coucou à Techrox.
+[00:01:56] On autorise les gens à venir.
+[00:01:58] Bah, on autorise Oui, ça dépend du prix.
+[00:01:59] Il s'est un peu autorisé tout seul hein.
+[00:02:01] D'accord. Bon,
+[00:02:02] bon, on l'a croisé dans les couloirs, on
+[00:02:03] s'est dit "Attends, on a t croc, tu es
+[00:02:04] déjà venu et cette personne Gill Chead."
+[00:02:07] Salut Gill. V du ticket. [rires]
+[00:02:10] Bah, en plus vous êtes sponsor prout
+[00:02:12] prout. J'ai vu là.
+[00:02:13] Nous sponsorise tout. Absolum. Bah donc
+[00:02:17] et merci d'ailleurs de de soutenir les
+[00:02:18] communautés tech et donc toi si on avait
+[00:02:21] dans l'épisode on le remettra mais on
+[00:02:22] avait vu ton histoire Open BSD tout ça
+[00:02:24] tout ça
+[00:02:26] et quelles histoires tu es-tu venu nous
+[00:02:28] raconter ?
+[00:02:28] Alors moi tu m'as dit qu'il fallait
+[00:02:30] parler de ce qu'A ne devrait jamais dire
+[00:02:31] et moi je pense que les erreurs de
+[00:02:32] jeunesse sont le bon
+[00:02:34] le bon [rires] truc à parler. Faudrait
+[00:02:36] qu'on sache expliquer quand on confit
+[00:02:37] une boîte comment on a pu
+[00:02:39] potentiellement passer proche de la
+[00:02:40] catastrophe chez d'autres personnes.
+[00:02:42] Donc moi je vais vous parler de ma
+[00:02:43] première expérience pro post post
+[00:02:45] école où je travaille pour un moteur de
+[00:02:46] recherche et en la première semaine en
+[00:02:48] pleine période d'essè j'ai wipé ma prod.
+[00:02:51] On travaillait pour pour le même pour le
+[00:02:52] même moteur de recherche.
+[00:02:53] Oui c'est ça ou d'accord.
+[00:02:54] Tu as wipé la prod ? Ouais. Alors, GP,
+[00:02:56] c'est un grand classique ça.
+[00:02:58] [souffle coupé]
+[00:02:58] En fait, on m'a donné, on m'a donné une
+[00:03:00] tâche qui était de tester un moteur de
+[00:03:02] recherche image. Donc du coup, moi
+[00:03:04] j'implément mes trucs. C'est la première
+[00:03:05] semaine, je suis un peu stressé. En
+[00:03:05] plus, c'est un nouveau langage, c'est un
+[00:03:06] langage custom interne. Ouais. Donc pas
+[00:03:09] de doc inter
+[00:03:11] Java, enfin bon, c'était un terminal sur
+[00:03:13] la prod et un terminal sur mon serveur
+[00:03:14] de dev normal et j'ai pas mis le nom des
+[00:03:16] machines comme ça on est on est au top.
+[00:03:18] Puis j'arrête pas de builder mon truc et
+[00:03:20] chaque fois que je rebuilde, en fait, le
+[00:03:21] bug disparaît pas.
+[00:03:23] Je truc est toujours pas corrigé. Je
+[00:03:24] fais c'est pas possible. [souffle coupé]
+[00:03:26] Je me dis bon l'idée du siècle c'est
+[00:03:27] quoi ? J'efface mon exécutable comme ça
+[00:03:29] et là il y a un mec qui casse une porte
+[00:03:32] j'efface l'exécutable comme ça je
+[00:03:34] rebuilde et puis bah je suis sûr que
+[00:03:35] c'est le bon exécutable tu vois. Normal
+[00:03:37] en fait.
+[00:03:37] Normal.
+[00:03:38] Bon
+[00:03:39] le problème c'est que
+[00:03:39] pourquoi tu avais un chell en prod
+[00:03:40] ouvert ?
+[00:03:41] Parce qu'on m'a demandé d'aller regarder
+[00:03:42] des logs de prod.
+[00:03:43] Mais pourquoi pas JB
+[00:03:45] pourquoi pas ? Mais j'ai le pouvoir.
+[00:03:46] C'est son métier d'avoir le chel en prod
+[00:03:48] [rires]
+[00:03:49] quand on est situé. On a le
+[00:03:51] on a le chel en prod aussi. Donc je mon
+[00:03:54] mon truc, je
+[00:03:55] Non, tu build et ça builde pas
+[00:03:56] d'ailleurs parce que tu fais
+[00:03:57] trompé, tu sais. C'est la courbe chelle
+[00:03:59] en prod beginner
+[00:04:01] master, tu vois.
+[00:04:02] Mec re mec re dis donc ça marche pas.
+[00:04:04] Le chel de gauche, il build pas de
+[00:04:06] problème de droite,
+[00:04:07] le chel de droite, j'exécute normal.
+[00:04:09] Puis là, j'efface sur chale de droite,
+[00:04:11] je build et je vois que ça n'apparaît
+[00:04:13] pas. Et là, je me dis ça c'est chelou.
+[00:04:15] Qu'est-ce qui se passe ? Bon, je vais
+[00:04:16] manger [rires]
+[00:04:18] petite suur froide petite suur froide et
+[00:04:21] et après je je juste tape
+[00:04:24] name là pour voir le nom de la machine
+[00:04:25] et je fais "Ah donc là, il va falloir
+[00:04:27] que j'aille dire bon vendredi 17h".
+[00:04:29] Évidemment, c'est on met en prod
+[00:04:31] évidemment.
+[00:04:33] Et là, je me dis bon de toute façon, il
+[00:04:34] faut que je sois honnête, donc faut que
+[00:04:34] j'aille voir mon lead et que j'aille
+[00:04:36] expliquer ce qui vient de se passer.
+[00:04:38] Mais je prends 10 minutes pour tu vois
+[00:04:39] reprendre ma posture un petit peu, voir
+[00:04:40] comment je vais me faire défoncer.
+[00:04:41] Est-ce que tu te fais défoncer ? Euh
+[00:04:44] elle a prend des down.
+[00:04:45] Non, elle est pas down parce qu'en fait
+[00:04:46] l'exc
+[00:04:47] machin. Oui, mais tu l'as effacé donc ou
+[00:04:49] donc faut pas qu'il faut pas qu'il crach
+[00:04:51] [rires]
+[00:04:52] on a besoin de relancer un process.
+[00:04:54] C'est moi qui redémarrerait. Donc
+[00:04:55] OK, on a enlevé le parachute de secours
+[00:04:57] quoi, tu vois.
+[00:04:57] Voilà. Et du coup, je vais voir mon lead
+[00:04:59] pour lui dire écoute, les gens
+[00:05:00] commencent à partir, il reste toi et moi
+[00:05:03] et
+[00:05:03] [rires]
+[00:05:04] comment on rebuil ?
+[00:05:05] Et comment on rebuild ?
+[00:05:06] Sauf qu'en fait c'était ultra, je sais
+[00:05:07] pas si tu te rappelles mais tu avais des
+[00:05:08] 6 admin, tu avais une type de 6 admin.
+[00:05:09] C'est pas toi qui redéploie en fait.
+[00:05:11] Mais
+[00:05:13] tu vas faire une delite
+[00:05:14] et puis tu peux pas déployer, tu dois
+[00:05:16] passer par une team pour déployer qui
+[00:05:17] n'est déjà plus là en fait.
+[00:05:19] Ah bah tu comprends la produx.
+[00:05:20] Ouais [rires]
+[00:05:22] c'est sérieux sauf quand on laisse
+[00:05:25] en prod. Bon vas-y
+[00:05:26] je j'étais jeune.
+[00:05:27] Mais c'est pas eux c'est pas toi le
+[00:05:28] problème c'est les gens qui te disent
+[00:05:30] que c'est les seuls à droite des qui don
+[00:05:32] d'accord. Mais je pense que je suis un
+[00:05:33] peu un problème là.
+[00:05:33] Enfin ils sont agiles. Ils sont dans le
+[00:05:35] sujet.
+[00:05:36] Ils sont Oui bien sûr.
+[00:05:37] Bah c'est beau ça. Ils sont je suis pas
+[00:05:38] d'accord avec toi.
+[00:05:39] Donc en fait je lui explique et là je
+[00:05:41] m'attends à ce qu'il me disent bon bah
+[00:05:42] tu as perd d'ess tu es fun après cette
+[00:05:44] première semaine il va falloir rentrer
+[00:05:45] chez toi.
+[00:05:46] Je savais pas j'étais stressé j'étais je
+[00:05:47] fuck up.
+[00:05:48] Et du coup moi il regarde il passe 1
+[00:05:50] heure avec moi vendredi à 17h. C'est le
+[00:05:52] truc qu'il avait envie de faire pour
+[00:05:54] aller regarder les conséquences de ça et
+[00:05:55] réaliser que bon
+[00:05:57] toutes les pages ont été le dans
+[00:05:58] mémoire. Il y aura pas de vite sur le
+[00:05:59] machin. Ça peut tenir jusqu'à lundi.
+[00:06:03] Bon
+[00:06:04] passend de merde. Ouais ouais ouais. Non
+[00:06:07] là moi je je
+[00:06:08] Non mais moi je n'accepte pas ça tu
+[00:06:10] vois.
+[00:06:11] Genre genre enfin non en fait au pire tu
+[00:06:14] redumpes l'exécutable depuis.
+[00:06:15] Écoute moi je je truste mon lead
+[00:06:17] et il lui a dit est-ce que tu as un
+[00:06:19] backup ? Et c'est là que 20 ans plus
+[00:06:20] tard
+[00:06:22] ils font playout
+[00:06:24] il est 17h. J'ai rendez-vous au plomb du
+[00:06:25] Cantal. Donc bon
+[00:06:27] euh ça passe hein.
+[00:06:30] Sor lui a sorti tu sais de deux trois
+[00:06:32] termes techniques. Les pages sont en
+[00:06:33] mémoire
+[00:06:35] mémoire est oké en mascading et puis le
+[00:06:37] fait tout tout est question de à qui tu
+[00:06:39] relâches la responsabilité. Momentement
+[00:06:40] je lui ai dit et qui m'a dit
+[00:06:42] c'est bon ça peut attendre lundi.
+[00:06:44] Je suis pas d'accord c'est pas ta faute
+[00:06:46] les mecs.
+[00:06:47] Mais merci j'ai à toi.
+[00:06:48] Non je suis vraiment pas d'accord. C'est
+[00:06:49] un problème de process grave. Les mec
+[00:06:51] qui te disent tu as pas le droit de
+[00:06:52] déployer en prod mais qui donnent un gel
+[00:06:54] en prodissible. C'est coup de pied au
+[00:06:56] cul quoi. C'est inadmissible. Perm de un
+[00:06:59] truc.
+[00:07:00] Non, c'est OK. Sauf que s'il fuck up,
+[00:07:03] bah écoute, c'est pas OK.
+[00:07:05] Non mais si tu donnes la sois un super
+[00:07:07] beau gosse, nous tu comprends, on est un
+[00:07:08] moteur de recherche, les gens qui font
+[00:07:09] de la prod, c'est pas les gens qui
+[00:07:11] buildent. À ce moment-là, tu vas
+[00:07:12] jusqu'au bout. C'estàd que tu n'as pas
+[00:07:14] accès à la prod.
+[00:07:15] Est-ce que c'est toujours un souci
+[00:07:15] aujourd'hui si de toute façon donne les
+[00:07:17] tokens à Claude ? C'est plus tellement
+[00:07:18] un problème ?
+[00:07:21] qui fait [rires]
+[00:07:23] tu as pu avoir trop
+[00:07:24] voz une autre anecdote rigolote quand tu
+[00:07:26] étais jeune et beau
+[00:07:27] cela dit quand même et détruire la prode
+[00:07:30] c'est un grand classique.
+[00:07:31] Oui, bah qui n'a pas... Moi, quandme,
+[00:07:32] moi j'ai quand même détruit la prode
+[00:07:33] pendant que le backup tournait, et on a
+[00:07:35] cru que c'était à cause de nous, que le
+[00:07:36] backup était en train de...
+[00:07:38] c'était le backup qui faisait planter la
+[00:07:39] prod. Donc, on a arrêté le backup
+[00:07:41] pendant que c'était en train d'effacer
+[00:07:43] la prode.
+[00:07:43] Bien bien bravo.
+[00:07:46] C'est là où vous êtes reconcilié à la
+[00:07:47] main. Ouais. Ouais. Et que pendant 4
+[00:07:49] ans, on avait des des sessions fantômes
+[00:07:52] qui venaient [rires]
+[00:07:52] que en fait c'était des users partiels,
+[00:07:54] tu vois ? Vas-y.
+[00:07:55] Un des zombies.
+[00:07:56] Une autre anecdote rigolot aussi.
+[00:07:57] Tellement d'anecdot.
+[00:07:58] Allez forcément
+[00:07:59] sur quoi ? Sur quel type d'anecdote ?
+[00:08:01] Bon, je sais pas, je sais pas mais mais
+[00:08:02] même un truc qu'il faudrait pas faire en
+[00:08:03] tant le droit de dire en tant que cito,
+[00:08:05] c'est pas forcément une anecdote. Tu as
+[00:08:06] pas le droit de dire tu as pas le droit
+[00:08:07] de dire aux gens de prendre des
+[00:08:08] raccourcis débiles comme de se mettre
+[00:08:09] des token sur Claude pour aller faire
+[00:08:11] des déploiements très rapides en prod.
+[00:08:13] Ça c'est un truc que tu as pas le droit
+[00:08:13] de dire.
+[00:08:15] Tout le monde mais moi je le dis pas
+[00:08:16] évidemment que je le dis.
+[00:08:17] Non non on le fait pas nous.
+[00:08:19] [rires]
+[00:08:21] Donc co, tu as pas le droit de dire aux
+[00:08:23] dents de faire des raccourcis que toi
+[00:08:24] non mais en vrai en vrai c'est compliqué
+[00:08:26] ça parce que tu vois déploi
+[00:08:28] tu vois c'est pas facile parce que
+[00:08:30] déploi ça veut toujours dire surtout
+[00:08:31] quand tu es un peu taquin et que tu mets
+[00:08:32] des trucs et tout que ce soit un peu un
+[00:08:34] peu au poil déploi c'est toujours un peu
+[00:08:36] il y a toujours une petite friction
+[00:08:37] quand même.
+[00:08:38] Non mais je je peux t'en donner une
+[00:08:38] vraie en fait ça
+[00:08:40] en environnement PC DSS
+[00:08:41] tu vois dans
+[00:08:42] voilà ça [rires] ça ça une histoire qui
+[00:08:44] commence bien.
+[00:08:47] Ouais.
+[00:08:47] Ouais. Tout ce qui est dès qu'on voit
+[00:08:49] des numéros de carte bleue PC, DSS avec
+[00:08:51] plein de règles qui ont été écrites par
+[00:08:52] des gens qui ont des souvent des
+[00:08:54] cravates
+[00:08:54] mais qui n'ont jamais connu de le
+[00:08:55] voà c'est ça mais qui ont souvent des
+[00:08:57] cravates.
+[00:08:57] Probablement une arcou
+[00:08:59] pas loin.
+[00:09:00] Donc en [souffle coupé] fait c'est censé
+[00:09:01] avoir une isolation et ton dev qui
+[00:09:04] écrit le code n'est pas censé accéder à
+[00:09:05] la prod. Ton s est censé accéder à la
+[00:09:07] prode. Il y a pas de passation de
+[00:09:08] clavier.
+[00:09:09] Bon attends quoi ?
+[00:09:11] Bah oui.
+[00:09:11] Comment ça pas pass son ? Comment ça au
+[00:09:13] sens physique
+[00:09:13] touche pas à la prod.
+[00:09:15] Ah oui mais tu veux dire mais non mais
+[00:09:16] ça m'éton pas que ce soit écrit genre
+[00:09:17] manière physique tu vois.
+[00:09:18] Oui bien sûr bien sûr. C'est comme le
+[00:09:19] guide de l'admin de l' tu as pas le
+[00:09:21] droit. C'est deux ordis différents.
+[00:09:23] Vas-y
+[00:09:23] parce que tout se contamine en fait.
+[00:09:25] Non non bien sûr bien sûr. OK d'accord.
+[00:09:26] Évidemment tu vas jamais dire à ton dev
+[00:09:28] structurer comme il raconte JB j'achète.
+[00:09:30] Tu vas jamais dire à ton SRO de se
+[00:09:32] loguer sur la machine pour que ton dev
+[00:09:34] va s'iller sur à sa place juste derrière
+[00:09:35] et tap les commandes pour aller regarder
+[00:09:37] les logs parce que ça se fait pas.
+[00:09:38] Tu le fais pas.
+[00:09:39] Nous fait pas de PC nous chez nous donc
+[00:09:41] la question se pose pas.
+[00:09:41] Mais tu le ferais pas ?
+[00:09:42] Non je le ferai jamais. Non, c'est
+[00:09:44] évidemment vraiment
+[00:09:45] jamais
+[00:09:46] mais d'autres peut-être mais vous mais
+[00:09:48] que j'ai jamais vu faire sûrement qu'
+[00:09:50] jamais tu as utilisé un mini KVM qui
+[00:09:52] peut utiliser taper sur deux ordis et tu
+[00:09:54] peux instrumentaliser
+[00:09:56] il faut qu'il y a un switch physique
+[00:09:57] jamais mais je vois que cette idée est
+[00:09:58] smart et
+[00:09:59] [rires] bah
+[00:10:00] attends et je dirai à des copains de
+[00:10:01] jamais le faire
+[00:10:03] bah
+[00:10:03] j'invoque le 5e amendement à ne pas
+[00:10:05] témoigner contre moi
+[00:10:06] le mini enfin quand tu demandes à gens
+[00:10:08] d'avoir deux trucs et que c'est vraiment
+[00:10:10] pénible bah tu vois tu as tu as tu as un
+[00:10:12] KVM et Puis c'est un
+[00:10:15] physique jamais av
+[00:10:16] on a jamais une solution qui coûtait
+[00:10:17] moins cher que d'avoir deux chaises avec
+[00:10:19] les deux gars côte à côte.
+[00:10:20] Bah le mini KVM essaye.
+[00:10:22] [rires] Nano KVM c'est tout petit en
+[00:10:24] plus ça rentre dans le clavier.
+[00:10:26] Sais c'est c'est les claviers Raspberry
+[00:10:28] Pi RP500 tu les gens ils voient un
+[00:10:30] clavier en fait d'un ordi et lui il
+[00:10:31] commande le truc.
+[00:10:32] Non c'est USB autorun.
+[00:10:35] C'est vraiment si des gens ont pas fait
+[00:10:37] du PCS. Je recommande vraiment c'est un
+[00:10:38] moment c'est un moment sympa d'humilité.
+[00:10:41] Nous vous recommandons sponsorisé par la
+[00:10:43] French PC DSS, ISO 27001, ISO 14001, ISO
+[00:10:46] 9001. Vous avez aussi maintenant N
+[00:10:50] 2700.
+[00:10:52] Ouais. Et puis alors il y en a plein en
+[00:10:53] plus. C'est trop bien si vous faites du
+[00:10:55] cloud, Sectum Cloud,
+[00:10:58] [rires] eu
+[00:11:00] et cetera.
+[00:11:01] Diagramme de vein, il y a beaucoup
+[00:11:03] d'overlapçon j'ai bien compris.
+[00:11:04] Mais les se trucs qu'overlap pas sont
+[00:11:05] chiants.
+[00:11:06] Exactement. C'est comme les certif Cisco
+[00:11:07] à l'époque tu les as tous normalement
+[00:11:09] c'est la garantie du succès. C'est comme
+[00:11:10] les cartes là les cartes à collection.
+[00:11:12] En fait [rires] le plus ridicule magique
+[00:11:14] plus ridicule c'est les auditeurs.
+[00:11:16] Jamais ils peuvent vraiment auditer.
+[00:11:17] Donc toi tu te stresses sur ton audit et
+[00:11:19] cetera et il y en a plein ils regardent
+[00:11:20] tes slides tu vois. Alors
+[00:11:22] moi j'ai deux auditeurs qui m'ont sorti
+[00:11:23] des choses différentes parce qu'il y a
+[00:11:24] l'audit blanc et puis il y a l'audit et
+[00:11:25] l'audit blanc bon
+[00:11:27] ouf mais
+[00:11:28] donc le mec est venu nous voir pour nous
+[00:11:29] dire votre choix de firewall pf
+[00:11:32] c'est pas professionnel. Aïe aïe aïe aïe
+[00:11:35] a
+[00:11:36] le moment de lancer un débat.
+[00:11:37] Alors pour info
+[00:11:38] pour info PF c'est le firewall de Open
+[00:11:40] BSD mais c'est c'est plus ou moins
+[00:11:43] c'est plus ou moins le
+[00:11:46] c'est le haut du c'est il y a pas
+[00:11:48] j'ai demandé à des personnes dans la
+[00:11:49] communauté ce qu'ils en pensaient. Ils
+[00:11:50] ont dit que PF, ça voulait dire
+[00:11:51] professional firewall. [rires]
+[00:11:54] Ce que tu as répondu, il a dit "Ah
+[00:11:56] notez Géraldine, on va on va qui m'a
+[00:11:58] fait faire un mini AVC parce qu'il m'a
+[00:12:00] demandé de nettoyer mes registres en
+[00:12:01] Python et là j'ai fait
+[00:12:02] attends pardon
+[00:12:04] attends quoi ?
+[00:12:04] De nettoyer mes registres en Python ?
+[00:12:06] Mais
+[00:12:06] comment ça tes registres ?
+[00:12:08] Il parlait des registres Windows ou les
+[00:12:09] registres du CPU ?
+[00:12:10] Euh CPU.
+[00:12:11] Ah d'accord.
+[00:12:11] Voilà quoi.
+[00:12:12] Voilà.
+[00:12:15] Bon voilà je aller moi.
+[00:12:16] Super.
+[00:12:17] Et tu réponds quoi ? Ça en fait les gar
+[00:12:19] était une très bonne expérience. Mais là
+[00:12:20] c'est trop pour moi petit AVC. J'ai pas
+[00:12:22] d'autres J'ai pas d'autres.
+[00:12:23] Non mais attends non non mais attends
+[00:12:24] attends attends. Tu peux pas nous
+[00:12:25] laisser comme ça là le contexte là. Il
+[00:12:27] faut dire tu regardes ton code, il
+[00:12:29] demande de te montrer des preuves
+[00:12:30] et en fait ils ont tu sais des grides de
+[00:12:32] faut cocher cette case fa cette case
+[00:12:35] Linux il faut un
+[00:12:37] antivirus sous Linux normal mais en fait
+[00:12:39] si tu l'as pas il a pas forcément la
+[00:12:41] c'est la roulette tu sais
+[00:12:42] complément. Mais non, il coche les
+[00:12:44] cases. Il coche les cases.
+[00:12:45] Non, mais je comprends pas parce que
+[00:12:46] heureusement que j'espère ne pas refaire
+[00:12:48] de PCS parce que les auditeurs qui
+[00:12:50] écoutent ça vont me [rires] défoncer.
+[00:12:52] J'ai jamais
+[00:12:53] fini. Tu as fini, je suis cramé dans le
+[00:12:54] business. C'est c'est
+[00:12:56] pardon mais je m'en remis pas.
+[00:12:59] OK, il faut cocher les cas.
+[00:12:59] Et tu coches les cases comme un te
+[00:13:01] Et en l'occurrence la case c'était quoi
+[00:13:02] ? Les registres. C'est
+[00:13:04] quand tu codes à chaque fin de fonction
+[00:13:06] il faut nettoyer les registres
+[00:13:07] et montre une épreuve. Raison. Et la
+[00:13:09] raison, elle est simple, c'est que je te
+[00:13:10] rappelle en MMX.
+[00:13:12] Oui,
+[00:13:13] et tous les extend, MM, EMMS, et cetera,
+[00:13:16] il faut les nettoyer, il faut les clire
+[00:13:17] à la main, parce que même si tu as un
+[00:13:18] switch de fonction, ils sont pas
+[00:13:19] forcément... donc à l'origine, la raison
+[00:13:22] elle est là: c'est qu'en fait les
+[00:13:23] registres MMX, XM...
+[00:13:25] et
+[00:13:27] là, d'accord, mais là je suis d'accord,
+[00:13:28] mais...
+[00:13:28] sauf qu'en fait en pyon en fait c'est le
+[00:13:30] enf c'est c'est le
+[00:13:31] fait tout seul mais du coup j'ai envie
+[00:13:32] de te dire
+[00:13:35] l'erreur de
+[00:13:36] ça passe [rires] quoi.
+[00:13:37] Non mais du coup c'est de ta faute. Tu
+[00:13:38] aurais dû les Tu aurais pas dû choisir
+[00:13:40] pon
+[00:13:41] je le fais. C'est juste que Python
+[00:13:42] Python il cle les registres.
+[00:13:44] Évidemment, tu te rends compte
+[00:13:46] mais bien sûr et
+[00:13:47] quand tu changes quand tu switches de
+[00:13:48] fonction évidemment
+[00:13:49] et me dit et tout il
+[00:13:50] après est-ce que c'est le plus grand de
+[00:13:51] nos problèmes quand tu m'as demandé de
+[00:13:52] chiffrer la mémoire euh
+[00:13:55] [rires]
+[00:13:56] est-ce que c'est vraiment le plus grand
+[00:13:57] des problèmes ? Je sais pas.
+[00:13:58] Tu sais ça fait penser au mec sur Vinted
+[00:13:59] qui dit je n'ai pas reçu mon colis. Il
+[00:14:01] dit "Envoie-moi la preuve que j'ai perçu
+[00:14:02] le colis."
+[00:14:03] Et il met de sa main comme ça avec rien.
+[00:14:05] Il met sa photo la main différents
+[00:14:07] angles. Elle dit "Voilà je l'ai pas
+[00:14:09] reçu. Qu'est-ce que tu veux que je fasse
+[00:14:10] ? Quoi ?" Tu vois, qu'est-ce que tu vas
+[00:14:11] répondre à ça ?
+[00:14:12] Ben, c'est bon ça. Fantastique. Ah mais
+[00:14:14] j'aime bien parce que du coup
+[00:14:15] quand tu l'expliques tu vois, ça fait
+[00:14:17] partie des trucs comme ça des fois où tu
+[00:14:18] vois tuas tuas envie envie envie d'aller
+[00:14:20] raller en fait. En fait c'est pas ça
+[00:14:22] c'est que toujours c'est cohérent.
+[00:14:24] C'estàd qu'en fait à l'origine il y a
+[00:14:25] quelqu'un il sait il a posé une vraie
+[00:14:27] question
+[00:14:28] mais en fait c'est passé il a écrit le
+[00:14:29] truc
+[00:14:30] et ensuite c'est passé à quelqu'un
+[00:14:31] culture druid
+[00:14:32] Non, non, non, pas du tout, qui était un
+[00:14:34] out sourceur d'un out sourceur, et on
+[00:14:35] lui a dit:«
+[00:14:36] Fais un fichier Excel de cochage de case
+[00:14:38] pour vérifier la compliance». Et donc,
+[00:14:40] lui, il recopie, mais en fait, il...
+[00:14:43] d'ailleurs, c'est pas lui qui a fait le
+[00:14:44] fichier Excel, on lui a donné le
+[00:14:45] template de fichier Excel et il y a pas
+[00:14:46] de de champ observation.
+[00:14:48] alors qu'en fait le premier mec a fait
+[00:14:49] que dans les cas vous faites du C et
+[00:14:51] vous faites [rires] du SMD à la main
+[00:14:52] vous devez nettoyer le registre mais en
+[00:14:53] en fait ça passe pas. Et ensuite bah tu
+[00:14:55] fais payer tu tu fais tester ça par des
+[00:14:57] auditeurs qui non des formateurs
+[00:14:59] d'auditeurs qui forment des auditeurs et
+[00:15:01] ensuite les auditeurs ils ont le 5è
+[00:15:03] downstream du fichier Excel et ils
+[00:15:04] arrivent ils disent "Tu as nettoyé tes
+[00:15:06] tes fichiers".
+[00:15:06] Attends, ça veut dire que il y a il y a
+[00:15:08] un hard de Python qui en dehors de
+[00:15:10] chaque fonction nettoie les registres et
+[00:15:12] tout pour de vrai ou pas ? Mais
+[00:15:13] forcément en fait quand tu quand quand
+[00:15:14] tu quand tu repasses en mode
+[00:15:16] Non mais quand tu
+[00:15:18] normalement que tu sois en LP32, en LP64
+[00:15:20] ou en ILP64
+[00:15:21] quand tu switches en mode kernel il
+[00:15:24] écrase ta stack, il nettoie tous tes
+[00:15:25] registres d'accord et si jamais tu
+[00:15:28] Non pas dans pas les registres
+[00:15:30] contre Kemp
+[00:15:32] pas les registres mais si tu as fait du
+[00:15:33] Simy mais que tu fais pas en python
+[00:15:35] parce que tu peux pas faire du pyon du
+[00:15:37] tuappelle une lipsée qui fait du Simedi
+[00:15:39] et elle rit pas aussi loin le monsieur
+[00:15:40] hein pour lui
+[00:15:42] Nous nous on sait ce que c'est un
+[00:15:43] registre. Le monsieur lui ce qu'il
+[00:15:45] voulait c'est les variables. Il a appelé
+[00:15:46] ça un registre ça. Ah oh là là.
+[00:15:49] Ça a échappé à ton contrôle là. [rires]
+[00:15:53] Et
+[00:15:53] tu réponds quoi ? Est-ce que vous avez 2
+[00:15:54] heures devant vous quand vous
+[00:15:55] Ah oui donc fallait faire machin égal.
+[00:15:57] En fait en fait normalement tu réponds
+[00:15:59] pas parce que tu en fait chaque fois que
+[00:16:00] tu réponds
+[00:16:03] potentiellement plaides le 5 amendement.
+[00:16:05] Non mais c'est se justifier, c'est
+[00:16:06] s'accuser et dans la sécou dans les
+[00:16:09] la dans la réglementation toujours comme
+[00:16:10] ça hein. Avez-vous fait ça ?
+[00:16:11] Donc en fait ça screenshot tu montre un
+[00:16:13] truc c'est pas du tout ce qu'il a
+[00:16:14] demandé mais c'est crédible variable
+[00:16:16] égale non ça passe
+[00:16:17] ça sert à rien mais ça passe. Et sur le
+[00:16:19] chiffrement en mémoire là on est au top
+[00:16:21] euh
+[00:16:22] c'est le moment où j'ai snappé en fait
+[00:16:23] c'est le moment où gros la bêtise en
+[00:16:25] face était trop grosse. Non non je lui
+[00:16:27] ai demandé bah du coup comment il fait
+[00:16:29] pour exécuter les instructions et
+[00:16:30] comment tu fais avec Petras en fait et
+[00:16:32] là il fait [rires]
+[00:16:33] et la baisselle a changé de camp.
+[00:16:35] Moi, tu sais comment on avait demandé
+[00:16:36] quand même nous euh pour la pour la RGPD
+[00:16:39] de hacher les numéros de téléphone.
+[00:16:42] On était là mais
+[00:16:44] ça n'a pas c'est stupide [rires]
+[00:16:46] parce que tu vois, on peut retrouver bah
+[00:16:48] tu vois enfin tu sais tu c'est le numéro
+[00:16:49] de téléphone c'est de zéro machin et
+[00:16:50] puis tu haches quoi. Donc c'est trivial
+[00:16:52] à retrouver et non c'était un truc qui
+[00:16:54] était Non non il faut acheter les
+[00:16:55] numéros de téléphone.
+[00:16:56] D'accord.
+[00:16:57] Et on avait
+[00:16:58] on avait après du coup on avait mais il
+[00:17:00] fallait on était là mais comment ça ils
+[00:17:01] font un secret ou un truc comme ça ? Non
+[00:17:03] non non. 256
+[00:17:05] numéro de téléphone Shawan ou je sais
+[00:17:07] pas quoi.
+[00:17:07] Ils connaissent les Rainbow Table ou tu
+[00:17:09] es pas rentré là-dedans ?
+[00:17:09] Non mais même non mais dans le cas d'une
+[00:17:11] même dans numéro de téléphone, tu as pas
+[00:17:12] besoin d'une Rainbow table. C'est tu
+[00:17:13] bruit de force. Enfin, il y a pas, tu
+[00:17:14] vois, de zéro à,
+[00:17:16] tu vois, les 10 numéros les 10 d'un
+[00:17:18] numéro de téléphone, il y en a, tu vois,
+[00:17:19] c'est bruit de forcé en en 20 secondes,
+[00:17:21] tu vois. Et du coup, on avait on avait
+[00:17:23] quand même été loin, on avait fait un
+[00:17:24] chat secret qu'on stockait, enfin, on
+[00:17:25] avait tout un truc pour essayer un peu
+[00:17:26] de pour avoir un salt par personne. Mais
+[00:17:29] donc là
+[00:17:29] Et alors non, alors du coup, ça nous
+[00:17:31] avait fait
+[00:17:32] réfléchir à
+[00:17:33] pour le coup. Il y avait quand même un
+[00:17:34] bel outcome parce qu'on avait dit:« En
+[00:17:36] fait, ce qu'on a besoin, c'est pas du
+[00:17:38] numéro de téléphone, ce qu'on a, la
+[00:17:40] vraie primitive qu'on avait besoin,
+[00:17:41] c'était une primitive d'égalité.»
+[00:17:43] Donc en fait, on s'en fout de matcher
+[00:17:44] les numéros de téléphone ou de matcher
+[00:17:45] un H triplement, je sais pas quoi truc
+[00:17:48] tant que c'est égal et du coup on on est
+[00:17:50] retombé sur nos patte au moins pour
+[00:17:51] notre santé mentale là-dessus. Et donc
+[00:17:53] voilà, grâce à Gill, nous avons retourné
+[00:17:55] l'émission. C'est donc Gill qui
+[00:17:56] interview
+[00:17:57] Steve ancien alors donc Steve ancien de
+[00:18:01] qu'est-ce qu'il ne faut pas dire ? Je
+[00:18:03] plaide le 5e amendement [rires]
+[00:18:05] de ne pas témoigner contre.
+[00:18:06] Je vais m'incriminer.
+[00:18:08] Je vais m'incriminer. Non mais tu vois,
+[00:18:09] ça me fait marrer le truc où tu regardes
+[00:18:10] un tout petit peu plus loin que la
+[00:18:12] règle. Et c'est pas tout à fait débit.
+[00:18:14] Ouais mais après tu as beaucoup de cas
+[00:18:15] où en fait tu regardes la règle et tu es
+[00:18:17] obligé de construire un argumentaire.
+[00:18:19] Non mais c'est surtout une une usine à
+[00:18:21] merde autour pour
+[00:18:23] juste cocher la case en fait.
+[00:18:24] Mais comme disait JB c'est le directeur
+[00:18:25] du Louvre une fois dans une conf, il
+[00:18:26] disait quand c'est pas logique c'est
+[00:18:27] historique. Ça veut dire qu'on a perdu
+[00:18:29] la logique de base. Et vu qu'on a perdu
+[00:18:31] la logique ça vient de l'histoire et on
+[00:18:33] fait on carit
+[00:18:34] ça.
+[00:18:35] Oui c'est ce que j'ai dit. Ouais. Non,
+[00:18:36] mais c'est ce j'aime bien quand il me
+[00:18:37] cite. Et tu sais, la citation, elle est
+[00:18:39] trop, trop belle, comme le disait le
+[00:18:40] grand Jean-Baptiste K
+[00:18:41] dans ses mémoires. [rires]
+[00:18:43] Dans ses mémoires, mais
+[00:18:44] audiovisuel8,
+[00:18:48] on a perdu la logique, et donc on, comme
+[00:18:50] tu dis, on suit tout, on recoche des
+[00:18:52] cases sans comprendre, parce qu'on a
+[00:18:53] perdu, ça devient historique. On sait
+[00:18:54] même plus pourquoi on le fait, et
+[00:18:55] l'auditeur ne sait même plus pourquoi il
+[00:18:57] demande. Donc donc c'est exactement ça
+[00:18:58] quand c'est pas logique c'est historique
+[00:19:00] ou c'est PCI
+[00:19:00] ou c'est PCI DS c'est PS
+[00:19:02] et ben merci beaucoup Gillent de te
+[00:19:04] revoir.
+[00:19:05] Et puis on se revoit très bientôt.
+[00:19:07] Salut, on continue notre épisode avec
+[00:19:09] les Co. Une CTO ne devrait pas dire ça.
+[00:19:11] Et là, on reçoit Eveline.
+[00:19:14] Bonjour.
+[00:19:14] Coucouine. Eveline Noton, comment vas-tu
+[00:19:16] ?
+[00:19:17] Bah très bien. Et vous ?
+[00:19:18] Ça se passe ça se passe bien Techroc
+[00:19:19] pour toi ?
+[00:19:19] Ah bah toujours, c'est super.
+[00:19:21] Franchement le niveau de QI
+[00:19:23] de
+[00:19:23] tech
+[00:19:24] de CTO au mètres carré quand même assez
+[00:19:26] impressionnant quoi.
+[00:19:27] Enfin, c'est la tech donc tu as toujours
+[00:19:28] un très fort QI.
+[00:19:29] Ouais mais de Q tech, tu vois
+[00:19:32] donc
+[00:19:33] on est vraiment bon. Et donc une CTO
+[00:19:35] devrait pas dire ça. Qu'est-ce que CTO
+[00:19:37] ne devrait pas dire ?
+[00:19:38] Arrêtez de nous dire que le problème
+[00:19:39] c'est le code. C'est pas vrai.
+[00:19:41] Ah parce qu'on te dit ça souvent.
+[00:19:43] Ah ouais mais surtout avec
+[00:19:44] le vibe coding tout ça, on te dit non
+[00:19:46] mais c'est parce qu'il faut que le code
+[00:19:47] aille plus vite. Mais non c'est faux.
+[00:19:49] Make it faster, make no mistake.
+[00:19:52] Allez, on va bouffer.
+[00:19:53] Tu peux dire OK, tu vas plus vite sur le
+[00:19:54] code mais c'est jamais que de
+[00:19:55] l'optimisation locale et que tu as pas
+[00:19:57] résolu ton problème
+[00:19:58] à la techrocore, on a des calls tous les
+[00:20:01] vendredis matin. On a 1 heure où on
+[00:20:03] parle d'IA tous nos nos questions, nos
+[00:20:06] problèmes, les avancées et c'était la
+[00:20:08] semaine dernière, il y en a
+[00:20:10] il y a un qui arrive qui dit "Est-ce que
+[00:20:12] vous pouvez m'aider ? Mon management
+[00:20:14] veut que tout le monde se mette à coder.
+[00:20:15] Les product managers veulent coder. Et
+[00:20:17] là moi j'ai un peu la moutarde qui est
+[00:20:18] monnaie qui dit non mais s'en fout que
+[00:20:20] les product manager il code. Ce qu'on
+[00:20:22] demande au product manager c'est d'être
+[00:20:24] bon sur leur métier. Leur métier c'est
+[00:20:26] d'aller voir le business, de trouver les
+[00:20:28] bonnes features et de rapporter de nous
+[00:20:30] définir celle qui va pouvoir rapporter
+[00:20:31] de l'argent à la boîte.
+[00:20:32] Ouais mais ça c'est difficile à faire.
+[00:20:33] Ah oui c'est sûr.
+[00:20:34] Alors que prompter un Claude en disant
+[00:20:37] règle mon problème et surtout fais pas
+[00:20:38] d'erreurs. C'est quand même plus simple.
+[00:20:39] C'est exactement ça c'est effort
+[00:20:41] et ça me casse les pieds.
+[00:20:43] Aïe ! Allez hop !
+[00:20:44] [rires]
+[00:20:45] Ça me casse les pieds parce que le
+[00:20:46] problème c'est pas le conne dans une
+[00:20:48] boîte, c'est assuré. Ben vous savez toi
+[00:20:50] tu sais tu es entrepreneur
+[00:20:52] faut trouver la le bon le bon sujet et
+[00:20:54] t'assurer que ta boîte va avancer. Une
+[00:20:56] autre anecdote sur ce tru là c'est une
+[00:20:58] époque c'était la grande mode de
+[00:20:59] Airtable.
+[00:21:00] Ouais
+[00:21:01] ça vous parle Airtable c'est une base de
+[00:21:03] données en ligne.
+[00:21:03] Non non mais encore très bien. C'est un
+[00:21:05] c'est Access refaire. C'est pas une base
+[00:21:07] de données en ligne. C'est Accès
+[00:21:08] refaire. C'est génération c'est access
+[00:21:11] en ligne access vraiment pas une base de
+[00:21:13] données
+[00:21:13] et là aussi c'est cool n'importe qui
+[00:21:15] peut coder des workflow des trucs
+[00:21:18] c'était l'air du no code je me rappelle
+[00:21:19] les conférences no code et tout
+[00:21:22] j'avais posé un peu le revival des macro
+[00:21:24] hein pour être moi j'ai des grosses
+[00:21:26] vibes macro Excel tu vois qui app les no
+[00:21:29] codeurs les citizen developers tu vois
+[00:21:31] il y avait vraiment plein de noms
+[00:21:32] Et là, c'était ça aussi, c'était« tout
+[00:21:33] le monde peut coder». Et je me souviens,
+[00:21:34] il y avait
+[00:21:35] un quelqu'un de FWKS qui était venu
+[00:21:38] faire une
+[00:21:39] conférence ici, il y a
+[00:21:40] 3 4 ans,
+[00:21:42] où il parlait du code, d'architecture,
+[00:21:44] et à la fin c'était, la la mode du no
+[00:21:45] code. Donc, je pose la question, je
+[00:21:46] dis:« Bon, et tout ça par rapport au no
+[00:21:48] code?» Et là, il fait:« No code, on s'en
+[00:21:50] fout, je veux pas en parler.»
+[00:21:52] no code no object quo
+[00:21:53] Ouais, c'est ça. Et, donctable,
+[00:21:55] j'étais dans une boîte où
+[00:21:57] plein de trucs étaient codés surtable
+[00:22:00] avant qu'il découvre le prix des
+[00:22:01] licences.
+[00:22:02] [grognement] Et là, tu avais un mec au
+[00:22:03] sales qui avait codé plein de workflow,
+[00:22:06] plein de rappel, plein de trucs. Puis un
+[00:22:08] jour, il vient voir, il fait euh: "Ah
+[00:22:09] non mais c'est chiant, euh, tout le
+[00:22:10] monde vient nous demander de faire des
+[00:22:12] corrections et d'ajouter des
+[00:22:13] fonctionnalités." Je viens de dire
+[00:22:16] dans monde,
+[00:22:17] je t'explique comment ça marche."
+[00:22:19] Et c'est pour ça que le problème c'est
+[00:22:21] pas le code. On est chiant quand à la
+[00:22:23] tech mais parce que le code on veut que
+[00:22:25] ce soit structuré, on veut qu'il y ait
+[00:22:26] une gouvernance, on veut connaître les
+[00:22:28] règles, on veut qu'il y ait de la
+[00:22:29] connaissance partagée, on veut éviter le
+[00:22:31] bus factor. C'est pour ça qu'on est
+[00:22:32] chiant et qu'on veut organiser et que
+[00:22:34] peut-être qu'on est lent. Mais en fait
+[00:22:37] non, c'est juste que c'est organisé,
+[00:22:39] structurer.
+[00:22:39] Créer, c'est facile, maintenir c'est
+[00:22:41] difficile.
+[00:22:41] Ah bah oui, c'est clair.
+[00:22:42] Bah surtout aujourd'hui, c'est que
+[00:22:44] maintenant que coder, c'est gratuit, il
+[00:22:46] faut faire deux choses difficiles. C'est
+[00:22:47] parler au kidant et faire des
+[00:22:48] spécifications et comprendre quel est le
+[00:22:50] vrai besoin métier. Et ensuite, faut
+[00:22:52] maintenir à la fin les deux trucs que
+[00:22:53] bah personne veut faire.
+[00:22:54] Bah maintenir, tu mets ça à lien,
+[00:22:56] tu dire "Vas-y, maintiens le code."
+[00:23:00] Tu as une centaine de projets, les
+[00:23:02] centaine de projets, elles ont un
+[00:23:03] millier de dépendances. tu as 100000
+[00:23:04] dépendances et tu les forces que toutes
+[00:23:06] et bien sûr l'IA va complètement
+[00:23:08] maintenir tout advitam eternan et
+[00:23:10] gratuitement.
+[00:23:11] Bah bien sûr.
+[00:23:11] Moi moi je me rappelle un grand groupe
+[00:23:13] que je peux pas citer mais il ils
+[00:23:15] avaient mis ils avaient fait des
+[00:23:16] formations no codes ils avaient mis du
+[00:23:17] table partout donc tous les salariés
+[00:23:20] tout le monde avait le droit de
+[00:23:20] développer des applis tout le shadow IT
+[00:23:22] c'était devenu on autorisé quoi. Donc tu
+[00:23:24] imagines il voulait combattre le shadow
+[00:23:26] IT en faisant en faisant en laissant le
+[00:23:28] le nocode mais pas hyper bien gouverné.
+[00:23:29] Ils sont rendus compte que la majorité
+[00:23:32] des gens du business, du métier, des
+[00:23:33] product managers avaient pas une vision
+[00:23:35] des autorisations qui étaient assez
+[00:23:37] bonnes et donc quasiment toutes les
+[00:23:39] applis étaient scope hall. On avait tout
+[00:23:40] le monde avait le D accès à tout
+[00:23:42] Et donc, ils sont dit:« Ou là là là!»
+[00:23:44] Parce que oui, hein, des mecs du
+[00:23:45] business ils mettaient toute, tout le
+[00:23:47] fichier CSV, il mettait dans le truc. Et
+[00:23:50] de voir en fait qu'on réinvente toujours
+[00:23:51] les mêmes choses from first principle...
+[00:23:53] Tu vois, là en ce moment, on réinvente
+[00:23:54] la dette technique from first principle,
+[00:23:56] tu vois. Mais voilà, c'est pour ça que
+[00:23:57] je parlais d'Access,
+[00:24:00] tournaient avec de l'Excel,
+[00:24:02] du VBA et des trucs Access. Et quand
+[00:24:05] Microsoft dit:« Oh là là, faut faire
+[00:24:06] tourner ça dans le cloud», ils t'ont
+[00:24:07] pondu cette immondice qui s'appelle
+[00:24:09] SharePoint. Mais la [rires] raison
+[00:24:10] véritable, c'est juste que c la seule
+[00:24:12] façon de faire tourner des macro Excel
+[00:24:13] dans le cloud, quoi. Et comment tu gères
+[00:24:15] ces discussions là avec justement la
+[00:24:17] direction générale en leur disant
+[00:24:18] écoutez les mecs
+[00:24:20] arrêter de faire croire que tout le
+[00:24:21] monde peut être développeur, on peut
+[00:24:22] faire des poques certes mais on peut
+[00:24:23] pas. C'est un métier quoi.
+[00:24:25] C'est un change management parce que le
+[00:24:27] problème c'est que
+[00:24:28] le
+[00:24:29] la hype peut-être pas
+[00:24:31] puisque si tu lis les trucs un peu level
+[00:24:33] high level c'est euh ah non non mais
+[00:24:36] tout va bien, vous avez 30 % de monde en
+[00:24:38] moins dans vos équipes tech. Tout le
+[00:24:39] monde peut automatiser vos process donc
+[00:24:41] il faut casser ça et réussir à leur
+[00:24:43] montrer petit à petit que ça va pas mais
+[00:24:45] c'est hyper difficile. On a eu
+[00:24:47] passer pour la rabajoageois quoi.
+[00:24:49] On est toujours les chieurs à la tête ou
+[00:24:50] hasbine quoi.
+[00:24:53] Ouais, c'est ça. Toi, tu veux pas
+[00:24:53] avancer, tu veux pas mettre de lit à
+[00:24:55] partout. Mais on a eu une autre anecdote
+[00:24:57] là, sur un col Techrox ou euh
+[00:24:59] sur un CFO
+[00:25:01] qui n'avait pas compris tous les
+[00:25:03] problèmes d'autorisation sur Lien,
+[00:25:05] qui s'est développé un agent pour aller
+[00:25:07] valider des transactions bancaires sur
+[00:25:09] le site des impôts sur Penny. Et puis il
+[00:25:11] avait mis un agence que, tu comprends,
+[00:25:13] sur le MCP Penny; c'était pas possible,
+[00:25:15] mais il y avait des raisons pour ça, en
+[00:25:16] fait. Et du coup, tu tombes là-dessus,
+[00:25:18] tu fais "Oh là là là là, on va avoir
+[00:25:20] quelques petits souvirement."
+[00:25:23] Tu as fait un virement de 6 millions.
+[00:25:25] Effectivement, effectivement.
+[00:25:27] Absolutely.
+[00:25:28] Oui. [rires]
+[00:25:28] Ah bah voilà.
+[00:25:30] La seule bonne nouvelle de tous ces
+[00:25:31] trucs là, c'est qu'on a pas fini d'avoir
+[00:25:33] du boulot.
+[00:25:34] Ouais. Mais c'est cool.
+[00:25:36] Est-ce que le boulot change, mais tu
+[00:25:36] vois par exemple moi ça m'est arrivé
+[00:25:38] plusieurs fois de dire aux gens "Bah en
+[00:25:39] fait c'est super ton process, est-ce que
+[00:25:40] tu veux pas l'écrire ?"
+[00:25:42] Ah non non, on veut pas l'écrire. Mais
+[00:25:44] je fais si si si. Alors juste écris même
+[00:25:45] as code mais juste écris ton process et
+[00:25:48] quand il eux-mêmes n'arrivent même pas à
+[00:25:49] écrire leur process [souffle coupé]
+[00:25:51] que je te je t'impléente ça ? Mais vous
+[00:25:53] avez pas vu cette histoire du CEO d'une
+[00:25:54] boîte. Alors, je sais pas s'il a fait ça
+[00:25:55] pour la la pierre ou pas, mais le CE de
+[00:25:57] cette boîte, il s'est fait un agent
+[00:25:58] lui-même pour gérer ses finances, et
+[00:26:00] dans [souffle coupé] le Slack de la
+[00:26:01] boîte, dans le channel général, le
+[00:26:03] screenshot de son compte en banque parce
+[00:26:05] que l'agent avait trouvé ça pertinent de
+[00:26:08] de le mettre à cet endroit-là, et il est
+[00:26:09] en mode:«
+[00:26:10] What the fuck ?» Tu vois pourquoi il y a
+[00:26:12] mon screenshot pour
+[00:26:13] les mec ont réagi hein 20000 balles pour
+[00:26:14] un ron de noyer ? Non non non non
+[00:26:15] [rires]
+[00:26:17] c'est pas le bon prix. Voilà la roche
+[00:26:18] bobois donc voilà
+[00:26:20] mais moi je trouve que la un peu la
+[00:26:22] conclusion de toi cette remarque c'est
+[00:26:23] de se dire qu'on a toujours pas réussi à
+[00:26:25] expliquer notre métier
+[00:26:27] ouais
+[00:26:27] On on a, les gens pensent toujours qu'il
+[00:26:29] suffit d'être pisseur de code pour être
+[00:26:32] software engurer, parce que maintenant
+[00:26:33] j'assise beaucoup pour dire en fait ce
+[00:26:35] dont on a besoin dans les équipes, c'est
+[00:26:36] pas juste des gens qui savent coder dans
+[00:26:38] un langage, une expertise; c'est des
+[00:26:39] software engers qui comprennent
+[00:26:41] l'ensemble, qui comprennent
+[00:26:42] l'architecture, qui comprennent
+[00:26:43] l'importance de l'observabilité, qui
+[00:26:46] vont quand même avoir une connaissance
+[00:26:47] métier, ce qui du coup on va remonter
+[00:26:49] dans les couches pour avoir la
+[00:26:50] connaissance métier, et du coup on a
+[00:26:52] toujours pas réussi à faire, à expliquer
+[00:26:54] nos métiers depuis que le existe, inur
+[00:26:56] logiciel, c'est pas programmeur, quoi.
+[00:26:58] De, en fait, ça fait partie des des
+[00:27:00] métiers qui sont à la fois col blanc et
+[00:27:02] col bleu, quoi. C'est-à-dire que tu as
+[00:27:03] une partie entre guillemets
+[00:27:05] d'architecture et une partie de muscle.
+[00:27:07] Ouais. Et euh
+[00:27:08] et malheureusement bah il y a un peu ce
+[00:27:10] regard de dire que c'est surtout du
+[00:27:11] muscle
+[00:27:12] mais en fait tout le muscle que tu mets
+[00:27:14] c'est l'architecture que tu as pas faite
+[00:27:15] quoi. Allez allez je vous la donne. Mais
+[00:27:17] jusqu'où tu vas dans la conviction pour
+[00:27:19] leur dire: «Écoutez les gars, vous êtes
+[00:27:20] en train de vous planter»? Ou, à un
+[00:27:21] moment, c'est où la limite? Tu dis:« Bon
+[00:27:23] écoutez, je vous l'ai dit, je l'ai
+[00:27:24] écrit, je l'ai répété, maintenant voilà,
+[00:27:26] revenez me voir dans 3 semaines quand
+[00:27:28] quand vous avec des larmes». Tu vois
+[00:27:29] quand, comment tu... jusqu'où tu vas
+[00:27:31] dans... parce que tu passes pour la
+[00:27:33] vraiment la rabiso, pour le roi Bajois.
+[00:27:34] Souvent, on te renvoie dans tes buts en
+[00:27:36] disant:« Non mais toi tu t'occupes de la
+[00:27:37] tech
+[00:27:38] donc tu viens pas jouer dans notre
+[00:27:40] truc». Donc faut réussir à un peu sortir
+[00:27:42] une casquette d'ci en, en fait, en plus
+[00:27:44] de cito, pour dire:« Non mais en fait ce
+[00:27:46] que vous faites là, ça ça me ça me
+[00:27:48] concerne aussi, parce que vous allez
+[00:27:50] faire des trucs qui vont sans doute
+[00:27:52] impacter après. Si vous changez le funel
+[00:27:54] d'acquisition, s'il vont changer des
+[00:27:56] trucs, il faut quand même que moi je
+[00:27:57] sache ce que vous faites.» Mais c'est
+[00:27:58] des grosses discussions et après faut
+[00:28:00] réussir à passer. C'est Philippe Vimard
+[00:28:03] qui parlait de ce rôle de City Inablur.
+[00:28:05] Donc faut enfiler sa casquette de City
+[00:28:06] Inablur, aller voir toutes les équipes,
+[00:28:09] donc se faire des bonnes relations de
+[00:28:11] confiance avec tout le monde pour dire
+[00:28:13] "OK, qu'est-ce que tu fais ? Comment tu
+[00:28:14] utilises, je t'explique ? travailler
+[00:28:17] avec la sécurité, le légal compliance
+[00:28:19] pour dire "OK, il faut quand même qu'on
+[00:28:20] mette un truc qui bloque pas tout le
+[00:28:21] monde." Mais comment est-ce qu'on
+[00:28:22] définit un framework que le qui fait que
+[00:28:25] les gens vont pouvoir utiliser l'IA sans
+[00:28:27] qu'on vienne tout le temps dire "Non,
+[00:28:29] c'est pas possible.
+[00:28:30] C'est la diplomatie à ce stade là. C'est
+[00:28:31] bah tu es obligé.
+[00:28:33] Sinon, tu fais pas ton métier de sito.
+[00:28:35] Sinon, on te renvoie
+[00:28:37] vers tes équipes exécutantes avec une
+[00:28:39] question comme on avait déjà posé. Non
+[00:28:40] mais comment ça se fait que ton que en
+[00:28:42] tech vous ne sachiez pas définir une
+[00:28:44] vélocité standard par dev ?
+[00:28:46] et on te renvoie avec ces questionsl
+[00:28:47] pour te dire bon ben voilà vas-y tu as 3
+[00:28:49] heures pour répondre
+[00:28:50] ou quand est-ce que le projet finit ou
+[00:28:51] donne-moi une date exacte. Donne-moi une
+[00:28:53] date
+[00:28:53] donne-moi une date exacte ce genre de
+[00:28:55] truc quoi.
+[00:28:55] Et moi je dis mais combien ça touour
+[00:28:56] trop loin ?
+[00:28:57] Oui. OK. Bah
+[00:28:59] quoi ?
+[00:29:00] Non mais donne-moi une date exacte pour
+[00:29:01] la sortie du projet. Donne-moi une date
+[00:29:02] exacte quand on interdra ce chiffre
+[00:29:03] d'affaires. Voilà voilà voilà quand tu
+[00:29:05] me donnes la bonne date moi je te
+[00:29:06] donnerai la bonne date. Donc voilà. Ben
+[00:29:08] écoute merci beaucoup Eveline c
+[00:29:11] c'était cool avec un beau t-shirt
+[00:29:12] European Sovereign. Voilà. Euh
+[00:29:15] ça reste ici. C'est important.
+[00:29:16] Très très [rires] on y travaille. On y
+[00:29:18] travaille. Travaille.
+[00:29:20] Merci beaucoup Eveline.
+[00:29:20] Merci.
+[00:29:21] Salut.
+[00:29:21] Et on reçoit un nouveau sitio et là
+[00:29:23] c'est Alain Buzzacaro.
+[00:29:24] Enchanté.
+[00:29:25] Salut.
+[00:29:26] Salut. Salut. Tu vas bien ?
+[00:29:27] Très très bien. Et vous-même ?
+[00:29:28] On est bien à Techrox ?
+[00:29:29] Et ben on est super à Techrox, on adore.
+[00:29:31] Regarde.
+[00:29:31] Et ben écoute, tu d'ailleurs tu étais en
+[00:29:33] tu étais en train d'écouter quand tu as
+[00:29:34] dit "Attends, viens." Ben oui oui oui
+[00:29:35] parce que c'était passionnant Alb
+[00:29:37] Michon. C'était passionnant.
+[00:29:38] Et ben écoute donc toi tu es city odeur
+[00:29:40] Mantou. Alors, c'est une boîte de
+[00:29:42] conseil et d'ingénierie et qui a la
+[00:29:45] particularité d'être présent dans 60
+[00:29:46] pays avec plus de 10000 personnes.
+[00:29:48] Voilà. Et
+[00:29:49] 10000 personnes.
+[00:29:50] Oui, j'ai une petite boîte d'ingénierie
+[00:29:52] avec ça.
+[00:29:54] Oh oui ! Oh 10000 ! Ouais !
+[00:29:55] Et indépendante. Et ça c'est important
+[00:29:57] de
+[00:29:58] félicitation.
+[00:29:58] Ah bah ça ça c'est cool. Et donc le
+[00:30:00] thème c'est un city ne devrait pas dire
+[00:30:01] ça. Alors qu'est-ce que tu es venu nous
+[00:30:03] raconter que tu devrais pas dire
+[00:30:05] en live ?
+[00:30:07] Alors euh
+[00:30:08] ce que j'ai fait, c'est que j'ai réussi
+[00:30:10] à prédire quasiment les les résultats de
+[00:30:12] l'élection présidentielle de 2012 et
+[00:30:14] c'est le résultat c'était 404.
+[00:30:17] Euh [rires]
+[00:30:18] et ça ça devrait vous faire Marie. Alors
+[00:30:20] euh j'arrive, je suis CTO chez euh euh
+[00:30:23] France Télévision. Euh
+[00:30:25] en 2012,
+[00:30:27] mon premier jour, juste pour vous mettre
+[00:30:28] dans l'ambiance, j'arrive le lundi
+[00:30:30] matin, mon boss me dit "Écoute, désolé,
+[00:30:32] réunion de crise, le le 15 de France a
+[00:30:35] joué hier et ça a fait tomber toutes les
+[00:30:36] plateformes." Donc euh voilà et tu vas
+[00:30:38] être responsable de ça.
+[00:30:40] Donc ça ça met dans l'ambiance.
+[00:30:41] C'est-à-dire que
+[00:30:43] c'était à l'époque c'était du streaming
+[00:30:45] mais ça marchait pas très bien. Donc
+[00:30:46] tout tombait
+[00:30:47] euh
+[00:30:48] en 2012
+[00:30:48] en 2012 [raclement de gorge]
+[00:30:50] euh
+[00:30:51] et on avait tout un tas de choses qui
+[00:30:53] étaient prévues, notamment plein
+[00:30:54] d'événements sportifs et notamment les
+[00:30:56] présidentiels
+[00:30:57] qui grand événement sportif
+[00:30:59] qui est un peu un événement sportif
+[00:31:01] maintenant qu'il y aineurs qui se
+[00:31:02] présent donc
+[00:31:03] ça commencé 2 ans avant maintenant le
+[00:31:05] runup et tout
+[00:31:07] et donc
+[00:31:09] avec donc juste pour info, je viens de
+[00:31:11] chez octo euh je fais venir je fais
+[00:31:14] intervenir des gars d'Octo.
+[00:31:16] on on simplifie l'architecture et on met
+[00:31:19] tout un système de cash. Et évidemment
+[00:31:22] le problème du caching, c'est que la
+[00:31:23] fraîcheur de la donnée, elle est pas au
+[00:31:25] top. Et là, la rédaction nous oblige
+[00:31:28] nous demande absolument à mettre à jour
+[00:31:30] les données à à 19h59
+[00:31:34] 59 secondes. Et là, on essaie de leur
+[00:31:36] dire "Mais les gars, ça va pas tenir
+[00:31:38] quoi. Ça va pas tenir. Si on fait ça,
+[00:31:39] tout explose." Et comme on narrivait pas
+[00:31:42] à les convaincre, je leur dis "Bon,
+[00:31:44] écoutez les gars, de toute façon, moi je
+[00:31:46] connais les résultats, c'est 404.
+[00:31:48] Ouais.
+[00:31:49] Ça va ça va péter. Et
+[00:31:51] et c'est le moment où faut pas que ça
+[00:31:52] pète quoi. C'est le moment pas ça pète.
+[00:31:53] Et alors euh finalement ils nous disent
+[00:31:55] "OK, c'est bon, ça va,
+[00:31:57] vous t'inquiète pas, on te fait
+[00:31:58] confiance, finalement c'est pas très
+[00:31:59] grave." Et heureusement parce que le
+[00:32:01] soir des
+[00:32:02] des élections euh bah tous les autres
+[00:32:05] sites ont commencé à tomber.
+[00:32:07] Ah ouais
+[00:32:07] ouais. Tu avais euh le site belge qui
+[00:32:09] commence à tomber. J'avais un pote qui
+[00:32:10] était sitio au monde. Le site du Monde,
+[00:32:12] il tombe, et tout le trafic, tu le vois
+[00:32:14] arriver chez toi. Et là, tu fais:«
+[00:32:16] Waouh!»
+[00:32:17] Et ça a tenu, donc succès.
+[00:32:20] Mais l'histoire est pas finie, parce que
+[00:32:22] 2 ans plus tard, on fait les
+[00:32:23] municipales, et là, on pensait qu'on
+[00:32:25] avait, tu vois, qu'on masterisait le
+[00:32:27] truc quoi, et là, ça a pété.
+[00:32:30] Ah [rires] et mais donc ce que tu veux
+[00:32:32] dire c'est que les données étaient
+[00:32:33] cétait le le cash était combien de temps
+[00:32:34] vous c'est des données d'il y a combien
+[00:32:35] de minutes
+[00:32:36] en fait tu as tout un quand tu fais du
+[00:32:38] streaming comme ça tu as tout un système
+[00:32:39] qui est de cach tu as du varniche tu
+[00:32:43] mets enfin tuas tu as de la camaille qui
+[00:32:45] qui
+[00:32:46] est là qui prend tout et
+[00:32:48] on pouvait mettre à jour les données. Je
+[00:32:50] pense que c'était une à 2 minutes, tu
+[00:32:52] vois avant mais si on les mettait à la
+[00:32:53] dernière seconde c'était sûr que le
+[00:32:55] serveur origine il allait exploser quo
+[00:32:56] ah c'était un cash au sens vraiment cash
+[00:32:58] frontal.
+[00:33:01] On est en 2012 encore hein, tu vois.
+[00:33:03] Donc Varnich, elle a dit c'est c'est
+[00:33:04] bien le streaming ça évolue depuis
+[00:33:06] maintenant. Ça marche pas. Ouais, ça
+[00:33:07] marche.
+[00:33:08] Non non,
+[00:33:09] en fait oui, c'est sûr pour de la
+[00:33:11] donnée, tu fais des caches, les CDN, ils
+[00:33:14] ont quand même beaucoup évolué. La
+[00:33:15] vidéo, ça a très très peu évolué
+[00:33:17] et et ça marche pas terrible et ça coûte
+[00:33:20] très cher pour ce que c'est. Et et
+[00:33:21] surtout tu regardes, il y a un vrai
+[00:33:23] problème, c'est que les CDN tombent
+[00:33:24] financièrement. C'est qu'en fait bah on
+[00:33:26] a une
+[00:33:27] a il y a beaucoup de CDN qui ont pas
+[00:33:29] tenu dernièrement quoi. Et d'ailleurs tu
+[00:33:30] regardes à Camaï maintenant la moitié de
+[00:33:32] leur résultat c'est des services de
+[00:33:33] sécurité. Donc il y a eu beaucoup de
+[00:33:35] compétitions, les prix sont descendus
+[00:33:36] très très vite, il y a pas beaucoup de
+[00:33:38] marge et donc résultat et la vidéo bah
+[00:33:40] en fait ça ça coûte très cher et
+[00:33:43] et ça rapporte pas assez.
+[00:33:44] Mais donc quand les sites tombent c'est
+[00:33:45] quoi
+[00:33:47] le monde et les autres là ils ont eu les
+[00:33:48] résultats quoi 2 3 10 minutes après ils
+[00:33:50] ont rien sorti ? Non non, c'est que ton
+[00:33:52] système
+[00:33:53] Ouais, tout le trafic il bascule en fait
+[00:33:55] ton système qui
+[00:33:57] il y a tellement de de trafic, tu peux
+[00:33:59] plus le remonter. C'està-dire qu' au
+[00:34:01] moment où tu essayes de remonter ton
+[00:34:02] système, bam bam bam, ça le fait
+[00:34:04] défoncer quoi.
+[00:34:04] Donc les résultats de 20h étaient en
+[00:34:06] fait les résultats de 19h55 quoi.
+[00:34:08] Ouais, c'est ça. C'était un peu avant
+[00:34:09] mais c'était le premier tour donc tu
+[00:34:10] vois ça passait à peu près.
+[00:34:11] C'est quel ordre d'idée ? C'est quel
+[00:34:13] ordre de trafic ? 800000 roquettes par
+[00:34:15] seconde.
+[00:34:15] 800000 par seconde. Ouais.
+[00:34:17] Ça commence à
+[00:34:18] et figure-toi que le 800000 c'était pas
+[00:34:20] pour le les élections, c'était le pour
+[00:34:23] les Jeux Olympiques et c'était très
+[00:34:25] visible. C'était en vendredi, je me
+[00:34:26] rappelle vers 16h, c'était la finale de
+[00:34:28] Teddy Riner.
+[00:34:29] Ah bah tu vois.
+[00:34:30] Et ben maintenant et ben c'est peut-être
+[00:34:31] lui aux élections maintenant.
+[00:34:33] Ça sera bientôt heureux encore la finale
+[00:34:34] de Teddy Riner.
+[00:34:35] Ça sera peut-être la finale de Teddy
+[00:34:37] Riner. En fait, moi ce que j'en ai
+[00:34:38] retenu, c'est que face au trafic, faut
+[00:34:40] être assez humble quoi. C'està-dire que
+[00:34:42] tu sais jamais où ça va péter. Tu peux
+[00:34:45] faire des des tests, tu peux faire de de
+[00:34:47] tu peux faire ce que tu veux. Tu sais
+[00:34:48] pas exactement où ça va péter quoi.
+[00:34:50] C'est mort JB le multicast.
+[00:34:52] Bah c'est mort parce que personne en
+[00:34:53] fait tu as un problème, c'est que
+[00:34:54] personne s'est jamais mis d'accord sur
+[00:34:55] comment faire du multicast
+[00:34:57] parce que sur le papier c'était ce que
+[00:34:58] toi tu
+[00:34:59] switch quoi et puis voilà. Ah mais je te
+[00:35:01] l'ai envoyé sur Link
+[00:35:01] et donc en fait les gens font ça en one
+[00:35:03] mais en fait personne n' réussi à
+[00:35:04] personne maîtrise ça bien.
+[00:35:06] Même free ils ont arrêté, ils font du
+[00:35:07] HLS sur leur propre réseau.
+[00:35:09] Euh tu vois c'est c'est c'est nul quoi.
+[00:35:11] Mais mais tu vois même là sur ces
+[00:35:12] histoiresl en fait normalement tu
+[00:35:13] devrais tout enfin tu vois 800000
+[00:35:14] requettes seconde tout serait tout si
+[00:35:16] c'est des données assez simples qui sont
+[00:35:17] en RAM
+[00:35:18] euh c'est ça enfin tu vois c'est pas de
+[00:35:20] l'ordre de grandeur ingérable tu vois.
+[00:35:21] Après 2012 hein, faut quand même euh mme
+[00:35:24] aujourd'hui. Même aujourd'hui, en fait
+[00:35:25] le truc c'est que sur
+[00:35:26] le streaming. Ouais. Ça
+[00:35:27] en fait c'est que en fait
+[00:35:29] tous ces trucs-là sont faits pour gérer
+[00:35:31] des sites de news avec
+[00:35:33] euh tu gères beaucoup de pages en cash
+[00:35:36] et tu vas en C'est c'est abrupte. C'est
+[00:35:38] ça aussi le les difficultés. Cela dit,
+[00:35:39] tu connais le l'échéance.
+[00:35:41] Tu connais l'échéance.
+[00:35:43] Ouais. En fait, il y a une autre grande
+[00:35:45] difficulté, c'est de faire en sorte que
+[00:35:47] tes tes tes sites de bac notamment dans
+[00:35:49] la rédaction, ils puissent tenir.
+[00:35:51] C'estàdire que si, pour les pour les
+[00:35:52] journalistes, ils doivent pouvoir
+[00:35:54] continuer à faire des des... tu as pas
+[00:35:56] que les résultats. Et ensuite, si tu
+[00:35:58] veux le, tout l'enjeu c'est de faire en
+[00:35:59] sorte que les les journalistes puissent
+[00:36:01] faire toutes leurs analyses, tout ça, et
+[00:36:03] les publier. Et celle-là, il faut
+[00:36:05] qu'elles arrivent à passer, quoi. Et
+[00:36:06] c'est qui un petit peu compliqué
+[00:36:07] àticuler quoi. C'estàd qu'en fait on
+[00:36:09] avait fait une erreur aussi, c'est que
+[00:36:11] tu avais le le bac était trop couplé de
+[00:36:12] front
+[00:36:13] et donc les architectures et du coup le
+[00:36:15] front il prenait tellement de cher que
+[00:36:17] le bac il répondait plus.
+[00:36:18] C'était quoi le
+[00:36:19] la techno
+[00:36:20] du drupal ? Ah oui.
+[00:36:21] Ah oui d'acc.
+[00:36:22] 2012 hein.
+[00:36:23] 2012
+[00:36:25] et tu as une histoire aussi de un peu
+[00:36:26] sur plus managerial.
+[00:36:27] Ouais ouais. Alors là c'est plus Lego
+[00:36:29] qui va être touché. Euh donc on est euh
+[00:36:31] il aime beaucoup les Lego hein.
+[00:36:33] [rires]
+[00:36:34] Donc [souffle coupé] on est en en
+[00:36:36] juste avant le Covid et
+[00:36:38] avec la personne avec qui je fais la
+[00:36:40] trans donc là je suis chez Loxitane le
+[00:36:42] groupe Loxitan
+[00:36:44] Et avec mon pote avec qui on fait toute
+[00:36:45] la transformation, on a une intuition de
+[00:36:47] de mettre en place du management et on
+[00:36:49] se dit:« Bah tiens, on va se faire
+[00:36:50] accompagner.» Et
+[00:36:52] voilà, on a des bases, tu vois, mais on
+[00:36:54] se dit:« Bon ben quand même, c'est c'est
+[00:36:55] super. intéressant» Et
+[00:36:58] à ce moment-là, on
+[00:36:59] arrive le Covid,
+[00:37:00] et donc on voulait se faire accompagner
+[00:37:02] pour faire des Gambas. Je sais pas si tu
+[00:37:03] vois, les Gambas, c'est: tu vas sur le
+[00:37:04] terrain, quoi.
+[00:37:05] Bon Covid arrive, bon ben les Gamba sont
+[00:37:07] morts quoi. Tout le monde est à la
+[00:37:08] maison, et
+[00:37:10] quand même on a, on se fait accompagner
+[00:37:12] par... je peux la citer, Marie Pia qui
+[00:37:13] est vraiment exceptionnelle, Marie Pia
+[00:37:15] Inas, et qui nous dit:« Bon,
+[00:37:18] on commence.» Et puis elle nous fait:«
+[00:37:19] Bon alors,
+[00:37:20] quel est le niveau de
+[00:37:22] votre... niveau de perception de de
+[00:37:24] l'Haïti
+[00:37:25] au sein de l'Occiton?» Et nous, on
+[00:37:27] commence à dire:« Bah ouais, ouais, il
+[00:37:29] est bon,
+[00:37:30] ça va à peu près.»
+[00:37:32] Puis fait:« Bon, en vrai, vous en savez
+[00:37:33] rien, quo, [rires]
+[00:37:36] pas assertif.»
+[00:37:36] donc ouvre ton outil petit ticketing et
+[00:37:39] prend un ticket n'importe lequel qui est
+[00:37:40] qui est pas fermé mais qui date de 3
+[00:37:42] semaines. Donc on prend un ticket et je
+[00:37:44] me rappelle c'était la
+[00:37:46] la responsable du magasin de Budapest
+[00:37:49] et en gros le ticket c'est euh bon ben
+[00:37:52] j'ai le problème avec ma caisse. Réponse
+[00:37:55] des personnes dans dans mes équipes, tu
+[00:37:56] vois de
+[00:37:57] euh vous Bon d'accord. Vous êtes sûr que
+[00:37:59] vous avez un problème ?
+[00:38:01] Ouais, j'ai un problème. Plus rien. 2
+[00:38:03] jours plus tard, mais alors quelqu'un ah
+[00:38:05] je reprends le ticket
+[00:38:07] à la place de
+[00:38:08] le truc
+[00:38:10] et là ça dure pendant 3 semaines et
+[00:38:12] jusqu'au moment où à un moment donné il
+[00:38:14] y a des gars du level 2 qui qui écrivent
+[00:38:16] dans le ticket ils sont vraiment
+[00:38:18] nuls les gars du level 1. Ils ar ils
+[00:38:20] devraient savoir résoudre ça. Bref
+[00:38:23] honte totale. On se retrouve face à ça
+[00:38:25] et là on dit bon ben ok d'accord Marie
+[00:38:27] Pierre on y va [raclement de gorge]
+[00:38:27] quoi. et on a mis en place du man du lig
+[00:38:29] et franchement
+[00:38:30] C'est compliqué ça, parce que c'est pas,
+[00:38:31] c'est pas un sujet, comment dirais-je,
+[00:38:35] pas pas un sujet d'individu quoi. C'est
+[00:38:37] vraiment un sujet de, bah il y a
+[00:38:38] évidemment l'individu, mais mais il y a
+[00:38:40] surtout du,
+[00:38:43] je pas dire du process parce que je
+[00:38:44] déteste c'est ça, mais en tout cas de la
+[00:38:46] structure quoi.
+[00:38:47] Ouais ouais oui. En fait, le line
+[00:38:49] management c'est c'est vraiment bête
+[00:38:51] comme chou, mais quand tu le mets en
+[00:38:53] place, c'est d'une efficacité redoutable
+[00:38:56] sur tous ces enjeux de
+[00:38:57] de back
+[00:38:59] qu'est-ce que tu as qu'est-ce que tu as
+[00:39:00] ?
+[00:39:01] Bah en nous, on utilise énormément la
+[00:39:02] méthode A3, je sais pas si ça te parle.
+[00:39:04] A3 c'est bah c'est une feuille 3. Voilà,
+[00:39:07] c'est deux fois une feuille à 4.
+[00:39:08] Exactement. et parce qu'à l'époque on
+[00:39:10] les mettait sur les murs et
+[00:39:12] qui décrit le problème. Et il y a
+[00:39:13] quelque chose d'évident, c'est-à-dire
+[00:39:15] que
+[00:39:16] tout on y est tous passé hein et on
+[00:39:18] était tous quand même plutôt
+[00:39:20] éduqués quoi.
+[00:39:22] On s'est tous planté, c'est-à-dire que
+[00:39:23] globalement on apprend tout cela
+[00:39:27] à résoudre des problèmes mais on apprend
+[00:39:29] pas on trouve des solutions avant de
+[00:39:30] comprendre le problème. Et le management
+[00:39:32] ça te remet droit à base de data de te
+[00:39:35] faire comprendre quel est le problème,
+[00:39:36] le vrai problème quoi. vrai problème. En
+[00:39:37] l'occurence, c'était quoi là sur sur ce
+[00:39:39] sur ce cas en particulier ? Comment
+[00:39:41] Ah ben là sur ce cas particulier, on a
+[00:39:43] mis en place enfin tu vois le enfin le
+[00:39:46] l'enjeu de la 3 c'était pas tant ce cas
+[00:39:48] particulier que comment on gère les
+[00:39:50] comment on gère les les
+[00:39:51] tickets et tout ça
+[00:39:53] et bah tu sais les tickets c'est là où
+[00:39:55] se trouvent les problèmes. 3 mois de de
+[00:39:59] d'A3 là-dessus de l'IN Management et tu
+[00:40:01] réduis par allez 50 %
+[00:40:04] ton backlog, 50 % ton temps de réponse.
+[00:40:06] C'est c'est juste incroyable quoi.
+[00:40:07] Moi j'aurais répondu "Est-ce que tu as
+[00:40:09] essayé de redémarrer la caisse ?
+[00:40:12] Ouais, là c'est je me rappelle plus
+[00:40:13] exactement.
+[00:40:13] Non, tu dis "Bonjour, je vais vous
+[00:40:14] envoyer un technicien, tu sais, puis 4
+[00:40:17] jours après tu as quelqu'un qui t'envoie
+[00:40:18] un lien pété, tu sais, qui avait une clé
+[00:40:20] d'expérience de 15 minutes pour prendre
+[00:40:21] un rendez-vous, tu vois." [rires] Et
+[00:40:23] c'est c'est et c'est là où l'IA en ce
+[00:40:25] moment euh sur ce sujet précisément euh
+[00:40:28] arrive et arrive avec des choses
+[00:40:29] absolument incroyables. C'est-à-dire que
+[00:40:31] là, on est en train de de prendre toute
+[00:40:33] notre base de
+[00:40:34] de tickets, d'en faire des bases de
+[00:40:36] connaissance grâce à l'IA et vraiment de
+[00:40:39] de
+[00:40:40] réduire
+[00:40:41] en très très peu de temps. Et ce qui est
+[00:40:43] les problèmes et ce qui est vraiment
+[00:40:44] fantastique, c'est que tu le vois sur le
+[00:40:46] sourire des gens. C'est-à-dire que les
+[00:40:47] personnes qui étaient au taqué qui
+[00:40:49] faisaient que de essayer de résoudre des
+[00:40:51] tickets, elles commencent à souffler
+[00:40:52] quoi et et à respirer et avoir le la
+[00:40:55] banane quoi.
+[00:40:56] Ouais. Non mais c'est cool. C'est cool.
+[00:40:57] Euh ça résout l'hypothèse de Riman
+[00:40:59] entre deux tickets de support. Donc
+[00:41:00] c'est cool. L C'est cool.
+[00:41:01] Exactement.
+[00:41:02] Là là apparemment là euh P é= NP là.
+[00:41:04] Ouais ça ça va être la factorisation de
+[00:41:07] RSA aussi là. Car
+[00:41:09] mon dieu mon dieu mon dieu.
+[00:41:10] Je sais pas si vous avez suivi là mais
+[00:41:11] ça
+[00:41:11] écoute c'est un peu hors sujet mais
+[00:41:14] mais c'est drôle. C'est drôle. Merci
+[00:41:15] beaucoup Alain, clair.
+[00:41:17] Merci continuez parce que franchement on
+[00:41:19] vous adore.
+[00:41:20] C'est réciproque.
+[00:41:21] Salut Al. Et là on a avec nous Mathieu.
+[00:41:24] Salut Mathieu.
+[00:41:25] Salut Mathieu.
+[00:41:25] Hellô.
+[00:41:26] Salut les gars. Merci de m'inviter.
+[00:41:27] Bah écoute, merci d'être là. Euh toi bah
+[00:41:29] toi tu gères une grosse équipe toi hein.
+[00:41:32] Je gère trois équipes en fait chez
+[00:41:34] Criteo. L'infra, la Cybercq et la DSI.
+[00:41:38] C'est des petits sujets.
+[00:41:40] Petits sujets. J'ai un prisme à 360
+[00:41:42] sur les
+[00:41:43] l'infra, la cyber et la DSI. Tu vois
+[00:41:46] l'adoption par les salariés et
+[00:41:47] donc tu es en première ligne là. Tu es
+[00:41:48] vraiment première. Ouais.
+[00:41:50] Vous C'est combien de personnes en tout
+[00:41:51] dans les équipes ? Presque 500 je crois.
+[00:41:53] Presque 500. D'accord. OK.
+[00:41:55] Waouh ! C'est assez impressionnant. Et
+[00:41:56] donc tu as une longue carrière et donc
+[00:41:58] dans ta carrière anonymisée comme je dis
+[00:42:00] dans le temps et dans l'espace quel
+[00:42:02] [souffle coupé]
+[00:42:03] qu'est-ce que tu n'aurais pas le droit
+[00:42:04] de dire que tu es venu nous dire
+[00:42:05] aujourd'hui ? une histoire un peu
+[00:42:07] croquante.
+[00:42:08] Alors, merci de me rappeler que je
+[00:42:09] vieillis. Euh,
+[00:42:12] je tu gagnes de l'expérience.
+[00:42:14] Tu es jeune depuis plus longtemps.
+[00:42:15] C'est ça.
+[00:42:16] Donc, j'ai trouvé une anecdote rigolote.
+[00:42:21] Je crois qu'il y a quelques années,
+[00:42:22] j'aurais eu honte d'en reparler.
+[00:42:24] Mais donc, il y a à peu près 25 ans,
+[00:42:27] début des années 2000, donc
+[00:42:29] professionnalisation de l'internet en
+[00:42:31] France. Toutes les
+[00:42:33] toutes les entreprises veulent une
+[00:42:34] vitrine sur internet. C'est pas encore
+[00:42:35] du transactionnel, c'est pas encore des
+[00:42:38] sites de vente et cetera, mais chaque
+[00:42:40] enseigne veut être présentée. Et quand
+[00:42:43] je dis c'était un peu la la ruée vers le
+[00:42:46] web et cetera, moi je bossais dans
+[00:42:47] l'hébergement et on avait un plateau
+[00:42:50] d'admin, j'étais 6 admin Unix à
+[00:42:52] l'époque. Donc on avait du Solaris, du
+[00:42:54] HPX, du Linux, tout un tas de choses
+[00:42:56] comme ça. Et les commerciaux arrivaient
+[00:42:58] dans le bureau, il disaient "Ah, on a
+[00:43:00] vendu un client là. C'est quoi ton PC ?
+[00:43:02] C'est un Linux ?" Ouais, ouais, vas-y
+[00:43:03] donne. On va le mettre en baai. on a
+[00:43:05] signé un client, on va le mettre en
+[00:43:06] prod. Euh et donc on avait quelquefois
+[00:43:08] des choses rigolotes comme ça où ton PC
+[00:43:10] de bureau, on te l'enlevait et on allait
+[00:43:11] le mettre dans un rac.
+[00:43:13] Ah bah la fameuse "Ça marche sur ma
+[00:43:14] machine. OK, on va livrer ta machine au
+[00:43:16] client." Et ben c'est vrai en fait. Ça
+[00:43:19] on a un client qui nous a lancé un défi.
+[00:43:21] Il avait un site plus maintenu euh dans
+[00:43:24] une techno
+[00:43:26] déjà
+[00:43:27] déjà périmée, on va dire, à l'époque. Je
+[00:43:29] crois que c'était du Lotus Domino,
+[00:43:30] quelque chose comme ça.
+[00:43:31] Ou là là. Donc ça c'est du fin des
+[00:43:32] années 80 le tous les trucs de lotus.
+[00:43:34] Non et non. On était dans les années
+[00:43:36] 2000 quand même.
+[00:43:36] Ah oui.
+[00:43:37] Et donc le défi c'était si vous arriver
+[00:43:40] à remonter mon site sur un de vos
+[00:43:42] serveurs, je signe l'hébergement chez
+[00:43:43] vous.
+[00:43:45] Et moi je regarde la techno, je regarde
+[00:43:47] le soft, je télécharge une vieille
+[00:43:49] version, une vieille ellipsée, il
+[00:43:51] fallait un vieux carnel, il fallait tout
+[00:43:52] vieux qui se faisait déjà plus. Et donc
+[00:43:55] je dis bah écoute pour la démo, pas de
+[00:43:57] problème. Donc je booute sur un live CD
+[00:43:58] d'une vieille distrib périmée euh et je
+[00:44:02] monte le site sur un CH root d'un live
+[00:44:04] CD, tu vois. Et puis euh bah en fait le
+[00:44:07] client a signé et euh
+[00:44:09] le site était entièrement statique,
+[00:44:11] jamais mis à jour. C'était vraiment une
+[00:44:12] façade institutionnelle quoi. C'était
+[00:44:14] une présence derrière un.com
+[00:44:17] et puis je sais pas sais pas peut-être 2
+[00:44:19] ans plus tard
+[00:44:20] un incident réseau ou un incident
+[00:44:22] électrique le serveur doit redémarrer.
+[00:44:24] Évidemment le site ne revient pas parce
+[00:44:26] que cette petite astuce de faller booter
+[00:44:28] sur un live CD et remonter le CH root,
+[00:44:30] je crois qu'il y avait que moi qui le
+[00:44:31] savait dans le cadre de
+[00:44:33] de l'appel de marché du client quoi.
+[00:44:34] Mais ça a tenu 2 ans.
+[00:44:35] Et ça a tenu 2 ans
+[00:44:36] et ça a fait gagner le client. et ça a
+[00:44:38] fait gagner le marché et le site était
+[00:44:40] live euh voilà sur euh pendant des
+[00:44:42] années sur ce sur ce mode-là.
+[00:44:44] Et ben écoute euh ouais c'est euh ben on
+[00:44:46] en a eu des citi aussi tout à l'heure
+[00:44:47] qui sont venus dire qu'ils ont gagné des
+[00:44:48] trucs qu'ils auraient pas dû gagner avec
+[00:44:50] une petite euh une petite petite astuce
+[00:44:52] disons ça comme ça pas dû Non c'est bien
+[00:44:54] mais mais les plus belles victoires,
+[00:44:56] c'est celles qu'on aurait pas dû gagner
+[00:44:57] hein.
+[00:44:57] Bah oui
+[00:44:57] c'est toujours c'est toujours comme ça
+[00:44:59] hein.
+[00:45:00] Le client voulait un site il l'a eu et
+[00:45:01] il fonctionnait il voulait il voulait
+[00:45:03] pas repayer le développement de son
+[00:45:05] site. Il voulait rester en l'état.
+[00:45:06] C'était vraiment un site purement
+[00:45:07] statique, hein. Il y avait pas de cité
+[00:45:09] pour purement tactique. Pourquoi tu as
+[00:45:10] pas juste dumpé le HTML et servi le HTML
+[00:45:12] ?
+[00:45:13] Parce que c'était du Lotus Domino
+[00:45:14] et que c'était pas aussi simple que ça
+[00:45:17] quand même. [rires]
+[00:45:18] Non mais c'est cool, c'est cool des cas
+[00:45:20] de où comme ça on on
+[00:45:22] arrache un peu un client sur une techno.
+[00:45:24] Enfin moi je sais pas dans l'élevé de
+[00:45:25] fond, moi j'ai le droit de le dire
+[00:45:26] maintenant mais nous nous on a
+[00:45:29] Non
+[00:45:30] [rires]
+[00:45:30] mais
+[00:45:30] c'est du passé. C'est du passé mais les
+[00:45:32] démos un peu tu vois complètement
+[00:45:35] préfaites tu vois les démos un peu
+[00:45:37] remplies
+[00:45:38] euh
+[00:45:39] Ah ça ça arrive quand même.
+[00:45:41] Non
+[00:45:43] à l'américaine. Ça arrive c'est la démo
+[00:45:46] en marche
+[00:45:47] mais vraiment une minute avant. Mais
+[00:45:49] mais la démo elle marche pas pas
+[00:45:51] pipoter. Tuc pipoté c'est long. Non
+[00:45:53] c'est pas
+[00:45:54] c'est pas pipoter. Tu vends le futur
+[00:45:57] c'estàd au lieu de le dire je vous le
+[00:45:58] fais dans 6 mois tu dis voici à quoi ça
+[00:45:59] va ressembler dans 6 mois.
+[00:46:01] C'est presque là. C'est
+[00:46:05] comme Mais c'est comme dans les
+[00:46:06] restaurants la photo de ce que tu vas
+[00:46:07] manger. C'est tu après tu as pas ça. Je
+[00:46:09] peux dire que quand tu le commandes tu
+[00:46:10] as pas ça. Mais
+[00:46:11] si au Japon la photo d'ailleurs c'est
+[00:46:13] pas une photo, c'est d'ailleurs un truc
+[00:46:14] en cire et ça ressemble exactement à ça.
+[00:46:17] Mais est-ce que tu as une autre anecdote
+[00:46:19] un peu auquelle tu peux penser un peu
+[00:46:22] forcément
+[00:46:23] anonymisé que ou dont tu as entendu
+[00:46:24] parler. Ah, tu veux dire les les des
+[00:46:27] choses dont j'aurais oui dire ?
+[00:46:29] Voilà, que que tu
+[00:46:30] qu'on t'a rapporté, qu'un ami t'a
+[00:46:32] raconté en prod. [rires]
+[00:46:35] Euh
+[00:46:36] non, on a euh
+[00:46:38] des petites anecdotes. Euh c'était aussi
+[00:46:41] cette période, l'époque où on envoyait
+[00:46:43] des SMS pendant certaines émissions de
+[00:46:44] télé.
+[00:46:46] Euh
+[00:46:46] alors ça existe encore, je préviens.
+[00:46:48] Oui. Et euh et donc j'ai le souvenir
+[00:46:51] d'un SMS qui n'aurait jamais existé
+[00:46:54] euh
+[00:46:55] et qui en fait était bien dans les bases
+[00:46:57] du client et on aurait très bien pu
+[00:46:59] tracer. Pas truc de test Cédric.
+[00:47:01] Ouais, c'est ça. Cédric test. Testif.
+[00:47:04] [rires]
+[00:47:05] Non, ça c'est très récent. Le test
+[00:47:06] Cédric, c'était d'une banque. Tu as eu
+[00:47:08] accès à un SMS qu'aurait jamais dû. Oui,
+[00:47:10] c'était rigolo parce qu'à l'époque
+[00:47:12] c'était quand même
+[00:47:13] la grande époque des sites qui tenaient
+[00:47:15] avec des bouts de ficelles et cetera. Et
+[00:47:17] moi ces émissions, j'étais un peu obligé
+[00:47:19] de les regarder parce que je savais qu'à
+[00:47:20] chaque fois qu'il y avait une avalanche
+[00:47:22] de SMS qui arrivait, la strre sonnait.
+[00:47:24] Euh donc je j'étais plutôt en train de
+[00:47:26] regarder l'émission pour anticiper le
+[00:47:28] pagger qui allait me déranger. De toute
+[00:47:29] façon,
+[00:47:30] en gros, quand Arthur dit euh "Et
+[00:47:31] maintenant envoyz au 28
+[00:47:33] pour gagner, toi tu dis "Ah mais merde,
+[00:47:34] j'y retourne. ça y est, faut que
+[00:47:36] je faut que j' Il y a il faut comprendre
+[00:47:38] qu'il y a 25 ans, c'était des systèmes
+[00:47:39] assez artisanaux en fait hein. Euh
+[00:47:41] derrière euh derrière chaque infra comme
+[00:47:43] ça, il y avait des gens comme moi ou
+[00:47:45] d'autres qui étaient d'astreinte et qui
+[00:47:48] quelquefois faisaient passer les SMS
+[00:47:49] littéralement à la main.
+[00:47:51] Il fallait revenir sur des scripts. Ça
+[00:47:52] m'étonne pas.
+[00:47:53] Je Ouais, je suis pas étonné que ça soit
+[00:47:55] encore en prode comme ça. C'est truc de
+[00:47:57] SMS. Le truc de SMS. Ouais, c'est quand
+[00:47:59] même un délire. C'est toujours bricolé
+[00:48:01] hein. Enfin, je veux dire, bricolé pas
+[00:48:02] forcément était une belle FPI
+[00:48:04] maintenant, mais derrière
+[00:48:06] c'est voilà: nous on avait fini avec
+[00:48:08] des... on l'a pas fait, mais avec Zenny
+[00:48:09] on avait, on avait, on était pas loin.
+[00:48:11] Mais quand je dis pas loin, ça s'est
+[00:48:12] joué à pas grand-chose de: d'acheter
+[00:48:15] genre 200 Sims, je crois c'était au
+[00:48:17] Vietnam,
+[00:48:18] et d'avoir un,
+[00:48:19] comment une, une boîte SMS
+[00:48:21] tu vois et de, et de la mettre chez
+[00:48:23] littéralement un particulier.
+[00:48:25] et on le paye parce que si tu veux il y
+[00:48:26] avait aucun moyen de router les SMS les
+[00:48:28] trucs marchaient pas quoi. Saf si tu
+[00:48:30] étais du réseau. Donc
+[00:48:31] donc tu dis il y a 25 ans les SMS
+[00:48:33] c'était à la main. Franchement, je suis
+[00:48:35] sûr qu'aujourd'hui c'est encore à la
+[00:48:36] main
+[00:48:37] du SMS. C'est une ferme. Une ferme là
+[00:48:39] carrément, tu vois.
+[00:48:40] Ben non mais parce qu'en fait tu as
+[00:48:41] c'est pas le même comment le même point
+[00:48:44] d'entrée que tu tapes le parce que déjà
+[00:48:46] [grognement]
+[00:48:47] pour de vrai, tu peux envoyer un SMS à
+[00:48:49] un fournisseur, il peut te facturer mais
+[00:48:52] c'est pas son numéro.
+[00:48:54] Donc déjà, tu vois, il y a tout un
+[00:48:55] mécanisme de savoir à qui tu envoies le
+[00:48:56] SMS
+[00:48:57] parce que il faut savoir qu'à l'origine,
+[00:48:59] les SMS, ça passe dans les messages en
+[00:49:01] fait de
+[00:49:02] du protocole et et ça passe pas du tout.
+[00:49:04] Enfin, tu vois, c'est dans dans
+[00:49:06] c'est les messages de service, c'est
+[00:49:07] dans le dans le contrôle plein en fait.
+[00:49:09] Et donc, en fait,
+[00:49:11] ça coûte
+[00:49:11] donc ça leur coûte zéro. C'est ça déjà.
+[00:49:13] Bon, là où il se foutaient du monde,
+[00:49:14] c'est qu'ou
+[00:49:15] Ouais, c'est clair. Et surtout, ça veut
+[00:49:17] dire que en fait ta passerelle en
+[00:49:18] fonction bah d'un fournisseur à l'autre,
+[00:49:20] bah elle est pas implémentée exactement
+[00:49:22] pareil. Donc, en fait, les bugs
+[00:49:23] d'interopérabilité du SMS, c'est
+[00:49:24] absolument monstrueux parce qu'en fait
+[00:49:26] chacun... Et donc, quand tu dois envoyer
+[00:49:28] un SMS, c'est sûr, entre
+[00:49:30] Free, SFR ou Itiner à l'époque, c'est
+[00:49:33] facile. Mais quand tu vois envoyer un
+[00:49:35] truc qui est censé partir au Vietnam et
+[00:49:36] passer par quatre pays au...
+[00:49:37] même en France hein, c'est là où Twilio
+[00:49:39] a réussi en faisant la paix unique pour
+[00:49:41] l'envoyer pas les meilleurs du tout.
+[00:49:43] C'était pas les meilleurs du tout. Ils
+[00:49:44] ont réussi mais
+[00:49:45] ils ont réussi. Bah ou mais ça marchait
+[00:49:46] pas
+[00:49:48] quand même. On a fini par le faire en
+[00:49:50] échelle
+[00:49:51] en interne. Ouais mais enfin notre
+[00:49:52] échelle c'était envoyer des SMS pour
+[00:49:54] pour se juste pour s'enregistrer
+[00:49:56] recevoir un code tu sais juste recevoir
+[00:49:57] un code.
+[00:49:57] Nous av un million d'utilisateurs
+[00:49:58] nouveaux par jour. Enfin tu vois c'est
+[00:50:00] notre ch
+[00:50:01] Ouais mais si tu veux non mais ça ça on
+[00:50:02] lâchait beaucoup en plus après tu as des
+[00:50:04] trucs genre tu connais mais tu sais les
+[00:50:06] gens en fait qui qui mettent des numéros
+[00:50:08] en fait c'est des numéros sur taxi que
+[00:50:09] eux ils ont.
+[00:50:10] Ah oui ça ça
+[00:50:11] donc tu les payes et tout. Enfin je te
+[00:50:12] raconte pas le
+[00:50:13] C'est un bordel incroyable.
+[00:50:16] Petite anecdote auquel tu penses la pire
+[00:50:18] astreinte de ma carrière. Donc
+[00:50:21] 2012 ou 2013, je sais plus. Lauragandy à
+[00:50:24] New York.
+[00:50:24] Ouais.
+[00:50:25] New York est inondé.
+[00:50:26] 2012.
+[00:50:26] 2012.
+[00:50:27] New York est inondé. C'était en
+[00:50:30] en marge de
+[00:50:31] la double sum à l'époque. Donc
+[00:50:34] en marge de 2012 du coup. Mais il y
+[00:50:36] avait [rires]
+[00:50:37] la fin du monde. Voilà. Et
+[00:50:39] donc
+[00:50:41] New York inondé et nous on était hébergé
+[00:50:43] à l'époque dans le 111 8e rue donc qui
+[00:50:45] est le Google Block. Maintenant ce qu'il
+[00:50:47] faut savoir c'est qu'avant d'être le
+[00:50:48] Google Block c'était juste le plus gros
+[00:50:49] data center de New York. Enfin le plus
+[00:50:51] gros bâtiment avec de l'hébergement et
+[00:50:53] des infras à l'intérieur. New York est
+[00:50:56] inondé. La plupart des infras de secours
+[00:50:58] UPS, onduule et cetera étaient au
+[00:51:00] sous-sol et nous on avait de la chance.
+[00:51:02] nos infras de secours étaient sur le
+[00:51:03] toit et donc coupure de courant et
+[00:51:06] pendant une semaine on tourne sur groupe
+[00:51:08] électrogène. Euh
+[00:51:09] pendant une semaine semaine ça fait
+[00:51:11] beaucoup quand même.
+[00:51:11] Ouais une semaine on tient sur les
+[00:51:14] groupes de l'infra et on apprend bah
+[00:51:17] vous avez de la chance parce que ceux
+[00:51:19] qui ont les infras de secours au
+[00:51:20] sous-sol les pompes à essence elles
+[00:51:22] sortent de la flotte et cetera donc ça
+[00:51:24] marche pas.
+[00:51:25] Et puis euh
+[00:51:26] levé de l'alerte, le provider décide de
+[00:51:29] se rebrancher sur la grille électrique.
+[00:51:31] Donc typiquement, on branche la grille,
+[00:51:33] on resynchronise et puis on coupe du
+[00:51:35] groupe. Sauf que bah il a fait
+[00:51:37] l'inverse, il a coupé les groupes et
+[00:51:39] remis le courant. Et donc alors qu'on
+[00:51:41] avait tenu pendant une semaine euh sur
+[00:51:44] les sur les groupes, bah au moment de
+[00:51:46] revenir en situation dominale, à cause
+[00:51:48] d'une erreur humaine, on a eu la plus
+[00:51:50] grosse astreinte, je crois de l'histoire
+[00:51:52] de la boîte. On a dû passer à peu près
+[00:51:55] 36h ou 40h
+[00:51:56] à remonter tous les services.
+[00:51:58] C'est tout ça à cause de tu sais de la
+[00:51:59] mauvaise main.
+[00:52:00] Ah merde. Ah
+[00:52:02] maver le tu sais le fil rouge au fil
+[00:52:04] vert ça
+[00:52:05] et c'était en plus pour ton voyage de
+[00:52:07] nos ce qui est vraiment regrettable.
+[00:52:08] [rires]
+[00:52:09] Non quand même pas.
+[00:52:11] Non mais je me souviens avant la tempête
+[00:52:12] j'ai pris le dernier avion pour Paris
+[00:52:14] avant qu'il ferme l'aéroport.
+[00:52:15] Ah oui d'accord. Donc toi tu es rentré
+[00:52:16] un peu en mode fis ça quoi.
+[00:52:18] C'est ça.
+[00:52:18] Ben écoute Mathieu, franchement merci.
+[00:52:19] Trois anecdotes cool. Merci à vous. Et
+[00:52:21] ben merci à toi et puis euh ben on te
+[00:52:23] retrouve euh on se retrouve bientôt euh
+[00:52:25] B chez Critéo.
+[00:52:26] Avec plaisir.
+[00:52:26] Avec plaisir.
+[00:52:27] Voulez.
+[00:52:28] Salut. Salut Mathieu.
+[00:52:29] Si vous voulez parler à d'autres CTO,
+[00:52:31] des ingénieurs, des entrepreneurs et si
+[00:52:33] vous voulez continuer la discussion sur
+[00:52:34] l'épisode en cours, vous pouvez vous
+[00:52:36] inscrire au Discord à la French. On a un
+[00:52:37] Discord dédié à la communauté. On est
+[00:52:39] déjà plus de 1500 à l'heure de l'épisode
+[00:52:41] et vous pouvez venir discuter, échanger,
+[00:52:43] partager vos projets en communauté et
+[00:52:45] une communauté d'entraide
+[00:52:47] principalement. Donc on vous attend dans
+[00:52:48] le Discord à la French. Le lien
+[00:52:49] s'affiche à l'écran. discord.gg/alfrench
+[00:52:53] et on se retrouve soit dans le Discord,
+[00:52:55] soit dans l'épisode dans lequel on
+[00:52:56] retourne tout de suite et on continue
+[00:52:58] cette épisode spécial à Techrox avec une
+[00:53:01] City ne devrait pas dire ça. Et là en
+[00:53:04] City, on a Dora. Salut Dora.
+[00:53:05] Salut Dora.
+[00:53:06] Bonjour.
+[00:53:06] Salut.
+[00:53:07] Comment vas-tu ? Ben je ça va, je suis
+[00:53:09] bien entouré.
+[00:53:10] Bon nickel. La conférence te plaît
+[00:53:12] jusqu'ici ? Oui,
+[00:53:13] surtout je fais partie du comité de de
+[00:53:16] contenu. Donc j'espère
+[00:53:18] j'espère [rires] que c'est l'inverse. Ça
+[00:53:20] vous plaît à vous. Et puis encore et
+[00:53:22] encore ils ont été sélectionnés pour la
+[00:53:24] 5è fois.
+[00:53:26] [rires]
+[00:53:26] Mais tu sais tu sais les Américains
+[00:53:28] disent "Eat your own dog food", mange ta
+[00:53:30] propre nourriture pour chien. Nous en
+[00:53:32] France, on est drink own champagne, tu
+[00:53:33] vois. Bois ton propre champagne, tu
+[00:53:34] vois.
+[00:53:37] France. Écoute [souffle coupé] donc toi,
+[00:53:38] quelles histoires tu as pour nous qu'une
+[00:53:40] citio ne devrait pas dire ?
+[00:53:43] Alors euh, j'en ai pas mal. [rires]
+[00:53:45] Ben vas-y, on est là.
+[00:53:47] Euh,
+[00:53:47] on va commencer par les plutôt fun ou
+[00:53:49] plutôt triste ?
+[00:53:50] Euh fun d'abord. Fun d'abord, on
+[00:53:52] pleurera après.
+[00:53:53] Euh
+[00:53:54] bah, il y a toujours un petit peu de
+[00:53:56] pleur dedans ou drama dedans, mais je
+[00:53:58] vais commencer déjà par
+[00:54:00] un appel d'offre qu'on a failli louper.
+[00:54:02] Euh, c'était il y a quelques temps. Euh
+[00:54:06] donc par hasard, on discute avec le
+[00:54:07] client et on se rendre compte que il y
+[00:54:09] avait un AO déjà ouvert sur la
+[00:54:11] plateforme du client. ou un appel
+[00:54:12] d'offre.
+[00:54:12] Un appel d'offre. Oui. Et euh et on n'
+[00:54:15] pas du tout euh répondu à cet appel
+[00:54:17] d'offre et donc il restait une semaine
+[00:54:19] pour répondre. Euh et donc là euh c'est
+[00:54:21] là où après coup je me dis heureusement
+[00:54:23] qu'on est à à l'air de Lia.
+[00:54:25] Ah non [souffle coupé]
+[00:54:25] parce que c'est grâce aux agents qu'on a
+[00:54:28] déjà préparé
+[00:54:29] euh qu'on a pu organiser. C'est récent.
+[00:54:32] Ouais. Ouais. C'est récent. C'est
+[00:54:33] récent. C'était l'année dernière et donc
+[00:54:35] c'est grâce à ça que
+[00:54:37] en une semaine j'ai pu
+[00:54:39] ouf
+[00:54:39] attends attends attends attends
+[00:54:41] c'est récent mais c'était l'année
+[00:54:42] dernière c'est-à-dire en temps il a à
+[00:54:44] peu près de génération on va dire début
+[00:54:47] 2026 je dis ça l'année donc tu as fait
+[00:54:49] des agents pour répondre à l'appel
+[00:54:51] d'offre
+[00:54:51] euh ouais ouais
+[00:54:52] donc tu as dit attends stoppe
+[00:54:53] l'hypothèse de Riman 2 secondes réponds
+[00:54:55] à cet appel d'offre
+[00:54:56] alors c'est je dis pas comme ça mais on
+[00:54:58] a préparé des skills on a préparé
+[00:55:00] quelques quelques informations pour que
+[00:55:02] Bah qu'est-ce que c'est Carola, comment
+[00:55:04] répondre dans ce cas-là,
+[00:55:06] pour tel point tu réponds ainsi. Voilà,
+[00:55:09] enfin tout ce qui est déjà en amont et
+[00:55:12] comme ça, ça prépare déjà un premier
+[00:55:13] draft et après bah moi je j'arrive, je
+[00:55:15] modifie, j'améliore, je relis, je
+[00:55:18] l'utilise aussi en reviewer. Bah voici
+[00:55:21] la nouvelle version et vas-y essaie de
+[00:55:23] de voir bah qu'est-ce qu'on pourrait
+[00:55:25] qu'est-ce qu'on a loupé en tout cas dans
+[00:55:26] la réponse. Donc voilà. Enfin, je
+[00:55:28] l'utilise en même temps.
+[00:55:29] C'est un bel appel d'offre genre plus de
+[00:55:30] six chiffres. Ah oui oui,
+[00:55:32] d'accord.
+[00:55:32] Le truc à ne pas rater.
+[00:55:34] Ah le truc à pas raté quoi.
+[00:55:35] Et euh vu que c'est un vu que c'est un
+[00:55:37] agent, il y a qui lit de l'autre côté.
+[00:55:39] Bah en fait quelque part tu vois c'est
+[00:55:41] de bonne guerre quoi.
+[00:55:43] Alors [souffle coupé] je pense pas
+[00:55:43] qu'ils ont créé l'appel d'offre avec un
+[00:55:45] IA enfin un agent IA. Mais euh en tout
+[00:55:47] cas
+[00:55:48] on a répondu. Mais
+[00:55:48] comment ça se fait que vous l'aviez pas
+[00:55:49] vu ?
+[00:55:50] Et ben c'était on a perdu la
+[00:55:51] notification parce qu'il déposte ça sur
+[00:55:53] une plateforme et nous on reçoit un mail
+[00:55:55] automatique sauf que il est passé dans
+[00:55:57] les spams le mail on l'a pas vu quoi.
+[00:55:59] Pas de bol. Donc c'est un analyseur de
+[00:56:01] spam IA qui a classé le mail dans
+[00:56:04] [rires] les spams mais c'est un agent I
+[00:56:05] qui vous a park
+[00:56:06] tu vois c'est
+[00:56:08] donc voilà cool. Donc tu as
+[00:56:10] et
+[00:56:12] l'heureuse fin c'est qu'on a gagné
+[00:56:13] l'appel d'offre.
+[00:56:14] Ah d'accord. Ah oui donc [rires]
+[00:56:16] heureusement quoi. Donc c'est une très
+[00:56:17] très belle histoire quoi. C'est
+[00:56:19] tu as sauvé le truc. Donc cool.
+[00:56:20] Donc donc voilà, ça c'est
+[00:56:23] une première et puis euh
+[00:56:25] et puis j'en ai une où effectivement bah
+[00:56:27] j'ai failli, on va dire,
+[00:56:29] je me suis fighté un petit peu avec un
+[00:56:31] client
+[00:56:33] euh
+[00:56:33] ah la qui est avec face au client quoi.
+[00:56:35] Voilà, on était en soutenance, euh, avec
+[00:56:38] un client. Et euh,
+[00:56:41] et j'étais pas toute seule, j'étais avec
+[00:56:43] les consultants qui,
+[00:56:45] normalement, doivent intervenir si on
+[00:56:47] gagne, on va dire, le
+[00:56:48] projet,
+[00:56:49] avec l'équipe commerciale aussi.
+[00:56:52] Et euh, je ne sais pour quelle raison,
+[00:56:54] le client décide de
+[00:56:55] dénigrer un petit peu ce que nous on a
+[00:56:57] fait, et il s'est pris,
+[00:57:00] enfin, il a pris pour cible un de mes
+[00:57:01] consultants.
+[00:57:03] Et donc moi, j'étais... j'ai regardé
+[00:57:05] l'équipe commerciale. L'équipe
+[00:57:07] commerciale m'a dit en mode le client
+[00:57:09] est roi j'ai fait non je suis désolé
+[00:57:10] [rires]
+[00:57:11] là il y a des limites.
+[00:57:13] Hold my avocado
+[00:57:15] je m'en occupe. Donc là, je me suis
+[00:57:16] levé, j'ai dit stop, on arrête. Euh je
+[00:57:19] suis désolé. Oui, je me suis je me suis
+[00:57:24] mon consultant.
+[00:57:25] C'est ça. C'est c'est exactement.
+[00:57:26] J'avais j'avais vraiment cette réaction
+[00:57:28] là. C'est tu tu parles pas comme ça à
+[00:57:30] mes consultants, sachant que je sais que
+[00:57:32] enfin je les connais, ils sont experts
+[00:57:33] dans leur domaine. Donc tu peux pas me
+[00:57:35] tu peux pas dire ça
+[00:57:37] devant 25 personnes quoi. C'est ce que
+[00:57:40] c'était. Enfin le client c'était avec
+[00:57:41] devant le bord aussi
+[00:57:43] de son côté. Donc
+[00:57:44] Ah ouais. Il y avait il y avait euh
+[00:57:46] l'image de la boîte, il y avait l'image
+[00:57:47] des consultants, il y avait enfin tout.
+[00:57:51] Donc euh donc là, j'étais un peu un peu
+[00:57:54] vénère et euh et je lui ai dit "Bah
+[00:57:55] écoute euh si tu as pas envie de bosser
+[00:57:57] avec nous,
+[00:58:00] soit
+[00:58:01] mais
+[00:58:02] j'accepte pas ce dénigrement, j'accepte
+[00:58:03] pas ses réflexions. Euh si tu as des
+[00:58:06] questions, on y répond avec plaisir.
+[00:58:08] Mais cette façon de faire, moi j'aime
+[00:58:09] pas et je quitte la salle si c'est le
+[00:58:11] cas et et j'ai pas envie de travailler
+[00:58:12] avec vous. [rires]
+[00:58:14] l'antivente
+[00:58:16] et là euh
+[00:58:18] je te laisse imaginer enfin je vous
+[00:58:20] laisse imaginer un petit peu la réaction
+[00:58:21] du commerce en mode ou là on perd un
+[00:58:23] gros leadier
+[00:58:24] voilà [souffle coupé]
+[00:58:25] Laur calme-toi qu'est-ce qui se passe
+[00:58:28] [rires]
+[00:58:29] et euh
+[00:58:30] et puis finalement le client s'est calmé
+[00:58:33] redescendu de ses chevaux et on a
+[00:58:35] continué à travailler ensemble et on a
+[00:58:37] fait le projet ensemble. Ah mais
+[00:58:38] finalement tu as fait le programme, il a
+[00:58:39] dit
+[00:58:40] "J'aime bien comment tu parles".
+[00:58:42] rigole pas, ça m'est arrivé une fois où
+[00:58:44] moi je me suis littéralement fighté
+[00:58:46] beaucoup de façon à mon avis beaucoup
+[00:58:48] moins poli que toi. C'est un peu [rires]
+[00:58:49] ton ADN.
+[00:58:50] Pas trop c'est pas vrai.
+[00:58:51] C'est un peu l'image que avant que tu
+[00:58:52] arrives déjà tendu les gens, il y a
+[00:58:54] Linus Thorvald et JB.
+[00:58:55] [rires]
+[00:58:56] C'est
+[00:58:56] pas vrai, je suis hyper gentil, je suis
+[00:58:58] mais justement il me dit un truc et et
+[00:59:01] là c'était pas du tout sur les gens et
+[00:59:02] je dis bah non c'est faux. [rires]
+[00:59:06] Non n'importe quoi. Non
+[00:59:07] non. Merde.
+[00:59:08] Exactement. Et et il m'a
+[00:59:10] mais tu vois c'était il a quasiment il
+[00:59:12] m'a quasiment soutenu que bah
+[00:59:13] que que
+[00:59:14] que le soleil tournait autour de la
+[00:59:16] terre et je dis mais non et cetera. Il
+[00:59:17] en a
+[00:59:19] [souffle coupé]
+[00:59:20] finit mal cette histoire là c'est que la
+[00:59:21] Réunion au bout d'un quart d'heure on
+[00:59:23] est tous partis quoi.
+[00:59:24] Ah c'est
+[00:59:25] Et donc on s'est dit bon ok c'était
+[00:59:26] mort. De mois [souffle coupé] plus tard
+[00:59:28] le mec arrive il disant en fait on a
+[00:59:29] annulé l'appel d'offre et en fait on
+[00:59:31] vous l'a on vous l'a donné. On s'est
+[00:59:32] rendu compte qu'on a eu tort
+[00:59:34] [souffle coupé] et donc en fait du coup
+[00:59:36] il a dit et ben non
+[00:59:37] Et ben non, [rires]
+[00:59:38] du coup j'ai rien dit. Moi j'ai fait:«
+[00:59:39] Ah très bien», et puis on est passé la
+[00:59:40] suite. he, mais c'est parce que même si,
+[00:59:43] même si bon là vous avez gagné, vous
+[00:59:44] avez travé avec le client, mais tu vois,
+[00:59:46] standup, comment on peut dire se, se
+[00:59:48] positionner pour ses équipes? Tu vois,
+[00:59:50] c'est un investissement long terme.
+[00:59:52] Ouais. Puis surtout en fait si tu dis
+[00:59:53] que si tu dis que de toute façon l'appel
+[00:59:55] d'offre il est perdu bah en fait qui
+[00:59:57] soit perdu
+[00:59:58] surtout il y a
+[00:59:59] c'est une question aussi de
+[01:00:02] enfin
+[01:00:02] d'une d'images de la boîte je pouvais
+[01:00:04] très bien me taire en disant le le
+[01:00:06] client est roi et puis on avance et on
+[01:00:08] passe à autre chose.
+[01:00:09] Mais voilà la relation avec les
+[01:00:11] consultants bah notre cito
+[01:00:14] n ne nous a pas soutenu.
+[01:00:16] Le commerce pareil bah ça veut dire quoi
+[01:00:19] ? Ça veut dire que j'ai pas réussi à
+[01:00:21] convaincre le client que on était bon
+[01:00:23] pour travailler avec lui. Ben en fait
+[01:00:25] toute la relation elle est elle est elle
+[01:00:27] est foutue. Si
+[01:00:28] en fait ça aurait été un mal pour un mal
+[01:00:29] en fait.
+[01:00:30] Le client est roi mais en France on leur
+[01:00:32] coupe la tête au roi.
+[01:00:33] Non mais si tu es prêt à sacrifier le
+[01:00:35] respect de tes équipes pour un client
+[01:00:36] alors tu n'auras en général pas le
+[01:00:38] client
+[01:00:39] et pas le respect de tes équipes tu
+[01:00:41] vois. Donc tu auras de tu vois c'est
+[01:00:42] bien d'avoir une hiérarchie claire des
+[01:00:44] choses les plus importantes que
+[01:00:45] d'autres.
+[01:00:46] Et l'important c'est de c'est de pas
+[01:00:48] compromettre là-dessus.
+[01:00:50] Je pense que ça ça rentre un petit peu
+[01:00:52] dans le
+[01:00:53] dans les réflexes qu'on doit apprendre
+[01:00:54] en tant que situ
+[01:00:56] et cetera. Euh c'est quelle est la
+[01:00:58] limite ? Qu'est-ce que j'accepte et
+[01:00:59] qu'est-ce que j'accepte pas ? Et ça si
+[01:01:02] on travaille pas dessus en fait on va
+[01:01:04] tout faire passer quoi.
+[01:01:06] Au au nom de
+[01:01:07] la finance, au nom de sûr. Et ils t'ont
+[01:01:09] dit quoi après les consultants ? Ils
+[01:01:10] t'ont dit je sais pas, ils ont dit
+[01:01:12] ils étaient contents ils étaient
+[01:01:13] contents que
+[01:01:14] forcément parce que il connaisson. Non
+[01:01:17] mais si tu avais rien dit, vous auriez
+[01:01:18] été des serpillères tout le long du
+[01:01:19] truc, tu vois. Ça aurait été une
+[01:01:20] catastrophe.
+[01:01:21] C'est ça. C'est ça. Donc donc il faut
+[01:01:23] pour moi parfois il faut dire stop,
+[01:01:26] il faut réagir même si ça fait mal.
+[01:01:29] Et donc donc tu as tu as tu as mis la
+[01:01:31] pression à l'équipe commerciale en mode
+[01:01:33] les gars non je
+[01:01:34] m'en fous, on perdra s'il le faut mais
+[01:01:37] vous me runez pas le tout. Ah ouis, je
+[01:01:38] l'ai dit en séance he je l'ai dit au
+[01:01:40] clients en séance. C'est euh c'est c'est
+[01:01:42] pas grave si on perd le l'appel d'offre.
+[01:01:43] Mais moi je ne sors pas avec euh
+[01:01:46] une situation. Voilà c'est ça. Je veux
+[01:01:49] que je sois sereine
+[01:01:50] et ça a été la première fois de sa vie
+[01:01:52] que
+[01:01:53] ce ce mec ou cette nana en face de
+[01:01:55] client
+[01:01:56] Ouais parce que en fait
+[01:01:57] je pense que c'est la première fois.
+[01:01:58] Ouais
+[01:01:58] ouais bien sûr. Parce en fait en fait
+[01:02:00] tout le monde fait ça. C'est en fait
+[01:02:01] c'est les gens enf tu vois ça doit pas
+[01:02:02] être sa première fois. Il traitent mal
+[01:02:04] les
+[01:02:05] prestats, ils traent pas les et cetera
+[01:02:07] et personne et tout le monde se fait
+[01:02:08] carpette en disant "Auais, non mais
+[01:02:09] c'est un peu le chef, c'est un peu le
+[01:02:10] chef" et à la fin
+[01:02:12] bah il comprend pas quoi. J'ai
+[01:02:14] j'ai dirigé une association de de poker.
+[01:02:16] Donc tu vois, j'ai joué de poker, j'ai
+[01:02:18] joué beaucoup au poker
+[01:02:19] en Bitcoin. [rires] Raconte tout ça.
+[01:02:22] Ça c'est une longue histoire.
+[01:02:23] L'enquête est en cours.
+[01:02:24] Et au poker, il y a un dicton qui dit
+[01:02:25] c'est quand tu mets all in gros ou quand
+[01:02:28] tu prends une décision un peu forte, tu
+[01:02:29] mets le mal de tête de l'autre côté.
+[01:02:31] C'est maintenant le mal de tête je l'ai
+[01:02:33] plus. Moi j'ai tout mis. C'est à lui de
+[01:02:34] réfléchir s'il me suit ou pas, tu vois.
+[01:02:36] Mais vraiment [rires] et c'est le mal de
+[01:02:37] tête de l'autre côté tu vois. Et
+[01:02:39] d'ailleurs, j'ai
+[01:02:40] j'ai mis le mal de tête.
+[01:02:41] Non mais c'est vraiment vraiment c'est
+[01:02:42] un vrai truc parce que
+[01:02:44] pendant des he [rires]
+[01:02:46] Donc c'est l'histoire de Moché et David
+[01:02:47] et tu as Moché qui doit 10000 € à David
+[01:02:49] et ça fait 6 mois qu'il lui doit
+[01:02:51] et il doit lui rendre demain. C'est la
+[01:02:53] l'heure, ils avaient dit qu'ils allaient
+[01:02:54] devoir le rendre à ce moment-là. Et donc
+[01:02:55] là, il est 3h du matin, il tourne, il
+[01:02:57] tourne, il me dit "Comment je vais le
+[01:02:58] rembourser ? Comment je vais le
+[01:02:59] rembourser ? Je les ai pas, je les ai
+[01:03:00] pas." Il y a sa femme, elle en a marre.
+[01:03:01] Donc ils sont voisins, ils habitent côte
+[01:03:02] à côte. Sa femme elle se lève, elle fait
+[01:03:04] "Bon, j'en ai marre, tu me saoules à pas
+[01:03:05] dormir là comme ça tout ça." Elle va
+[01:03:07] frapper chez David, elle lui dit "Bon"
+[01:03:08] et donc David il sort, il fait
+[01:03:09] "Qu'est-ce qui se passe ? Il est 3h du
+[01:03:10] matin". Il fait "Tu sais quoi mon mari ?
+[01:03:11] Moi j'ai il a pas ton argent, il te les
+[01:03:13] donnera pas demain." Donc voilà, comme
+[01:03:15] ça c'est clair, tu vois ? Et elle ferme
+[01:03:17] la porte et le mari fait "Mais". Et donc
+[01:03:19] elle rentre, elle se met au lit, elle
+[01:03:21] fait "Mais qu'est-ce que tu as fait ?"
+[01:03:22] "Mais franchement mais qu'est-ce que tu
+[01:03:23] as fait ? Tu nous fous la honte." Il
+[01:03:24] fait "Tu sais quoi là ? toi qui arrivais
+[01:03:26] pas à dormir et ben maintenant c'est
+[01:03:28] lui. [rires]
+[01:03:30] Et quand on met le mal de tête de
+[01:03:31] l'autre côté au poker, c'est un peu
+[01:03:33] c'est la c'est la même idée quoi. Et
+[01:03:35] c'est vraiment drôle parce que parfois
+[01:03:36] euh vous tu as pas de jeu lui non plus
+[01:03:38] et c'est au premier qui va mettre tapis
+[01:03:40] parce que tu peux aller taper avec rien,
+[01:03:41] donc un bluff mais tu peux pas suivre un
+[01:03:43] tapis avec rien, tu vois. Donc
+[01:03:45] Ah oui, donc ou
+[01:03:46] tu peux pas suivre avec rien. Pourquoi ?
+[01:03:48] Bah parce que si tu suis avec rien, tu
+[01:03:49] es vraiment un tocard. Donc tu avais une
+[01:03:50] troisème histoire, c'est ça ?
+[01:03:52] Un peu plus triste ou céit celle-là ?
+[01:03:54] Alors euh
+[01:03:55] non.
+[01:03:56] plutôt plutôt fun.
+[01:03:58] Alors moi j'ai la particularité en tant
+[01:04:00] que
+[01:04:00] SN et cabinet de conseil et formation,
+[01:04:03] c'est que j'ai pas un produit enfin mon
+[01:04:05] produit c'est mes consultants
+[01:04:07] finalement. Enfin si je fais le
+[01:04:08] parallèle, c'est pas j'ai pas un produit
+[01:04:10] à vendre au sens éditeur logiciel.
+[01:04:13] Et
+[01:04:15] par contre j'ai des produits d'aide
+[01:04:17] pour les clients, des audits, des enfin
+[01:04:20] ce qu'on appelle chez nous un craft
+[01:04:21] radar. C'est un radar de maturité des
+[01:04:24] équipes. Et un jour, euh, je suis en
+[01:04:27] rendez-vous avec un prospect et, euh,
+[01:04:29] qui, euh, bah, qui ne connaît pas, enfin
+[01:04:32] il connaît pas Rola, il connaît pas,
+[01:04:34] euh,
+[01:04:35] Dora et ceux qui viennent à la salle ce
+[01:04:37] jour-là, et, euh, et nous dit: «Bah
+[01:04:40] voilà, ma problématique, euh,
+[01:04:42] qu'est-ce que vous pouvez faire?» Alors,
+[01:04:44] il nous connaît à travers quelqu'un
+[01:04:46] parce qu on a été recommandé quand même.
+[01:04:48] Euh et donc pendant l'échange euh
+[01:04:51] je sors un truc pour le commerce était
+[01:04:54] un peu en mode "Mais qu'est-ce que tu
+[01:04:55] nous fais encore ?"
+[01:04:58] Euh c'est euh "OK, écoute euh on veut
+[01:05:01] bien t'aider mais avant que je t'aide,
+[01:05:03] moi j'ai besoin d'avoir une vision
+[01:05:05] vraiment macro de ce que euh
+[01:05:08] ce qui se passe dans sur le terrain. Et
+[01:05:09] pour le savoir, j'ai besoin de faire un
+[01:05:11] audit
+[01:05:13] dans ce cas-là. Alors, il a pas de sous
+[01:05:15] comme tous les clients, mais tu sais
+[01:05:17] quoi ? Je vais t'offrir le radar. Euh,
+[01:05:20] on va le faire comme ça, moi ça me donne
+[01:05:22] une idée vraiment de ce qui se passe
+[01:05:25] chez vous.
+[01:05:26] Et
+[01:05:27] je t'offre enfin je te propose du coup
+[01:05:29] un accompagnement vraiment sur mesure
+[01:05:31] par rapport à ce que
+[01:05:32] tes problématiques et si ça te plaît tu
+[01:05:35] me payes les deux.
+[01:05:37] Tu me payes le radar et ensuite tu me
+[01:05:39] payes l'accompagnement.
+[01:05:40] Commerciaux étaient là. Les commerciaux
+[01:05:41] étaient là.
+[01:05:41] Le commerce était là.
+[01:05:42] Ah donc lui il passe en mode
+[01:05:43] le commerce était en mode
+[01:05:45] "Oh punaise, elle va encore mettre un
+[01:05:48] trou dans
+[01:05:49] la bourse et
+[01:05:51] [rires]
+[01:05:51] qu'est-ce qu'elle nous fait à à offrir
+[01:05:53] des trucs gratuitement avec un prospect
+[01:05:55] ? un client qu'on connaît pas
+[01:05:57] et euh et donc qu'est-ce qu'elle nous
+[01:05:59] fait quoi ?
+[01:06:00] Et [souffle coupé] donc on fait le
+[01:06:02] radar, on fait l'audit euh chez le
+[01:06:05] client, on lui propose des axes donc
+[01:06:07] d'amélioration, enfin quels sont les
+[01:06:09] points faibles, quels sont en fait du
+[01:06:10] coup j'ai fait le l'audit euh du client.
+[01:06:13] Euh
+[01:06:14] on a fait euh ensuite les
+[01:06:16] recommandations qu'il faut par rapport à
+[01:06:18] son contexte. On a affiné aussi parce
+[01:06:20] que par rapport à ce qu'il nous a dit
+[01:06:22] euh et par rapport à ce qu'on a
+[01:06:24] découvert, il y avait quand même
+[01:06:25] toujours un gap.
+[01:06:26] Euh et donc en fonction de ça, on a
+[01:06:28] affiné notre recommandation et euh on
+[01:06:31] lui a proposé un accompagnement sur
+[01:06:33] mesure par rapport à ce qu'il voulait.
+[01:06:35] [souffle coupé] et le client a fini,
+[01:06:37] enfin le prospect avant d'être client a
+[01:06:39] fini par signer
+[01:06:41] et donc il nous a payé à la fois le
+[01:06:43] radar et
+[01:06:44] l'accompagnement par la suite.
+[01:06:46] Et depuis tu es devenu directrice
+[01:06:47] commerciale du client. [rires]
+[01:06:48] Et ben depuis c'est enf tu as raison
+[01:06:51] parce que chez Arola
+[01:06:54] souvent on fait la blague c'est quand on
+[01:06:57] emmène Dora, on va vendre. Ben non
+[01:06:59] [rires] mais ça c'est un des quatre
+[01:07:00] facettes du CTO hein. Il y a le CTO
+[01:07:02] product, CTO plus tech profond, CTO plus
+[01:07:05] manager. Il a le CTO aussi qui participe
+[01:07:07] notamment dans les OSN mais il participe
+[01:07:08] beaucoup au process de vente. Donc ouais
+[01:07:10] il faut enfin pour moi euh
+[01:07:12] en fait nous on fait la blague chez
+[01:07:14] Arolas et on se dit le commerce c'est
+[01:07:16] l'affaire de tous. Bah oui, qui p les
+[01:07:18] salaires, c'est euh et c'est vrai parce
+[01:07:21] que
+[01:07:22] ce soit côté consultant, ils sont aussi
+[01:07:25] les ambassadeur justement dans
+[01:07:26] l'émission pour savoir bah qu'est-ce qui
+[01:07:28] va, qu'est-ce qui va pas et comment on
+[01:07:30] peut améliorer le quotidien des clients.
+[01:07:32] On a de la chance chez Arola d'avoir des
+[01:07:35] experts, des personnes assez
+[01:07:37] expérimentées et des expertes, pas que
+[01:07:39] des garçons quand même, euh qui
+[01:07:41] permettent justement de de ramener
+[01:07:44] du business.
+[01:07:46] Euh mais
+[01:07:47] oui oui, je moi je crois au fait que et
+[01:07:50] le commerce pour moi c'est pas
+[01:07:51] péjoratif, c'est plutôt c'est de c'est
+[01:07:54] de l'empathie. C'est de savoir aussi
+[01:07:56] comprendre le quotidien justement pour
+[01:07:59] savoir quelle solution ou quelle est la
+[01:08:01] meilleure solution à apporter. On est
+[01:08:02] d'accord. Merci beaucoup Doracivu.
+[01:08:05] Merci aussi pour l'invitation et
+[01:08:07] vraiment c'est un super événement là. Il
+[01:08:09] y a du il y a du Q8 CTO
+[01:08:11] 150 de Q City
+[01:08:13] un peu partout quoi.
+[01:08:14] Yes exactement.
+[01:08:16] Merci pour l'organisation. À la
+[01:08:17] prochaine. Salut.
+[01:08:17] Merci.
+[01:08:18] Si vous appréciez l'épisode, si vous
+[01:08:20] êtes CTO, si vous travaillez dans
+[01:08:21] l'équipe d'un CTO ou si vous vous
+[01:08:22] intéressez à tous ces sujets tech qu'on
+[01:08:24] aborde dans la French, vous pouvez vous
+[01:08:25] abonner pour être au courant des
+[01:08:26] prochaines vidéos. Vous pouvez liker la
+[01:08:28] vidéo pour la faire monter dans
+[01:08:29] l'algorithme ou la commenter pour
+[01:08:30] engager la discussion avec nous. On
+[01:08:31] répond à tous les commentaires. Alors
+[01:08:33] profitez-en quoi. C'est la fin de
+[01:08:34] l'épisode mais on voulait vraiment
+[01:08:35] remercier toute l'équipe Techrox, les
+[01:08:37] organisateurs, les volontaires, les
+[01:08:39] partenaires, les intervenants, la
+[01:08:40] communauté qui vraiment nous a accueilli
+[01:08:41] avec un grand cœur et donc vraiment on
+[01:08:43] les remercie pour ça. Ils ont vraiment
+[01:08:44] accepté de jouer le jeu, de ramener des
+[01:08:46] cito qui ont raconté des histoires qu'il
+[01:08:48] n'auraient pas dû et c'était le but de
+[01:08:49] l'exercice. Pour information, Techroc,
+[01:08:51] c'est toute une communauté. Il y a un
+[01:08:52] slack sur lequé
+[01:08:55] des différents CTO hauto. Ils ont des
+[01:08:56] meetup et ils ont une conférence
+[01:08:57] annuelle comme celle-là qu'ils font
+[01:08:59] chaque année en décembre. Donc la 11e
+[01:09:00] édition l'année prochaine, n'hésitez pas
+[01:09:02] à regarder, à prendre vos tickets ou à
+[01:09:04] postuler comme intervenant. On se
+[01:09:05] retrouve à Techrox dans un meetup ou à
+[01:09:07] la conférence en 2027. Et on en profite
+[01:09:09] pour vous souhaiter de bonnes fêtes de
+[01:09:11] fin d'année, un joyeux Noël et une bonne
+[01:09:13] année 2027. À très bientôt. Vous venez
+[01:09:15] de me poser la question, je la trouve
+[01:09:16] très intéressante. Je pense que les
+[01:09:18] Français méritent
+[01:09:18] les français les français veulent
+[01:09:19] savoir. C'est un dé plateau de
+[01:09:21] gauchiste.
+[01:09:23] J on le savait aux cheveux déjà
+[01:09:25] mon on le savait bah au nom. Bah, au
+[01:09:27] non, déjà au non,
+[01:09:29] mais tu vois, euh, Gill et moi, on Gill,
+[01:09:30] on le savait au nom de famille, mais moi
+[01:09:32] je suis l'attaquer, hein. Et de toute
+[01:09:33] façon, et de toute façon, une belle
+[01:09:34] boîte, c'est les mecs de droite au front
+[01:09:37] end,
+[01:09:37] mecs de gauche au backend, hein, je suis
+[01:09:39] désolé, hein, mais
+[01:09:40] on y va.
+[01:09:41] pas obligé d'avoir un frontend [rires]
+[01:09:45] surtout que le frontend il est généré
+[01:09:46] par Claude hein
+[01:09:48] [rires]
+[01:09:48] un front quoi
+[01:09:52] de roi se sont fait précariser
+[01:09:54] on va la garder celle-là
+[01:09:56] Yeah.

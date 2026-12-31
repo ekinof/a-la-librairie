@@ -59,5 +59,9 @@ final class SpeakerData
         ['id' => '01a2b1e6-9430-7ad6-b186-ca63ff82010c', 'firstName' => 'Adnan', 'lastName' => 'Aita', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
         ['id' => '01a2b1e6-9432-7c7b-b1c5-b386a95eb7df', 'firstName' => 'Marek', 'lastName' => 'Kalnik', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
         ['id' => '01a2b1e6-9434-7eb3-a5d3-4738f3a4c37b', 'firstName' => 'Céline', 'lastName' => 'Bayer', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2cb33-d021-7c3a-96d7-b0cda87cf765', 'firstName' => 'Evelyne', 'lastName' => 'Notton', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2cb33-d021-7c7e-96d7-b0cda8eae487', 'firstName' => 'Alain', 'lastName' => 'Buzzacaro', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2cb33-d021-7c8a-96d7-b0cda9537b03', 'firstName' => 'Mathieu', 'lastName' => 'Blumberg', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
+        ['id' => '01a2cb33-d021-7c92-96d7-b0cda9d25357', 'firstName' => 'Dorra', 'lastName' => 'Bartaguiz', 'role' => SpeakerRoleEnum::GUEST, 'handle' => null],
     ];
 }

@@ -533,5 +533,18 @@ final class EpisodeData
             'speakers' => [...SpeakerData::OWNERS, 'Jérôme Grondin', 'Adnan Aita', 'Marek Kalnik', 'Céline Bayer'],
             'books' => ['9780063018297'],
         ],
+        // En direct de Tech.Rocks, deuxième partie : Gilles Chehade (Plakar), Evelyne Notton (ex-Splio), Alain Buzzacaro (Mantu), Mathieu Blumberg (Criteo), Dorra Bartaguiz (Arolla).
+        // Le transcript écrit « Gill Chead », « Eveline Noton » et « Dora » : noms repris de la description de la vidéo.
+        [
+            'id' => '01a2cb33-d021-7b8e-96d7-b0cda85ac7ee',
+            'shortTitle' => 'S02E15',
+            'title' => 'CTO : pour le meilleur et pour le pire!',
+            'slug' => 'cto-pour-le-meilleur-et-pour-le-pire',
+            'youtubeUrl' => 'https://www.youtube.com/watch?v=rdV-Ua-N398',
+            'date' => '2026-12-29',
+            'location' => 'Paris (Tech.Rocks)',
+            'speakers' => [...SpeakerData::OWNERS, 'Gilles Chehade', 'Evelyne Notton', 'Alain Buzzacaro', 'Mathieu Blumberg', 'Dorra Bartaguiz'],
+            'books' => [],
+        ],
     ];
 }
